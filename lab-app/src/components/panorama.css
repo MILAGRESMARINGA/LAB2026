@@ -1,0 +1,22 @@
+.game-app .video-modal-backdrop { z-index:1000 }
+.video-modal .video-frame {flex:none;position:relative}
+.video-modal .video-frame:is(.panorama-expanded,:fullscreen) {
+ position:fixed;inset:0;z-index:1010;display:block;background:#000;
+ width:100%;height:100%;height:100dvh;max-width:none;max-height:none;aspect-ratio:auto;
+}
+.video-frame .panorama-collapse {
+ position:absolute;z-index:3;right:max(10px,env(safe-area-inset-right));top:max(10px,env(safe-area-inset-top));
+ min-height:44px;padding:8px 14px;background:#11232ad9;color:white;border:1px solid #ffffff87;border-radius:14px;font-weight:700;
+}
+.video-modal .panorama-proof {
+ margin:auto;text-align:center;display:grid;justify-items:center;gap:16px;width:min(100%,480px);
+ padding:20px 16px max(26px,env(safe-area-inset-bottom));color:var(--ink,#ecf7f8);overflow-wrap:anywhere;
+}
+.panorama-proof :is(h2,p,.victory-icon) {margin:0}
+.panorama-proof h2 {font-size:clamp(32px,9vw,50px);color:var(--accent,#c8ee74)}
+.panorama-proof strong {font-size:22px;color:var(--accent,#c8ee74)}
+.panorama-proof p {line-height:1.55}
+.panorama-proof button {width:100%;min-height:48px}
+.panorama-proof .eyebrow {color:var(--subtle,#c1d5d8)}
+.video-reward form {scroll-margin-top:12px}
+.game-app[data-theme=day] .video-modal:has(.panorama-proof) {background:var(--panel);color:var(--ink)}

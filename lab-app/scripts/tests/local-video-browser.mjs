@@ -42,6 +42,13 @@ try{
  await page.goto('http://127.0.0.1:5173/scripts/tests/video-browser.html');
  await page.waitForFunction(()=>document.querySelector('mux-player')?.readyState>=1);
  assert.ok(Math.abs(await page.locator('mux-player').evaluate(p=>p.duration)-4)<0.1,'Real Mux metadata must report four seconds');
+ await page.getByRole("button",{name:"TELA CHEIA",exact:true}).click();
+ const full=page.locator(".video-frame.panorama-expanded");
+ await full.waitFor({timeout:4000});
+ await page.waitForFunction(()=>document.querySelector(".video-frame").getBoundingClientRect().height>=window.innerHeight-2);
+ assert.ok(await full.locator("mux-player").count());
+ await page.getByRole("button",{name:"Sair da tela cheia"}).click();
+ await page.waitForFunction(()=>!document.fullscreenElement);
  await page.getByRole('progressbar',{name:'Progresso validado do panorama'}).waitFor();
  assert.equal(await page.getByRole('form',{name:'Compreensão do panorama'}).count(),0);
  // Programmatic seek invokes actual media events, never a synthetic dispatched event.
@@ -70,6 +77,9 @@ try{
  await quiz.getByLabel('Correta',{exact:true}).nth(1).check();
  await quiz.getByRole('button',{name:/CONFIRMAR COMPREENSÃO/}).click();
  await page.waitForFunction(()=>document.querySelector('output')?.textContent==='5');
+ await page.getByText("+5 XP confirmados",{exact:true}).waitFor({timeout:5000});
+ await page.getByRole("button",{name:"Copiar comprovante"}).waitFor();
+ assert.equal(await page.locator("mux-player").count(),0);
  await page.getByRole('button',{name:'Fechar vídeo'}).focus();
  await page.keyboard.press('Escape');
  await page.getByRole('button',{name:'Reabrir panorama'}).waitFor();
