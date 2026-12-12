@@ -25,7 +25,7 @@ describe("Trilha de desafios e Talentos",()=>{
   expect(html).toContain('data-layout="trail"');
   expect(html).not.toContain("Continuar caminhada");
   expect(html).toContain("data-trail-day");
-  expect(html).toContain("data-trail-day="7"");
+  expect(html).toContain('data-trail-day="7"');
   expect(html).not.toContain("lab-quest-steps");
   expect(html).not.toContain("lab-quest-feature");
   expect(html).not.toContain("Presente devocional");
@@ -55,7 +55,7 @@ describe("Trilha de desafios e Talentos",()=>{
   expect(html).toContain('data-trail-day="365"');
   expect(html).toContain("INICIAR NOVO CICLO");
   expect(html).not.toContain("INICIAR LEITURA");
-  expect(html).toContain('data-trail-day="365"');
+  expect(html).not.toContain('data-testid="trail-read"');
  });
  it("converte somente sequência confirmada em marcos visuais, sem XP extra",()=>{
   expect(earnedTalentMilestones(0)).toBe(0);
