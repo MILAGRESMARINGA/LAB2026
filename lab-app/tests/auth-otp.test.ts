@@ -4,9 +4,9 @@ vi.mock("../src/lib/supabase",()=>({supabase:{auth:{verifyOtp}}}));
 import {verifyEmailCode} from "../src/features/auth";
 describe("P0: código de e-mail no próprio LABGAME",()=>{
  beforeEach(()=>verifyOtp.mockReset());
- it("valida exatamente seis algarismos e não consulta servidor com token incorreto",async()=>{
-  await expect(verifyEmailCode("leitor@example.com","123","email")).rejects.toThrow("seis dígitos");
-  await expect(verifyEmailCode("leitor@example.com","ABCDEF","email")).rejects.toThrow("seis dígitos");
+ it("valida de 6 a 10 algarismos e não consulta servidor com token incorreto",async()=>{
+  await expect(verifyEmailCode("leitor@example.com","123","email")).rejects.toThrow("6 a 10 dígitos");
+  await expect(verifyEmailCode("leitor@example.com","ABCDEF","email")).rejects.toThrow("6 a 10 dígitos");
   await expect(verifyEmailCode("endereço inválido","123456","email")).rejects.toThrow("e-mail válido");
   expect(verifyOtp).not.toHaveBeenCalled();
  });

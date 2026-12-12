@@ -8,6 +8,7 @@ import {createGamePlan,GAME_DAYS,verifyGamePlan} from "./domain/game-plan";
 import {categoryOfBook,STUDY_BLOCKS,BIBLEPROJECT_PLAYLISTS,BIBLEPROJECT_OFFICIAL_COLLECTIONS,getBibleProjectVideos,getBibleProjectVideoForChapter} from "./domain/studies";
 import {CANON,OLD_TESTAMENT,NEW_TESTAMENT,totalChapters} from "./domain/canon";
 import {supabase} from "./lib/supabase";
+import {watchVerifiedAuth,type VerifiedUser} from "./lib/verified-auth";
 import {signOut,updateAccountPassword} from "./features/auth";
 import {AccountAccess} from "./components/AccountAccess";
 import {AuthFlow} from "./components/AuthFlow";
@@ -17,6 +18,7 @@ import {createReadingGroup,getGroupInvite,joinReadingGroup,listReadingGroups,typ
 import {BibleReader} from "./components/BibleReader";
 import {BibleLibrary} from "./components/BibleLibrary";
 import {GCLeague} from "./components/GCLeague";
+import {GroupRankings} from "./components/GroupRankings";
 import {GCProfile} from "./components/GCProfile";
 import {InstallApp,NetworkStatus} from "./components/InstallApp";
 import {BibleProjectPlayer} from "./components/BibleProjectPlayer";
@@ -36,21 +38,52 @@ import {DailyInAppPopup} from "./components/DailyInAppPopup";
 import {AgentVoiceConsole} from "./components/AgentVoiceConsole";
 import {earnedTalentMilestones} from "./domain/journey-rewards";
 import {chooseJourneyVersion} from "./domain/journey-version";
-type Tab="today"|"bible"|"journey"|"studies"|"groups"|"profile"|"help";
+type Tab="today"|"ranking"|"bible"|"journey"|"studies"|"groups"|"profile"|"help";
 
 const plan=createGamePlan();
 const validPlan=verifyGamePlan(plan);
 const v2FeatureEnabled=import.meta.env.VITE_LAB_V2_READY==="true";
 const describeError=(e:unknown)=>e instanceof Error?e.message:"Não foi possível concluir a operação.";
 export default function App(){
- const authQuery=typeof window==="undefined"?null:new URLSearchParams(window.location.search).get("auth");
  const authRoute=typeof window==="undefined"?"none":authRouteFromPath(window.location.pathname);
+ if(authRoute!=="none")return <AuthFlow route={authRoute}/>;
+ return <SessionApp/>;
+}
+function SessionApp(){
+ const authQuery=typeof window==="undefined"?null:new URLSearchParams(window.location.search).get("auth");
  const [tab,setTab]=useState<Tab>(()=>authQuery?"profile":navigationTabFromSearch(typeof window==="undefined"?"":window.location.search));
- const [user,setUser]=useState<{id:string;email:string;agentAdmin:boolean}|null>(null);
+ const [user,setUser]=useState<VerifiedUser|null>(null);
+ const [authLoading,setAuthLoading]=useState(Boolean(supabase));
+ const [passwordRecoveryMode,setPasswordRecoveryMode]=useState(false);
+ useEffect(()=>{
+  if(!supabase)return;
+  return watchVerifiedAuth(supabase.auth,{
+   pending:candidateId=>{
+    setAuthLoading(true);
+    setUser(previous=>previous?.id===candidateId?previous:null);
+   },
+   verified:next=>{setUser(next);setAuthLoading(false)},
+   recovery:setPasswordRecoveryMode
+  });
+ },[]);
+ // A new account gets a new component tree. In-flight updates from an old
+ // account cannot populate the new account's progress, invites or profile.
+ return <AppContent key={user?.id??"guest"} {...{authQuery,tab,setTab,user,setUser,authLoading,passwordRecoveryMode,setPasswordRecoveryMode}}/>;
+}
+type AppContentProps={
+ authQuery:string|null;
+ tab:Tab;
+ setTab:(tab:Tab)=>void;
+ user:VerifiedUser|null;
+ setUser:(user:VerifiedUser|null)=>void;
+ authLoading:boolean;
+ passwordRecoveryMode:boolean;
+ setPasswordRecoveryMode:(active:boolean)=>void;
+};
+function AppContent({authQuery,tab,setTab,user,setUser,authLoading,passwordRecoveryMode,setPasswordRecoveryMode}:AppContentProps){
  const [variantDecision,setVariantDecision]=useState<{userId:string;mode:"v1"|"v2"}|null>(null);
  const journeyVariant: "loading"|"v1"|"v2" = !v2FeatureEnabled?"v1":user&&variantDecision?.userId===user.id?variantDecision.mode:"loading";
  const v2Enabled=v2FeatureEnabled&&journeyVariant==="v2";
- const [authLoading,setAuthLoading]=useState(Boolean(supabase));
  const [game,setGame]=useState<LabGameState|null>(null);
  const [scorecard,setScorecard]=useState<LabScorecard|null>(null);
  const [v2Game,setV2Game]=useState<JourneyV2State|null>(null);
@@ -60,7 +93,6 @@ export default function App(){
  const [message,setMessage]=useState("");
  const [introStep,setIntroStep]=useState(()=>readOnboardingProgress().step),[preferredMode,setPreferredMode]=useState<"individual"|"grupo">(()=>readOnboardingProgress().mode);
  const [viewAuth,setViewAuth]=useState(()=>readOnboardingProgress().viewAuth);
- const [passwordRecoveryMode,setPasswordRecoveryMode]=useState(false);
  const [newPassword,setNewPassword]=useState("");
  const [recoveryNotice,setRecoveryNotice]=useState("");
  const [lessonOpen,setLessonOpen]=useState(false);
@@ -83,28 +115,7 @@ export default function App(){
  const refreshScorecard=useCallback(async()=>{try{setScorecard(await loadGameScorecard())}catch(e){setMessage(describeError(e))}},[]);
  const refreshGame=useCallback(async()=>{if(v2Enabled||journeyVariant==="loading")return;setLoading(true);try{const state=await loadGameState();setGame(state);setProfileName(state.display_name||"Leitor LAB");setOptIn(Boolean(state.leaderboard_opt_in));setMessage("")}catch(e){setMessage(describeError(e))}finally{setLoading(false)}},[v2Enabled,journeyVariant]);
  useEffect(()=>{
-  const client=supabase;if(!client)return;
-  let active=true;
-  let authEventReceived=false;
-  const setAuth=async()=>{
-   const {data:{user:authenticated}}=await client.auth.getUser();
-   if(!active||authEventReceived)return;
-   setUser(authenticated?{id:authenticated.id,email:authenticated.email||"",agentAdmin:authenticated.app_metadata?.labgame_orchestrator_admin===true}:null);
-   setAuthLoading(false);
-  };
-  void setAuth();
-  const {data:{subscription}}=client.auth.onAuthStateChange((event,session)=>{
-   if(!active)return;
-   authEventReceived=true;
-   if(event==="PASSWORD_RECOVERY")setPasswordRecoveryMode(true);
-   const authenticated=session?.user;
-   setUser(authenticated?{id:authenticated.id,email:authenticated.email||"",agentAdmin:authenticated.app_metadata?.labgame_orchestrator_admin===true}:null);
-   setAuthLoading(false);
-  });
-  return()=>{active=false;subscription.unsubscribe()};
- },[]);
- useEffect(()=>{
-  if(!user||!v2FeatureEnabled){setVariantDecision(null);return}
+  if(!user||!v2FeatureEnabled||passwordRecoveryMode){setVariantDecision(null);return}
   let active=true;
   const userId=user.id;
   void Promise.all([
@@ -120,7 +131,7 @@ export default function App(){
    })});
   }).catch(()=>{if(active)setVariantDecision({userId,mode:"v1"})});
   return()=>{active=false};
- },[user?.id]);
+ },[user?.id,passwordRecoveryMode]);
  useEffect(()=>{if(!user){setGame(null);setScorecard(null);setV2Game(null);setGroups([]);return}if(passwordRecoveryMode||journeyVariant==="loading")return;
   if(v2Enabled){
    let active=true;
@@ -132,18 +143,18 @@ export default function App(){
   void refreshGame();void refreshScorecard();
  },[user?.id,refreshGame,refreshScorecard,passwordRecoveryMode,journeyVariant]);
  useEffect(()=>{
-  if(!user||(tab!=="groups"&&tab!=="profile"))return;
+  if(!user||passwordRecoveryMode||(tab!=="groups"&&tab!=="profile"))return;
   let active=true;
   void listReadingGroups().then(data=>{if(active){setGroups(data);setRankingGroup(prev=>prev||data[0]?.id||"")}}).catch(e=>{if(active)setGroupMessage(describeError(e))});
   return()=>{active=false};
- },[tab,user?.id]);
+ },[tab,user?.id,passwordRecoveryMode]);
  useEffect(()=>{
-  if(!v2Enabled||!v2Game||tab!=="studies")return;
+  if(!v2Enabled||!v2Game||passwordRecoveryMode||tab!=="studies")return;
   let active=true;
   void getV2StudyRewards(v2Game.run_id).then(keys=>{if(active)setStudyRewarded(keys)})
    .catch(e=>{if(active)setMessage(describeError(e))});
   return()=>{active=false};
- },[tab,v2Game?.run_id,user?.id]);
+ },[tab,v2Game?.run_id,user?.id,passwordRecoveryMode]);
   const stage=game?plan[Math.max(0,Math.min(GAME_DAYS-1,game.day-1))]:plan[0];
  const completedIds=new Set(game?.checked??[]);
  const nextChapter=stage.chapters.find(ch=>!completedIds.has(ch.id));
@@ -213,7 +224,18 @@ export default function App(){
   return stage.chapters.map(chapter=>chapter.id);
  },[game?.day,plan,v2Enabled,v2Game?.plan_length,v2Game?.stage]);
  const goTab=(next:Tab)=>{setMessage("");setLessonOpen(false);setLastConfirmed(null);setTab(next);if(next==="journey"&&user&&!v2Enabled)void refreshGame()};
- if(authRoute!=="none")return <AuthFlow route={authRoute}/>;
+ if(authLoading)return <main className="game-content"><section className="game-panel"><p role="status">Validando sua sessão...</p></section></main>;
+ if(passwordRecoveryMode&&user)return <div className="password-recovery-mask">
+   <form className="password-recovery-modal" aria-label="Criar nova senha" onSubmit={e=>{e.preventDefault();void changePassword()}}>
+    <span className="eyebrow">SEGURANÇA DA CONTA</span>
+    <h2>Crie uma nova senha</h2>
+    <p>Seu link de recuperação foi reconhecido. Defina uma nova senha para continuar sua jornada.</p>
+    <label htmlFor="lab-new-password">Nova senha (mínimo de 8 caracteres)</label>
+    <input id="lab-new-password" type="password" required minLength={8} autoComplete="new-password" value={newPassword} onChange={e=>setNewPassword(e.target.value)}/>
+    <button type="submit" className="primary-cta" disabled={busy||newPassword.length<8}>ATUALIZAR SENHA</button>
+    {recoveryNotice&&<p role="alert" className="feedback-message">{recoveryNotice}</p>}
+   </form>
+  </div>;
  return <div className={`game-app${user&&(tab==="journey"||tab==="today")?" is-journey-screen":""}`}>
   <header className="game-header"><div className="brandmark"><span className="brand-symbol"><Flame size={23}/></span><div><strong>LAB<span>GAME</span></strong><small>LEITURA ANUAL DA BÍBLIA</small></div></div><div className="header-status"><span className={"flame-indicator "+flameLevel} title="Sequência atual de leitura"><Flame size={20}/>{activeDays}</span><span className="xp-counter" title="Pontos validados no servidor"><Award size={18}/>{totalXP} XP</span><span className="talents-counter" title="Marcos semanais da melhor sequência de leitura"><Trophy size={17}/>{talentMilestones} Talentos</span></div></header>
   <NetworkStatus/>
@@ -274,6 +296,11 @@ export default function App(){
  </div>
  <p className="small-caption">Conteúdo externo do BibleProject. <a href={BIBLEPROJECT_OFFICIAL_COLLECTIONS.AT} target="_blank" rel="noopener noreferrer">Coleção oficial do AT</a> · <a href={BIBLEPROJECT_OFFICIAL_COLLECTIONS.NT} target="_blank" rel="noopener noreferrer">Coleção oficial do NT</a>.</p>
  </article></section>}
+   {tab==="ranking"&&<section className="game-panel ranking-panel" aria-label="Ranking">
+    <h1><Trophy aria-hidden="true"/> Ranking</h1>
+    {user?journeyVariant==="loading"?<p role="status">Verificando jornada…</p>:<GroupRankings key={journeyVariant} v2={v2Enabled} onGroups={()=>goTab("groups")} onProfile={()=>goTab("profile")}/>:
+     <AccountAccess initialMode="login" title="Entre para ver a classificação do seu GC"/>}
+   </section>}
    {tab==="groups"&&<section className="game-panel"><span className="eyebrow">COMUNIDADE E CONSTÂNCIA</span><h1>Seus <em>GCs.</em></h1><p className="muted">Participe do seu grupo de crescimento e compare a constância entre leitores que escolherem aparecer no ranking.</p>{authLoading?<p className="muted" role="status">Restaurando sua sessão...</p>:!user?<AccountAccess initialMode="login" title="Entre para criar ou participar do GC"/>:<><div className="group-forms"><form onSubmit={e=>{e.preventDefault();void createGroup()}}><h3>Criar um GC</h3><label htmlFor="gc-name">Nome do grupo</label><input id="gc-name" minLength={2} maxLength={100} required value={groupName} onChange={e=>setGroupName(e.target.value)} placeholder="Ex.: GC O Caminho"/><button type="submit" disabled={groupBusy}>CRIAR GC</button></form><form onSubmit={e=>{e.preventDefault();void joinGroup()}}><h3>Entrar por convite</h3><label htmlFor="gc-code">Código recebido</label><input id="gc-code" required value={inviteCode} onChange={e=>setInviteCode(e.target.value)} placeholder="Código do líder"/><button type="submit" disabled={groupBusy}>ENTRAR NO GC</button></form></div>{groupMessage&&<p role="status" className="feedback-message">{groupMessage}</p>}<h2>Grupos em que participo</h2>{groups.length===0?<p className="muted">Você ainda não está em nenhum grupo.</p>:groups.map(g=><div className="group-entry" key={g.id}><div><strong>{g.name}</strong><small>{g.owner_id===user.id?"Líder do grupo":"Participante"}</small></div><button type="button" className={rankingGroup===g.id?"gc-select-active":""} onClick={()=>setRankingGroup(g.id)}>PERFIL DO GC</button>{g.owner_id===user.id&&<button type="button" disabled={groupBusy} onClick={()=>void viewInvite(g.id)}>CONVITE</button>}{invites[g.id]&&<div className="invite-token"><span>{invites[g.id]}</span><button type="button" onClick={()=>void navigator.clipboard?.writeText(invites[g.id])}>COPIAR</button></div>}</div>)}{groups.length>0&&<GCProfile key={rankingGroup||groups[0].id} group={groups.find(g=>g.id===rankingGroup)??groups[0]} userId={user.id} personalXp={scorecard?.total_xp??game?.total_xp??null} onPersonalProfile={()=>setTab("profile")}/>}
 <GCLeague userId={user.id} groups={groups} onGroupsChange={refreshGroups}/></>}</section>}
    {tab==="profile"&&<section className="game-panel"><span className="eyebrow">PERFIL E CONQUISTAS</span><h1>Minha <em>jornada.</em></h1>{authLoading?<p className="muted" role="status">Restaurando sua sessão...</p>:!user?<AccountAccess initialMode={authQuery==="reset"?"reset":"login"} title="Acesse seu perfil pessoal"/>:<><p className="muted">{user.email}</p><div className="profile-rank"><Trophy size={34}/><div><span>SEU NÍVEL</span><strong>{rankLevel}</strong><small>Seu crescimento é medido em dias de leitura confirmados, não em valor espiritual.</small></div></div><div className="journey-stats"><div><Flame/><strong>{activeDays}</strong><span>Constância</span></div><div><Trophy/><strong>{bestDays}</strong><span>Recorde</span></div><div><Award/><strong>{totalXP}</strong><span>XP total</span></div></div>{!v2Enabled&&<section className="personal-scorecard" aria-label="Pontuação individual detalhada">
@@ -311,17 +338,6 @@ export default function App(){
     if(v2Enabled){if(v2Game)void syncJourneyV2(v2Game.run_id).then(next=>setV2Game(next)).catch(e=>setMessage(describeError(e)))}
     else {setGame(prev=>prev?{...prev,total_xp:total}:prev);void refreshScorecard()}
    }}/>}
-  {passwordRecoveryMode&&<div className="password-recovery-mask">
-   <form className="password-recovery-modal" aria-label="Criar nova senha" onSubmit={e=>{e.preventDefault();void changePassword()}}>
-    <span className="eyebrow">SEGURANÇA DA CONTA</span>
-    <h2>Crie uma nova senha</h2>
-    <p>Seu link de recuperação foi reconhecido. Defina uma nova senha para continuar sua jornada.</p>
-    <label htmlFor="lab-new-password">Nova senha (mínimo de 8 caracteres)</label>
-    <input id="lab-new-password" type="password" required minLength={8} autoComplete="new-password" value={newPassword} onChange={e=>setNewPassword(e.target.value)}/>
-    <button type="submit" className="primary-cta" disabled={busy||newPassword.length<8}>ATUALIZAR SENHA</button>
-    {recoveryNotice&&<p role="alert" className="feedback-message">{recoveryNotice}</p>}
-   </form>
-  </div>}
   <footer className="game-footer">LABGAME · {CANON.length} livros · {totalChapters.toLocaleString("pt-BR")} capítulos · {validPlan?"Plano íntegro":"Erro no plano"}</footer>
  </div>;
 }
