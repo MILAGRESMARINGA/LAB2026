@@ -2,6 +2,7 @@
  * Free local-only GoTrue/PostgREST P0 smoke, against ephemeral Docker Supabase.
  * Uses fake example.test accounts. Never read production env or hosted credentials.
  */
+import {spawnSync} from "node:child_process";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import {createClient} from "@supabase/supabase-js";
@@ -15,6 +16,13 @@ const service=kv.SERVICE_ROLE_KEY||kv.SECRET_KEY;
 assert.ok(url?.startsWith("http://127.0.0.1:")||url?.startsWith("http://localhost:"),
  "Refusing to exercise a Supabase API outside localhost");
 assert.ok(anon&&service,"Supabase local keys unavailable");
+if(process.env.GITHUB_ACTIONS==="true"){
+ const test=spawnSync("docker",["exec","-i","supabase_db_labgame-free-ci","psql","-U","postgres","-d","postgres","-v","ON_ERROR_STOP=1"],{
+  input:readFileSync(new URL("./cup-smoke.sql",import.meta.url)),encoding:"utf8"
+ });
+ console.log(test.stdout);
+ if(test.status!==0)throw Error(test.stderr||"Falha nos campeonatos");
+}
 const opts={auth:{autoRefreshToken:false,persistSession:false,detectSessionInUrl:false}};
 const admin=createClient(url,service,opts);
 const userClient=()=>createClient(url,anon,opts);
