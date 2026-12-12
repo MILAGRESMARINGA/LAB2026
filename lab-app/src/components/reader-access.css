@@ -110,3 +110,7 @@ body:has(.is-journey-screen .journey-reader) {overflow:hidden}
  .game-app .journey-reader .journey-panorama-offer button {padding:6px;font-size:15px}
  .game-app .journey-reader .bible-reader-header>div:first-child {font-size:16px}
 }
+.game-app[data-theme=day] .journey-reader .bible-verse-scroll {background:var(--panel);color:var(--ink)}
+.game-app[data-theme=day] .journey-reader .bible-verse-scroll .bible-verse {color:var(--ink)}
+.game-app[data-theme=day] .journey-reader .bible-jesus-words {color:#9e202c}
+.game-app[data-theme=day] .journey-reader .journey-panorama-offer {color:#f5faff}

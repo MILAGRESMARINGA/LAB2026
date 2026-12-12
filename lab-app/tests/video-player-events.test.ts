@@ -105,3 +105,17 @@ describe("Panorama continuity",()=>{
   expect(mock.player.currentTime).toBeCloseTo(1.9);
  });
 });
+
+it("recovers a failed validation from the next server receipt without a second quiz",async()=>{
+ await render();
+ mock.player.paused=false;
+ mock.rpc.mockResolvedValueOnce({data:null,error:{message:"offline"}});
+ await act(async()=>mock.props.onPlaying());
+ expect(mock.player.pause).toHaveBeenCalled();
+ const action=Array.from(host.querySelectorAll("button")).find(b=>b.textContent==="Reconectar e retomar");
+ expect(action).toBeDefined();
+ mock.rpc.mockResolvedValueOnce({data:{...receipt,passed:true,already_awarded:true,playback_complete:true},error:null});
+ await act(async()=>action!.click());
+ expect(host.textContent).toContain("Ver comprovante");
+ expect(host.querySelector("form")).toBeNull();
+});

@@ -15,6 +15,15 @@ try{
  const questions=[{id:1,prompt:'Pergunta sintética um',options:['Correta','Outra']},{id:2,prompt:'Pergunta sintética dois',options:['Correta','Outra']}];
  await page.route('**/*',async route=>{
   const request=route.request(),url=new URL(request.url());
+  if(url.pathname.includes('/rest/v1/lab_')){
+   const headers={'access-control-allow-origin':'*','access-control-allow-methods':'GET,OPTIONS','access-control-allow-headers':'*'};
+   if(request.method()==='OPTIONS')return route.fulfill({status:204,headers});
+   const data=url.pathname.endsWith('/lab_bible_chapters')?{
+    edition:"ALM1911",chapter_id:"1:1",book_name:"Gênesis",chapter_number:1,
+    verses:Array.from({length:31},(_,i)=>({number:i+1,text:"Texto de teste da jornada."}))
+   }:url.pathname.endsWith('/lab_game_video_rewards')&&awarded?[{video_key:"videos:genesis-1-11"}]:[];
+   return route.fulfill({status:200,contentType:'application/json',headers,body:JSON.stringify(data)});
+  }
   if(url.pathname.endsWith('/rpc/lab_video_watch')){
    if(request.method()==='OPTIONS')return route.fulfill({status:204,headers:{'access-control-allow-origin':'*','access-control-allow-methods':'POST,OPTIONS','access-control-allow-headers':'*'}});
    const body=request.postDataJSON();calls.push(body);
@@ -83,5 +92,22 @@ try{
  await page.getByRole('button',{name:'Fechar vídeo'}).focus();
  await page.keyboard.press('Escape');
  await page.getByRole('button',{name:'Reabrir panorama'}).waitFor();
+ const readerUrl="http://127.0.0.1:5173/scripts/tests/video-browser.html?reading";
+ for(const [width,height] of [[390,844],[320,640]]){
+  await page.setViewportSize({width,height});
+  await Promise.all([page.waitForResponse(r=>r.url().includes('lab_game_video_rewards'),{timeout:6000}),page.goto(readerUrl)]);
+  const verses=page.locator('.bible-verse-scroll');
+  await verses.waitFor({timeout:5000});
+  const box=await verses.boundingBox();
+  assert.ok(box.height>height*.55&&box.width>=width-24,JSON.stringify(box));
+  assert.ok(await page.locator('.game-header').isHidden()&&await page.locator('.game-main-navigation').isHidden());
+  assert.equal(await page.locator('.journey-panorama-offer').count(),0);
+  await verses.evaluate(e=>e.scrollTop=e.scrollHeight);
+  await page.getByRole("button",{name:"CONCLUÍ A LEITURA"}).waitFor({timeout:3000});
+ }
+ awarded=false;
+ await page.reload();
+ await page.getByRole('button',{name:'Assistir',exact:true}).waitFor({timeout:4000});
+ console.log('PASS: full-screen reading, hidden earned panorama, unearned invitation on mobile');
  console.log('PASS: Chromium actual Mux metadata/play/pause/resume/seek, mobile quiz and Escape; synthetic HLS and mocked RPC only');
 }finally{await browser.close()}
