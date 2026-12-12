@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import { materializeEdits } from "./exact-edits.mjs";
 import { countModelAttempt, classifyProviderResponse, upperBoundUsd } from "./attempt-accounting.mjs";
+import { geminiPilotAllowed, buildGeminiRequest, normalizeGeminiResponse, validGeminiPatch, sendGeminiRequest, GEMINI_MODEL } from "./gemini-provider.mjs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { validateAgentPatch } from "./agent-writer-core.mjs";
@@ -31,6 +32,7 @@ function contextFor(agentId) {
   for (const relative of mapping) {
     const target = path.resolve(root, relative);
     if (!target.startsWith(root + path.sep) || !fs.existsSync(target) || !fs.statSync(target).isFile()) continue;
+    if (!fs.realpathSync(target).startsWith(root + path.sep)) continue;
     const original = fs.readFileSync(target, "utf8");
     let content = original;
     if (Buffer.byteLength(content) > perFile) {
@@ -153,9 +155,22 @@ async function main() {
   if (!Number.isFinite(approvedBudget) || approvedBudget < 0 || approvedBudget > manifest.cost_policy.ai_orchestrator.max_approved_spend_brl_per_run) return stop("BLOCKED: approved budget is invalid or exceeds the repository ceiling.");
   const approvedUsd = Number(process.env.APPROVED_SPEND_USD ?? "0");
   if (!Number.isFinite(approvedUsd) || approvedUsd < 0 || approvedUsd > manifest.cost_policy.ai_orchestrator.max_approved_spend_usd_per_task) return stop("BLOCKED: invalid USD task budget.");
-  if (approvedBudget === 0) return stop("SKIPPED: budget is R$ 0,00; no model call was made and no code patch was produced.");
-  if (approvedUsd === 0) return stop("BLOCKED: explicit USD task budget is required.");
-  if (!process.env.GITHUB_TOKEN || !process.env.OPENAI_API_KEY) return stop("BLOCKED: read token or model key unavailable.");
+  const provider = process.env.LAB_LLM_PROVIDER || "openai";
+  if (!["openai", "gemini"].includes(provider)) return stop("BLOCKED: unknown model provider.");
+  if (provider === "openai") {
+    if (approvedBudget === 0) return stop("SKIPPED: budget is R$ 0,00; no model call was made and no code patch was produced.");
+    if (approvedUsd === 0) return stop("BLOCKED: explicit USD task budget is required.");
+    if (!process.env.OPENAI_API_KEY) return stop("BLOCKED: OpenAI key unavailable.");
+  } else if (!geminiPilotAllowed(process.env, approvedBudget, approvedUsd)) {
+    return stop("BLOCKED: Gemini free-only pilot requires explicit owner dispatch, public issue, zero budgets, dedicated key and verified free-tier attestation.");
+  }
+  if (!process.env.GITHUB_TOKEN) return stop("BLOCKED: repository read token unavailable.");
+  if (provider === "gemini") {
+    try {
+      const repository = await githubGet("");
+      if (repository.private !== false || repository.visibility !== "public") return stop("BLOCKED: Gemini pilot only accepts public repository context.");
+    } catch { return stop("BLOCKED: public repository verification failed."); }
+  }
   let recentRuns;
   try { recentRuns = await enforceDailyRunLimit(); } catch { return stop("BLOCKED: rolling run quota could not be verified; no inference was sent."); }
   if (recentRuns.dispatches >= manifest.cost_policy.ai_orchestrator.max_runs_per_rolling_24h) return stop("BLOCKED: rolling 24-hour AI-run limit reached.");
@@ -173,17 +188,22 @@ async function main() {
   try { briefing = createTaskBriefing({ task, issueNumber: process.env.AGENT_ISSUE_NUMBER, runId: process.env.GITHUB_RUN_ID, agent: specialist.id, manifest, approvedBudget }); }
   catch { return stop("BLOCKED: executive task briefing could not be validated."); }
   const context = contextFor(specialist.id);
-  const compilerFeedback=await previousCompilerFeedback();
+  // Do not send private CI logs or compiler feedback to the free-tier provider.
+  const compilerFeedback=provider === "openai" ? await previousCompilerFeedback() : [];
   if(compilerFeedback.length)context.push({path:"trusted-runner:previous-compiler-feedback",excerpt:true,content:"The previous generated patch failed compilation. Correct these errors; include every new symbol implementation and do not import nonexistent exports.\n"+compilerFeedback.join("\n")});
   briefing.output_contract = "Return files with path, find (unique existing source substring; empty only for a NEW file), content (replacement or full new file). One entry per file. Preserve all unmatched source. Include focused tests. No shell commands.";
-  const requestBody = promptFor(task, specialist.id, specialist.path, context, briefing);
+  const canonicalRequest = promptFor(task, specialist.id, specialist.path, context, briefing);
+  const requestBody = provider === "gemini" ? buildGeminiRequest(canonicalRequest) : canonicalRequest;
   if (Buffer.byteLength(JSON.stringify(requestBody), "utf8") > manifest.cost_policy.ai_orchestrator.max_request_bytes_per_run) return stop("BLOCKED: request exceeds manifest byte budget.");
-  const reservedUsd = upperBoundUsd(requestBody, requestBody.model);
+  // A zero-dollar reservation for Gemini relies on the dedicated project actually staying Free.
+  const reservedUsd = provider === "gemini" ? 0 : upperBoundUsd(requestBody, requestBody.model);
   if (reservedUsd * 6 > approvedUsd) return stop("BLOCKED: six reserved calls exceed approved task USD budget.");
   output("model_attempt_consumed", "true"); // Reserve before sending; timeouts remain uncertain, not free retries.
   let response;
   try {
-    response = await fetch("https://api.openai.com/v1/responses", { method: "POST", headers: { authorization: "Bearer " + process.env.OPENAI_API_KEY, "content-type": "application/json" }, body: JSON.stringify(requestBody), signal: AbortSignal.timeout(MAX_TIMEOUT_MS) });
+    response = provider === "gemini"
+      ? await sendGeminiRequest(requestBody, process.env.GEMINI_API_KEY, MAX_TIMEOUT_MS)
+      : await fetch("https://api.openai.com/v1/responses", { method: "POST", headers: { authorization: "Bearer " + process.env.OPENAI_API_KEY, "content-type": "application/json" }, body: JSON.stringify(requestBody), signal: AbortSignal.timeout(MAX_TIMEOUT_MS) });
   } catch { return stop("BLOCKED: transport failed; delivery uncertain, reserved attempt retained. No automatic retry."); }
   if (!response.ok) {
     let errorBody; try { errorBody = await response.json(); } catch { errorBody = {}; }
@@ -191,10 +211,15 @@ async function main() {
     output("model_attempt_consumed", String(error.consumesAttempt));
     return stop("BLOCKED: provider HTTP " + response.status + "; code=" + error.code + "; raw body suppressed.");
   }
-  const payload = await response.json();
+  let payload = await response.json();
+  if (provider === "gemini") {
+    try { payload = normalizeGeminiResponse(payload); }
+    catch { return stop("BLOCKED: Gemini returned incomplete or invalid output; no fallback."); }
+  }
   if (!Number.isSafeInteger(payload?.usage?.output_tokens) || payload.usage.output_tokens > MAX_OUTPUT_TOKENS || payload.usage.output_tokens > manifest.cost_policy.ai_orchestrator.max_output_tokens_per_run) return stop("BLOCKED: provider output usage is missing or exceeds token cap.");
   let result;
   try { result = JSON.parse(getOutputText(payload) ?? ""); } catch { output("retryable_patch_failure","true"); return stop("BLOCKED: model output did not satisfy JSON format."); }
+  if (provider === "gemini" && !validGeminiPatch(result, specialist.id)) return stop("BLOCKED: Gemini patch schema rejected by local validation.");
   if (result.agent !== specialist.id || result.production_mutation_required || !Number.isFinite(result.estimated_incremental_cost_brl) || result.estimated_incremental_cost_brl > approvedBudget) return stop("BLOCKED: agent identity, production scope, or estimated budget failed validation.");
   if (result.blocked_reason || !result.files?.length) return stop("BLOCKED: " + (result.blocked_reason || "agent returned no files."));
   let materialized;
@@ -208,6 +233,8 @@ async function main() {
   fs.mkdirSync(artifactDir, { recursive: true });
   const artifact = {
     schema_version: 1,
+    provider,
+    provider_model: provider === "gemini" ? GEMINI_MODEL : canonicalRequest.model,
     base_sha: process.env.GITHUB_SHA,
     briefing,
     task,
@@ -223,7 +250,7 @@ async function main() {
   };
   fs.writeFileSync(path.join(artifactDir, "patch.json"), JSON.stringify(artifact), { mode: 0o600 });
   output("patch_ready", "true");
-  summary("## LABGame agent run — PATCH GENERATED\n\nAgent: `" + specialist.id + "`. Patch is stored as data only; this job did not execute generated code or write to Git. Estimated cost: R$ " + result.estimated_incremental_cost_brl.toFixed(2) + ". Output tokens: " + payload.usage.output_tokens + ". Verification and PR publication run in separate jobs.");
+  summary("## LABGame agent run — PATCH GENERATED\n\nAgent: `" + specialist.id + "`. Patch is stored as data only; this job did not execute generated code or write to Git. Estimated cost: R$ " + result.estimated_incremental_cost_brl.toFixed(2) + ". Output tokens: " + payload.usage.output_tokens + ". Provider: " + provider + ". Verification and PR publication run in separate jobs.");
 }
 
 import os from "node:os";
