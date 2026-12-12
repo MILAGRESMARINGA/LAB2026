@@ -3,7 +3,14 @@ import type {SupabaseClient,Session,AuthChangeEvent,User} from "@supabase/supaba
 import {watchVerifiedAuth} from "../src/lib/verified-auth";
 type Auth=Pick<SupabaseClient["auth"],"onAuthStateChange"|"getUser">;
 const session=(id:string,token:string)=>({access_token:token,user:{id}} as Session);
-const user=(id:string,admin=false)=>({id,email:id+"@example.test",app_metadata:{labgame_orchestrator_admin:admin}} as User);
+const user=(id:string,admin=false):User=>({
+ id,
+ email:id+"@example.test",
+ app_metadata:{labgame_orchestrator_admin:admin},
+ user_metadata:{},
+ aud:"authenticated",
+ created_at:"2026-01-01T00:00:00.000Z",
+});
 function setup(){
  let emit:(event:AuthChangeEvent,session:Session|null)=>void=()=>{};
  const unsubscribe=vi.fn();
