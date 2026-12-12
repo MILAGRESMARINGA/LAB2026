@@ -82,13 +82,8 @@ export async function execute(env=process.env,fetcher=fetch){
  const path=".agents/intake/issue-"+number+".md";
  const branchRef=await call("/git/ref/heads/"+branch).catch(()=>null);
  if(branchRef){
-  // Resume a previously created intake after dispatch/network failures.
-  // The code executor independently enforces per-task and daily attempt limits.
-  await call("/actions/workflows/ai-agent-orchestrator.yml/dispatches","POST",{
-   ref:"lab-rebuild-2026",
-   inputs:{issue_number:String(number),approved_spend_usd:"0.25",approved_spend_brl:"1.50",task:""}
-  });
-  return {status:"already_triaged",branch,codingRunStarted:true};
+  // Existing intake is idempotent. Paid inference requires a separate explicit owner dispatch.
+  return {status:"already_triaged",branch,codingRunStarted:false};
  }
  const main=await call("/git/ref/heads/main");
  const sha=main.object.sha;
@@ -114,21 +109,13 @@ export async function execute(env=process.env,fetcher=fetch){
   if(!String(e.message).includes("GitHub API 403 on POST /actions/"))throw e;
  }
  const refUrl="https://github.com/"+repo+"/tree/"+branch;
- let codingRunStarted=false;
- try{
-  await call("/actions/workflows/ai-agent-orchestrator.yml/dispatches","POST",{
-   ref:"lab-rebuild-2026",
-   inputs:{issue_number:String(number),approved_spend_usd:"0.25",approved_spend_brl:"1.50",task:""}
-  });
-  codingRunStarted=true;
- }catch(e){
-  if(!String(e.message).includes("GitHub API 403 on POST /actions/workflows/ai-agent-orchestrator.yml/dispatches"))throw e;
- }
+ // Zero incremental budget: never dispatch a potentially paid model automatically.
+ const codingRunStarted=false;
  await call("/issues/"+number+"/comments","POST",{
   body:"LABGame: triagem criada em "+(pr?.html_url??refUrl)+
    (pr?" (PR draft).":" (branch, criação de PR bloqueada por configuração GitHub).")+
    (ciStarted?" CI solicitada.":" CI não iniciada: permissões GitHub Actions insuficientes.")+
-   (codingRunStarted?" Executor de código acionado sob autorização presidencial: teto de US$ 0,25 por tarefa e limite de três respostas do modelo.":" O workflow de código não pôde ser acionado por configuração de permissões.")+
+   " Inferência não acionada: orçamento incremental zero. Execução paga exige autorização separada."+
    " Nenhum código do aplicativo ou dado real foi alterado por esta triagem."
  });
  return {status:pr?"triaged":"triaged_without_pr",number:pr?.number??null,url:pr?.html_url??refUrl,branch,ciStarted,codingRunStarted};
