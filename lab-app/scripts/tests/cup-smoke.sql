@@ -350,3 +350,45 @@ end
 $test_points$;
 
 rollback;
+
+\echo cup_scale.sql
+begin;
+-- Disposable DB only. Validate the last mobile page for a large church and a GC of 40.
+do $scale$
+declare
+ manager_id uuid:=gen_random_uuid(); church_key uuid:=gen_random_uuid(); first_gc uuid;
+ reader_ids uuid[]; payload jsonb; denied boolean:=false;
+begin
+ insert into auth.users(id) values(manager_id);
+ insert into lab_cup.churches(id,name,verified) values(church_key,'Igreja teste de escala',true);
+ insert into lab_cup.memberships(user_id,church_id,role) values(manager_id,church_key,'pastor');
+ perform set_config('request.jwt.claim.sub',manager_id::text,true);
+ select jsonb_build_object('names',jsonb_agg('Grupo '||lpad(i::text,3,'0'))) into payload from generate_series(1,250) i;
+ begin
+  perform public.lab_cup('church_create',jsonb_build_object('names',(payload->'names')||'["Grupo 251"]'::jsonb));
+ exception when raise_exception then denied:=true;
+ end;
+ if not denied then raise exception 'Batch limit missing'; end if;
+ perform public.lab_cup('church_create',payload);
+ if (select count(*) from lab_cup.managed_groups())<>250 then raise exception 'Missing managed teams'; end if;
+ update public.reading_groups set competition_opt_in=true where owner_id=manager_id;
+ select id into strict first_gc from public.reading_groups where owner_id=manager_id and name='Grupo 001';
+ select array_agg(gen_random_uuid()) into reader_ids from generate_series(1,787);
+ insert into auth.users(id) select unnest(reader_ids);
+ insert into lab_cup.players(user_id,alias,country) select u,'Leitor '||ord,'BR' from unnest(reader_ids) with ordinality as r(u,ord);
+ insert into public.reading_group_members(group_id,user_id,role)
+ select g.id,r.u,'member' from unnest(reader_ids) with ordinality as r(u,ord)
+ join public.reading_groups g on g.owner_id=manager_id
+ and g.name='Grupo '||lpad((case when ord<=40 then 1 else 2+(ord-41)/3 end)::text,3,'0');
+ insert into public.lab_game_runs(user_id,started_on,status,completed_days)
+ values(reader_ids[1],lab_cup.today(),'active',1);
+ payload:=public.lab_cup('board',jsonb_build_object('scope','church_teams','period','month','context',church_key,'page',62,'size',4));
+ if payload->>'total' is distinct from '250' or jsonb_array_length(payload->'entries')<>2
+ or payload#>>'{entries,1,name}' is distinct from 'Grupo 250' then raise exception 'Large league last page %',payload; end if;
+ perform set_config('request.jwt.claim.sub',reader_ids[1]::text,true);
+ payload:=public.lab_cup('board',jsonb_build_object('scope','gc','period','month','context',first_gc,'page',9,'size',4));
+ if payload->>'total' is distinct from '40' or jsonb_array_length(payload->'entries')<>4 or payload#>>'{mine,place}' is distinct from '1'
+ or payload#>>'{mine,page}' is distinct from '0' then raise exception 'Wrong GC placement %',payload; end if;
+end $scale$;
+
+rollback;
