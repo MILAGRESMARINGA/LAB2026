@@ -35,7 +35,7 @@ enabled = false
 enabled = false
 
 # Dedicated local SMTP catcher, avoids collisions with shared runner ports.
-[inbucket]
+[local_smtp]
 enabled = true
 port = 55324
 
