@@ -107,3 +107,11 @@
   .rank-stats {flex-direction:column; align-items:flex-start}
   .rank-stats span+span {padding:0; border:0}
 }
+@media(max-width:359px) {
+  .rank-pager button svg {display:none}
+  .rank-pager span {white-space:nowrap; font-size:14px}
+  .ranking-panel .rank-link {margin-top:0}
+  .rank-board {gap:6px}
+  .rank-board li {padding-block:6px}
+  .game-app .ranking-panel .ranking-tabs {padding:2px}
+}

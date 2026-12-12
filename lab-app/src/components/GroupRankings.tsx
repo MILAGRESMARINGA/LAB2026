@@ -53,8 +53,10 @@ export function GroupRankings({v2=false,onGroups,onProfile}:Props){
 // for zoomed text, long names and unusually short displays.
 function pageCapacity(){
  if(typeof window==="undefined")return 5;
- const reserved=window.innerWidth<360?510:465;
- return Math.max(1,Math.min(window.innerWidth<1000?6:10,Math.floor((window.innerHeight-reserved)/84)));
+ const compact=window.innerWidth<360;
+ const reserved=compact?450:465;
+ const cardHeight=compact?94:84;
+ return Math.max(1,Math.min(window.innerWidth<1000?6:10,Math.floor((window.innerHeight-reserved)/cardHeight)));
 }
 
 function position(rank:number){
@@ -100,7 +102,7 @@ function RankingRows({groupId,v2}:{groupId:string|null;v2:boolean}){
  return <>
   <div className="rank-range" role="status" aria-atomic="true">
    <span>{count}</span>
-   {pages>1&&<span>Mostrando {start+1} a {end}</span>}
+   {pages>1&&<span>{start+1===end?"Exibindo "+end+" de "+total:"Mostrando "+(start+1)+" a "+end}</span>}
   </div>
   <ol className="rank-board" aria-label="Classificação" start={start+1} data-single={total===1}>
    {result.kind==="members"?result.rows.slice(start,end).map((entry,index)=>

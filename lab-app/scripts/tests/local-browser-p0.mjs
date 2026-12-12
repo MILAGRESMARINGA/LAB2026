@@ -66,9 +66,13 @@ async function checkRanking(page){
  await shot("compact");
  await visible();
  await page.setViewportSize({width:320,height:640});
- await rank.getByText("Mostrando 1 a 1").waitFor();
+ await rank.getByText("Mostrando 1 a 2").waitFor();
  await shot("small");
  await visible();
+ await page.setViewportSize({width:1380,height:900});
+ await rank.getByText("Mostrando 1 a 5").waitFor();
+ await width();
+ await shot("desktop");
  await page.setViewportSize({width:390,height:844});
  await page.unroute(scores);
  await page.route(scores,r=>r.fulfill(data(readers.slice(0,1))));
