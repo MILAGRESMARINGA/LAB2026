@@ -48,7 +48,7 @@
 .game-app .demo-atlas-reading>div {font-size:14px}
 .game-app .demo-atlas-reading small {font-size:12px}
 .game-app .visual-journey .journey-render-icon {bottom:auto;top:76px}
-.game-app .visual-journey .journey-map-notice {top:auto;bottom:126px;background:#173945;color:white;pointer-events:none}
+.game-app .visual-journey .journey-map-notice {top:auto;bottom:145px;background:#173945;color:white;pointer-events:none}
 .game-app .journey-chests {
   width:min(92vw,520px);max-height:80dvh;overflow:auto;color:#eff5e1;background:#203b47;
   border:1px solid #7795a0;border-radius:22px;padding:22px;
@@ -59,7 +59,6 @@
 .journey-chests button {min-height:44px;background:#f7d384;border:0;padding:10px;border-radius:10px;color:#423722;cursor:pointer;font-weight:700;margin-block:4px}
 .ranking-panel .ranking-tabs {flex-wrap:wrap;margin:16px 0}
 .ranking-panel select {max-width:100%;padding:10px;border-radius:8px}
-.game-app .onboarding-journey .journey-viewport {height:clamp(500px,70dvh,780px)}
 @media(max-width:600px){
  .game-app .visual-journey .journey-world-heading {padding:7px 9px}
  .game-app .visual-journey .atlas-eyebrow {font-size:10px;letter-spacing:0}
@@ -73,3 +72,29 @@
  .game-app .demo-atlas-reading small {font-size:11px}
 }
 @media(max-width:380px){.game-app .visual-journey .journey-week-strip button svg{display:none}}
+
+/* The last onboarding slide uses the same full-width map as signed-in readers. */
+.game-app .game-content:has(.onboarding-journey) {
+  margin:auto;width:100%;max-width:var(--atlas-width);
+  padding:6px var(--atlas-gutter) calc(8px + var(--atlas-dock));
+}
+.game-app .today-layout:has(.onboarding-journey) {max-width:none;margin:0;width:100%}
+.game-app .today-layout .onboarding-journey {
+  width:100%;max-width:none;padding:0;border:0;margin:0;box-shadow:none;background:none;
+}
+.game-app .onboarding-journey .journey-viewport {
+  width:100%;height:clamp(416px,calc(100dvh - 145px - var(--atlas-dock)),900px)
+}
+.game-app .onboarding-journey .intro-actions {padding:0;margin-top:4px}
+.game-app .visual-journey .atlas-stage .demo-atlas-place svg.lucide {
+  position:static;width:16px;height:16px;flex:none;
+}
+.game-app .visual-journey .atlas-stage .atlas-day-button svg.lucide,
+.game-app .visual-journey .atlas-stage .journey-camera-tools svg.lucide {
+  width:18px;height:18px;flex:none;
+}
+@media (min-width:1000px) and (max-height:675px){
+  .game-app > .game-main-navigation {gap:4px;padding-block:12px}
+  .game-app .main-navigation-brand {margin:6px 12px 15px}
+  .game-app .game-main-navigation > :is(button,a) {min-height:50px;padding-block:9px}
+}
