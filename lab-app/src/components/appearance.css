@@ -1,0 +1,66 @@
+.game-app {
+  --panel:#182a32; --surface:#223942; --ink:#f1f8f8; --subtle:#c1d5d8;
+  --edge:#526d76; --accent:#cbef86; --focus:#9aeaff;
+}
+.theme-switch {
+  display:inline-flex; align-items:center; justify-content:center; gap:6px;
+  min-height:44px; padding:6px 12px; border:1px solid var(--edge); border-radius:15px;
+  font:750 15px/1.2 system-ui,sans-serif; color:var(--ink); background:var(--surface);
+}
+.theme-switch svg {color:var(--accent)}
+.theme-switch:focus-visible {outline:3px solid var(--focus); outline-offset:2px}
+.game-app[data-theme=day] {
+  --panel:#fff; --surface:#eff5f6; --ink:#142f38; --subtle:#415e66;
+  --edge:#acbfc2; --accent:#245d29; --focus:#006b85;
+  background:#e7f0ef;
+}
+.game-app[data-theme=day] :is(.game-header,.main-navigation-brand,.main-navigation-brand small,.game-footer) {color:var(--ink)}
+.game-app[data-theme=day] :is(.brandmark,.main-navigation-brand) strong span {color:#49750b}
+.game-app[data-theme=day] .header-status .flame-indicator {color:#864408}
+.game-app[data-theme=day] .header-status .xp-counter {color:#654195}
+.game-app[data-theme=day] .header-status .talents-counter {color:#754501}
+.game-app[data-theme=day] > .game-main-navigation {background:white; border-color:var(--edge)}
+.game-app[data-theme=day] .game-main-navigation.game-bottom-nav > :is(button,a) {color:var(--subtle);background:white}
+.game-app[data-theme=day] .game-main-navigation.game-bottom-nav > :is([aria-current=page],button:hover) {
+  background:#dcf0ea; border-color:#6eaaa0; color:#07584c;
+}
+.game-app[data-theme=day] .game-main-navigation > :focus-visible {outline-color:var(--focus)}
+.game-app[data-theme=day] :is(.journey-tools button,.journey-options,.journey-options button,.vt-week,.bible-verse-scroll) {
+  background:var(--panel); color:var(--ink); border-color:var(--edge); color-scheme:light;
+}
+.game-app[data-theme=day] .journey-options :is(p,h2,strong,span) {color:var(--ink)}
+.game-app[data-theme=day] .journey-options button[aria-pressed=true] {background:#e1f4cc; border:2px solid #55893b}
+.game-app[data-theme=day] .journey-tools .trail-gift {background:#fff3cd; color:#734708; border-color:#ceaf60}
+.game-app[data-theme=day] .journey-home :is(button,summary):focus-visible {outline-color:var(--focus)}
+.game-app[data-theme=day] .vertical-trail {
+  --vt-ink:var(--ink); --vt-muted:var(--subtle); --vt-line:#91aaac;
+}
+.game-app[data-theme=day] .vt-today {background:linear-gradient(125deg,#f6ffe4,#ebfaf4); border-color:#aac6ad}
+.game-app[data-theme=day] :is(.vt-today,.vt-current) .vt-eyebrow,
+.game-app[data-theme=day] :is(.vt-notice,.vt-guide summary,.vt-study summary,.vt-study button,.vt-study p,.vt-study strong,.chapter-finish,.bible-verse-scroll h2,.bible-verse sup) {color:var(--accent)}
+.game-app[data-theme=day] .vt-locked h3 {color:var(--subtle)}
+.game-app[data-theme=day] .vt-locked .vt-node {background:#e2eeee; color:#43636b; box-shadow:0 4px 0 #cbdcdd}
+.game-app[data-theme=day] .vt-study {background:#f0fae9; border-color:#aac6ad}
+.game-app[data-theme=day] .vt-leaf {background:#365535}
+.game-app[data-theme=day] .bible-verse-scroll :is(.bible-verse,small) {color:var(--ink)}
+.game-app[data-theme=day] .bible-verse.bible-verse-highlight {background:#edf8cd}
+.game-app[data-theme=day] .ranking-panel :is(.muted,.auth-card label,.auth-card p) {color:var(--subtle)}
+.game-app[data-theme=day] .ranking-panel :is(input,.secondary-cta) {color:var(--ink); background:var(--surface); border-color:var(--edge)}
+.game-app[data-theme=day] .ranking-panel .auth-card {background:var(--panel);color:var(--ink)}
+@media(max-width:600px) {
+  .game-app .game-header .brandmark {flex:none}
+  .game-app .game-header .header-status {max-width:none;gap:4px 7px}
+  .game-app .game-header .theme-switch {padding-inline:9px;font-size:14px;gap:4px}
+  .game-app .game-header .theme-switch svg {width:17px}
+  .game-app .game-header .talents-counter {order:1}
+}
+@media(max-width:480px) {
+  .game-app .game-header .header-status {display:grid;grid-template-columns:auto auto auto;column-gap:6px;row-gap:0}
+  .game-app .game-header .theme-switch {grid-column:3;grid-row:1/3}
+  .game-app .game-header .talents-counter {grid-column:1/3;justify-self:end}
+  .game-app .game-header .header-status>span {gap:3px}
+}
+@media(max-width:360px) {
+  .game-app .game-header .brand-symbol {display:none}
+  .game-app .game-header .theme-switch {padding-inline:6px}
+}

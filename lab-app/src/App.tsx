@@ -18,6 +18,7 @@ import {createReadingGroup,getGroupInvite,joinReadingGroup,listReadingGroups,typ
 import {BibleReader} from "./components/BibleReader";
 import {BibleLibrary} from "./components/BibleLibrary";
 import {GCLeague} from "./components/GCLeague";
+import {useAppearance} from "./components/Appearance";
 import {GroupRankings} from "./components/GroupRankings";
 import {GCProfile} from "./components/GCProfile";
 import {InstallApp,NetworkStatus} from "./components/InstallApp";
@@ -225,6 +226,7 @@ function AppContent({authQuery,tab,setTab,user,setUser,authLoading,passwordRecov
   if(!stage)throw Error("A etapa atual ainda não está disponível.");
   return stage.chapters.map(chapter=>chapter.id);
  },[game?.day,plan,v2Enabled,v2Game?.plan_length,v2Game?.stage]);
+ const appearance=useAppearance();
  const goTab=(next:Tab)=>{setMessage("");setLessonOpen(false);setLastConfirmed(null);setTab(next);if(next==="journey"&&user&&!v2Enabled)void refreshGame()};
  if(authLoading)return <main className="game-content"><section className="game-panel"><p role="status">Validando sua sessão...</p></section></main>;
  if(passwordRecoveryMode&&user)return <div className="password-recovery-mask">
@@ -238,8 +240,8 @@ function AppContent({authQuery,tab,setTab,user,setUser,authLoading,passwordRecov
     {recoveryNotice&&<p role="alert" className="feedback-message">{recoveryNotice}</p>}
    </form>
   </div>;
- return <div className={`game-app${user&&(tab==="journey"||tab==="today")?" is-journey-screen":""}`}>
-  <header className="game-header"><div className="brandmark"><span className="brand-symbol"><Flame size={23}/></span><div><strong>LAB<span>GAME</span></strong><small>LEITURA ANUAL DA BÍBLIA</small></div></div><div className="header-status"><span className={"flame-indicator "+flameLevel} title="Sequência atual de leitura"><Flame size={20}/>{activeDays}</span><span className="xp-counter" title="Pontos validados no servidor"><Award size={18}/>{totalXP} XP</span><span className="talents-counter" title="Marcos semanais da melhor sequência de leitura"><Trophy size={17}/>{talentMilestones} Talentos</span></div></header>
+ return <div data-theme={appearance.theme} className={`game-app${user&&(tab==="journey"||tab==="today")?" is-journey-screen":""}`}>
+  <header className="game-header"><div className="brandmark"><span className="brand-symbol"><Flame size={23}/></span><div><strong>LAB<span>GAME</span></strong><small>LEITURA ANUAL DA BÍBLIA</small></div></div><div className="header-status"><span className={"flame-indicator "+flameLevel} title="Sequência atual de leitura"><Flame size={20}/>{activeDays}</span><span className="xp-counter" title="Pontos validados no servidor"><Award size={18}/>{totalXP} XP</span><span className="talents-counter" title="Marcos semanais da melhor sequência de leitura"><Trophy size={17}/>{talentMilestones} Talentos</span>{appearance.control}</div></header>
   <NetworkStatus/>
   <DailyInAppPopup userId={user?.id??null}
    day={v2Enabled?(v2Game?.status==="active"?v2Game.stage:null):(game?.day??null)}
