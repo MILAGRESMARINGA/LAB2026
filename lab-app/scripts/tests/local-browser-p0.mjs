@@ -25,6 +25,68 @@ async function enter(page,address){
  await page.getByRole("button",{name:"ENTRAR NO LABGAME"}).click();
  await page.getByText(address,{exact:true}).waitFor();
 }
+// Exercise the private lists with synthetic rows only, after the real auth checks.
+async function checkRanking(page){
+ const data=json=>({status:200,json});
+ const group={id:"abaf8c9d-40b0-4728-a400-df4a75b2960c",name:"Grupo Exemplo",competition_opt_in:true};
+ const readers=Array.from({length:11},(_,i)=>({
+  participant:["Luísa Alves","Daniel Lima","Maria Santos","Pedro Dias"][i]||"Leitor "+(i+1),
+  best_days:7,completed_days:18-i,total_xp:320-i*10
+ }));
+ const groups="**/rest/v1/reading_groups?*";
+ const scores=/\/rest\/v1\/rpc\/lab_(?:game_group|v2_group)_ranking(?:\?.*)?$/;
+ await page.route(groups,r=>r.fulfill(data([group])));
+ await page.route(scores,r=>r.fulfill(data(readers)));
+ await selectTab(page,"Ranking");
+ const rank=page.getByRole("region",{name:"Ranking",exact:true});
+ const next=rank.getByRole("button",{name:"Próxima"});
+ await next.waitFor();
+ const width=async()=>assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),"Ranking fits screen width");
+ const visible=async()=>{
+  const box=await next.boundingBox();
+  const dock=await page.getByRole("navigation",{name:"Menu LABGAME"}).boundingBox();
+  assert.ok(box&&dock&&box.y+box.height<=dock.y,"Ranking controls above mobile dock");
+  await width();
+ };
+ const shot=async name=>page.screenshot({path:"/tmp/labgame-ux/ranking-"+name+".png"});
+ await visible();
+ await shot("night");
+ const size=await rank.getByRole("listitem").count();
+ assert.ok(size>1&&size<readers.length);
+ await next.click();
+ await rank.getByText("#"+(size+1),{exact:true}).waitFor();
+ await page.getByRole("button",{name:"Ativar modo Dia"}).click();
+ await page.getByRole("button",{name:"Ativar modo Noite"}).waitFor();
+ await rank.getByText("#"+(size+1),{exact:true}).waitFor();
+ await rank.getByRole("button",{name:"Anterior"}).click();
+ await shot("day");
+ // Wait for React to apply the new page size before measuring the pager.
+ await page.setViewportSize({width:360,height:740});
+ await rank.getByText("Mostrando 1 a 3").waitFor();
+ await shot("compact");
+ await visible();
+ await page.setViewportSize({width:320,height:640});
+ await rank.getByText("Mostrando 1 a 2").waitFor();
+ await shot("small");
+ await visible();
+ await page.setViewportSize({width:1380,height:900});
+ await rank.getByText("Mostrando 1 a 5").waitFor();
+ await width();
+ await shot("desktop");
+ await page.setViewportSize({width:390,height:844});
+ await page.unroute(scores);
+ await page.route(scores,r=>r.fulfill(data(readers.slice(0,1))));
+ await page.reload({waitUntil:"domcontentloaded"});
+ await page.getByRole("button",{name:"Ativar modo Noite"}).waitFor();
+ await selectTab(page,"Ranking");
+ await rank.getByText("Luísa Alves").waitFor();
+ assert.equal(await next.count(),0);
+ await shot("one");
+ await page.getByRole("button",{name:"Ativar modo Noite"}).click();
+ await page.unroute(scores);
+ await page.unroute(groups);
+ console.log("PASS: Ranking pagination, day and night, 320px layout and saved preference");
+}
 async function checkAtlas(page,screen){
  await selectTab(page,"Jornada");
  const trail=page.getByRole("region",{name:"Trilha de leitura",exact:true});
@@ -120,6 +182,7 @@ try{
  await second.getByText(secondEmail,{exact:true}).waitFor();
  await enter(page,secondEmail);
  assert.equal(await page.getByText(email,{exact:true}).count(),0);
+ await checkRanking(second);
  console.log("PASS: Independent accounts, desktop and mobile atlas, logout isolation and in-place account switch");
  console.log("PASS: Real browser login, visible logout, consent persistence, reset cancellation and mobile layout");
 }finally{
