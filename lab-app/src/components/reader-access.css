@@ -75,3 +75,42 @@
   .bible-reader.journey-reader { overflow-y: auto; }
   .bible-reader.journey-reader .bible-verse-scroll { min-height: 12rem; }
 }
+
+/* Keep all reading controls inside the available screen, including in installed mode. */
+body:has(.is-journey-screen .journey-reader) {overflow:hidden}
+.game-app.is-journey-screen:has(.journey-reader) > :is(.game-header,.game-main-navigation,.game-footer) {display:none}
+.game-app.is-journey-screen:has(.journey-reader) {padding:0;min-height:0}
+.game-app.is-journey-screen .game-content:has(.journey-reader) {
+ position:fixed;inset:0;z-index:70;width:100%;height:100dvh;
+ margin:0;min-height:0;max-width:none;overflow:hidden;background:var(--panel);
+ padding:max(4px,env(safe-area-inset-top)) max(8px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left));
+}
+.game-app.is-journey-screen .game-content :is(.lesson-screen,.journey-viewport,.today-layout):has(.journey-reader) {
+ width:100%;max-width:none;margin:0;padding:0;height:100%;border:0;border-radius:0;box-shadow:none;min-height:0;
+}
+.game-app.is-journey-screen .lesson-reading:has(.journey-reader),
+.game-app.is-journey-screen .v2-reading:has(.journey-reader) {
+ display:flex;flex-direction:column;padding:0;min-height:0;flex:1;
+}
+.game-app .game-content .bible-reader.journey-reader {
+ width:100%;max-width:none;padding:0;margin:0;flex:1;min-height:0;
+ border:0;border-radius:0;box-shadow:none;background:var(--panel);overflow:auto;
+}
+.game-app .journey-reader .bible-reader-header {padding:4px;margin:0;gap:6px;background:var(--panel)}
+.game-app .journey-reader .bible-reader-header>div:first-child {color:var(--ink)}
+.game-app .journey-reader .reader-font-controls span {color:var(--ink)}
+.game-app .bible-reader.journey-reader .bible-verse-scroll {
+ flex:1 0 9rem;height:auto;min-height:0;padding:12px max(6px,calc((100% - 42em)/2));border-radius:0;
+}
+.game-app .journey-reader .reader-scroll-hint {flex:none;color:var(--subtle);text-align:center;margin:5px 0}
+.game-app .journey-reader .reader-confirm {padding:12px;margin:6px 0 4px}
+.game-app .journey-reader .journey-panorama-offer {padding:6px;gap:6px}
+@media(max-width:480px){
+ .game-app .journey-reader .journey-panorama-offer :is(small,svg){display:none}
+ .game-app .journey-reader .journey-panorama-offer button {padding:6px;font-size:15px}
+ .game-app .journey-reader .bible-reader-header>div:first-child {font-size:16px}
+}
+.game-app[data-theme=day] .journey-reader .bible-verse-scroll {background:var(--panel);color:var(--ink)}
+.game-app[data-theme=day] .journey-reader .bible-verse-scroll .bible-verse {color:var(--ink)}
+.game-app[data-theme=day] .journey-reader .bible-jesus-words {color:#9e202c}
+.game-app[data-theme=day] .journey-reader .journey-panorama-offer {color:#f5faff}

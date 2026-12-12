@@ -1,3 +1,8 @@
+import {BibleReader} from "../../src/components/BibleReader";
+import {PanoramaScope} from "../../src/components/panorama-scope";
+import "../../src/components/journey-viewport.css";
+import "../../src/components/atlas-shell.css";
+import "../../src/components/appearance.css";
 // CI-only harness. Uses the actual production component; network is simulated by Playwright.
 import React,{useState} from 'react';
 import {createRoot} from 'react-dom/client';
@@ -9,4 +14,17 @@ function Harness(){
  const [xp,setXp]=useState(0);
  return <><output aria-label="XP recebido">{xp}</output>{open?<BibleProjectPlayer resource={getBibleProjectVideos('Gênesis')[0]} book="Gênesis" signedIn runId="00000000-0000-4000-8000-000000000001" onClose={()=>setOpen(false)} onBonus={setXp}/>:<button onClick={()=>setOpen(true)}>Reabrir panorama</button>}</>;
 }
-createRoot(document.getElementById('root')!).render(<Harness/>);
+createRoot(document.getElementById('root')!).render(location.search.includes("reading")?<ReaderHarness/>:<Harness/>);
+
+function ReaderHarness(){
+ return <div className="game-app is-journey-screen" data-theme="night">
+  <header className="game-header">LABGAME</header>
+  <main className="game-content"><section className="lesson-screen game-panel">
+   <div className="lesson-head"><button className="lesson-back">Voltar</button></div>
+   <div className="lesson-reading"><PanoramaScope.Provider value={{userId:"test",runId:null,completed:""}}>
+    <BibleReader journeyMode chapterId="1:1" onConfirm={()=>undefined} onVideo={()=>undefined}/>
+   </PanoramaScope.Provider></div>
+  </section></main>
+  <nav className="game-main-navigation">Menu</nav>
+ </div>;
+}

@@ -73,3 +73,49 @@ describe("Panorama network ordering",()=>{
   expect(mock.rpc.mock.calls.at(-1)?.[1].p_action).toBe("ended");
  });
 });
+
+describe("Panorama continuity",()=>{
+ it("repairs a rejected heartbeat from the confirmed edge",async()=>{
+  await render();
+  mock.player.paused=false;
+  mock.player.currentTime=2.6;
+  await act(async()=>mock.props.onSeeked());
+  expect(mock.player.currentTime).toBe(0);
+  await act(async()=>mock.props.onPlaying());
+  mock.player.currentTime=2.6;
+  await act(async()=>mock.props.onEnded());
+  expect(mock.player.currentTime).toBe(0);
+  expect(host.textContent).toContain("último trecho confirmado");
+ });
+ it("queues the terminal event even with a heartbeat pending",async()=>{
+  await render();
+  let release!:(value:any)=>void;
+  mock.rpc.mockImplementationOnce(()=>new Promise(resolve=>{release=resolve}));
+  mock.player.paused=false;
+  await act(async()=>mock.props.onPlaying());
+  mock.player.currentTime=4;mock.player.ended=true;
+  await act(async()=>mock.props.onEnded());
+  await act(async()=>release({data:receipt,error:null}));
+  expect(mock.rpc.mock.calls.map(([,p])=>p.p_action)).toEqual(["state","tick","ended"]);
+ });
+ it("starts a reopened video at the saved position even if it loaded paused",async()=>{
+  mock.rpc.mockResolvedValue({data:{...receipt,covered_seconds:2,next_position:2},error:null});
+  await render();
+  await act(async()=>mock.props.onLoadedMetadata());
+  expect(mock.player.currentTime).toBeCloseTo(1.9);
+ });
+});
+
+it("recovers a failed validation from the next server receipt without a second quiz",async()=>{
+ await render();
+ mock.player.paused=false;
+ mock.rpc.mockResolvedValueOnce({data:null,error:{message:"offline"}});
+ await act(async()=>mock.props.onPlaying());
+ expect(mock.player.pause).toHaveBeenCalled();
+ const action=Array.from(host.querySelectorAll("button")).find(b=>b.textContent==="Reconectar e retomar");
+ expect(action).toBeDefined();
+ mock.rpc.mockResolvedValueOnce({data:{...receipt,passed:true,already_awarded:true,playback_complete:true},error:null});
+ await act(async()=>action!.click());
+ expect(host.textContent).toContain("Ver comprovante");
+ expect(host.querySelector("form")).toBeNull();
+});

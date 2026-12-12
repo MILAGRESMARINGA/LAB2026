@@ -1,3 +1,7 @@
+import {useContext} from "react";
+import {PanoramaScope} from "./panorama-scope";
+import {videoKeyFromUrl} from "../domain/bibleproject-embeds";
+import {supabase} from "../lib/supabase";
 import {useEffect,useRef,useState} from "react";
 import {BookOpen,CheckCircle2,ChevronDown,Minus,Plus,RefreshCw,Settings2,Play,Pause,Square,Volume2} from "lucide-react";
 import {readBibleChapter,listBibleEditions,readBibleSpeechSpans,splitVerseSpeech,DEFAULT_EDITION,FALLBACK_BIBLE_EDITIONS,type BibleEdition,type JesusSpeechSpan,type BibleChapter} from "../features/bible";
@@ -133,7 +137,12 @@ export function BibleReader({chapterId,onConfirm,onOpen,busy=false,highlightVers
  },[chapterId,reload,edition]);
  useEffect(()=>{
   const el=scrollRef.current;
-  if(chapter&&el) setReadToEnd(el.scrollHeight<=el.clientHeight+32);
+  if(!chapter||!el)return;
+  const fit=()=>{if(el.clientHeight>0&&el.scrollHeight<=el.clientHeight+32)setReadToEnd(true)};
+  fit();
+  if(typeof ResizeObserver==="undefined")return;
+  const resize=new ResizeObserver(fit);resize.observe(el);
+  return()=>resize.disconnect();
  },[chapter]);
  useEffect(()=>{
   if(!chapter||!highlightVerse)return;
@@ -146,9 +155,27 @@ export function BibleReader({chapterId,onConfirm,onOpen,busy=false,highlightVers
   if(el&&(el.scrollTop+el.clientHeight>=el.scrollHeight-65))setReadToEnd(true);
  };
  const panorama=chapter?getBibleProjectVideoForChapter(chapter.book_name,chapter.chapter_number):null;
- const offerPanorama=journeyMode&&onVideo&&panorama&&!videoDismissed&&chapter&&(chapter.chapter_number===1||chapter.chapter_number===panorama.fromChapter);
+ const scope=useContext(PanoramaScope);
+ const candidate=journeyMode&&onVideo&&panorama&&chapter&&(chapter.chapter_number===1||chapter.chapter_number===panorama.fromChapter);
+ const key=candidate&&panorama?videoKeyFromUrl(panorama.url):"";
+ const userId=scope?.userId,run=scope?.runId;
+ const identity=JSON.stringify([userId,run,key]);
+ const [available,setAvailable]=useState("");
+ const recorded=!!key&&scope?.completed===key;
+ useEffect(()=>{
+  if(!key||!userId||!supabase||recorded)return;
+  let current=true;
+  // "state" rotates the active player token. Read the user's RLS ledger instead.
+  const rewards=run?supabase.from("lab_v2_video_rewards").select("video_key").eq("run_id",run)
+   :supabase.from("lab_game_video_rewards").select("video_key").eq("user_id",userId);
+  void rewards.eq("video_key",key).limit(1).then(({data})=>{
+   if(current)setAvailable(data?.length?"":identity);
+  });
+  return()=>{current=false};
+ },[identity,userId,run,key,recorded]);
+ const offerPanorama=candidate&&!videoDismissed&&!recorded&&(!scope||available===identity);
  return <section className={"bible-reader"+(journeyMode?" journey-reader":"")} aria-label="Texto bíblico completo">
-  <div className="bible-reader-header"><div>{!journeyMode&&<span className="eyebrow">LEIA NA PRÓPRIA PLATAFORMA</span>}<strong><BookOpen size={17}/> {journeyMode&&chapter?chapter.book_name:editionTitle}</strong></div>{voice.controls}<div className="reader-font-controls"><button type="button" aria-label="Diminuir fonte" disabled={fontSize<=18} onClick={()=>changeSize(-2)}><Minus size={17}/></button><span aria-live="polite">{fontSize} px</span><button type="button" aria-label="Aumentar fonte" disabled={fontSize>=36} onClick={()=>changeSize(2)}><Plus size={17}/></button>{journeyMode&&<button type="button" aria-label="Opções de leitura" onClick={()=>settings.current?.showModal()}><Settings2 size={18}/></button>}</div></div>
+  <div className="bible-reader-header"><div>{!journeyMode&&<span className="eyebrow">LEIA NA PRÓPRIA PLATAFORMA</span>}<strong><BookOpen size={17}/> {journeyMode&&chapter?chapter.book_name+" "+chapter.chapter_number:editionTitle}</strong></div>{voice.controls}<div className="reader-font-controls"><button type="button" aria-label="Diminuir fonte" disabled={fontSize<=18} onClick={()=>changeSize(-2)}><Minus size={17}/></button><span aria-live="polite">{fontSize} px</span><button type="button" aria-label="Aumentar fonte" disabled={fontSize>=36} onClick={()=>changeSize(2)}><Plus size={17}/></button>{journeyMode&&<button type="button" aria-label="Opções de leitura" onClick={()=>settings.current?.showModal()}><Settings2 size={18}/></button>}</div></div>
   {!journeyMode&&<>
   <div className="reader-editions"><label>Versão principal<select aria-label="Versão principal" value={edition} onChange={event=>{setEdition(event.target.value);setCompare(false)}}>{editions.map(item=><option key={item.code} value={item.code} disabled={!item.available}>{item.title}{!item.available?" · indisponível":""}</option>)}</select></label>
    <button type="button" className="secondary-cta" disabled={!alternatives.length} onClick={()=>{setCompare(value=>!value);if(!compareEdition||compareEdition===edition)setCompareEdition(alternatives[0]?.code??"")}}>{compare?"Fechar comparação":"Comparar 2 versões"}</button>
@@ -164,9 +191,9 @@ export function BibleReader({chapterId,onConfirm,onOpen,busy=false,highlightVers
    {chapter.verses.map((verse,index)=>{const second=compared?.verses.find(item=>item.number===verse.number);return <div key={verse.number+"-"+index} data-verse-number={verse.number} className={compare?"bible-comparison-row":""}><div>{compare&&<small>{editionTitle}</small>}<p className={"bible-verse "+(verse.number===highlightVerse?"bible-verse-highlight":"")}><sup>{verse.number}</sup> {renderSpeech(verse.text,speech[verse.number])}</p>{STRONG_READER_READY&&<button type="button" className="strong-open-button" aria-label={`Consultar Strong de ${chapter.book_name} ${chapter.chapter_number} versículo ${verse.number}`} onClick={()=>setStrongVerse(verse.number)}>Strong · v.{verse.number}</button>}</div>{compare&&<div><small>{editions.find(item=>item.code===compareEdition)?.title??compareEdition}</small><p className="bible-verse">{second?<><sup>{second.number}</sup> {renderSpeech(second.text,compareSpeech[second.number])}</>:compared?"Sem versículo correspondente nesta edição.":"Carregando comparação…"}</p></div>}</div>})}
    <p className="chapter-finish"><CheckCircle2 size={20}/> Fim do capítulo</p>
   </div>
-  {offerPanorama&&<aside className="journey-panorama-offer" aria-label="Panorama opcional"><Play size={24} aria-hidden="true"/><div><strong>Ver panorama?</strong><small>Opcional · XP extra após validação</small></div><button type="button" onClick={()=>{voice.stop();onVideo?.(panorama,chapter.book_name)}}>Assistir</button><button type="button" className="journey-panorama-skip" onClick={()=>setVideoDismissed(true)}>Agora não</button></aside>}
+  {offerPanorama&&chapter&&panorama&&<aside className="journey-panorama-offer" aria-label="Panorama opcional"><Play size={24} aria-hidden="true"/><div><strong>Ver panorama?</strong><small>Opcional · XP extra após validação</small></div><button type="button" onClick={()=>{voice.stop();onVideo?.(panorama,chapter.book_name)}}>Assistir</button><button type="button" className="journey-panorama-skip" onClick={()=>setVideoDismissed(true)}>Agora não</button></aside>}
   {onConfirm&&!readToEnd&&<p className="reader-scroll-hint"><ChevronDown size={16}/> {journeyMode?"Continue a leitura":"Role a leitura até o final para liberar a confirmação."}</p>}
-  {onConfirm&&<button className="primary-cta reader-confirm" type="button" onClick={()=>{voice.stop();onConfirm()}} disabled={busy||!readToEnd}><CheckCircle2 size={20}/>{busy?"REGISTRANDO...":"CONCLUÍ A LEITURA"} </button>}
+  {onConfirm&&(!journeyMode||readToEnd)&&<button className="primary-cta reader-confirm" type="button" onClick={()=>{voice.stop();onConfirm()}} disabled={busy||!readToEnd}><CheckCircle2 size={20}/>{busy?"REGISTRANDO...":"CONCLUÍ A LEITURA"} </button>}
   {STRONG_READER_READY&&strongVerse!==null&&<StrongLexiconDrawer key={`${chapterId}:${strongVerse}`} chapterId={chapterId} verse={strongVerse} onClose={()=>setStrongVerse(null)}/>}
   {!journeyMode&&<BiblicalContextPanel chapterId={chapterId}/>}
   {!journeyMode&&<p className="reader-attribution">{edition===DEFAULT_EDITION?"Almeida 1911 · Ortografia histórica · Texto de domínio público. Fonte: Projeto Gutenberg nº 62383; transcrição estruturada do projeto biblias.":editions.find(item=>item.code===edition)?.license_label}</p>}
