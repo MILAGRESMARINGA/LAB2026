@@ -44,9 +44,23 @@
 .game-app[data-theme=day] .vt-leaf {background:#365535}
 .game-app[data-theme=day] .bible-verse-scroll :is(.bible-verse,small) {color:var(--ink)}
 .game-app[data-theme=day] .bible-verse.bible-verse-highlight {background:#edf8cd}
-.game-app[data-theme=day] .ranking-panel :is(.muted,.auth-card label,.auth-card p) {color:var(--subtle)}
-.game-app[data-theme=day] .ranking-panel :is(input,.secondary-cta) {color:var(--ink); background:var(--surface); border-color:var(--edge)}
-.game-app[data-theme=day] .ranking-panel .auth-card {background:var(--panel);color:var(--ink)}
+/* The ranking is also an entry point for signed-out readers. */
+.game-app[data-theme=day] :is(.onboarding:not(.onboarding-journey),.game-panel:has(>.account-access)) {
+  background:var(--panel); color:var(--ink); border-color:var(--edge); color-scheme:light;
+}
+.game-app[data-theme=day] :is(.onboarding,.game-panel:has(>.account-access)) :is(.eyebrow,h1 em,.feature-row,.launch-text-action) {color:var(--accent)}
+.game-app[data-theme=day] :is(.onboarding>p,.launch-home-lede,.intro-actions .subtle-button,.onboarding>.subtle-button,.onboarding>.small-caption,.game-panel:has(>.account-access)>.muted) {color:var(--subtle)}
+.game-app[data-theme=day] .account-access :is(.muted,.small-caption,.auth-card label),
+.game-app[data-theme=day] .account-access>.subtle-button {color:var(--subtle)}
+.game-app[data-theme=day] .account-access :is(input,select,.secondary-cta,.account-mode-tabs),
+.game-app[data-theme=day] .onboarding-choices button {color:var(--ink); background:var(--surface); border-color:var(--edge)}
+.game-app[data-theme=day] .account-mode-tabs button {color:var(--ink)}
+.game-app[data-theme=day] :is(.account-mode-tabs button.active,.onboarding-choices button.chosen) {background:#dcf1d1; border-color:#55893b; color:var(--accent)}
+.game-app[data-theme=day] .onboarding-choices button.chosen svg {color:var(--accent)}
+.game-app[data-theme=day] .account-access :is(button,input,select):focus-visible {outline-color:var(--focus)}
+.game-app[data-theme=day] .account-access input::placeholder {color:#577077}
+.game-app[data-theme=day] .account-access .auth-card {background:var(--panel);color:var(--ink)}
+.game-app[data-theme=day] .account-access .signup-confirmation {color:#edf5f7}
 @media(max-width:600px) {
   .game-app .game-header .brandmark {flex:none}
   .game-app .game-header .header-status {max-width:none;gap:4px 7px}

@@ -60,9 +60,15 @@ async function checkRanking(page){
  await rank.getByText("#"+(size+1),{exact:true}).waitFor();
  await rank.getByRole("button",{name:"Anterior"}).click();
  await shot("day");
- await page.setViewportSize({width:320,height:640});
+ // Wait for React to apply the new page size before measuring the pager.
+ await page.setViewportSize({width:360,height:740});
+ await rank.getByText("Mostrando 1 a 3").waitFor();
+ await shot("compact");
  await visible();
+ await page.setViewportSize({width:320,height:640});
+ await rank.getByText("Mostrando 1 a 1").waitFor();
  await shot("small");
+ await visible();
  await page.setViewportSize({width:390,height:844});
  await page.unroute(scores);
  await page.route(scores,r=>r.fulfill(data(readers.slice(0,1))));
