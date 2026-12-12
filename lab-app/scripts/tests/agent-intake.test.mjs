@@ -53,7 +53,7 @@ test("sensitive request cannot create a PR or dispatch the CI",async()=>{
  assert.equal(networkCase.calls.filter(x=>x.method==="POST").length,1);
  assert.ok(!networkCase.calls.some(x=>x.url.endsWith("/pulls")));
 });
-test("safe admin request opens intake PR and dispatches code flow with zero paid budget",async()=>{
+test("safe admin request opens intake PR and never dispatches paid code flow",async()=>{
  const n=network();
  const outcome=await execute(env,n.fetcher);
  assert.equal(outcome.status,"triaged");
@@ -68,10 +68,8 @@ test("safe admin request opens intake PR and dispatches code flow with zero paid
  assert.ok(content.includes("nenhuma alteração funcional foi realizada"));
  assert.ok(n.calls.some(x=>x.url.endsWith("/actions/workflows/lab-ci.yml/dispatches")));
  const codingDispatch=n.calls.find(x=>x.url.endsWith("/actions/workflows/ai-agent-orchestrator.yml/dispatches"));
- assert.ok(codingDispatch);
- assert.equal(JSON.parse(codingDispatch.body).inputs.approved_spend_usd,"0.25");
- assert.equal(JSON.parse(codingDispatch.body).inputs.approved_spend_brl,"1.50");
- assert.equal(outcome.codingRunStarted,true);
+ assert.equal(codingDispatch,undefined);
+ assert.equal(outcome.codingRunStarted,false);
 });
 test("GitHub restriction 403 on PR creation preserves branch, report and CI",async()=>{
  const n=network();
@@ -122,4 +120,16 @@ test("issue task parser accepts a preceding BET and CRLF", () => {
 
 test("issue task parser returns empty when request section is missing", () => {
  assert.equal(extractTaskFromIssueBody("## Política\nNão é uma tarefa."), "");
+});
+
+test("existing intake does not dispatch paid inference on replay",async()=>{
+ const n=network();
+ const wrapped=async(url,opts)=>{
+  if(url.endsWith("/git/ref/heads/agent/intake-12"))return Response.json({object:{sha:"existing"}});
+  return n.fetcher(url,opts);
+ };
+ const result=await execute(env,wrapped);
+ assert.equal(result.status,"already_triaged");
+ assert.equal(result.codingRunStarted,false);
+ assert.ok(!n.calls.some(x=>x.method==="POST"||x.method==="PUT"));
 });
