@@ -7,10 +7,12 @@ import {MAIN_TABS,MainNavigation,navigationTabFromSearch} from '../src/component
 import {HELP_ENTRIES,HelpCenter} from '../src/components/HelpCenter';
 import {ConsistencyFlame} from '../src/components/ConsistencyFlame';
 describe('Navegação, Ajuda e mascote',()=>{
- it('preserva as cinco abas e inclui Ajuda em links diretos válidos',()=>{
-  expect(MAIN_TABS.map(t=>t.label)).toEqual(['Jornada','Estudos','Bíblia','GCs','Perfil','Ajuda']);
+ it('inclui Ranking depois de Jornada e preserva os outros atalhos',()=>{
+  expect(MAIN_TABS.map(t=>t.label)).toEqual(['Jornada','Ranking','Estudos','Bíblia','GCs','Perfil','Ajuda']);
   const html=renderToStaticMarkup(React.createElement(MainNavigation,{activeTab:'help'}));
-  expect((html.match(/href=/g)??[]).length).toBe(6);
+  expect((html.match(/href=/g)??[]).length).toBe(7);
+  expect(html).toContain('/?tab=ranking');
+  expect(navigationTabFromSearch('?tab=ranking')).toBe('ranking');
   expect(html).toContain('/?tab=profile');expect(html).toContain('/?tab=groups');expect(html).toContain('/?tab=studies');
   expect(navigationTabFromSearch('?tab=help')).toBe('help');expect(navigationTabFromSearch('?tab=groups')).toBe('groups');expect(navigationTabFromSearch('?tab=https://example.com')).toBe('journey');
  });
