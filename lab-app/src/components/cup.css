@@ -1,0 +1,67 @@
+.cup {min-width:0;overflow-wrap:anywhere;font-size:16px;color:var(--ink)}
+.cup :where(button,select,input,textarea,summary) {
+ box-sizing:border-box;background:var(--surface);color:var(--ink);border:1px solid var(--edge);border-radius:13px;
+ padding:9px 11px;font:inherit;min-height:46px;max-width:100%;min-width:0
+}
+.cup :where(button,summary) {
+ display:flex;align-items:center;justify-content:center;gap:7px;line-height:1.22;
+ font-weight:740;cursor:pointer;font-size:16px
+}
+.cup :where(button) svg {width:20px;height:20px;flex:none}
+.cup :where(select,input,textarea){display:block;width:100%}
+.cup :where(label){display:grid;gap:5px;font-weight:650}
+.cup :where(label) :is(input,textarea){font-weight:450}
+.cup :where(p){font-size:15px;line-height:1.45;color:var(--subtle);margin:5px 0}
+.cup :where([role=alert]){background:var(--surface);color:var(--ink);border-left:4px solid #da8d56;padding:10px;border-radius:6px}
+.game-app .cup h2{font-size:22px;line-height:1.2;margin:5px 0;color:var(--ink)}
+.cup :is(.cup-primary,button[aria-pressed=true]){color:#153020;background:#c4e871;border-color:transparent}
+.cup .cup-primary:disabled{opacity:.7}
+.cup :where(button,input,select,summary,textarea,a):focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.cup :where(button:disabled){cursor:not-allowed}
+.cup :where(details) p {margin-top:10px}
+.cup-head {display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.game-app .cup .cup-head h1 {margin:0}
+.cup-head button {padding-inline:11px;font-size:15px}
+.cup-more b {background:#c4e871;color:#203720;padding:3px 7px;border-radius:50%}
+.cup-tabs,.cup-actions,.cup-filters,.cup-metrics {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-block:10px}
+.cup-tabs {grid-template-columns:1fr 1.45fr 1.15fr;gap:4px}
+.cup-tabs button {min-height:62px;padding:5px 1px;flex-direction:column;gap:4px;font-size:clamp(13px,3.8vw,16px)}
+.cup-filters {grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+.cup-filters select:only-child {grid-column:1/-1}
+.game-app .cup select{font-size:16px;padding-inline:8px}
+.cup .rank-range {margin-top:12px}
+.cup .cup-self,.cup .cup-join {width:100%;margin-top:10px}
+.cup .cup-self {justify-content:space-between;background:var(--pill);color:var(--accent);border-color:transparent}
+.cup-self strong {white-space:nowrap;flex:none}
+.cup-self span {text-align:left;min-width:0}
+.cup .cup-challenge {width:100%;margin-top:6px;color:var(--accent)}
+.cup .rank-board li.cup-mine {border:2px solid #87ad46}
+.cup .rank-board li {min-height:68px}
+.cup .rank-line b {font-size:15px}
+.cup .rank-pager button {padding-inline:3px}
+.cup .rank-pager span {white-space:nowrap}
+.cup-tabs+.cup-filters+select {width:100%}
+.cup-actions{margin-bottom:0;grid-template-columns:.86fr 1.2fr}
+.cup-actions button{font-size:15px;padding:7px 3px}
+.cup-stack{display:grid;gap:11px}
+.cup-stack>*{min-width:0}
+.cup-empty{background:var(--surface);padding:22px 16px;border-radius:16px;text-align:center;margin-block:14px}
+.cup .cup-check{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.45}
+.cup-check input {width:24px;min-height:24px;flex:none;accent-color:#508342}
+.cup-metrics{margin:0}
+.cup-metrics div,.cup-summary {display:grid;gap:3px;padding:12px;border-radius:15px;background:var(--surface);color:var(--subtle);font-size:15px}
+.cup-metrics strong,.cup-summary strong{font-size:22px;color:var(--ink)}
+.cup-summary {background:var(--pill);color:var(--accent);text-align:center;font-weight:650}
+.cup-summary strong {font-size:28px}
+.game-app .ranking-panel:has(.cup) {max-width:700px;margin-inline:auto}
+@media(max-width:359px),(max-height:700px){
+ .cup-actions button,.cup-head button{font-size:14px}
+ .cup-actions button svg{display:none}
+ .cup-head,.cup-tabs,.cup-actions,.cup-filters{margin-block:5px}
+ .cup-head button{padding-inline:7px}
+ .cup .rank-pager svg{display:none}
+ .cup .rank-range{margin-top:7px}
+ .cup-tabs button{min-height:46px}
+ .cup-tabs button svg{display:none}
+ .cup .rank-board li{padding-block:6px;min-height:60px}
+}

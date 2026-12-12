@@ -51,6 +51,7 @@ create table lab_cup.memberships (
  role text not null default 'member' check(role in ('pastor','coordinator','leader','member')),
  joined_at timestamptz not null default now(),
  handle uuid not null unique default gen_random_uuid(),
+ available boolean not null default false,
  label text not null default 'Participante' check(length(label) between 2 and 60)
 );
 create index cup_members_church on lab_cup.memberships(church_id,role);
@@ -117,17 +118,21 @@ declare
  owner_uid uuid;
 begin
  if me is null then raise exception 'Entre na sua conta.'; end if;
- select coalesce(u.raw_app_meta_data->>'labgame_orchestrator_admin'='true',false)
+ select coalesce(u.raw_app_meta_data->'labgame_orchestrator_admin'='true'::jsonb,false)
  into is_admin from auth.users u where u.id=me;
  if not found then raise exception 'Sessão inválida.'; end if;
  if p_action not in ('church_home','church_find','church_preview') then
   perform pg_advisory_xact_lock(hashtextextended('lab_cup.church:'||me::text,0));
+  perform 1 from lab_cup.memberships where user_id=me for update;
  end if;
  select m.church_id,m.role into ch,my_role from lab_cup.memberships m
  join lab_cup.churches c on c.id=m.church_id and c.verified where m.user_id=me;
  if p_action='church_home' then
   return jsonb_build_object(
    'church',(select name from lab_cup.churches where id=ch),'role',my_role,'admin',is_admin,
+   'protocol',(select left(r.id::text,12) from lab_cup.church_requests r where r.applicant=me),
+   'available',(select available from lab_cup.memberships where user_id=me),
+   'personal',(select left(handle::text,12) from lab_cup.memberships where user_id=me),
    'pending',(select coalesce(r.proposed_name,c.name) from lab_cup.church_requests r left join lab_cup.churches c on c.id=r.church_id where applicant=me),
    'applications',case when is_admin then (select jsonb_agg(jsonb_build_object('id',r.id,'name',r.proposed_name,'label',r.label) order by r.created_at)
      from lab_cup.church_requests r where r.church_id is null and r.applicant<>me) end,
@@ -135,10 +140,10 @@ begin
      from lab_cup.church_requests r where r.church_id=ch) end,
    'links',case when my_role='pastor' then (select jsonb_agg(jsonb_build_object('id',r.id,'label',m.label,'name',g.name) order by g.name)
      from lab_cup.team_requests r join public.reading_groups g on g.id=r.group_id join lab_cup.memberships m on m.user_id=r.applicant where r.church_id=ch) end,
-   'members',case when my_role='pastor' then (select jsonb_agg(jsonb_build_object('id',m.handle,'label',m.label,'role',m.role) order by m.label,m.handle)
+   'members',case when my_role='pastor' then (select jsonb_agg(jsonb_build_object('id',m.handle,'label',m.label,'role',m.role,'available',m.available) order by m.label,m.handle)
      from lab_cup.memberships m where m.church_id=ch and m.user_id<>me) end,
    'groups',(select jsonb_agg(jsonb_build_object('id',g.id,'name',g.name,'mine',g.owner_id=me,'league',g.competition_opt_in,
-     'linked',t.group_id is not null,'pending',r.group_id is not null,'coordinator',coord.label,'owner',lead.label,
+     'linked',t.group_id is not null,'pending',r.group_id is not null,'protocol',left(r.id::text,12),'coordinator',coord.label,'owner',lead.label,
      'count',(select count(*) from public.reading_group_members gm where gm.group_id=g.id)) order by g.name,g.id)
      from public.reading_groups g left join lab_cup.teams t on t.group_id=g.id
      left join lab_cup.team_requests r on r.group_id=g.id
@@ -150,9 +155,9 @@ begin
   if length(title) not between 2 and 100 then raise exception 'Digite pelo menos duas letras.'; end if;
   return coalesce((select jsonb_agg(z) from (select id,name from lab_cup.churches where verified and strpos(lower(name),lower(title))>0 order by name limit 30) z),'[]'::jsonb);
  elsif p_action='church_request' then
-  if ch is not null or length(person) not between 2 and 60 then raise exception 'Verifique sua igreja e o nome de apresentação.'; end if;
+  if ch is not null or length(person) not between 2 and 60 or person ~ '[@[:cntrl:]]' then raise exception 'Verifique sua igreja e o nome de apresentação.'; end if;
   if target is null then
-   if length(title) not between 2 and 100 then raise exception 'Informe a igreja e a cidade.'; end if;
+   if length(title) not between 2 and 100 or title ~ '[@[:cntrl:]]' then raise exception 'Informe a igreja e a cidade.'; end if;
    insert into lab_cup.church_requests(applicant,proposed_name,label) values(me,title,person);
   else
    if not exists(select 1 from lab_cup.churches where id=target and verified) then raise exception 'Igreja indisponível.'; end if;
@@ -186,10 +191,14 @@ begin
    raise exception 'Desvincule seus GCs da igreja antes de sair.';
   end if;
   delete from lab_cup.memberships where user_id=me;
+ elsif p_action='church_available' then
+  update lab_cup.memberships set available=coalesce(p_data->'available'='true'::jsonb,false) where user_id=me and church_id=ch;
+  if not found then raise exception 'Nenhum vínculo ativo.'; end if;
  elsif p_action='church_role' then
   if my_role is distinct from 'pastor' or requested is null or requested not in ('member','coordinator','pastor','remove') then raise exception 'Função indisponível.'; end if;
   select * into other from lab_cup.memberships where church_id=ch and handle=target and user_id<>me and role<>'pastor' for update;
   if not found then raise exception 'Participante indisponível.'; end if;
+  if requested in ('coordinator','pastor') and not other.available then raise exception 'Peça que a pessoa aceite receber uma função em Minha igreja.'; end if;
   if requested='remove' and exists(select 1 from lab_cup.teams t join public.reading_groups g on g.id=t.group_id where t.church_id=ch and g.owner_id=other.user_id)
    then raise exception 'Desvincule os GCs do líder primeiro.'; end if;
   if requested<>'coordinator' then
@@ -199,12 +208,12 @@ begin
    delete from lab_cup.memberships where user_id=other.user_id;
   else
    if requested='member' and exists(select 1 from lab_cup.teams t join public.reading_groups g on g.id=t.group_id where g.owner_id=other.user_id and t.church_id=ch) then requested:='leader'; end if;
-   update lab_cup.memberships set role=requested where user_id=other.user_id;
+   update lab_cup.memberships set role=requested,available=false where user_id=other.user_id;
   end if;
  elsif p_action='church_create' then
   if jsonb_typeof(p_data->'names') is distinct from 'array' then raise exception 'Informe os nomes.'; end if;
   if jsonb_array_length(p_data->'names') not between 1 and (case when my_role='pastor' then 250 else 1 end)
-     or exists(select 1 from jsonb_array_elements_text(p_data->'names') n where n is null or length(btrim(n)) not between 2 and 100)
+     or exists(select 1 from jsonb_array_elements_text(p_data->'names') n where n is null or n ~ '[@[:cntrl:]]' or length(btrim(n)) not between 2 and 100)
      or exists(select 1 from jsonb_array_elements_text(p_data->'names') n group by lower(btrim(n)) having count(*)>1) then
     raise exception 'Use nomes diferentes com 2 a 100 caracteres. Só o gestor pode criar vários GCs.'; end if;
   for title in select btrim(n) from jsonb_array_elements_text(p_data->'names') n loop
@@ -247,13 +256,14 @@ begin
   if my_role is distinct from 'pastor' or not exists(select 1 from lab_cup.teams where group_id=grp and church_id=ch) then raise exception 'Acesso restrito ao gestor.'; end if;
   select * into other from lab_cup.memberships where church_id=ch and handle=target and user_id<>me for update;
   if not found then raise exception 'Escolha um membro da igreja.'; end if;
+  if not other.available then raise exception 'Peça que a pessoa aceite receber uma função em Minha igreja.'; end if;
   -- Existing groups are never taken from another leader.
   update public.reading_groups set owner_id=other.user_id where id=grp and owner_id=me;
   if not found then raise exception 'Apenas o proprietário pode transferir a liderança.'; end if;
   insert into public.reading_group_members(group_id,user_id,role) values(grp,other.user_id,'leader')
    on conflict(group_id,user_id) do update set role='leader';
   delete from public.reading_group_members where group_id=grp and user_id=me;
-  update lab_cup.memberships set role='leader' where user_id=other.user_id and role='member';
+  update lab_cup.memberships set role=case when role='member' then 'leader' else role end,available=false where user_id=other.user_id;
   delete from lab_cup.gc_links where group_id=grp;
   update public.reading_group_invites set invite_token=gen_random_uuid(),created_at=now() where group_id=grp;
  elsif p_action in ('church_invite','church_revoke') then
@@ -393,6 +403,13 @@ begin
  select p_kind,p_start,i.entity,c.uid from inserted i
  join candidates c on c.entity=i.entity and c.joined<=i.opens;
 
+ -- Include everyone who joined on opening day, even if the ranking was
+ -- opened earlier that same day. Later enrolments wait for the next period.
+ insert into lab_cup.slots(kind,starts,entity,uid)
+ select p_kind,p_start,l.entity,e.uid from lab_cup.lineups l
+ join lab_cup.entrants(p_kind,last_day) e on e.entity=l.entity and e.joined<=l.opens
+ where l.kind=p_kind and l.starts=p_start and l.opens=lab_cup.today()
+ order by l.entity,e.uid on conflict do nothing;
  return query
  with entrants as materialized (
     select * from lab_cup.entrants(p_kind,last_day)
@@ -547,7 +564,7 @@ language plpgsql volatile set search_path='' as $$
 declare
  me uuid:=auth.uid(); dt date:=(now() at time zone 'America/Sao_Paulo')::date;
  q lab_cup.quiz_sessions%rowtype; m lab_cup.matches%rowtype;
- page_no int:=greatest(0,least(9999,(p_data->>'page')::int));
+ page_no int:=greatest(0,least(9999,coalesce((p_data->>'page')::int,0)));
  other uuid; mine boolean; picked int; right_pick int; games jsonb; public_status text;
 begin
  if me is null or not exists(select 1 from lab_cup.players where user_id=me and active) then
@@ -1024,7 +1041,7 @@ declare
  me uuid:=auth.uid(); sc text:=p_data->>'scope'; per text:=p_data->>'period';
  ctx uuid:=(p_data->>'context')::uuid; dt date:=lab_cup.start_day(per);
  n int:=greatest(1,least(10,coalesce((p_data->>'size')::int,4)));
- pg int:=greatest(0,least(1000000,(p_data->>'page')::int)); payload jsonb;
+ pg int:=greatest(0,least(1000000,coalesce((p_data->>'page')::int,0))); payload jsonb;
 begin
  if (sc in ('church','church_teams','gc','coord'))<>(ctx is not null) or dt is null then raise exception 'Escolha a comunidade e o período.'; end if;
  with standings as materialized (
@@ -1091,6 +1108,10 @@ begin
    'pending',(select count(*) from lab_cup.matches g where me in(g.host,g.guest) and ((g.status='offered' and me=g.guest) or g.status='playing') and expires_at>now()),
    'manager',exists(select 1 from lab_cup.managed_groups()) or exists(select 1 from lab_cup.memberships where user_id=me and role in ('pastor','coordinator')));
  elsif p_action='enroll' then
+  perform pg_advisory_xact_lock(hashtextextended(me::text,72));
+  select * into profile from lab_cup.players where user_id=me;
+  if profile.active is false and profile.region_changed>now()-interval '7 days' then
+   raise exception 'Após sair, aguarde sete dias para se inscrever novamente.'; end if;
   country_in:=upper(btrim(coalesce(p_data->>'country','BR')));
   state_in:=upper(btrim(coalesce(p_data->>'state','')));
   city_in:=upper(regexp_replace(btrim(coalesce(p_data->>'city','')),'[[:space:]]+',' ','g'));
@@ -1100,8 +1121,8 @@ begin
   if country_in !~ '^[A-Z]{2}$' or (state_in='' and city_in<>'') or length(city_in)>80 or length(state_in)>60 or
    (country_in='BR' and state_in<>'' and state_in !~ '^(AC|AL|AP|AM|BA|CE|DF|ES|GO|MA|MT|MS|MG|PA|PB|PR|PE|PI|RJ|RN|RS|RO|RR|SC|SP|SE|TO)$')
     then raise exception 'Confira país, estado e cidade.'; end if;
-  if profile.active and profile.region_changed>now()-interval '7 days' and profile.state<>'' and
-    (country_in<>profile.country or state_in<>profile.state or (profile.city<>'' and city_in<>profile.city)) then
+  if profile.active and profile.region_changed>now()-interval '7 days' and
+    (country_in<>profile.country or (profile.state<>'' and state_in<>profile.state) or (profile.city<>'' and city_in<>profile.city)) then
    raise exception 'A região pode ser alterada a cada 7 dias.'; end if;
   insert into lab_cup.players as p(user_id,alias,country,state,city) values(me,display_name,country_in,state_in,city_in)
   on conflict(user_id) do update set alias=excluded.alias,country=excluded.country,state=excluded.state,city=excluded.city,active=true,
@@ -1109,7 +1130,8 @@ begin
     region_changed=case when (p.country,p.state,p.city) is distinct from (excluded.country,excluded.state,excluded.city) then now() else p.region_changed end;
   return '{"ok":true}';
  elsif p_action='withdraw' then
-  update lab_cup.players set active=false,alias='Retirado',state='',city='',country='ZZ',public_id=gen_random_uuid() where user_id=me;
+  perform pg_advisory_xact_lock(hashtextextended(me::text,72));
+  update lab_cup.players set active=false,alias='Retirado',state='',city='',country='ZZ',public_id=gen_random_uuid(),region_changed=now() where user_id=me and active;
   update lab_cup.matches set status='void' where me in(host,guest) and status in ('playing','offered');
   return '{"ok":true}';
  elsif p_action='progress' then return lab_cup.progress(p_data->>'period');

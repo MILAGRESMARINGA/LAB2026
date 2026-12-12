@@ -64,6 +64,22 @@ try{
   assert.ifError(error); assert.ok(data?.session?.access_token);
   assert.equal(data.user.email,email);
  }
+ const competition=async(client,p_action,p_data={})=>{
+  const {data,error}=await client.rpc("lab_cup",{p_action,p_data});
+  assert.ifError(error);return data;
+ };
+ assert.ok((await userClient().rpc("lab_cup",{p_action:"home",p_data:{}})).error);
+ for(const [client,alias] of [[a,"Dia"],[b,"Noite"]]){
+  await competition(client,"enroll",{consent:true,alias,state:"PR",country:"BR",city:"Maringá"});
+ }
+ const both=await competition(a,"board",{scope:"world",period:"month",size:1});
+ assert.equal(both.total,2);
+ assert.equal(both.entries.length,1);
+ assert.ok(!JSON.stringify(both).includes(ids[1]));
+ assert.equal((await competition(b,"home")).me.alias,"Noite");
+ await competition(b,"withdraw");
+ assert.equal((await competition(a,"board",{scope:"state",period:"month"})).total,1);
+ console.log("PASS: authenticated Cup, private IDs, pagination and instant opt-out");
  const {data:sessionA,error:errA}=await a.auth.getUser();
  assert.ifError(errA); assert.equal(sessionA.user.id,ids[0]);
  const {data:sessionB,error:errB}=await b.auth.getUser();

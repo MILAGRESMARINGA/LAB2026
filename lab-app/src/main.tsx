@@ -7,6 +7,8 @@ import "./components/atlas-live.css";
 import "./components/journey-home.css";
 import "./components/appearance.css";
 import "./components/ranking.css";
+import {captureCupInvite} from "./features/cup";
+captureCupInvite();
 createRoot(document.getElementById("root")!).render(<React.StrictMode><App/></React.StrictMode>);
 
 // Cache only the public application shell. User data and Bible API remain network-only.

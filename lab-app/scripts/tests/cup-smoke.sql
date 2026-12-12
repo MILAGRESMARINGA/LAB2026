@@ -102,6 +102,15 @@ begin
  perform set_config('request.jwt.claim.sub',a::text,true);
  perform lab_cup.church('church_review',jsonb_build_object('target',req_id,'approve',true));
  select handle into strict coord from lab_cup.memberships where user_id=b and role='member';
+ denied:=false;
+ begin
+  perform lab_cup.church('church_role',jsonb_build_object('target',coord,'role','coordinator'));
+ exception when raise_exception then denied:=true;
+ end;
+ if not denied then raise exception 'Atribuição sem autorização'; end if;
+ perform set_config('request.jwt.claim.sub',b::text,true);
+ perform lab_cup.church('church_available','{"available":true}');
+ perform set_config('request.jwt.claim.sub',a::text,true);
  perform lab_cup.church('church_role',jsonb_build_object('target',coord,'role','coordinator'));
  perform lab_cup.church('church_create','{"names":["Caminho Teste","Esperança Teste"]}');
  select id into strict group_a from public.reading_groups where owner_id=a and name='Caminho Teste';
@@ -141,6 +150,7 @@ begin
  exception when raise_exception then denied:=true;
  end;
  if not denied then raise exception 'Link expirado aceito'; end if;
+ perform lab_cup.church('church_available','{"available":true}');
  perform set_config('request.jwt.claim.sub',a::text,true);
  perform lab_cup.church('church_leader',jsonb_build_object('group',group_b,'target',coord));
  if not exists(select 1 from public.reading_group_members where group_id=group_b and user_id=b and role='leader') then raise exception 'Líder não cadastrado'; end if;
@@ -237,6 +247,7 @@ begin
  end;
  if vulnerable then raise exception 'Unrelated player saw duel'; end if;
  perform set_config('request.jwt.claim.sub',b::text,true);
+ if jsonb_array_length(public.lab_cup('duel_home','{}')->'games')<>1 then raise exception 'Inbox missing';end if;
  g:=lab_cup.duels('duel_accept',jsonb_build_object('id',game));
  if g->>'status'<>'playing' or (g->'question') ?| array['why','answer'] or jsonb_array_length(g->'question'->'options')<>4 then
   raise exception 'Invalid duel state, or leaked answer';

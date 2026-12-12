@@ -19,6 +19,8 @@ import {BibleReader} from "./components/BibleReader";
 import {BibleLibrary} from "./components/BibleLibrary";
 import {GCLeague} from "./components/GCLeague";
 import {useAppearance} from "./components/Appearance";
+import {Cup} from "./components/Cup";
+import {hasCupInvite} from "./features/cup";
 import {GroupRankings} from "./components/GroupRankings";
 import {GCProfile} from "./components/GCProfile";
 import {InstallApp,NetworkStatus} from "./components/InstallApp";
@@ -54,7 +56,7 @@ export default function App(){
 }
 function SessionApp(){
  const authQuery=typeof window==="undefined"?null:new URLSearchParams(window.location.search).get("auth");
- const [tab,setTab]=useState<Tab>(()=>authQuery?"profile":navigationTabFromSearch(typeof window==="undefined"?"":window.location.search));
+ const [tab,setTab]=useState<Tab>(()=>hasCupInvite()?"ranking":authQuery?"profile":navigationTabFromSearch(typeof window==="undefined"?"":window.location.search));
  const [user,setUser]=useState<VerifiedUser|null>(null);
  const [authLoading,setAuthLoading]=useState(Boolean(supabase));
  const [passwordRecoveryMode,setPasswordRecoveryMode]=useState(false);
@@ -301,9 +303,9 @@ function AppContent({authQuery,tab,setTab,user,setUser,authLoading,passwordRecov
  <p className="small-caption">Conteúdo externo do BibleProject. <a href={BIBLEPROJECT_OFFICIAL_COLLECTIONS.AT} target="_blank" rel="noopener noreferrer">Coleção oficial do AT</a> · <a href={BIBLEPROJECT_OFFICIAL_COLLECTIONS.NT} target="_blank" rel="noopener noreferrer">Coleção oficial do NT</a>.</p>
  </article></section>}
    {tab==="ranking"&&<section className="game-panel ranking-panel" aria-label="Ranking">
-    <h1><Trophy aria-hidden="true"/> Ranking</h1>
-    {user?journeyVariant==="loading"?<p role="status">Verificando jornada…</p>:<GroupRankings key={journeyVariant} v2={v2Enabled} onGroups={()=>goTab("groups")} onProfile={()=>goTab("profile")}/>:
-     <AccountAccess initialMode="login" title="Entre para ver a classificação do seu GC"/>}
+    {!user&&<h1><Trophy aria-hidden="true"/> Ranking</h1>}
+    {user?journeyVariant==="loading"?<p role="status">Verificando jornada…</p>:<Cup key={journeyVariant} read={()=>goTab("journey")} classic={<GroupRankings key={journeyVariant} v2={v2Enabled} onGroups={()=>goTab("groups")} onProfile={()=>goTab("profile")}/>}/>:
+     <AccountAccess initialMode="login" title={hasCupInvite()?"Entre ou crie uma conta para abrir seu convite":"Entre para ver os campeonatos"}/>}
    </section>}
    {tab==="groups"&&<section className="game-panel"><span className="eyebrow">COMUNIDADE E CONSTÂNCIA</span><h1>Seus <em>GCs.</em></h1><p className="muted">Participe do seu grupo de crescimento e compare a constância entre leitores que escolherem aparecer no ranking.</p>{authLoading?<p className="muted" role="status">Restaurando sua sessão...</p>:!user?<AccountAccess initialMode="login" title="Entre para criar ou participar do GC"/>:<><div className="group-forms"><form onSubmit={e=>{e.preventDefault();void createGroup()}}><h3>Criar um GC</h3><label htmlFor="gc-name">Nome do grupo</label><input id="gc-name" minLength={2} maxLength={100} required value={groupName} onChange={e=>setGroupName(e.target.value)} placeholder="Ex.: GC O Caminho"/><button type="submit" disabled={groupBusy}>CRIAR GC</button></form><form onSubmit={e=>{e.preventDefault();void joinGroup()}}><h3>Entrar por convite</h3><label htmlFor="gc-code">Código recebido</label><input id="gc-code" required value={inviteCode} onChange={e=>setInviteCode(e.target.value)} placeholder="Código do líder"/><button type="submit" disabled={groupBusy}>ENTRAR NO GC</button></form></div>{groupMessage&&<p role="status" className="feedback-message">{groupMessage}</p>}<h2>Grupos em que participo</h2>{groups.length===0?<p className="muted">Você ainda não está em nenhum grupo.</p>:groups.map(g=><div className="group-entry" key={g.id}><div><strong>{g.name}</strong><small>{g.owner_id===user.id?"Líder do grupo":"Participante"}</small></div><button type="button" className={rankingGroup===g.id?"gc-select-active":""} onClick={()=>setRankingGroup(g.id)}>PERFIL DO GC</button>{g.owner_id===user.id&&<button type="button" disabled={groupBusy} onClick={()=>void viewInvite(g.id)}>CONVITE</button>}{invites[g.id]&&<div className="invite-token"><span>{invites[g.id]}</span><button type="button" onClick={()=>void navigator.clipboard?.writeText(invites[g.id])}>COPIAR</button></div>}</div>)}{groups.length>0&&<GCProfile key={rankingGroup||groups[0].id} group={groups.find(g=>g.id===rankingGroup)??groups[0]} userId={user.id} personalXp={scorecard?.total_xp??game?.total_xp??null} onPersonalProfile={()=>setTab("profile")}/>}
 <GCLeague userId={user.id} groups={groups} onGroupsChange={refreshGroups}/></>}</section>}

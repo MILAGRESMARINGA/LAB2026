@@ -21,5 +21,6 @@ export function captureCupInvite(){
  }catch{/* The original invitation remains in the URL if storage is unavailable. */}
 }
 export function hasCupInvite(){
+ if(typeof window!=="undefined"&&/^#convite=[0-9a-f-]{36}$/i.test(window.location.hash))return true;
  try{return Boolean(sessionStorage.getItem("labgame.cup.invite"))}catch{return false}
 }

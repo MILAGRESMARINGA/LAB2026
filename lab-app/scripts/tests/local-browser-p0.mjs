@@ -26,6 +26,42 @@ async function enter(page,address){
  await page.getByText(address,{exact:true}).waitFor();
 }
 // Exercise the private lists with synthetic rows only, after the real auth checks.
+async function cupSmoke(page){
+ await selectTab(page,"Ranking");
+ const rank=page.getByRole("region",{name:"Ranking",exact:true});
+ const click=name=>rank.getByRole("button",{name,exact:true}).click();
+ const photo=async name=>{
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),"Cup fits phone");
+  await page.screenshot({path:"/tmp/labgame-ux/cup-"+name+".png"});
+ };
+ await click("Participar do ranking");
+ await rank.getByLabel("Apelido público").fill("Semeador");
+ await rank.getByLabel("Estado (opcional)").selectOption("PR");
+ await rank.getByLabel("Cidade (opcional)").fill("Maringá");
+ await rank.getByRole("checkbox").check();
+ await click("Confirmar inscrição");
+ await rank.getByRole("list",{name:"Resultados"}).getByText("Semeador").waitFor();
+ await photo("world");
+ await click("Comunidade");
+ await rank.getByLabel("Classificação",{exact:true}).selectOption("church");
+ await click("Igreja e GCs");
+ await rank.getByText("Localizar igreja").waitFor();
+ await photo("church");
+ await click("Voltar");
+ await click("Perguntas e duelos");
+ await rank.getByText("Responder às 5 perguntas do dia").waitFor();
+ await photo("duels");
+ await click("Voltar");
+ await click("Ranking");
+ await click("Individual");
+ await rank.getByText("Sequência atual").waitFor();
+ await photo("personal");
+ await click("Minhas conquistas");
+ await rank.locator(".prize-select").waitFor();
+ await photo("prizes");
+ await selectTab(page,"Perfil");
+ console.log("PASS: signed-in monthly board, registration, church, duels, progress, awards");
+}
 async function checkRanking(page){
  const data=json=>({status:200,json});
  const group={id:"abaf8c9d-40b0-4728-a400-df4a75b2960c",name:"Grupo Exemplo",competition_opt_in:true};
@@ -39,6 +75,11 @@ async function checkRanking(page){
  await page.route(scores,r=>r.fulfill(data(readers)));
  await selectTab(page,"Ranking");
  const rank=page.getByRole("region",{name:"Ranking",exact:true});
+ const classic=async()=>{
+  await rank.getByRole("button",{name:"Mais opções"}).click();
+  await rank.getByRole("button",{name:/Ranking clássico/}).click();
+ };
+ await classic();
  const next=rank.getByRole("button",{name:"Próxima"});
  await next.waitFor();
  const width=async()=>assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),"Ranking fits screen width");
@@ -79,6 +120,7 @@ async function checkRanking(page){
  await page.reload({waitUntil:"domcontentloaded"});
  await page.getByRole("button",{name:"Ativar modo Noite"}).waitFor();
  await selectTab(page,"Ranking");
+ await classic();
  await rank.getByText("Luísa Alves").waitFor();
  assert.equal(await next.count(),0);
  await shot("one");
@@ -182,6 +224,7 @@ try{
  await second.getByText(secondEmail,{exact:true}).waitFor();
  await enter(page,secondEmail);
  assert.equal(await page.getByText(email,{exact:true}).count(),0);
+ await cupSmoke(second);
  await checkRanking(second);
  console.log("PASS: Independent accounts, desktop and mobile atlas, logout isolation and in-place account switch");
  console.log("PASS: Real browser login, visible logout, consent persistence, reset cancellation and mobile layout");
