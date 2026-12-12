@@ -1,5 +1,6 @@
 import {useEffect,useRef,useState} from "react";
 import type {ReactNode} from "react";
+import {setGCCompetition} from "../features/lab-game";
 import {cup} from "../features/cup";
 import "./cup-church.css";
 
@@ -134,6 +135,10 @@ export function CupChurch({onChange}:{onChange:()=>void}){
    {g.linked&&<p>Líder {g.owner??"não informado"} · {g.coordinator?"Coordenação de "+g.coordinator:"Sem coordenador"}</p>}
    <details><summary>Gerenciar GC</summary>
     {g.mine&&<>
+     <button type="button" onClick={()=>{
+      if(!window.confirm(g.league?"Retirar este GC dos campeonatos coletivos?":"Inscrever este GC nas ligas? O nome e as estatísticas coletivas ficarão visíveis nos campeonatos."))return;
+      void run(async()=>{await setGCCompetition(g.id,!g.league);setRevision(n=>n+1);onChange();setNotice("Participação atualizada.")});
+     }}>{g.league?"Sair da liga":"Inscrever GC na liga"}</button>
      <button type="button" className="cup-primary" onClick={()=>inviteGroup(g)}>Gerar novo link de convite</button>
      <small>Válido por 7 dias. Substitui o link anterior deste GC.</small>
      {share?.group===g.id&&<>

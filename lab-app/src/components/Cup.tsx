@@ -72,14 +72,15 @@ function Personal({stats,go,read}:{stats:Progress;go:(to:View)=>void;read:()=>vo
    ["Dias lidos",stats.days],["Sequência atual",stats.streak],["Recorde",stats.best],["Estudos",stats.studies],
    ["Acertos",stats.hits+" de "+stats.questions],["Vídeos",stats.videos]
   ].map(([k,v])=><div key={k}><strong>{v}</strong>{k}</div>)}</div>
+  {stats.streak>0&&<p>{stats.streak===1?"Primeiro dia de leitura registrado.":"Você já leu por "+stats.streak+" dias seguidos."} {stats.streak%7===0?"Uma semana completa!":"Faltam "+(7-stats.streak%7)+" para completar mais uma semana."}</p>}
   {stats.previous!==null&&<p>Período anterior completo · {format(stats.previous)} pontos</p>}
   {stats.read?<button className="cup-primary" onClick={()=>go("duels")}>Perguntas do dia</button>:<button className="cup-primary" onClick={read}><BookOpen/>Continuar a leitura</button>}
   <button onClick={()=>go("awards")}>Minhas conquistas</button>
  </div>
 }
 
-export function Cup({classic,read}:{classic:ReactNode;read:()=>void}){
- const [view,setView]=useState<View>(()=>hasCupInvite()?"church":"world");
+export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:ReactNode;read:()=>void}){
+ const [view,setView]=useState<View>(()=>openCommunity||hasCupInvite()?"church":"world");
  const [home,setHome]=useState<Home>();
  const [refresh,reload]=useState(0);
  const [scope,select]=useState("world");
@@ -144,6 +145,7 @@ export function Cup({classic,read}:{classic:ReactNode;read:()=>void}){
    {view!=="menu"&&<button className="cup-more" onClick={()=>go("menu")}>Mais opções{home.pending>0&&<b>{home.pending}</b>}</button>}
   </div>
   {notice&&<p role="status">{notice}</p>}
+  {main&&home.pending>0&&<button className="cup-self" onClick={()=>go("duels")}>Duelo aguardando você · Abrir</button>}
   {main&&<>
    <div className="cup-tabs" role="group" aria-label="Modalidade">
     <button aria-pressed={view==="world"} onClick={()=>go("world")}><Globe2/>Global</button>
@@ -184,6 +186,7 @@ export function Cup({classic,read}:{classic:ReactNode;read:()=>void}){
       <button disabled={board.page+1>=pages} onClick={()=>turn(board.page+1)}>Próxima<ChevronRight/></button>
      </nav>}
     </>}
+    {board.mine&&["churches","teams","church_teams","coord"].includes(scope)&&<p>Você representa {board.mine.name}. Cada dia de leitura conta para a equipe.</p>}
     {!!board.mine?.gap&&<p>Faltam {format(board.mine.gap)} pontos para empatar com o pódio.</p>}
    </>}
    <div className="cup-actions">{nav("duels",home.pending?"Duelos ("+home.pending+")":"Duelos",<Swords/>)}{nav("awards","Ligas e prêmios",<Trophy/>)}</div>
