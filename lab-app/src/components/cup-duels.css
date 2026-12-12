@@ -1,0 +1,7 @@
+.cup .cup-duel,.cup-duel .duel-review {display:grid;gap:10px;grid-template-columns:minmax(0,1fr);overflow-wrap:anywhere;line-height:1.45}
+.cup-duel .duel-review {padding:14px;border:1px solid var(--edge);background:var(--surface);border-radius:15px}
+.cup .cup-duel button {min-height:46px;white-space:normal;overflow-wrap:anywhere}
+.cup .cup-duel button[aria-pressed=true] {outline:3px solid var(--focus);outline-offset:-3px;color:#153020}
+.cup .cup-duel small {font-size:15px;color:var(--subtle)}
+.cup-duel .duel-pager {display:grid;grid-template-columns:1fr auto 1fr;gap:6px;align-items:center}
+.cup-duel [role=alert] {padding:10px;border:1px solid var(--edge);border-radius:10px}

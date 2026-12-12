@@ -1,0 +1,394 @@
+\echo cup_api.sql
+begin;
+do $$
+declare a uuid:=gen_random_uuid();b uuid:=gen_random_uuid();j jsonb;sc text;per text;
+begin
+ if has_function_privilege('anon','public.lab_cup(text,jsonb)','execute') or
+    has_table_privilege('authenticated','lab_cup.players','select') or
+    not has_function_privilege('authenticated','public.lab_cup(text,jsonb)','execute') then raise exception 'ACL'; end if;
+ insert into auth.users(id) values(a),(b);
+ perform set_config('request.jwt.claim.sub',a::text,true);
+ perform public.lab_cup('enroll','{"alias":"Rosa","country":"BR","state":"PR","city":"Maringá","consent":true}');
+ perform set_config('request.jwt.claim.sub',b::text,true);
+ perform public.lab_cup('enroll','{"alias":"Lia","country":"BR","state":"RJ","city":"Rio","consent":true}');
+ perform set_config('request.jwt.claim.sub',a::text,true);
+ insert into lab_cup.quiz_results values(a,lab_cup.today(),5),(b,lab_cup.today(),5);
+ j:=public.lab_cup('home');
+ if j->'me'->>'alias'<>'Rosa' then raise exception 'perfil';end if;
+ foreach per in array array['day','week','month','quarter','year','all'] loop
+ perform public.lab_cup('progress',jsonb_build_object('period',per));
+ foreach sc in array array['world','country','state','city','teams','churches'] loop
+ j:=public.lab_cup('board',jsonb_build_object('scope',sc,'period',per));
+ if sc in ('world','country') and ((j->>'total')::int<>2 or j::text like '%'||b::text||'%' or j->'mine'->>'score'<>'35') then raise exception 'board %',j;end if;
+ if sc in ('state','city') and (j->>'total')::int<>1 then raise exception 'região %',j;end if;
+ end loop;
+ end loop;
+ perform public.lab_cup('withdraw','{}');
+ if public.lab_cup('board','{"scope":"world","period":"day"}')->>'total'<>'1' then raise exception 'saída';end if;
+end $$;
+
+rollback;
+
+\echo cup_awards.sql
+begin;
+-- Isolated Supabase only. The parent wraps these fixtures in a rollback.
+do $test_awards$
+declare
+ a uuid:=gen_random_uuid(); b uuid:=gen_random_uuid(); ch uuid:=gen_random_uuid();
+ d date:=lab_cup.start_day('week')-7;
+ target date:=(lab_cup.start_day('quarter')+interval '3 months')::date;
+ denied boolean:=false; res jsonb;
+begin
+ if array(select lab_cup.division(x) from unnest(array[1,20,21,50,51,90,91,140,141]) x)
+   <>array[1,1,2,2,3,3,4,4,5] then raise exception 'Faixas incorretas'; end if;
+ insert into auth.users(id) values(a),(b);
+ insert into lab_cup.players(user_id,alias,country,joined_at)
+ values (a,'Prêmio A','BR',now()-interval '120 days'),(b,'Prêmio B','BR',now()-interval '120 days');
+ insert into lab_cup.churches(id,name,verified) values(ch,'Prêmios '||ch::text,true);
+ insert into lab_cup.memberships(user_id,church_id,role) values(a,ch,'pastor'),(b,ch,'leader');
+ perform set_config('request.jwt.claim.sub',a::text,true);
+ insert into public.lab_game_runs(user_id,started_on,status,completed_days,finished_on)
+ values(a,d,'failed',4,d+4);
+ res:=lab_cup.awards('award_view','{"view":"personal","period":"week","offset":1}');
+ if (res->>'readings')::int is distinct from 4 or res->>'title' is distinct from 'Baú da semana' then
+   raise exception 'Faltou prêmio semanal %',res;
+ end if;
+ res:=lab_cup.awards('award_open','{"view":"personal","period":"week","offset":1}');
+ if (res->>'opened')::boolean is not true or (select count(*) from lab_cup.prizes p where p.owner_id=a)<>1 then
+   raise exception 'Erro de idempotência do prêmio';
+ end if;
+ res:=lab_cup.awards('award_register',jsonb_build_object('view','cup','enter',true,'starts',target));
+ if (res->>'entered')::boolean is not true then raise exception 'Inscrição de igreja não registrada'; end if;
+ perform lab_cup.awards('award_view','{"view":"league"}');
+ perform lab_cup.awards('award_view','{"view":"league","offset":1}');
+ perform set_config('request.jwt.claim.sub',b::text,true);
+ begin
+  perform lab_cup.awards('award_register',jsonb_build_object('view','cup','enter',false,'starts',target));
+ exception when raise_exception then denied:=true; end;
+ if not denied then raise exception 'Líder removeu inscrição da igreja'; end if;
+ res:=lab_cup.awards('award_view','{"view":"gallery"}');
+ if (res->>'total')::integer is distinct from 0 then raise exception 'Prêmios de conta alheia'; end if;
+end;
+$test_awards$;
+
+rollback;
+
+\echo cup_church.sql
+begin;
+-- Local Supabase only. Parent test runner rolls back this transaction.
+do $test$
+declare
+ a uuid:=gen_random_uuid(); b uuid:=gen_random_uuid(); d uuid:=gen_random_uuid(); e uuid:=gen_random_uuid();
+ v_admin uuid:=gen_random_uuid(); ch uuid; group_a uuid; group_b uuid; req_id uuid; coord uuid; testlink jsonb;
+ denied boolean;
+begin
+ insert into auth.users(id,raw_app_meta_data) values(a,'{}'),(b,'{}'),(d,'{}'),(e,'{}'),(v_admin,'{"labgame_orchestrator_admin":true}');
+ perform set_config('request.jwt.claim.sub',a::text,true);
+ perform lab_cup.church('church_request','{"name":"Teste hierarquia LAB","label":"Gestor"}');
+ select id into strict req_id from lab_cup.church_requests where applicant=a;
+ perform set_config('request.jwt.claim.sub',b::text,true);
+ denied:=false;
+ begin
+  perform lab_cup.church('church_review',jsonb_build_object('target',req_id,'approve',true));
+ exception when raise_exception then denied:=true;
+ end;
+ if not denied then raise exception 'Elevação indevida'; end if;
+ perform set_config('request.jwt.claim.sub',v_admin::text,true);
+ perform lab_cup.church('church_review',jsonb_build_object('target',req_id,'approve',true));
+ select church_id into strict ch from lab_cup.memberships where user_id=a and role='pastor';
+ perform set_config('request.jwt.claim.sub',b::text,true);
+ perform lab_cup.church('church_request',jsonb_build_object('target',ch,'label','Coordenador','role','pastor'));
+ select id into strict req_id from lab_cup.church_requests where applicant=b;
+ perform set_config('request.jwt.claim.sub',a::text,true);
+ perform lab_cup.church('church_review',jsonb_build_object('target',req_id,'approve',true));
+ select handle into strict coord from lab_cup.memberships where user_id=b and role='member';
+ denied:=false;
+ begin
+  perform lab_cup.church('church_role',jsonb_build_object('target',coord,'role','coordinator'));
+ exception when raise_exception then denied:=true;
+ end;
+ if not denied then raise exception 'Atribuição sem autorização'; end if;
+ perform set_config('request.jwt.claim.sub',b::text,true);
+ perform lab_cup.church('church_available','{"available":true}');
+ perform set_config('request.jwt.claim.sub',a::text,true);
+ perform lab_cup.church('church_role',jsonb_build_object('target',coord,'role','coordinator'));
+ perform lab_cup.church('church_create','{"names":["Caminho Teste","Esperança Teste"]}');
+ select id into strict group_a from public.reading_groups where owner_id=a and name='Caminho Teste';
+ select id into strict group_b from public.reading_groups where owner_id=a and name='Esperança Teste';
+ perform lab_cup.church('church_coord',jsonb_build_object('target',coord,'group',group_a));
+ testlink:=lab_cup.church('church_invite',jsonb_build_object('group',group_a));
+ perform set_config('request.jwt.claim.sub',b::text,true);
+ if group_a not in(select lab_cup.managed_groups()) or group_b in(select lab_cup.managed_groups()) then raise exception 'Área incorreta do coordenador'; end if;
+ denied:=false;
+ begin
+  perform lab_cup.church('church_invite',jsonb_build_object('group',group_a));
+ exception when raise_exception then denied:=true;
+ end;
+ if not denied then raise exception 'Convite gerado por terceiro'; end if;
+ perform set_config('request.jwt.claim.sub',d::text,true);
+ perform lab_cup.church('church_accept',testlink);
+ perform lab_cup.church('church_accept',testlink);
+ if not exists(select 1 from public.reading_group_members where group_id=group_a and user_id=d and role='member')
+ or exists(select 1 from lab_cup.memberships where user_id=d) then raise exception 'Entrada por link incorreta'; end if;
+ perform set_config('request.jwt.claim.sub',a::text,true);
+ perform lab_cup.church('church_revoke',jsonb_build_object('group',group_a));
+ perform set_config('request.jwt.claim.sub',e::text,true);
+ denied:=false;
+ begin
+  perform lab_cup.church('church_accept',testlink);
+ exception when raise_exception then denied:=true;
+ end;
+ if not denied then raise exception 'Link cancelado ainda aceito'; end if;
+ perform lab_cup.church('church_create','{"names":["Independente Teste"]}');
+ select id into strict group_a from public.reading_groups where owner_id=e;
+ testlink:=lab_cup.church('church_invite',jsonb_build_object('group',group_a));
+ update lab_cup.gc_links set expires_at=now()-interval '1 day' where group_id=group_a;
+ perform set_config('request.jwt.claim.sub',b::text,true);
+ denied:=false;
+ begin
+  perform lab_cup.church('church_accept',testlink);
+ exception when raise_exception then denied:=true;
+ end;
+ if not denied then raise exception 'Link expirado aceito'; end if;
+ perform lab_cup.church('church_available','{"available":true}');
+ perform set_config('request.jwt.claim.sub',a::text,true);
+ perform lab_cup.church('church_leader',jsonb_build_object('group',group_b,'target',coord));
+ if not exists(select 1 from public.reading_group_members where group_id=group_b and user_id=b and role='leader') then raise exception 'Líder não cadastrado'; end if;
+ perform lab_cup.church('church_home','{}');
+ perform set_config('request.jwt.claim.sub','',true);
+end
+$test$;
+
+rollback;
+
+\echo cup_dashboard.sql
+begin;
+-- Run only on the disposable Supabase DB within the runner's rollback.
+do $test_dashboard$
+declare
+ pastor uuid:=gen_random_uuid(); coordinator uuid:=gen_random_uuid(); reader_id uuid:=gen_random_uuid();
+ ch_id uuid:=gen_random_uuid(); ga uuid:=gen_random_uuid(); gb uuid:=gen_random_uuid();
+ result jsonb; section_key text;
+begin
+ insert into auth.users(id) values(pastor),(coordinator),(reader_id);
+ insert into lab_cup.players(user_id,alias,country)
+ select u,'Painel '||left(u::text,8),'BR' from unnest(array[pastor,coordinator,reader_id]) u;
+ insert into lab_cup.churches(id,name,verified) values(ch_id,'Painel '||ch_id::text,true);
+ insert into lab_cup.memberships(user_id,church_id,role)
+ values (pastor,ch_id,'pastor'),(coordinator,ch_id,'coordinator'),(reader_id,ch_id,'member');
+ insert into public.reading_groups(id,name,owner_id,competition_opt_in)
+ values (ga,'Equipe A',pastor,true),(gb,'Equipe B',pastor,false);
+ insert into lab_cup.teams(group_id,church_id,coordinator_id)
+ values(ga,ch_id,coordinator),(gb,ch_id,null);
+ insert into public.reading_group_members(group_id,user_id,role)
+ values(ga,coordinator,'member'),(ga,reader_id,'member'),(gb,reader_id,'member') on conflict do nothing;
+ insert into public.lab_game_runs(user_id,started_on,status,completed_days)
+ values(reader_id,lab_cup.today(),'active',1);
+ perform set_config('request.jwt.claim.sub',pastor::text,true);
+ result:=lab_cup.dashboard('dashboard_home','{}');
+ if result->>'members' is distinct from '3' or result->>'count' is distinct from '2'
+    or result->>'league' is distinct from '1' or result#>>'{totals,today}' is distinct from '1'
+    or result#>>'{totals,readings}' is distinct from '1' or result::text like '%'||reader_id::text||'%'
+    or result::text like '%'||coordinator::text||'%' then
+  raise exception 'Painel geral ou privacidade incorretos %',result;
+ end if;
+ select el->>'id' into strict section_key from jsonb_array_elements(result->'sectors') el where el->>'id'<>'none';
+ result:=lab_cup.dashboard('dashboard_home',jsonb_build_object('church',ch_id,'coord',section_key));
+ if result->>'count' is distinct from '1' or result#>>'{groups,0,id}' is distinct from ga::text then
+  raise exception 'Filtro da coordenação incorreto %',result;
+ end if;
+ perform set_config('request.jwt.claim.sub',coordinator::text,true);
+ result:=lab_cup.dashboard('dashboard_home',jsonb_build_object('group',gb));
+ if result->>'count' is distinct from '0' or result->>'members' is distinct from '0' or result::text like '%Equipe B%' then
+  raise exception 'O coordenador acessou um GC alheio';
+ end if;
+ update lab_cup.players set active=false where user_id=reader_id;
+ result:=lab_cup.dashboard('dashboard_home',jsonb_build_object('group',ga));
+ if result->>'totals' is not null or result->>'members' is distinct from '2' then
+  raise exception 'Sujeitos não inscritos ou resultados de grupos pequenos no painel %',result;
+ end if;
+ perform set_config('request.jwt.claim.sub',reader_id::text,true);
+ result:=lab_cup.dashboard('dashboard_home','{}');
+ if result->'churches' is distinct from '[]'::jsonb or result->>'count' is distinct from '0' then
+  raise exception 'Leitor comum acessou painel de gestão';
+ end if;
+end $test_dashboard$;
+
+rollback;
+
+\echo cup_duels.sql
+begin;
+-- Run in the disposable auth fixture. The quiz is scored only once, by the server.
+do $duel_test$
+declare
+ a uuid:=gen_random_uuid(); b uuid:=gen_random_uuid(); c uuid:=gen_random_uuid();
+ dt date:=lab_cup.today(); opponent uuid; g jsonb; game uuid; msg jsonb; choice int; vulnerable boolean;
+begin
+ if has_table_privilege('authenticated','lab_cup.matches','select') or
+    has_function_privilege('authenticated','lab_cup.make_question(uuid,uuid,text[])','execute') then
+  raise exception 'Duel answer keys must be private';
+ end if;
+ insert into auth.users(id) values(a),(b),(c);
+ insert into lab_cup.players(user_id,alias,country,state,city)
+ select x,'Duelo '||left(x::text,8),'BR','PR','Cidade'||a::text from unnest(array[a,b,c]) x;
+ insert into public.lab_game_runs(user_id,started_on,status,completed_days) values(a,dt,'active',1),(b,dt,'active',1);
+ insert into public.lab_game_chapter_checks(run_id,day_number,chapter_id,read_on,confirmed_at)
+ select r.id,1,'1:1',dt,now() from public.lab_game_runs r where r.user_id in (a,b);
+ perform set_config('request.jwt.claim.sub',a::text,true);
+ select public_id into opponent from lab_cup.players where user_id=b;
+ g:=lab_cup.duels('duel_offer',jsonb_build_object('opponent',opponent,'scope','city','period','day','start',dt));
+ game:=(g->>'id')::uuid;
+ if game is null or g->>'status'<>'offered' then raise exception 'Missing duel'; end if;
+ perform set_config('request.jwt.claim.sub',c::text,true);
+ vulnerable:=true;
+ begin
+  perform lab_cup.duels('duel_show',jsonb_build_object('id',game));
+ exception when raise_exception then vulnerable:=false;
+ end;
+ if vulnerable then raise exception 'Unrelated player saw duel'; end if;
+ perform set_config('request.jwt.claim.sub',b::text,true);
+ if jsonb_array_length(public.lab_cup('duel_home','{}')->'games')<>1 then raise exception 'Inbox missing';end if;
+ g:=lab_cup.duels('duel_accept',jsonb_build_object('id',game));
+ if g->>'status'<>'playing' or (g->'question') ?| array['why','answer'] or jsonb_array_length(g->'question'->'options')<>4 then
+  raise exception 'Invalid duel state, or leaked answer';
+ end if;
+ for i in 1..2 loop
+  select (question->>'answer')::int into choice from lab_cup.matches where id=game;
+  msg:=jsonb_build_object('id',game,'key',g->'question'->>'key','pick',choice);
+  g:=lab_cup.duels('duel_answer',msg);
+  if g->>'status'<>'waiting' or g->>'question' is not null then raise exception 'Early reveal'; end if;
+  vulnerable:=true;
+  begin
+   perform lab_cup.duels('duel_answer',msg);
+  exception when raise_exception then vulnerable:=false;
+  end;
+  if vulnerable then raise exception 'Repeated answer accepted'; end if;
+  perform set_config('request.jwt.claim.sub',a::text,true);
+  if i=2 then msg:=msg||jsonb_build_object('pick',(choice+1)%4); end if;
+  g:=lab_cup.duels('duel_answer',msg);
+  if i=1 and (g->>'round')::int<>2 then raise exception 'Duel must continue'; end if;
+  perform set_config('request.jwt.claim.sub',b::text,true);
+ end loop;
+ if not exists(select 1 from lab_cup.duel_wins where winner=b and loser=a and scope='city') then raise exception 'Winner not recorded'; end if;
+ for i in 1..5 loop
+  g:=lab_cup.duels('duel_quiz','{}');
+  if (g->'question') ?| array['why','answer'] then raise exception 'Quiz key leak'; end if;
+  select (question->>'answer')::int into choice from lab_cup.quiz_sessions where user_id=b and day=dt;
+  g:=lab_cup.duels('duel_mark',jsonb_build_object('pick',choice,'key',g->'question'->>'key'));
+ end loop;
+ if not exists(select 1 from lab_cup.quiz_results where user_id=b and day=dt and correct=5) then raise exception 'Invalid quiz total'; end if;
+end $duel_test$;
+
+rollback;
+
+\echo cup_points.sql
+begin;
+-- Isolated SQL smoke test only. The parent runner opens and rolls back a transaction.
+do $test_points$
+declare
+ d date:=(statement_timestamp() at time zone 'America/Sao_Paulo')::date-3;
+ tm timestamptz:=(d::timestamp+interval '12 hours') at time zone 'America/Sao_Paulo';
+ a uuid:=gen_random_uuid(); b uuid:=gen_random_uuid(); c uuid:=gen_random_uuid(); extra uuid:=gen_random_uuid();
+ g uuid:=gen_random_uuid(); church uuid:=gen_random_uuid(); va uuid:=gen_random_uuid(); vb uuid:=gen_random_uuid();
+ video_code text; study_code text; row1 record; row2 record;
+begin
+ if has_function_privilege('authenticated','lab_cup.daily(date,date)','execute')
+    or has_function_privilege('anon','lab_cup.collective(date,date,text)','execute')
+    or has_table_privilege('authenticated','lab_cup.slots','select')
+ then raise exception 'raw scoring should be private'; end if;
+ insert into auth.users(id) values (a),(b),(c),(extra);
+ insert into lab_cup.players(user_id,alias,country,state,city,joined_at,active)
+ select u,'Pontos '||left(u::text,8),'BR','PR','Maringá',tm-interval '10 days',true
+ from unnest(array[a,b,c,extra]) u;
+ insert into public.reading_groups(id,name,owner_id,competition_opt_in)
+ values(g,'Pontos CI',a,true);
+ insert into public.reading_group_members(group_id,user_id,role,joined_at)
+ values(g,a,'leader',tm),(g,b,'member',tm),(g,c,'member',tm)
+ on conflict(group_id,user_id) do update set joined_at=excluded.joined_at;
+ insert into lab_cup.churches(id,name,verified) values (church,'Pontos '||church::text,true);
+ insert into lab_cup.memberships(user_id,church_id,role,joined_at)
+ values (a,church,'pastor',tm),(b,church,'member',tm),(c,church,'member',tm);
+ insert into public.lab_game_runs(user_id,started_on,status,completed_days,finished_on)
+ values(a,d,'failed',1,d+1),(c,d+1,'failed',0,d+2);
+ insert into public.lab_v2_runs(id,user_id,plan_length,status,started_at,finished_at)
+ values (va,a,365,'failed',tm-interval '1 hour',tm+interval '52 hours'),
+        (vb,b,365,'failed',tm-interval '26 hours',tm+interval '1 hour');
+ insert into public.lab_v2_stages(run_id,day_number,activated_at,completed_at,late_penalty)
+ values (va,1,tm-interval '1 hour',tm,0),(va,2,tm+interval '23 hours',tm+interval '48 hours',3),
+        (vb,1,tm-interval '25 hours',tm,3);
+ select video_key into video_code from public.lab_game_video_resources limit 1;
+ select study_key into study_code from public.lab_v2_study_catalog limit 1;
+ if video_code is null or study_code is null then raise exception 'Test requires one seeded study and video'; end if;
+ insert into public.lab_v2_video_rewards(run_id,video_key,confirmed_at,awarded_xp) values(va,video_code,tm,5);
+ insert into public.lab_game_video_rewards(user_id,video_key,confirmed_at,awarded_xp) values(a,video_code,tm,5);
+ insert into public.lab_v2_study_rewards(run_id,study_key,study_unit_key,confirmed_at,awarded_xp)
+ values(va,study_code,'fixture:cup-points-01',tm,15);
+ insert into lab_cup.quiz_results(user_id,day,correct) values (a,d,5),(b,d,3);
+ select * into strict row1 from lab_cup.daily(d,d) s where s.user_id=a;
+ select * into strict row2 from lab_cup.daily(d,d) s where s.user_id=b;
+ if row1.points<>180 or row1.on_time<>1 or row1.video<>1 or row2.points<>115 or row2.on_time<>0 then
+   raise exception 'Expected complete and late days, received %, %',row1,row2;
+ end if;
+ if exists (select 1 from lab_cup.daily(d+1,d+1) s where s.user_id in(a,b,c)) then
+   raise exception 'Partial or out-of-window days must not count'; end if;
+ select * into strict row1 from lab_cup.collective(d,d,'gc') s where s.entity_id=g;
+ select * into strict row2 from lab_cup.collective(d,d,'church') s where s.entity_id=church;
+ if row1.members<>3 or row1.readers<>2 or row1.participation<>66.67 or row1.streak<>66.67 or row1.accuracy<>53.33 or row1.studies<>33.33
+   or row1.score<>61.33 or row1.score<>row2.score then raise exception 'Team weights mismatch %, %',row1,row2; end if;
+ insert into public.reading_group_members(group_id,user_id,role,joined_at) values(g,extra,'member',tm);
+ select * into strict row1 from lab_cup.collective(d,d+2,'gc') s where s.entity_id=g;
+ if row1.members<>3 or row1.participation<>33.33 or row1.streak<>22.22 then
+   raise exception 'Opening roster or interrupted streak mismatch %',row1; end if;
+ select * into strict row1 from lab_cup.collective(lab_cup.start_day('all',d),d+2,'gc') s where s.entity_id=g;
+ if row1.members<>4 or row1.participation<>25 then
+   raise exception 'Lifetime board should remain open for new members %',row1; end if;
+ update lab_cup.players set active=false where user_id=a;
+ select * into strict row1 from lab_cup.collective(d,d,'gc') s where s.entity_id=g;
+ if row1.members<>2 or row1.readers<>1 or row1.participation<>33.33 then
+   raise exception 'Opt out did not remove scores, or silently improved denominator %',row1; end if;
+end
+$test_points$;
+
+rollback;
+
+\echo cup_scale.sql
+begin;
+-- Disposable DB only. Validate the last mobile page for a large church and a GC of 40.
+do $scale$
+declare
+ manager_id uuid:=gen_random_uuid(); church_key uuid:=gen_random_uuid(); first_gc uuid;
+ reader_ids uuid[]; payload jsonb; denied boolean:=false;
+begin
+ insert into auth.users(id) values(manager_id);
+ insert into lab_cup.churches(id,name,verified) values(church_key,'Igreja teste de escala',true);
+ insert into lab_cup.memberships(user_id,church_id,role) values(manager_id,church_key,'pastor');
+ perform set_config('request.jwt.claim.sub',manager_id::text,true);
+ select jsonb_build_object('names',jsonb_agg('Grupo '||lpad(i::text,3,'0'))) into payload from generate_series(1,250) i;
+ begin
+  perform public.lab_cup('church_create',jsonb_build_object('names',(payload->'names')||'["Grupo 251"]'::jsonb));
+ exception when raise_exception then denied:=true;
+ end;
+ if not denied then raise exception 'Batch limit missing'; end if;
+ perform public.lab_cup('church_create',payload);
+ if (select count(*) from lab_cup.managed_groups())<>250 then raise exception 'Missing managed teams'; end if;
+ update public.reading_groups set competition_opt_in=true where owner_id=manager_id;
+ select id into strict first_gc from public.reading_groups where owner_id=manager_id and name='Grupo 001';
+ select array_agg(gen_random_uuid()) into reader_ids from generate_series(1,787);
+ insert into auth.users(id) select unnest(reader_ids);
+ insert into lab_cup.players(user_id,alias,country) select u,'Leitor '||ord,'BR' from unnest(reader_ids) with ordinality as r(u,ord);
+ insert into public.reading_group_members(group_id,user_id,role)
+ select g.id,r.u,'member' from unnest(reader_ids) with ordinality as r(u,ord)
+ join public.reading_groups g on g.owner_id=manager_id
+ and g.name='Grupo '||lpad((case when ord<=40 then 1 else 2+(ord-41)/3 end)::text,3,'0');
+ insert into public.lab_game_runs(user_id,started_on,status,completed_days)
+ values(reader_ids[1],lab_cup.today(),'active',1);
+ payload:=public.lab_cup('board',jsonb_build_object('scope','church_teams','period','month','context',church_key,'page',62,'size',4));
+ if payload->>'total' is distinct from '250' or jsonb_array_length(payload->'entries')<>2
+ or payload#>>'{entries,1,name}' is distinct from 'Grupo 250' then raise exception 'Large league last page %',payload; end if;
+ perform set_config('request.jwt.claim.sub',reader_ids[1]::text,true);
+ payload:=public.lab_cup('board',jsonb_build_object('scope','gc','period','month','context',first_gc,'page',9,'size',4));
+ if payload->>'total' is distinct from '40' or jsonb_array_length(payload->'entries')<>4 or payload#>>'{mine,place}' is distinct from '1'
+ or payload#>>'{mine,page}' is distinct from '0' then raise exception 'Wrong GC placement %',payload; end if;
+end $scale$;
+
+rollback;

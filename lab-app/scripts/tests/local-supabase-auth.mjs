@@ -2,6 +2,7 @@
  * Free local-only GoTrue/PostgREST P0 smoke, against ephemeral Docker Supabase.
  * Uses fake example.test accounts. Never read production env or hosted credentials.
  */
+import {spawnSync} from "node:child_process";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import {createClient} from "@supabase/supabase-js";
@@ -15,6 +16,13 @@ const service=kv.SERVICE_ROLE_KEY||kv.SECRET_KEY;
 assert.ok(url?.startsWith("http://127.0.0.1:")||url?.startsWith("http://localhost:"),
  "Refusing to exercise a Supabase API outside localhost");
 assert.ok(anon&&service,"Supabase local keys unavailable");
+if(process.env.GITHUB_ACTIONS==="true"){
+ const test=spawnSync("docker",["exec","-i","supabase_db_labgame-free-ci","psql","-U","postgres","-d","postgres","-v","ON_ERROR_STOP=1"],{
+  input:readFileSync(new URL("./cup-smoke.sql",import.meta.url)),encoding:"utf8"
+ });
+ console.log(test.stdout);
+ if(test.status!==0)throw Error(test.stderr||"Falha nos campeonatos");
+}
 const opts={auth:{autoRefreshToken:false,persistSession:false,detectSessionInUrl:false}};
 const admin=createClient(url,service,opts);
 const userClient=()=>createClient(url,anon,opts);
@@ -56,6 +64,22 @@ try{
   assert.ifError(error); assert.ok(data?.session?.access_token);
   assert.equal(data.user.email,email);
  }
+ const competition=async(client,p_action,p_data={})=>{
+  const {data,error}=await client.rpc("lab_cup",{p_action,p_data});
+  assert.ifError(error);return data;
+ };
+ assert.ok((await userClient().rpc("lab_cup",{p_action:"home",p_data:{}})).error);
+ for(const [client,alias] of [[a,"Dia"],[b,"Noite"]]){
+  await competition(client,"enroll",{consent:true,alias,state:"PR",country:"BR",city:"Maringá"});
+ }
+ const both=await competition(a,"board",{scope:"world",period:"month",size:1});
+ assert.equal(both.total,2);
+ assert.equal(both.entries.length,1);
+ assert.ok(!JSON.stringify(both).includes(ids[1]));
+ assert.equal((await competition(b,"home")).me.alias,"Noite");
+ await competition(b,"withdraw");
+ assert.equal((await competition(a,"board",{scope:"state",period:"month"})).total,1);
+ console.log("PASS: authenticated Cup, private IDs, pagination and instant opt-out");
  const {data:sessionA,error:errA}=await a.auth.getUser();
  assert.ifError(errA); assert.equal(sessionA.user.id,ids[0]);
  const {data:sessionB,error:errB}=await b.auth.getUser();
