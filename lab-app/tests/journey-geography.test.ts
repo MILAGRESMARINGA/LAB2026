@@ -25,12 +25,13 @@ describe('Mapa único, contexto e calendário',()=>{
   expect(chapterJourneyContext({book:'Efésios',chapter:1})).toMatchObject({name:'Éfeso',kind:'destinatários'});
   expect(chapterJourneyContext({book:'Efésios',chapter:1}).detail).toContain('não indica necessariamente');
  });
- it('mantém a trilha como padrão e o mapa como exploração opcional',()=>{
+ it('abre a trilha e oferece o atlas sem seletor de simulação',()=>{
   const html=renderToStaticMarkup(createElement(ChallengeJourney,{plan:createGamePlan(),game:null,totalXP:0,preview:true,onStart:()=>{}}));
-  expect(html).toContain('lab-quest-steps');
-  expect(html).toContain('EXPLORAR MAPA ILUSTRADO');
-  expect(html).toContain('VER MAPA COMPLETO');
+  expect(html).toContain('data-layout="trail"');
+  expect(html).toContain('Mapa 3D');
   expect(html).not.toContain('Mapa das etapas da Jornada');
+  expect(html.match(/data-trail-day=/g)).toHaveLength(7);
+  expect(html).not.toContain('Dia de teste');
  });
  it('separa a regra anterior da nova e não apresenta um relógio inventado',()=>{
   const old=renderToStaticMarkup(createElement(JourneyRules,{mode:'legacy'}));
