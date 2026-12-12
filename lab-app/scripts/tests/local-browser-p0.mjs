@@ -27,6 +27,22 @@ async function enter(page,address){
 }
 async function checkAtlas(page,screen){
  await selectTab(page,"Jornada");
+ const trail=page.getByRole("region",{name:"Trilha de leitura",exact:true});
+ await trail.waitFor();
+ const cta=trail.getByTestId("trail-read");
+ await cta.waitFor();
+ const startBox=await cta.boundingBox();
+ assert.ok(startBox&&startBox.height>=55&&startBox.y>=0&&startBox.y+startBox.height<=page.viewportSize().height,"Daily reading must be large and visible");
+ assert.equal(await page.locator("[data-trail-day]").count(),7);
+ assert.equal(await page.locator(".journey-world").count(),0);
+ await page.screenshot({path:"/tmp/labgame-ux/trail-"+screen+".png"});
+ await page.getByRole("button",{name:"Opções",exact:true}).click();
+ await page.getByRole("button",{name:/Simplificado/}).click();
+ await page.locator('[data-layout="simple"]').waitFor();
+ await page.getByTestId("trail-read").waitFor();
+ await page.getByRole("button",{name:"Opções",exact:true}).click();
+ await page.getByRole("button",{name:/^Trilha/}).click();
+ await page.getByTestId("switch-atlas").click();
  const atlas=page.getByRole("region",{name:"Mapa das etapas da Jornada"});
  await atlas.waitFor();
  assert.equal(await atlas.locator("button[data-week-day]").count(),7);
@@ -39,6 +55,9 @@ async function checkAtlas(page,screen){
  await page.getByRole("dialog",{name:"Meus baús"}).getByText("0 de 66 livros completos").waitFor();
  await page.getByRole("button",{name:"Fechar",exact:true}).click();
  await page.screenshot({path:"/tmp/labgame-ux/atlas-"+screen+".png"});
+ await page.getByRole("button",{name:"Ver trilha",exact:true}).click();
+ await trail.waitFor();
+ await page.getByTestId("trail-read").waitFor();
  await selectTab(page,"Perfil");
 }
 try{
@@ -108,4 +127,3 @@ try{
  if(secondId)await admin.auth.admin.deleteUser(secondId).catch(()=>undefined);
  if(userId)await admin.auth.admin.deleteUser(userId).catch(()=>undefined);
 }
-

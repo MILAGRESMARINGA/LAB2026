@@ -1,7 +1,7 @@
 import {useCallback,useEffect,useMemo,useState} from "react";
 import {BookOpen,CheckCircle2,Crown,Flame,RotateCcw,ShieldCheck,Trophy} from "lucide-react";
 import {createNextGamePlan} from "../domain/game-plan-next";
-import {BiblicalWorldMap} from "./BiblicalWorldMap";
+import {JourneyHome} from "./JourneyHome";
 import type {BibleProjectResource} from "../domain/bibleproject";
 import {CHAPTERS} from "../domain/canon";
 import {brazilianLeapDayStartAvailable} from "../domain/journey-plan-eligibility";
@@ -13,7 +13,7 @@ import {
  type JourneyV2Chapter,type JourneyV2State,type JourneyV2Length
 } from "../features/journey-v2";
 
-type Props={userId:string;onVideo?:(resource:BibleProjectResource,book:string)=>void;onState?:(state:JourneyV2State|null)=>void};
+type Props={onStudy?:()=>void;userId:string;onVideo?:(resource:BibleProjectResource,book:string)=>void;onState?:(state:JourneyV2State|null)=>void};
 const dateBR=(iso:string)=>{
  const dt=new Date(iso);
  return new Intl.DateTimeFormat("pt-BR",{
@@ -30,7 +30,7 @@ const chapterName=(id:string)=>{
  const c=CHAPTERS.find(c=>c.id===id);
  return c?c.book+" "+c.chapter:id;
 };
-export function JourneyV2Panel({userId,onState,onVideo}:Props){
+export function JourneyV2Panel({userId,onState,onVideo,onStudy}:Props){
  const [readerOpened,setReaderOpened]=useState(false);
  const [game,setGame]=useState<JourneyV2State|null>(null);
  const [chapters,setChapters]=useState<JourneyV2Chapter[]>([]);
@@ -112,10 +112,10 @@ export function JourneyV2Panel({userId,onState,onVideo}:Props){
  },[game?.run_id,game?.stage]);
  if(loading)return <section className="game-panel" aria-live="polite"><p className="muted">Carregando Jornada V2 protegida...</p></section>;
  return <section className={`game-panel journey-v2 journey-viewport${readerOpened?' is-reading':''}`} aria-label="Jornada Bíblica V2">
-  {!readerOpened&&game&&<div className="journey-mini-status" aria-label="Estado da jornada"><span aria-label={`${confirmedCount} de ${todayChapters.length} capítulos confirmados`}>📖 {confirmedCount}/{todayChapters.length}</span><span aria-label={`${game.remaining_lives_this_month} vidas`}>♥ {game.remaining_lives_this_month}</span>{stageFinished&&<span>✓ {canNext?'Liberada':countdown??'Concluída'}</span>}</div>}
-  {!readerOpened&&<><BiblicalWorldMap onVideo={onVideo} stage={mapStage} completedStages={game?.completed_stages??0} chapters={chapters} plan={overviewPlan} onRead={()=>{setReaderOpened(true);if(newStage)void process(()=>activateJourneyV2(game!.run_id,1));else if(canNext)next()}} readingAvailable={!game||(game.status==="active"&&(!stageFinished||canNext))} completedMessage="Etapa concluída. Aguarde o relógio para continuar."/>
+  {!readerOpened&&game&&<div className="journey-mini-status" aria-label="Estado da jornada"><span aria-label={`${confirmedCount} de ${todayChapters.length} capítulos confirmados`}>📖 {confirmedCount}/{todayChapters.length}</span><span aria-label={`${game.remaining_lives_this_month} vidas`}>♥ {game.remaining_lives_this_month}</span>{!stageFinished&&countdown&&<span role="timer">{normal!==null&&now>=normal?"Carência":"Restam"} {countdown}</span>}{stageFinished&&<span>✓ {canNext?'Liberada':countdown??'Concluída'}</span>}</div>}
+  {!readerOpened&&<><JourneyHome onStudy={onStudy} onVideo={onVideo} stage={mapStage} completedStages={game?.completed_stages??0} chapters={chapters} plan={overviewPlan} onRead={()=>{setReaderOpened(true);if(newStage)void process(()=>activateJourneyV2(game!.run_id,1));else if(canNext)next()}} readingAvailable={!game||(game.status==="active"&&(!stageFinished||canNext))} completedMessage={game?.status==="failed"?"Tentativa encerrada. Inicie uma nova jornada.":game?.status==="completed"?"Você concluiu a Bíblia!":canNext?"Próxima etapa liberada.":"Etapa concluída. Aguarde o relógio para continuar."}/>
 </>}
-  {readerOpened&&<button className="secondary-cta" onClick={()=>setReaderOpened(false)}>← Voltar ao mapa</button>}
+  {readerOpened&&<button className="secondary-cta" onClick={()=>setReaderOpened(false)}>← Voltar à jornada</button>}
   {error&&<p role="alert" className="feedback-message">{error}</p>}
   {canChooseLeapPlan&&(!game||game.status!=="active")&&
    <fieldset className="v2-consent" aria-label="Escolher a duração do plano">

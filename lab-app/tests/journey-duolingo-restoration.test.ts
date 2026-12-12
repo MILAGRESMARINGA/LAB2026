@@ -23,6 +23,10 @@ describe("Jornada integrada ao atlas",()=>{
    await act(async()=>{root.render(React.createElement(ChallengeJourney,{
     plan:createGamePlan(),game:null,totalXP:0,preview:true,onStart:start
    }))});
+   expect(container.querySelector('[data-layout="trail"]')).not.toBeNull();
+   expect(container.querySelectorAll('[data-trail-day]')).toHaveLength(7);
+   expect(container.querySelector('.journey-world')).toBeNull();
+   await click('[data-testid="switch-atlas"]');
    expect(container.querySelector('.journey-world[data-view-mode="episode"]')).not.toBeNull();
    expect(container.querySelectorAll("button[data-week-day]")).toHaveLength(7);
    expect(container.querySelectorAll('button[data-week-day][aria-disabled="true"]')).toHaveLength(6);

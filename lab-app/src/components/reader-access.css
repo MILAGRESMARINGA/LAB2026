@@ -1,0 +1,77 @@
+.bible-reader .bible-reader-header {
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: center;
+}
+.bible-reader .reader-font-controls,
+.bible-reader .reader-voice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.bible-reader .reader-font-controls span {
+  font-size: 15px;
+  color: #f5faff;
+  white-space: nowrap;
+}
+.bible-reader .reader-font-controls button,
+.bible-reader .reader-voice button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 46px;
+  min-height: 46px;
+  border-radius: 12px;
+  border: 1px solid #acc6cc;
+  color: #fff;
+  background: #213f4d;
+  font: 700 16px/1.25 system-ui, sans-serif;
+  cursor: pointer;
+}
+.bible-reader .reader-voice button { padding: 8px 12px; }
+.bible-reader .reader-voice button:first-child {
+  color: #142b1d;
+  background: #c6ee6e;
+  border-color: #d1fa7f;
+}
+.bible-reader .bible-reader-header button svg { width: 20px; height: 20px; }
+.bible-reader .bible-reader-header button:disabled {
+  background: #21323b;
+  color: #a9bbc4;
+  border-color: #718489;
+  cursor: default;
+}
+.bible-reader .reader-voice small { color: #fff3b6; font-size: 15px; }
+.bible-reader :is(button,select,.bible-verse-scroll):focus-visible {
+  outline: 3px solid #ffdd82;
+  outline-offset: 2px;
+}
+.bible-reader .bible-verse-scroll {
+  color: #f8fbfc;
+  background: #10252d;
+  line-height: 1.7;
+}
+.bible-reader .bible-verse-scroll .bible-verse {
+  color: #f8fbfc;
+  font-size: inherit;
+  line-height: inherit;
+  overflow-wrap: anywhere;
+}
+.bible-reader .bible-verse-scroll .bible-jesus-words { color: #ffafa9; }
+.bible-reader .reader-scroll-hint { font-size: 15px; color: #dbedf1; }
+.bible-reader .strong-open-button,
+.bible-reader .reader-editions select,
+.bible-reader .reader-editions button,
+.bible-reader .reader-confirm { min-height: 46px; }
+@media(max-width: 560px) {
+  .bible-reader .bible-reader-header { gap: 6px; }
+  .bible-reader .reader-voice { order: 2; }
+  .bible-reader .reader-font-controls { margin-left: auto; }
+  .bible-reader .bible-comparison-row { grid-template-columns: minmax(0,1fr); }
+}
+@media(max-height: 560px) {
+  .bible-reader.journey-reader { overflow-y: auto; }
+  .bible-reader.journey-reader .bible-verse-scroll { min-height: 12rem; }
+}
