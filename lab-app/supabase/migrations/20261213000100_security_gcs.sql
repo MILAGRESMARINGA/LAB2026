@@ -222,6 +222,7 @@ begin
      where (g.owner_id=me or t.church_id=ch) and lower(regexp_replace(btrim(g.name),'[[:space:]]+',' ','g'))=lower(regexp_replace(title,'[[:space:]]+',' ','g'))) then raise exception 'Já existe um GC com esse nome nesta igreja.'; end if;
    insert into public.reading_groups(name,owner_id) values(title,me) returning id into grp;
    insert into lab_cup.teams(group_id,church_id) values(grp,ch);
+   if my_role='leader' then insert into public.reading_group_members(group_id,user_id,role) values(grp,me,'leader'); end if;
   end loop;
  elsif p_action='church_link' then
   if ch is null or not exists(select 1 from public.reading_groups where id=grp and owner_id=me)
