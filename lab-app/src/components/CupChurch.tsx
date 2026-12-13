@@ -180,7 +180,7 @@ export function CupChurch({onChange}:{onChange:()=>void}){
     if(next)apply("role",{target:m.id,role:next},"Função atualizada.","Confirmar "+e.target.selectedOptions[0].text+" para "+m.label+"?");
    }}>
     <option value="">Selecione</option>{m.available&&<option value="leader">Nomear líder de GC</option>}{m.available&&<option value="coordinator">Nomear coordenador</option>}
-    {m.role==="coordinator"&&<option value="member">Retirar coordenação</option>}{m.available&&<option value="pastor">Conceder gestão da igreja</option>}
+    {m.role==="coordinator"&&<option value="member">Retirar coordenação</option>}
     <option value="remove">Remover da igreja</option>
    </select></label>}</>;
  }
