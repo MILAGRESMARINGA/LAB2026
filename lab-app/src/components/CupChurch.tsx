@@ -214,7 +214,7 @@ export function CupChurch({onChange}:{onChange:()=>void}){
      <p>Você pode jogar individualmente, participar de um GC ou solicitar vínculo com sua igreja.</p>
      <label>Nome de apresentação<input maxLength={60} value={label} onChange={e=>setLabel(e.target.value)}/></label>
      <label>Igreja e cidade<input maxLength={100} value={search} placeholder="Ex. CIA Maringá" onChange={e=>{setSearch(e.target.value);setResults(undefined)}}/></label>
-     <button type="button" className="cup-primary" disabled={search.trim().length<2} onClick={()=>void run(async()=>setResults(await cup<{id:string;name:string}[]>("church_find",{name:search})))}>Localizar igreja</button>
+     <button type="button" className="cup-primary" disabled={search.trim().length<2} onClick={()=>void run(async()=>setResults(await cup<ChurchResult[]>("church_find",{name:search})))}>Localizar igreja</button>
      {results&&<>
       {label.trim().length<2&&<p>Preencha seu nome para solicitar o vínculo.</p>}
       <Pages items={results} empty="Nenhuma igreja encontrada. Tente parte do nome." render={c=><><strong>{c.name}</strong><small>{[c.city,c.neighborhood,c.pastor&&"Pr. "+c.pastor].filter(Boolean).join(" · ")}</small>
