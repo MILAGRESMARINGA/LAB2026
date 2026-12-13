@@ -84,7 +84,7 @@ declare
 begin
  insert into auth.users(id,raw_app_meta_data) values(a,'{}'),(b,'{}'),(d,'{}'),(e,'{}'),(v_admin,'{"labgame_orchestrator_admin":true}');
  perform set_config('request.jwt.claim.sub',a::text,true);
- perform lab_cup.church('church_request','{"name":"Teste hierarquia LAB","label":"Gestor"}');
+ perform lab_cup.church('church_request','{"name":"Teste hierarquia LAB","label":"Gestor","city":"Maringá","state":"PR","neighborhood":"Centro","pastor":"Pastor Teste","address":"Rua Teste, 100"}');
  select id into strict req_id from lab_cup.church_requests where applicant=a;
  perform set_config('request.jwt.claim.sub',b::text,true);
  denied:=false;
@@ -139,21 +139,47 @@ begin
  exception when raise_exception then denied:=true;
  end;
  if not denied then raise exception 'Link cancelado ainda aceito'; end if;
- perform lab_cup.church('church_create','{"names":["Independente Teste"]}');
- select id into strict group_a from public.reading_groups where owner_id=e;
- testlink:=lab_cup.church('church_invite',jsonb_build_object('group',group_a));
- update lab_cup.gc_links set expires_at=now()-interval '1 day' where group_id=group_a;
- perform set_config('request.jwt.claim.sub',b::text,true);
+ denied:=false;
+ begin
+  perform lab_cup.church('church_create','{"names":["Independente Teste"]}');
+ exception when raise_exception then denied:=true; end;
+ if not denied then raise exception 'Usuário sem aprovação criou GC'; end if;
+ perform set_config('request.jwt.claim.sub',a::text,true);
+ testlink:=lab_cup.church('church_invite',jsonb_build_object('group',group_b));
+ update lab_cup.gc_links set expires_at=now()-interval '1 day' where group_id=group_b;
+ perform set_config('request.jwt.claim.sub',e::text,true);
  denied:=false;
  begin
   perform lab_cup.church('church_accept',testlink);
  exception when raise_exception then denied:=true;
  end;
  if not denied then raise exception 'Link expirado aceito'; end if;
+ perform set_config('request.jwt.claim.sub',b::text,true);
  perform lab_cup.church('church_available','{"available":true}');
  perform set_config('request.jwt.claim.sub',a::text,true);
  perform lab_cup.church('church_leader',jsonb_build_object('group',group_b,'target',coord));
  if not exists(select 1 from public.reading_group_members where group_id=group_b and user_id=b and role='leader') then raise exception 'Líder não cadastrado'; end if;
+ perform set_config('request.jwt.claim.sub',e::text,true);
+ perform lab_cup.church('church_request',jsonb_build_object('target',ch,'label','Candidato pastor'));
+ select id into strict req_id from lab_cup.church_requests where applicant=e;
+ perform set_config('request.jwt.claim.sub',a::text,true);
+ perform lab_cup.church('church_review',jsonb_build_object('target',req_id,'approve',true));
+ select handle into strict coord from lab_cup.memberships where user_id=e and role='member';
+ perform set_config('request.jwt.claim.sub',e::text,true);
+ perform lab_cup.church('church_available','{"available":true}');
+ perform set_config('request.jwt.claim.sub',a::text,true);
+ perform lab_cup.church('church_nominate_pastor',jsonb_build_object('target',coord));
+ select id into strict req_id from lab_cup.pastor_requests where candidate=e and church_id=ch;
+ perform set_config('request.jwt.claim.sub',e::text,true);
+ denied:=false;
+ begin
+  perform lab_cup.church('church_pastor_review',jsonb_build_object('target',req_id,'approve',true));
+ exception when raise_exception then denied:=true; end;
+ if not denied then raise exception 'Candidato aprovou própria promoção'; end if;
+ perform set_config('request.jwt.claim.sub',v_admin::text,true);
+ perform lab_cup.church('church_pastor_review',jsonb_build_object('target',req_id,'approve',true));
+ if not exists(select 1 from lab_cup.memberships where user_id=e and church_id=ch and role='pastor') then raise exception 'Aprovação master não atribuiu pastor'; end if;
+ perform set_config('request.jwt.claim.sub',a::text,true);
  perform lab_cup.church('church_home','{}');
  perform set_config('request.jwt.claim.sub','',true);
 end
@@ -166,13 +192,13 @@ begin;
 -- Run only on the disposable Supabase DB within the runner's rollback.
 do $test_dashboard$
 declare
- pastor uuid:=gen_random_uuid(); coordinator uuid:=gen_random_uuid(); reader_id uuid:=gen_random_uuid();
+ pastor uuid:=gen_random_uuid(); coordinator uuid:=gen_random_uuid(); reader_id uuid:=gen_random_uuid(); reader_two uuid:=gen_random_uuid();
  ch_id uuid:=gen_random_uuid(); ga uuid:=gen_random_uuid(); gb uuid:=gen_random_uuid();
  result jsonb; section_key text;
 begin
- insert into auth.users(id) values(pastor),(coordinator),(reader_id);
+ insert into auth.users(id) values(pastor),(coordinator),(reader_id),(reader_two);
  insert into lab_cup.players(user_id,alias,country)
- select u,'Painel '||left(u::text,8),'BR' from unnest(array[pastor,coordinator,reader_id]) u;
+ select u,'Painel '||left(u::text,8),'BR' from unnest(array[pastor,coordinator,reader_id,reader_two]) u;
  insert into lab_cup.churches(id,name,verified) values(ch_id,'Painel '||ch_id::text,true);
  insert into lab_cup.memberships(user_id,church_id,role)
  values (pastor,ch_id,'pastor'),(coordinator,ch_id,'coordinator'),(reader_id,ch_id,'member');
@@ -181,12 +207,12 @@ begin
  insert into lab_cup.teams(group_id,church_id,coordinator_id)
  values(ga,ch_id,coordinator),(gb,ch_id,null);
  insert into public.reading_group_members(group_id,user_id,role)
- values(ga,coordinator,'member'),(ga,reader_id,'member'),(gb,reader_id,'member') on conflict do nothing;
+ values(ga,coordinator,'member'),(ga,reader_id,'member'),(gb,reader_two,'member') on conflict do nothing;
  insert into public.lab_game_runs(user_id,started_on,status,completed_days)
  values(reader_id,lab_cup.today(),'active',1);
  perform set_config('request.jwt.claim.sub',pastor::text,true);
  result:=lab_cup.dashboard('dashboard_home','{}');
- if result->>'members' is distinct from '3' or result->>'count' is distinct from '2'
+ if result->>'members' is distinct from '4' or result->>'count' is distinct from '2'
     or result->>'league' is distinct from '1' or result#>>'{totals,today}' is distinct from '1'
     or result#>>'{totals,readings}' is distinct from '1' or result::text like '%'||reader_id::text||'%'
     or result::text like '%'||coordinator::text||'%' then

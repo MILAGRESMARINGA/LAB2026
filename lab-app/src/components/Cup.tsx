@@ -46,14 +46,14 @@ function Enrollment({me,done}:{me:Region|null;done:(active:boolean)=>void}){
  return <form className="cup-stack" onSubmit={e=>{e.preventDefault();void save(true)}}>
   <h2>{me?"Minha inscrição":"Entrar no campeonato"}</h2>
   <p>Você pode competir sem igreja ou GC. A leitura continua gratuita e independente da inscrição.</p>
-  <label>Apelido público<input value={person.alias} autoComplete="off" required minLength={2} maxLength={32} placeholder="Como quer aparecer?" onChange={e=>setPerson({...person,alias:e.target.value})}/></label>
+  <label>Apelido público único<input value={person.alias} autoComplete="off" required minLength={2} maxLength={32} placeholder="Como quer aparecer?" onChange={e=>setPerson({...person,alias:e.target.value})}/></label>
   <label>País · sigla de 2 letras<input value={person.country} required maxLength={2} pattern="[A-Z]{2}" onChange={e=>setPerson({...person,country:e.target.value.toUpperCase(),state:"",city:""})}/></label>
   <label>Estado (opcional){person.country==="BR"?<select value={person.state} onChange={e=>setPerson({...person,state:e.target.value,city:""})}>
    <option value="">Sem ranking estadual</option>{uf.map(s=><option key={s}>{s}</option>)}</select>:<input maxLength={60} value={person.state} onChange={e=>setPerson({...person,state:e.target.value,city:""})}/>}</label>
   {person.state&&<label>Cidade (opcional)<input maxLength={80} value={person.city} onChange={e=>setPerson({...person,city:e.target.value})}/></label>}
   <label className="cup-check"><input type="checkbox" required checked={agreed} onChange={e=>agree(e.target.checked)}/>
    Autorizo exibir meu apelido, pontos e dias lidos, incluindo o histórico anterior à inscrição, aos participantes do aplicativo, inclusive nos placares da região informada e das minhas comunidades. Posso sair quando quiser.</label>
-  <p>A localização é declarada por você. Alterações de região podem levar 7 dias. Use um apelido sem dados pessoais.</p>
+  <p>O apelido não pode se repetir e pode conter letras e números. Use um nome sem dados pessoais.</p>
   {error&&<p role="alert">{error}</p>}
   <button className="cup-primary" disabled={!agreed||busy}>{me?"Salvar inscrição":"Confirmar inscrição"}</button>
   {me&&<button type="button" onClick={()=>confirm(true)}>Sair das competições</button>}
@@ -186,6 +186,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
       <button disabled={board.page+1>=pages} onClick={()=>turn(board.page+1)}>Próxima<ChevronRight/></button>
      </nav>}
     </>}
+    <button type="button" onClick={again}>Atualizar classificação</button>
     {board.mine&&["churches","teams","church_teams","coord"].includes(scope)&&<p>Você representa {board.mine.name}. Cada dia de leitura conta para a equipe.</p>}
     {!!board.mine?.gap&&<p>Faltam {format(board.mine.gap)} pontos para empatar com o pódio.</p>}
    </>}
