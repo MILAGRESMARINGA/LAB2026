@@ -17,3 +17,56 @@
  .game-app .game-footer{padding-bottom:30px}
  main.journey-demo-content{box-sizing:border-box;width:calc(100% - 272px);margin-left:248px!important;margin-right:24px!important;padding-bottom:36px!important}
 }
+
+.profile-service-menu,.profile-section-toolbar {
+ --profile-action-color:#eaf4ef;
+ --profile-action-background:#1c343d;
+ --profile-action-border:#456460;
+ --profile-action-accent:#ffdc89;
+ --profile-action-muted:#c1d1cc;
+}
+:root[data-theme="day"] :is(.profile-service-menu,.profile-section-toolbar) {
+ --profile-action-color:#16342e;
+ --profile-action-background:#fffdf6;
+ --profile-action-border:#94ada4;
+ --profile-action-accent:#865105;
+ --profile-action-muted:#3f5f58;
+}
+.profile-service-menu {
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));
+ gap:12px;
+ margin:18px 0 24px;
+}
+.profile-service-menu>button,.profile-section-toolbar>button {
+ display:flex;
+ align-items:center;
+ gap:12px;
+ min-height:48px;
+ padding:12px 16px;
+ border:1px solid var(--profile-action-border);
+ border-radius:16px;
+ background:var(--profile-action-background);
+ color:var(--profile-action-color);
+ font:inherit;
+ cursor:pointer;
+}
+.profile-service-menu>button {
+ min-height:76px;
+ border-left:4px solid var(--profile-action-accent);
+ text-align:left;
+}
+.profile-service-menu>button>svg,.profile-section-toolbar>button>svg {flex:none;color:var(--profile-action-accent)}
+.profile-service-menu>button>span {flex:1;min-width:0}
+.profile-service-menu>button strong,.profile-service-menu>button small {display:block}
+.profile-service-menu>button small {margin-top:4px;color:var(--profile-action-muted);line-height:1.4}
+.profile-section-toolbar {margin-bottom:12px}
+.profile-service-menu>button:focus-visible,.profile-section-toolbar>button:focus-visible {
+ outline:3px solid var(--profile-action-accent);
+ outline-offset:3px;
+}
+
+.lab-intro-progress>span {display:block;margin-bottom:8px;font-weight:750}
+@media (max-width:650px) {
+ .onboarding .intro-actions .lab-intro-next {min-height:52px;flex-basis:100%;justify-content:center}
+}

@@ -1,0 +1,33 @@
+.lab-support { display: grid; gap: 1rem; max-width: 44rem; margin-inline: auto; }
+.lab-support-heading { display: flex; align-items: center; gap: 1rem; }
+.lab-support-heading h2, .lab-support-heading p { margin: 0; }
+.lab-support-icon {
+  display: grid; place-items: center; flex: 0 0 3.5rem; height: 3.5rem;
+  color: #123840; background: #b8e6dc; border-radius: 1rem;
+}
+.lab-support-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.lab-support button { min-height: 44px; }
+.lab-support-list, .lab-support-messages { list-style: none; padding: 0; display: grid; gap: .65rem; }
+.lab-support-list button { width: 100%; text-align: start; display: grid; gap: .3rem; }
+.lab-support-list strong, .lab-support-messages { overflow-wrap: anywhere; }
+.lab-support-messages li {
+  border: 1px solid currentColor; border-radius: 1rem 1rem 1rem .25rem;
+  padding: .75rem 1rem; margin-inline-end: 8%;
+}
+.lab-support-messages [data-author="support"] {
+  margin-inline: 8% 0; border-radius: 1rem 1rem .25rem 1rem;
+  background: color-mix(in srgb, #53b6a6 13%, transparent);
+}
+.lab-support-messages p { white-space: pre-wrap; margin: .35rem 0; }
+.lab-support-messages time, .lab-support-list small { font-size: .875rem; }
+.lab-support form, .lab-support label { display: grid; gap: .65rem; }
+.lab-support textarea, .lab-support input {
+  width: 100%; box-sizing: border-box; background: transparent; color: inherit;
+  font: inherit; border: 1px solid currentColor; border-radius: .75rem; padding: .75rem;
+}
+.lab-support textarea { resize: vertical; }
+.lab-support .lab-support-send {
+  display: inline-flex; justify-content: center; align-items: center; gap: .5rem;
+  background: #b8e6dc; color: #123840; border: 0; border-radius: .85rem; font-weight: 700;
+}
+.lab-support .lab-support-send:disabled { opacity: .65; }
