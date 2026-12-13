@@ -45,6 +45,7 @@ export function StudyGeneratorPanel({enabled,journeyDay,layer,resolveChapterRefs
 export function GeneratedStudyCard({study,index=0}:{study:GeneratedStudy;index?:number}){
  const [open,setOpen]=useState(false);
  const [unit,setUnit]=useState(0);
+ const generatedByAI=study.study_key.startsWith("ai-");
  const contentId=useId(),unitContentId=useId();
  const reference=CHAPTERS.find(chapter=>chapter.id===study.chapter_refs[0]);
  const block=reference?literaryBlockFor(reference.book):undefined;
@@ -54,12 +55,13 @@ export function GeneratedStudyCard({study,index=0}:{study:GeneratedStudy;index?:
    <button type="button" className="generated-study-point-button" aria-expanded={open} aria-controls={contentId}
     onClick={()=>{setUnit(0);setOpen(true)}}>
     <span className="generated-study-point-number">{index+1}</span>
-    <span><strong>{study.title}</strong><small>Camada {study.layer} · {study.chapter_refs.map(id=>{const ch=CHAPTERS.find(c=>c.id===id);return ch?ch.book+" "+ch.chapter:id}).join(" · ")}</small></span>
+    <span><strong>{study.title}</strong>{generatedByAI&&<small>Gerado por IA · ainda sem revisão humana</small>}<small>Camada {study.layer} · {study.chapter_refs.map(id=>{const ch=CHAPTERS.find(c=>c.id===id);return ch?ch.book+" "+ch.chapter:id}).join(" · ")}</small></span>
     <BookOpen size={19} aria-hidden="true"/><span className="sr-only">Abrir conteúdo e referências bíblicas · guia em cinco unidades</span>
    </button>
   </article>
   <StudyReadingScreen id={contentId} title={study.title} open={open} onClose={()=>setOpen(false)}>
    <div className="study-screen-content">
+    {generatedByAI&&<p className="study-guide-limits" role="note">Estudo gerado por IA, ainda sem revisão humana. Confira as referências na Bíblia; o estudo é um apoio à leitura.</p>}
     <p className="study-guide-breadcrumb">Seção {sectionIndex} · {reference?.book??"Bíblia"} · Capítulo {reference?.chapter??"referenciado"} · Unidade {unit+1}</p>
     <section className="generated-study-references" aria-label="Referências bíblicas"><h4>Referências bíblicas</h4>
      <ul>{study.chapter_refs.map(id=>{const chapter=CHAPTERS.find(c=>c.id===id);return <li key={id}>{chapter?chapter.book+" "+chapter.chapter:id}</li>})}</ul>
