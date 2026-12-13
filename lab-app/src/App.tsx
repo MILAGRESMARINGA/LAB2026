@@ -1,11 +1,12 @@
 import './components/journey-viewport.css';
 import {PanoramaScope} from "./components/panorama-scope";
 import {videoKeyFromUrl} from "./domain/bibleproject-embeds";
-import {MainNavigation,navigationTabFromSearch} from "./components/MainNavigation";
+import {MainNavigation,navigationTabFromSearch,type NavigationTab} from "./components/MainNavigation";
 import {HelpCenter} from "./components/HelpCenter";
+import {SupportChat} from "./components/SupportChat";
 import {TypologyReferenceIndex} from "./components/TypologyReferenceIndex";
 import {useCallback,useEffect,useMemo,useState} from "react";
-import {ArrowLeft,ArrowRight,Award,BookOpen,CalendarDays,Check,CheckCircle2,Compass,Flame,Library,LockKeyhole,BookMarked,LogIn,LogOut,Play,ExternalLink,Sparkles,Target,Trophy,Crown,Users,UserRound,Video} from "lucide-react";
+import {ArrowLeft,ArrowRight,ChevronRight,HelpCircle,MessageCircle,Award,BookOpen,CalendarDays,Check,CheckCircle2,Compass,Flame,Library,LockKeyhole,BookMarked,LogIn,LogOut,Play,ExternalLink,Sparkles,Target,Trophy,Crown,Users,UserRound,Video} from "lucide-react";
 import {createGamePlan,GAME_DAYS,verifyGamePlan} from "./domain/game-plan";
 import {categoryOfBook,STUDY_BLOCKS,BIBLEPROJECT_PLAYLISTS,BIBLEPROJECT_OFFICIAL_COLLECTIONS,getBibleProjectVideos,getBibleProjectVideoForChapter} from "./domain/studies";
 import {CANON,OLD_TESTAMENT,NEW_TESTAMENT,totalChapters} from "./domain/canon";
@@ -45,7 +46,7 @@ import {DailyInAppPopup} from "./components/DailyInAppPopup";
 import {AgentVoiceConsole} from "./components/AgentVoiceConsole";
 import {earnedTalentMilestones} from "./domain/journey-rewards";
 import {chooseJourneyVersion} from "./domain/journey-version";
-type Tab="today"|"ranking"|"bible"|"journey"|"studies"|"groups"|"profile"|"help";
+type Tab="today"|NavigationTab;
 
 const plan=createGamePlan();
 const validPlan=verifyGamePlan(plan);
@@ -235,7 +236,7 @@ function AppContent({authQuery,tab,setTab,user,setUser,authLoading,passwordRecov
   return stage.chapters.map(chapter=>chapter.id);
  },[game?.day,plan,v2Enabled,v2Game?.plan_length,v2Game?.stage]);
  const appearance=useAppearance();
- const goTab=(next:Tab)=>{openCommunity(false);setMessage("");setLessonOpen(false);setLastConfirmed(null);setTab(next);if(next==="journey"&&user&&!v2Enabled)void refreshGame()};
+ const goTab=(next:Tab)=>{openCommunity(false);setMessage("");setLessonOpen(false);setLastConfirmed(null);setTab(next);window.scrollTo(0,0);if(next==="journey"&&user&&!v2Enabled)void refreshGame()};
  if(authLoading)return <main className="game-content"><section className="game-panel"><p role="status">Validando sua sessão...</p></section></main>;
  if(passwordRecoveryMode&&user)return <div className="password-recovery-mask">
    <form className="password-recovery-modal" aria-label="Criar nova senha" onSubmit={e=>{e.preventDefault();void changePassword()}}>
@@ -264,12 +265,12 @@ function AppContent({authQuery,tab,setTab,user,setUser,authLoading,passwordRecov
   <main className="game-content">
    {tab==="today"&&user&&game&&lessonOpen?<section className="lesson-screen game-panel"><div className="lesson-head"><button type="button" className="lesson-back" aria-label="Sair da leitura" onClick={()=>{setLessonOpen(false);setLastConfirmed(null);setTab("journey")}}><ArrowLeft size={23}/></button><div className="lesson-screen-progress"><div style={{width:String(stageProgress)+"%"}}/></div><span className="flame-indicator"><Flame size={19}/>{activeDays}</span></div>{lastConfirmed?<div className="lesson-feedback"><div className="victory-icon"><CheckCircle2 size={47}/></div><span className="eyebrow">LEITURA REGISTRADA</span><h1>Excelente!</h1><p>Você confirmou {lastConfirmed.book} {lastConfirmed.chapter} e recebeu <strong>+10 XP</strong>.</p>{game?.finished&&scorecard?.cycle_awards?.filter(award=>award.run_id===game.run_id).map(award=><div className="lab-cycle-victory" role="status" key={award.run_id}><Crown size={30}/><div><strong>Coroa {award.cycle_number} conquistada!</strong><p>Bíblia completa · bônus confirmado de +{award.bonus_xp.toLocaleString("pt-BR")} XP</p></div></div>)}{bookJustFinished&&<div className="finished-book-panel"><h2>Livro concluído!</h2><p>Quer conhecer o panorama completo de {lastConfirmed.book}? Este recurso é opcional e não altera seu XP.</p><div className="finished-book-links">{getBibleProjectVideos(lastConfirmed.book).map(resource=><button type="button" key={resource.url} onClick={()=>openVideo(resource,lastConfirmed.book)}><Video size={17}/><span>{resource.title}</span><Video size={14}/></button>)}</div></div>}<button type="button" className="primary-cta" onClick={()=>{setLastConfirmed(null);if(!nextChapter){setLessonOpen(false);setTab("journey")}}}>{nextChapter?"PRÓXIMO CAPÍTULO":"CONCLUIR ETAPA"} <ArrowRight size={18}/></button></div>:nextChapter?<div className="lesson-reading"><BibleReader journeyMode key={nextChapter.id} chapterId={nextChapter.id} onVideo={openVideo} onOpen={beginGameChapter} onConfirm={()=>void confirm()} busy={busy}/></div>:<div className="lesson-feedback"><Trophy size={50}/><h1>Dia conquistado!</h1><p>Seu próximo desafio será liberado amanhã.</p><button className="primary-cta" onClick={()=>{setLessonOpen(false);setTab("journey")}}>VOLTAR À JORNADA</button></div>}{message&&<p role="status" className="feedback-message">{message}</p>}</section>:(tab==="journey"||tab==="today")&&<div className="today-layout">
     {authLoading?<section className="game-panel"><p className="muted" role="status">Restaurando sua sessão...</p></section>:!user?<section className={"onboarding game-panel"+(introStep===3&&!viewAuth?" onboarding-journey":"")}>
-      {!viewAuth?<><div className="intro-progress"><div style={{width:String((introStep+1)*25)+"%"}}/></div><div className="onboarding-visual"><div className="lab-emblem"><Flame size={61}/></div><span className="eyebrow">SUA JORNADA COMEÇA AQUI</span></div>
+      {!viewAuth?<><div className="lab-intro-progress"><span>Etapa {introStep+1} de 4</span><div className="intro-progress" role="progressbar" aria-label="Progresso da apresentação" aria-valuemin={0} aria-valuemax={4} aria-valuenow={introStep+1}><div style={{width:String((introStep+1)*25)+"%"}}/></div></div><div className="onboarding-visual"><div className="lab-emblem"><Flame size={61}/></div><span className="eyebrow">SUA JORNADA COMEÇA AQUI</span></div>
        {introStep===0&&<LaunchHome onStart={()=>setIntroStep(1)} onExploreBible={()=>goTab("bible")}/>} 
        {introStep===1&&<><h1>Acenda a sua <em>constância.</em></h1><p>Confirme a leitura de cada capítulo do dia. Você não pode avançar antes da hora. Se perder um dia, a tentativa recomeça — mas seu recorde permanece.</p><div className="feature-row"><Flame/><span>Chama de constância</span><Trophy/><span>Recorde pessoal</span></div></>}
-       {introStep===2&&<><h1>Como você quer <em>começar?</em></h1><p>Você poderá participar de grupos depois, mesmo começando individualmente.</p><div className="onboarding-choices"><button className={preferredMode==="individual"?"chosen":""} onClick={()=>setPreferredMode("individual")}><UserRound/> Minha jornada individual <Check/></button><button className={preferredMode==="grupo"?"chosen":""} onClick={()=>setPreferredMode("grupo")}><Users/> Com meu grupo de crescimento <Check/></button></div></>}
+       {introStep===2&&<><h1>Como você quer <em>começar?</em></h1><p>Você poderá participar de grupos depois, mesmo começando individualmente.</p><div className="onboarding-choices"><button type="button" aria-pressed={preferredMode==="individual"} className={preferredMode==="individual"?"chosen":""} onClick={()=>setPreferredMode("individual")}><UserRound aria-hidden="true"/> Minha jornada individual {preferredMode==="individual"&&<Check aria-hidden="true"/>}</button><button type="button" aria-pressed={preferredMode==="grupo"} className={preferredMode==="grupo"?"chosen":""} onClick={()=>setPreferredMode("grupo")}><Users aria-hidden="true"/> Com meu grupo de crescimento {preferredMode==="grupo"&&<Check aria-hidden="true"/>}</button></div></>}
        {introStep===3&&<ChallengeJourney onStudy={()=>goTab("studies")} onVideo={openVideo} plan={plan} game={null} totalXP={0} preview onStart={()=>setViewAuth(true)} onExploreBible={()=>goTab("bible")}/>}
-       {introStep>0&&<div className="intro-actions"><button type="button" className="subtle-button" onClick={()=>setIntroStep(n=>n-1)}><ArrowLeft size={16}/> Voltar</button>{introStep<3&&<button className="primary-cta" onClick={()=>setIntroStep(n=>n+1)}>CONTINUAR <ArrowRight size={19}/></button>}</div>}
+       {introStep>0&&<div className="intro-actions"><button type="button" className="subtle-button" onClick={()=>setIntroStep(n=>n-1)}><ArrowLeft size={16}/> Voltar</button>{introStep<3&&<button type="button" className="primary-cta lab-intro-next" onClick={()=>setIntroStep(n=>n+1)}>{introStep===2?"Ver minha jornada":"Continuar"} <ArrowRight size={19} aria-hidden="true"/></button>}</div>}
       </>:<>
        <AccountAccess initialMode="signup" preferredMode={preferredMode} title="Sua jornada começa aqui" onLogin={()=>{setViewAuth(false);if(preferredMode==="grupo")setTab("groups")}}/>
        <button type="button" className="subtle-button" onClick={()=>setViewAuth(false)}><ArrowLeft size={17}/> Voltar à apresentação</button>
@@ -278,7 +279,15 @@ function AppContent({authQuery,tab,setTab,user,setUser,authLoading,passwordRecov
      </section>:<>{journeyVariant==="loading"?<section className="game-panel"><p role="status" className="muted">Verificando a versão da sua Jornada...</p></section>:v2Enabled?<JourneyV2Panel onStudy={()=>goTab("studies")} key={user.id+"-"+v2Epoch} userId={user.id} onVideo={openVideo} onState={handleV2State}/>:game?<ChallengeJourney onStudy={()=>goTab("studies")} onVideo={openVideo} plan={plan} game={game} totalXP={totalXP} onUpgrade={v2FeatureEnabled?()=>setVariantDecision({userId:user.id,mode:"v2"}):undefined} onStart={()=>{setLastConfirmed(null);setTab("today");setLessonOpen(true)}} onRestart={()=>void restartChallenge()} onExploreBible={()=>goTab("bible")}/>:<section className="game-panel"><p className="muted" role="status">{loading?"Carregando seu desafio...":message||"Aguardando a sincronização da leitura."}</p></section>}{message&&game&&<p role="status" className="feedback-message">{message}</p>}
 </>}
    </div>}
-   {tab==="help"&&<HelpCenter mode={user?(v2Enabled?"v2":"legacy"):"overview"} onNavigate={goTab} onUpgrade={user&&v2FeatureEnabled&&!v2Enabled?()=>{setVariantDecision({userId:user.id,mode:"v2"});goTab("journey")}:undefined}/>}
+   {(tab==="help"||tab==="support")&&<>
+    <div className="profile-section-toolbar">
+     <button type="button" onClick={()=>goTab("profile")}><ArrowLeft size={20} aria-hidden="true"/> Perfil</button>
+    </div>
+    {tab==="help"?<HelpCenter mode={user?(v2Enabled?"v2":"legacy"):"overview"} onNavigate={goTab} onUpgrade={user&&v2FeatureEnabled&&!v2Enabled?()=>{setVariantDecision({userId:user.id,mode:"v2"});goTab("journey")}:undefined}/>:<section className="game-panel" aria-labelledby="profile-support-title">
+     <h1 id="profile-support-title">Suporte</h1>
+     {authLoading?<p role="status">Restaurando sua sessão...</p>:user?<SupportChat userId={user.id}/>:<AccountAccess initialMode="login" title="Entre para conversar com o suporte"/>}
+    </section>}
+   </>}
    {tab==="bible"&&<BibleLibrary key={user?.id??"public"} signedIn={Boolean(user)} onVideo={openVideo}/>}
    {tab==="studies"&&<section className="game-panel"><span className="eyebrow">BIBLIOTECA LAB</span><h1>Estudos e <em>conexões.</em></h1><p className="muted">Aprofunde a leitura em três camadas, com conexão bíblica somente quando houver chave textual demonstrável.</p><StudyLayerRoadmap completedDays={activeDays} selectedLayer={studyLayer}/><StudyGeneratorPanel enabled={v2Enabled} journeyDay={studyDay} layer={studyLayer} resolveChapterRefs={resolveStudyRefs}/><div className="study-grid">{STUDY_BLOCKS.map(b=><button key={b.id} className={"study-tile "+(selectedStudy===b.id?"selected":"")} onClick={()=>{setSelectedStudy(b.id);setStudyOpened(true);setStudyAcknowledged(false)}}><Library size={24}/><strong>{b.title}</strong><small>{b.type==="conexão"?"Conexão bíblica":"Tema de estudo separado"}</small></button>)}</div><StudyReadingScreen title={selectedBlock.title} open={studyOpened} onClose={()=>setStudyOpened(false)}><article className="study-detail"><span className="eyebrow">APROFUNDAMENTO · {selectedBlock.type==="conexão"?"CHAVE CONECTADA":"LEITURAS SEPARADAS"}</span><h2>{selectedBlock.title}</h2><p>{selectedBlock.intro}</p><h3>Leia e compare</h3><div className="reference-list">{selectedBlock.references.map(ref=><span key={ref}><BookOpen size={15}/>{ref}</span>)}</div><div className={"study-connection-rule "+selectedBlock.type}><strong>{selectedBlock.type==="conexão"?"Conexão textual/canônica":"Exegese independente"}</strong><p>{selectedBlock.type==="conexão"?"As referências são estudadas em seus próprios contextos e unificadas somente quando a relação bíblica é demonstrável.":"As referências permanecem separadas, sem forçar uma harmonização ou um tema único."}</p></div><p className="small-caption">Roteiro inicial; conteúdo gerado e publicado passa pelos limites do servidor, cache e revisão editorial.</p>{v2Enabled&&<div className="v2-study-check" aria-label="Pontuação opcional do estudo">
   <h3>Conclusão de estudo · +15 XP</h3>
@@ -320,7 +329,20 @@ function AppContent({authQuery,tab,setTab,user,setUser,authLoading,passwordRecov
    <button className="secondary-cta" disabled={(groupPage+1)*3>=groups.length} onClick={()=>groupTurn(n=>n+1)}>Próxima</button>
   </nav>}{groups.length>0&&<GCProfile key={rankingGroup||groups[0].id} group={groups.find(g=>g.id===rankingGroup)??groups[0]} userId={user.id} personalXp={scorecard?.total_xp??game?.total_xp??null} onPersonalProfile={()=>setTab("profile")}/>}
 <GCLeague userId={user.id} groups={groups} onGroupsChange={refreshGroups}/></>}</section>}
-   {tab==="profile"&&<section className="game-panel"><span className="eyebrow">PERFIL E CONQUISTAS</span><h1>Minha <em>jornada.</em></h1>{authLoading?<p className="muted" role="status">Restaurando sua sessão...</p>:!user?<AccountAccess initialMode={authQuery==="reset"?"reset":"login"} title="Acesse seu perfil pessoal"/>:<><p className="muted">{user.email}</p><div className="profile-rank"><Trophy size={34}/><div><span>SEU NÍVEL</span><strong>{rankLevel}</strong><small>Seu crescimento é medido em dias de leitura confirmados, não em valor espiritual.</small></div></div><div className="journey-stats"><div><Flame/><strong>{activeDays}</strong><span>Constância</span></div><div><Trophy/><strong>{bestDays}</strong><span>Recorde</span></div><div><Award/><strong>{totalXP}</strong><span>XP total</span></div></div>{!v2Enabled&&<section className="personal-scorecard" aria-label="Pontuação individual detalhada">
+   {tab==="profile"&&<section className="game-panel"><span className="eyebrow">PERFIL E CONQUISTAS</span><h1>Minha <em>jornada.</em></h1>
+    <div className="profile-service-menu" role="group" aria-label="Ajuda e atendimento">
+     <button type="button" onClick={()=>goTab("help")}>
+      <HelpCircle size={24} aria-hidden="true"/>
+      <span><strong>Ajuda</strong><small>Como jogar e regras da jornada</small></span>
+      <ChevronRight size={20} aria-hidden="true"/>
+     </button>
+     <button type="button" onClick={()=>goTab("support")}>
+      <MessageCircle size={24} aria-hidden="true"/>
+      <span><strong>Suporte</strong><small>Envie sua pergunta e acompanhe a conversa</small></span>
+      <ChevronRight size={20} aria-hidden="true"/>
+     </button>
+    </div>
+    {authLoading?<p className="muted" role="status">Restaurando sua sessão...</p>:!user?<AccountAccess initialMode={authQuery==="reset"?"reset":"login"} title="Acesse seu perfil pessoal"/>:<><p className="muted">{user.email}</p><div className="profile-rank"><Trophy size={34}/><div><span>SEU NÍVEL</span><strong>{rankLevel}</strong><small>Seu crescimento é medido em dias de leitura confirmados, não em valor espiritual.</small></div></div><div className="journey-stats"><div><Flame/><strong>{activeDays}</strong><span>Constância</span></div><div><Trophy/><strong>{bestDays}</strong><span>Recorde</span></div><div><Award/><strong>{totalXP}</strong><span>XP total</span></div></div>{!v2Enabled&&<section className="personal-scorecard" aria-label="Pontuação individual detalhada">
  <span className="eyebrow">MEUS PONTOS</span>
  <h2>Como ganho XP?</h2>
  <div className="scorecard-breakdown">
