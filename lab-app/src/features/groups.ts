@@ -12,7 +12,7 @@ export async function createReadingGroup(name:string):Promise<void>{
  if(clean.length<2||clean.length>100)throw Error("O nome deve ter entre 2 e 100 caracteres");
  const {data:{user},error:authError}=await supabase.auth.getUser();
  if(authError||!user)throw Error("Entre na sua conta para criar um grupo");
- const {error}=await supabase.from("reading_groups").insert({name:clean,owner_id:user.id});
+ const {error}=await supabase.rpc("lab_cup",{p_action:"church_create",p_data:{names:[clean]}});
  if(error)throw error;
 }
 export async function joinReadingGroup(token:string):Promise<void>{
