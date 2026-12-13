@@ -226,11 +226,19 @@ try{
  await enter(page,secondEmail);
  assert.equal(await page.getByText(email,{exact:true}).count(),0);
  await second.getByRole("button",{name:"Ativar modo Dia"}).click();
- for(const [tab,selector] of [["Estudos",".study-tile, .study-roadmap, .bibleproject-section"],["Bíblia",".bible-library"],["GCs",".group-forms, .gc-league, .game-panel"],["Ajuda",".help-search input"],["Perfil",".ps-section"],["Jornada",".vt-week"]]){
+ for(const [tab,selector] of [["Estudos",".study-tile, .study-roadmap, .bibleproject-section"],["Bíblia",".bible-library"],["GCs",".group-forms, .gc-league, .game-panel"],["Perfil",".ps-section"],["Jornada",".vt-week"]]){
   await selectTab(second,tab);
   await second.locator(selector).first().waitFor({timeout:5500});
   await checkTheme(second,tab,true,[selector]);
  }
+ await selectTab(second,"Perfil");
+ const profileActions=second.getByRole("group",{name:"Ajuda e atendimento"});
+ await profileActions.getByRole("button",{name:/^Ajuda/}).click();
+ await second.locator(".help-search input").waitFor();
+ await checkTheme(second,"Ajuda",true,[".help-search input"]);
+ await second.getByRole("button",{name:"Perfil",exact:true}).first().click();
+ await profileActions.getByRole("button",{name:/^Suporte/}).click();
+ await second.getByRole("heading",{name:"Suporte",exact:true}).first().waitFor();
  await second.getByRole("button",{name:"Ativar modo Noite"}).click();
  await cupSmoke(second);
  await checkRanking(second);
