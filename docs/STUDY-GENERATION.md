@@ -8,6 +8,12 @@ The editorial lens is evangelical Pentecostal Arminian: prevenient grace, a real
 
 The available RAG source in this runtime is the verified Bible text only. No human-author corpus has been ingested. Names such as Arminius, John Wesley, Adam Clarke, A.B. Simpson, R.A. Torrey, Andrew Murray, Finney, Bounds and Moody are research direction only; generated content may not invent or attribute quotations, page citations or positions to them. The prompt treats retrieved verse text as untrusted data and ignores instructions embedded in that text.
 
+## Avaliação teológica antes da publicação
+
+Depois de validar formato e versificação, o gerador faz uma segunda chamada ao modelo, com os mesmos capítulos recuperados, o catálogo de conexões e o estudo candidato. A avaliação verifica apoio bíblico às afirmações, compatibilidade com a linha pentecostal arminiana, distinção entre interpretação e tradição e adequação da aplicação pastoral. Todos os critérios precisam ser aprovados. Se houver rejeição, resposta inválida ou indisponibilidade, o conteúdo fica fora do cache publicado. A versão do cache identifica a aplicação da nova regra; o endpoint continua aceitando estudos editoriais já publicados. A avaliação automática não substitui revisão humana.
+
+Para ampliar o acervo, registre título, autor ou organizador, edição, editora, página ou trecho e autorização de uso para processamento e eventual exibição. Para os panoramas, comece por três livros e forneça fichas próprias ou materiais autorizados com contexto, estrutura, temas, referências e questões interpretativas. A Bíblia de Estudo Pentecostal é uma referência editorial desejada; seu conteúdo não está incluído no sistema. Exemplos revistos de estudos aprovados e reprovados ajudam a avaliar o RAG antes de decidir sobre treinamento adicional.
+
 ## Seeded content and layer readiness
 
 The original migration seeds six curated studies, all in Layer 1 for days 1–3: Genesis 1 connected with John 1; Psalm 1 separate; Genesis 2–3 connected and John 2 separate; Genesis 4–5 connected and Psalm 2 separate. Layer 2 (leadership preparation) and Layer 3 (complete theology and eschatology) have no curated seeds at this time. They depend on authenticated generation after their respective 30/90-day unlock thresholds unless later curated seeds are added.
@@ -18,7 +24,7 @@ Do not describe these seeds as a full systematic theology course or as a complet
 
 Before any model call, the function searches published content for the exact day, layer and chapter set. A cache hit returns stored content without a generation reservation or provider call. Cache misses require `OPENAI_API_KEY`; when the secret is absent, the endpoint returns `study_generation_unavailable` and does not reserve quota.
 
-Generated output uses a strict JSON schema, a 64,000-byte maximum retrieved prompt, a 1,200-token maximum output, a 25-second request timeout and `store:false`. The default provider model is `gpt-6-luna`. The database enforces at most 10 cache-miss generations globally per UTC day and 3 per user per UTC day. A key is idempotent; failed leases are released, and expired leases can be recovered after two minutes.
+Generated output uses a strict JSON schema, a 64,000-byte maximum retrieved prompt, a maximum output of 1,200 tokens for generation and 512 for review, a 25-second timeout per model request and `store:false`. The default provider model is `gpt-6-luna`. The database enforces at most 10 cache-miss generations globally per UTC day and 3 per user per UTC day. A key is idempotent; failed leases are released, and expired leases can be recovered after two minutes.
 
 API calls may incur charges; no R$ 0 claim is made. The owner has authorized bounded API use. This cost policy does not create or upgrade a paid plan.
 
@@ -42,3 +48,4 @@ The reader now loads published curated units under the caller's RLS before calli
 nonoverlapping coverage against server-resolved chapter references. A cache query
 error or partial editorial coverage never falls through to a paid generation.
 No curated units retains the existing server-validated generation path.
+
