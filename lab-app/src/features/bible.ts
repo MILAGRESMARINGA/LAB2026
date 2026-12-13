@@ -6,15 +6,16 @@ export type {JesusSpeechSpan} from "../domain/bible-speech";
 export type BibleVerse={number:number;text:string};
 export type BibleChapter={edition:string;chapter_id:string;book_name:string;chapter_number:number;verses:BibleVerse[]};
 export const DEFAULT_EDITION="ALM1911";
+export const OPEN_PORTUGUESE_EDITION="ONBV";
 export type BibleEdition={code:string;title:string;available:boolean;requires_auth:boolean;license_label:string};
 export const FALLBACK_BIBLE_EDITIONS:readonly BibleEdition[]=[
  {code:"ALM1911",title:"Almeida 1911",available:true,requires_auth:false,license_label:"Domínio público: edição histórica de 1911"},
  {code:"KJV",title:"King James Version (1611/1769)",available:true,requires_auth:false,license_label:"Texto clássico em inglês; alinhamento Strong às fontes STEPBible."},
 ];
 function validateReference(chapterId:string){try{bibleReferenceById(chapterId)}catch{throw Error("Referência inválida")}}
-export const PUBLIC_BIBLE_EDITIONS=Object.freeze(["ALM1911","KJV"] as const);
+export const PUBLIC_BIBLE_EDITIONS=Object.freeze(["ALM1911","KJV",OPEN_PORTUGUESE_EDITION] as const);
 export function isPublicBibleEdition(code:string):boolean{return PUBLIC_BIBLE_EDITIONS.some(edition=>edition===code)}
-function validateEdition(edition:string){if(!isPublicBibleEdition(edition))throw Error("Edição indisponível: use Almeida 1911 ou KJV.")}
+function validateEdition(edition:string){if(!isPublicBibleEdition(edition))throw Error("Edição indisponível: escolha uma tradução no leitor.")}
 export async function listBibleEditions():Promise<BibleEdition[]>{
  if(!supabase)return FALLBACK_BIBLE_EDITIONS.map(edition=>({...edition}));
  const {data,error}=await supabase.from("lab_bible_edition_availability").select("code,title,available,requires_auth,license_label").order("display_order");

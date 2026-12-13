@@ -4,7 +4,7 @@ import {videoKeyFromUrl} from "../domain/bibleproject-embeds";
 import {supabase} from "../lib/supabase";
 import {useEffect,useRef,useState} from "react";
 import {BookOpen,CheckCircle2,ChevronDown,Minus,Plus,RefreshCw,Settings2,Play,Pause,Square,Volume2} from "lucide-react";
-import {readBibleChapter,listBibleEditions,readBibleSpeechSpans,splitVerseSpeech,DEFAULT_EDITION,FALLBACK_BIBLE_EDITIONS,type BibleEdition,type JesusSpeechSpan,type BibleChapter} from "../features/bible";
+import {readBibleChapter,listBibleEditions,readBibleSpeechSpans,splitVerseSpeech,DEFAULT_EDITION,FALLBACK_BIBLE_EDITIONS,OPEN_PORTUGUESE_EDITION,type BibleEdition,type JesusSpeechSpan,type BibleChapter} from "../features/bible";
 import {BookIntroduction} from "./BookIntroduction";
 import {BiblicalContextPanel} from "./BiblicalContextPanel";
 import {StrongLexiconDrawer} from "./StrongLexiconDrawer";
@@ -14,6 +14,17 @@ import "./journey-reader.css";
 import "./reader-access.css";
 
 const SIZE_KEY="lab.reader.fontSize";
+const EDITION_KEY="lab.reader.edition";
+
+function EditionCredit({edition}:{edition:string}){
+ if(edition!==OPEN_PORTUGUESE_EDITION)return null;
+ return <p className="reader-attribution" lang="pt-BR">
+  Biblica® Open Nova Bíblia Viva™ · Copyright © 2007, 2010 by Biblica, Inc. “Biblica” é uma marca registrada na Oficina de Patentes e Marcas dos Estados Unidos por Biblica, Inc. Usado com permissão.
+  {" "}<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+  {" "}Texto de <a href="https://open.bible/bibles/biblica-open-nova-b%C3%ADblia-viva-2007">Open.Bible</a> e <a href="https://www.biblica.com/">Biblica</a>.
+  {" "}Conversão para leitura no app sem reescrita. A participação no LABGAME é independente da Biblica.
+ </p>;
+}
 function savedReaderSize(){
  try{
   const value=Number(window.localStorage.getItem(SIZE_KEY));
@@ -92,7 +103,23 @@ export function BibleReader({chapterId,onConfirm,onOpen,busy=false,highlightVers
  useEffect(()=>{setStrongVerse(null)},[chapterId,edition]);
  const [speech,setSpeech]=useState<Record<number,JesusSpeechSpan[]>>({});
  const [compareSpeech,setCompareSpeech]=useState<Record<number,JesusSpeechSpan[]>>({});
- useEffect(()=>{let live=true;void listBibleEditions().then(data=>{if(live)setEditions(data)}).catch(()=>{});return()=>{live=false}},[]);
+ useEffect(()=>{
+  let live=true;
+  void listBibleEditions().then(data=>{
+   if(!live)return;
+   setEditions(data);
+   try{
+    const saved=window.localStorage.getItem(EDITION_KEY);
+    if(saved&&data.some(item=>item.code===saved&&item.available))setEdition(saved);
+   }catch{/* The default remains available without storage. */}
+  }).catch(()=>{});
+  return()=>{live=false};
+ },[]);
+ const changeEdition=(next:string)=>{
+  setEdition(next);
+  setCompare(false);
+  try{window.localStorage.setItem(EDITION_KEY,next)}catch{/* The selected edition still applies. */}
+ };
  useEffect(()=>{
   let live=true;setCompared(null);setCompareError("");setCompareSpeech({});
   if(compare&&compareEdition){
@@ -177,11 +204,11 @@ export function BibleReader({chapterId,onConfirm,onOpen,busy=false,highlightVers
  return <section className={"bible-reader"+(journeyMode?" journey-reader":"")} aria-label="Texto bíblico completo">
   <div className="bible-reader-header"><div>{!journeyMode&&<span className="eyebrow">LEIA NA PRÓPRIA PLATAFORMA</span>}<strong><BookOpen size={17}/> {journeyMode&&chapter?chapter.book_name+" "+chapter.chapter_number:editionTitle}</strong></div>{voice.controls}<div className="reader-font-controls"><button type="button" aria-label="Diminuir fonte" disabled={fontSize<=18} onClick={()=>changeSize(-2)}><Minus size={17}/></button><span aria-live="polite">{fontSize} px</span><button type="button" aria-label="Aumentar fonte" disabled={fontSize>=36} onClick={()=>changeSize(2)}><Plus size={17}/></button>{journeyMode&&<button type="button" aria-label="Opções de leitura" onClick={()=>settings.current?.showModal()}><Settings2 size={18}/></button>}</div></div>
   {!journeyMode&&<>
-  <div className="reader-editions"><label>Versão principal<select aria-label="Versão principal" value={edition} onChange={event=>{setEdition(event.target.value);setCompare(false)}}>{editions.map(item=><option key={item.code} value={item.code} disabled={!item.available}>{item.title}{!item.available?" · indisponível":""}</option>)}</select></label>
+  <div className="reader-editions"><label>Versão principal<select aria-label="Versão principal" value={edition} onChange={event=>changeEdition(event.target.value)}>{editions.map(item=><option key={item.code} value={item.code} disabled={!item.available}>{item.title}{!item.available?" · indisponível":""}</option>)}</select></label>
    <button type="button" className="secondary-cta" disabled={!alternatives.length} onClick={()=>{setCompare(value=>!value);if(!compareEdition||compareEdition===edition)setCompareEdition(alternatives[0]?.code??"")}}>{compare?"Fechar comparação":"Comparar 2 versões"}</button>
    {compare&&<label>Segunda versão<select aria-label="Segunda versão" value={compareEdition} onChange={event=>setCompareEdition(event.target.value)}>{alternatives.map(item=><option key={item.code} value={item.code}>{item.title}</option>)}</select></label>}
   </div>
-  {!alternatives.length&&<p className="reader-attribution">A comparação requer as duas edições disponíveis, Almeida 1911 e KJV.</p>}
+  {!alternatives.length&&<p className="reader-attribution">A comparação requer duas traduções disponíveis.</p>}
   {compareError&&<p role="status">{compareError}</p>}
   </>}
   {loading&&<div className="bible-reader-status">Carregando capítulo...</div>}
@@ -189,6 +216,7 @@ export function BibleReader({chapterId,onConfirm,onOpen,busy=false,highlightVers
   {chapter&&<>{!journeyMode&&chapter.chapter_number===1&&<BookIntroduction book={chapter.book_name} onVideo={onVideo?(resource,book)=>{voice.stop();onVideo(resource,book)}:undefined}/>}<div id="bible-chapter-text" className="bible-verse-scroll" tabIndex={0} ref={scrollRef} onScroll={observe} style={{fontSize:fontSize+"px"}} aria-label={"Texto de "+chapter.book_name+" capítulo "+chapter.chapter_number}>
    {!journeyMode&&<h2>{chapter.book_name} {chapter.chapter_number}</h2>}
    {chapter.verses.map((verse,index)=>{const second=compared?.verses.find(item=>item.number===verse.number);return <div key={verse.number+"-"+index} data-verse-number={verse.number} className={compare?"bible-comparison-row":""}><div>{compare&&<small>{editionTitle}</small>}<p className={"bible-verse "+(verse.number===highlightVerse?"bible-verse-highlight":"")}><sup>{verse.number}</sup> {renderSpeech(verse.text,speech[verse.number])}</p>{STRONG_READER_READY&&<button type="button" className="strong-open-button" aria-label={`Consultar Strong de ${chapter.book_name} ${chapter.chapter_number} versículo ${verse.number}`} onClick={()=>setStrongVerse(verse.number)}>Strong · v.{verse.number}</button>}</div>{compare&&<div><small>{editions.find(item=>item.code===compareEdition)?.title??compareEdition}</small><p className="bible-verse">{second?<><sup>{second.number}</sup> {renderSpeech(second.text,compareSpeech[second.number])}</>:compared?"Sem versículo correspondente nesta edição.":"Carregando comparação…"}</p></div>}</div>})}
+   {edition===OPEN_PORTUGUESE_EDITION||compared?.edition===OPEN_PORTUGUESE_EDITION?<EditionCredit edition={OPEN_PORTUGUESE_EDITION}/>:null}
    <p className="chapter-finish"><CheckCircle2 size={20}/> Fim do capítulo</p>
   </div>
   {offerPanorama&&chapter&&panorama&&<aside className="journey-panorama-offer" aria-label="Panorama opcional"><Play size={24} aria-hidden="true"/><div><strong>Ver panorama?</strong><small>Opcional · XP extra após validação</small></div><button type="button" onClick={()=>{voice.stop();onVideo?.(panorama,chapter.book_name)}}>Assistir</button><button type="button" className="journey-panorama-skip" onClick={()=>setVideoDismissed(true)}>Agora não</button></aside>}
@@ -196,18 +224,18 @@ export function BibleReader({chapterId,onConfirm,onOpen,busy=false,highlightVers
   {onConfirm&&(!journeyMode||readToEnd)&&<button className="primary-cta reader-confirm" type="button" onClick={()=>{voice.stop();onConfirm()}} disabled={busy||!readToEnd}><CheckCircle2 size={20}/>{busy?"REGISTRANDO...":"CONCLUÍ A LEITURA"} </button>}
   {STRONG_READER_READY&&strongVerse!==null&&<StrongLexiconDrawer key={`${chapterId}:${strongVerse}`} chapterId={chapterId} verse={strongVerse} onClose={()=>setStrongVerse(null)}/>}
   {!journeyMode&&<BiblicalContextPanel chapterId={chapterId}/>}
-  {!journeyMode&&<p className="reader-attribution">{edition===DEFAULT_EDITION?"Almeida 1911 · Ortografia histórica · Texto de domínio público. Fonte: Projeto Gutenberg nº 62383; transcrição estruturada do projeto biblias.":editions.find(item=>item.code===edition)?.license_label}</p>}
+  {!journeyMode&&edition!==OPEN_PORTUGUESE_EDITION&&<p className="reader-attribution">{edition===DEFAULT_EDITION?"Almeida 1911 · Ortografia histórica · Texto de domínio público. Fonte: Projeto Gutenberg nº 62383; transcrição estruturada do projeto biblias.":editions.find(item=>item.code===edition)?.license_label}</p>}
   {!journeyMode&&<p className="reader-attribution">Falas de Jesus em vermelho conforme revisão editorial de cada tradução. A ausência de destaque não indica ausência de fala.</p>}
   </>}
   {journeyMode&&<dialog ref={settings} className="journey-reader-options" aria-label="Opções de leitura"><button type="button" className="journey-options-close" aria-label="Fechar opções" onClick={()=>settings.current?.close()}>✕</button><h2>Opções de leitura</h2>
-  <div className="reader-editions"><label>Versão principal<select aria-label="Versão principal" value={edition} onChange={event=>{setEdition(event.target.value);setCompare(false)}}>{editions.map(item=><option key={item.code} value={item.code} disabled={!item.available}>{item.title}{!item.available?" · indisponível":""}</option>)}</select></label>
+  <div className="reader-editions"><label>Versão principal<select aria-label="Versão principal" value={edition} onChange={event=>changeEdition(event.target.value)}>{editions.map(item=><option key={item.code} value={item.code} disabled={!item.available}>{item.title}{!item.available?" · indisponível":""}</option>)}</select></label>
    <button type="button" className="secondary-cta" disabled={!alternatives.length} onClick={()=>{setCompare(value=>!value);if(!compareEdition||compareEdition===edition)setCompareEdition(alternatives[0]?.code??"")}}>{compare?"Fechar comparação":"Comparar 2 versões"}</button>
    {compare&&<label>Segunda versão<select aria-label="Segunda versão" value={compareEdition} onChange={event=>setCompareEdition(event.target.value)}>{alternatives.map(item=><option key={item.code} value={item.code}>{item.title}</option>)}</select></label>}
   </div>
-  {!alternatives.length&&<p className="reader-attribution">A comparação requer as duas edições disponíveis, Almeida 1911 e KJV.</p>}
+  {!alternatives.length&&<p className="reader-attribution">A comparação requer duas traduções disponíveis.</p>}
   {compareError&&<p role="status">{compareError}</p>}
 
-   {chapter&&<><BiblicalContextPanel chapterId={chapterId}/><p className="reader-attribution">{edition===DEFAULT_EDITION?"Almeida 1911 · Ortografia histórica · Domínio público. Fonte: Projeto Gutenberg nº 62383; transcrição estruturada do projeto biblias.":editions.find(item=>item.code===edition)?.license_label}</p><p className="reader-attribution">Falas de Jesus em vermelho conforme revisão editorial de cada tradução.</p></>}
+   {chapter&&<><BiblicalContextPanel chapterId={chapterId}/>{edition===OPEN_PORTUGUESE_EDITION?<EditionCredit edition={edition}/>:<p className="reader-attribution">{edition===DEFAULT_EDITION?"Almeida 1911 · Ortografia histórica · Domínio público. Fonte: Projeto Gutenberg nº 62383; transcrição estruturada do projeto biblias.":editions.find(item=>item.code===edition)?.license_label}</p>}<p className="reader-attribution">Falas de Jesus em vermelho conforme revisão editorial de cada tradução.</p></>}
   </dialog>}
  </section>;
 }
