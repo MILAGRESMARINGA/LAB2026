@@ -4,13 +4,14 @@ import {setGCCompetition} from "../features/lab-game";
 import {cup} from "../features/cup";
 import "./cup-church.css";
 
-const roles={pastor:"Pastor ou gestor",coordinator:"Coordenador",leader:"Líder de GC",member:"Participante"};
+const roles={pastor:"Pastor ou gestor",coordinator:"Coordenador",leader:"Líder de grupo",member:"Participante"};
 type Role=keyof typeof roles;
 type Member={id:string;label:string;role:Role;available:boolean};
 type Item={id:string;label:string;name?:string;location?:string};
 type ChurchResult={id:string;name:string;city:string;neighborhood:string;pastor:string};
-type Group={id:string;name:string;mine:boolean;count:number;linked:boolean;pending:boolean;protocol:string|null;owner:string|null;coordinator:string|null;league:boolean};
-type Home={available:boolean;protocol:string|null;personal:string|null;church:string|null;pending:string|null;role:Role|null;groups:Group[]|null;admin:boolean;members:Member[]|null;requests:Item[]|null;links:Item[]|null;applications:Item[]|null;nominations:Item[]|null};
+type Group={id:string;name:string;mine:boolean;count:number;linked:boolean;pending:boolean;protocol:string|null;owner:string|null;coordinator:string|null;league:boolean;owner_approved:boolean;can_edit:boolean;can_manage:boolean;can_transfer:boolean;location:string;archive_request:string|null};
+type Archive={id:string;name:string;count:number;at:string};
+type Home={archives?:Archive[];available:boolean;protocol:string|null;personal:string|null;church:string|null;pending:string|null;role:Role|null;groups:Group[]|null;admin:boolean;members:Member[]|null;requests:Item[]|null;links:Item[]|null;applications:Item[]|null;nominations:Item[]|null};
 type Share={group:string;name:string;token:string;expires:string};
 type Invitation={name:string;church:string|null};
 const inviteKey="labgame.cup.invite";
@@ -35,6 +36,50 @@ function Pages<T extends {id:string}>({items,render,empty}:{items:T[];render:(ro
    <button type="button" disabled={page===pages-1} onClick={()=>setIndex(page+1)}>Próxima</button>
   </div>}
  </>;
+}
+
+function GroupChange({title,field,initial="",reason=true,action,confirmLabel="Salvar"}:{
+ title:string;field?:string;initial?:string;reason?:boolean;
+ action:(value:string,why:string)=>void;confirmLabel?:string;
+}){
+ const [value,setValue]=useState(initial);
+ const [why,setWhy]=useState("");
+ return <details><summary>{title}</summary>
+  {field&&<label>{field}<input value={value} maxLength={title==="Editar nome"?100:120} onChange={e=>setValue(e.target.value)}/></label>}
+  {reason&&<label>Motivo<input value={why} maxLength={300} onChange={e=>setWhy(e.target.value)}/></label>}
+  <button type="button" disabled={(reason&&why.trim().length<3)||(title==="Editar nome"&&value.trim().length<2)}
+   onClick={()=>action(value.trim(),why.trim())}>{confirmLabel}</button>
+ </details>;
+}
+
+function GroupReassign({action,searchChurch}:{action:(church:string,code:string,reason:string)=>void;searchChurch:(value:string)=>Promise<ChurchResult[]>}){
+ const [term,setTerm]=useState("");
+ const [results,setResults]=useState<ChurchResult[]>([]);
+ const [church,setChurch]=useState("");
+ const [code,setCode]=useState("");
+ const [reason,setReason]=useState("");
+ const [loading,setLoading]=useState(false);
+ const [message,setMessage]=useState("");
+ async function find(){
+  setChurch("");setResults([]);setMessage("");setLoading(true);
+  try{const matches=await searchChurch(term.trim());setResults(matches);if(!matches.length)setMessage("Nenhuma igreja verificada encontrada.")}
+  catch(error){setMessage(explain(error))}
+  finally{setLoading(false)}
+ }
+ return <details><summary>Regularizar liderança ou igreja</summary>
+  <p>Use o código pessoal de um integrante da igreja de destino que aceitou receber uma função.</p>
+  <label>Nome da igreja<input maxLength={100} value={term} onChange={e=>setTerm(e.target.value)}/></label>
+  <button type="button" disabled={loading||term.trim().length<2} onClick={()=>void find()}>Buscar igreja verificada</button>
+  {message&&<p role="status">{message}</p>}
+  {results.length>0&&<label>Igreja de destino<select value={church} onChange={e=>setChurch(e.target.value)}>
+   <option value="">Escolher igreja</option>
+   {results.map(row=><option key={row.id} value={row.id}>{[row.name,row.city,row.neighborhood].filter(Boolean).join(" · ")}</option>)}
+  </select></label>}
+  <label>Código pessoal do líder<input value={code} maxLength={12} onChange={e=>setCode(e.target.value)}/></label>
+  <label>Motivo<input value={reason} maxLength={300} onChange={e=>setReason(e.target.value)}/></label>
+  <button type="button" disabled={!church||!(/^[a-f0-9]{8}-[a-f0-9]{3}$/i.test(code.trim()))||reason.trim().length<3}
+   onClick={()=>action(church,code.trim(),reason.trim())}>Confirmar regularização</button>
+ </details>;
 }
 
 export function CupChurch({onChange}:{onChange:()=>void}){
@@ -93,10 +138,10 @@ export function CupChurch({onChange}:{onChange:()=>void}){
  }
  const message=<>{notice&&<p role="status">{notice}</p>}{error&&<p role="alert">{error}</p>}</>;
  if(token)return <section className="cg-pane">
-  <h2>Convite para o GC</h2>{message}
+  <h2>Convite para o grupo de leitura</h2>{message}
   {invite?<><h3>{invite.name}</h3><p>{invite.church}</p>
    <p>Ao entrar, você concorda em participar deste grupo. O líder verá seu vínculo. A inscrição na igreja e a participação no ranking são separadas.</p>
-   <button type="button" className="cup-primary" disabled={busy} onClick={()=>apply("accept",{token},"Você entrou no GC.")}>Entrar neste GC</button>
+   <button type="button" className="cup-primary" disabled={busy} onClick={()=>apply("accept",{token},"Você entrou no grupo.")}>Entrar neste grupo</button>
   </>:!error&&<p role="status">Conferindo o convite…</p>}
   <button disabled={busy} type="button" onClick={clearInvite}>Descartar convite</button>
  </section>;
@@ -127,8 +172,10 @@ export function CupChurch({onChange}:{onChange:()=>void}){
     const id=event.target.value;
     if(!id)return;
     const person=options.find(m=>m.id===id);
-    apply(kind,{group:g.id,target:person?.id??null},"Responsabilidade atualizada.",kind==="leader"?
-     "Transferir a propriedade de "+g.name+" para "+person?.label+"? Você sairá deste GC. Os convites anteriores serão cancelados.":
+    const reason=kind==="leader"?window.prompt("Motivo da troca de liderança (3 a 300 caracteres)")?.trim():undefined;
+    if(kind==="leader"&&(!reason||reason.length<3||reason.length>300))return;
+    apply(kind,{group:g.id,target:person?.id??null,reason},"Responsabilidade atualizada.",kind==="leader"?
+     "Transferir a liderança de "+g.name+" para "+person?.label+"? O líder anterior deixará o grupo e os convites serão cancelados.":
      "Alterar a coordenação de "+g.name+" para "+(person?.label??"sem coordenador")+"?");
    }}><option value="">Selecionar</option>
     {kind==="coord"&&<option value="none">Sem coordenador</option>}
@@ -141,39 +188,60 @@ export function CupChurch({onChange}:{onChange:()=>void}){
    <p>{g.count} {g.count===1?"participante":"participantes"} · {g.league?"Na liga":"Fora da liga"}</p>
    {g.pending&&<p>Protocolo do pedido de vínculo · {g.protocol}</p>}
    {g.linked&&<p>Líder {g.owner??"não informado"} · {g.coordinator?"Coordenação de "+g.coordinator:"Sem coordenador"}</p>}
-   <details><summary>Gerenciar GC</summary>
-    {g.mine&&<>
+   <details><summary>Gerenciar grupo de leitura</summary>
+    {g.can_edit&&<GroupChange title="Editar nome" field="Nome do grupo" initial={g.name} reason={false}
+      action={value=>apply("group_rename",{group:g.id,value},"Nome atualizado.")}/>}
+    {g.location&&<p>Localização · {g.location}</p>}
+    {g.can_manage&&<GroupChange title="Alterar localização" field="Cidade e bairro" initial={g.location}
+      action={(value,reason)=>apply("group_location",{group:g.id,value,reason},"Localização atualizada.")}/>}
+    {g.mine&&!g.owner_approved&&!g.can_manage&&<p>Este grupo precisa ter a liderança regularizada pela gestão para liberar a edição e os convites.</p>}
+    {g.archive_request&&<p>Encerramento solicitado · {g.archive_request}</p>}
+    {g.owner_approved&&!g.can_manage&&!g.archive_request&&<GroupChange title="Solicitar encerramento" confirmLabel="Enviar para a gestão"
+      action={(_,reason)=>apply("group_archive_request",{group:g.id,reason},"Pedido de encerramento enviado.")}/>}
+    {g.can_manage&&<GroupChange title="Arquivar grupo" confirmLabel="Arquivar grupo"
+      action={(_,reason)=>apply("group_archive",{group:g.id,reason},"Grupo arquivado. Convites cancelados e pontuações individuais preservadas.",
+       "Arquivar "+g.name+"? Os participantes deixarão o grupo, que sairá da classificação. As pontuações individuais serão preservadas.")}/>}
+    {home?.admin&&<GroupReassign searchChurch={name=>cup<ChurchResult[]>("church_find",{name})}
+      action={(church,code,reason)=>apply("group_reassign",{group:g.id,church,code,reason},"Vínculo e liderança atualizados.",
+       "Confirmar a regularização deste grupo? Os convites anteriores serão cancelados.")}/>}
+    {g.owner_approved&&<>
      <button type="button" onClick={()=>{
-      if(!window.confirm(g.league?"Retirar este GC dos campeonatos coletivos?":"Inscrever este GC nas ligas? O nome e as estatísticas coletivas ficarão visíveis nos campeonatos."))return;
+      if(!window.confirm(g.league?"Retirar este grupo dos campeonatos coletivos?":"Inscrever este grupo nas ligas? O nome e as estatísticas coletivas ficarão visíveis nos campeonatos."))return;
       void run(async()=>{await setGCCompetition(g.id,!g.league);setRevision(n=>n+1);onChange();setNotice("Participação atualizada.")});
      }}>{g.league?"Sair da liga":"Inscrever GC na liga"}</button>
      <button type="button" className="cup-primary" onClick={()=>inviteGroup(g)}>Gerar novo link de convite</button>
-     <small>Válido por 7 dias. Substitui o link anterior deste GC.</small>
+     <small>Válido por 7 dias. Substitui o link anterior deste grupo.</small>
      {share?.group===g.id&&<>
-      <a target="_blank" rel="noreferrer noopener" href={"https://wa.me/?text="+encodeURIComponent("Vamos ler a Bíblia juntos? Participe do GC "+share.name+" no LABGAME!\n"+url)}>Compartilhar no WhatsApp</a>
+      <a target="_blank" rel="noreferrer noopener" href={"https://wa.me/?text="+encodeURIComponent("Vamos ler a Bíblia juntos? Participe do grupo "+share.name+" no LABGAME!\n"+url)}>Compartilhar no WhatsApp</a>
       <button type="button" onClick={()=>void run(async()=>{await navigator.clipboard.writeText(url);setNotice("Link copiado.")})}>Copiar link</button>
       <input readOnly aria-label="Link de convite" value={url} onFocus={e=>e.target.select()}/>
       <small>Válido até {new Date(share.expires).toLocaleString("pt-BR")}.</small>
      </>}
      <button type="button" onClick={()=>apply("revoke",{group:g.id},"Link cancelado.","Cancelar o link de WhatsApp atual?")}>Cancelar link</button>
-     {home?.church&&!g.linked&&!g.pending&&<button type="button" onClick={()=>apply("link",{group:g.id},pastor?"GC vinculado.":"Pedido enviado ao gestor.","Vincular "+g.name+" à igreja "+home.church+"?")}>Vincular à igreja</button>}
+     {home?.church&&!g.linked&&!g.pending&&<GroupChange title="Vincular à igreja" confirmLabel="Enviar vínculo"
+      action={(_,reason)=>apply("link",{group:g.id,reason},pastor?"Grupo vinculado.":"Pedido enviado à gestão.","Vincular "+g.name+" à igreja "+home.church+"?")}/>}
+
     </>}
     {g.linked&&pastor&&assign(g,"coord")}
-    {g.linked&&pastor&&g.mine&&assign(g,"leader")}
-    {(g.mine||pastor)&&(g.linked||g.pending)&&<button type="button" onClick={()=>apply("unlink",{group:g.id},"Vínculo removido.","Remover o vínculo ou pedido? O grupo continuará existindo.")}>{g.pending?"Cancelar pedido":"Desvincular da igreja"}</button>}
+    {g.linked&&pastor&&g.can_transfer&&assign(g,"leader")}
+    {((g.linked&&g.can_transfer)||(g.pending&&(g.mine||pastor)))&&<GroupChange
+      title={g.pending&&!g.linked?"Cancelar pedido":"Desvincular da igreja"} confirmLabel="Confirmar"
+      action={(_,reason)=>apply("unlink",{group:g.id,reason},"Vínculo removido.","Remover o vínculo ou pedido? O grupo continuará existindo.")}/>}
     {!g.mine&&!pastor&&<p>Use o painel de liderança para acompanhar os resultados.</p>}
    </details></>;
  }
  function requestCard(row:Item){
   const link=links.includes(row),admin=applications.includes(row),nomination=nominations.includes(row);
-  const submit=(approve:boolean)=>apply(link?"link_review":nomination?"pastor_review":"review",{target:row.id,approve},approve?"Pedido aprovado.":"Pedido recusado.",
+  const submit=(approve:boolean,reason?:string)=>apply(link?"link_review":nomination?"pastor_review":"review",{target:row.id,approve,reason},approve?"Pedido aprovado.":"Pedido recusado.",
    approve&&nomination?"Você confirmou a indicação de "+row.label+" como pastor de "+row.name+" por um canal conhecido?":approve&&admin?"Você verificou a identidade e a autorização de "+row.label+" para representar "+row.name+"?":(approve?"Aprovar ":"Recusar ")+row.label+"?");
   if(nomination&&!home?.admin)return <><small>Indicação de pastor</small><strong>{row.label} · {row.id.slice(0,12)}</strong><p>Aguardando análise do administrador master.</p></>;
-  return <><small>{admin?"Nova igreja":nomination?"Indicação de pastor":link?"Pedido de vínculo de GC":"Pedido de ingresso"}</small>
+  return <><small>{admin?"Nova igreja":nomination?"Indicação de pastor":link?"Pedido de vínculo de grupo":"Pedido de ingresso"}</small>
    <strong>{row.name} {row.label} · {row.id.slice(0,12)}</strong>
    {row.location&&<p>{row.location}</p>}
    <p>Confira a identidade, a autorização e este protocolo com o solicitante por um canal conhecido antes de aprovar.</p>
-   <div className="cg-line"><button type="button" onClick={()=>submit(false)}>Recusar</button><button type="button" className="cup-primary" onClick={()=>submit(true)}>Aprovar</button></div></>;
+   <div className="cg-line"><button type="button" onClick={()=>submit(false)}>Recusar</button>
+    {link?<GroupChange title="Aprovar vínculo" confirmLabel="Aprovar" action={(_,reason)=>submit(true,reason)}/>:
+      <button type="button" className="cup-primary" onClick={()=>submit(true)}>Aprovar</button>}</div></>;
  }
  function memberCard(m:Member){
   return <><strong>{m.label} · {m.id.slice(0,12)}</strong><p>{roles[m.role]}</p>
@@ -181,7 +249,7 @@ export function CupChurch({onChange}:{onChange:()=>void}){
     const next=e.target.value;
     if(next)apply(next==="nominate_pastor"?"nominate_pastor":"role",next==="nominate_pastor"?{target:m.id}:{target:m.id,role:next},next==="nominate_pastor"?"Indicação enviada ao administrador master.":"Função atualizada.","Confirmar "+e.target.selectedOptions[0].text+" para "+m.label+"?");
    }}>
-    <option value="">Selecione</option>{m.available&&<option value="leader">Nomear líder de GC</option>}{m.available&&<option value="coordinator">Nomear coordenador</option>}
+    <option value="">Selecione</option>{m.available&&<option value="leader">Nomear líder de grupo</option>}{m.available&&<option value="coordinator">Nomear coordenador</option>}
     {m.role==="coordinator"&&<option value="member">Retirar coordenação</option>}{m.available&&<option value="nominate_pastor">Indicar pastor ao administrador master</option>}
     <option value="remove">Remover da igreja</option>
    </select></label>}</>;
@@ -195,8 +263,9 @@ export function CupChurch({onChange}:{onChange:()=>void}){
  const navigation=<label>Organizar comunidade
   <select value={tab} onChange={e=>{setTab(e.target.value);setFilter("");setError("");setNotice("")}}>
    <option value="church">Minha igreja</option>
-   <option value="groups">GCs que administro ({groups.length})</option>
-   {canCreate&&<option value="create">Criar GC</option>}
+   <option value="groups">Grupos que administro ({groups.length})</option>
+   {home.admin&&<option value="archives">Grupos arquivados</option>}
+   {canCreate&&<option value="create">Criar grupo de leitura</option>}
    {pastor&&<option value="members">Membros e funções ({members.length})</option>}
    {(pastor||home.admin)&&<option value="requests">Pedidos ({queue.length})</option>}
   </select>
@@ -206,15 +275,15 @@ export function CupChurch({onChange}:{onChange:()=>void}){
    {navigation}{message}
    {tab==="church"&&(home.church&&home.role?<><h2>{home.church}</h2><p>{roles[home.role]} · {home.personal}</p>
     <details><summary>Disponibilidade para liderança</summary>
-     <p>Autorize o gestor a atribuir uma função de liderança, coordenação ou gestão. A autorização vale para uma atribuição, inclusive a transferência da propriedade de um GC.</p>
+     <p>Autorize o gestor a atribuir uma função de liderança, coordenação ou gestão. A autorização vale para uma atribuição, inclusive a transferência da propriedade de um grupo de leitura.</p>
      <button type="button" onClick={()=>apply("available",{available:!home.available},"Disponibilidade atualizada.")}>{home.available?"Cancelar autorização":"Aceito receber uma função"}</button>
     </details>
     {queue.length>0&&<button className="cup-primary" type="button" onClick={()=>setTab("requests")}>Ver pedidos ({queue.length})</button>}
-    {pastor&&<p>Peça ao membro que aceite receber uma função em Minha igreja. Confira o código pessoal com ele por um canal conhecido. Em Membros e funções, nomeie coordenadores e indique pastores à aprovação do administrador master. Em GCs que administro, atribua os grupos e transfira a liderança para membros aprovados.</p>}
+    {pastor&&<p>Peça ao membro que aceite receber uma função em Minha igreja. Confira o código pessoal com ele por um canal conhecido. Em Membros e funções, nomeie coordenadores e indique pastores à aprovação do administrador master. Em Grupos que administro, atribua os grupos e transfira a liderança para membros aprovados.</p>}
     <button type="button" onClick={()=>apply("leave",{},"Você saiu da igreja.","Sair desta igreja? Os vínculos de GC são separados.")}>Sair da igreja</button></>:
     home.pending?<><p>Aguardando aprovação de {home.pending}.</p><p>Informe o protocolo <strong>{home.protocol}</strong> ao gestor ou à administração do LABGAME por um canal conhecido.</p><button type="button" onClick={()=>apply("cancel",{},"Pedido cancelado.")}>Cancelar solicitação</button></>:
     <>
-     <p>Você pode jogar individualmente, participar de um GC ou solicitar vínculo com sua igreja.</p>
+     <p>Você pode jogar individualmente, participar de um grupo de leitura ou solicitar vínculo com sua igreja.</p>
      <label>Nome de apresentação<input maxLength={60} value={label} onChange={e=>setLabel(e.target.value)}/></label>
      <label>Igreja e cidade<input maxLength={100} value={search} placeholder="Ex. CIA Maringá" onChange={e=>{setSearch(e.target.value);setResults(undefined)}}/></label>
      <button type="button" className="cup-primary" disabled={search.trim().length<2} onClick={()=>void run(async()=>setResults(await cup<ChurchResult[]>("church_find",{name:search})))}>Localizar igreja</button>
@@ -232,17 +301,20 @@ export function CupChurch({onChange}:{onChange:()=>void}){
      </>}
     </>)}
    {tab==="create"&&canCreate&&<>
-    <label>{pastor?"Nomes dos GCs, um por linha (até 250)":"Nome do GC"}
+    <label>{pastor?"Nomes dos grupos, um por linha (até 250)":"Nome do grupo"}
      <textarea rows={pastor?5:2} maxLength={pastor?25250:100} value={names} onChange={e=>setNames(e.target.value)} placeholder="GC O Caminho"/>
     </label>
-    <p>{pastor?"Criados em sua igreja. Depois transfira a liderança em GCs que administro.":"Seu GC será vinculado à sua igreja. Depois, envie o convite por WhatsApp."}</p>
+    <p>{pastor?"Criados em sua igreja. Depois transfira a liderança em Grupos que administro.":"Seu grupo será vinculado à sua igreja. Depois, envie o convite por WhatsApp."}</p>
     <button className="cup-primary" type="button" disabled={!names.trim()} onClick={()=>apply("create",{names:names.split(/\r?\n/).map(n=>n.trim()).filter(Boolean)},"Cadastro concluído.")}>Criar {pastor?"grupos":"grupo"}</button>
    </>}
    {(tab==="groups"||tab==="members")&&<label>Buscar por nome<input type="search" value={filter} onChange={e=>setFilter(e.target.value)}/></label>}
-   {tab==="groups"&&<Pages key={"g"+filter} items={groups.filter(g=>matches(g.name))} render={groupCard} empty="Nenhum GC encontrado. Selecione Criar GC para começar."/>}
+   {tab==="groups"&&<Pages key={"g"+filter} items={groups.filter(g=>matches(g.name))} render={groupCard} empty="Nenhum grupo de leitura encontrado."/>}
+   {tab==="archives"&&home.admin&&<Pages items={home.archives??[]} empty="Nenhum grupo arquivado."
+    render={row=><><strong>{row.name}</strong><p>{row.count} participantes no encerramento</p>
+     <time dateTime={row.at}>{new Date(row.at).toLocaleDateString("pt-BR")}</time></>}/>}
    {tab==="members"&&<Pages key={"m"+filter} items={members.filter(m=>matches(m.label))} render={memberCard} empty="Nenhum outro membro encontrado."/>}
    {tab==="requests"&&<Pages items={queue} render={requestCard} empty="Nenhum pedido pendente."/>}
   </fieldset>
-  <p className="cg-support">Alterações de perfil, igreja ou GC: <a href="https://wa.me/5544998186163" target="_blank" rel="noreferrer noopener">suporte LABGAME · (44) 99818-6163</a>.</p>
+  <p className="cg-support">Alterações de perfil, igreja ou grupo: <a href="https://wa.me/5544998186163" target="_blank" rel="noreferrer noopener">suporte LABGAME · (44) 99818-6163</a>.</p>
  </section>;
 }
