@@ -168,7 +168,7 @@ export function CupChurch({onChange}:{onChange:()=>void}){
   const link=links.includes(row),admin=applications.includes(row),nomination=nominations.includes(row);
   const submit=(approve:boolean)=>apply(link?"link_review":nomination?"pastor_review":"review",{target:row.id,approve},approve?"Pedido aprovado.":"Pedido recusado.",
    approve&&nomination?"Você confirmou a indicação de "+row.label+" como pastor de "+row.name+" por um canal conhecido?":approve&&admin?"Você verificou a identidade e a autorização de "+row.label+" para representar "+row.name+"?":(approve?"Aprovar ":"Recusar ")+row.label+"?");
-  if(nomination&&!home.admin)return <><small>Indicação de pastor</small><strong>{row.label} · {row.id.slice(0,12)}</strong><p>Aguardando análise do administrador master.</p></>;
+  if(nomination&&!home?.admin)return <><small>Indicação de pastor</small><strong>{row.label} · {row.id.slice(0,12)}</strong><p>Aguardando análise do administrador master.</p></>;
   return <><small>{admin?"Nova igreja":nomination?"Indicação de pastor":link?"Pedido de vínculo de GC":"Pedido de ingresso"}</small>
    <strong>{row.name} {row.label} · {row.id.slice(0,12)}</strong>
    {row.location&&<p>{row.location}</p>}
