@@ -159,6 +159,27 @@ begin
  perform set_config('request.jwt.claim.sub',a::text,true);
  perform lab_cup.church('church_leader',jsonb_build_object('group',group_b,'target',coord));
  if not exists(select 1 from public.reading_group_members where group_id=group_b and user_id=b and role='leader') then raise exception 'Líder não cadastrado'; end if;
+ perform set_config('request.jwt.claim.sub',e::text,true);
+ perform lab_cup.church('church_request',jsonb_build_object('target',ch,'label','Candidato pastor'));
+ select id into strict req_id from lab_cup.church_requests where applicant=e;
+ perform set_config('request.jwt.claim.sub',a::text,true);
+ perform lab_cup.church('church_review',jsonb_build_object('target',req_id,'approve',true));
+ select handle into strict coord from lab_cup.memberships where user_id=e and role='member';
+ perform set_config('request.jwt.claim.sub',e::text,true);
+ perform lab_cup.church('church_available','{"available":true}');
+ perform set_config('request.jwt.claim.sub',a::text,true);
+ perform lab_cup.church('church_nominate_pastor',jsonb_build_object('target',coord));
+ select id into strict req_id from lab_cup.pastor_requests where candidate=e and church_id=ch;
+ perform set_config('request.jwt.claim.sub',e::text,true);
+ denied:=false;
+ begin
+  perform lab_cup.church('church_pastor_review',jsonb_build_object('target',req_id,'approve',true));
+ exception when raise_exception then denied:=true; end;
+ if not denied then raise exception 'Candidato aprovou própria promoção'; end if;
+ perform set_config('request.jwt.claim.sub',v_admin::text,true);
+ perform lab_cup.church('church_pastor_review',jsonb_build_object('target',req_id,'approve',true));
+ if not exists(select 1 from lab_cup.memberships where user_id=e and church_id=ch and role='pastor') then raise exception 'Aprovação master não atribuiu pastor'; end if;
+ perform set_config('request.jwt.claim.sub',a::text,true);
  perform lab_cup.church('church_home','{}');
  perform set_config('request.jwt.claim.sub','',true);
 end
@@ -191,7 +212,7 @@ begin
  values(reader_id,lab_cup.today(),'active',1);
  perform set_config('request.jwt.claim.sub',pastor::text,true);
  result:=lab_cup.dashboard('dashboard_home','{}');
- if result->>'members' is distinct from '3' or result->>'count' is distinct from '2'
+ if result->>'members' is distinct from '4' or result->>'count' is distinct from '2'
     or result->>'league' is distinct from '1' or result#>>'{totals,today}' is distinct from '1'
     or result#>>'{totals,readings}' is distinct from '1' or result::text like '%'||reader_id::text||'%'
     or result::text like '%'||coordinator::text||'%' then
