@@ -145,11 +145,9 @@ begin
  exception when raise_exception then denied:=true; end;
  if not denied then raise exception 'Usuário sem aprovação criou GC'; end if;
  perform set_config('request.jwt.claim.sub',a::text,true);
- perform lab_cup.church('church_create','{"names":["Independente Teste"]}');
- select id into strict group_a from public.reading_groups where owner_id=a and name='Independente Teste';
- testlink:=lab_cup.church('church_invite',jsonb_build_object('group',group_a));
- update lab_cup.gc_links set expires_at=now()-interval '1 day' where group_id=group_a;
- perform set_config('request.jwt.claim.sub',b::text,true);
+ testlink:=lab_cup.church('church_invite',jsonb_build_object('group',group_b));
+ update lab_cup.gc_links set expires_at=now()-interval '1 day' where group_id=group_b;
+ perform set_config('request.jwt.claim.sub',e::text,true);
  denied:=false;
  begin
   perform lab_cup.church('church_accept',testlink);
