@@ -12,6 +12,13 @@ const browser=await chromium.launch({headless:true,executablePath:process.env.LA
 try{
  const page=await browser.newPage({viewport:{width:390,height:844}});
  await page.addInitScript(()=>localStorage.setItem("labgame.theme.v1","day"));
+ const setTheme=async day=>{
+  await page.evaluate(value=>{
+   localStorage.setItem("labgame.theme.v1",value);
+   dispatchEvent(new StorageEvent("storage",{key:"labgame.theme.v1",newValue:value}));
+  },day?"day":"night");
+  await page.locator(day?"html[data-theme=day]":"html[data-theme=night]").waitFor({timeout:3000});
+ };
  const calls=[];
  let covered=0,lastPosition=null,lastAt=0,awarded=false;
  const questions=[{id:1,prompt:'Pergunta sintética um',options:['Correta','Outra']},{id:2,prompt:'Pergunta sintética dois',options:['Correta','Outra']}];
@@ -53,7 +60,10 @@ try{
  await page.goto('http://127.0.0.1:5173/scripts/tests/video-browser.html');
  await page.waitForFunction(()=>document.querySelector('mux-player')?.readyState>=1);
  assert.ok(Math.abs(await page.locator('mux-player').evaluate(p=>p.duration)-4)<0.1,'Real Mux metadata must report four seconds');
- await checkTheme(page,"video",true,[".video-modal",".video-modal-header h2",".video-reward p",".video-credit",".video-controls button"]);
+ for(const day of [false,true]){
+  await setTheme(day);
+  await checkTheme(page,"video",day,[".video-modal",".video-modal-header h2",".video-reward p",".video-credit",".video-controls button"]);
+ }
  await page.getByRole("button",{name:"TELA CHEIA",exact:true}).click();
  const full=page.locator(".video-frame.panorama-expanded");
  await full.waitFor({timeout:4000});
@@ -85,13 +95,17 @@ try{
  await page.getByRole('form',{name:'Compreensão do panorama'}).waitFor({timeout:15000});
  assert.ok(covered>=3.85,'Questions follow simulated server coverage receipt');
  const quiz=page.getByRole('form',{name:'Compreensão do panorama'});
+ await checkTheme(page,"questions",true,[".video-quiz-option","legend"]);
  await quiz.getByLabel('Correta',{exact:true}).nth(0).check();
  await quiz.getByLabel('Correta',{exact:true}).nth(1).check();
  await quiz.getByRole('button',{name:/CONFIRMAR COMPREENSÃO/}).click();
  await page.waitForFunction(()=>document.querySelector('output')?.textContent==='5');
  await page.getByText("+5 XP confirmados",{exact:true}).waitFor({timeout:5000});
  await page.getByRole("button",{name:"Copiar comprovante"}).waitFor();
- await checkTheme(page,"receipt",true,[".panorama-proof h2",".panorama-proof strong",".panorama-proof p"]);
+ for(const day of [false,true]){
+  await setTheme(day);
+  await checkTheme(page,"receipt",day,[".panorama-proof h2",".panorama-proof strong",".panorama-proof p"]);
+ }
  assert.equal(await page.locator("mux-player").count(),0);
  await page.getByRole('button',{name:'Fechar vídeo'}).focus();
  await page.keyboard.press('Escape');
@@ -113,15 +127,13 @@ try{
  await page.reload();
  await page.getByRole('button',{name:'Assistir',exact:true}).waitFor({timeout:4000});
  for(const day of [true,false]){
-  if(!day)await page.evaluate(()=>{localStorage.setItem("labgame.theme.v1","night");dispatchEvent(new StorageEvent("storage",{key:"labgame.theme.v1"}))});
-  await page.locator(day?"html[data-theme=day]":"html[data-theme=night]").waitFor({timeout:3000});
+  await setTheme(day);
   await checkTheme(page,"reader",day,[".lesson-screen",".lesson-back",".bible-verse",".reader-font-controls button",".journey-panorama-offer strong",".journey-panorama-skip"]);
  }
  await page.locator('.bible-verse-scroll').evaluate(e=>e.scrollTop=e.scrollHeight);
  await page.getByRole('button',{name:'CONCLUÍ A LEITURA'}).click();
  for(const day of [false,true]){
-  if(day)await page.evaluate(()=>{localStorage.setItem("labgame.theme.v1","day");dispatchEvent(new StorageEvent("storage",{key:"labgame.theme.v1"}))});
-  await page.locator(day?"html[data-theme=day]":"html[data-theme=night]").waitFor({timeout:3000});
+  await setTheme(day);
   await checkTheme(page,"complete",day,[".lesson-feedback h1",".lesson-feedback p",".lesson-feedback strong",".victory-icon"]);
  }
  console.log('PASS: reader, completion, panorama and XP contrast');

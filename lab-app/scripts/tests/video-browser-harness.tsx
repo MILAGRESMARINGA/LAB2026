@@ -1,3 +1,4 @@
+import {ArrowLeft,CheckCircle2,Flame} from "lucide-react";
 import {BibleReader} from "../../src/components/BibleReader";
 import {PanoramaScope} from "../../src/components/panorama-scope";
 import "../../src/components/journey-viewport.css";
@@ -25,9 +26,9 @@ function ReaderHarness(){
  return <div className="game-app is-journey-screen" data-theme={theme}>
   <header className="game-header">LABGAME</header>
   <main className="game-content"><section className="lesson-screen game-panel">
-   <div className="lesson-head"><button className="lesson-back">Voltar</button></div>
+   <div className="lesson-head"><button className="lesson-back" aria-label="Voltar"><ArrowLeft/></button><div className="lesson-screen-progress"><div style={{width:"66%"}}/></div><span className="flame-indicator"><Flame/>0</span></div>
    {done?<div className="lesson-feedback">
-    <div className="victory-icon">✓</div><span className="eyebrow">LEITURA REGISTRADA</span>
+    <div className="victory-icon"><CheckCircle2 size={47}/></div><span className="eyebrow">LEITURA REGISTRADA</span>
     <h1>Excelente!</h1><p>Você confirmou Salmos 1 e recebeu <strong>+10 XP</strong>.</p>
     <button className="primary-cta" type="button">PRÓXIMO CAPÍTULO</button>
    </div>:<div className="lesson-reading"><PanoramaScope.Provider value={{userId:"test",runId:null,completed:""}}>
