@@ -154,6 +154,7 @@ begin
  exception when raise_exception then denied:=true;
  end;
  if not denied then raise exception 'Link expirado aceito'; end if;
+ perform set_config('request.jwt.claim.sub',b::text,true);
  perform lab_cup.church('church_available','{"available":true}');
  perform set_config('request.jwt.claim.sub',a::text,true);
  perform lab_cup.church('church_leader',jsonb_build_object('group',group_b,'target',coord));
