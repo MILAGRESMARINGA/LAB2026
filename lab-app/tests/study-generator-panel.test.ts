@@ -20,4 +20,9 @@ describe("cartão acessível de estudo bíblico",()=>{
   expect(html).not.toContain("Resumo fictício.");
   expect(html).not.toContain('<dialog');
  });
+ it("avisa claramente quando o estudo veio do gerador de IA",()=>{
+  const html=renderToStaticMarkup(createElement(GeneratedStudyCard,{study:{...study,study_key:"ai-example"}}));
+  expect(html).toContain("Gerado por IA · ainda sem revisão humana");
+  expect(renderToStaticMarkup(createElement(GeneratedStudyCard,{study}))).not.toContain("Gerado por IA");
+ });
 });
