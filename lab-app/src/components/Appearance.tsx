@@ -1,14 +1,27 @@
-import {useState} from "react";
+import {useLayoutEffect,useState} from "react";
 import {Moon,Sun} from "lucide-react";
 
 type Theme="day"|"night";
 const key="labgame.theme.v1";
 
-export function useAppearance(){
- const [theme,setTheme]=useState<Theme>(()=>{
+function savedTheme():Theme{
   try{return localStorage.getItem(key)==="day"?"day":"night"}
   catch{return "night"}
- });
+}
+function paint(theme:Theme){
+ document.documentElement.dataset.theme=theme;
+ document.querySelector('meta[name="theme-color"]')?.setAttribute("content",theme==="day"?"#eff5f3":"#12232b");
+}
+export function initializeAppearance(){paint(savedTheme())}
+
+export function useAppearance(){
+ const [theme,setTheme]=useState<Theme>(savedTheme);
+ useLayoutEffect(()=>paint(theme),[theme]);
+ useLayoutEffect(()=>{
+  const update=(e:StorageEvent)=>{if(e.key===key||e.key===null)setTheme(savedTheme())};
+  window.addEventListener("storage",update);
+  return()=>window.removeEventListener("storage",update);
+ },[]);
  const day=theme==="day";
  const label=day?"Noite":"Dia";
  function toggle(){

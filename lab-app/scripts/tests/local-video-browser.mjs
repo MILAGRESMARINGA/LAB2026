@@ -1,3 +1,4 @@
+import {checkTheme} from "./check-theme.mjs";
 /** Actual Chromium + React/Mux playback. HLS and RPC TRANSPORT ARE SIMULATED.
  * This verifies browser integration, not server authorization or SQL anti-cheat.
  * Real database contracts are exercised separately by video-comprehension-smoke.sql.
@@ -10,6 +11,7 @@ const fixture=JSON.parse(readFileSync(new URL('./video-browser-fixture.json',imp
 const browser=await chromium.launch({headless:true,executablePath:process.env.LAB_BROWSER_EXECUTABLE_PATH||undefined,args:['--no-sandbox','--autoplay-policy=no-user-gesture-required']});
 try{
  const page=await browser.newPage({viewport:{width:390,height:844}});
+ await page.addInitScript(()=>localStorage.setItem("labgame.theme.v1","day"));
  const calls=[];
  let covered=0,lastPosition=null,lastAt=0,awarded=false;
  const questions=[{id:1,prompt:'Pergunta sintética um',options:['Correta','Outra']},{id:2,prompt:'Pergunta sintética dois',options:['Correta','Outra']}];
@@ -51,6 +53,7 @@ try{
  await page.goto('http://127.0.0.1:5173/scripts/tests/video-browser.html');
  await page.waitForFunction(()=>document.querySelector('mux-player')?.readyState>=1);
  assert.ok(Math.abs(await page.locator('mux-player').evaluate(p=>p.duration)-4)<0.1,'Real Mux metadata must report four seconds');
+ await checkTheme(page,"video",true,[".video-modal",".video-modal-header h2",".video-reward p",".video-credit",".video-controls button"]);
  await page.getByRole("button",{name:"TELA CHEIA",exact:true}).click();
  const full=page.locator(".video-frame.panorama-expanded");
  await full.waitFor({timeout:4000});
@@ -88,6 +91,7 @@ try{
  await page.waitForFunction(()=>document.querySelector('output')?.textContent==='5');
  await page.getByText("+5 XP confirmados",{exact:true}).waitFor({timeout:5000});
  await page.getByRole("button",{name:"Copiar comprovante"}).waitFor();
+ await checkTheme(page,"receipt",true,[".panorama-proof h2",".panorama-proof strong",".panorama-proof p"]);
  assert.equal(await page.locator("mux-player").count(),0);
  await page.getByRole('button',{name:'Fechar vídeo'}).focus();
  await page.keyboard.press('Escape');
@@ -108,6 +112,19 @@ try{
  awarded=false;
  await page.reload();
  await page.getByRole('button',{name:'Assistir',exact:true}).waitFor({timeout:4000});
+ for(const day of [true,false]){
+  if(!day)await page.evaluate(()=>{localStorage.setItem("labgame.theme.v1","night");dispatchEvent(new StorageEvent("storage",{key:"labgame.theme.v1"}))});
+  await page.locator(day?"html[data-theme=day]":"html[data-theme=night]").waitFor({timeout:3000});
+  await checkTheme(page,"reader",day,[".lesson-screen",".lesson-back",".bible-verse",".reader-font-controls button",".journey-panorama-offer strong",".journey-panorama-skip"]);
+ }
+ await page.locator('.bible-verse-scroll').evaluate(e=>e.scrollTop=e.scrollHeight);
+ await page.getByRole('button',{name:'CONCLUÍ A LEITURA'}).click();
+ for(const day of [false,true]){
+  if(day)await page.evaluate(()=>{localStorage.setItem("labgame.theme.v1","day");dispatchEvent(new StorageEvent("storage",{key:"labgame.theme.v1"}))});
+  await page.locator(day?"html[data-theme=day]":"html[data-theme=night]").waitFor({timeout:3000});
+  await checkTheme(page,"complete",day,[".lesson-feedback h1",".lesson-feedback p",".lesson-feedback strong",".victory-icon"]);
+ }
+ console.log('PASS: reader, completion, panorama and XP contrast');
  console.log('PASS: full-screen reading, hidden earned panorama, unearned invitation on mobile');
  console.log('PASS: Chromium actual Mux metadata/play/pause/resume/seek, mobile quiz and Escape; synthetic HLS and mocked RPC only');
 }finally{await browser.close()}
