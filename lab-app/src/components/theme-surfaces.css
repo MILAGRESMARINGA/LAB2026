@@ -1,0 +1,773 @@
+/* Shared colors also cover dialogs and the account routes outside .game-app. */
+:root, .game-app[data-theme="night"] {
+  color-scheme:dark;
+  --canvas:#12232b; --panel:#192d36; --surface:#223d47;
+  --ink:#f1f8f8; --subtle:#c5d8da; --edge:#527079; --focus:#9aeaff;
+  --accent:#c6ec79; --gold:#ffda86; --link:#a3e6f4; --red:#ffb6a5;
+  --tint:#294738; --progress:#b7e456; --action:#bce761; --action-ink:#172d1b;
+}
+:root[data-theme="day"], .game-app[data-theme="day"] {
+  color-scheme:light;
+  --canvas:#eff5f3; --panel:#fff; --surface:#f0f6f5;
+  --ink:#17353a; --subtle:#405d61; --edge:#b0c8c6; --focus:#006078;
+  --accent:#27612e; --gold:#81500a; --link:#075f71; --red:#962923;
+  --tint:#eaf6e8; --progress:#41802e; --action:#bce761; --action-ink:#172d1b;
+}
+html[data-theme],html[data-theme] body, .game-app[data-theme] {
+  background:var(--canvas); color:var(--ink);
+  font-family:system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+html[data-theme] :is(button,select,input,textarea) {font-family:inherit}
+html[data-theme] :focus-visible {outline-color:var(--focus)}
+html[data-theme] ::placeholder {color:var(--subtle);opacity:1}
+html[data-theme] :is(input,select,textarea) {accent-color:var(--progress)}
+html[data-theme] :is(input,select,textarea):not([type=checkbox],[type=radio],[type=range]) {font-size:max(16px,1em)}
+html[data-theme] .bible-verse-scroll {font-family:Georgia,"Times New Roman",serif;scrollbar-color:var(--progress) var(--surface)}
+html[data-theme] .bible-verse {letter-spacing:normal}
+html[data-theme] :is(.primary-cta,.secondary-cta) {font-size:1rem;letter-spacing:.02em;line-height:1.3}
+html[data-theme] .primary-cta {background:var(--action);color:var(--action-ink);box-shadow:0 4px 0 #6c922d}
+html[data-theme] .eyebrow {font-size:.76rem;letter-spacing:.13em;line-height:1.5}
+html[data-theme] .theme-switch {font-weight:700}
+html[data-theme] .game-panel {color:var(--ink);background:var(--panel);border-color:var(--edge)}
+html[data-theme] .lesson-screen {overflow-y:auto;overscroll-behavior:contain}
+html[data-theme] .lesson-head {align-items:center;min-height:44px}
+html[data-theme] .lesson-back {height:44px;width:44px;border-radius:14px}
+html[data-theme] .lesson-screen-progress {height:10px}
+html[data-theme] .lesson-feedback {
+  min-height:auto; padding:clamp(18px,5vh,54px) 0 8px;gap:14px;
+}
+html[data-theme] .lesson-feedback .victory-icon,html[data-theme] .panorama-proof .victory-icon {
+  margin:auto 0 4px;flex:none;width:84px;height:84px;border-radius:28px;
+  background:var(--tint);color:var(--accent);border:1px solid var(--edge)
+}
+html[data-theme] .lesson-feedback h1,html[data-theme] .panorama-proof h2 {
+  font-size:clamp(36px,10vw,52px);letter-spacing:-.035em;line-height:1.1;color:var(--accent)
+}
+html[data-theme] .lesson-feedback p {font-size:clamp(17px,4vw,19px);margin:0 12px;line-height:1.6}
+html[data-theme] .lesson-feedback p strong {display:inline-block;white-space:nowrap;color:var(--gold);font-weight:800}
+html[data-theme] .lesson-feedback .primary-cta {max-width:540px;flex:none}
+html[data-theme] .video-modal :is(.video-credit,.video-success,.video-reward,.video-player-hint,.video-status,.video-controls a) {
+  font-size:1rem;line-height:1.55
+}
+html[data-theme] .video-modal .video-controls {flex-wrap:wrap}
+html[data-theme] .video-modal .video-controls a {min-height:44px}
+html[data-theme] .video-modal .video-reward progress {display:block;height:11px;accent-color:var(--progress);border:0;border-radius:12px;overflow:hidden}
+html[data-theme] .video-reward progress::-webkit-progress-bar {background:var(--surface)}
+html[data-theme] .video-reward progress::-webkit-progress-value {background:var(--progress)}
+html[data-theme] .video-reward progress::-moz-progress-bar {background:var(--progress)}
+html[data-theme] .video-modal {background:var(--panel);color:var(--ink)}
+html[data-theme] .video-modal-header {gap:12px}
+html[data-theme] .video-modal-header>button {width:46px;height:46px}
+html[data-theme] .video-reward .secondary-cta {width:100%}
+html[data-theme] :is(.lesson-screen-progress div,.v2-progress>div,.intro-progress div,.lesson-progress div) {background:var(--progress)}
+html[data-theme] .game-app :is(.reader-font-controls button,.reader-voice button,.journey-panorama-offer button) {border-radius:12px}
+html[data-theme] .game-app .journey-panorama-offer {padding:8px;gap:8px}
+html[data-theme] .game-app .journey-panorama-offer button:not(.journey-panorama-skip),
+html[data-theme] .game-app .bible-reader .reader-voice button:first-child {background:var(--action);color:var(--action-ink);border-color:#93bb49}
+@media(max-width:360px){
+  html[data-theme] .game-app .journey-panorama-offer {display:grid;grid-template-columns:1fr 1fr}
+  html[data-theme] .game-app .journey-panorama-offer>div {grid-column:1/-1}
+}
+@media(max-width:480px){
+  html[data-theme] .video-modal .video-controls {padding:10px 14px}
+  html[data-theme] .video-controls .secondary-cta {padding:10px 12px;font-size:15px}
+  html[data-theme] .video-modal :is(.video-credit,.video-reward,.video-status) {padding-inline:16px;margin:8px 0}
+}
+/* Legacy surfaces, grouped by the role of each color. */
+html[data-theme="day"] :is(
+  .preview-chapters>div,
+  .step-number,
+  .connections-panel,
+  .stage-node,
+  .study-detail,
+  .study-screen-header,
+  .world-map-heading,
+  .group-entry,
+  .rank-entry,
+  .milestone,
+  .finished-book-links a,
+  .chapter-finish,
+  .finished-book-links button,
+  .bible-favorites,
+  .bible-study-note,
+  .gc-league,
+  .gc-league-toggle,
+  .bible-verse-results,
+  .lab-quest-feature:after,
+  .lab-quest-tags span,
+  .lab-quest-finale>button,
+  .lab-formation,
+  .lab-formation-refs span,
+  .lab-cycle-awards,
+  .ps-section>form,.ps-settings-body,
+  .v2-progress,
+  .consistency-flame-note,
+  .consistency-flame.tone-quiet,
+  .generated-study,
+  .generated-study-questions,
+  .study-connection-rule.tema,
+  .agent-manager-history li,
+  .video-reward fieldset,
+  .biblical-context-panel details,
+  .biblical-context-panel article
+) { border-color:var(--edge); }
+html[data-theme="day"] :is(
+  .secondary-cta,
+  .lab-emblem,
+  .onboarding-choices button,
+  .launch-proof span,
+  .launch-preview,
+  .launch-reading-card,
+  .launch-reading-card i~i,
+  .flame-hero,
+  .flame-hero.quiet,
+  .metrics-strip>div,.journey-stats>div,
+  .lesson-pill,
+  .lesson-step,
+  .lesson-step.done,
+  .stage-node.finished,
+  .study-tile,
+  .reference-list span,
+  .video-placeholder,
+  .generated-study-map,
+  .generated-study-point-button,
+  .generated-study-point-button:hover,
+  .generated-study-point-number,
+  .study-screen-header>button,
+  .biblical-world-map,
+  .group-forms form,
+  .group-forms button,.group-entry button,.ranking-controls button,
+  .invite-token,
+  .profile-rank,
+  .lesson-category,
+  .reading-reflection,
+  .lesson-video-resource,.book-video-item,.playlist-links a,
+  .lesson-video-resource:hover,.book-video-item:hover,.playlist-links a:hover,
+  .book-video-icon,
+  .finished-book-panel,
+  .finished-book-links a:hover,
+  .bible-reader-header,
+  .reader-font-controls button,
+  .finished-book-links button:hover,
+  .video-modal-header>button,
+  .bible-edition-tag,
+  .bible-books-list button,.bible-chapters-grid button,
+  .bible-save-button,
+  .bible-favorite-items button,
+  .generated-study-references,
+  .gc-league-icon,
+  .gc-league-consent,
+  .gc-league-toggle button.leave,
+  .gc-league-row,
+  .gc-aggregate-notice,
+  .bible-verse-search,
+  .bible-verse-results>button,
+  .bible-verse-results>button:hover,
+  .bible-verse.bible-verse-highlight,
+  .install-labgame .install-directions,
+  .network-status,
+  .password-recovery-mask,
+  .account-mode-tabs,
+  .account-password-field>button,
+  .scorecard-breakdown>div,
+  .gc-profile-symbol,
+  .gc-profile-stats>div,
+  .gc-profile-formula,
+  .gc-profile-person,
+  .auth-flow-icon,
+  .auth-flow-password button,
+  .lab-quest-feature,
+  .lab-quest-pills span,
+  .lab-quest-feature-line,
+  .lab-quest-overview>div,
+  .lab-quest-talent,.lab-quest-special,
+  .lab-quest-special,
+  .lab-quest-talent-icon,.lab-quest-special-icon,
+  .lab-quest-special-icon,
+  .lab-quest-talent.upcoming,
+  .lab-quest-detail,
+  .lab-quest-detail-action,
+  .lab-quest-finale,
+  .lab-quest-crown,
+  .lab-quest-personal-award,
+  .gc-achievement,
+  .video-player-external,
+  .lab-formation-detail,
+  .lab-formation-detail li,
+  .lab-formation-number,
+  .gc-combined-award,
+  .gc-combined-emblem,
+  .gc-combined-emblem svg:last-child,
+  .lab-cycle-award,
+  .lab-cycle-award-icon,
+  .ps-document-note,
+  .ps-master,
+  .ps-security,
+  .account-security,
+  .lab-inapp-popup,
+  .lab-inapp-popup button,
+  .v2-scorecards>div,
+  .v2-run-xp,
+  .v2-start,
+  .v2-clock,
+  .v2-chapters button,
+  .ps-notice-row,
+  .consistency-flame,
+  .consistency-flame-icon,
+  .consistency-flame.tone-growing,
+  .tone-growing .consistency-flame-icon,
+  .consistency-flame.tone-steady,
+  .tone-steady .consistency-flame-icon,
+  .consistency-flame.tone-intense,
+  .tone-intense .consistency-flame-icon,
+  .consistency-flame.tone-ember,
+  .tone-ember .consistency-flame-icon,
+  .study-layer-card,
+  .study-layer-icon,
+  .agent-manager,
+  .biblical-context-panel,
+  .study-reading-dialog>header,
+  .strong-open-button,
+  .strong-drawer-header,
+  .strong-drawer-header button,
+  .strong-drawer-disclaimer,.strong-drawer-footnote,
+  .strong-term-list>li,
+  .strong-study-tool,
+  .lab-formation-tracks button,
+  .lab-quest-progress,
+  .help-mode,
+  .help-category details,
+  .journey-chests,
+  .journey-reader-options,
+  .reader-editions select,
+  .reader-editions button,
+  .reader-voice button,
+  .journey-panorama-offer,
+  .journey-panorama-offer .journey-panorama-skip,
+  .vt-study,
+  .visual-journey,
+  .visual-journey .journey-world-heading,
+  .visual-journey .journey-week-strip button,
+  .visual-journey .journey-camera-tools button,
+  .journey-map-notice,
+  .journey-options,
+  .journey-options button,
+  .vt-locked .vt-node,
+  .bible-reader .strong-open-button,
+  .lesson-back,
+  .video-quiz-option
+) { background:var(--surface); color:var(--ink); border-color:var(--edge); }
+html[data-theme="day"] :is(
+  .game-panel,
+  .auth-card input,.profile-form input,.group-forms input,.ranking-controls select,
+  .study-screen,
+  .bibleproject-select,
+  .bible-reader,
+  .video-modal,
+  .bible-selector,
+  .bible-selector-controls select,
+  .bible-book-browser,
+  .bible-book-browser>input,
+  .bible-verse-search-controls input,
+  .install-labgame,
+  .password-recovery-modal,
+  .password-recovery-modal input,
+  .account-access .auth-card input,.account-access .auth-card select,
+  .personal-scorecard,
+  .gc-profile,
+  .auth-flow-page,
+  .auth-flow-card,
+  .auth-flow-form input,
+  .account-code-form input,
+  .lab-quest-map,
+  .ps-section,
+  .ps-field input,.ps-field select,
+  .ps-modal,
+  .study-roadmap,.study-generator,
+  .agent-message-input,
+  .biblical-context-panel input,.biblical-context-panel select,
+  .study-reading-dialog,
+  .strong-drawer,
+  .strong-study-controls select,.strong-study-controls input,
+  .help-search input,
+  .reader-editions select,
+  .bible-verse-scroll,
+  .lesson-head,
+  .lesson-feedback,
+  .video-modal-header,
+  .video-reward,
+  .visual-journey .journey-week-strip button.is-locked,
+  .journey-reader-options .journey-options-close
+) { background:var(--panel); color:var(--ink); border-color:var(--edge); }
+html[data-theme="day"] :is(
+  .intro-progress,
+  .lesson-progress,
+  .lesson-screen-progress,
+  .lab-quest-progress-track,
+  .v2-progress,
+  .study-layer-progress
+) { background:#d8e5e2; }
+html[data-theme="day"] :is(
+  .onboarding-choices button.chosen,
+  .lesson-step.current,
+  .daily-victory,
+  .victory-icon,
+  .feedback-message,
+  .stage-node.unlocked,
+  .study-tile.selected,
+  .world-map-current,
+  .milestone.earned,
+  .lesson-feedback .victory-icon,
+  .bible-save-button.active,
+  .account-mode-tabs button.active,
+  .signup-confirmation,
+  .account-success-message,
+  .lab-quest-personal-award.unlocked,
+  .lab-formation-tracks button.active,
+  .lab-cycle-victory,
+  .ps-popup-preview,
+  .v2-chapters button.v2-selected,
+  .v2-chapters button.v2-read,
+  .study-layer-card.unlocked,
+  .study-layer-card.unlocked .study-layer-icon,
+  .generated-study-connection,.generated-study-prayer,
+  .study-connection-rule,
+  .study-reward-feedback,
+  .visual-journey .journey-week-strip button.is-completed,
+  .vt-leaf,
+  .vt-done .vt-node,
+  .journey-options button[aria-pressed=true],
+  .video-quiz-option:has(input:checked)
+) { background:var(--tint); color:var(--ink); border-color:var(--edge); }
+html[data-theme="day"] :is(
+  .launch-preview-flame>div,
+  .video-book-label,
+  .finished-book-links a,
+  .finished-book-links button,
+  .bible-library-actions>strong,
+  .bible-favorites h2,
+  .gc-aggregate-notice button,
+  .lab-quest,
+  .lab-quest-detail strong,
+  .lab-quest-personal-award strong,
+  .ps-check,
+  .ps-popup-preview button,
+  .ps-modal-top button,
+  .v2-scorecards strong,
+  .v2-clock span,
+  .ps-notice-row strong,
+  .consistency-flame-copy strong,
+  .consistency-flame-count strong,
+  .generated-study>h3,
+  .study-connection-rule strong,
+  .strong-original,
+  .chama-companion>span,
+  .visual-journey .journey-world-heading h2,
+  .visual-journey .journey-week-strip strong,
+  .journey-mini-status,
+  .bible-reader-header strong,
+  .reader-font-controls span,
+  .help-category summary,
+  .journey-panorama-offer strong,
+  .video-reward p strong,
+  .video-modal-header h2,
+  .ps-danger-card strong,
+  .bible-verse-scroll .bible-verse
+) { color:var(--ink); }
+html[data-theme="day"] :is(
+  .small-caption,
+  .secondary-cta,
+  .subtle-button,
+  .launch-text-action,
+  .launch-reading-card small,
+  .auth-intro p,
+  .metrics-strip span,.journey-stats span,
+  .step-number,
+  .step-body small,
+  .feedback-message,
+  .connections-panel p,
+  .stage-node,
+  .study-tile svg,
+  .study-tile small,
+  .video-placeholder,
+  .generated-study-point-button small,
+  .world-map-heading p,
+  .milestone,
+  .logout-button,
+  .lesson-video-resource svg:first-child,.playlist-links a svg:first-child,
+  .bibleproject-section .small-caption a,
+  .reader-attribution,
+  .video-controls a,
+  .video-credit a,
+  .gc-league-heading p,
+  .gc-league-consent h3,
+  .gc-league-toggle small,
+  .gc-league-name>span,.gc-league-score>span,
+  .gc-league-period,
+  .account-mode-tabs button,
+  .scorecard-breakdown small,
+  .gc-profile-stats span,
+  .lab-quest-step-kicker,
+  .lab-quest-step-content p,
+  .lab-formation-detail li p,
+  .ps-document-note>svg,
+  .consistency-flame-note,
+  .study-roadmap-intro,.study-generator-intro,
+  .study-layer-icon,
+  .study-layer-kicker,
+  .study-roadmap-note,
+  .generated-study-meta,
+  .biblical-context-panel a
+) { color:var(--link); }
+html[data-theme="day"] :is(
+  .flame-indicator,
+  .flame-indicator.ember,
+  .flame-indicator.steady,
+  .flame-indicator.intense,
+  .launch-preview-flame,
+  .flame-hero,
+  .flame-hero.intense,
+  .metrics-strip svg,.journey-stats svg,
+  .victory-summary span,
+  .rank-entry>strong,
+  .profile-rank svg,
+  .lesson-feedback p strong,
+  .video-player-hint,
+  .gc-league-icon,
+  .gc-league-position,
+  .install-offline,
+  .network-status,
+  .gc-profile-rank,
+  .lab-quest-progress>svg,
+  .lab-quest-overview svg,
+  .lab-quest-talent-icon,.lab-quest-special-icon,
+  .lab-quest-talent strong,.lab-quest-special strong,
+  .lab-quest-talent button,.lab-quest-special button,
+  .lab-quest-crown,
+  .lab-quest-finale strong,
+  .lab-quest-finale>button,
+  .talents-counter,
+  .gc-achievement,
+  .gc-combined-emblem svg:last-child,
+  .lab-cycle-awards h3 svg,
+  .lab-cycle-award-icon,
+  .lab-cycle-award>b,
+  .lab-cycle-victory>svg,
+  .ps-section-title>svg,
+  .ps-danger-card>div>svg,
+  .ps-modal-top span,
+  .tone-growing .consistency-flame-icon,
+  .tone-steady .consistency-flame-icon,
+  .tone-intense .consistency-flame-icon,
+  .tone-ember .consistency-flame-icon,
+  .study-roadmap-heading>svg,.study-generator-heading>svg,
+  .study-layer-unlock,
+  .study-generator-locked,
+  .generated-study-connection strong,.generated-study-prayer strong,
+  .gc-league-score small,
+  .study-reward-feedback>svg,
+  .strong-auto-note
+) { color:var(--gold); }
+html[data-theme="day"] :is(
+  .ps-danger-card.delete>div>svg,
+  .logout-cta
+) { color:var(--red); }
+html[data-theme="day"] :is(
+  .brandmark small,
+  .flame-indicator.quiet,
+  .muted,
+  .onboarding>p,
+  .launch-home-lede,
+  .launch-preview-top,.launch-preview-footer,
+  .launch-preview-flame small,
+  .challenge-top p,
+  .flame-hero.quiet,
+  .step-body span,
+  .reading-prompt,
+  .study-detail p,
+  .study-screen-content p,
+  .world-map-legend,
+  .group-forms label,.profile-form label,.ranking-controls label,
+  .group-entry small,
+  .feature-message,
+  .profile-rank small,
+  .lesson-back,
+  .lesson-reading>p,
+  .reading-reflection span,
+  .lesson-feedback p,
+  .lesson-video-resource span small,.book-video-item span small,.playlist-links a span small,
+  .finished-book-panel p,
+  .video-credit,
+  .video-reward p,
+  .bible-selector-top label,
+  .bible-book-browser>label,.bible-browser-label,
+  .bible-study-note,
+  .gc-league-consent>p,
+  .gc-league-footnote,
+  .gc-aggregate-notice p,
+  .bible-verse-search>label,
+  .bible-verse-results h3,
+  .install-labgame>p,
+  .password-recovery-modal p,
+  .account-password-field>button,
+  .signup-confirmation p,
+  .gc-profile-identity p,
+  .gc-profile-formula small,
+  .gc-profile-person-stats span,
+  .auth-flow-card>p,
+  .auth-flow-back,
+  .signup-confirmation .subtle-button,
+  .lab-quest-progress-copy strong span,
+  .lab-quest-feature>p,
+  .lab-quest-feature-progress,
+  .lab-quest-overview span,
+  .lab-quest-map-hint,
+  .lab-quest-step.locked .lab-quest-step-content h3,
+  .lab-quest-talent p,.lab-quest-special p,
+  .lab-quest-special p,
+  .lab-quest-detail p,
+  .lab-quest-detail small,
+  .lab-quest-finale p,
+  .lab-quest-footnote,
+  .lab-quest-personal-award p,
+  .lab-quest-personal-award small,
+  .gc-achievement p,
+  .video-player-external p,
+  .lab-formation-intro p,
+  .lab-formation-tracks small,
+  .lab-formation-detail>p,
+  .lab-formation-footnote,
+  .lab-cycle-awards h3,
+  .lab-cycle-award strong,
+  .lab-cycle-award small,
+  .lab-cycle-victory strong,
+  .lab-cycle-victory p,
+  .ps-field>span,
+  .ps-private-note,
+  .ps-document-note p,
+  .ps-check small,
+  .ps-danger-card strong,
+  .ps-danger-card p,
+  .ps-unavailable,
+  .ps-modal>p,
+  .lab-inapp-popup p,
+  .v2-scorecards>div,
+  .v2-clock small,
+  .consistency-flame-icon,
+  .consistency-flame-copy p,
+  .consistency-flame-count span,
+  .study-layer-copy>strong,
+  .study-layer-copy p,
+  .generated-study-section p,.generated-study-connection p,.generated-study-prayer p,
+  .generated-study-questions ol,
+  .study-reward-feedback span,
+  .biblical-context-panel dd,
+  .strong-term-list dt,
+  .lab-quest-atlas-extra>div>p,
+  .help-category details p,
+  .journey-panorama-offer small,
+  .visual-journey .journey-first-tip,
+  .reader-scroll-hint,
+  .video-status,
+  .journey-reader-options p,
+  .video-player-hint,
+  .atlas-eyebrow
+) { color:var(--subtle); }
+html[data-theme="day"] :is(
+  .brandmark strong span,
+  .game-content h1 em,
+  .eyebrow,
+  .lab-emblem,
+  .onboarding-choices button.chosen svg:last-child,
+  .feature-row,
+  .preview-chapters svg,
+  .launch-proof span,
+  .launch-proof svg,
+  .launch-text-action:hover,
+  .launch-reading-card>span,
+  .launch-reading-card strong,
+  .launch-preview-footer svg,
+  .lesson-pill,
+  .progress-line strong,
+  .step-now,.step-points,
+  .reading-prompt svg,
+  .daily-victory h3,
+  .daily-victory p,
+  .stage-node.finished,
+  .stage-node.unlocked,
+  .reference-list svg,
+  .world-map-heading>svg,
+  .world-map-current svg,
+  .group-forms button,.group-entry button,.ranking-controls button,
+  .rank-entry small,
+  .profile-rank span,
+  .milestone.earned,
+  .lesson-category,
+  .reading-reflection svg,
+  .lesson-feedback .victory-icon,
+  .lesson-feedback h1,
+  .lesson-video-resource svg:last-child,.book-video-item>svg,.playlist-links a svg:last-child,
+  .book-video-icon,
+  .finished-book-panel h2,
+  .bible-verse-scroll h2,
+  .bible-verse sup,
+  .chapter-finish,
+  .reader-scroll-hint,
+  .video-success,
+  .bible-edition-tag,
+  .bible-search-toggle,
+  .bible-save-button.active,
+  .bible-favorites h2 svg,
+  .bible-favorite-items button svg:last-child,
+  .bible-study-note svg,
+  .generated-study-toggle-action,
+  .generated-study-references h4,
+  .gc-league-consent h3 svg,
+  .gc-league-status,
+  .gc-league-score>strong,
+  .gc-aggregate-notice>svg,
+  .gc-aggregate-notice strong,
+  .bible-verse-search>label svg,
+  .bible-verse-results>button strong,
+  .bible-verse-results>button svg,
+  .install-labgame .install-directions strong,
+  .account-mode-tabs button.active,
+  .signup-confirmation>svg,
+  .signup-confirmation h3,
+  .account-success-message,
+  .scorecard-breakdown svg,
+  .scorecard-breakdown strong,
+  .gc-profile-symbol,
+  .gc-profile-stats svg,
+  .gc-profile-formula p,
+  .gc-profile-person-stats svg,
+  .auth-flow-icon,
+  .auth-flow-card strong,
+  .account-code-form label,
+  .account-code-form input,
+  .lab-quest-progress-copy>span,.lab-quest-eyebrow,
+  .lab-quest-pills svg,
+  .lab-quest-feature-progress strong,
+  .lab-quest-step.current .lab-quest-step-kicker,
+  .lab-quest-wait,
+  .lab-quest-special-icon,
+  .lab-quest-special strong,
+  .lab-quest-special button,
+  .lab-quest-tags span,
+  .lab-quest-detail-action,
+  .lab-quest-footnote svg,
+  .video-player-external>svg,
+  .lab-formation-tracks svg,
+  .lab-formation-number,
+  .lab-formation-refs span,
+  .gc-combined-emblem,
+  .gc-combined-award .eyebrow,
+  .gc-combined-award p,
+  .gc-combined-award small,
+  .ps-heading>svg,
+  .ps-section>summary span svg,
+  .ps-popup-preview>svg,
+  .ps-popup-preview p,
+  .lab-inapp-popup>svg,
+  .lab-inapp-popup strong,
+  .v2-scorecards svg,
+  .v2-run-xp strong,
+  .v2-clock>svg,
+  .v2-clock strong,
+  .v2-chapters button.v2-selected,
+  .v2-chapters button.v2-read,
+  .study-layer-card.unlocked .study-layer-icon,
+  .study-layer-ready,
+  .generated-study-section h4,
+  .generated-study-questions>strong,
+  .study-reward-feedback,
+  .strong-number,
+  .help-category h2,
+  .chama-companion strong,
+  .journey-help-link,
+  .vt-study summary,
+  .vt-study p,
+  .vt-leaf,
+  .panorama-proof .victory-icon,
+  .journey-panorama-offer .journey-panorama-skip,
+  .journey-reader-options a,
+  .reader-voice small
+) { color:var(--accent); }
+html[data-theme="day"] :is(
+  .ps-danger-card,
+  .ps-danger-card.delete,
+  .ps-danger-card button,.ps-confirm-danger,
+  .ps-danger-card.delete button,.ps-confirm-danger,
+  .ps-unavailable,
+  .logout-cta,
+  .logout-cta:hover:not(:disabled)
+) { background:#fff3ef; border-color:#d5a292; color:var(--red); }
+
+/* Controls shared by the daily reader, studies and the atlas. */
+html[data-theme=day] .game-app .bible-reader .bible-reader-header,
+html[data-theme=day] .game-app .bible-reader :is(.reader-font-controls span,.reader-scroll-hint) {
+  color:var(--ink);background:var(--panel);border-color:var(--edge)
+}
+html[data-theme=day] .game-app .bible-reader :is(.reader-font-controls button,.reader-voice button:not(:first-child),.journey-panorama-skip,.journey-options-close) {
+  color:var(--ink);background:var(--surface);border-color:#819f9b
+}
+html[data-theme=day] .game-app .bible-reader .journey-panorama-offer {background:var(--tint);color:var(--ink);border-color:#a4bf9c}
+html[data-theme=day] .game-app .bible-reader .journey-panorama-skip {background:var(--panel)}
+html[data-theme=day] .game-app .bible-reader .bible-verse-scroll .bible-jesus-words {color:#992731}
+html[data-theme=day] .game-app .bible-reader .bible-verse-highlight {background:#fff2bd}
+html[data-theme=day] .game-app .visual-journey .journey-week-strip button.is-current,
+html[data-theme=day] .game-app :is(.bible-books-list,.bible-chapters-grid) button.selected,
+html[data-theme=day] .game-app .group-entry .gc-select-active {
+  background:var(--action);color:var(--action-ink);border-color:#699037
+}
+html[data-theme=day] .game-app .visual-journey .atlas-read-now {background:#29682f;border-color:#194724}
+html[data-theme=day] .game-app .vertical-trail :is(.vt-study,.vt-leaf,.vt-done .vt-node) {
+  color:var(--accent);background:var(--tint);border-color:#96b78b
+}
+html[data-theme=day] .game-app .vertical-trail .vt-node {box-shadow:0 4px 0 #aec2ba}
+html[data-theme=day] .game-app .vertical-trail .vt-locked .vt-node {color:#465e64}
+html[data-theme=day] .game-app :is(.game-panel,.video-modal,.study-screen,.ps-modal,.journey-reader-options) {
+  box-shadow:0 6px 24px #123b350d
+}
+html[data-theme=day] .game-app .lesson-screen:has(.journey-reader) {box-shadow:none}
+html[data-theme=day] .game-app :is(.theme-switch,.lesson-back,.video-modal-header button,.secondary-cta):hover {background:#dcece9}
+html[data-theme=day] .game-app .video-modal :is(.video-player-hint,.video-credit,.video-status,.video-reward p) {color:var(--subtle)}
+html[data-theme=day] .game-app :is(.video-modal,.study-screen,.ps-modal,.bible-reader,.journey-reader-options) a {color:var(--link)}
+html[data-theme=day] .game-app :is(.video-modal,.bible-reader,.lesson-screen) :focus-visible {outline:3px solid var(--focus);outline-offset:1px}
+html[data-theme=day] .game-app :is(.video-modal-backdrop,.study-screen-backdrop,.ps-modal-overlay) {background:#132c356b}
+html[data-theme=day] .game-app .lesson-feedback .victory-icon {background:#e5f5de;border-color:#bcd9ae;color:#28662b}
+html[data-theme=day] .game-app .lesson-feedback p strong {color:var(--gold)}
+html[data-theme=day] .game-app .lesson-feedback .eyebrow {color:var(--subtle)}
+html[data-theme=day] .game-app .lesson-feedback h1 {color:var(--accent)}
+html[data-theme=day] .game-app .lesson-head .flame-indicator {color:#8b470d}
+html[data-theme=day] .game-app .xp-counter {color:#64428a}
+html[data-theme=day] .game-app .video-reward progress::-webkit-progress-bar {background:#d8e5e2}
+html[data-theme=day] .game-app .video-reward .video-quiz-option:has(:checked) {border-color:var(--accent)}
+html[data-theme=day] :is(.help-search,.ps-field,.agent-manager,.auth-flow-form) :is(input,textarea)::placeholder {color:var(--subtle)}
+html[data-theme=day] .game-app .ps-danger-card :is(button,strong,svg) {color:var(--red)}
+html[data-theme=day] .game-app .logout-cta {background:#fff3ef;color:var(--red);border-color:#ca9b91}
+html[data-theme=day] :is(.auth-flow-card,.signup-confirmation,.account-success-message) {color:var(--ink)}
+html[data-theme=day] .game-app .journey-chapter-menu[open] .v2-chapters {
+  background:var(--panel);color:var(--ink);border:1px solid var(--edge);box-shadow:0 8px 20px #18383120
+}
+html[data-theme=day] .game-app .ps-field input[type=date] {color-scheme:light}
+html[data-theme=day] .game-app .lab-quest-step .lab-quest-node {
+  background:var(--surface);border-color:var(--edge);color:var(--subtle);box-shadow:0 4px 0 #b9cdc8
+}
+html[data-theme=day] .game-app .lab-quest-step:is(.current,.completed) .lab-quest-node {
+  background:var(--tint);border-color:#699037;color:var(--accent)
+}
+
+html[data-theme] .video-modal .video-credit a {white-space:nowrap}
+html[data-theme] .video-modal .video-reward p {font-variant-numeric:tabular-nums}
+html[data-theme] .video-modal .video-reward strong {white-space:nowrap}
+html[data-theme] .video-modal .video-controls a {font-weight:650}
+html[data-theme] .video-modal :is(.video-quiz-option,legend) {font-size:1rem;line-height:1.5}
+html[data-theme] .game-app .journey-reader :is(.reader-scroll-hint,.reader-font-controls span) {font-size:1rem}
+html[data-theme] .game-app .journey-reader .bible-reader-header strong {font-size:1.05rem}
+html[data-theme] .game-app .journey-reader .bible-reader-header {row-gap:8px}
+html[data-theme] .game-app :is(.study-layer-copy p,.lab-formation-tracks small,.profile-rank small,.ps-check small,.gc-league-footnote) {font-size:.9375rem;line-height:1.55}
+html[data-theme] .game-app .journey-chapter-menu summary {min-height:44px;line-height:44px;font-size:1rem}
+html[data-theme=day] .game-app .video-reward input[type=radio] {accent-color:var(--accent)}
+html[data-theme=day] .game-app .bible-reader .reader-font-controls button:disabled {opacity:1;background:#e5ecea;color:#566b69}
+html[data-theme=day] .game-app .lesson-head {border-radius:12px}
