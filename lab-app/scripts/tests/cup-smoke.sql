@@ -84,7 +84,7 @@ declare
 begin
  insert into auth.users(id,raw_app_meta_data) values(a,'{}'),(b,'{}'),(d,'{}'),(e,'{}'),(v_admin,'{"labgame_orchestrator_admin":true}');
  perform set_config('request.jwt.claim.sub',a::text,true);
- perform lab_cup.church('church_request','{"name":"Teste hierarquia LAB","label":"Gestor"}');
+ perform lab_cup.church('church_request','{"name":"Teste hierarquia LAB","label":"Gestor","city":"Maringá","state":"PR","neighborhood":"Centro","pastor":"Pastor Teste","address":"Rua Teste, 100"}');
  select id into strict req_id from lab_cup.church_requests where applicant=a;
  perform set_config('request.jwt.claim.sub',b::text,true);
  denied:=false;
@@ -139,8 +139,14 @@ begin
  exception when raise_exception then denied:=true;
  end;
  if not denied then raise exception 'Link cancelado ainda aceito'; end if;
+ denied:=false;
+ begin
+  perform lab_cup.church('church_create','{"names":["Independente Teste"]}');
+ exception when raise_exception then denied:=true; end;
+ if not denied then raise exception 'Usuário sem aprovação criou GC'; end if;
+ perform set_config('request.jwt.claim.sub',a::text,true);
  perform lab_cup.church('church_create','{"names":["Independente Teste"]}');
- select id into strict group_a from public.reading_groups where owner_id=e;
+ select id into strict group_a from public.reading_groups where owner_id=a and name='Independente Teste';
  testlink:=lab_cup.church('church_invite',jsonb_build_object('group',group_a));
  update lab_cup.gc_links set expires_at=now()-interval '1 day' where group_id=group_a;
  perform set_config('request.jwt.claim.sub',b::text,true);
@@ -172,7 +178,7 @@ declare
 begin
  insert into auth.users(id) values(pastor),(coordinator),(reader_id),(reader_two);
  insert into lab_cup.players(user_id,alias,country)
- select u,'Painel '||left(u::text,8),'BR' from unnest(array[pastor,coordinator,reader_id]) u;
+ select u,'Painel '||left(u::text,8),'BR' from unnest(array[pastor,coordinator,reader_id,reader_two]) u;
  insert into lab_cup.churches(id,name,verified) values(ch_id,'Painel '||ch_id::text,true);
  insert into lab_cup.memberships(user_id,church_id,role)
  values (pastor,ch_id,'pastor'),(coordinator,ch_id,'coordinator'),(reader_id,ch_id,'member');
