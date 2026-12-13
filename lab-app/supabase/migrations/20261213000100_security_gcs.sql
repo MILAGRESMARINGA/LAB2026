@@ -14,7 +14,7 @@ alter table lab_cup.church_requests
 drop index if exists lab_cup.cup_verified_name;
 create unique index if not exists cup_verified_church_identity
  on lab_cup.churches(lower(btrim(name)),lower(btrim(city)),lower(btrim(neighborhood)),lower(btrim(pastor)),lower(btrim(address))) where verified;
-create unique index if not exists cup_player_alias_unique on lab_cup.players(lower(btrim(alias)));
+create unique index if not exists cup_player_alias_unique on lab_cup.players(lower(btrim(alias))) where active;
 create unique index if not exists cup_one_coordinator_per_church on lab_cup.memberships(church_id) where role='coordinator';
 
 create or replace function lab_cup.enforce_role_caps()
