@@ -45,7 +45,7 @@ function Enrollment({me,done}:{me:Region|null;done:(active:boolean)=>void}){
   <button disabled={busy} onClick={()=>void save(false)}>Confirmar saída</button>{error&&<p role="alert">{error}</p>}</div>;
  return <form className="cup-stack" onSubmit={e=>{e.preventDefault();void save(true)}}>
   <h2>{me?"Minha inscrição":"Entrar no campeonato"}</h2>
-  <p>Você pode competir sem igreja ou GC. A leitura continua gratuita e independente da inscrição.</p>
+  <p>Participe como leitor independente, com ou sem vínculo religioso. Você pode entrar em uma igreja ou GC depois, se desejar. A leitura permanece gratuita.</p>
   <label>Apelido público único<input value={person.alias} autoComplete="off" required minLength={2} maxLength={32} placeholder="Como quer aparecer?" onChange={e=>setPerson({...person,alias:e.target.value})}/></label>
   <label>País · sigla de 2 letras<input value={person.country} required maxLength={2} pattern="[A-Z]{2}" onChange={e=>setPerson({...person,country:e.target.value.toUpperCase(),state:"",city:""})}/></label>
   <label>Estado (opcional){person.country==="BR"?<select value={person.state} onChange={e=>setPerson({...person,state:e.target.value,city:""})}>
@@ -97,6 +97,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
  const listing=view==="world"||view==="community";
  const main=listing||view==="personal";
  const region=home?.me;
+ const independent=Boolean(region&&!home?.church);
  const ctx=scope==="gc"?(group||home?.groups[0]?.id||null):["church","church_teams","coord"].includes(scope)?home?.church?.id??null:null;
  const missing=["gc","church","church_teams","coord"].includes(scope)&&!ctx;
  const noGeo=(scope==="country"&&!region)||(scope==="state"&&!region?.state)||(scope==="city"&&!region?.city);
@@ -152,6 +153,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
     <button aria-pressed={view==="community"} onClick={()=>go("community")}><Users/>Comunidade</button>
     <button aria-pressed={view==="personal"} onClick={()=>go("personal")}><UserRound/>Individual</button>
    </div>
+   {view==="world"&&independent&&<p className="cup-independent" role="status"><strong>Você participa como leitor independente.</strong> Seus dias lidos e pontos entram nas classificações individuais. Esse nome descreve apenas seu vínculo no LABGAME; não define sua fé.</p>}
    <div className="cup-filters">
     {listing&&<select aria-label="Classificação" value={scope} onChange={e=>{select(e.target.value);turn(0)}}>
       {Object.entries(options).map(([k,v])=><option key={k} value={k}>{v}</option>)}
@@ -160,7 +162,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
    </div>
    {listing&&scope==="gc"&&!missing&&<select aria-label="Meu GC" value={ctx||""} onChange={e=>{choose(e.target.value);turn(0)}}>
     {home.groups.map(g=><option key={g.id} value={g.id}>{g.name}</option>)}</select>}
-   {listing&&(missing||noGeo)?<div className="cup-stack"><p>{noGeo?"Informe sua região para disputar esta classificação.":scope==="gc"?"Entre em um GC ou crie o seu.":"Vincule sua igreja para abrir esta classificação."}</p>
+   {listing&&(missing||noGeo)?<div className="cup-stack"><p>{noGeo?"Informe sua região para disputar esta classificação.":scope==="gc"?"Aceite o convite de um líder de GC para abrir esta classificação.":"Vincule sua igreja para abrir esta classificação."}</p>
     {noGeo?nav("enroll","Minha inscrição",<Settings/>):nav("church","Igreja e GCs",<Church/>)}</div>
    :error?<><p role="alert">{error}</p>{retry}</>:stats?<Personal stats={stats} go={go} read={read}/>:!board?<p role="status">Calculando classificação…</p>:<>
     {board.mine&&<button className="cup-self" onClick={()=>turn(board.mine!.page)}>
