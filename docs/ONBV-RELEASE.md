@@ -21,3 +21,16 @@ A Biblica publica a edição brasileira **Biblica® Open Nova Bíblia Viva™** 
 6. Depois da homologação, repita a importação na produção usando o mesmo arquivo e verifique as contagens. O deploy do frontend pode ocorrer antes, pois o catálogo oculta a edição até a transação de publicação.
 
 A licença desta edição não é licença da NVI, NAA, NVT nem dos comentários, notas ou panoramas da Bíblia de Estudo Pentecostal. Para usar esses materiais, registre a autorização do titular e o escopo autorizado, incluindo exibição, armazenamento e, se aplicável, recuperação com IA ou treinamento.
+
+## Importação pelo conector Supabase
+
+Quando a sessão administrativa usa o conector Supabase, gere lotes em vez do arquivo psql:
+
+```sh
+python3 lab-app/scripts/prepare-onbv-release.py poronbv_vpl.zip --connector-dir onbv-batches
+```
+
+1. Aplique a migração do catálogo com a ferramenta de migração do Supabase no projeto selecionado.
+2. Envie cada arquivo `load-*.sql` completo à operação de execução SQL. Cada lote confere a integridade do payload SHA-256 e aplica registros somente enquanto a edição estiver oculta. Lotes podem ser repetidos com o mesmo pacote e cada falha deve ser resolvida antes de continuar.
+3. Consulte a quantidade de capítulos ONBV e confirme 1.189. Envie `publish.sql` uma vez. Ele confere números e ordem dos versículos e o hash do texto de todos os capítulos e só então publica 31.105 versículos na mesma transação.
+4. Confirme que `lab_bible_edition_availability` marca ONBV como disponível e que a leitura pública e a atribuição estão visíveis no aplicativo. Se a transação falhar, a tradução permanece oculta e o catálogo pode receber novamente os lotes antes de nova tentativa.
