@@ -129,7 +129,7 @@ begin
    'available',(select available from lab_cup.memberships where user_id=me),
    'personal',(select left(handle::text,12) from lab_cup.memberships where user_id=me),
    'pending',(select coalesce(r.proposed_name,c.name) from lab_cup.church_requests r left join lab_cup.churches c on c.id=r.church_id where applicant=me),
-   'applications',case when is_admin then (select jsonb_agg(jsonb_build_object('id',r.id,'name',r.proposed_name,'label',r.label) order by r.created_at)
+   'applications',case when is_admin then (select jsonb_agg(jsonb_build_object('id',r.id,'name',r.proposed_name,'label',r.label,'location',concat_ws(' · ',r.proposed_city,r.proposed_neighborhood,case when r.proposed_pastor<>'' then 'Pr. '||r.proposed_pastor end,r.proposed_address)) order by r.created_at)
      from lab_cup.church_requests r where r.church_id is null and r.applicant<>me) end,
    'requests',case when my_role='pastor' then (select jsonb_agg(jsonb_build_object('id',r.id,'label',r.label) order by r.created_at)
      from lab_cup.church_requests r where r.church_id=ch) end,
