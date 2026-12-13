@@ -33,6 +33,18 @@ end $$;
 drop trigger if exists cup_enforce_role_caps on lab_cup.memberships;
 create trigger cup_enforce_role_caps before insert or update of church_id,role on lab_cup.memberships for each row execute function lab_cup.enforce_role_caps();
 
+create or replace function public.register_reading_group_owner()
+returns trigger language plpgsql security definer set search_path='' as $
+begin
+ perform pg_advisory_xact_lock(hashtextextended('lab_cup.member-gc:'||new.owner_id::text,0));
+ if not exists(select 1 from public.reading_group_members m where m.user_id=new.owner_id) then
+  insert into public.reading_group_members(group_id,user_id,role) values(new.id,new.owner_id,'leader')
+   on conflict(group_id,user_id) do nothing;
+ end if;
+ insert into public.reading_group_invites(group_id) values(new.id) on conflict(group_id) do nothing;
+ return new;
+end $;
+
 create or replace function lab_cup.enforce_one_gc_membership()
 returns trigger language plpgsql security definer set search_path='' as $$
 begin
