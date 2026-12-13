@@ -40,7 +40,7 @@ function Enrollment({me,done}:{me:Region|null;done:(active:boolean)=>void}){
   catch(e){fail(message(e))}finally{lock(false)}
  }
  if(leave)return <div className="cup-stack"><h2>Sair das competições?</h2>
-  <p>Seu apelido sairá dos placares e os duelos em andamento serão cancelados. Sua leitura, XP e vínculos com o GC continuam. Para se inscrever novamente, aguarde sete dias. O ranking clássico do GC tem permissão separada no Perfil.</p>
+  <p>Seu apelido sairá dos placares e os duelos em andamento serão cancelados. Sua leitura, XP e vínculos com o grupo continuam. Para se inscrever novamente, aguarde sete dias. O ranking de leitura do grupo tem permissão separada no Perfil.</p>
   <button onClick={()=>confirm(false)}>Continuar inscrito</button>
   <button disabled={busy} onClick={()=>void save(false)}>Confirmar saída</button>{error&&<p role="alert">{error}</p>}</div>;
  return <form className="cup-stack" onSubmit={e=>{e.preventDefault();void save(true)}}>
@@ -204,7 +204,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
     {nav("classic","Ranking de leitura do grupo · XP",<Users/>)}
     <details><summary>Como pontuar?</summary>
      <p>A leitura completa vale 100 pontos, mais 20 no prazo. Um estudo validado vale 15 e um vídeo confirmado vale 10. Cada acerto vale 5 e acertar as cinco perguntas rende mais 10. Limite diário de 180 pontos. O XP continua separado.</p>
-     <p>Os campeonatos usam o horário de Brasília. Os leitores empatados no pódio podem se desafiar com perguntas das leituras em comum.</p>
+     <p>Os campeonatos usam o horário de Brasília. Leitores com a mesma pontuação podem se desafiar em perguntas sobre leituras em comum. Grupos e igrejas disputam por seus representantes.</p>
      <p>Equipes com pelo menos três inscritos competem por participação (50%), constância (25%), acertos (15%) e estudos (10%). O elenco da temporada fica fixo ao final do dia de abertura.</p>
     </details>
   </div>}
@@ -213,7 +213,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
   {view==="dashboard"&&<CupDashboard/>}
   {view==="awards"&&(region?<CupAwards/>:<div className="cup-stack"><p>Inscreva-se para participar das ligas e ganhar prêmios.</p>{nav("enroll","Participar do ranking",<UserRound/>)}</div>)}
   {view==="duels"&&(region?<CupDuels challenge={challenge} onChange={again}/>:<div className="cup-stack">
-   <p>Inscreva-se para responder às perguntas e disputar empates do pódio.</p>{nav("enroll","Participar do ranking",<UserRound/>)}</div>)}
+   <p>Inscreva-se para responder às perguntas e disputar desempates da classificação.</p>{nav("enroll","Participar do ranking",<UserRound/>)}</div>)}
  </div>
 }
 

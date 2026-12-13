@@ -287,7 +287,7 @@ begin
   source_id:=coalesce(m.host_entity,m.host); target_id:=coalesce(m.guest_entity,m.guest);
   select lab_cup.duel_fallback(source_id,target_id,m.scope,m.period,m.context_id,m.start_day)
    into fallback;
-  if fallback is null then raise exception 'O duelo exige pontuações iguais com disputa pelo pódio.'; end if;
+  if fallback is null then raise exception 'O duelo exige duas pontuações iguais acima de zero.'; end if;
   insert into lab_cup.matches(host,guest,scope,period,start_day,context_id,host_entity,guest_entity,live,fallback_winner)
    values(me,m.guest,m.scope,m.period,m.start_day,m.context_id,m.host_entity,m.guest_entity,true,
      case when fallback=source_id then m.host else m.guest end)
@@ -415,7 +415,6 @@ begin
   left join lateral (
     select m.entity_id from standings m
     where m.represents and not s.represents and m.score=s.score and s.score>0
-      and least(m.place,s.place)<=3
       and (not collective or exists(
         select 1 from lab_cup.duel_representatives(sc,s.entity_id) r where r.user_id<>me))
       and not exists(
@@ -461,7 +460,7 @@ returns uuid language sql volatile set search_path='' as $fallback$
     where x.entity_id in (a,b) and x.score>0
   )
   select x.entity_id from eligible x
-  where (select count(*)=2 and min(score)=max(score) and min(place)<=3 from eligible)
+  where (select count(*)=2 and min(score)=max(score) from eligible)
   order by x.place limit 1
 $fallback$;
 

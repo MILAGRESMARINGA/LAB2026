@@ -143,7 +143,7 @@ export function CupDuels({challenge,onChange}:{challenge?:Challenge;onChange:()=
    </button>
    <p>Após a leitura, cada acerto vale 5 pontos. Acerte as cinco e ganhe mais 10.</p>
    <strong>Meus duelos · {home.total}</strong>
-   {!home.total&&<p>Em caso de empate no pódio, convide outro leitor pela classificação.</p>}
+   {!home.total&&<p>Se a pontuação for igual, convide o outro competidor pela classificação.</p>}
    {home.games.map(g=><button key={g.id} type="button" disabled={busy||g.status==="void"} onClick={()=>send("show",{id:g.id})}>
     {g.name} · {titles[g.scope]} · {titles[g.period]} · {status(g)}
    </button>)}
