@@ -190,10 +190,10 @@ begin
   update lab_cup.memberships set available=coalesce(p_data->'available'='true'::jsonb,false) where user_id=me and church_id=ch;
   if not found then raise exception 'Nenhum vínculo ativo.'; end if;
  elsif p_action='church_role' then
-  if my_role is distinct from 'pastor' or requested is null or requested not in ('member','coordinator','pastor','remove') then raise exception 'Função indisponível.'; end if;
+  if my_role is distinct from 'pastor' or requested is null or requested not in ('member','leader','coordinator','pastor','remove') then raise exception 'Função indisponível.'; end if;
   select * into other from lab_cup.memberships where church_id=ch and handle=target and user_id<>me and role<>'pastor' for update;
   if not found then raise exception 'Participante indisponível.'; end if;
-  if requested in ('coordinator','pastor') and not other.available then raise exception 'Peça que a pessoa aceite receber uma função em Minha igreja.'; end if;
+  if requested in ('leader','coordinator','pastor') and not other.available then raise exception 'Peça que a pessoa aceite receber uma função em Minha igreja.'; end if;
   perform 1 from lab_cup.churches where id=ch for update;
   if requested='coordinator' and exists(select 1 from lab_cup.memberships where church_id=ch and role='coordinator' and user_id<>other.user_id) then raise exception 'Esta igreja já tem um coordenador. Transfira a função antes.'; end if;
   if requested='pastor' and (select count(*) from lab_cup.memberships where church_id=ch and role='pastor')>=10 then raise exception 'Esta igreja já atingiu o limite de 10 pastores.'; end if;
