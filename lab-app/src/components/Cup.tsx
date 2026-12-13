@@ -13,13 +13,13 @@ type View=Area|"menu"|"church"|"dashboard"|"awards"|"duels"|"enroll"|"classic";
 type Region={alias:string;country:string;state:string;city:string};
 type Team={id:string;name:string};
 type Home={me:Region|null;groups:Team[];church:(Team&{role:string})|null;pending:number;manager:boolean};
-type Challenge={opponent:string;label:string;scope:string;period:string;context:string|null;start:string};
-type Entry={name:string;place:number;score:number;days:number;members:number;rate:number;mine:boolean;opponent?:string};
+type Challenge={opponent:string;label:string;scope:string;period:string;context:string|null;start:string;source?:string};
+type Entry={name:string;place:number;score:number;days:number;members:number;rate:number;mine:boolean;opponent?:string;source?:string};
 type Board={start:string;entries:Entry[];total:number;page:number;mine:null|{name:string;page:number;place:number;score:number;gap?:number}};
 type Progress={start:string;place:number|null;points:number;today:number;days:number;read:boolean;hits:number;questions:number;studies:number;videos:number;previous:number|null;streak:number;best:number};
 const periods={day:"Hoje",week:"Semana",month:"Mês",quarter:"Trimestre",year:"Ano",all:"Histórico"};
 const geo={world:"Mundial",country:"Brasil",state:"Estadual",city:"Municipal"};
-const community={churches:"Igrejas",church:"Minha igreja",teams:"Liga de GCs",church_teams:"GCs da minha igreja",coord:"Minha coordenação",gc:"Meu GC"};
+const community={churches:"Igrejas",church:"Minha igreja",teams:"Liga de grupos",church_teams:"Grupos da minha igreja",coord:"Grupos que coordeno",gc:"Meu grupo"};
 const uf="AC AL AP AM BA CE DF ES GO MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO".split(" ");
 const message=(e:unknown)=>e instanceof Error?e.message:"Tente novamente.";
 const format=(n:number)=>n.toLocaleString("pt-BR",{maximumFractionDigits:2});
@@ -137,7 +137,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
  const options=view==="community"?community:{...geo,country,state:region?.state||"Estadual",city:region?.city||"Municipal"};
  const retry=<button onClick={again}>Tentar novamente</button>;
  if(view==="classic")return <><div className="cup"><button onClick={()=>go("world")}><ChevronLeft/>Campeonatos</button></div>{classic}</>;
- if(fatal)return <div className="cup cup-stack"><p role="alert">{fatal}</p>{retry}<button onClick={()=>go("classic")}>Ranking clássico do GC</button></div>;
+ if(fatal)return <div className="cup cup-stack"><p role="alert">{fatal}</p>{retry}<button onClick={()=>go("classic")}>Ranking de leitura do grupo</button></div>;
  if(!home)return <p role="status">Abrindo campeonatos…</p>;
  const nav=(dest:View,title:string,icon:ReactNode)=><button onClick={()=>go(dest)}>{icon}{title}</button>;
  return <div className="cup">
@@ -160,10 +160,10 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
     </select>}
     <Period value={period} change={v=>{season(v);turn(0)}}/>
    </div>
-   {listing&&scope==="gc"&&!missing&&<select aria-label="Meu GC" value={ctx||""} onChange={e=>{choose(e.target.value);turn(0)}}>
+   {listing&&scope==="gc"&&!missing&&<select aria-label="Meu grupo" value={ctx||""} onChange={e=>{choose(e.target.value);turn(0)}}>
     {home.groups.map(g=><option key={g.id} value={g.id}>{g.name}</option>)}</select>}
-   {listing&&(missing||noGeo)?<div className="cup-stack"><p>{noGeo?"Informe sua região para disputar esta classificação.":scope==="gc"?"Aceite o convite de um líder de GC para abrir esta classificação.":"Vincule sua igreja para abrir esta classificação."}</p>
-    {noGeo?nav("enroll","Minha inscrição",<Settings/>):nav("church","Igreja e GCs",<Church/>)}</div>
+   {listing&&(missing||noGeo)?<div className="cup-stack"><p>{noGeo?"Informe sua região para disputar esta classificação.":scope==="gc"?"Aceite o convite de um líder de grupo para abrir esta classificação.":"Vincule sua igreja para abrir esta classificação."}</p>
+    {noGeo?nav("enroll","Minha inscrição",<Settings/>):nav("church","Igrejas e grupos",<Church/>)}</div>
    :error?<><p role="alert">{error}</p>{retry}</>:stats?<Personal stats={stats} go={go} read={read}/>:!board?<p role="status">Calculando classificação…</p>:<>
     {board.mine&&<button className="cup-self" onClick={()=>turn(board.mine!.page)}>
      <span>#{board.mine.place} · {board.mine.name}</span><strong>{format(board.mine.score)} pts</strong>
@@ -178,7 +178,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
        <div className="rank-record">
         <div className="rank-line"><strong>{e.name}</strong><b>{format(e.score)} pts</b></div>
         <div className="rank-stats">{e.members?e.members+" leitores · "+format(e.rate)+"% de participação":e.days+(e.days===1?" dia lido":" dias lidos")}</div>
-        {e.opponent&&<button className="cup-challenge" onClick={()=>{invite({opponent:e.opponent!,label:e.name,scope,period,start:board.start,context:ctx});go("duels")}}>Desafiar para duelo</button>}
+        {e.opponent&&<button className="cup-challenge" onClick={()=>{invite({opponent:e.opponent!,label:e.name,scope,period,start:board.start,context:ctx,source:e.source});go("duels")}}>Desafiar para duelo</button>}
        </div>
       </li>)}
      </ol>
@@ -197,11 +197,11 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
   {view==="menu"&&<div className="cup-stack">
     <h2>Campeonatos</h2>
     {nav("enroll",region?"Minha inscrição":"Participar do ranking",<UserRound/>)}
-    {nav("church","Igreja, GCs e convites",<Church/>)}
+    {nav("church","Igrejas, grupos e convites",<Church/>)}
     {home.manager&&nav("dashboard","Painel da liderança",<BarChart3/>)}
     {nav("duels","Perguntas e duelos"+(home.pending?" · "+home.pending:""),<Swords/>)}
     {nav("awards","Ligas, copa e conquistas",<Trophy/>)}
-    {nav("classic","Ranking clássico do GC · XP",<Users/>)}
+    {nav("classic","Ranking de leitura do grupo · XP",<Users/>)}
     <details><summary>Como pontuar?</summary>
      <p>A leitura completa vale 100 pontos, mais 20 no prazo. Um estudo validado vale 15 e um vídeo confirmado vale 10. Cada acerto vale 5 e acertar as cinco perguntas rende mais 10. Limite diário de 180 pontos. O XP continua separado.</p>
      <p>Os campeonatos usam o horário de Brasília. Os leitores empatados no pódio podem se desafiar com perguntas das leituras em comum.</p>
@@ -216,3 +216,4 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
    <p>Inscreva-se para responder às perguntas e disputar empates do pódio.</p>{nav("enroll","Participar do ranking",<UserRound/>)}</div>)}
  </div>
 }
+

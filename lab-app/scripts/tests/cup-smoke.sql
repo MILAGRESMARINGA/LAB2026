@@ -248,15 +248,18 @@ begin;
 do $duel_test$
 declare
  a uuid:=gen_random_uuid(); b uuid:=gen_random_uuid(); c uuid:=gen_random_uuid();
+ d uuid:=gen_random_uuid(); e uuid:=gen_random_uuid(); f uuid:=gen_random_uuid();
+ church_a uuid:=gen_random_uuid(); church_b uuid:=gen_random_uuid();
  dt date:=lab_cup.today(); opponent uuid; g jsonb; game uuid; msg jsonb; choice int; vulnerable boolean;
+ received_deadline timestamptz; fallback uuid;
 begin
  if has_table_privilege('authenticated','lab_cup.matches','select') or
     has_function_privilege('authenticated','lab_cup.make_question(uuid,uuid,text[])','execute') then
   raise exception 'Duel answer keys must be private';
  end if;
- insert into auth.users(id) values(a),(b),(c);
+ insert into auth.users(id) values(a),(b),(c),(d),(e),(f);
  insert into lab_cup.players(user_id,alias,country,state,city)
- select x,'Duelo '||left(x::text,8),'BR','PR','Cidade'||a::text from unnest(array[a,b,c]) x;
+ select x,'Duelo '||left(x::text,8),'BR','PR','Cidade'||a::text from unnest(array[a,b,c,d,e,f]) x;
  insert into public.lab_game_runs(user_id,started_on,status,completed_days) values(a,dt,'active',1),(b,dt,'active',1);
  insert into public.lab_game_chapter_checks(run_id,day_number,chapter_id,read_on,confirmed_at)
  select r.id,1,'1:1',dt,now() from public.lab_game_runs r where r.user_id in (a,b);
@@ -278,24 +281,96 @@ begin
  if g->>'status'<>'playing' or (g->'question') ?| array['why','answer'] or jsonb_array_length(g->'question'->'options')<>4 then
   raise exception 'Invalid duel state, or leaked answer';
  end if;
- for i in 1..2 loop
-  select (question->>'answer')::int into choice from lab_cup.matches where id=game;
-  msg:=jsonb_build_object('id',game,'key',g->'question'->>'key','pick',choice);
-  g:=lab_cup.duels('duel_answer',msg);
-  if g->>'status'<>'waiting' or g->>'question' is not null then raise exception 'Early reveal'; end if;
-  vulnerable:=true;
-  begin
-   perform lab_cup.duels('duel_answer',msg);
-  exception when raise_exception then vulnerable:=false;
-  end;
-  if vulnerable then raise exception 'Repeated answer accepted'; end if;
-  perform set_config('request.jwt.claim.sub',a::text,true);
-  if i=2 then msg:=msg||jsonb_build_object('pick',(choice+1)%4); end if;
-  g:=lab_cup.duels('duel_answer',msg);
-  if i=1 and (g->>'round')::int<>2 then raise exception 'Duel must continue'; end if;
-  perform set_config('request.jwt.claim.sub',b::text,true);
- end loop;
+ received_deadline:=(g->>'expires')::timestamptz;
+ if received_deadline<clock_timestamp()+interval '28 seconds'
+    or received_deadline>clock_timestamp()+interval '30 seconds' then
+  raise exception 'Server deadline is not 30 seconds';
+ end if;
+ -- Correct answers advance to another timed round.
+ select (question->>'answer')::int into choice from lab_cup.matches where id=game;
+ msg:=jsonb_build_object('id',game,'key',g->'question'->>'key','pick',choice);
+ g:=lab_cup.duels('duel_answer',msg);
+ if g->>'status'<>'waiting' or g->>'question' is not null then raise exception 'Early reveal'; end if;
+ vulnerable:=true;
+ begin
+  perform lab_cup.duels('duel_answer',msg);
+ exception when raise_exception then vulnerable:=false;
+ end;
+ if vulnerable then raise exception 'Repeated answer accepted'; end if;
+ perform set_config('request.jwt.claim.sub',a::text,true);
+ g:=lab_cup.duels('duel_answer',msg);
+ if (g->>'round')::int<>2 or (g->>'expires')::timestamptz<received_deadline then
+  raise exception 'Two correct responses must start a fresh round';
+ end if;
+ -- If both are wrong, the first wrong answer committed by the server loses.
+ select ((question->>'answer')::int+1)%4 into choice from lab_cup.matches where id=game;
+ msg:=jsonb_build_object('id',game,'key',g->'question'->>'key','pick',choice);
+ g:=lab_cup.duels('duel_answer',msg);
+ if g->>'status'<>'waiting' then raise exception 'Must wait for second submission'; end if;
+ perform set_config('request.jwt.claim.sub',b::text,true);
+ g:=lab_cup.duels('duel_answer',msg);
+ if g->>'status'<>'done' or g->>'reason'<>'first_error' or g->>'won'<>'true' then
+  raise exception 'First wrong answer did not lose: %',g;
+ end if;
  if not exists(select 1 from lab_cup.duel_wins where winner=b and loser=a and scope='city') then raise exception 'Winner not recorded'; end if;
+ if (select count(*)<>count(distinct place) from lab_cup.board('city','day',null,dt)) then raise exception 'Duplicate individual standing'; end if;
+
+ -- If only one person answers, even a wrong answer beats a no-show.
+ perform set_config('request.jwt.claim.sub',a::text,true);
+ g:=lab_cup.duels('duel_offer',jsonb_build_object('opponent',opponent,'scope','state','period','day','start',dt));
+ game:=(g->>'id')::uuid;
+ perform set_config('request.jwt.claim.sub',b::text,true);
+ g:=lab_cup.duels('duel_accept',jsonb_build_object('id',game));
+ select ((question->>'answer')::int+1)%4 into choice from lab_cup.matches where id=game;
+ msg:=jsonb_build_object('id',game,'key',g->'question'->>'key','pick',choice);
+ perform lab_cup.duels('duel_answer',msg);
+ update lab_cup.matches set expires_at=clock_timestamp()-interval '1 second' where id=game;
+ perform set_config('request.jwt.claim.sub',a::text,true);
+ g:=lab_cup.duels('duel_answer',msg);
+ if g->>'reason'<>'timeout' or g->>'won'<>'false' then raise exception 'Late answer won: %',g; end if;
+ if not exists(select 1 from lab_cup.duel_wins where winner=b and loser=a and scope='state') then
+  raise exception 'Wrong answer should win when the opponent does not respond';
+ end if;
+
+ -- A guest can cede the result without playing.
+ g:=lab_cup.duels('duel_offer',jsonb_build_object('opponent',opponent,'scope','country','period','day','start',dt));
+ game:=(g->>'id')::uuid;
+ perform set_config('request.jwt.claim.sub',b::text,true);
+ g:=lab_cup.duels('duel_decline',jsonb_build_object('id',game));
+ if g->>'reason'<>'forfeit' or g->>'won'<>'false' then raise exception 'Decline did not cede victory: %',g; end if;
+
+ -- If neither answers, the next ranking read settles by the pre-round standing.
+ perform set_config('request.jwt.claim.sub',a::text,true);
+ g:=lab_cup.duels('duel_offer',jsonb_build_object('opponent',opponent,'scope','world','period','day','start',dt));
+ game:=(g->>'id')::uuid;
+ perform set_config('request.jwt.claim.sub',b::text,true);
+ perform lab_cup.duels('duel_accept',jsonb_build_object('id',game));
+ update lab_cup.matches set expires_at=clock_timestamp()-interval '1 second' where id=game returning fallback_winner into fallback;
+ perform public.lab_cup('board','{"scope":"world","period":"day"}');
+ if not exists(select 1 from lab_cup.matches where id=game and winner=fallback and result_reason='standing') then
+  raise exception 'Absent duel did not reconcile when loading classification';
+ end if;
+
+ -- Only approved representatives may challenge an equally scored church.
+ insert into lab_cup.churches(id,name,verified) values(church_a,'Igreja Duelo A '||church_a,true),(church_b,'Igreja Duelo B '||church_b,true);
+ insert into lab_cup.memberships(user_id,church_id,role)
+ values (a,church_a,'pastor'),(c,church_a,'member'),(d,church_a,'member'),
+        (b,church_b,'pastor'),(e,church_b,'member'),(f,church_b,'member');
+ perform set_config('request.jwt.claim.sub',a::text,true);
+ g:=public.lab_cup('board','{"scope":"churches","period":"day"}');
+ if not exists(select 1 from jsonb_array_elements(g->'entries') x
+  where x->>'opponent'=church_b::text and x->>'source'=church_a::text) then
+  raise exception 'Collective challenge missing from the ranking: %',g;
+ end if;
+ g:=lab_cup.duels('duel_offer',jsonb_build_object('opponent',church_b,'source',church_a,'scope','churches','period','day','start',dt));
+ game:=(g->>'id')::uuid;
+ perform set_config('request.jwt.claim.sub',b::text,true);
+ g:=lab_cup.duels('duel_decline',jsonb_build_object('id',game));
+ if g->>'reason'<>'forfeit' or not exists(select 1 from lab_cup.team_duel_wins where match_id=game and winner_entity=church_a) then
+  raise exception 'Collective result was not recorded: %',g;
+ end if;
+ if (select count(*)<>count(distinct place) from lab_cup.board('churches','day',null,dt)) then raise exception 'Duplicate collective standing'; end if;
+
  for i in 1..5 loop
   g:=lab_cup.duels('duel_quiz','{}');
   if (g->'question') ?| array['why','answer'] then raise exception 'Quiz key leak'; end if;
@@ -418,3 +493,4 @@ begin
 end $scale$;
 
 rollback;
+
