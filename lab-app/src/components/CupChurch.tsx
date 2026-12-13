@@ -7,7 +7,7 @@ import "./cup-church.css";
 const roles={pastor:"Pastor ou gestor",coordinator:"Coordenador",leader:"Líder de GC",member:"Participante"};
 type Role=keyof typeof roles;
 type Member={id:string;label:string;role:Role;available:boolean};
-type Item={id:string;label:string;name?:string};
+type Item={id:string;label:string;name?:string;location?:string};
 type ChurchResult={id:string;name:string;city:string;neighborhood:string;pastor:string};
 type Group={id:string;name:string;mine:boolean;count:number;linked:boolean;pending:boolean;protocol:string|null;owner:string|null;coordinator:string|null;league:boolean};
 type Home={available:boolean;protocol:string|null;personal:string|null;church:string|null;pending:string|null;role:Role|null;groups:Group[]|null;admin:boolean;members:Member[]|null;requests:Item[]|null;links:Item[]|null;applications:Item[]|null};
@@ -169,6 +169,7 @@ export function CupChurch({onChange}:{onChange:()=>void}){
    approve&&admin?"Você verificou a identidade e a autorização de "+row.label+" para representar "+row.name+"?":(approve?"Aprovar ":"Recusar ")+row.label+"?");
   return <><small>{admin?"Nova igreja":link?"Pedido de vínculo de GC":"Pedido de ingresso"}</small>
    <strong>{row.name} {row.label} · {row.id.slice(0,12)}</strong>
+   {row.location&&<p>{row.location}</p>}
    <p>Confira a identidade, a autorização e este protocolo com o solicitante por um canal conhecido antes de aprovar.</p>
    <div className="cg-line"><button type="button" onClick={()=>submit(false)}>Recusar</button><button type="button" className="cup-primary" onClick={()=>submit(true)}>Aprovar</button></div></>;
  }
