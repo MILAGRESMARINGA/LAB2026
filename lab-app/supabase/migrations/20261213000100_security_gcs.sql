@@ -11,6 +11,16 @@ alter table lab_cup.church_requests
  add column if not exists proposed_neighborhood text not null default '',
  add column if not exists proposed_pastor text not null default '',
  add column if not exists proposed_address text not null default '';
+create table if not exists lab_cup.pastor_requests(
+ id uuid primary key default gen_random_uuid(),
+ church_id uuid not null references lab_cup.churches(id) on delete cascade,
+ candidate uuid not null references auth.users(id) on delete cascade,
+ nominated_by uuid not null references auth.users(id) on delete cascade,
+ created_at timestamptz not null default now(),
+ unique(church_id,candidate)
+);
+revoke all on lab_cup.pastor_requests from anon,authenticated,public;
+
 drop index if exists lab_cup.cup_verified_name;
 create unique index if not exists cup_verified_church_identity
  on lab_cup.churches(lower(btrim(name)),lower(btrim(city)),lower(btrim(neighborhood)),lower(btrim(pastor)),lower(btrim(address))) where verified;
@@ -143,6 +153,13 @@ begin
    'pending',(select coalesce(r.proposed_name,c.name) from lab_cup.church_requests r left join lab_cup.churches c on c.id=r.church_id where applicant=me),
    'applications',case when is_admin then (select jsonb_agg(jsonb_build_object('id',r.id,'name',r.proposed_name,'label',r.label,'location',concat_ws(' · ',r.proposed_city,r.proposed_neighborhood,case when r.proposed_pastor<>'' then 'Pr. '||r.proposed_pastor end,r.proposed_address)) order by r.created_at)
      from lab_cup.church_requests r where r.church_id is null and r.applicant<>me) end,
+   'nominations',case when is_admin or my_role='pastor' then
+    (select jsonb_agg(jsonb_build_object('id',r.id,'name',c.name,'label',m.label,
+      'location',concat_ws(' · ',c.city,c.neighborhood,'Pr. '||c.pastor,'Indicado por '||sponsor.label,'Código '||left(m.handle::text,12))) order by r.created_at)
+     from lab_cup.pastor_requests r join lab_cup.churches c on c.id=r.church_id
+     join lab_cup.memberships m on m.user_id=r.candidate and m.church_id=r.church_id
+     join lab_cup.memberships sponsor on sponsor.user_id=r.nominated_by and sponsor.church_id=r.church_id
+     where is_admin or (my_role='pastor' and r.church_id=ch)) end,
    'requests',case when my_role='pastor' then (select jsonb_agg(jsonb_build_object('id',r.id,'label',r.label) order by r.created_at)
      from lab_cup.church_requests r where r.church_id=ch) end,
    'links',case when my_role='pastor' then (select jsonb_agg(jsonb_build_object('id',r.id,'label',m.label,'name',g.name) order by g.name)
@@ -220,6 +237,30 @@ begin
    if requested='member' and exists(select 1 from lab_cup.teams t join public.reading_groups g on g.id=t.group_id where g.owner_id=other.user_id and t.church_id=ch) then requested:='leader'; end if;
    update lab_cup.memberships set role=requested,available=false where user_id=other.user_id;
   end if;
+ elsif p_action='church_nominate_pastor' then
+  if my_role is distinct from 'pastor' or target is null then raise exception 'Indicação restrita ao gestor desta igreja.'; end if;
+  select * into other from lab_cup.memberships where church_id=ch and handle=target and user_id<>me and role<>'pastor' for update;
+  if not found or not other.available then raise exception 'O membro precisa aceitar receber uma função antes da indicação.'; end if;
+  perform 1 from lab_cup.churches where id=ch and verified for update;
+  if (select count(*) from lab_cup.memberships where church_id=ch and role='pastor')>=10 then raise exception 'Esta igreja já atingiu o limite de 10 pastores.'; end if;
+  insert into lab_cup.pastor_requests(church_id,candidate,nominated_by) values(ch,other.user_id,me)
+   on conflict(church_id,candidate) do update set nominated_by=excluded.nominated_by,created_at=now();
+ elsif p_action='church_pastor_review' then
+  if not is_admin then raise exception 'Aprovação restrita ao administrador master.'; end if;
+  if target is null then raise exception 'Indicação indisponível.'; end if;
+  perform 1 from lab_cup.pastor_requests where id=target for update;
+  if not found then raise exception 'Indicação indisponível.'; end if;
+  if p_data->'approve'='true'::jsonb then
+   select r.church_id into ch from lab_cup.pastor_requests r where r.id=target;
+   perform 1 from lab_cup.churches where id=ch and verified for update;
+   if not found then raise exception 'Igreja indisponível.'; end if;
+   if (select count(*) from lab_cup.memberships where church_id=ch and role='pastor')>=10 then raise exception 'Esta igreja já atingiu o limite de 10 pastores.'; end if;
+   update lab_cup.memberships set role='pastor',available=false
+    where church_id=ch and user_id=(select candidate from lab_cup.pastor_requests where id=target)
+     and role<>'pastor' and available;
+   if not found then raise exception 'Candidato sem vínculo ou autorização atual.'; end if;
+  end if;
+  delete from lab_cup.pastor_requests where id=target;
  elsif p_action='church_create' then
   if ch is null or my_role not in ('pastor','leader') then raise exception 'Somente pastores e líderes aprovados podem criar GCs.'; end if;
   if jsonb_typeof(p_data->'names') is distinct from 'array' then raise exception 'Informe os nomes.'; end if;
