@@ -19,6 +19,7 @@ create table if not exists lab_cup.pastor_requests(
  created_at timestamptz not null default now(),
  unique(church_id,candidate)
 );
+alter table lab_cup.pastor_requests enable row level security;
 revoke all on lab_cup.pastor_requests from anon,authenticated,public;
 
 drop index if exists lab_cup.cup_verified_name;
