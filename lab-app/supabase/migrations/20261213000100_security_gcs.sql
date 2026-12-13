@@ -202,7 +202,7 @@ begin
   update lab_cup.memberships set available=coalesce(p_data->'available'='true'::jsonb,false) where user_id=me and church_id=ch;
   if not found then raise exception 'Nenhum vínculo ativo.'; end if;
  elsif p_action='church_role' then
-  if my_role is distinct from 'pastor' or requested is null or requested not in ('member','leader','coordinator','pastor','remove') then raise exception 'Função indisponível.'; end if;
+  if my_role is distinct from 'pastor' or requested is null or requested not in ('member','leader','coordinator','remove') then raise exception 'Função indisponível. A promoção a pastor exige aprovação do administrador master.'; end if;
   select * into other from lab_cup.memberships where church_id=ch and handle=target and user_id<>me and role<>'pastor' for update;
   if not found then raise exception 'Participante indisponível.'; end if;
   if requested in ('leader','coordinator','pastor') and not other.available then raise exception 'Peça que a pessoa aceite receber uma função em Minha igreja.'; end if;
@@ -228,6 +228,7 @@ begin
      or exists(select 1 from jsonb_array_elements_text(p_data->'names') n group by lower(regexp_replace(btrim(n),'[[:space:]]+',' ','g')) having count(*)>1) then
     raise exception 'Use nomes únicos com 2 a 100 caracteres. Apenas pastores aprovados podem criar vários GCs.'; end if;
   if my_role='leader' and exists(select 1 from public.reading_groups g join lab_cup.teams t on t.group_id=g.id where t.church_id=ch and g.owner_id=me) then raise exception 'Um líder pode administrar apenas um GC.'; end if;
+  if my_role='leader' and exists(select 1 from public.reading_group_members where user_id=me) then raise exception 'Saia do GC atual antes de criar o seu.'; end if;
   for title in select btrim(n) from jsonb_array_elements_text(p_data->'names') n loop
    perform pg_advisory_xact_lock(hashtextextended('lab_cup.group-name:'||ch::text||':'||lower(regexp_replace(title,'[[:space:]]+',' ','g')),0));
    if exists(select 1 from public.reading_groups g left join lab_cup.teams t on t.group_id=g.id
