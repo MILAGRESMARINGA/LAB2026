@@ -36,7 +36,6 @@ create trigger cup_enforce_role_caps before insert or update of church_id,role o
 create or replace function lab_cup.enforce_one_gc_membership()
 returns trigger language plpgsql security definer set search_path='' as $$
 begin
- if auth.uid() is null or new.user_id is distinct from auth.uid() then raise exception 'Associação só pode ser alterada pelo próprio usuário.'; end if;
  perform pg_advisory_xact_lock(hashtextextended('lab_cup.member-gc:'||new.user_id::text,0));
  if exists(select 1 from public.reading_group_members m where m.user_id=new.user_id and m.group_id<>new.group_id) then
   raise exception 'Você já participa de outro GC. Saia dele antes de aceitar um novo convite.';
