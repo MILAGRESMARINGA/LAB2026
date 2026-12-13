@@ -84,7 +84,7 @@ declare
 begin
  insert into auth.users(id,raw_app_meta_data) values(a,'{}'),(b,'{}'),(d,'{}'),(e,'{}'),(v_admin,'{"labgame_orchestrator_admin":true}');
  perform set_config('request.jwt.claim.sub',a::text,true);
- perform lab_cup.church('church_request','{"name":"Teste hierarquia LAB","label":"Gestor"}');
+ perform lab_cup.church('church_request','{"name":"Teste hierarquia LAB","label":"Gestor","city":"Maringá","state":"PR","neighborhood":"Centro","pastor":"Pastor Teste","address":"Rua Teste, 100"}');
  select id into strict req_id from lab_cup.church_requests where applicant=a;
  perform set_config('request.jwt.claim.sub',b::text,true);
  denied:=false;
@@ -130,6 +130,13 @@ begin
  perform lab_cup.church('church_accept',testlink);
  if not exists(select 1 from public.reading_group_members where group_id=group_a and user_id=d and role='member')
  or exists(select 1 from lab_cup.memberships where user_id=d) then raise exception 'Entrada por link incorreta'; end if;
+ testlink:=lab_cup.church('church_invite',jsonb_build_object('group',group_b));
+ denied:=false;
+ begin
+  perform lab_cup.church('church_accept',testlink);
+ exception when raise_exception then denied:=true;
+ end;
+ if not denied then raise exception 'Usuário entrou em mais de um GC'; end if;
  perform set_config('request.jwt.claim.sub',a::text,true);
  perform lab_cup.church('church_revoke',jsonb_build_object('group',group_a));
  perform set_config('request.jwt.claim.sub',e::text,true);
@@ -139,10 +146,15 @@ begin
  exception when raise_exception then denied:=true;
  end;
  if not denied then raise exception 'Link cancelado ainda aceito'; end if;
- perform lab_cup.church('church_create','{"names":["Independente Teste"]}');
- select id into strict group_a from public.reading_groups where owner_id=e;
- testlink:=lab_cup.church('church_invite',jsonb_build_object('group',group_a));
- update lab_cup.gc_links set expires_at=now()-interval '1 day' where group_id=group_a;
+ denied:=false;
+ begin
+  perform lab_cup.church('church_create','{"names":["Independente Teste"]}');
+ exception when raise_exception then denied:=true;
+ end;
+ if not denied then raise exception 'Usuário sem função criou um GC'; end if;
+ perform set_config('request.jwt.claim.sub',a::text,true);
+ testlink:=lab_cup.church('church_invite',jsonb_build_object('group',group_b));
+ update lab_cup.gc_links set expires_at=now()-interval '1 day' where group_id=group_b;
  perform set_config('request.jwt.claim.sub',b::text,true);
  denied:=false;
  begin
