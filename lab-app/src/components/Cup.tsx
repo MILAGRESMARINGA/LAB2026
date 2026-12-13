@@ -186,6 +186,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
       <button disabled={board.page+1>=pages} onClick={()=>turn(board.page+1)}>Próxima<ChevronRight/></button>
      </nav>}
     </>}
+    <button type="button" onClick={again}>Atualizar classificação</button>
     {board.mine&&["churches","teams","church_teams","coord"].includes(scope)&&<p>Você representa {board.mine.name}. Cada dia de leitura conta para a equipe.</p>}
     {!!board.mine?.gap&&<p>Faltam {format(board.mine.gap)} pontos para empatar com o pódio.</p>}
    </>}
