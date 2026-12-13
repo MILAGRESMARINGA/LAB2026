@@ -10,7 +10,7 @@ type Member={id:string;label:string;role:Role;available:boolean};
 type Item={id:string;label:string;name?:string;location?:string};
 type ChurchResult={id:string;name:string;city:string;neighborhood:string;pastor:string};
 type Group={id:string;name:string;mine:boolean;count:number;linked:boolean;pending:boolean;protocol:string|null;owner:string|null;coordinator:string|null;league:boolean};
-type Home={available:boolean;protocol:string|null;personal:string|null;church:string|null;pending:string|null;role:Role|null;groups:Group[]|null;admin:boolean;members:Member[]|null;requests:Item[]|null;links:Item[]|null;applications:Item[]|null};
+type Home={available:boolean;protocol:string|null;personal:string|null;church:string|null;pending:string|null;role:Role|null;groups:Group[]|null;admin:boolean;members:Member[]|null;requests:Item[]|null;links:Item[]|null;applications:Item[]|null;nominations:Item[]|null};
 type Share={group:string;name:string;token:string;expires:string};
 type Invitation={name:string;church:string|null};
 const inviteKey="labgame.cup.invite";
@@ -107,8 +107,9 @@ export function CupChurch({onChange}:{onChange:()=>void}){
  const groups=home.groups??[];
  const requests=home.requests??[];
  const applications=home.applications??[];
+ const nominations=home.nominations??[];
  const links=home.links??[];
- const queue=[...applications,...requests,...links];
+ const queue=[...applications,...nominations,...requests,...links];
  const normalized=filter.toLocaleLowerCase("pt-BR");
  const matches=(value:string)=>value.toLocaleLowerCase("pt-BR").includes(normalized);
  const url=share?window.location.origin+"/?tab=ranking#convite="+share.token:"";
@@ -164,10 +165,10 @@ export function CupChurch({onChange}:{onChange:()=>void}){
    </details></>;
  }
  function requestCard(row:Item){
-  const link=links.includes(row),admin=applications.includes(row);
-  const submit=(approve:boolean)=>apply(link?"link_review":"review",{target:row.id,approve},approve?"Pedido aprovado.":"Pedido recusado.",
-   approve&&admin?"Você verificou a identidade e a autorização de "+row.label+" para representar "+row.name+"?":(approve?"Aprovar ":"Recusar ")+row.label+"?");
-  return <><small>{admin?"Nova igreja":link?"Pedido de vínculo de GC":"Pedido de ingresso"}</small>
+  const link=links.includes(row),admin=applications.includes(row),nomination=nominations.includes(row);
+  const submit=(approve:boolean)=>apply(link?"link_review":nomination?"pastor_review":"review",{target:row.id,approve},approve?"Pedido aprovado.":"Pedido recusado.",
+   approve&&nomination?"Você confirmou a indicação de "+row.label+" como pastor de "+row.name+" por um canal conhecido?":approve&&admin?"Você verificou a identidade e a autorização de "+row.label+" para representar "+row.name+"?":(approve?"Aprovar ":"Recusar ")+row.label+"?");
+  return <><small>{admin?"Nova igreja":nomination?"Indicação de pastor":link?"Pedido de vínculo de GC":"Pedido de ingresso"}</small>
    <strong>{row.name} {row.label} · {row.id.slice(0,12)}</strong>
    {row.location&&<p>{row.location}</p>}
    <p>Confira a identidade, a autorização e este protocolo com o solicitante por um canal conhecido antes de aprovar.</p>
@@ -177,10 +178,10 @@ export function CupChurch({onChange}:{onChange:()=>void}){
   return <><strong>{m.label} · {m.id.slice(0,12)}</strong><p>{roles[m.role]}</p>
    {m.role!=="pastor"&&<label>Alterar função<select value="" onChange={e=>{
     const next=e.target.value;
-    if(next)apply("role",{target:m.id,role:next},"Função atualizada.","Confirmar "+e.target.selectedOptions[0].text+" para "+m.label+"?");
+    if(next)apply(next==="nominate_pastor"?"nominate_pastor":"role",next==="nominate_pastor"?{target:m.id}:{target:m.id,role:next},next==="nominate_pastor"?"Indicação enviada ao administrador master.":"Função atualizada.","Confirmar "+e.target.selectedOptions[0].text+" para "+m.label+"?");
    }}>
     <option value="">Selecione</option>{m.available&&<option value="leader">Nomear líder de GC</option>}{m.available&&<option value="coordinator">Nomear coordenador</option>}
-    {m.role==="coordinator"&&<option value="member">Retirar coordenação</option>}
+    {m.role==="coordinator"&&<option value="member">Retirar coordenação</option>}{m.available&&<option value="nominate_pastor">Indicar pastor ao administrador master</option>}
     <option value="remove">Remover da igreja</option>
    </select></label>}</>;
  }
@@ -208,7 +209,7 @@ export function CupChurch({onChange}:{onChange:()=>void}){
      <button type="button" onClick={()=>apply("available",{available:!home.available},"Disponibilidade atualizada.")}>{home.available?"Cancelar autorização":"Aceito receber uma função"}</button>
     </details>
     {queue.length>0&&<button className="cup-primary" type="button" onClick={()=>setTab("requests")}>Ver pedidos ({queue.length})</button>}
-    {pastor&&<p>Peça ao membro que aceite receber uma função em Minha igreja. Confira o código pessoal com ele por um canal conhecido. Em Membros e funções, nomeie coordenadores. Em GCs que administro, atribua os grupos e transfira a liderança para membros aprovados.</p>}
+    {pastor&&<p>Peça ao membro que aceite receber uma função em Minha igreja. Confira o código pessoal com ele por um canal conhecido. Em Membros e funções, nomeie coordenadores e indique pastores à aprovação do administrador master. Em GCs que administro, atribua os grupos e transfira a liderança para membros aprovados.</p>}
     <button type="button" onClick={()=>apply("leave",{},"Você saiu da igreja.","Sair desta igreja? Os vínculos de GC são separados.")}>Sair da igreja</button></>:
     home.pending?<><p>Aguardando aprovação de {home.pending}.</p><p>Informe o protocolo <strong>{home.protocol}</strong> ao gestor ou à administração do LABGAME por um canal conhecido.</p><button type="button" onClick={()=>apply("cancel",{},"Pedido cancelado.")}>Cancelar solicitação</button></>:
     <>
