@@ -12,6 +12,8 @@
 .cup :where(label){display:grid;gap:5px;font-weight:650}
 .cup :where(label) :is(input,textarea){font-weight:450}
 .cup :where(p){font-size:15px;line-height:1.45;color:var(--subtle);margin:5px 0}
+.cup .cup-independent {padding:12px 14px;margin:10px 0;background:var(--surface);border:1px solid var(--edge);border-radius:14px;color:var(--ink)}
+.cup .cup-independent strong {display:block;margin-bottom:3px}
 .cup :where([role=alert]){background:var(--surface);color:var(--ink);border-left:4px solid #da8d56;padding:10px;border-radius:6px}
 .game-app .cup h2{font-size:22px;line-height:1.2;margin:5px 0;color:var(--ink)}
 .cup :is(.cup-primary,button[aria-pressed=true]){color:#153020;background:#c4e871;border-color:transparent}
