@@ -8,6 +8,7 @@ const roles={pastor:"Pastor ou gestor",coordinator:"Coordenador",leader:"Líder 
 type Role=keyof typeof roles;
 type Member={id:string;label:string;role:Role;available:boolean};
 type Item={id:string;label:string;name?:string};
+type ChurchResult={id:string;name:string;city:string;neighborhood:string;pastor:string};
 type Group={id:string;name:string;mine:boolean;count:number;linked:boolean;pending:boolean;protocol:string|null;owner:string|null;coordinator:string|null;league:boolean};
 type Home={available:boolean;protocol:string|null;personal:string|null;church:string|null;pending:string|null;role:Role|null;groups:Group[]|null;admin:boolean;members:Member[]|null;requests:Item[]|null;links:Item[]|null;applications:Item[]|null};
 type Share={group:string;name:string;token:string;expires:string};
@@ -46,8 +47,13 @@ export function CupChurch({onChange}:{onChange:()=>void}){
  const [revision,setRevision]=useState(0);
  const [tab,setTab]=useState("church");
  const [search,setSearch]=useState("");
- const [results,setResults]=useState<{id:string;name:string}[]>();
+ const [results,setResults]=useState<ChurchResult[]>();
  const [label,setLabel]=useState("");
+ const [city,setCity]=useState("");
+ const [state,setState]=useState("PR");
+ const [neighborhood,setNeighborhood]=useState("");
+ const [pastorName,setPastorName]=useState("");
+ const [address,setAddress]=useState("");
  const [names,setNames]=useState("");
  const [filter,setFilter]=useState("");
  const [share,setShare]=useState<Share>();
@@ -96,6 +102,7 @@ export function CupChurch({onChange}:{onChange:()=>void}){
  </section>;
  if(!home)return error?<>{message}<button type="button" onClick={()=>setRevision(n=>n+1)}>Tentar novamente</button></>:<p role="status">Abrindo sua comunidade…</p>;
  const pastor=home.role==="pastor";
+ const canCreate=home.role==="pastor"||home.role==="leader";
  const members=home.members??[];
  const groups=home.groups??[];
  const requests=home.requests??[];
@@ -177,7 +184,8 @@ export function CupChurch({onChange}:{onChange:()=>void}){
    </select></label>}</>;
  }
  function request(target?:string){
-  apply("request",{target,name:search,label},"Pedido enviado para verificação.",
+  const identity=target?{}:{city,state,neighborhood,pastor:pastorName,address};
+  apply("request",{target,name:search,label,...identity},"Pedido enviado para verificação.",
    target?"Você autoriza registrar seu vínculo religioso e compartilhar seu nome de apresentação com a gestão desta igreja?":
    "Você representa esta igreja e autoriza a verificação de seu nome e vínculo religioso pela administração e sua exibição à gestão após aprovação?");
  }
@@ -185,7 +193,7 @@ export function CupChurch({onChange}:{onChange:()=>void}){
   <select value={tab} onChange={e=>{setTab(e.target.value);setFilter("");setError("");setNotice("")}}>
    <option value="church">Minha igreja</option>
    <option value="groups">GCs que administro ({groups.length})</option>
-   <option value="create">Criar GC</option>
+   {canCreate&&<option value="create">Criar GC</option>}
    {pastor&&<option value="members">Membros e funções ({members.length})</option>}
    {(pastor||home.admin)&&<option value="requests">Pedidos ({queue.length})</option>}
   </select>
@@ -209,17 +217,22 @@ export function CupChurch({onChange}:{onChange:()=>void}){
      <button type="button" className="cup-primary" disabled={search.trim().length<2} onClick={()=>void run(async()=>setResults(await cup<{id:string;name:string}[]>("church_find",{name:search})))}>Localizar igreja</button>
      {results&&<>
       {label.trim().length<2&&<p>Preencha seu nome para solicitar o vínculo.</p>}
-      <Pages items={results} empty="Nenhuma igreja encontrada. Tente parte do nome." render={c=><><strong>{c.name}</strong>
+      <Pages items={results} empty="Nenhuma igreja encontrada. Tente parte do nome." render={c=><><strong>{c.name}</strong><small>{[c.city,c.neighborhood,c.pastor&&"Pr. "+c.pastor].filter(Boolean).join(" · ")}</small>
        <button type="button" disabled={label.trim().length<2} onClick={()=>request(c.id)}>Solicitar ingresso</button></>}/>
-      <details><summary>Sou pastor ou gestor</summary><p>Cadastre apenas a igreja que você representa. Aguarde a verificação antes de administrar os GCs.</p>
-       <button type="button" disabled={label.trim().length<2} onClick={()=>request()}>Solicitar cadastro de {search}</button></details>
+      <details><summary>Sou pastor ou gestor</summary><p>O cadastro será analisado pelo administrador master. Diferencie congregações pelo bairro e pelo pastor responsável.</p>
+       <label>Cidade<input maxLength={80} required value={city} onChange={e=>setCity(e.target.value)}/></label>
+       <label>Estado<input maxLength={2} required value={state} onChange={e=>setState(e.target.value.toUpperCase())}/></label>
+       <label>Bairro<input maxLength={80} required value={neighborhood} onChange={e=>setNeighborhood(e.target.value)}/></label>
+       <label>Pastor responsável<input maxLength={80} required value={pastorName} onChange={e=>setPastorName(e.target.value)}/></label>
+       <label>Endereço da congregação (opcional)<input maxLength={160} value={address} onChange={e=>setAddress(e.target.value)}/></label>
+       <button type="button" disabled={label.trim().length<2||city.trim().length<2||neighborhood.trim().length<2||pastorName.trim().length<2} onClick={()=>request()}>Solicitar cadastro de {search}</button></details>
      </>}
     </>)}
-   {tab==="create"&&<>
+   {tab==="create"&&canCreate&&<>
     <label>{pastor?"Nomes dos GCs, um por linha (até 250)":"Nome do GC"}
      <textarea rows={pastor?5:2} maxLength={pastor?25250:100} value={names} onChange={e=>setNames(e.target.value)} placeholder="GC O Caminho"/>
     </label>
-    <p>{pastor?"Criados em sua igreja. Depois transfira a liderança em GCs que administro.":"Depois, gere o convite em GCs que administro. Se desejar, solicite o vínculo com a sua igreja."}</p>
+    <p>{pastor?"Criados em sua igreja. Depois transfira a liderança em GCs que administro.":"Seu GC será vinculado à sua igreja. Depois, envie o convite por WhatsApp."}</p>
     <button className="cup-primary" type="button" disabled={!names.trim()} onClick={()=>apply("create",{names:names.split(/\r?\n/).map(n=>n.trim()).filter(Boolean)},"Cadastro concluído.")}>Criar {pastor?"grupos":"grupo"}</button>
    </>}
    {(tab==="groups"||tab==="members")&&<label>Buscar por nome<input type="search" value={filter} onChange={e=>setFilter(e.target.value)}/></label>}
@@ -227,5 +240,6 @@ export function CupChurch({onChange}:{onChange:()=>void}){
    {tab==="members"&&<Pages key={"m"+filter} items={members.filter(m=>matches(m.label))} render={memberCard} empty="Nenhum outro membro encontrado."/>}
    {tab==="requests"&&<Pages items={queue} render={requestCard} empty="Nenhum pedido pendente."/>}
   </fieldset>
+  <p className="cg-support">Alterações de perfil, igreja ou GC: <a href="https://wa.me/5544998186163" target="_blank" rel="noreferrer noopener">suporte LABGAME · (44) 99818-6163</a>.</p>
  </section>;
 }
