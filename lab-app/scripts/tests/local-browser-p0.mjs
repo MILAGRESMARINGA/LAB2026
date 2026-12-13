@@ -45,7 +45,7 @@ async function cupSmoke(page){
  await photo("world");
  await click("Comunidade");
  await rank.getByLabel("Classificação",{exact:true}).selectOption("church");
- await click("Igreja e GCs");
+ await click("Igrejas e grupos");
  await rank.getByText("Localizar igreja").waitFor();
  await photo("church");
  await click("Voltar");
@@ -78,7 +78,7 @@ async function checkRanking(page){
  const rank=page.getByRole("region",{name:"Ranking",exact:true});
  const classic=async()=>{
   await rank.getByRole("button",{name:"Mais opções"}).click();
-  await rank.getByRole("button",{name:/Ranking clássico/}).click();
+  await rank.getByRole("button",{name:/Ranking de leitura do grupo/}).click();
  };
  await classic();
  const next=rank.getByRole("button",{name:"Próxima"});
