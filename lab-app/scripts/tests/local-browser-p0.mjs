@@ -19,6 +19,28 @@ const password="Browser-P0-LABGAME-strong-2026!";
 let userId,secondId,browser;
 const secondEmail=email.replace("browser-","browser-b-");
 const selectTab=(page,name)=>page.getByRole("navigation",{name:"Menu LABGAME"}).getByRole("button",{name,exact:true}).click();
+async function checkMobileDock(page,selected){
+ const dock=page.getByRole("navigation",{name:"Menu LABGAME"});
+ const states=await dock.getByRole("button").evaluateAll(buttons=>buttons.map(button=>{
+  const box=button.getBoundingClientRect();
+  const icon=button.querySelector("svg").getBoundingClientRect();
+  return {
+   label:button.textContent.trim(),active:button.getAttribute("aria-current")==="page",
+   background:getComputedStyle(button).backgroundColor, width:box.width,height:box.height,
+   centerOffset:Math.abs(box.left+box.width/2-icon.left-icon.width/2)
+  };
+ }));
+ assert.equal(states.length,6,"All six mobile destinations are visible");
+ assert.deepEqual(states.filter(item=>item.active).map(item=>item.label),[selected]);
+ assert.ok(states.every(item=>Math.abs(item.width-states[0].width)<=1&&item.height>=48&&item.centerOffset<=1),
+  "Mobile dock should distribute centered icons evenly, with independent tap targets");
+ const bounds=await dock.boundingBox();
+ const last=await dock.getByRole("button",{name:"Perfil",exact:true}).boundingBox();
+ assert.ok(bounds&&last&&bounds.x+bounds.width-last.x-last.width<=8,"Mobile dock has no empty seventh column");
+ const current=states.find(item=>item.active);
+ assert.ok(current&&states.every(item=>item.active||item.background!==current.background),
+  "Touch or hover on a neighbor should never show a second active tab");
+}
 async function enter(page,address){
  await selectTab(page,"Perfil");
  await page.getByLabel("E-mail",{exact:true}).fill(address);
@@ -102,6 +124,9 @@ async function checkRanking(page){
  await rank.getByText("#"+(size+1),{exact:true}).waitFor();
  await rank.getByRole("button",{name:"Anterior"}).click();
  await shot("day");
+ const bible=page.getByRole("navigation",{name:"Menu LABGAME"}).getByRole("button",{name:"Bíblia",exact:true});
+ await bible.hover();
+ await checkMobileDock(page,"Ranking");
  // Wait for React to apply the new page size before measuring the pager.
  await page.setViewportSize({width:360,height:740});
  await rank.getByText("Mostrando 1 a 3").waitFor();
@@ -111,6 +136,7 @@ async function checkRanking(page){
  await rank.getByText("Mostrando 1 a 2").waitFor();
  await shot("small");
  await visible();
+ await checkMobileDock(page,"Ranking");
  await page.setViewportSize({width:1380,height:900});
  await rank.getByText("Mostrando 1 a 5").waitFor();
  await width();

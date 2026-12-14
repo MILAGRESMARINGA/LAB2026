@@ -21,8 +21,13 @@
 .game-app[data-theme=day] .header-status .talents-counter {color:#754501}
 .game-app[data-theme=day] > .game-main-navigation {background:white; border-color:var(--edge)}
 .game-app[data-theme=day] .game-main-navigation.game-bottom-nav > :is(button,a) {color:var(--subtle);background:white}
-.game-app[data-theme=day] .game-main-navigation.game-bottom-nav > :is([aria-current=page],button:hover) {
+.game-app[data-theme=day] .game-main-navigation.game-bottom-nav > [aria-current="page"] {
   background:#dcf0ea; border-color:#6eaaa0; color:#07584c;
+}
+@media (hover: hover) and (pointer: fine) {
+  .game-app[data-theme=day] .game-main-navigation.game-bottom-nav > :is(button,a):hover:not([aria-current="page"]) {
+    background:var(--surface); color:var(--ink);
+  }
 }
 .game-app[data-theme=day] .game-main-navigation > :focus-visible {outline-color:var(--focus)}
 .game-app[data-theme=day] :is(.journey-tools button,.journey-options,.journey-options button,.vt-week,.bible-verse-scroll) {
