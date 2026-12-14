@@ -1,6 +1,7 @@
 import {ArrowRight,BookOpen,Check,CheckCircle2,ChevronDown,Leaf,LockKeyhole} from "lucide-react";
 import type {GameDay} from "../domain/game-plan";
 import {weekWindow} from "../domain/journey-atlas";
+import {CLOCK_RULES} from "../domain/journey-clock-next";
 import {literaryBlockFor} from "../domain/literary-blocks";
 import {JourneyTimer,type JourneyTiming} from "./JourneyTimer";
 import "./vertical-trail.css";
@@ -14,6 +15,8 @@ type Props={
  completedMessage?:string;
  timing?:JourneyTiming|null;
  simple:boolean;
+ preview?:boolean;
+ timedRules?:boolean;
  onStudy?:()=>void;
  readLabel?:string;
 };
@@ -48,7 +51,7 @@ function StudyStop({onStudy}:Pick<Props,"onStudy">){
  </aside>;
 }
 
-export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRead,completedMessage,timing,simple,onStudy,readLabel}:Props){
+export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRead,completedMessage,timing,simple,preview,timedRules,onStudy,readLabel}:Props){
  const current=plan[stage-1];
  if(!current||current.day!==stage||!current.chapters.length){
   return <section className="vertical-trail" aria-label="Trilha de leitura"><p role="status">A etapa ainda não está disponível.</p></section>;
@@ -66,10 +69,20 @@ export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRea
    {canRead?<button type="button" className="vt-read" data-testid="trail-read" onClick={onRead}>
     <BookOpen aria-hidden="true" size={23}/>{readLabel||"Ler agora"}
    </button>:<p className="vt-notice" role="status">{complete?<CheckCircle2 aria-hidden="true"/>:<LockKeyhole aria-hidden="true"/>}{notice}</p>}
+   {canRead&&stage===1&&!timing&&<p className="vt-tip">{preview
+    ?"Toque em Ler agora para entrar e fazer sua primeira leitura."
+    :timedRules?"O prazo começa ao ativar a leitura. Confirme cada capítulo ao terminar."
+    :"Abra a leitura e confirme cada capítulo ao terminar."}</p>}
    {timing&&<JourneyTimer timing={timing}/>}
+   {timing?.kind==="grace"&&<p className="vt-tip">Você ainda pode concluir a etapa. A carência reduz o XP desta leitura.</p>}
    <details className="vt-guide">
     <summary>Como funciona a trilha? <ChevronDown size={19} aria-hidden="true"/></summary>
-    <p>Abra a leitura de hoje e confirme cada capítulo depois de ler. A marca de conclusão indica uma etapa registrada. O cadeado indica uma etapa que ainda não foi liberada.</p>
+    <ol>
+     <li>Toque em <strong>{readLabel||"Ler agora"}</strong> para abrir a etapa disponível.</li>
+     <li>Leia e confirme cada capítulo. A etapa termina quando todos estiverem confirmados.</li>
+     <li>A próxima etapa abre quando for liberada. Quando houver uma contagem regressiva, ela aparece aqui.</li>
+    </ol>
+    {timedRules&&<p>Você tem {CLOCK_RULES.normalHours} horas por etapa ativada e {CLOCK_RULES.graceHours} horas de carência com desconto no XP. Depois da carência, o jogo usa as vidas disponíveis. Você recebe {CLOCK_RULES.monthlyLives} por mês.</p>}
    </details>
   </div>
   {!simple&&<ol className="vt-week" aria-label={"Semana "+week} start={start+1}>

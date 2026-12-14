@@ -12,7 +12,7 @@ type ChurchResult={id:string;name:string;city:string;neighborhood:string;pastor:
 type JoinedGroup={id:string;name:string;church:string|null;role:string};
 type Group={church_name?:string;coleader?:string;co_candidates?:string[];id:string;name:string;mine:boolean;count:number;linked:boolean;pending:boolean;protocol:string|null;owner:string|null;coordinator:string|null;league:boolean;owner_approved:boolean;can_edit:boolean;can_manage:boolean;can_transfer:boolean;location:string;archive_request:string|null};
 type Archive={id:string;name:string;count:number;at:string};
-type Home={direct_registration?:boolean;pending_registration?:boolean;responsible?:boolean;reading_groups_enabled?:boolean;joined_groups?:JoinedGroup[];archives?:Archive[];available:boolean;protocol:string|null;personal:string|null;church:string|null;pending:string|null;role:Role|null;groups:Group[]|null;admin:boolean;members:Member[]|null;requests:Item[]|null;links:Item[]|null;applications:Item[]|null;nominations:Item[]|null};
+type Home={church_groups?:{id:string;name:string}[];direct_registration?:boolean;pending_registration?:boolean;responsible?:boolean;reading_groups_enabled?:boolean;joined_groups?:JoinedGroup[];archives?:Archive[];available:boolean;protocol:string|null;personal:string|null;church:string|null;pending:string|null;role:Role|null;groups:Group[]|null;admin:boolean;members:Member[]|null;requests:Item[]|null;links:Item[]|null;applications:Item[]|null;nominations:Item[]|null};
 type Share={group:string;name:string;token:string;expires:string};
 type Invitation={name:string;church:string|null};
 const inviteKey="labgame.cup.invite";
@@ -83,7 +83,7 @@ function GroupReassign({action,searchChurch,forChurch=false}:{action:(church:str
  </details>;
 }
 
-export function CupChurch({onChange,initialTab="church"}:{onChange:()=>void;initialTab?:string}){
+export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:()=>void;initialTab?:string;initialGroup?:string}){
  const [token,setToken]=useState(pendingInvite);
  const [invite,setInvite]=useState<Invitation>();
  const [home,setHome]=useState<Home>();
@@ -92,6 +92,7 @@ export function CupChurch({onChange,initialTab="church"}:{onChange:()=>void;init
  const [error,setError]=useState("");
  const [revision,setRevision]=useState(0);
  const [tab,setTab]=useState(initialTab);
+ const [focusedGroup,setFocusedGroup]=useState(initialGroup);
  const [linked,setLinked]=useState(false);
  const [search,setSearch]=useState("");
  const [churchName,setChurchName]=useState("");
@@ -186,11 +187,19 @@ export function CupChurch({onChange,initialTab="church"}:{onChange:()=>void;init
    </select>
   </label>;
  }
+ const ownUnlinkedGroups=groups.filter(g=>g.mine&&!g.linked&&!g.pending);
+ function linkGroup(g:Group){
+  return <GroupChange title={pastor?"Vincular à minha igreja":"Solicitar vínculo com minha igreja"}
+   confirmLabel={pastor?"Vincular grupo":"Enviar pedido"}
+   action={(_,reason)=>apply("link",{group:g.id,reason},pastor?"Grupo vinculado.":"Pedido enviado à gestão da igreja.",
+    "Vincular "+g.name+" à igreja "+home?.church+"?")}/>;
+ }
  function groupCard(g:Group){
   return <><strong>{g.name}</strong>
    <p>{g.linked?g.church_name??home?.church??"Grupo da igreja":"Grupo independente"}</p>
    <p>{g.count} {g.count===1?"participante":"participantes"} · {g.league?"Na liga":"Fora da liga"}</p>
-   {g.pending&&<p>Protocolo do pedido de vínculo · {g.protocol}</p>}
+   {g.pending&&<p>Aguardando aprovação da igreja · Protocolo {g.protocol}</p>}
+   {g.mine&&!g.linked&&!g.pending&&(home?.church?linkGroup(g):<button type="button" onClick={()=>setTab("church")}>Encontrar igreja para vincular</button>)}
    {g.linked&&<p>Líder {g.owner??"não informado"} · {g.coordinator?"Coordenação de "+g.coordinator:"Sem coordenador"}</p>}
    <details><summary>Gerenciar grupo de leitura</summary>
     {g.can_edit&&<GroupChange title="Editar nome" field="Nome do grupo" initial={g.name} reason={false}
@@ -222,9 +231,6 @@ export function CupChurch({onChange,initialTab="church"}:{onChange:()=>void;init
       <small>Válido até {new Date(share.expires).toLocaleString("pt-BR")}.</small>
      </>}
      <button type="button" onClick={()=>apply("revoke",{group:g.id},"Link cancelado.","Cancelar o link de WhatsApp atual?")}>Cancelar link</button>
-     {home?.church&&!g.linked&&!g.pending&&<GroupChange title="Vincular à igreja" confirmLabel="Enviar vínculo"
-      action={(_,reason)=>apply("link",{group:g.id,reason},pastor?"Grupo vinculado.":"Pedido enviado à gestão.","Vincular "+g.name+" à igreja "+home.church+"?")}/>}
-
     </>}
     {g.linked&&g.coleader&&<p>Co-líder: {g.coleader}</p>}
     {g.linked&&pastor&&Boolean(g.co_candidates?.length||g.coleader)&&<label>Co-liderança
@@ -286,7 +292,7 @@ export function CupChurch({onChange,initialTab="church"}:{onChange:()=>void;init
    onClick={()=>apply("register",{name:churchName,label,city,state,neighborhood,pastor:pastorName,address,consent:true},"Igreja cadastrada. Você é o administrador no LABGAME.",ownerConsent)}>Cadastrar igreja</button>
  </details>;
  const navigation=<label>Igreja e grupos de leitura
-  <select value={tab} onChange={e=>{setTab(e.target.value);setFilter("");setError("");setNotice("")}}>
+  <select value={tab} onChange={e=>{setTab(e.target.value);setFocusedGroup(undefined);setFilter("");setError("");setNotice("")}}>
    <option value="church">Minha igreja</option>
    <option value="groups">Grupos que administro ({groups.length})</option>
    {home.admin&&home.direct_registration&&<option value="church_admin">Transferir administração</option>}
@@ -303,6 +309,16 @@ export function CupChurch({onChange,initialTab="church"}:{onChange:()=>void;init
     action={(church,code,reason)=>apply("admin_transfer",{church,code,reason,verified:true},"Administração transferida.","Você conferiu os documentos e confirmou a autorização do novo responsável?")}/>}
    {tab==="groups"&&home.joined_groups&&<><h2>Grupos em que participo</h2><Pages items={home.joined_groups} empty="Você ainda não participa de um grupo." render={g=><><strong>{g.name}</strong><p>{g.role} · {g.church??"Grupo independente"}</p></>}/><h2>Grupos que administro</h2></>}
    {tab==="church"&&(home.church&&home.role?<><h2>{home.church}</h2><p>{home.responsible?"Administrador da igreja":roles[home.role]} · {home.personal}</p>
+    <section aria-label="Grupos da igreja">
+     <h3>Grupos da igreja</h3>
+     <Pages items={home.church_groups??[]} render={g=><strong>{g.name}</strong>} empty="Nenhum grupo da igreja sob sua gestão."/>
+     <details><summary>Vincular grupo existente</summary>
+      <p>Escolha um grupo que você administra. O vínculo mantém o grupo e seus participantes.</p>
+      <Pages items={ownUnlinkedGroups} render={g=><><strong>{g.name}</strong>{linkGroup(g)}</>}
+       empty="Você não tem grupos independentes disponíveis para vincular."/>
+      {pastor&&links.length>0&&<button type="button" onClick={()=>setTab("requests")}>Revisar pedidos de vínculo ({links.length})</button>}
+     </details>
+    </section>
     <details><summary>Disponibilidade para liderança</summary>
      <p>Autorize o gestor a atribuir uma função de liderança, coordenação ou gestão. A autorização vale para uma atribuição, inclusive a transferência da propriedade de um grupo de leitura.</p>
      <button type="button" onClick={()=>apply("available",{available:!home.available},"Disponibilidade atualizada.")}>{home.available?"Cancelar autorização":"Aceito receber uma função"}</button>
@@ -349,8 +365,12 @@ export function CupChurch({onChange,initialTab="church"}:{onChange:()=>void;init
     <p>{pastor?"Criados em sua igreja. Depois transfira a liderança em Grupos que administro.":"Seu grupo será vinculado à sua igreja. Depois, envie o convite por WhatsApp."}</p>
     <button className="cup-primary" type="button" disabled={!names.trim()} onClick={()=>apply("create",{names:names.split(/\r?\n/).map(n=>n.trim()).filter(Boolean)},"Cadastro concluído.")}>Criar {pastor?"grupos":"grupo"}</button>
    </>}
-   {(tab==="groups"||tab==="members")&&<label>Buscar por nome<input type="search" value={filter} onChange={e=>setFilter(e.target.value)}/></label>}
-   {tab==="groups"&&<Pages key={"g"+filter} items={groups.filter(g=>matches(g.name))} render={groupCard} empty="Nenhum grupo de leitura encontrado."/>}
+   {(tab==="groups"||tab==="members")&&<label>Buscar por nome<input type="search" value={filter} onChange={e=>{setFocusedGroup(undefined);setFilter(e.target.value)}}/></label>}
+   {tab==="groups"&&<>
+    {focusedGroup&&<button type="button" onClick={()=>setFocusedGroup(undefined)}>Ver todos os grupos que administro</button>}
+    <Pages key={"g"+filter+focusedGroup} items={groups.filter(g=>matches(g.name)&&(!focusedGroup||g.id===focusedGroup))}
+     render={groupCard} empty="Nenhum grupo de leitura encontrado."/>
+   </>}
    {tab==="archives"&&home.admin&&<Pages items={home.archives??[]} empty="Nenhum grupo arquivado."
     render={row=><><strong>{row.name}</strong><p>{row.count} participantes no encerramento</p>
      <time dateTime={row.at}>{new Date(row.at).toLocaleDateString("pt-BR")}</time></>}/>}
