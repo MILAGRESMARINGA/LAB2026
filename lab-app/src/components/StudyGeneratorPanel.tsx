@@ -26,17 +26,17 @@ export function StudyGeneratorPanel({enabled,journeyDay,layer,resolveChapterRefs
   catch(e){if(current===request.current)setError(e instanceof Error?e.message:"Não foi possível carregar o estudo da etapa.")}
   finally{if(current===request.current)setBusy(false)}
  };
- return <section className="study-generator" aria-label="Estudo exegético da etapa atual">
-  <div className="study-generator-heading"><div><span className="eyebrow">ESTUDO DA ETAPA ATUAL</span><h2>Leia com contexto</h2></div><Sparkles size={22} aria-hidden="true"/></div>
+ return <section className="study-generator" aria-label="Aprofundamento da seleção">
+  <div className="study-generator-heading"><div><span className="eyebrow">ESTUDO DOS CAPÍTULOS SELECIONADOS</span><h2>Leia com contexto</h2></div><Sparkles size={22} aria-hidden="true"/></div>
   <p className="study-guide-structure"><strong>Seção → Livro → Capítulo → Unidade → Lição.</strong> Os estudos publicados são organizados em cinco unidades interativas. O estudo é opcional e não possui cronômetro próprio.</p>
   {!enabled?<p className="study-generator-locked"><Clock3 size={17}/> O gerador será liberado junto com a Jornada V2, após a homologação do conteúdo e da segurança.</p>:journeyDay===null?<p className="muted">Ative uma etapa para gerar o estudo correspondente.</p>:<>
    <p className="study-generator-intro">O servidor consulta o cache primeiro. Quando não houver conteúdo publicado, a geração só acontece dentro dos limites de custo e da camada liberada para sua jornada.</p>
-   <button type="button" className="secondary-cta" disabled={busy} onClick={()=>void load()}>{busy?<><Loader2 size={17} className="spin"/> PREPARANDO ESTUDO...</>:<><BookOpen size={17}/> ABRIR ESTUDO DO DIA {journeyDay}</>}</button>
+   <button type="button" className="secondary-cta" disabled={busy} onClick={()=>void load()}>{busy?<><Loader2 size={17} className="spin"/> PREPARANDO ESTUDO...</>:<><BookOpen size={17}/> ABRIR APROFUNDAMENTO</>}</button>
    {error&&<p className="feedback-message" role="alert">{error}</p>}
   </>}
   {studies.length>0&&<div className="generated-study-map" aria-label="Pontos de estudo disponíveis">
-   <span className="eyebrow">PONTOS DE ESTUDO DA ETAPA</span>
-   <p className="study-generator-intro">Escolha um ponto da jornada para abrir o estudo em uma tela própria.</p>
+   <span className="eyebrow">ESTUDOS DA SELEÇÃO</span>
+   <p className="study-generator-intro">Escolha um estudo para abrir em uma tela própria.</p>
    <div className="generated-study-points">{studies.map((study,index)=><GeneratedStudyCard key={study.study_key} study={study} index={index}/>)}</div>
   </div>}
  </section>;

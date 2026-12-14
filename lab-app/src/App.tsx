@@ -36,11 +36,10 @@ import {JourneyV2Panel} from "./components/JourneyV2Panel";
 import {LaunchHome} from "./components/LaunchHome";
 import {StudyReadingScreen} from "./components/StudyReadingScreen";
 import {CreationAndWordStudy} from "./components/CreationAndWordStudy";
-import {StudyGeneratorPanel} from "./components/StudyGeneratorPanel";
+import {StudyReadingSelection} from "./components/StudyReadingSelection";
 import {StudyLayerRoadmap} from "./components/StudyLayerRoadmap";
 import {activeStudyLayer} from "./domain/study-layers";
 import {syncJourneyV2,getV2StudyRewards,confirmV2Study,type JourneyV2State} from "./features/journey-v2";
-import {getJourneyV2Chapters} from "./features/journey-v2";
 import {FormationLibrary} from "./components/FormationLibrary";
 import {ProfileSettings} from "./components/ProfileSettings";
 import {DailyInAppPopup} from "./components/DailyInAppPopup";
@@ -224,18 +223,7 @@ function AppContent({authQuery,tab,setTab,user,setUser,authLoading,passwordRecov
  };
 
  const selectedBlock=useMemo(()=>STUDY_BLOCKS.find(b=>b.id===selectedStudy)??STUDY_BLOCKS[0],[selectedStudy]);
- const studyDay=v2Enabled?(v2Game?.stage??null):(game?.day??null);
  const studyLayer=activeStudyLayer(activeDays);
- const resolveStudyRefs=useCallback(async()=>{
-  if(v2Enabled){
-   if(!v2Game?.stage)throw Error("Ative a etapa atual antes de gerar o estudo.");
-   const chapters=await getJourneyV2Chapters(v2Game.plan_length,v2Game.stage);
-   return chapters.map(chapter=>chapter.chapter_id);
-  }
-  const stage=game?.day?plan[game.day-1]:null;
-  if(!stage)throw Error("A etapa atual ainda não está disponível.");
-  return stage.chapters.map(chapter=>chapter.id);
- },[game?.day,plan,v2Enabled,v2Game?.plan_length,v2Game?.stage]);
  const appearance=useAppearance();
  const goTab=(next:Tab)=>{openCommunity(false);setMessage("");setLessonOpen(false);setLastConfirmed(null);setTab(next);window.scrollTo(0,0);if(next==="journey"&&user&&!v2Enabled)void refreshGame()};
  if(authLoading)return <main className="game-content"><section className="game-panel"><p role="status">Validando sua sessão...</p></section></main>;
@@ -290,7 +278,7 @@ function AppContent({authQuery,tab,setTab,user,setUser,authLoading,passwordRecov
     </section>}
    </>}
    {tab==="bible"&&<BibleLibrary key={user?.id??"public"} signedIn={Boolean(user)} onVideo={openVideo}/>}
-   {tab==="studies"&&<section className="game-panel"><span className="eyebrow">BIBLIOTECA LAB</span><h1>Estudos e <em>conexões.</em></h1><p className="muted">Aprofunde a leitura em três camadas, com conexão bíblica somente quando houver chave textual demonstrável.</p><StudyLayerRoadmap completedDays={activeDays} selectedLayer={studyLayer}/><StudyGeneratorPanel enabled={v2Enabled} journeyDay={studyDay} layer={studyLayer} resolveChapterRefs={resolveStudyRefs}/><div className="study-grid">{STUDY_BLOCKS.map(b=><button key={b.id} className={"study-tile "+(selectedStudy===b.id?"selected":"")} onClick={()=>{setSelectedStudy(b.id);setStudyOpened(true);setStudyAcknowledged(false)}}><Library size={24}/><strong>{b.title}</strong><small>{b.type==="conexão"?"Conexão bíblica":"Tema de estudo separado"}</small></button>)}</div><StudyReadingScreen title={selectedBlock.title} open={studyOpened} onClose={()=>setStudyOpened(false)}><article className="study-detail"><span className="eyebrow">APROFUNDAMENTO · {selectedBlock.type==="conexão"?"CHAVE CONECTADA":"LEITURAS SEPARADAS"}</span><h2>{selectedBlock.title}</h2><p>{selectedBlock.intro}</p><h3>Leia e compare</h3><div className="reference-list">{selectedBlock.references.map(ref=><span key={ref}><BookOpen size={15}/>{ref}</span>)}</div>{selectedBlock.id==="criacao"?<CreationAndWordStudy/>:<>
+   {tab==="studies"&&<section className="game-panel"><span className="eyebrow">BIBLIOTECA LAB</span><h1>Estudos e <em>conexões.</em></h1><p className="muted">Aprofunde a leitura em três camadas, com conexão bíblica somente quando houver chave textual demonstrável.</p><StudyLayerRoadmap completedDays={activeDays} selectedLayer={studyLayer}/><StudyReadingSelection key={`${user?.id??"guest"}:${v2Game?.run_id??"classic"}`} signedIn={Boolean(user)} includeV2={v2Enabled} runId={v2Game?.run_id??null} planLength={v2Game?.plan_length??null} layer={studyLayer}/><details><summary>Biblioteca de temas</summary><div className="study-grid">{STUDY_BLOCKS.map(b=><button key={b.id} className={"study-tile "+(selectedStudy===b.id?"selected":"")} onClick={()=>{setSelectedStudy(b.id);setStudyOpened(true);setStudyAcknowledged(false)}}><Library size={24}/><strong>{b.title}</strong><small>{b.type==="conexão"?"Conexão bíblica":"Tema de estudo separado"}</small></button>)}</div><StudyReadingScreen title={selectedBlock.title} open={studyOpened} onClose={()=>setStudyOpened(false)}><article className="study-detail"><span className="eyebrow">APROFUNDAMENTO · {selectedBlock.type==="conexão"?"CHAVE CONECTADA":"LEITURAS SEPARADAS"}</span><h2>{selectedBlock.title}</h2><p>{selectedBlock.intro}</p><h3>Leia e compare</h3><div className="reference-list">{selectedBlock.references.map(ref=><span key={ref}><BookOpen size={15}/>{ref}</span>)}</div>{selectedBlock.id==="criacao"?<CreationAndWordStudy/>:<>
 <div className={"study-connection-rule "+selectedBlock.type}><strong>{selectedBlock.type==="conexão"?"Conexão textual/canônica":"Exegese independente"}</strong><p>{selectedBlock.type==="conexão"?"As referências são estudadas em seus próprios contextos e unificadas somente quando a relação bíblica é demonstrável.":"As referências permanecem separadas, sem forçar uma harmonização ou um tema único."}</p></div><p className="small-caption">Roteiro inicial; conteúdo gerado e publicado passa pelos limites do servidor, cache e revisão editorial.</p>
  </>}{v2Enabled&&<div className="v2-study-check" aria-label="Pontuação opcional do estudo">
   <h3>Conclusão de estudo · +15 XP</h3>
@@ -299,7 +287,7 @@ function AppContent({authQuery,tab,setTab,user,setUser,authLoading,passwordRecov
     <label className="v2-consent"><input type="checkbox" checked={studyAcknowledged} onChange={e=>setStudyAcknowledged(e.target.checked)}/> Examinei as referências indicadas e concluí a reflexão sobre este estudo.</label>
     <button type="button" className="secondary-cta" disabled={busy||!studyAcknowledged} onClick={()=>void finishStudyV2()}>CONFIRMAR ESTUDO · +15 XP</button>
    </>}
- </div>}</article></StudyReadingScreen><TypologyReferenceIndex/><FormationLibrary/><article className="study-detail bibleproject-section">
+ </div>}</article></StudyReadingScreen></details><TypologyReferenceIndex/><FormationLibrary/><article className="study-detail bibleproject-section">
  <span className="eyebrow">66 LIVROS · VÍDEOS EM PORTUGUÊS</span>
  <h2>Panoramas BibleProject</h2>
  <p>Assista a um panorama antes ou depois de ler. Alguns livros têm dois vídeos e outros compartilham um panorama. O bônus de XP é opcional, depende da reprodução validada e das perguntas, e nunca bloqueia a leitura ou a sequência diária.</p>
