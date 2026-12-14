@@ -71,7 +71,7 @@ export function BibleLibrary({signedIn,onVideo}:Props){
    <h1>Leia a <em>Palavra.</em></h1>
    <p className="muted">Escolha qualquer livro e capítulo para estudar no LABGAME, sem precisar sair do aplicativo. A leitura livre não altera seu desafio de 365 dias e não concede XP.</p>
   </div>
-  <div className="bible-edition-tag"><BookOpen size={17}/><span>Almeida 1911 · 66 livros · ortografia histórica</span></div>
+  <div className="bible-edition-tag"><BookOpen size={17}/><span>66 livros · Escolha a tradução no leitor</span></div>
   <div className="bible-selector">
    <div className="bible-selector-top">
     <label htmlFor="bible-book-select">Livro</label>
