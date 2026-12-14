@@ -619,3 +619,61 @@ begin
 end
 $social_test$;
 rollback;
+
+\echo reading_communities.sql
+begin;
+do $communities$
+declare
+ pastor_id uuid:=gen_random_uuid(); member_id uuid:=gen_random_uuid(); guest_id uuid:=gen_random_uuid();
+ leader_handle uuid; church_id uuid; second_id uuid; primary_group uuid; second_group uuid;
+ independent_group uuid; other_group uuid; invite uuid; result jsonb;
+begin
+ insert into auth.users(id) values(pastor_id),(member_id),(guest_id);
+ insert into lab_cup.churches(name,city,state,neighborhood,pastor,verified)
+  values('Centro de Leitura','Maringá','PR','Centro','Pastor Teste',true) returning id into church_id;
+ insert into lab_cup.churches(name,city,state,neighborhood,pastor,verified)
+  values('Igreja vizinha','Maringá','PR','Centro','Pastor Exemplo',true) returning id into second_id;
+ insert into lab_cup.memberships(user_id,church_id,label,role,available) values
+  (pastor_id,church_id,'Pastor Teste','pastor',false),(member_id,church_id,'Membro Teste','member',true);
+ select handle into leader_handle from lab_cup.memberships where user_id=member_id;
+ perform set_config('request.jwt.claim.sub',guest_id::text,true);
+ if jsonb_array_length(public.lab_cup('church_find','{"name":"maringa centro de leitura"}'))<>1 then raise exception 'Busca por nome e cidade'; end if;
+ independent_group:=(public.lab_cup('church_create_reading_group','{"name":"Connect Teste","linked":false}')->>'id')::uuid;
+ other_group:=(public.lab_cup('church_create_reading_group','{"name":"Amigos Teste","linked":false}')->>'id')::uuid;
+ if (select count(*) from public.reading_group_members where user_id=guest_id)<>2 then raise exception 'Grupos independentes múltiplos'; end if;
+ begin
+  perform public.lab_cup('church_create_reading_group','{"name":"Grupo sem autorização","linked":true}');
+  raise exception 'Criação de grupo de igreja sem função';
+ exception when raise_exception then
+  if sqlerrm<>'Peça à gestão da igreja para aprovar sua liderança antes de criar um grupo vinculado.' then raise; end if;
+ end;
+ perform set_config('request.jwt.claim.sub',pastor_id::text,true);
+ primary_group:=(public.lab_cup('church_create_reading_group','{"name":"O Caminho Teste","linked":true}')->>'id')::uuid;
+ insert into public.reading_groups(name,owner_id) values('Outro grupo da igreja',pastor_id) returning id into second_group;
+ insert into lab_cup.teams(group_id,church_id) values(second_group,church_id);
+ invite:=(public.lab_cup('church_invite',jsonb_build_object('group',primary_group))->>'token')::uuid;
+ perform set_config('request.jwt.claim.sub',guest_id::text,true);
+ perform public.lab_cup('church_accept',jsonb_build_object('token',invite));
+ if exists(select 1 from lab_cup.memberships where user_id=guest_id) then raise exception 'Convite atribuiu igreja ao convidado'; end if;
+ if (select count(*) from public.reading_group_members where user_id=guest_id)<>3 then raise exception 'Grupo vinculado e independentes'; end if;
+ begin
+  insert into public.reading_group_members(group_id,user_id,role) values(second_group,guest_id,'member');
+  raise exception 'Segundo grupo vinculado aceito';
+ exception when raise_exception then
+  if sqlerrm<>'Você já participa de um grupo de igreja. Saia dele antes de entrar em outro.' then raise; end if;
+ end;
+ perform set_config('request.jwt.claim.sub',member_id::text,true);
+ perform public.lab_cup('church_accept',jsonb_build_object('token',invite));
+ perform set_config('request.jwt.claim.sub',pastor_id::text,true);
+ perform public.lab_cup('church_coleader',jsonb_build_object('group',primary_group,'target',leader_handle));
+ perform set_config('request.jwt.claim.sub',member_id::text,true);
+ if not lab_cup.is_group_coleader(primary_group,member_id) then raise exception 'Co-liderança ausente'; end if;
+ result:=public.lab_cup('church_invite',jsonb_build_object('group',primary_group));
+ if result->>'token' is null then raise exception 'Co-líder sem convite'; end if;
+ if (select owner_id from public.reading_groups where id=primary_group)<>pastor_id then raise exception 'Co-liderança substituiu titular'; end if;
+ perform set_config('request.jwt.claim.sub',guest_id::text,true);
+ result:=public.lab_cup('church_home','{}');
+ if jsonb_array_length(result->'joined_groups')<>3 then raise exception 'Vínculos do leitor incompletos'; end if;
+end
+$communities$;
+rollback;
