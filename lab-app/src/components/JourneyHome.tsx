@@ -7,12 +7,12 @@ import {VerticalTrail} from "./VerticalTrail";
 import {JourneyTimer,type JourneyTiming} from "./JourneyTimer";
 import type {GameDay} from "../domain/game-plan";
 
-type Mode="trail"|"simple"|"atlas";
+type Mode="trail"|"simple";
 const storageKey="labgame.journey.layout.v1";
 function preference():Mode{
  try{
   const saved=localStorage.getItem(storageKey);
-  if(saved==="simple"||saved==="atlas")return saved;
+  if(saved==="simple")return saved;
  }catch{/* Device storage is optional. */}
  return "trail";
 }
@@ -23,7 +23,7 @@ type Props=ComponentProps<typeof BiblicalWorldMap>&{
 
 export function JourneyHome({onStudy,preview,timedRules,timing,...props}:Props){
  const [mode,setMode]=useState<Mode>(preference);
- const [atlas,setAtlas]=useState(mode==="atlas");
+ const [atlas,setAtlas]=useState(false);
  const [showChests,setShowChests]=useState(false);
  const [options,setOptions]=useState(false);
  const [voice,setVoice]=useState(false);
@@ -52,7 +52,7 @@ export function JourneyHome({onStudy,preview,timedRules,timing,...props}:Props){
   if(wrapper.current)wrapper.current.scrollTop=0;
  },[atlas,stage,mode]);
  function setPreference(next:Mode){
-  setMode(next);setAtlas(next==="atlas");setOptions(false);stopVoice();
+  setMode(next);setAtlas(false);setOptions(false);stopVoice();
   try{localStorage.setItem(storageKey,next)}catch{/* Keep the choice for this view. */}
  }
  function guide(){
@@ -87,8 +87,8 @@ export function JourneyHome({onStudy,preview,timedRules,timing,...props}:Props){
   {options&&<dialog ref={settings} aria-label="Opções da jornada" className="journey-options" onCancel={()=>{stopVoice();setOptions(false)}}>
    <h2>Como prefere ler?</h2>
    <p>Escolha a tela que abre neste aparelho. Seu progresso continua o mesmo.</p>
-   {([["trail","Trilha","A leitura de hoje e as etapas da semana."],["simple","Simplificado","Só a leitura de hoje, com letras maiores."],["atlas","Explorador","Comece pelo mapa 3D."]] as const).map(([id,title,description])=>
-    <button type="button" key={id} aria-pressed={mode===id} onClick={()=>setPreference(id)}><strong>{title}</strong><span>{description}</span></button>)}
+   {([["trail","Trilha","A leitura de hoje e as etapas da semana."],["simple","Simplificado","Só a leitura de hoje, com letras maiores."]] as const).map(([id,title,description])=>
+    <button type="button" key={id} aria-pressed={!atlas&&mode===id} onClick={()=>setPreference(id)}><strong>{title}</strong><span>{description}</span></button>)}
    <button type="button" onClick={guide}>{voice?<><Square/>Parar orientação</>:<><Volume2/>Ouvir orientação</>}</button>
    {error&&<p role="status">{error}</p>}
    <button type="button" onClick={()=>{stopVoice();setOptions(false)}}>Fechar</button>
