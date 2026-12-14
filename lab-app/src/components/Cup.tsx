@@ -1,6 +1,6 @@
 import {lazy,Suspense,useEffect,useState} from "react";
 import type {ReactNode} from "react";
-import {ChevronLeft,ChevronRight,Globe2,Users,UserRound,Crown,Trophy,Swords,Church,BarChart3,BookOpen} from "lucide-react";
+import {ChevronLeft,ChevronRight,Globe2,Users,UserRound,Trophy,Swords,Church,BarChart3,BookOpen,Medal} from "lucide-react";
 import {cup,hasCupInvite} from "../features/cup";
 import {CupChurch} from "./CupChurch";
 import {PlayerSocial} from "./PlayerSocial";
@@ -141,7 +141,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
  if(!home)return <p role="status">Abrindo campeonatos…</p>;
  if(social)return <div className="cup"><PlayerSocial player={social.player} onClose={()=>setSocial(undefined)}/></div>;
  const nav=(dest:View,title:string,icon:ReactNode)=><button onClick={()=>go(dest)}>{icon}{title}</button>;
- return <div className="cup">
+ return <div className="cup cup-ranking">
   <div className="cup-head">
    {main?<h1><Trophy aria-hidden="true"/>Ranking</h1>:<button onClick={()=>go(view==="menu"?"world":"menu")}><ChevronLeft/>{view==="menu"?"Ranking":"Voltar"}</button>}
    {view!=="menu"&&<button className="cup-more" onClick={()=>go("menu")}>Mais opções{home.pending>0&&<b>{home.pending}</b>}</button>}
@@ -158,15 +158,14 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
    {showingDemo?<Suspense fallback={<p role="status">Carregando exemplo de ranking…</p>}>
     <RankingDemo key={view} area={view==="world"?"world":"community"} size={size}/>
    </Suspense>:<>
-   {view==="world"&&<h2>Leitores do mundo todo</h2>}
    {view==="community"&&home.church&&<><h2>{home.church.name}</h2><p>Classificação dos grupos de leitura desta igreja.</p></>}
-   {view==="personal"&&<div className="cup-stack"><ReadingRhythm/><details><summary>Minha liga</summary><LeagueProgress onEnroll={()=>go("enroll")}/></details></div>}
+   {view==="personal"&&<div className="cup-stack"><ReadingRhythm/><LeagueProgress onEnroll={()=>go("enroll")}/></div>}
    {!(listing&&missing)&&<div className="cup-filters"><Period value={period} change={v=>{season(v);turn(0)}}/></div>}
    {listing&&missing?<div className="cup-stack"><p>Solicite vínculo com a sua igreja para ver a classificação dos grupos dela.</p>
     {nav("church","Encontrar minha igreja",<Church/>)}</div>
    :error?<><p role="alert">{error}</p>{retry}</>:stats?<Personal stats={stats} go={go} read={read}/>:!board?<p role="status">Calculando classificação…</p>:<>
     {board.mine&&<button className="cup-self" onClick={()=>turn(board.mine!.page)}>
-     <span>#{board.mine.place} · {board.mine.name}</span><strong>{format(board.mine.score)} pts</strong>
+     <span>{view==="world"?"Você está em "+board.mine.place+"º":board.mine.place+"º · "+board.mine.name}</span><strong>{format(board.mine.score)} pts</strong>
     </button>}
     {!region&&<button className="cup-primary cup-join" onClick={()=>go("enroll")}>Participar do ranking</button>}
     {total===0?<p className="cup-empty">{["teams","churches","church_teams","coord"].includes(scope)?"Ainda não há equipes elegíveis. São necessários ao menos três leitores inscritos por equipe.":"Ainda não há leitores inscritos nesta classificação."}</p>:<>
@@ -174,7 +173,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
       <span role="status">{board.page*size+1} a {Math.min(total,(board.page+1)*size)}</span></div>
      <ol className="rank-board" aria-label="Resultados" start={board.page*size+1} data-single={total===1}>
       {board.entries.map((e,i)=><li key={i} value={e.place} className={e.mine?"cup-mine":""}>
-       <strong className="rank-place" data-place={e.place}>{e.place===1&&<Crown size={17}/>}#{e.place}</strong>
+       <strong className="rank-place" data-place={e.place} aria-label={e.place+"º lugar"}>{e.place<=3&&<Medal size={20} aria-hidden="true"/>}{e.place}</strong>
        <div className="rank-record">
         <div className="rank-line">{e.player?<button className="rank-reader-link" type="button" onClick={()=>setSocial({player:e.player})}>{e.name}</button>:<strong>{e.name}</strong>}<b>{format(e.score)} pts</b></div>
         <div className="rank-stats">{e.members?e.members+" leitores · "+format(e.rate)+"% de participação":e.days+(e.days===1?" dia lido":" dias lidos")}</div>
