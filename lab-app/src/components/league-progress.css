@@ -1,0 +1,13 @@
+.league-progress{padding:14px;border:1px solid var(--edge);border-radius:18px;margin-block:12px}
+.league-progress h2{display:flex;align-items:center;gap:.4rem}
+.league-progress h2 svg{flex:none;width:21px;height:21px}
+.league-period,.league-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.league-steps{list-style:none;margin:0;padding:0}
+.league-steps button{width:100%;min-height:64px;display:grid;align-content:center;text-align:left;justify-content:stretch;gap:4px}
+.league-steps button span{display:flex;align-items:center;gap:7px}
+.league-steps button small{text-align:left;font-size:.78rem}
+.league-steps button svg{width:16px;height:16px}
+.league-points{background:var(--pill);color:var(--accent);border-radius:14px;padding:12px}
+.league-points strong{font-size:1.2rem}
+.league-points progress{display:block;width:100%;height:10px;margin-top:8px;accent-color:var(--accent)}
+.league-progress h3{margin:0;font-size:1rem}

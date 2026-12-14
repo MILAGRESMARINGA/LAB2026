@@ -3,6 +3,9 @@ import type {ReactNode} from "react";
 import {ChevronLeft,ChevronRight,Globe2,Users,UserRound,Crown,Trophy,Swords,Church,Settings,BarChart3,BookOpen} from "lucide-react";
 import {cup,hasCupInvite} from "../features/cup";
 import {CupChurch} from "./CupChurch";
+import {PlayerSocial} from "./PlayerSocial";
+import {ReadingRhythm} from "./ReadingRhythm";
+import {LeagueProgress} from "./LeagueProgress";
 import {CupDashboard} from "./CupDashboard";
 import {CupAwards} from "./CupAwards";
 import {CupDuels} from "./CupDuels";
@@ -11,15 +14,15 @@ import "./cup.css";
 const RankingDemo=lazy(()=>import("./RankingDemo").then(({RankingDemo})=>({default:RankingDemo})));
 
 type Area="world"|"community"|"personal";
-type View=Area|"menu"|"church"|"dashboard"|"awards"|"duels"|"enroll"|"classic"|"demo";
+type View=Area|"menu"|"church"|"dashboard"|"awards"|"duels"|"enroll"|"classic";
 type Region={alias:string;country:string;state:string;city:string};
 type Team={id:string;name:string};
 type Home={me:Region|null;groups:Team[];church:(Team&{role:string})|null;pending:number;manager:boolean};
 type Challenge={opponent:string;label:string;scope:string;period:string;context:string|null;start:string;source?:string};
-type Entry={name:string;place:number;score:number;days:number;members:number;rate:number;mine:boolean;opponent?:string;source?:string};
+type Entry={name:string;place:number;score:number;days:number;members:number;rate:number;mine:boolean;opponent?:string;source?:string;player?:string};
 type Board={start:string;entries:Entry[];total:number;page:number;mine:null|{name:string;page:number;place:number;score:number;gap?:number}};
 type Progress={start:string;place:number|null;points:number;today:number;days:number;read:boolean;hits:number;questions:number;studies:number;videos:number;previous:number|null;streak:number;best:number};
-const periods={day:"Hoje",week:"Semana",month:"Mês",quarter:"Trimestre",year:"Ano",all:"Histórico"};
+const periods={day:"Hoje",week:"Esta semana",month:"Este mês",quarter:"Trimestre",year:"Ano",all:"Histórico"};
 const geo={world:"Mundial",country:"Brasil",state:"Estadual",city:"Municipal"};
 export function communityRankOptions(groupCount:number, churchRole?:string){
  const league={teams:"Liga de grupos"};
@@ -92,6 +95,7 @@ function Personal({stats,go,read}:{stats:Progress;go:(to:View)=>void;read:()=>vo
 }
 
 export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:ReactNode;read:()=>void}){
+ const [demo,setDemo]=useState(false);
  const [view,setView]=useState<View>(()=>openCommunity||hasCupInvite()?"church":"world");
  const [home,setHome]=useState<Home>();
  const [refresh,reload]=useState(0);
@@ -105,9 +109,11 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
  const [data,setData]=useState<{id:string;board?:Board;stats?:Progress}>();
  const [challenge,invite]=useState<Challenge>();
  const [notice,tell]=useState("");
+ const [social,setSocial]=useState<{player?:string}>();
  const again=()=>reload(n=>n+1);
  const listing=view==="world"||view==="community";
  const main=listing||view==="personal";
+ const showingDemo=listing&&demo;
  const region=home?.me;
  const hasGroup=Boolean(home?.groups.length);
  const independent=Boolean(region&&!hasGroup&&!home?.church);
@@ -116,7 +122,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
  const ctx=scope==="gc"?(group||home?.groups[0]?.id||null):["church","church_teams","coord"].includes(scope)?home?.church?.id??null:null;
  const missing=["gc","church","church_teams","coord"].includes(scope)&&!ctx;
  const noGeo=(scope==="country"&&!region)||(scope==="state"&&!region?.state)||(scope==="city"&&!region?.city);
- const id=JSON.stringify([view,scope,period,ctx,size,page,refresh]);
+ const id=JSON.stringify([view,scope,period,ctx,size,page,refresh,showingDemo]);
  function go(v:View){
   if(v==="world")select("world");
   if(v==="community")select("teams");
@@ -134,7 +140,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
  },[refresh]);
  useEffect(()=>{
   let current=true;setError("");
-  if(!home||!main||listing&&(missing||noGeo))return;
+  if(!home||!main||showingDemo||listing&&(missing||noGeo))return;
   const request=view==="personal"?cup<Progress>("progress",{period}).then(stats=>({stats,id})):
     cup<Board>("board",{scope,period,context:ctx,size,page}).then(board=>({board,id}));
   void request.then(d=>{if(current)setData(d)}).catch(e=>{if(current)setError(message(e))});
@@ -151,10 +157,10 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
  const country=region?.country==="BR"?"Brasil":region?.country||"País";
  const options=view==="community"?communityOptions:{...geo,country,state:region?.state||"Estadual",city:region?.city||"Municipal"};
  const retry=<button onClick={again}>Tentar novamente</button>;
- if(view==="demo")return <Suspense fallback={<p role="status">Carregando demonstração…</p>}><RankingDemo onClose={()=>go("world")}/></Suspense>;
  if(view==="classic")return <><div className="cup"><button onClick={()=>go("world")}><ChevronLeft/>Campeonatos</button></div>{classic}</>;
  if(fatal)return <div className="cup cup-stack"><p role="alert">{fatal}</p>{retry}<button onClick={()=>go("classic")}>Ranking de leitura do grupo</button></div>;
  if(!home)return <p role="status">Abrindo campeonatos…</p>;
+ if(social)return <div className="cup"><PlayerSocial player={social.player} onClose={()=>setSocial(undefined)}/></div>;
  const nav=(dest:View,title:string,icon:ReactNode)=><button onClick={()=>go(dest)}>{icon}{title}</button>;
  return <div className="cup">
   <div className="cup-head">
@@ -162,16 +168,22 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
    {view!=="menu"&&<button className="cup-more" onClick={()=>go("menu")}>Mais opções{home.pending>0&&<b>{home.pending}</b>}</button>}
   </div>
   {notice&&<p role="status">{notice}</p>}
-  {main&&home.pending>0&&<button className="cup-self" onClick={()=>go("duels")}>Duelo aguardando você · Abrir</button>}
+  {main&&!showingDemo&&home.pending>0&&<button className="cup-self" onClick={()=>go("duels")}>Duelo aguardando você · Abrir</button>}
   {main&&<>
    <div className="cup-tabs" role="group" aria-label="Modalidade">
     <button aria-pressed={view==="world"} onClick={()=>go("world")}><Globe2/>Global</button>
     <button aria-pressed={view==="community"} onClick={()=>go("community")}><Users/>Comunidade</button>
     <button aria-pressed={view==="personal"} onClick={()=>go("personal")}><UserRound/>Individual</button>
    </div>
+   {listing&&<button type="button" aria-pressed={showingDemo} onClick={()=>{setDemo(v=>!v);turn(0);}}>
+    <BarChart3 aria-hidden="true"/>{showingDemo?"Voltar ao placar oficial":"Ver exemplo com dados simulados"}
+   </button>}
+   {showingDemo?<Suspense fallback={<p role="status">Carregando exemplo de ranking…</p>}>
+    <RankingDemo key={view} area={view==="world"?"world":"community"} size={size}/>
+   </Suspense>:<>
    {view==="world"&&independent&&<p className="cup-independent" role="status"><strong>Você participa como leitor independente.</strong> Seus dias lidos e pontos entram nas classificações individuais. Esse nome descreve apenas seu vínculo no LABGAME; não define sua fé.</p>}
    {view==="community"&&!hasGroup&&<h2>Liga de grupos</h2>}
-   {view==="world"&&nav("demo","Ver ranking de demonstração",<BarChart3 aria-hidden="true"/>)}
+   {view==="personal"&&<div className="cup-stack"><ReadingRhythm/><LeagueProgress onEnroll={()=>go("enroll")}/></div>}
    <div className="cup-filters">
     {listing&&(view!=="community"||hasGroup)&&<select aria-label="Classificação" value={scope} onChange={e=>{select(e.target.value);turn(0)}}>
       {Object.entries(options).map(([k,v])=><option key={k} value={k}>{v}</option>)}
@@ -194,7 +206,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
       {board.entries.map((e,i)=><li key={i} value={e.place} className={e.mine?"cup-mine":""}>
        <strong className="rank-place" data-place={e.place}>{e.place===1&&<Crown size={17}/>}#{e.place}</strong>
        <div className="rank-record">
-        <div className="rank-line"><strong>{e.name}</strong><b>{format(e.score)} pts</b></div>
+        <div className="rank-line">{e.player?<button className="rank-reader-link" type="button" onClick={()=>setSocial({player:e.player})}>{e.name}</button>:<strong>{e.name}</strong>}<b>{format(e.score)} pts</b></div>
         <div className="rank-stats">{e.members?e.members+" leitores · "+format(e.rate)+"% de participação":e.days+(e.days===1?" dia lido":" dias lidos")}</div>
         {e.opponent&&<button className="cup-challenge" onClick={()=>{invite({opponent:e.opponent!,label:e.name,scope,period,start:board.start,context:ctx,source:e.source});go("duels")}}>Desafiar para duelo</button>}
        </div>
@@ -212,10 +224,12 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
    </>}
    <div className="cup-actions">{nav("duels",home.pending?"Duelos ("+home.pending+")":"Duelos",<Swords/>)}{nav("awards","Ligas e prêmios",<Trophy/>)}</div>
   </>}
+  </>}
   {view==="menu"&&<div className="cup-stack">
     <h2>Campeonatos</h2>
     {nav("enroll",region?"Minha inscrição":"Participar do ranking",<UserRound/>)}
     {nav("church","Igrejas, grupos e convites",<Church/>)}
+    <button type="button" onClick={()=>setSocial({})}><Users aria-hidden="true"/>Conversas e privacidade do jogador</button>
     {home.manager&&nav("dashboard","Painel da liderança",<BarChart3/>)}
     {nav("duels","Perguntas e duelos"+(home.pending?" · "+home.pending:""),<Swords/>)}
     {nav("awards","Ligas, copa e conquistas",<Trophy/>)}
