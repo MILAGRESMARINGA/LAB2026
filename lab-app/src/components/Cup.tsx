@@ -1,4 +1,4 @@
-import {useEffect,useState} from "react";
+import {lazy,Suspense,useEffect,useState} from "react";
 import type {ReactNode} from "react";
 import {ChevronLeft,ChevronRight,Globe2,Users,UserRound,Crown,Trophy,Swords,Church,Settings,BarChart3,BookOpen} from "lucide-react";
 import {cup,hasCupInvite} from "../features/cup";
@@ -8,8 +8,10 @@ import {CupAwards} from "./CupAwards";
 import {CupDuels} from "./CupDuels";
 import "./cup.css";
 
+const RankingDemo=lazy(()=>import("./RankingDemo").then(({RankingDemo})=>({default:RankingDemo})));
+
 type Area="world"|"community"|"personal";
-type View=Area|"menu"|"church"|"dashboard"|"awards"|"duels"|"enroll"|"classic";
+type View=Area|"menu"|"church"|"dashboard"|"awards"|"duels"|"enroll"|"classic"|"demo";
 type Region={alias:string;country:string;state:string;city:string};
 type Team={id:string;name:string};
 type Home={me:Region|null;groups:Team[];church:(Team&{role:string})|null;pending:number;manager:boolean};
@@ -149,6 +151,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
  const country=region?.country==="BR"?"Brasil":region?.country||"País";
  const options=view==="community"?communityOptions:{...geo,country,state:region?.state||"Estadual",city:region?.city||"Municipal"};
  const retry=<button onClick={again}>Tentar novamente</button>;
+ if(view==="demo")return <Suspense fallback={<p role="status">Carregando demonstração…</p>}><RankingDemo onClose={()=>go("world")}/></Suspense>;
  if(view==="classic")return <><div className="cup"><button onClick={()=>go("world")}><ChevronLeft/>Campeonatos</button></div>{classic}</>;
  if(fatal)return <div className="cup cup-stack"><p role="alert">{fatal}</p>{retry}<button onClick={()=>go("classic")}>Ranking de leitura do grupo</button></div>;
  if(!home)return <p role="status">Abrindo campeonatos…</p>;
@@ -168,6 +171,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
    </div>
    {view==="world"&&independent&&<p className="cup-independent" role="status"><strong>Você participa como leitor independente.</strong> Seus dias lidos e pontos entram nas classificações individuais. Esse nome descreve apenas seu vínculo no LABGAME; não define sua fé.</p>}
    {view==="community"&&!hasGroup&&<h2>Liga de grupos</h2>}
+   {view==="world"&&nav("demo","Ver ranking de demonstração",<BarChart3 aria-hidden="true"/>)}
    <div className="cup-filters">
     {listing&&(view!=="community"||hasGroup)&&<select aria-label="Classificação" value={scope} onChange={e=>{select(e.target.value);turn(0)}}>
       {Object.entries(options).map(([k,v])=><option key={k} value={k}>{v}</option>)}
