@@ -119,7 +119,7 @@ returns setof uuid language sql stable security invoker set search_path='' as $$
 $$;
 
 create function lab_cup.clear_reading_coleadership()
-returns trigger language plpgsql security definer set search_path='' as $
+returns trigger language plpgsql security definer set search_path='' as $$
 begin
  if TG_TABLE_NAME='teams' then
   if TG_OP='UPDATE' and old.church_id=new.church_id and old.group_id=new.group_id then return new; end if;
@@ -129,7 +129,7 @@ begin
  end if;
  return null;
 end;
-$;
+$$;
 create trigger cup_clear_coleader_team after delete or update of church_id,group_id on lab_cup.teams
 for each row execute function lab_cup.clear_reading_coleadership();
 create trigger cup_clear_coleader_membership after delete on public.reading_group_members
@@ -137,12 +137,12 @@ for each row execute function lab_cup.clear_reading_coleadership();
 revoke all on function lab_cup.clear_reading_coleadership() from public, anon, authenticated;
 
 create function lab_cup.revoke_former_coleader_invites()
-returns trigger language plpgsql security definer set search_path='' as $
+returns trigger language plpgsql security definer set search_path='' as $$
 begin
  delete from lab_cup.gc_links where group_id=old.group_id;
  return null;
 end;
-$;
+$$;
 create trigger cup_revoke_former_coleader_invites after delete or update of user_id on lab_cup.group_coleaders
 for each row execute function lab_cup.revoke_former_coleader_invites();
 revoke all on function lab_cup.revoke_former_coleader_invites() from public, anon, authenticated;
@@ -156,7 +156,7 @@ declare
  group_key uuid;
  group_owner uuid;
  church_key uuid;
- current_role text;
+ member_role text;
  candidate uuid;
  name_in text:=btrim(coalesce(p_data->>'name',''));
  term text;
@@ -205,9 +205,9 @@ begin
      or jsonb_typeof(p_data->'linked') is distinct from 'boolean' then raise exception 'Confira o nome e o tipo de grupo.'; end if;
   linked:=(p_data->>'linked')::boolean;
   if linked then
-   select m.church_id,m.role into church_key,current_role from lab_cup.memberships m
+   select m.church_id,m.role into church_key,member_role from lab_cup.memberships m
     join lab_cup.churches c on c.id=m.church_id and c.verified where m.user_id=me for share of m;
-   if church_key is null or current_role not in ('leader','pastor') then
+   if church_key is null or member_role not in ('leader','pastor') then
     raise exception 'Peça à gestão da igreja para aprovar sua liderança antes de criar um grupo vinculado.';
    end if;
   end if;
