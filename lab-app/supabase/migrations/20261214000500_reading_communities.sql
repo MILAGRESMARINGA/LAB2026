@@ -3,7 +3,7 @@ alter table public.reading_groups add column independent_open boolean not null d
 
 create table lab_cup.group_coleaders (
  group_id uuid primary key references public.reading_groups(id) on delete cascade,
- user_id uuid not null references auth.users(id) on delete cascade,
+ user_id uuid not null references lab_cup.memberships(user_id) on delete cascade,
  assigned_by uuid references auth.users(id) on delete set null
 );
 alter table lab_cup.group_coleaders enable row level security;
@@ -120,15 +120,13 @@ $$;
 
 create function lab_cup.clear_reading_coleadership()
 returns trigger language plpgsql security definer set search_path='' as $
-declare removed_group uuid;
 begin
  if TG_TABLE_NAME='teams' then
   if TG_OP='UPDATE' and old.church_id=new.church_id and old.group_id=new.group_id then return new; end if;
-  delete from lab_cup.group_coleaders where group_id=old.group_id returning group_id into removed_group;
+  delete from lab_cup.group_coleaders where group_id=old.group_id;
  else
-  delete from lab_cup.group_coleaders where group_id=old.group_id and user_id=old.user_id returning group_id into removed_group;
+  delete from lab_cup.group_coleaders where group_id=old.group_id and user_id=old.user_id;
  end if;
- if removed_group is not null then delete from lab_cup.gc_links where group_id=removed_group; end if;
  return null;
 end;
 $;
@@ -137,6 +135,17 @@ for each row execute function lab_cup.clear_reading_coleadership();
 create trigger cup_clear_coleader_membership after delete on public.reading_group_members
 for each row execute function lab_cup.clear_reading_coleadership();
 revoke all on function lab_cup.clear_reading_coleadership() from public, anon, authenticated;
+
+create function lab_cup.revoke_former_coleader_invites()
+returns trigger language plpgsql security definer set search_path='' as $
+begin
+ delete from lab_cup.gc_links where group_id=old.group_id;
+ return null;
+end;
+$;
+create trigger cup_revoke_former_coleader_invites after delete or update of user_id on lab_cup.group_coleaders
+for each row execute function lab_cup.revoke_former_coleader_invites();
+revoke all on function lab_cup.revoke_former_coleader_invites() from public, anon, authenticated;
 
 alter function lab_cup.church(text,jsonb) rename to church_before_community;
 revoke all on function lab_cup.church_before_community(text,jsonb) from public, anon, authenticated;
