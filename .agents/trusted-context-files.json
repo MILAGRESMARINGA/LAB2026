@@ -1,5 +1,7 @@
 {
   "ux-designer": [
+    "lab-app/src/components/ChallengeJourney.tsx",
+    "lab-app/src/components/JourneyV2Panel.tsx",
     "lab-app/src/components/StudyGeneratorPanel.tsx",
     "lab-app/tests/study-generator-panel.test.ts",
     "lab-app/src/components/StudyLayerRoadmap.tsx",
@@ -10,12 +12,15 @@
     "lab-app/tests/profile-settings.test.ts"
   ],
   "frontend-ux-engineer": [
+    "lab-app/src/components/JourneyV2Panel.tsx",
     "lab-app/src/App.tsx",
     "lab-app/src/style.css",
     "lab-app/src/components/ChallengeJourney.tsx",
     "lab-app/src/components/BibleReader.tsx"
   ],
   "gamification-engineer": [
+    "lab-app/src/components/JourneyV2Panel.tsx",
+    "lab-app/src/domain/journey-clock-next.ts",
     "lab-app/src/domain/flame-presentation.ts",
     "lab-app/src/components/ConsistencyFlame.tsx",
     "lab-app/src/features/lab-game.ts",
