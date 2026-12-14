@@ -83,7 +83,7 @@ export function StudyReadingSelection({signedIn,includeV2,runId,planLength,layer
      <legend>Estudos liberados</legend>
      {filtered.slice(0,visible).map(chapter=><label className="study-library-card" key={chapter.id}>
       <input type="checkbox" checked={selectedIds.includes(chapter.id)} onChange={()=>toggle(chapter.id)}/>
-      <span><strong>{label(chapter)}</strong><small>Roteiro de leitura</small></span>
+      <BookOpen aria-hidden="true"/><span><strong>{label(chapter)}</strong><small>Estudo liberado</small></span>
      </label>)}
     </fieldset>:<p>Nenhum capítulo lido corresponde à busca.</p>}
     {filtered.length>visible&&<button type="button" className="secondary-cta" onClick={()=>setVisible(value=>value+12)}>Mostrar mais capítulos</button>}
