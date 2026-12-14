@@ -677,3 +677,64 @@ begin
 end
 $communities$;
 rollback;
+
+\echo church_registration.sql
+begin;
+do $church_registration$
+declare
+ creator uuid:=gen_random_uuid(); successor uuid:=gen_random_uuid(); helper uuid:=gen_random_uuid();
+ actor uuid:=gen_random_uuid(); another uuid:=gen_random_uuid();
+ church_key uuid; member_handle text; result jsonb; group_result jsonb;
+ input jsonb:='{"name":"CIA Maringá teste","label":"Administrador Teste","city":"Maringá","state":"PR","neighborhood":"Centro","pastor":"Pastor Teste","address":"","consent":true}';
+begin
+ insert into auth.users(id,raw_app_meta_data) values(creator,'{}'),(successor,'{}'),(helper,'{}'),(another,'{}'),(actor,'{"labgame_orchestrator_admin":true}');
+ perform set_config('request.jwt.claim.sub',creator::text,true);
+ perform public.lab_cup('church_request',input-'consent');
+ result:=public.lab_cup('church_home','{}');
+ if result->>'pending_registration' is distinct from 'true' then raise exception 'O cadastro antigo não foi reconhecido'; end if;
+ result:=public.lab_cup('church_register_pending','{"consent":true}');
+ church_key:=(result->>'id')::uuid;
+ if jsonb_array_length(public.lab_cup('church_find','{"name":"cia maringa teste"}'))<>1
+   or public.lab_cup('church_home','{}')->>'responsible' is distinct from 'true' then
+   raise exception 'Cadastro e administração deveriam ser imediatos';
+ end if;
+ group_result:=public.lab_cup('church_create_reading_group','{"name":"Caminho do Teste","linked":true}');
+ if (select owner_id from public.reading_groups where id=(group_result->>'id')::uuid) is distinct from creator then
+   raise exception 'O criador deveria administrar o grupo';
+ end if;
+ begin
+   perform public.lab_cup('church_leave','{}');
+   raise exception 'O administrador saiu sem transferência';
+ exception when raise_exception then
+   if sqlerrm<>'O suporte precisa transferir a administração antes que você saia da igreja no app.' then raise; end if;
+ end;
+ perform set_config('request.jwt.claim.sub',another::text,true);
+ begin
+   perform public.lab_cup('church_register',input || '{"name":"CIA MARINGA TESTE","pastor":"Outro Pastor"}');
+   raise exception 'O cadastro duplicado foi aceito';
+ exception when raise_exception then
+   if sqlerrm<>'Já existe uma igreja com esse nome no mesmo bairro e cidade. Localize o cadastro ou fale com o suporte.' then raise; end if;
+ end;
+ perform public.lab_cup('church_register',input || '{"name":"Igreja independente do Teste"}');
+ if public.lab_cup('church_home','{}')->>'responsible' is distinct from 'true' then
+   raise exception 'Cadastro direto sem administrador';
+ end if;
+ insert into lab_cup.memberships(church_id,user_id,label,role,available) values(church_key,successor,'Sucessor Teste','member',true)
+  returning left(handle::text,12) into member_handle;
+ insert into lab_cup.memberships(church_id,user_id,label,role) values(church_key,helper,'Outro Leitor','member');
+ perform set_config('request.jwt.claim.sub',helper::text,true);
+ begin
+   perform public.lab_cup('church_admin_transfer',jsonb_build_object('church',church_key,'code',member_handle,'reason','Documentação conferida','verified',true));
+   raise exception 'Transferência sem permissão';
+ exception when raise_exception then
+   if sqlerrm<>'Transferência restrita ao suporte LABGAME.' then raise; end if;
+ end;
+ if jsonb_array_length(public.lab_cup('church_my_groups','{}'))<>0 then raise exception 'Grupos de terceiros expostos'; end if;
+ perform set_config('request.jwt.claim.sub',actor::text,true);
+ perform public.lab_cup('church_admin_transfer',jsonb_build_object('church',church_key,'code',member_handle,'reason','Documentação conferida','verified',true));
+ perform set_config('request.jwt.claim.sub',successor::text,true);
+ if public.lab_cup('church_home','{}')->>'responsible' is distinct from 'true' then raise exception 'Transferência não apareceu na conta'; end if;
+ if (select role from lab_cup.memberships where user_id=creator)<>'leader' then raise exception 'O antigo responsável perdeu seu grupo'; end if;
+end
+$church_registration$;
+rollback;

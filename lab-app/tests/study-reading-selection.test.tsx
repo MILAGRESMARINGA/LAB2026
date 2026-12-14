@@ -38,7 +38,7 @@ afterEach(()=>{
 it("opens a study only for the chapters chosen from confirmed history",async()=>{
  await act(async()=>root.render(<StudyReadingSelection signedIn includeV2={false} runId={null} planLength={null} layer={1}/>));
  const checks=[...host.querySelectorAll<HTMLInputElement>('input[type="checkbox"]')];
- const choices=checks.map(check=>check.parentElement?.textContent?.trim());
+ const choices=checks.map(check=>check.parentElement?.querySelector("strong")?.textContent?.trim());
  expect(choices).toEqual(["Gênesis 1","Gênesis 2","Gênesis 3","Gênesis 4","Gênesis 5","Salmos 1","João 2"]);
  const submit=[...host.querySelectorAll("button")].find(button=>button.textContent?.includes("Abrir estudo da seleção"))!;
  expect(submit.disabled).toBe(true);
