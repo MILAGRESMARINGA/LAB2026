@@ -3,6 +3,7 @@ export type LabGameState={
  run_id:string;day:number;completed_days:number;best_days:number;
  total_xp:number;total_completed_days:number;checked:string[];today:string;
  finished?:boolean;display_name?:string;leaderboard_opt_in?:boolean;
+ server_at?:string;day_ends_at?:string;
 };
 export type LabRankingEntry={participant:string;completed_days:number;best_days:number;total_xp:number};
 export async function loadGameState():Promise<LabGameState>{

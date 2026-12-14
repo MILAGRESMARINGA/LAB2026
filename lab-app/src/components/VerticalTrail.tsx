@@ -2,6 +2,7 @@ import {ArrowRight,BookOpen,Check,CheckCircle2,ChevronDown,Leaf,LockKeyhole} fro
 import type {GameDay} from "../domain/game-plan";
 import {weekWindow} from "../domain/journey-atlas";
 import {literaryBlockFor} from "../domain/literary-blocks";
+import {JourneyTimer,type JourneyTiming} from "./JourneyTimer";
 import "./vertical-trail.css";
 
 type Props={
@@ -11,6 +12,7 @@ type Props={
  readingAvailable:boolean;
  onRead:()=>void;
  completedMessage?:string;
+ timing?:JourneyTiming|null;
  simple:boolean;
  onStudy?:()=>void;
  readLabel?:string;
@@ -46,7 +48,7 @@ function StudyStop({onStudy}:Pick<Props,"onStudy">){
  </aside>;
 }
 
-export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRead,completedMessage,simple,onStudy,readLabel}:Props){
+export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRead,completedMessage,timing,simple,onStudy,readLabel}:Props){
  const current=plan[stage-1];
  if(!current||current.day!==stage||!current.chapters.length){
   return <section className="vertical-trail" aria-label="Trilha de leitura"><p role="status">A etapa ainda não está disponível.</p></section>;
@@ -64,6 +66,7 @@ export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRea
    {canRead?<button type="button" className="vt-read" data-testid="trail-read" onClick={onRead}>
     <BookOpen aria-hidden="true" size={23}/>{readLabel||"Ler agora"}
    </button>:<p className="vt-notice" role="status">{complete?<CheckCircle2 aria-hidden="true"/>:<LockKeyhole aria-hidden="true"/>}{notice}</p>}
+   {timing&&<JourneyTimer timing={timing}/>}
    <details className="vt-guide">
     <summary>Como funciona a trilha? <ChevronDown size={19} aria-hidden="true"/></summary>
     <p>Abra a leitura de hoje e confirme cada capítulo depois de ler. A marca de conclusão indica uma etapa registrada. O cadeado indica uma etapa que ainda não foi liberada.</p>

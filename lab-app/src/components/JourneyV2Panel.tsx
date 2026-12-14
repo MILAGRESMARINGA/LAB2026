@@ -2,6 +2,7 @@ import {useCallback,useEffect,useMemo,useState} from "react";
 import {BookOpen,CheckCircle2,Crown,Flame,RotateCcw,ShieldCheck,Trophy} from "lucide-react";
 import {createNextGamePlan} from "../domain/game-plan-next";
 import {JourneyHome} from "./JourneyHome";
+import {JourneyTimer,parseJourneyTime,useJourneyNow,useRefreshAtJourneyTime,type JourneyTiming} from "./JourneyTimer";
 import type {BibleProjectResource} from "../domain/bibleproject";
 import {CHAPTERS} from "../domain/canon";
 import {brazilianLeapDayStartAvailable} from "../domain/journey-plan-eligibility";
@@ -14,18 +15,6 @@ import {
 } from "../features/journey-v2";
 
 type Props={onStudy?:()=>void;userId:string;onVideo?:(resource:BibleProjectResource,book:string)=>void;onState?:(state:JourneyV2State|null)=>void};
-const dateBR=(iso:string)=>{
- const dt=new Date(iso);
- return new Intl.DateTimeFormat("pt-BR",{
-  timeZone:"America/Sao_Paulo",day:"2-digit",month:"2-digit",
-  hour:"2-digit",minute:"2-digit"
- }).format(dt);
-};
-function duration(ms:number){
- if(ms<=0)return "00:00:00";
- const sec=Math.floor(ms/1000),hours=Math.floor(sec/3600);
- return [hours,Math.floor(sec%3600/60),sec%60].map(n=>String(n).padStart(2,"0")).join(":");
-}
 const chapterName=(id:string)=>{
  const c=CHAPTERS.find(c=>c.id===id);
  return c?c.book+" "+c.chapter:id;
@@ -39,10 +28,9 @@ export function JourneyV2Panel({userId,onState,onVideo,onStudy}:Props){
  const [loading,setLoading]=useState(true),[busy,setBusy]=useState(false);
  const [error,setError]=useState(""),[accept,setAccept]=useState(false);
  const [startPlanLength,setStartPlanLength]=useState<JourneyV2Length>(365);
- const [clock,setClock]=useState(Date.now()),[serverOffset,setServerOffset]=useState(0);
+ const serverNow=useJourneyNow(game?.server_at);
  const update=useCallback((next:JourneyV2State|null)=>{
   setGame(next);onState?.(next);
-  if(next?.server_at)setServerOffset(Date.parse(next.server_at)-Date.now());
  },[onState]);
  const refresh=useCallback(async()=>{
   setError("");
@@ -63,10 +51,6 @@ export function JourneyV2Panel({userId,onState,onVideo,onStudy}:Props){
  },[update]);
  useEffect(()=>{setGame(null);setChapters([]);setChecked([]);setAccept(false);setLoading(true);void refresh()},[userId,refresh]);
  useEffect(()=>{
-  const timer=window.setInterval(()=>setClock(Date.now()),1000);
-  return()=>window.clearInterval(timer);
- },[]);
- useEffect(()=>{
   if(!game||game.status!=="active")return;
   const visible=()=>{if(document.visibilityState==='visible')void refresh()};
   document.addEventListener('visibilitychange',visible);
@@ -77,19 +61,27 @@ export function JourneyV2Panel({userId,onState,onVideo,onStudy}:Props){
  const currentTotal=chapters.length;
  const confirmedCount=chapters.filter(c=>checkedSet.has(c.chapter_id)).length;
  const stageFinished=game?.completed_at!==null&&game?.completed_at!==undefined;
- const now=clock+serverOffset;
+ const now=serverNow??Date.now();
  const canChooseLeapPlan=brazilianLeapDayStartAvailable(new Date(now));
  const selectedPlan:JourneyV2Length=canChooseLeapPlan?startPlanLength:365;
  const overviewPlan=useMemo(()=>createNextGamePlan(game?.plan_length??selectedPlan).stages,[game?.plan_length,selectedPlan]);
- const eligible=game?.next_eligible_at?Date.parse(game.next_eligible_at):null;
+ const eligible=parseJourneyTime(game?.next_eligible_at);
  const canNext=Boolean(game?.status==="active"&&stageFinished&&eligible!==null&&now>=eligible&&
   (game.stage??0)<(game.plan_length??0));
  const newStage=game?.status==="active"&&game.stage===null;
  const mapStage=canNext?(game?.stage??0)+1:game?.stage??1;
  const todayChapters=overviewPlan[mapStage-1]?.chapters??[];
- const normal=game?.normal_deadline_at?Date.parse(game.normal_deadline_at):null;
- const grace=game?.grace_deadline_at?Date.parse(game.grace_deadline_at):null;
- const countdown=stageFinished&&eligible!==null&&now<eligible?duration(eligible-now):normal!==null&&now<normal?duration(normal-now):grace!==null&&now<grace?duration(grace-now):null;
+ const normal=parseJourneyTime(game?.normal_deadline_at);
+ const grace=parseJourneyTime(game?.grace_deadline_at);
+ const activeReading=game?.status==="active"&&!stageFinished&&!newStage;
+ const expired=Boolean(activeReading&&grace!==null&&now>=grace);
+ useRefreshAtJourneyTime(activeReading?grace:null,serverNow,refresh);
+ let timing:JourneyTiming|null=null;
+ if(game?.status==="active"&&serverNow!==null){
+  if(stageFinished&&eligible!==null&&now<eligible)timing={kind:"wait",remainingMs:eligible-now};
+  else if(activeReading&&normal!==null&&now<normal)timing={kind:"reading",remainingMs:normal-now};
+  else if(activeReading&&grace!==null&&now<grace)timing={kind:"grace",remainingMs:grace-now};
+ }
  useEffect(()=>{if(stageFinished)setReaderOpened(false)},[stageFinished]);
  const process=async(fn:()=>Promise<JourneyV2State>)=>{
   setBusy(true);setError("");
@@ -103,7 +95,7 @@ export function JourneyV2Panel({userId,onState,onVideo,onStudy}:Props){
   void process(()=>activateJourneyV2(game.run_id,(game.stage??0)+1));
  };
  const read=()=>{
-  if(!game||!selected||busy)return;
+  if(!game||!selected||busy||expired)return;
   void process(()=>confirmJourneyV2Chapter(game.run_id,game.stage??0,selected));
  };
  const beginSelectedChapter=useCallback((chapterId:string)=>{
@@ -112,10 +104,12 @@ export function JourneyV2Panel({userId,onState,onVideo,onStudy}:Props){
  },[game?.run_id,game?.stage]);
  if(loading)return <section className="game-panel" aria-live="polite"><p className="muted">Carregando Jornada V2 protegida...</p></section>;
  return <section className={`game-panel journey-v2 journey-viewport${readerOpened?' is-reading':''}`} aria-label="Jornada Bíblica V2">
-  {!readerOpened&&game&&<div className="journey-mini-status" aria-label="Estado da jornada"><span aria-label={`${confirmedCount} de ${todayChapters.length} capítulos confirmados`}>📖 {confirmedCount}/{todayChapters.length}</span><span aria-label={`${game.remaining_lives_this_month} vidas`}>♥ {game.remaining_lives_this_month}</span>{!stageFinished&&countdown&&<span role="timer">{normal!==null&&now>=normal?"Carência":"Restam"} {countdown}</span>}{stageFinished&&<span>✓ {canNext?'Liberada':countdown??'Concluída'}</span>}</div>}
-  {!readerOpened&&<><JourneyHome onStudy={onStudy} onVideo={onVideo} stage={mapStage} completedStages={game?.completed_stages??0} chapters={chapters} plan={overviewPlan} onRead={()=>{setReaderOpened(true);if(newStage)void process(()=>activateJourneyV2(game!.run_id,1));else if(canNext)next()}} readingAvailable={!game||(game.status==="active"&&(!stageFinished||canNext))} completedMessage={game?.status==="failed"?"Tentativa encerrada. Inicie uma nova jornada.":game?.status==="completed"?"Você concluiu a Bíblia!":canNext?"Próxima etapa liberada.":"Etapa concluída. Aguarde o relógio para continuar."}/>
+  {!readerOpened&&game&&<div className="journey-mini-status" aria-label="Estado da jornada"><span aria-label={`${confirmedCount} de ${todayChapters.length} capítulos confirmados`}>📖 {confirmedCount}/{todayChapters.length}</span><span aria-label={`${game.remaining_lives_this_month} vidas`}>♥ {game.remaining_lives_this_month}</span>{stageFinished&&<span>✓ {canNext?'Liberada':'Concluída'}</span>}</div>}
+  {!readerOpened&&<><JourneyHome onStudy={onStudy} onVideo={onVideo} stage={mapStage} completedStages={game?.completed_stages??0} chapters={chapters} plan={overviewPlan} onRead={()=>{setReaderOpened(true);if(newStage)void process(()=>activateJourneyV2(game!.run_id,1));else if(canNext)next()}} readingAvailable={!game||(game.status==="active"&&(!stageFinished||canNext)&&!expired)} timing={timing} completedMessage={game?.status==="failed"?"Tentativa encerrada. Inicie uma nova jornada.":game?.status==="completed"?"Você concluiu a Bíblia!":canNext?"Próxima etapa liberada.":expired?"O prazo terminou. Estamos consultando sua jornada.":"Etapa concluída."}/>
 </>}
   {readerOpened&&<button className="secondary-cta" onClick={()=>setReaderOpened(false)}>← Voltar à jornada</button>}
+  {readerOpened&&timing&&<JourneyTimer timing={timing}/>}
+  {readerOpened&&expired&&<p role="status">O prazo terminou. Estamos consultando sua jornada.</p>}
   {error&&<p role="alert" className="feedback-message">{error}</p>}
   {canChooseLeapPlan&&(!game||game.status!=="active")&&
    <fieldset className="v2-consent" aria-label="Escolher a duração do plano">
@@ -163,7 +157,7 @@ export function JourneyV2Panel({userId,onState,onVideo,onStudy}:Props){
       {chapterName(ch.chapter_id)}
      </button>)}
     </div></details>
-    {!stageFinished&&selected&&!checkedSet.has(selected)&&
+    {!stageFinished&&!expired&&selected&&!checkedSet.has(selected)&&
      <div className="v2-reading" key={selected}>
       <BibleReader journeyMode chapterId={selected} onVideo={onVideo} onOpen={beginSelectedChapter} busy={busy} onConfirm={read}/>
      </div>}
@@ -171,7 +165,7 @@ export function JourneyV2Panel({userId,onState,onVideo,onStudy}:Props){
      <h3><CheckCircle2 size={23}/> Etapa completa!</h3>
      <p>Os capítulos foram confirmados. Vídeos e estudos são opcionais e não bloqueiam sua próxima etapa.</p>
      {canNext?<button type="button" className="primary-cta" disabled={busy} onClick={next}>INICIAR PRÓXIMA ETAPA</button>:
-      <p className="muted">Próxima etapa disponível {game.next_eligible_at?dateBR(game.next_eligible_at):"após a janela de 24 horas"}{eligible&&now<eligible?" · faltam "+duration(eligible-now):""}.</p>}
+      !timing&&<p className="muted">A próxima etapa será liberada no horário previsto pela Jornada.</p>}
     </div>}
    </>}
   </div>}
