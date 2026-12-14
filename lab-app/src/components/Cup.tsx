@@ -19,7 +19,17 @@ type Board={start:string;entries:Entry[];total:number;page:number;mine:null|{nam
 type Progress={start:string;place:number|null;points:number;today:number;days:number;read:boolean;hits:number;questions:number;studies:number;videos:number;previous:number|null;streak:number;best:number};
 const periods={day:"Hoje",week:"Semana",month:"Mês",quarter:"Trimestre",year:"Ano",all:"Histórico"};
 const geo={world:"Mundial",country:"Brasil",state:"Estadual",city:"Municipal"};
-const community={churches:"Igrejas",church:"Minha igreja",teams:"Liga de grupos",church_teams:"Grupos da minha igreja",coord:"Grupos que coordeno",gc:"Meu grupo"};
+export function communityRankOptions(groupCount:number, churchRole?:string){
+ const league={teams:"Liga de grupos"};
+ if(!groupCount)return league;
+ return {
+  ...league,
+  churches:"Igrejas",
+  ...(churchRole?{church:"Minha igreja",church_teams:"Grupos da minha igreja"}:{}),
+  ...(churchRole==="coordinator"?{coord:"Grupos que coordeno"}:{}),
+  gc:"Meu grupo",
+ };
+}
 const uf="AC AL AP AM BA CE DF ES GO MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO".split(" ");
 const message=(e:unknown)=>e instanceof Error?e.message:"Tente novamente.";
 const format=(n:number)=>n.toLocaleString("pt-BR",{maximumFractionDigits:2});
@@ -83,7 +93,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
  const [view,setView]=useState<View>(()=>openCommunity||hasCupInvite()?"church":"world");
  const [home,setHome]=useState<Home>();
  const [refresh,reload]=useState(0);
- const [scope,select]=useState("world");
+ const [requestedScope,select]=useState("world");
  const [period,season]=useState("month");
  const [group,choose]=useState("");
  const [size,resize]=useState(capacity);
@@ -97,14 +107,17 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
  const listing=view==="world"||view==="community";
  const main=listing||view==="personal";
  const region=home?.me;
- const independent=Boolean(region&&!home?.church);
+ const hasGroup=Boolean(home?.groups.length);
+ const independent=Boolean(region&&!hasGroup&&!home?.church);
+ const communityOptions=communityRankOptions(home?.groups.length??0,home?.church?.role);
+ const scope=view==="community"&&!Object.prototype.hasOwnProperty.call(communityOptions,requestedScope)?"teams":requestedScope;
  const ctx=scope==="gc"?(group||home?.groups[0]?.id||null):["church","church_teams","coord"].includes(scope)?home?.church?.id??null:null;
  const missing=["gc","church","church_teams","coord"].includes(scope)&&!ctx;
  const noGeo=(scope==="country"&&!region)||(scope==="state"&&!region?.state)||(scope==="city"&&!region?.city);
  const id=JSON.stringify([view,scope,period,ctx,size,page,refresh]);
  function go(v:View){
   if(v==="world")select("world");
-  if(v==="community")select("churches");
+  if(v==="community")select("teams");
   turn(0);setError("");tell("");setView(v);
   if(v!=="duels")invite(undefined);
  }
@@ -134,7 +147,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
  const pages=board?Math.ceil(board.total/size):0;
  const total=board?.total??0;
  const country=region?.country==="BR"?"Brasil":region?.country||"País";
- const options=view==="community"?community:{...geo,country,state:region?.state||"Estadual",city:region?.city||"Municipal"};
+ const options=view==="community"?communityOptions:{...geo,country,state:region?.state||"Estadual",city:region?.city||"Municipal"};
  const retry=<button onClick={again}>Tentar novamente</button>;
  if(view==="classic")return <><div className="cup"><button onClick={()=>go("world")}><ChevronLeft/>Campeonatos</button></div>{classic}</>;
  if(fatal)return <div className="cup cup-stack"><p role="alert">{fatal}</p>{retry}<button onClick={()=>go("classic")}>Ranking de leitura do grupo</button></div>;
@@ -154,8 +167,9 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
     <button aria-pressed={view==="personal"} onClick={()=>go("personal")}><UserRound/>Individual</button>
    </div>
    {view==="world"&&independent&&<p className="cup-independent" role="status"><strong>Você participa como leitor independente.</strong> Seus dias lidos e pontos entram nas classificações individuais. Esse nome descreve apenas seu vínculo no LABGAME; não define sua fé.</p>}
+   {view==="community"&&!hasGroup&&<h2>Liga de grupos</h2>}
    <div className="cup-filters">
-    {listing&&<select aria-label="Classificação" value={scope} onChange={e=>{select(e.target.value);turn(0)}}>
+    {listing&&(view!=="community"||hasGroup)&&<select aria-label="Classificação" value={scope} onChange={e=>{select(e.target.value);turn(0)}}>
       {Object.entries(options).map(([k,v])=><option key={k} value={k}>{v}</option>)}
     </select>}
     <Period value={period} change={v=>{season(v);turn(0)}}/>
@@ -201,7 +215,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
     {home.manager&&nav("dashboard","Painel da liderança",<BarChart3/>)}
     {nav("duels","Perguntas e duelos"+(home.pending?" · "+home.pending:""),<Swords/>)}
     {nav("awards","Ligas, copa e conquistas",<Trophy/>)}
-    {nav("classic","Ranking de leitura do grupo · XP",<Users/>)}
+    {hasGroup&&nav("classic","Ranking de leitura do grupo · XP",<Users/>)}
     <details><summary>Como pontuar?</summary>
      <p>A leitura completa vale 100 pontos, mais 20 no prazo. Um estudo validado vale 15 e um vídeo confirmado vale 10. Cada acerto vale 5 e acertar as cinco perguntas rende mais 10. Limite diário de 180 pontos. O XP continua separado.</p>
      <p>Os campeonatos usam o horário de Brasília. Leitores com a mesma pontuação podem se desafiar em perguntas sobre leituras em comum. Grupos e igrejas disputam por seus representantes.</p>
