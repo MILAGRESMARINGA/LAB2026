@@ -44,8 +44,10 @@ async function cupSmoke(page){
  await rank.getByRole("list",{name:"Resultados"}).getByText("Semeador").waitFor();
  await photo("world");
  await click("Comunidade");
- await rank.getByLabel("Classificação",{exact:true}).selectOption("church");
- await click("Igrejas e grupos");
+ await rank.getByRole("heading",{name:"Liga de grupos",exact:true}).waitFor();
+ if(await rank.getByLabel("Classificação",{exact:true}).count())throw new Error("Leitor sem grupo recebeu filtros restritos");
+ await click("Mais opções");
+ await click("Igrejas, grupos e convites");
  await rank.getByText("Localizar igreja").waitFor();
  await photo("church");
  await click("Voltar");
