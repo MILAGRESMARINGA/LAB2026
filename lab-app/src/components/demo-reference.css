@@ -1,0 +1,80 @@
+/* Visual language of the LABGAME public demo, applied only to Ranking and Studies. */
+:root {
+ --lab-demo-panel:#edf5e9;
+ --lab-demo-card:#e0eddf;
+ --lab-demo-row:#e5efe3;
+ --lab-demo-outline:#8aa28f;
+ --lab-demo-ink:#24372c;
+ --lab-demo-subtle:#43604c;
+ --lab-demo-selected:#e2edc1;
+ --lab-demo-active:#b4dd5a;
+ --lab-demo-points:#5b397a;
+ --lab-demo-icon:#825c15;
+}
+:root[data-theme="night"] {
+ --lab-demo-panel:#1d3540;
+ --lab-demo-card:#264650;
+ --lab-demo-row:#203f49;
+ --lab-demo-outline:#567580;
+ --lab-demo-ink:#e6f0ec;
+ --lab-demo-subtle:#b6cbca;
+ --lab-demo-selected:#344e3d;
+ --lab-demo-points:#d5b5f4;
+ --lab-demo-icon:#ffda6b;
+}
+.game-app :is(.ranking-panel:has(.cup-ranking),.official-study-panel) {
+ box-sizing:border-box;background:var(--lab-demo-panel);color:var(--lab-demo-ink);
+ border:1px solid var(--lab-demo-outline);border-radius:22px;
+ padding:clamp(15px,4vw,24px);
+}
+.official-demo-header,.cup-ranking .cup-head {display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.game-app .official-demo-header h1,.game-app .cup-ranking .cup-head h1 {
+ color:var(--lab-demo-ink);font-size:clamp(26px,6vw,34px);margin:0;line-height:1.1
+}
+.official-demo-header svg,.game-app .cup-ranking .cup-head h1 svg {color:var(--lab-demo-icon)}
+.cup-ranking .cup-tabs {display:flex;gap:8px;margin:14px 0 16px}
+.cup-ranking .cup-tabs button {
+ display:block;min-height:46px;padding:8px 16px;font-size:clamp(16px,4vw,19px);
+ border-radius:13px;background:var(--lab-demo-card);color:var(--lab-demo-ink);border-color:var(--lab-demo-outline);
+}
+.cup-ranking .cup-tabs button[aria-pressed="true"] {background:var(--lab-demo-active);color:#203820;border-color:#c9e58e}
+.cup-ranking .cup-self,.cup-ranking .cup-summary {
+ background:transparent;border:0;color:var(--lab-demo-ink);text-align:start;padding:4px 0;
+ font-size:clamp(15px,4vw,19px);
+}
+.cup-ranking .cup-summary strong {color:var(--lab-demo-points)}
+.cup-ranking .cup-self strong,.cup-ranking .rank-line b {color:var(--lab-demo-points)}
+.cup-ranking .rank-board {display:flex;flex-direction:column;gap:10px;padding:0}
+.cup-ranking .rank-board li {
+ display:flex;align-items:center;gap:12px;min-height:62px;padding:10px 12px;
+ background:var(--lab-demo-row);color:var(--lab-demo-ink);border:1px solid var(--lab-demo-outline);border-radius:14px;
+}
+.cup-ranking .rank-board li.cup-mine {background:var(--lab-demo-selected);border:2px solid var(--lab-demo-active)}
+.cup-ranking .rank-place {background:transparent;font-size:1.3rem;min-width:23px}
+.cup-ranking .rank-record {flex:1;min-width:0}
+.cup-ranking .rank-stats {color:var(--lab-demo-subtle)}
+.cup-ranking .official-group-card {
+ display:flex;justify-content:space-between;min-height:61px;gap:10px;text-align:left;
+ background:var(--lab-demo-row);color:var(--lab-demo-ink);border-color:var(--lab-demo-outline);
+}
+.official-group-card span {flex:1;display:grid;gap:3px;min-width:0}
+.official-group-card small {color:var(--lab-demo-subtle)}
+.cup-ranking .official-reading-details summary {background:var(--lab-demo-row);border-color:var(--lab-demo-outline);color:var(--lab-demo-ink)}
+.official-study-panel .study-library.study-generator {background:transparent;border:0;padding:0;margin-top:16px}
+.official-study-panel .study-library-choices {gap:12px}
+.official-study-panel .study-library .study-library-card {
+ display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;
+ min-height:123px;padding:16px;text-align:center;gap:7px;border-radius:16px;
+ background:var(--lab-demo-card);color:var(--lab-demo-ink);border:1px solid var(--lab-demo-outline);border-bottom-width:4px;
+}
+.official-study-panel .study-library .study-library-card svg {height:32px;width:32px;color:var(--lab-demo-icon)}
+.official-study-panel .study-library-card strong {font-size:clamp(16px,4vw,20px)}
+.official-study-panel .study-library-card small {color:var(--lab-demo-subtle);font-size:.9rem}
+.official-study-panel .study-library-card input {position:absolute;top:10px;right:10px}
+.official-study-panel .study-library-card:has(input:checked) {background:var(--lab-demo-selected);outline-color:var(--lab-demo-active)}
+.official-study-panel .study-library-card.study-library-locked {background:var(--lab-demo-row);color:var(--lab-demo-subtle)}
+.official-study-panel .study-library-card.study-library-locked svg {color:var(--lab-demo-subtle)}
+@media(min-width:600px) {
+ .official-study-panel .study-library-choices {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .official-study-panel .study-library-choices > :is(legend,h3) {grid-column:1 / -1}
+}

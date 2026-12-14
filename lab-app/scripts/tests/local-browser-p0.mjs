@@ -75,7 +75,8 @@ async function cupSmoke(page){
  await click("Voltar ao placar oficial");
  await rank.getByRole("list",{name:"Resultados"}).getByText("Semeador").waitFor();
  const rankingTabs=rank.getByRole("group",{name:"Modalidade"});
- assert.deepEqual(await rankingTabs.getByRole("button").allTextContents(),["Global","Individual","Minha igreja"]);
+ assert.deepEqual(await rankingTabs.getByRole("button").allTextContents(),["Global","Individual"]);
+ await click("Individual");
  await click("Minha igreja");
  await rank.getByRole("button",{name:"Encontrar minha igreja",exact:true}).waitFor();
  if(await rank.getByLabel("Classificação",{exact:true}).count())throw Error("O ranking inicial exibiu filtros geográficos");
@@ -90,6 +91,8 @@ async function cupSmoke(page){
  await click("Voltar");
  await click("Ranking");
  await click("Individual");
+ await rank.getByRole("region",{name:"Meus grupos"}).waitFor();
+ await rank.getByText("Minha leitura e conquistas",{exact:true}).click();
  await rank.getByText("Sequência atual").waitFor();
  await photo("personal");
  await click("Minhas conquistas");
@@ -99,7 +102,16 @@ async function cupSmoke(page){
  await page.getByRole("button",{name:"Criar grupo",exact:true}).first().click();
  await page.getByRole("radio",{name:"Grupo independente",exact:true}).waitFor();
  await page.getByRole("radio",{name:"Grupo da igreja",exact:true}).check();
- await page.getByRole("button",{name:"Abrir Minha igreja",exact:true}).waitFor();
+ await page.getByRole("button",{name:"Abrir Minha igreja",exact:true}).click();
+ await page.getByText("Cadastrar uma igreja",{exact:true}).click();
+ await page.getByLabel("Seu nome de apresentação",{exact:true}).fill("Semeador");
+ await page.getByLabel("Nome oficial da igreja",{exact:true}).fill("Igreja do Teste Mobile");
+ await page.getByLabel("Cidade",{exact:true}).fill("Maringá");
+ await page.getByLabel("Bairro",{exact:true}).fill("Centro");
+ await page.getByLabel("Pastor responsável",{exact:true}).fill("Pastor Teste");
+ page.once("dialog",dialog=>dialog.accept());
+ await page.getByRole("button",{name:"Cadastrar igreja",exact:true}).click();
+ await page.getByText(/Administrador da igreja/).first().waitFor();
  await selectTab(page,"Perfil");
  console.log("PASS: signed-in monthly board, registration, church, duels, progress, awards");
 }
