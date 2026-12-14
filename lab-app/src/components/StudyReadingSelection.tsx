@@ -1,6 +1,8 @@
 import {BookOpen,LockKeyhole} from "lucide-react";
 import {CHAPTERS} from "../domain/canon";
 import "./editorial-studies.css";
+import {editorialChapterStudies} from "../domain/editorial-chapter-studies";
+import {EditorialChapterStudy} from "./EditorialChapterStudy";
 import {useEffect,useState} from "react";
 import type {Chapter} from "../domain/canon";
 import {loadStudyReadingHistory,selectedV2Day,type ReadingCheck} from "../features/study-reading-history";
@@ -83,7 +85,7 @@ export function StudyReadingSelection({signedIn,includeV2,runId,planLength,layer
      <legend>Estudos liberados</legend>
      {filtered.slice(0,visible).map(chapter=><label className="study-library-card" key={chapter.id}>
       <input type="checkbox" checked={selectedIds.includes(chapter.id)} onChange={()=>toggle(chapter.id)}/>
-      <BookOpen aria-hidden="true"/><span><strong>{label(chapter)}</strong><small>Estudo liberado</small></span>
+      <BookOpen aria-hidden="true"/><span><strong>{label(chapter)}</strong><small>{editorialChapterStudies[chapter.id]?.title??"Estudo liberado"}</small></span>
      </label>)}
     </fieldset>:<p>Nenhum capítulo lido corresponde à busca.</p>}
     {filtered.length>visible&&<button type="button" className="secondary-cta" onClick={()=>setVisible(value=>value+12)}>Mostrar mais capítulos</button>}
@@ -99,9 +101,10 @@ export function StudyReadingSelection({signedIn,includeV2,runId,planLength,layer
   <StudyReadingScreen title="Estudo das suas leituras" open={open} onClose={()=>setOpen(false)}>
    {submitted.map(chapter=>{
     const guide=chapterGuides[chapter.id];
+    const editorial=editorialChapterStudies[chapter.id];
     return <article className="study-detail" key={chapter.id}>
      <h3>{label(chapter)}</h3>
-     {guide?<><p><strong>Releia {guide.reference}.</strong> {guide.focus}</p><p>{guide.question}</p></>:
+     {editorial?<EditorialChapterStudy study={editorial} chapterId={chapter.id}/>:guide?<><p><strong>Releia {guide.reference}.</strong> {guide.focus}</p><p>{guide.question}</p></>:
       <><p>Releia o capítulo e identifique quem fala ou age, o que acontece e como o texto termina. Anote o trecho que sustenta sua observação.</p>
        <p>Que pergunta você faria sobre esse trecho? Que atitude concreta a leitura convida você a considerar?</p></>}
     </article>;
