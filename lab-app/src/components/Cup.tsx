@@ -17,7 +17,7 @@ type Area="world"|"community"|"personal";
 type View=Area|"my_group"|"menu"|"church"|"dashboard"|"awards"|"duels"|"enroll"|"classic";
 type Region={alias:string;country:string;state:string;city:string};
 type Team={id:string;name:string};
-type ReaderGroup=Team&{church:string|null};
+type ReaderGroup=Team&{church:string|null;can_manage?:boolean};
 type Home={me:Region|null;groups:Team[];church:(Team&{role:string})|null;pending:number;manager:boolean};
 type Challenge={opponent:string;label:string;scope:string;period:string;context:string|null;start:string;source?:string};
 type Entry={name:string;place:number;score:number;days:number;members:number;rate:number;mine:boolean;opponent?:string;source?:string;player?:string;origin?:string;church?:string};
@@ -85,6 +85,7 @@ function Personal({stats,go,read}:{stats:Progress;go:(to:View)=>void;read:()=>vo
 export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:ReactNode;read:()=>void}){
  const [demo,setDemo]=useState(false);
  const [group,setGroup]=useState<ReaderGroup|null>(null);
+ const [manageGroup,setManageGroup]=useState<string>();
  const [myGroups,setMyGroups]=useState<ReaderGroup[]>();
  const [view,setView]=useState<View>(()=>openCommunity||hasCupInvite()?"church":"world");
  const [home,setHome]=useState<Home>();
@@ -112,6 +113,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
  function go(v:View){
   turn(0);setDemo(false);setError("");tell("");setView(v);
   if(v!=="duels")invite(undefined);
+  if(v!=="church")setManageGroup(undefined);
  }
  useEffect(()=>{
   const update=()=>resize(capacity());
@@ -166,8 +168,10 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
    {showingDemo?<Suspense fallback={<p role="status">Carregando exemplo de ranking…</p>}>
     <RankingDemo key={view} area={view==="world"?"world":"community"} size={size}/>
    </Suspense>:<>
-   {view==="community"&&home.church&&<><h2>{home.church.name}</h2><p>Classificação dos grupos de leitura desta igreja.</p></>}
-   {view==="my_group"&&group&&<div className="cup-local-heading"><button type="button" onClick={()=>go("personal")}><ChevronLeft/>Meus grupos</button><h2>{group.name}</h2><p>{group.church??"Grupo independente"}</p></div>}
+   {view==="community"&&home.church&&<><h2>{home.church.name}</h2>{nav("church","Abrir Minha igreja",<Church/>)}</>}
+   {view==="my_group"&&group&&<div className="cup-local-heading"><button type="button" onClick={()=>go("personal")}><ChevronLeft/>Meus grupos</button><h2>{group.name}</h2><p>{group.church??"Grupo independente"}</p>
+    {group.can_manage&&<button type="button" onClick={()=>{setManageGroup(group.id);go("church")}}>Gerenciar este grupo</button>}
+   </div>}
    {view==="community"&&<button type="button" onClick={()=>go("personal")}><ChevronLeft/>Voltar ao Individual</button>}
    {!(listing&&missing)&&<div className="cup-filters"><Period value={period} change={v=>{season(v);turn(0)}}/></div>}
    {listing&&missing?<div className="cup-stack"><p>Solicite vínculo com a sua igreja para ver a classificação dos grupos dela.</p>
@@ -229,7 +233,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
     </details>
   </div>}
   {view==="enroll"&&<Enrollment me={home.me} done={active=>{again();go("world");tell(active?"Inscrição confirmada.":"Você saiu das competições.")}}/>}
-  {view==="church"&&<CupChurch onChange={again}/>}
+  {view==="church"&&<CupChurch onChange={again} initialTab={manageGroup?"groups":"church"} initialGroup={manageGroup}/>}
   {view==="dashboard"&&<CupDashboard/>}
   {view==="awards"&&(region?<CupAwards/>:<div className="cup-stack"><p>Inscreva-se para participar das ligas e ganhar prêmios.</p>{nav("enroll","Participar do ranking",<UserRound/>)}</div>)}
   {view==="duels"&&(region?<CupDuels challenge={challenge} onChange={again}/>:<div className="cup-stack">

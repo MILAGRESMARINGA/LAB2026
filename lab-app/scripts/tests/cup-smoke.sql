@@ -738,3 +738,59 @@ begin
 end
 $church_registration$;
 rollback;
+
+\echo existing_group_church_link.sql
+begin;
+do $existing_group_church_link$
+declare
+ pastor_id uuid:=gen_random_uuid(); owner_id uuid:=gen_random_uuid(); guest_id uuid:=gen_random_uuid();
+ church_id uuid; old_group uuid; pastor_group uuid; request_id uuid; response jsonb;
+begin
+ insert into auth.users(id,raw_app_meta_data) values(pastor_id,'{}'),(owner_id,'{}'),(guest_id,'{}');
+ perform set_config('request.jwt.claim.sub',pastor_id::text,true);
+ response:=public.lab_cup('church_register','{"name":"Centro Internacional de Avivamento","label":"Gestor","city":"Maringá","state":"PR","neighborhood":"Centro","pastor":"Pastor Teste","consent":true}');
+ church_id:=(response->>'id')::uuid;
+ insert into lab_cup.memberships(user_id,church_id,role,label) values(owner_id,church_id,'member','Líder do Caminho');
+ response:=public.lab_cup('church_find','{"name":"CIA Maringa"}');
+ if response->0->>'id' is distinct from church_id::text then raise exception 'Busca por sigla falhou: %',response; end if;
+
+ insert into public.reading_groups(name,owner_id) values('GC O Caminho',owner_id) returning id into old_group;
+ insert into public.reading_group_members(group_id,user_id,role) values(old_group,owner_id,'leader'),(old_group,guest_id,'member')
+ on conflict(group_id,user_id) do nothing;
+ begin
+  perform public.lab_cup('church_link',jsonb_build_object('group',old_group,'reason','Pedido sem consentimento do responsável'));
+  raise exception 'Grupo de terceiro foi vinculado';
+ exception when raise_exception then
+  if sqlerrm<>'Somente o responsável pode vincular este grupo.' then raise; end if;
+ end;
+
+ perform set_config('request.jwt.claim.sub',owner_id::text,true);
+ response:=public.lab_cup('church_link',jsonb_build_object('group',old_group,'reason','Grupo da nossa igreja'));
+ request_id:=(response->>'request')::uuid;
+ if request_id is null or response->>'linked' is distinct from 'false'
+   or (public.lab_cup('church_link',jsonb_build_object('group',old_group,'reason','Grupo da nossa igreja'))->>'request')::uuid is distinct from request_id then
+  raise exception 'O grupo antigo deveria gerar um único pedido de vínculo';
+ end if;
+ perform set_config('request.jwt.claim.sub',pastor_id::text,true);
+ if not (public.lab_cup('church_home','{}')->'links') @> jsonb_build_array(jsonb_build_object('id',request_id)) then
+  raise exception 'A gestão da igreja não recebeu o pedido';
+ end if;
+ perform public.lab_cup('church_link_review',jsonb_build_object('target',request_id,'approve',true,'reason','Vínculo conferido com o responsável'));
+ if not (public.lab_cup('church_home','{}')->'church_groups') @> jsonb_build_array(jsonb_build_object('id',old_group)) then
+  raise exception 'Grupo vinculado não aparece na igreja';
+ end if;
+ perform set_config('request.jwt.claim.sub',owner_id::text,true);
+ if not public.lab_cup('church_my_groups','{}') @> jsonb_build_array(jsonb_build_object('id',old_group,'church','Centro Internacional de Avivamento','can_manage',true))
+    or (select count(*) from public.reading_group_members m where m.group_id=old_group)<>2
+    or (select g.owner_id from public.reading_groups g where g.id=old_group) is distinct from owner_id then
+  raise exception 'Vínculo deveria preservar o grupo, a liderança e seus participantes';
+ end if;
+
+ perform set_config('request.jwt.claim.sub',pastor_id::text,true);
+ response:=public.lab_cup('church_create_reading_group','{"name":"Grupo da gestão","linked":false}');
+ pastor_group:=(response->>'id')::uuid;
+ response:=public.lab_cup('church_link',jsonb_build_object('group',pastor_group,'reason','Grupo que eu administro'));
+ if response->>'linked' is distinct from 'true' then raise exception 'Gestão não conseguiu vincular seu grupo'; end if;
+end
+$existing_group_church_link$;
+rollback;

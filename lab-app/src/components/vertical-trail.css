@@ -174,3 +174,41 @@
   .vertical-trail .vt-leaf { display: none; }
   .vertical-trail .vt-info h3 { font-size: 1.1em; }
 }
+
+.vertical-trail .vt-tip {
+  color: var(--vt-muted);
+  margin: 12px 0 0;
+  font-size: .9em;
+}
+.vertical-trail .vt-guide ol {
+  margin: 0 0 12px;
+  padding-inline-start: 1.4em;
+}
+.vertical-trail .vt-guide li + li { margin-top: 5px; }
+
+.game-app .vertical-trail button:is(.vt-read, .vt-node) {
+  --vt-button-face: #c4ea78;
+  --vt-button-rim: #638236;
+  --vt-button-depth: #344e2d;
+  background: linear-gradient(165deg, #e2f7a7 0%, var(--vt-button-face) 43%, #a9d562 100%);
+  border: 1px solid #dcf4a0;
+  box-shadow: inset 0 2px 0 #ffffff75, 0 5px 0 var(--vt-button-rim), 0 8px 0 var(--vt-button-depth), 0 10px 12px #0e1b277d;
+  text-decoration: none;
+  transition: background-color 100ms ease, box-shadow 100ms ease, translate 100ms ease;
+}
+.game-app .vertical-trail button.vt-read { margin-bottom: 13px; }
+@media (hover: hover) {
+  .game-app .vertical-trail button:is(.vt-read, .vt-node):hover {
+    --vt-button-face: #d6f48d;
+    background: linear-gradient(165deg, #f0ffc3 0%, var(--vt-button-face) 43%, #b7e270 100%);
+  }
+}
+.game-app .vertical-trail button:is(.vt-read, .vt-node):active {
+  translate: 0 6px;
+  background: linear-gradient(170deg, #b4db67, #c3e785);
+  box-shadow: inset 0 2px 4px #445d3a73, 0 2px 0 var(--vt-button-depth);
+}
+@media (prefers-reduced-motion: reduce) {
+  .game-app .vertical-trail button:is(.vt-read, .vt-node) { transition: none; }
+  .game-app .vertical-trail button:is(.vt-read, .vt-node):active { translate: none; }
+}
