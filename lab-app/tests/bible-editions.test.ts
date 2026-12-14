@@ -31,6 +31,13 @@ describe("Bible edition availability",()=>{
   await expect(readBibleSpeechSpans("1:1","NTLH")).rejects.toThrow("Edição indisponível");
   expect(mocks.from).not.toHaveBeenCalled();
  });
+ it("lists ONBV only once the server marks its full corpus available",async()=>{
+  const edition={code:"ONBV",title:"Biblica® Open Nova Bíblia Viva™",requires_auth:false,license_label:"CC BY-SA 4.0"};
+  mocks.order.mockResolvedValueOnce({data:[{...edition,available:false}],error:null});
+  expect(await listBibleEditions()).toEqual([]);
+  mocks.order.mockResolvedValueOnce({data:[{...edition,available:true}],error:null});
+  expect((await listBibleEditions()).map(e=>e.code)).toEqual(["ONBV"]);
+ });
  it("maps curated spans with their exact text snapshot",async()=>{
   mocks.eq.mockReturnValueOnce({eq:mocks.eq}).mockResolvedValueOnce({data:[{verse_number:1,start_utf16:7,end_utf16:11,source_text:"Disse: Paz!"}],error:null});
   expect(await readBibleSpeechSpans("40:1")).toEqual({1:[{start:7,end:11,sourceText:"Disse: Paz!"}]});

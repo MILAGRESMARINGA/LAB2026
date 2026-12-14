@@ -12,8 +12,8 @@ const drawer=source("src/components/StrongLexiconDrawer.tsx");
 const backfill=source("scripts/sql/releases/01-strong-stepbible-provenance-20261101.sql");
 const release=source("scripts/sql/releases/02-strong-publication-after-restore-20261101.sql");
 const qa=source("scripts/sql/releases/03-strong-portuguese-auto-qa-20261101.sql");
-test("reader exposes only Almeida 1911 and English KJV",()=>{
- assert.match(app,/PUBLIC_BIBLE_EDITIONS=Object\.freeze\(\["ALM1911","KJV"\]/);
+test("reader exposes only approved catalog codes",()=>{
+ assert.match(app,/PUBLIC_BIBLE_EDITIONS=Object\.freeze\(\["ALM1911","KJV",OPEN_PORTUGUESE_EDITION\]/);
  assert.match(app,/isPublicBibleEdition\(e\.code\)&&e\.available/);
  assert.match(app,/validateEdition\(edition\)/);
  assert.match(rights,/where code in \('NVI','NAA','ARA','NTLH'\)/i);
