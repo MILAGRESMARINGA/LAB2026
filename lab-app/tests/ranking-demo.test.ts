@@ -1,7 +1,7 @@
 import {describe, expect, it} from "vitest";
 import {
   rankingDemoBoard, rankingDemoChurches, rankingDemoCities, rankingDemoCountries,
-  rankingDemoGroups, rankingDemoStates, rankingDemoTotals,
+  rankingDemoGroups, rankingDemoStates, rankingDemoTotals, rankingDemoTeams, rankingDemoProfile,
   type RankingDemoFilters,
 } from "../src/features/rankingDemo";
 
@@ -18,6 +18,7 @@ describe("Demonstração do ranking", () => {
       readers: 4200, leaders: 200, churches: 10, independents: 200, membersPerGroup: 20,
     });
     expect(new Set(world.map(reader => reader.id)).size).toBe(4200);
+    expect(new Set(world.map(reader => reader.name)).size).toBe(4200);
     for (const church of rankingDemoChurches) {
       expect(board({scope: "church", churchId: church.id})).toHaveLength(400);
     }
@@ -44,6 +45,19 @@ describe("Demonstração do ranking", () => {
       expect(cityBoard.flat()).toHaveLength(stateBoard.length);
     }
     expect(rankingDemoCities("PR")).toEqual(["Curitiba", "Maringá"]);
+  });
+
+  it("oferece períodos e liga entre igrejas e grupos de tamanho consistente", () => {
+    const day = rankingDemoBoard(defaults,"day"), week = rankingDemoBoard(defaults,"week");
+    expect(day.every(reader => reader.days <= 1)).toBe(true);
+    expect(week.every(reader => reader.days <= 7)).toBe(true);
+    expect(rankingDemoTeams("churches","month")).toHaveLength(10);
+    expect(rankingDemoTeams("groups","week")).toHaveLength(200);
+    expect(rankingDemoTeams("churches","week").every(row => row.count === 400)).toBe(true);
+    expect(rankingDemoTeams("groups","day").every(row => row.count === 20 && row.points >= 0 && row.points <= 100)).toBe(true);
+    const member = board({scope:"group", groupId:161})[0];
+    expect(rankingDemoProfile(member)).toMatchObject({church:expect.any(String), pastor:expect.any(String), group:expect.any(String), leader:expect.any(String)});
+    expect(rankingDemoProfile(board({independentOnly:true})[0]).group).toBeUndefined();
   });
 
   it("ordena todos os perfis de forma determinística para a paginação", () => {
