@@ -3,6 +3,9 @@ import type {ReactNode} from "react";
 import {ChevronLeft,ChevronRight,Globe2,Users,UserRound,Crown,Trophy,Swords,Church,Settings,BarChart3,BookOpen} from "lucide-react";
 import {cup,hasCupInvite} from "../features/cup";
 import {CupChurch} from "./CupChurch";
+import {PlayerSocial} from "./PlayerSocial";
+import {ReadingRhythm} from "./ReadingRhythm";
+import {LeagueProgress} from "./LeagueProgress";
 import {CupDashboard} from "./CupDashboard";
 import {CupAwards} from "./CupAwards";
 import {CupDuels} from "./CupDuels";
@@ -16,7 +19,7 @@ type Region={alias:string;country:string;state:string;city:string};
 type Team={id:string;name:string};
 type Home={me:Region|null;groups:Team[];church:(Team&{role:string})|null;pending:number;manager:boolean};
 type Challenge={opponent:string;label:string;scope:string;period:string;context:string|null;start:string;source?:string};
-type Entry={name:string;place:number;score:number;days:number;members:number;rate:number;mine:boolean;opponent?:string;source?:string};
+type Entry={name:string;place:number;score:number;days:number;members:number;rate:number;mine:boolean;opponent?:string;source?:string;player?:string};
 type Board={start:string;entries:Entry[];total:number;page:number;mine:null|{name:string;page:number;place:number;score:number;gap?:number}};
 type Progress={start:string;place:number|null;points:number;today:number;days:number;read:boolean;hits:number;questions:number;studies:number;videos:number;previous:number|null;streak:number;best:number};
 const periods={day:"Hoje",week:"Esta semana",month:"Este mês",quarter:"Trimestre",year:"Ano",all:"Histórico"};
@@ -106,6 +109,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
  const [data,setData]=useState<{id:string;board?:Board;stats?:Progress}>();
  const [challenge,invite]=useState<Challenge>();
  const [notice,tell]=useState("");
+ const [social,setSocial]=useState<{player?:string}>();
  const again=()=>reload(n=>n+1);
  const listing=view==="world"||view==="community";
  const main=listing||view==="personal";
@@ -156,6 +160,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
  if(view==="classic")return <><div className="cup"><button onClick={()=>go("world")}><ChevronLeft/>Campeonatos</button></div>{classic}</>;
  if(fatal)return <div className="cup cup-stack"><p role="alert">{fatal}</p>{retry}<button onClick={()=>go("classic")}>Ranking de leitura do grupo</button></div>;
  if(!home)return <p role="status">Abrindo campeonatos…</p>;
+ if(social)return <div className="cup"><PlayerSocial player={social.player} onClose={()=>setSocial(undefined)}/></div>;
  const nav=(dest:View,title:string,icon:ReactNode)=><button onClick={()=>go(dest)}>{icon}{title}</button>;
  return <div className="cup">
   <div className="cup-head">
@@ -178,6 +183,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
    </Suspense>:<>
    {view==="world"&&independent&&<p className="cup-independent" role="status"><strong>Você participa como leitor independente.</strong> Seus dias lidos e pontos entram nas classificações individuais. Esse nome descreve apenas seu vínculo no LABGAME; não define sua fé.</p>}
    {view==="community"&&!hasGroup&&<h2>Liga de grupos</h2>}
+   {view==="personal"&&<div className="cup-stack"><ReadingRhythm/><LeagueProgress onEnroll={()=>go("enroll")}/></div>}
    <div className="cup-filters">
     {listing&&(view!=="community"||hasGroup)&&<select aria-label="Classificação" value={scope} onChange={e=>{select(e.target.value);turn(0)}}>
       {Object.entries(options).map(([k,v])=><option key={k} value={k}>{v}</option>)}
@@ -200,7 +206,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
       {board.entries.map((e,i)=><li key={i} value={e.place} className={e.mine?"cup-mine":""}>
        <strong className="rank-place" data-place={e.place}>{e.place===1&&<Crown size={17}/>}#{e.place}</strong>
        <div className="rank-record">
-        <div className="rank-line"><strong>{e.name}</strong><b>{format(e.score)} pts</b></div>
+        <div className="rank-line">{e.player?<button className="rank-reader-link" type="button" onClick={()=>setSocial({player:e.player})}>{e.name}</button>:<strong>{e.name}</strong>}<b>{format(e.score)} pts</b></div>
         <div className="rank-stats">{e.members?e.members+" leitores · "+format(e.rate)+"% de participação":e.days+(e.days===1?" dia lido":" dias lidos")}</div>
         {e.opponent&&<button className="cup-challenge" onClick={()=>{invite({opponent:e.opponent!,label:e.name,scope,period,start:board.start,context:ctx,source:e.source});go("duels")}}>Desafiar para duelo</button>}
        </div>
@@ -223,6 +229,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
     <h2>Campeonatos</h2>
     {nav("enroll",region?"Minha inscrição":"Participar do ranking",<UserRound/>)}
     {nav("church","Igrejas, grupos e convites",<Church/>)}
+    <button type="button" onClick={()=>setSocial({})}><Users aria-hidden="true"/>Conversas e privacidade do jogador</button>
     {home.manager&&nav("dashboard","Painel da liderança",<BarChart3/>)}
     {nav("duels","Perguntas e duelos"+(home.pending?" · "+home.pending:""),<Swords/>)}
     {nav("awards","Ligas, copa e conquistas",<Trophy/>)}
