@@ -19,6 +19,28 @@ const password="Browser-P0-LABGAME-strong-2026!";
 let userId,secondId,browser;
 const secondEmail=email.replace("browser-","browser-b-");
 const selectTab=(page,name)=>page.getByRole("navigation",{name:"Menu LABGAME"}).getByRole("button",{name,exact:true}).click();
+async function checkMobileDock(page,selected){
+ const dock=page.getByRole("navigation",{name:"Menu LABGAME"});
+ const states=await dock.getByRole("button").evaluateAll(buttons=>buttons.map(button=>{
+  const box=button.getBoundingClientRect();
+  const icon=button.querySelector("svg").getBoundingClientRect();
+  return {
+   label:button.textContent.trim(),active:button.getAttribute("aria-current")==="page",
+   background:getComputedStyle(button).backgroundColor, width:box.width,height:box.height,
+   centerOffset:Math.abs(box.left+box.width/2-icon.left-icon.width/2)
+  };
+ }));
+ assert.equal(states.length,6,"All six mobile destinations are visible");
+ assert.deepEqual(states.filter(item=>item.active).map(item=>item.label),[selected]);
+ assert.ok(states.every(item=>Math.abs(item.width-states[0].width)<=1&&item.height>=48&&item.centerOffset<=1),
+  "Mobile dock should distribute centered icons evenly, with independent tap targets");
+ const bounds=await dock.boundingBox();
+ const last=await dock.getByRole("button",{name:"Perfil",exact:true}).boundingBox();
+ assert.ok(bounds&&last&&bounds.x+bounds.width-last.x-last.width<=8,"Mobile dock has no empty seventh column");
+ const current=states.find(item=>item.active);
+ assert.ok(current&&states.every(item=>item.active||item.background!==current.background),
+  "Touch or hover on a neighbor should never show a second active tab");
+}
 async function enter(page,address){
  await selectTab(page,"Perfil");
  await page.getByLabel("E-mail",{exact:true}).fill(address);
@@ -43,9 +65,16 @@ async function cupSmoke(page){
  await click("Confirmar inscrição");
  await rank.getByRole("list",{name:"Resultados"}).getByText("Semeador").waitFor();
  await photo("world");
+ await click("Ver ranking de demonstração");
+ await rank.getByRole("heading",{name:"Demonstração do ranking"}).waitFor();
+ await rank.getByText("Dados simulados",{exact:true}).waitFor();
+ await rank.getByRole("button",{name:"Voltar ao ranking",exact:true}).click();
+ await rank.getByRole("list",{name:"Resultados"}).getByText("Semeador").waitFor();
  await click("Comunidade");
- await rank.getByLabel("Classificação",{exact:true}).selectOption("church");
- await click("Igrejas e grupos");
+ await rank.getByRole("heading",{name:"Liga de grupos",exact:true}).waitFor();
+ if(await rank.getByLabel("Classificação",{exact:true}).count())throw new Error("Leitor sem grupo recebeu filtros restritos");
+ await click("Mais opções");
+ await click("Igrejas, grupos e convites");
  await rank.getByText("Localizar igreja").waitFor();
  await photo("church");
  await click("Voltar");
@@ -72,6 +101,14 @@ async function checkRanking(page){
  }));
  const groups="**/rest/v1/reading_groups?*";
  const scores=/\/rest\/v1\/rpc\/lab_(?:game_group|v2_group)_ranking(?:\?.*)?$/;
+ const cupHome=/\/rest\/v1\/rpc\/lab_cup(?:\?.*)?$/;
+ await page.route(cupHome,async route=>{
+  if(route.request().postDataJSON()?.p_action!=="home")return route.fallback();
+  const response=await route.fetch();
+  if(!response.ok())return route.fulfill({response});
+  const home=await response.json();
+  await route.fulfill({response,json:{...home,groups:[{id:group.id,name:group.name}]}});
+ });
  await page.route(groups,r=>r.fulfill(data([group])));
  await page.route(scores,r=>r.fulfill(data(readers)));
  await selectTab(page,"Ranking");
@@ -102,6 +139,9 @@ async function checkRanking(page){
  await rank.getByText("#"+(size+1),{exact:true}).waitFor();
  await rank.getByRole("button",{name:"Anterior"}).click();
  await shot("day");
+ const bible=page.getByRole("navigation",{name:"Menu LABGAME"}).getByRole("button",{name:"Bíblia",exact:true});
+ await bible.hover();
+ await checkMobileDock(page,"Ranking");
  // Wait for React to apply the new page size before measuring the pager.
  await page.setViewportSize({width:360,height:740});
  await rank.getByText("Mostrando 1 a 3").waitFor();
@@ -111,6 +151,7 @@ async function checkRanking(page){
  await rank.getByText("Mostrando 1 a 2").waitFor();
  await shot("small");
  await visible();
+ await checkMobileDock(page,"Ranking");
  await page.setViewportSize({width:1380,height:900});
  await rank.getByText("Mostrando 1 a 5").waitFor();
  await width();
@@ -128,6 +169,7 @@ async function checkRanking(page){
  await page.getByRole("button",{name:"Ativar modo Noite"}).click();
  await page.unroute(scores);
  await page.unroute(groups);
+ await page.unroute(cupHome);
  console.log("PASS: Ranking pagination, day and night, 320px layout and saved preference");
 }
 async function checkAtlas(page,screen){
