@@ -56,6 +56,6 @@ describe("Jornada integrada ao atlas",()=>{
   }
  });
  it("mantém as sete seções do menu, com a Jornada em primeiro lugar",()=>{
-  expect(MAIN_TABS.map(tab=>tab.label)).toEqual(["Jornada","Ranking","Estudos","Bíblia","GCs","Perfil"]);
+  expect(MAIN_TABS.map(tab=>tab.label)).toEqual(["Jornada","Ranking","Estudos","Bíblia","Grupos","Perfil"]);
  });
 });

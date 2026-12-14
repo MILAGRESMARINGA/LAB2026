@@ -20,31 +20,31 @@ export function GroupRankings({v2=false,onGroups,onProfile}:Props){
   }).catch(()=>{if(active)setFailure(true)});
   return()=>{active=false};
  },[reload]);
- if(failure)return <><p role="alert">Não foi possível consultar seus GCs.</p>
+ if(failure)return <><p role="alert">Não foi possível consultar seus grupos.</p>
   <button type="button" className="secondary-cta" onClick={()=>{setFailure(false);setReload(n=>n+1)}}>Tentar novamente</button></>;
- if(!groups)return <p role="status">Consultando seus GCs…</p>;
+ if(!groups)return <p role="status">Consultando seus grupos…</p>;
  const group=groups.find(g=>g.id===selected)??groups[0];
  if(!group)return <><p>Participe de um grupo de crescimento para acompanhar a classificação.</p>
-  <button type="button" className="secondary-cta" onClick={onGroups}>Abrir GCs</button></>;
+  <button type="button" className="secondary-cta" onClick={onGroups}>Abrir grupos</button></>;
  const participating=groups.some(g=>g.competition_opt_in);
  return <>
   <div className="ranking-tabs" role="group" aria-label="Tipo de classificação">
-   <button type="button" aria-pressed={!league} onClick={()=>setLeague(false)}>Individual · Meu GC</button>
-   <button type="button" aria-pressed={league} onClick={()=>setLeague(true)}>Liga de GCs</button>
+   <button type="button" aria-pressed={!league} onClick={()=>setLeague(false)}>Individual · Meu grupo</button>
+   <button type="button" aria-pressed={league} onClick={()=>setLeague(true)}>Liga de grupos</button>
   </div>
   {league?<p className="rank-note">Classificação semanal por constância dos grupos inscritos.</p>:<>
-   <label className="rank-picker">Meu GC
+   <label className="rank-picker">Meu grupo
     <select value={group.id} onChange={e=>setSelected(e.target.value)}>
      {groups.map(g=><option key={g.id} value={g.id}>{g.name}</option>)}
     </select>
    </label>
    <p className="rank-note"><ShieldCheck aria-hidden="true" size={17}/>Só aparecem leitores que autorizaram a participação.</p>
   </>}
-  {league&&!participating?<p>Nenhum dos seus GCs está inscrito na Liga de Constância.</p>:
+  {league&&!participating?<p>Nenhum dos seus grupos está inscrito na Liga de Constância.</p>:
    <RankingRows v2={v2} key={(v2?"v2:":"v1:")+(league?"league":group.id)} groupId={league?null:group.id}/>}
   <button className="rank-link" type="button" onClick={league?onGroups:onProfile}>
    {league?<Users size={18} aria-hidden="true"/>:<UserRound size={18} aria-hidden="true"/>}
-   {league?"Abrir GCs":"Meu perfil"}
+   {league?"Abrir grupos":"Meu perfil"}
   </button>
  </>;
 }
@@ -92,13 +92,13 @@ function RankingRows({groupId,v2}:{groupId:string|null;v2:boolean}){
  if(failed)return <><p role="alert">Não foi possível consultar a classificação.</p>
   <button type="button" className="secondary-cta" onClick={()=>{setFailed(false);setAttempt(n=>n+1)}}>Tentar novamente</button></>;
  if(!result)return <p role="status">Carregando a classificação…</p>;
- if(!result.rows.length)return <p role="status">{result.kind==="league"?"Nenhum GC elegível nesta semana.":"Ainda não há leitores classificados neste GC."}</p>;
+ if(!result.rows.length)return <p role="status">{result.kind==="league"?"Nenhum grupo elegível nesta semana.":"Ainda não há leitores classificados neste grupo."}</p>;
  const total=result.rows.length;
  const pages=Math.ceil(total/size);
  const page=Math.min(pages-1,Math.floor(anchor/size));
  const start=page*size;
  const end=Math.min(total,start+size);
- const count=total+(result.kind==="members"?(total===1?" leitor":" leitores"):(total===1?" GC":" GCs"));
+ const count=total+(result.kind==="members"?(total===1?" leitor":" leitores"):(total===1?" grupo":" grupos"));
  return <>
   <div className="rank-range" role="status" aria-atomic="true">
    <span>{count}</span>

@@ -8,7 +8,7 @@ import {HELP_ENTRIES,HelpCenter} from '../src/components/HelpCenter';
 import {ConsistencyFlame} from '../src/components/ConsistencyFlame';
 describe('Navegação, Ajuda e mascote',()=>{
  it('oferece seis destinos e mantém os links de Ajuda e Suporte no Perfil',()=>{
-  expect(MAIN_TABS.map(t=>t.label)).toEqual(['Jornada','Ranking','Estudos','Bíblia','GCs','Perfil']);
+  expect(MAIN_TABS.map(t=>t.label)).toEqual(['Jornada','Ranking','Estudos','Bíblia','Grupos','Perfil']);
   const html=renderToStaticMarkup(React.createElement(MainNavigation,{activeTab:'help'}));
   expect((html.match(/href=/g)??[]).length).toBe(6);
   const doc=new DOMParser().parseFromString(html,'text/html');

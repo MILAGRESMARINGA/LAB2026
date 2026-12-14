@@ -79,7 +79,7 @@ begin;
 do $test$
 declare
  a uuid:=gen_random_uuid(); b uuid:=gen_random_uuid(); d uuid:=gen_random_uuid(); e uuid:=gen_random_uuid();
- v_admin uuid:=gen_random_uuid(); ch uuid; group_a uuid; group_b uuid; req_id uuid; coord uuid; testlink jsonb;
+ v_admin uuid:=gen_random_uuid(); ch uuid; group_a uuid; group_b uuid; legacy_group uuid; req_id uuid; coord uuid; testlink jsonb;
  denied boolean;
 begin
  insert into auth.users(id,raw_app_meta_data) values(a,'{}'),(b,'{}'),(d,'{}'),(e,'{}'),(v_admin,'{"labgame_orchestrator_admin":true}');
@@ -157,7 +157,7 @@ begin
  perform set_config('request.jwt.claim.sub',b::text,true);
  perform lab_cup.church('church_available','{"available":true}');
  perform set_config('request.jwt.claim.sub',a::text,true);
- perform lab_cup.church('church_leader',jsonb_build_object('group',group_b,'target',coord));
+ perform lab_cup.church('church_leader',jsonb_build_object('group',group_b,'target',coord,'reason','Transferência consentida'));
  if not exists(select 1 from public.reading_group_members where group_id=group_b and user_id=b and role='leader') then raise exception 'Líder não cadastrado'; end if;
  perform set_config('request.jwt.claim.sub',e::text,true);
  perform lab_cup.church('church_request',jsonb_build_object('target',ch,'label','Candidato pastor'));
@@ -180,6 +180,43 @@ begin
  perform lab_cup.church('church_pastor_review',jsonb_build_object('target',req_id,'approve',true));
  if not exists(select 1 from lab_cup.memberships where user_id=e and church_id=ch and role='pastor') then raise exception 'Aprovação master não atribuiu pastor'; end if;
  perform set_config('request.jwt.claim.sub',a::text,true);
+ if has_table_privilege('authenticated','public.reading_groups','UPDATE')
+   or has_table_privilege('authenticated','public.reading_groups','DELETE') then
+  raise exception 'Alteração de grupo deve passar pelo servidor';
+ end if;
+ perform lab_cup.church('church_group_rename',jsonb_build_object('group',group_a,'value','Caminho de leitura'));
+ if not exists(select 1 from public.reading_groups where id=group_a and name='Caminho de leitura') then
+  raise exception 'Edição de nome não persistiu';
+ end if;
+ perform lab_cup.church('church_group_location',jsonb_build_object('group',group_a,'value','Centro','reason','Atualização de local'));
+ perform public.lab_game_set_gc_competition(group_a,true);
+ perform lab_cup.church('church_invite',jsonb_build_object('group',group_a));
+ insert into public.reading_groups(name,owner_id) values('Grupo legado',d) returning id into legacy_group;
+ perform set_config('request.jwt.claim.sub',d::text,true);
+ if exists(select 1 from lab_cup.group_access(legacy_group) a where a.owner_access or a.manager_access) then
+  raise exception 'A posse antiga não pode atribuir uma função';
+ end if;
+ perform set_config('request.jwt.claim.sub',e::text,true);
+ perform lab_cup.church('church_available','{"available":true}');
+ perform set_config('request.jwt.claim.sub',v_admin::text,true);
+ perform lab_cup.church('church_group_reassign',jsonb_build_object('group',legacy_group,'church',ch,'code',left(coord::text,12),'reason','Regularização de grupo antigo'));
+ if not exists (select 1 from public.reading_groups g join lab_cup.teams t on t.group_id=g.id
+   where g.id=legacy_group and g.owner_id=e and t.church_id=ch) then raise exception 'Regularização do grupo antigo não persistiu'; end if;
+ insert into public.lab_game_runs(user_id,started_on,status,completed_days) values(d,lab_cup.today(),'active',1);
+ insert into lab_cup.season_seals(series,context_id,starts) values('cup',ch,lab_cup.today());
+ insert into lab_cup.season_results(series,context_id,starts,entity_id,position,score) values('cup',ch,lab_cup.today(),group_a,1,50);
+ perform set_config('request.jwt.claim.sub',a::text,true);
+ perform lab_cup.church('church_group_archive',jsonb_build_object('group',group_a,'reason','Turma encerrada'));
+ if not exists(select 1 from public.reading_groups where id=group_a and archived_at is not null and not competition_opt_in)
+    or exists(select 1 from public.reading_group_members where group_id=group_a)
+    or exists(select 1 from public.reading_group_invites where group_id=group_a)
+    or exists(select 1 from lab_cup.gc_links where group_id=group_a)
+    or exists(select 1 from lab_cup.teams where group_id=group_a)
+    or not exists(select 1 from lab_cup.archived_group_members where group_id=group_a and user_id=d)
+    or not exists(select 1 from public.lab_game_runs where user_id=d and completed_days=1)
+    or not exists(select 1 from lab_cup.season_results where entity_id=group_a and score=50)
+    or not exists(select 1 from lab_cup.group_lifecycle_log where group_id=group_a and actor_id=a and action='archive' and reason='Turma encerrada')
+ then raise exception 'Arquivamento de grupo não preservou resultados ou deixou vínculos ativos'; end if;
  perform lab_cup.church('church_home','{}');
  perform set_config('request.jwt.claim.sub','',true);
 end
@@ -493,4 +530,3 @@ begin
 end $scale$;
 
 rollback;
-
