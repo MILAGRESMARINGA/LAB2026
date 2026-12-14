@@ -530,3 +530,92 @@ begin
 end $scale$;
 
 rollback;
+
+
+\echo reader_social.sql
+begin;
+do $social_test$
+declare
+  a uuid:=gen_random_uuid(); b uuid:=gen_random_uuid(); outsider uuid:=gen_random_uuid();
+  a_public uuid; b_public uuid; chat uuid; request_key uuid:=gen_random_uuid();
+  message_id uuid; settings jsonb; result jsonb;
+  chat_on jsonb:='{"show_activity":true,"show_community":false,"allow_chat":true,"adult_confirmed":true}';
+begin
+  insert into auth.users(id) values(a),(b),(outsider);
+  insert into lab_cup.players(user_id,alias,country)
+    values(a,'Leitura Social A','BR'),(b,'Leitura Social B','BR'),(outsider,'Leitura Social C','BR');
+  select public_id into a_public from lab_cup.players where user_id=a;
+  select public_id into b_public from lab_cup.players where user_id=b;
+  if has_function_privilege('anon','public.lab_reader_social(text,jsonb)','execute')
+    or has_table_privilege('authenticated','lab_cup.reader_messages','select') then
+    raise exception 'Permissão social fora do RPC';
+  end if;
+  perform set_config('request.jwt.claim.sub',a::text,true);
+  settings:=public.lab_reader_social('settings','{}');
+  if settings->>'show_activity'<>'false' or settings->>'show_community'<>'false' or settings->>'allow_chat'<>'false' then
+    raise exception 'Preferências devem ser privadas por padrão';
+  end if;
+  result:=public.lab_reader_social('profile',jsonb_build_object('player',b_public));
+  if result ? 'best' or result ? 'user_id' or result->>'can_invite'<>'false' then
+    raise exception 'Perfil expõe dados sem consentimento';
+  end if;
+  begin
+    perform public.lab_reader_social('save_settings',chat_on-'adult_confirmed');
+    raise exception 'Confirmação etária obrigatória';
+  exception when raise_exception then
+    if sqlerrm<>'Confirme que você tem 18 anos ou mais.' then raise; end if;
+  end;
+  perform public.lab_reader_social('save_settings',chat_on);
+
+  perform set_config('request.jwt.claim.sub',b::text,true);
+  perform public.lab_reader_social('save_settings',chat_on);
+  result:=public.lab_reader_social('profile',jsonb_build_object('player',a_public));
+  if not (result ? 'best') or result ? 'church' or result->>'can_invite'<>'true' then
+    raise exception 'Preferências de perfil não respeitadas';
+  end if;
+
+  perform set_config('request.jwt.claim.sub',a::text,true);
+  perform public.lab_reader_social('invite',jsonb_build_object('player',b_public));
+  result:=public.lab_reader_social('inbox','{}');
+  chat:=(result#>>'{conversations,0,id}')::uuid;
+  if chat is null or result#>>'{conversations,0,status}'<>'pending' then
+    raise exception 'Convite didático não foi criado';
+  end if;
+  begin
+    perform public.lab_reader_social('send',jsonb_build_object('id',chat,'request_id',request_key,'body','Oi'));
+    raise exception 'Envio sem aceite';
+  exception when raise_exception then
+    if sqlerrm<>'Conversa indisponível.' then raise; end if;
+  end;
+
+  perform set_config('request.jwt.claim.sub',outsider::text,true);
+  begin
+    perform public.lab_reader_social('thread',jsonb_build_object('id',chat));
+    raise exception 'Conversa acessada por terceiro';
+  exception when raise_exception then
+    if sqlerrm<>'Conversa indisponível.' then raise; end if;
+  end;
+
+  perform set_config('request.jwt.claim.sub',b::text,true);
+  perform public.lab_reader_social('accept',jsonb_build_object('id',chat));
+  result:=public.lab_reader_social('send',jsonb_build_object('id',chat,'request_id',request_key,'body','Qual foi sua leitura de hoje?'));
+  message_id:=(result->>'id')::uuid;
+  result:=public.lab_reader_social('send',jsonb_build_object('id',chat,'request_id',request_key,'body','Qual foi sua leitura de hoje?'));
+  if (result->>'id')::uuid is distinct from message_id then raise exception 'Reenvio duplicou mensagem'; end if;
+
+  perform set_config('request.jwt.claim.sub',a::text,true);
+  result:=public.lab_reader_social('thread',jsonb_build_object('id',chat));
+  if jsonb_array_length(result->'messages')<>1 or result#>>'{messages,0,mine}'<>'false' then
+    raise exception 'Mensagem aceita indisponível no outro aparelho';
+  end if;
+  perform public.lab_reader_social('block',jsonb_build_object('player',b_public));
+  if jsonb_array_length(public.lab_reader_social('inbox','{}')->'conversations')<>0 then
+    raise exception 'Bloqueio não encerrou a conversa';
+  end if;
+  perform public.lab_reader_social('unblock',jsonb_build_object('player',b_public));
+  if jsonb_array_length(public.lab_reader_social('inbox','{}')->'conversations')<>0 then
+    raise exception 'Desbloqueio reabriu conversa sem aceite';
+  end if;
+end
+$social_test$;
+rollback;
