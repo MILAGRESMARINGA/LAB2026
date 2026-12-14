@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {
   createStudyGenerateHandler,
   buildStudyPrompt,
+  buildTheologicalReviewPrompt,
   selectVerifiedChapters,
   validateGeneratedStudy,
   DEFAULT_MODEL,
@@ -98,7 +99,10 @@ function handlerFor(repository, provider) {
   return createStudyGenerateHandler({
     authenticate: async () => ({ id: "user-123" }),
     repository,
-    provider,
+    provider: provider ? {
+      async review() { return approvedReview; },
+      ...provider,
+    } : provider,
   });
 }
 
@@ -337,7 +341,7 @@ test("prompt separates interpretation from tradition, corrects facts, and protec
   assert.match(prompt, /nunca bloqueia a leitura diária/);
   assert.match(prompt, /nenhuma obra humana foi recuperada aqui/);
   assert.match(prompt, /"separate_chapter_refs":\["19:1"\]/);
-  assert.equal(STUDY_CONTENT_VERSION, "2026-10-ai-v2");
+  assert.equal(STUDY_CONTENT_VERSION, "2026-12-ai-v3-reviewed");
 });
 
 
@@ -362,3 +366,70 @@ test("reviewed narrative units remain connected without turning adjacency into t
   assert.deepEqual(studyConnectionPolicy(["1:15", "1:16"]).connections, []);
   assert.deepEqual(studyConnectionPolicy(["1:6", "1:7", "43:3"]).separate_chapter_refs, ["43:3"]);
 });
+
+const approvedReview = {
+  biblical_support: true,
+  editorial_fidelity: true,
+  interpretation_boundaries: true,
+  pastoral_application: true,
+};
+
+test("the independent review sees the retrieved passages and the exact candidate before publication", async () => {
+  let reviewed = false;
+  const candidate = validContent();
+  const {repository} = fakeRepository({
+    async publish(args) {
+      assert.equal(reviewed, true);
+      assert.equal(args.content, candidate);
+      return {status: "published"};
+    },
+  });
+  const result = await handlerFor(repository, {
+    available: true,
+    async generate() { return candidate; },
+    async review({prompt}) {
+      assert.equal(prompt, buildTheologicalReviewPrompt(prepared, selectVerifiedChapters(prepared).value, candidate));
+      assert.match(prompt, /A mera existência da referência não prova a interpretação/);
+      assert.match(prompt, /No princípio criou Deus/);
+      assert.ok(prompt.includes(candidate.exegesis));
+      reviewed = true;
+      return approvedReview;
+    },
+  })(request());
+  assert.equal(result.status, 200);
+  assert.equal(reviewed, true);
+});
+
+test("valid verse references do not bypass a negative or malformed review", async () => {
+  for (const review of [
+    {...approvedReview, biblical_support: false},
+    {...approvedReview, editorial_fidelity: false},
+    {...approvedReview, editorial_fidelity: "true"},
+    {...approvedReview, extra: true},
+    null,
+  ]) {
+    const {repository, calls} = fakeRepository();
+    const result = await handlerFor(repository, {
+      available: true,
+      async generate() { return validContent(); },
+      async review() { return review; },
+    })(request());
+    assert.equal(result.status, 502);
+    assert.equal(result.body.error, "study_theological_review_failed");
+    assert.equal(calls.publish, 0);
+    assert.equal(calls.fail, 1);
+  }
+});
+
+test("review service failure releases the reservation and does not publish", async () => {
+  const {repository, calls} = fakeRepository();
+  const result = await handlerFor(repository, {
+    available: true,
+    async generate() { return validContent(); },
+    async review() { throw new Error("timeout"); },
+  })(request());
+  assert.equal(result.status, 503);
+  assert.equal(calls.publish, 0);
+  assert.equal(calls.fail, 1);
+});
+

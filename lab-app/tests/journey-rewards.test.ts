@@ -22,8 +22,10 @@ describe("Trilha de desafios e Talentos",()=>{
   expect(html).toContain("Gênesis 1");
   expect(html).toContain("Salmos 1");
   expect(html).toContain("João 1");
-  expect(html).toContain("Etapa 1, Atual");
-  expect(html).toContain("Percurso interativo de 1 a 365");
+  expect(html).toContain('data-layout="trail"');
+  expect(html).not.toContain("Continuar caminhada");
+  expect(html).toContain("data-trail-day");
+  expect(html).toContain('data-trail-day="7"');
   expect(html).not.toContain("lab-quest-steps");
   expect(html).not.toContain("lab-quest-feature");
   expect(html).not.toContain("Presente devocional");
@@ -32,15 +34,17 @@ describe("Trilha de desafios e Talentos",()=>{
   const html=renderToStaticMarkup(createElement(ChallengeJourney,{
    plan,game:null,totalXP:0,preview:true,onStart:()=>{}
   }));
-  expect(html).toContain("Etapa 1");
-  expect(html).toContain("0/3 capítulos");
+  expect(html).toContain('data-trail-day="1"');
+  expect(html).toContain('data-layout="trail"');
+  expect(html).not.toContain("XP extra");
  });
  it("indica conclusão confirmada e não permite antecipar a etapa",()=>{
   const completedGame={...game,checked:plan[0].chapters.map(ch=>ch.id),completed_days:1,best_days:1,total_xp:30};
   const html=renderToStaticMarkup(createElement(ChallengeJourney,{
    plan,game:completedGame,totalXP:30,onStart:()=>{}
   }));
-  expect(html).toContain("Próxima etapa: amanhã");
+  expect(html).toContain("Concluído. Próxima etapa amanhã.");
+  expect(html).not.toContain('data-testid="trail-read"');
   expect(html).not.toContain("INICIAR LEITURA");
  });
  it("na conclusão de 365 dias a coroa não libera nova leitura sem ação voluntária",()=>{
@@ -48,10 +52,10 @@ describe("Trilha de desafios e Talentos",()=>{
   const html=renderToStaticMarkup(createElement(ChallengeJourney,{
    plan,game:completedGame,totalXP:11900,onStart:()=>{},onRestart:()=>{}
   }));
-  expect(html).toContain("Etapa 365");
+  expect(html).toContain('data-trail-day="365"');
   expect(html).toContain("INICIAR NOVO CICLO");
   expect(html).not.toContain("INICIAR LEITURA");
-  expect(html).toContain("Etapa 365");
+  expect(html).not.toContain('data-testid="trail-read"');
  });
  it("converte somente sequência confirmada em marcos visuais, sem XP extra",()=>{
   expect(earnedTalentMilestones(0)).toBe(0);

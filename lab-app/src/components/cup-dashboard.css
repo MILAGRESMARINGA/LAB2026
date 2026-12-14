@@ -1,0 +1,10 @@
+.cup .cup-leaders {min-width:0; color:var(--ink); overflow-wrap:anywhere}
+.cup .cup-leaders .cup-leaders-filter {width:100%; color:var(--accent); font-size:16px}
+.cup .cup-leaders dl {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); margin:12px 0; gap:8px}
+.cup .cup-leaders dl div {display:flex; flex-direction:column-reverse; justify-content:center; background:var(--surface); border:1px solid var(--edge); border-radius:15px; padding:12px}
+.cup .cup-leaders dt {color:var(--subtle); font-size:15px; line-height:1.2}
+.cup .cup-leaders dd {margin:0; color:var(--accent); font-size:clamp(22px,6vw,30px); font-weight:800; font-variant-numeric:tabular-nums}
+.cup .cup-leaders nav {display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); align-items:center; gap:8px; margin-top:12px}
+.cup .cup-leaders button {min-height:46px; padding-inline:5px; white-space:normal; overflow-wrap:anywhere}
+.cup .cup-leaders-fields,.cup .cup-leaders-fields label {display:grid; grid-template-columns:minmax(0,1fr); gap:8px}
+.cup .cup-leaders-fields select {display:block; width:100%; min-width:0; text-overflow:ellipsis}

@@ -2,6 +2,16 @@ import React from "react";
 import {createRoot} from "react-dom/client";
 import App from "./App";
 import "./style.css";
+import "./components/atlas-shell.css";
+import "./components/atlas-live.css";
+import "./components/journey-home.css";
+import "./components/appearance.css";
+import "./components/ranking.css";
+import "./components/theme-surfaces.css";
+import {initializeAppearance} from "./components/Appearance";
+import {captureCupInvite} from "./features/cup";
+initializeAppearance();
+captureCupInvite();
 createRoot(document.getElementById("root")!).render(<React.StrictMode><App/></React.StrictMode>);
 
 // Cache only the public application shell. User data and Bible API remain network-only.

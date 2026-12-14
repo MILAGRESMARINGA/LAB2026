@@ -17,7 +17,7 @@ export function authErrorMessage(error:unknown):string{
  const raw=error instanceof Error?error.message:String(error);
  if(/Invalid login credentials/i.test(raw))return "E-mail ou senha incorretos. Confira seus dados ou recupere sua senha.";
  if(/Email not confirmed/i.test(raw))return "Confirme seu e-mail antes de entrar. Verifique também a pasta de spam.";
- if(/token.*expired|expired.*token|otp_expired|otp.*expired/i.test(raw))return "O código ou link expirou. Solicite um novo e-mail.";
+ if(/token.*expired|expired.*token|otp_expired|otp.*expired/i.test(raw))return "Código ou link inválido, expirado ou já utilizado. Confira o último e-mail ou solicite outro.";
  if(/token.*invalid|invalid.*token|invalid.*otp|otp.*invalid|token.*not.found/i.test(raw))return "Código inválido ou já utilizado. Solicite outro e-mail, se necessário.";
  if(/already registered|already exists/i.test(raw))return "Não foi possível concluir a solicitação. Se este e-mail já estiver cadastrado, entre ou recupere a senha.";
  if(/rate limit|too many requests|over_email_send_rate_limit/i.test(raw))return "Muitas tentativas em pouco tempo. Aguarde alguns minutos e tente novamente.";
@@ -79,12 +79,13 @@ export async function updateAccountPassword(password:string):Promise<void>{
 }
 
 /** Manual OTP fallback for email links opened in another browser or PWA context. */
+export const validEmailCode=(value:string)=>/^\d{6,10}$/.test(value);
 export async function verifyEmailCode(email:string,code:string,type:"email"|"recovery"){
  if(!supabase)throw Error("Supabase não configurado");
  const clean=normalizedEmail(email);
  const token=code.replace(/\s|-/g,"");
  if(!validEmail(clean))throw Error("Informe um e-mail válido.");
- if(!/^\d{6}$/.test(token))throw Error("Informe o código de seis dígitos recebido por e-mail.");
+ if(!validEmailCode(token))throw Error("Informe o código completo de 6 a 10 dígitos recebido por e-mail.");
  const {data,error}=await supabase.auth.verifyOtp({email:clean,token,type});
  if(error)throw error;
  if(!data.session)throw Error("O código não criou uma sessão válida. Solicite um novo e-mail.");

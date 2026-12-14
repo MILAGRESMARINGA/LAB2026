@@ -1,0 +1,15 @@
+.cup .cg-pane,.cup .cg-pane :is(fieldset,article,details[open],label){
+ display:grid;gap:10px;min-width:0;max-width:100%;overflow-wrap:anywhere
+}
+.cup .cg-pane fieldset{padding:0;margin:0;border:0}
+.cup .cg-pane .cg-item{border-radius:16px;border:1px solid var(--edge);padding:12px;background:var(--surface);color:var(--ink)}
+.cup .cg-pane :is(small,p){font-size:15px;line-height:1.4;color:var(--subtle);margin:0}
+.cup .cg-pane :is(button,summary,a){white-space:normal;min-height:46px;overflow-wrap:anywhere}
+.cup .cg-pane :is(summary,a){display:flex;align-items:center;justify-content:center;background:var(--panel);color:var(--accent);border:1px solid var(--edge);border-radius:12px;cursor:pointer;font-weight:750}
+.cup .cg-pane summary::after{content:"＋";margin-left:.5em}
+.cup .cg-pane details[open] summary::after{content:"−"}
+.cup .cg-pane details>*+*{margin-top:8px}
+.cup .cg-pane :is(select,input,textarea){width:100%;min-width:0;max-width:100%;font-size:16px}
+.cup .cg-pane textarea{font-family:inherit;padding:12px;background:var(--surface);color:var(--ink);border:1px solid var(--edge);border-radius:12px}
+.cup .cg-pane .cg-line{display:flex;align-items:center;gap:6px;justify-content:space-between;flex-wrap:wrap}
+.cup .cg-pane .cg-line button{flex:1;min-width:0;padding-inline:5px}

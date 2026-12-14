@@ -1,0 +1,40 @@
+.ranking-demo { display: grid; gap: .8rem; min-width: 0; }
+.ranking-demo-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: .7rem; flex-wrap: wrap; }
+.ranking-demo-heading h2 { margin-block: .35rem; }
+.ranking-demo-badge {
+ display: inline-flex; justify-self: start; align-items: center; gap: .35rem; margin: 0;
+ border-radius: 999px; background: var(--pill); color: var(--accent);
+ padding: .3rem .65rem; font-size: .85rem; font-weight: 700;
+}
+.ranking-demo-badge svg { width: 1rem; height: 1rem; }
+.ranking-demo .cup-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ranking-demo .cup-filters label { display: grid; gap: .3rem; min-width: 0; font-size: .9rem; font-weight: 650; }
+.ranking-demo select { width: 100%; min-width: 0; }
+.ranking-demo-check { display: flex; align-items: center; gap: .5rem; min-height: 44px; }
+.ranking-demo .ranking-demo-check input { width: 1.15rem; min-height: auto; height: 1.15rem; }
+.cup .rank-reader-link {
+ text-align: start; padding: .4rem 0; min-height: 44px; border: 0; border-radius: 4px;
+ background: transparent; box-shadow: none; font-weight: 750; color: inherit;
+ overflow-wrap: anywhere; text-underline-offset: .2em;
+}
+.cup .rank-reader-link:hover, .cup .rank-reader-link:focus-visible { text-decoration: underline; }
+.ranking-demo-profile {
+ color: var(--text); background: var(--surface); border: 1px solid var(--edge);
+ border-radius: 18px; max-width: min(32rem, calc(100vw - 2rem)); padding: 1rem;
+ max-height: 85dvh; overflow: auto;
+}
+.ranking-demo-profile::backdrop { background: rgb(0 0 0 / .65); }
+.ranking-demo-totals, .ranking-demo-week {
+ display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: .3rem; padding: 0; list-style: none;
+}
+.ranking-demo-week li {
+ display: grid; place-items: center; min-height: 2rem; border: 1px solid var(--edge); border-radius: .55rem;
+}
+.ranking-demo-week li[data-read="true"] { background: var(--pill); color: var(--accent); font-weight: 800; }
+.ranking-demo-totals div {
+ display: grid; gap: .2rem; padding: .55rem .2rem; border: 1px solid var(--edge); border-radius: .7rem; text-align: center;
+}
+.ranking-demo-totals dt { font-size: .75rem; color: var(--subtle); overflow-wrap: anywhere; }
+.ranking-demo-totals dd { margin: 0; font-size: 1.1rem; font-weight: 700; }
+.ranking-demo-affiliations { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .4rem .75rem; }
+.ranking-demo-affiliations dd { margin: 0; overflow-wrap: anywhere; }

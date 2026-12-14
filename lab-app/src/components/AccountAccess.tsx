@@ -2,7 +2,7 @@ import {useId,useState} from "react";
 import {ArrowLeft,CheckCircle2,Eye,EyeOff,KeyRound,LogIn,Mail,UserRound,Users,UserPlus} from "lucide-react";
 import {
  authErrorMessage,requestPasswordReset,resendSignUpConfirmation,
- signIn,signUp,verifyEmailCode,validateRegistration,type RegistrationMode
+ signIn,signUp,validEmailCode,verifyEmailCode,validateRegistration,type RegistrationMode
 } from "../features/auth";
 import {supabase} from "../lib/supabase";
 import {recoveryAfterOtpPath} from "../lib/auth-urls";
@@ -60,7 +60,7 @@ export function AccountAccess({initialMode="login",preferredMode="individual",ti
   finally{setBusy(false)}
  };
  const confirmCode=async()=>{
-  if(busy||!/^\d{6}$/.test(otpCode.trim()))return;
+  if(busy||!validEmailCode(otpCode))return;
   setBusy(true);setError("");setMessage("");
   try{
    await verifyEmailCode(email,otpCode,mode==="reset"?"recovery":"email");
@@ -78,7 +78,7 @@ export function AccountAccess({initialMode="login",preferredMode="individual",ti
  const resend=async()=>{
   if(busy)return;
   setBusy(true);setError("");setMessage("");
-  try{if(mode==="reset")await requestPasswordReset(email);else await resendSignUpConfirmation(email);setMessage("Solicitação recebida. Se a conta precisar de confirmação e o envio estiver disponível, confira a caixa de entrada e o spam. Se já usa o LABGAME, tente entrar ou recuperar a senha.")}
+  try{if(mode==="reset")await requestPasswordReset(email);else await resendSignUpConfirmation(email);setOtpCode("");if(mode==="reset"){setMessage("Se a conta existir, confira o último e-mail de recuperação e a pasta de spam.");return;}setMessage("Solicitação recebida. Se a conta precisar de confirmação e o envio estiver disponível, confira a caixa de entrada e o spam. Se já usa o LABGAME, tente entrar ou recuperar a senha.")}
   catch(e){setError(authErrorMessage(e))}
   finally{setBusy(false)}
  };
@@ -94,11 +94,11 @@ export function AccountAccess({initialMode="login",preferredMode="individual",ti
    <CheckCircle2 size={45}/>
    <h3>{mode==="reset"?"Recupere sua senha":"Confira seu e-mail"}</h3>
    <p>{mode==="reset"?"Se o endereço estiver cadastrado, enviamos instruções para":"Se este for um cadastro novo, as instruções de confirmação poderão ser enviadas para"} <strong>{email.trim().toLowerCase()}</strong>. Confira a caixa de entrada e a pasta de spam.</p>
-   <p>Se receber um código de seis dígitos, digite-o abaixo. Uma confirmação não é enviada novamente para contas já ativadas.</p>
+   <p>Se o e-mail incluir um código, cole todos os dígitos aqui (6 a 10). {mode==="signup"&&"Use a senha que você criou no cadastro. Ela não é enviada por e-mail."}</p>
    <form className="account-code-form" onSubmit={e=>{e.preventDefault();void confirmCode()}}>
     <label htmlFor={prefix+"otp"}>Código recebido por e-mail</label>
-    <input id={prefix+"otp"} type="text" inputMode="numeric" autoComplete="one-time-code" pattern="[0-9]{6}" maxLength={6} placeholder="000000" value={otpCode} onChange={e=>setOtpCode(e.target.value.replace(/\D/g,"").slice(0,6))}/>
-    <button className="primary-cta" type="submit" disabled={busy||otpCode.length!==6}>{mode==="reset"?"VALIDAR CÓDIGO E TROCAR SENHA":"VALIDAR CÓDIGO DE CONFIRMAÇÃO"}</button>
+    <input id={prefix+"otp"} type="text" inputMode="numeric" autoComplete="one-time-code" pattern="[0-9]{6,10}" required placeholder="Código" value={otpCode} onChange={e=>setOtpCode(e.target.value.replace(/[\s-]/g,""))}/>
+    <button className="primary-cta" type="submit" disabled={busy||!validEmailCode(otpCode)}>{mode==="reset"?"VALIDAR CÓDIGO E TROCAR SENHA":"VALIDAR CÓDIGO DE CONFIRMAÇÃO"}</button>
    </form>
    <button type="button" className="secondary-cta" disabled={busy} onClick={()=>void resend()}><Mail size={17}/> REENVIAR E-MAIL</button>
    <button type="button" className="subtle-button" onClick={()=>changeMode("login")}>JÁ TENHO CONTA · ENTRAR <LogIn size={17}/></button>
