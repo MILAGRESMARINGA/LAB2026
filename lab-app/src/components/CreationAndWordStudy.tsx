@@ -60,7 +60,8 @@ export function CreationAndWordStudy() {
           Repare em três pistas: o princípio, a criação e a luz. Gênesis começa com Deus
           criando e chamando a luz à existência. João retoma a abertura de Gênesis, afirma
           que tudo foi criado por meio da Palavra e apresenta a vida que está nela como luz
-          para as pessoas. João usa a imagem da luz para falar de quem Jesus é para nós.
+          para as pessoas. Em Gênesis, a luz ilumina o mundo criado. Em João, a imagem da luz
+          nos ajuda a entender como Jesus revela Deus ao mundo.
         </p>
         <p>
           <strong>Guarde esta ideia.</strong> Aquele por meio de quem tudo foi criado veio
@@ -96,6 +97,12 @@ export function CreationAndWordStudy() {
       <details aria-label="Fontes do estudo">
         <summary>Fontes para aprofundar</summary>
         <ul>
+          <li>
+            Donald C. Stamps (ed. geral).{" "}
+            <a href="https://files.tyndale.com/thpdata/firstchapters/978-1-61970-148-9.pdf#page=16">
+              Fire Bible (ESV), notas de Gênesis 1 e artigo “Creation”
+            </a>. Amostra editorial, 2014, p. 4–8.
+          </li>
           <li>
             Justin Michael Reed.{" "}
             <a href="https://www.workingpreacher.org/commentaries/narrative-lectionary/creation-by-the-word/commentary-on-genesis-11-24a-8">
