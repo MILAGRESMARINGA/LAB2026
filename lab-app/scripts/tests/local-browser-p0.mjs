@@ -101,6 +101,14 @@ async function checkRanking(page){
  }));
  const groups="**/rest/v1/reading_groups?*";
  const scores=/\/rest\/v1\/rpc\/lab_(?:game_group|v2_group)_ranking(?:\?.*)?$/;
+ const cupHome=/\/rest\/v1\/rpc\/lab_cup(?:\?.*)?$/;
+ await page.route(cupHome,async route=>{
+  if(route.request().postDataJSON()?.p_action!=="home")return route.fallback();
+  const response=await route.fetch();
+  if(!response.ok())return route.fulfill({response});
+  const home=await response.json();
+  await route.fulfill({response,json:{...home,groups:[{id:group.id,name:group.name}]}});
+ });
  await page.route(groups,r=>r.fulfill(data([group])));
  await page.route(scores,r=>r.fulfill(data(readers)));
  await selectTab(page,"Ranking");
@@ -161,6 +169,7 @@ async function checkRanking(page){
  await page.getByRole("button",{name:"Ativar modo Noite"}).click();
  await page.unroute(scores);
  await page.unroute(groups);
+ await page.unroute(cupHome);
  console.log("PASS: Ranking pagination, day and night, 320px layout and saved preference");
 }
 async function checkAtlas(page,screen){
