@@ -45,7 +45,7 @@ async function cupSmoke(page){
  await photo("world");
  await click("Comunidade");
  await rank.getByLabel("Classificação",{exact:true}).selectOption("church");
- await click("Igreja e GCs");
+ await click("Igrejas e grupos");
  await rank.getByText("Localizar igreja").waitFor();
  await photo("church");
  await click("Voltar");
@@ -78,7 +78,7 @@ async function checkRanking(page){
  const rank=page.getByRole("region",{name:"Ranking",exact:true});
  const classic=async()=>{
   await rank.getByRole("button",{name:"Mais opções"}).click();
-  await rank.getByRole("button",{name:/Ranking clássico/}).click();
+  await rank.getByRole("button",{name:/Ranking de leitura do grupo/}).click();
  };
  await classic();
  const next=rank.getByRole("button",{name:"Próxima"});
@@ -226,7 +226,7 @@ try{
  await enter(page,secondEmail);
  assert.equal(await page.getByText(email,{exact:true}).count(),0);
  await second.getByRole("button",{name:"Ativar modo Dia"}).click();
- for(const [tab,selector] of [["Estudos",".study-tile, .study-roadmap, .bibleproject-section"],["Bíblia",".bible-library"],["GCs",".group-forms, .gc-league, .game-panel"],["Perfil",".ps-section"],["Jornada",".vt-week"]]){
+ for(const [tab,selector] of [["Estudos",".study-tile, .study-roadmap, .bibleproject-section"],["Bíblia",".bible-library"],["Grupos",".group-forms, .gc-league, .game-panel"],["Perfil",".ps-section"],["Jornada",".vt-week"]]){
   await selectTab(second,tab);
   await second.locator(selector).first().waitFor({timeout:5500});
   await checkTheme(second,tab,true,[selector]);

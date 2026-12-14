@@ -6,7 +6,7 @@ export const MAIN_TABS=[
  {id:'ranking',label:'Ranking',icon:Trophy},
  {id:'studies',label:'Estudos',icon:Library},
  {id:'bible',label:'Bíblia',icon:BookOpen},
- {id:'groups',label:'GCs',icon:Users},
+ {id:'groups',label:'Grupos',icon:Users},
  {id:'profile',label:'Perfil',icon:UserRound}
 ] as const;
 export type NavigationTab=typeof MAIN_TABS[number]['id']|'help'|'support';

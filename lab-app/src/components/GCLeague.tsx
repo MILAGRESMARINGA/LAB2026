@@ -56,13 +56,13 @@ export function GCLeague({userId,groups,onGroupsChange}:Props){
   try{
    await setGCCompetition(id,opt);
    await onGroupsChange();
-   setMessage(opt?"GC inscrito na liga de constância.":"GC retirado da liga.");
+   setMessage(opt?"Grupo inscrito na liga de constância.":"Grupo retirado da liga.");
   }catch(e){setMessage(errorText(e))}
   finally{setBusy(false)}
  };
- return <section className="gc-league" aria-label="Competição entre grupos de crescimento">
+ return <section className="gc-league" aria-label="Competição entre grupos de leitura">
   <div className="gc-league-heading"><div className="gc-league-icon"><Trophy size={25}/></div>
-   <div><span className="eyebrow">LIGA DE GRUPOS DE CRESCIMENTO</span><h2>Liga de constância</h2><p>GC é a nomenclatura para Grupo de Crescimento: pode ser uma célula, um pequeno grupo ou outra forma de reunir pessoas, como um grupo de família ou uma igreja pequena ou grande. Qualquer grupo cadastrado pode participar, respeitando os critérios de consentimento e elegibilidade.</p><p>Resultados coletivos dos últimos sete dias. Grupos maiores não ganham vantagem somente pelo tamanho.</p></div>
+   <div><span className="eyebrow">LIGA DE GRUPOS DE LEITURA</span><h2>Liga de constância</h2><p>O grupo pode ser uma célula, um pequeno grupo, um grupo de crescimento ou um grupo familiar. Qualquer grupo cadastrado pode participar, respeitando os critérios de consentimento e elegibilidade.</p><p>Resultados coletivos dos últimos sete dias. Grupos maiores não ganham vantagem somente pelo tamanho.</p></div>
   </div>
   {aggregateNotice&&<aside className="gc-aggregate-notice" role="status">
    <Bell size={20} aria-hidden="true"/><div><strong>{GC_AGGREGATE_NOTICE_COPY.title}</strong>

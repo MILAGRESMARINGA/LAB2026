@@ -29,7 +29,7 @@ describe("Ranking privado",()=>{
    expect(host.textContent).toContain("Leitor B");
    expect(host.textContent).toContain("72 XP");
    expect(host.textContent).not.toContain("Leitor A");
-   const button=Array.from(host.querySelectorAll("button")).find(b=>b.textContent==="Liga de GCs")!;
+   const button=Array.from(host.querySelectorAll("button")).find(b=>b.textContent==="Liga de grupos")!;
    await act(async()=>button.click());
    expect(host.textContent).not.toContain("Leitor B");
    expect(league).not.toHaveBeenCalled();
@@ -64,7 +64,7 @@ describe("Paginação da classificação",()=>{
    await act(async()=>{select.value="B";select.dispatchEvent(new Event("change",{bubbles:true}))});
    expect(rows()[0].textContent).toContain("#1Nome 25");
    expect(host.querySelector("nav")).toBeNull();
-   await click("Liga de GCs");
+   await click("Liga de grupos");
    expect(rows()[0].textContent).toContain("#3Grupo 12");
    await click("Próxima");
    expect(rows()[0].textContent).toContain("#"+(size+3)+"Grupo ");
