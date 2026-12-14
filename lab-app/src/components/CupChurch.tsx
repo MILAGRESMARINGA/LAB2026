@@ -187,7 +187,7 @@ export function CupChurch({onChange,initialTab="church"}:{onChange:()=>void;init
  }
  function groupCard(g:Group){
   return <><strong>{g.name}</strong>
-   <p>{g.linked?g.church_name??home.church??"Grupo da igreja":"Grupo independente"}</p>
+   <p>{g.linked?g.church_name??home?.church??"Grupo da igreja":"Grupo independente"}</p>
    <p>{g.count} {g.count===1?"participante":"participantes"} · {g.league?"Na liga":"Fora da liga"}</p>
    {g.pending&&<p>Protocolo do pedido de vínculo · {g.protocol}</p>}
    {g.linked&&<p>Líder {g.owner??"não informado"} · {g.coordinator?"Coordenação de "+g.coordinator:"Sem coordenador"}</p>}
