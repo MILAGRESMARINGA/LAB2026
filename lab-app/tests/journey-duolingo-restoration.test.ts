@@ -20,10 +20,12 @@ describe("Jornada integrada ao atlas",()=>{
   const start=vi.fn();
   const click=async(selector:string)=>act(async()=>{container.querySelector<HTMLButtonElement>(selector)!.click()});
   try{
+   localStorage.setItem("labgame.journey.layout.v1","atlas");
    await act(async()=>{root.render(React.createElement(ChallengeJourney,{
     plan:createGamePlan(),game:null,totalXP:0,preview:true,onStart:start
    }))});
    expect(container.querySelector('[data-layout="trail"]')).not.toBeNull();
+   expect(container.querySelector(".vt-read")).not.toBeNull();
    expect(container.querySelectorAll('[data-trail-day]')).toHaveLength(7);
    expect(container.querySelector('.journey-world')).toBeNull();
    await click('[data-testid="switch-atlas"]');
@@ -52,6 +54,7 @@ describe("Jornada integrada ao atlas",()=>{
     if(original)Object.defineProperty(proto,key,original);
     else Reflect.deleteProperty(proto,key);
    });
+   localStorage.removeItem("labgame.journey.layout.v1");
    vi.unstubAllGlobals();
   }
  });

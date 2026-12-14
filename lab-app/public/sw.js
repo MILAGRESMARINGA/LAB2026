@@ -1,5 +1,5 @@
 /* Offline shell only. No Supabase API, Bible text, auth, or personal progress is cached. */
-const CACHE="labgame-app-shell-v1";
+const CACHE="labgame-app-shell-v2";
 const PREFIX="labgame-app-shell-";
 self.addEventListener("install",event=>{
  event.waitUntil((async()=>{
@@ -45,7 +45,7 @@ self.addEventListener("fetch",event=>{
  }
  if(request.mode==="navigate"){
   event.respondWith((async()=>{
-   try{const online=await fetch(request);
+   try{const online=await fetch(request,{cache:"no-cache"});
     if(online.ok&&url.pathname==="/"){const cache=await caches.open(CACHE);await cache.put("/",online.clone());}
     return online;
    }catch(e){

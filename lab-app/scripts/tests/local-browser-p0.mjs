@@ -196,6 +196,7 @@ async function checkRanking(page){
  console.log("PASS: Ranking pagination, day and night, 320px layout and saved preference");
 }
 async function checkAtlas(page,screen){
+ await page.evaluate(()=>localStorage.setItem("labgame.journey.layout.v1","atlas"));
  await selectTab(page,"Jornada");
  const trail=page.getByRole("region",{name:"Trilha de leitura",exact:true});
  await trail.waitFor();
@@ -225,8 +226,10 @@ async function checkAtlas(page,screen){
  await page.getByRole("dialog",{name:"Meus baús"}).getByText("0 de 66 livros completos").waitFor();
  await page.getByRole("button",{name:"Fechar",exact:true}).click();
  await page.screenshot({path:"/tmp/labgame-ux/atlas-"+screen+".png"});
- await page.getByRole("button",{name:"Ver trilha",exact:true}).click();
+ await page.reload({waitUntil:"domcontentloaded"});
+ await selectTab(page,"Jornada");
  await trail.waitFor();
+ assert.equal(await page.locator(".journey-world").count(),0,"Reloading must return to the trail even after exploring the map");
  await page.getByTestId("trail-read").waitFor();
  await selectTab(page,"Perfil");
 }
