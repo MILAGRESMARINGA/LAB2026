@@ -80,7 +80,7 @@ export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRea
     <span className="vt-face"><BookOpen aria-hidden="true" size={23}/>{readLabel||"Ler agora"}</span>
    </TrailButton>:<p className="vt-notice" role="status">{complete?<CheckCircle2 aria-hidden="true"/>:<LockKeyhole aria-hidden="true"/>}{notice}</p>}
    {canRead&&stage===1&&!timing&&<p className="vt-tip">{preview
-    ?"Toque em Ler agora para entrar e fazer sua primeira leitura."
+    ?"Toque em Ler agora para testar sua primeira conquista."
     :timedRules?"O prazo começa ao ativar a leitura. Confirme cada capítulo ao terminar."
     :"Abra a leitura e confirme cada capítulo ao terminar."}</p>}
    {timing&&<JourneyTimer timing={timing}/>}

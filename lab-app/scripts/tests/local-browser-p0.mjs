@@ -278,6 +278,13 @@ try{
  const page=await browser.newPage({viewport:{width:1380,height:900}});
  page.setDefaultTimeout(20000);
  await page.goto("http://127.0.0.1:5173/",{waitUntil:"domcontentloaded"});
+ await page.getByRole("button",{name:"COMEÇAR MINHA JORNADA"}).click();
+ await page.getByTestId("trail-read").click();
+ const trial=page.getByRole("region",{name:"Primeira conquista simulada"});
+ for(let chapter=0;chapter<3;chapter++)await trial.getByRole("button",{name:"Simular confirmação"}).click();
+ await trial.getByRole("heading",{name:"Primeira conquista!"}).waitFor();
+ await trial.getByRole("button",{name:"Começar minha leitura"}).click();
+ await page.getByRole("heading",{name:"Sua jornada individual"}).waitFor();
  await page.getByRole("navigation",{name:"Menu LABGAME"})
   .getByRole("button",{name:"Perfil"}).click();
  await page.getByLabel("E-mail",{exact:true}).fill(email);

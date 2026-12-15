@@ -1,4 +1,5 @@
 import {useEffect,useState} from "react";
+import {GCReaderFollowup} from "./GCReaderFollowup";
 import {cup} from "../features/cup";
 import "./cup-dashboard.css";
 
@@ -12,8 +13,8 @@ type Report={
 const blank:Filters={church:"",coord:"",group:""};
 const format=new Intl.NumberFormat("pt-BR");
 
-export function CupDashboard(){
- const [filters,setFilters]=useState<Filters>(blank);
+export function CupDashboard({initialGroup=""}:{initialGroup?:string}={}){
+ const [filters,setFilters]=useState<Filters>(()=>({...blank,group:initialGroup}));
  const [page,setPage]=useState(0);
  const [report,setReport]=useState<Report|null>(null);
  const [failed,setFailed]=useState(false);
@@ -65,6 +66,7 @@ export function CupDashboard(){
    <p>{!totals?"Os resultados ficam visíveis a partir de três inscritos.":page===0?
     "Cada inscrito ativo conta uma vez, mesmo em mais de um GC.":
     "Dias por pessoa desde a adesão neste ano. A meta de 100% considera GCs com ao menos três inscritos."}</p>
+   {page===0&&filters.group&&<GCReaderFollowup key={filters.group} groupId={filters.group}/>}
    <nav aria-label="Páginas do painel">
     <button type="button" disabled={page===0} onClick={()=>setPage(0)}>Anterior</button>
     <span>{page+1} de 2</span>
