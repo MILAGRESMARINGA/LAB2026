@@ -794,3 +794,76 @@ begin
 end
 $existing_group_church_link$;
 rollback;
+
+\echo group_entry_and_followup.sql
+begin;
+do $group_entry_and_followup$
+declare
+ gc uuid:=gen_random_uuid();
+ leader_id uuid:=gen_random_uuid();
+ newcomer uuid;
+ actor uuid;
+ n int;
+ today date:=lab_cup.today();
+ starts date:=today-7;
+ board_before record;
+ board_after record;
+ local_score numeric;
+ global_score numeric;
+ result jsonb;
+ newcomer_row jsonb;
+begin
+ insert into auth.users(id) values(leader_id);
+ insert into public.reading_groups(id,owner_id,name,competition_opt_in,independent_open) values(gc,leader_id,'GC de Teste - 20 + 20',true,true);
+ for n in 1..20 loop
+  actor:=case when n=1 then leader_id else gen_random_uuid() end;
+  if n<>1 then insert into auth.users(id) values(actor); end if;
+  insert into public.reading_group_members(group_id,user_id,role,joined_at) values(gc,actor,case when n=1 then 'leader' else 'member' end,(today-12)::timestamp at time zone 'America/Sao_Paulo')
+   on conflict(group_id,user_id) do update set joined_at=excluded.joined_at;
+  insert into lab_cup.players(user_id,alias,country,joined_at) values(actor,'Original '||lpad(n::text,2,'0')||' '||left(gc::text,4),'BR',(today-12)::timestamp at time zone 'America/Sao_Paulo');
+  if n=2 then
+   insert into public.lab_game_runs(user_id,started_on,status,completed_days) values(actor,today-6,'active',7);
+  end if;
+ end loop;
+ select * into strict board_before from lab_cup.collective(starts,today,'gc') where entity_id=gc;
+ if board_before.members<>20 then raise exception 'Elenco inicial deveria ter 20 pessoas'; end if;
+
+ for n in 1..20 loop
+  actor:=gen_random_uuid();
+  insert into auth.users(id) values(actor);
+  insert into public.reading_group_members(group_id,user_id,role,joined_at) values(gc,actor,'member',(today-2)::timestamp at time zone 'America/Sao_Paulo');
+  insert into lab_cup.players(user_id,alias,country,joined_at) values(actor,'Novo '||lpad(n::text,2,'0')||' '||left(gc::text,4),'BR',(today-2)::timestamp at time zone 'America/Sao_Paulo');
+  if n=1 then
+   newcomer:=actor;
+   insert into public.lab_game_runs(user_id,started_on,status,completed_days) values(actor,today-6,'active',7);
+  end if;
+ end loop;
+ select * into strict board_after from lab_cup.collective(starts,today,'gc') where entity_id=gc;
+ if board_after.members<>20 or board_after.score<>board_before.score then
+  raise exception 'Os 20 recém-chegados alteraram o elenco ou o placar já em disputa';
+ end if;
+ select * into strict board_after from lab_cup.collective(today,today,'gc') where entity_id=gc;
+ if board_after.members<>40 then raise exception 'O próximo elenco deveria reunir todos os 40 inscritos'; end if;
+
+ perform set_config('request.jwt.claim.sub',newcomer::text,true);
+ select b.score into strict local_score from lab_cup.board('gc','all',gc,lab_cup.start_day('all',today)) b where b.entity_id=newcomer;
+ select b.score into strict global_score from lab_cup.board('world','all',null,lab_cup.start_day('all',today)) b where b.entity_id=newcomer;
+ if local_score<>360 or global_score<>840 then raise exception 'Pontuação indevida: GC %, Global %',local_score,global_score; end if;
+ begin
+  perform public.lab_cup('dashboard_group_readers',jsonb_build_object('group',gc));
+  raise exception 'Um leitor comum abriu o acompanhamento de liderança';
+ exception when raise_exception then
+  if sqlerrm<>'Acesso restrito à liderança deste GC.' then raise; end if;
+ end;
+
+ perform set_config('request.jwt.claim.sub',leader_id::text,true);
+ result:=public.lab_cup('dashboard_group_readers',jsonb_build_object('group',gc));
+ select item into strict newcomer_row from jsonb_array_elements(result->'readers') item where item->>'name' ilike 'Novo 01 %';
+ if result->>'members'<>'40' or result->>'shared'<>'40' or jsonb_array_length(result->'readers')<>10
+   or newcomer_row->>'done'<>'3' or newcomer_row->>'possible'<>'3' then raise exception 'Acompanhamento não refletiu os dias disponíveis: %',result; end if;
+ update lab_cup.players set active=false where user_id=newcomer;
+ result:=public.lab_cup('dashboard_group_readers',jsonb_build_object('group',gc));
+ if result->>'members'<>'40' or result->>'shared'<>'39' or result::text ilike '%Novo 01 %' then raise exception 'Acompanhamento expôs um leitor sem inscrição ativa'; end if;
+end
+$group_entry_and_followup$;
+rollback;

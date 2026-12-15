@@ -115,7 +115,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
   turn(0);setDemo(false);setError("");tell("");setView(v);
   if(v!=="duels")invite(undefined);
   if(v!=="enroll")setEnrollFromIndividual(false);
-  if(v!=="church")setManageGroup(undefined);
+  if(v!=="church"&&v!=="dashboard")setManageGroup(undefined);
  }
  useEffect(()=>{
   const update=()=>resize(capacity());
@@ -172,7 +172,11 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
    </Suspense>:<>
    {view==="community"&&home.church&&<><h2>{home.church.name}</h2>{nav("church","Abrir Minha igreja",<Church/>)}</>}
    {view==="my_group"&&group&&<div className="cup-local-heading"><button type="button" onClick={()=>go("personal")}><ChevronLeft/>Meus grupos</button><h2>{group.name}</h2><p>{group.church??"Grupo independente"}</p>
-    {group.can_manage&&<button type="button" onClick={()=>{setManageGroup(group.id);go("church")}}>Gerenciar este grupo</button>}
+    <p>Seu placar neste GC conta desde o dia em que você entrou. Compare a semana ou o mês sem alterar sua etapa de leitura.</p>
+    {group.can_manage&&<>
+     <button type="button" onClick={()=>{setManageGroup(group.id);go("dashboard")}}>Acompanhar leitores</button>
+     <button type="button" onClick={()=>{setManageGroup(group.id);go("church")}}>Gerenciar este grupo</button>
+    </>}
    </div>}
    {view==="community"&&<button type="button" onClick={()=>go("personal")}><ChevronLeft/>Voltar ao Individual</button>}
    {!(listing&&missing)&&<div className="cup-filters"><Period value={period} change={v=>{season(v);turn(0)}}/></div>}
@@ -237,7 +241,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
   </div>}
   {view==="enroll"&&<Enrollment me={home.me} done={active=>{again();go(active&&enrollFromIndividual?"personal":"world");tell(active?"Inscrição confirmada.":"Você saiu das competições.")}}/>}
   {view==="church"&&<CupChurch onChange={again} initialTab={manageGroup?"groups":"church"} initialGroup={manageGroup}/>}
-  {view==="dashboard"&&<CupDashboard/>}
+  {view==="dashboard"&&<CupDashboard initialGroup={manageGroup}/>}
   {view==="awards"&&(region?<CupAwards/>:<div className="cup-stack"><p>Inscreva-se para participar das ligas e ganhar prêmios.</p>{nav("enroll","Participar do ranking",<UserRound/>)}</div>)}
   {view==="duels"&&(region?<CupDuels challenge={challenge} onChange={again}/>:<div className="cup-stack">
    <p>Inscreva-se para responder às perguntas e disputar desempates da classificação.</p>{nav("enroll","Participar do ranking",<UserRound/>)}</div>)}
