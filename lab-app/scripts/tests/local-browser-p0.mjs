@@ -206,6 +206,23 @@ async function checkAtlas(page,screen){
  assert.ok(startBox&&startBox.height>=55&&startBox.y>=0&&startBox.y+startBox.height<=page.viewportSize().height,"Daily reading must be large and visible");
  assert.equal(await page.locator("[data-trail-day]").count(),7);
  assert.equal(await page.locator(".journey-world").count(),0);
+ const current=trail.locator("button.vt-node");
+ const face=current.locator(".vt-face");
+ const startingTheme=await page.locator("html").getAttribute("data-theme");
+ for(const theme of ["day","night"]){
+  const toggle=page.getByRole("button",{name:theme==="day"?"Ativar modo Dia":"Ativar modo Noite",exact:true});
+  if(await toggle.count())await toggle.click();
+  const rest=await face.evaluate(el=>getComputedStyle(el).boxShadow);
+  assert.match(rest,/9px/,"The available stage must have depth in "+theme+" mode");
+  await current.hover();
+  await page.mouse.down();
+  await face.evaluate(el=>Promise.all(el.getAnimations().map(animation=>animation.finished)));
+  assert.notEqual(await face.evaluate(el=>getComputedStyle(el).boxShadow),rest);
+  await page.mouse.move(1,1);
+  await page.mouse.up();
+ }
+ if(startingTheme==="day")await page.getByRole("button",{name:"Ativar modo Dia",exact:true}).click();
+ assert.equal(await trail.locator(".vt-locked button.vt-node").count(),0);
  await page.screenshot({path:"/tmp/labgame-ux/trail-"+screen+".png"});
  await page.getByRole("button",{name:"Opções",exact:true}).click();
  await page.getByRole("button",{name:/Simplificado/}).click();
