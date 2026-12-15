@@ -2,16 +2,16 @@ import {useEffect,useState} from "react";
 import {ArrowLeft,CheckCircle2,Eye,EyeOff,KeyRound,Mail,ShieldCheck} from "lucide-react";
 import {supabase} from "../lib/supabase";
 import {
- PUBLIC_APP_ORIGIN,authRedirectError,authRouteFromPath,
+ accessAfterVerification,authRedirectError,authRouteFromPath,
  type AuthRoute
 } from "../lib/auth-urls";
 import {authErrorMessage,updateAccountPassword} from "../features/auth";
 
 type AuthResult="checking"|"confirmed"|"recovery"|"error";
 type VerifyType="email"|"recovery";
-const recoveryRequestUrl=PUBLIC_APP_ORIGIN+"/?auth=reset";
-const loginUrl=PUBLIC_APP_ORIGIN+"/?auth=login";
-const successUrl=PUBLIC_APP_ORIGIN+"/?auth=confirmed";
+const recoveryRequestUrl="/?auth=reset";
+const loginUrl="/?auth=login";
+
 
 /**
  * Works with Supabase's default /verify -> redirect with URL-fragment tokens,
@@ -108,7 +108,7 @@ export function AuthFlow({route}:{route:Exclude<AuthRoute,"none">}){
    {status==="confirmed"&&<>
     <h1>E-mail confirmado</h1>
     <p>A confirmação foi reconhecida. Sua conta já pode utilizar os recursos do LABGAME.</p>
-    <a className="primary-cta auth-flow-link" href={successUrl}><ShieldCheck size={18}/> IR PARA MEU PERFIL</a>
+    <a className="primary-cta auth-flow-link" href={accessAfterVerification()}><ShieldCheck size={18}/> CONTINUAR NO LABGAME</a>
    </>}
    {status==="recovery"&&!updated&&<>
     <h1>Defina sua nova senha</h1>
@@ -128,7 +128,7 @@ export function AuthFlow({route}:{route:Exclude<AuthRoute,"none">}){
    {updated&&<>
     <h1>Senha atualizada</h1>
     <p>Sua senha foi alterada com sucesso. Continue no aplicativo usando sua conta.</p>
-    <a className="primary-cta auth-flow-link" href={successUrl}>ABRIR MEU PERFIL</a>
+    <a className="primary-cta auth-flow-link" href={accessAfterVerification()}>CONTINUAR NO LABGAME</a>
    </>}
    {status==="error"&&<>
     <h1>Não conseguimos validar o link</h1>

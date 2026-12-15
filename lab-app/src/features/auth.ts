@@ -4,7 +4,7 @@ export type RegistrationResult={emailConfirmationRequired:boolean};
 export type RegistrationMode="individual"|"grupo";
 const normalizedEmail=(value:string)=>value.trim().toLowerCase();
 const validEmail=(value:string)=>/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(value);
-export function validateRegistration(name:string,email:string,password:string,confirmation:string):string|null{
+export function validateRegistration(name:string,email:string,password:string,confirmation=password):string|null{
  const clean=name.trim();
  if(clean.length<2||clean.length>60)return "Informe seu nome com 2 a 60 caracteres.";
  if(!validEmail(normalizedEmail(email)))return "Informe um e-mail válido.";
@@ -36,7 +36,7 @@ export async function signUp(email:string,password:string,displayName:string,mod
  if(!supabase)throw Error("Supabase não configurado");
  const clean=displayName.trim();
  if(clean.length<2||clean.length>60)throw Error("Informe um nome com 2 a 60 caracteres.");
- const validated=validateRegistration(clean,email,password,password);
+ const validated=validateRegistration(clean,email,password);
  if(validated)throw Error(validated);
  const {data,error}=await supabase.auth.signUp({
   email:normalizedEmail(email),

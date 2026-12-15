@@ -60,3 +60,17 @@ export function authRedirectError(search:string,hash:string):string|null{
   return "Muitas tentativas em pouco tempo. Aguarde alguns minutos e solicite outro link.";
  return "Não foi possível validar o link enviado por e-mail. Solicite um novo link.";
 }
+
+const destinationKey="labgame.auth.destination";
+export function rememberAccessDestination(tab:string){
+ try{sessionStorage.setItem(destinationKey,tab)}catch{/* Access still opens the default screen. */}
+}
+export function accessAfterVerification(){
+ let tab="";
+ try{
+  tab=sessionStorage.getItem(destinationKey)||"";
+ }catch{/* The link may have opened in another browser. */}
+ const query=new URLSearchParams({auth:"confirmed"});
+ if(/^(journey|ranking|studies|bible|groups|profile|help|support)$/.test(tab))query.set("tab",tab);
+ return "/?"+query;
+}

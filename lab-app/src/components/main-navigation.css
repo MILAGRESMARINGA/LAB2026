@@ -70,3 +70,12 @@
 @media (max-width:650px) {
  .onboarding .intro-actions .lab-intro-next {min-height:52px;flex-basis:100%;justify-content:center}
 }
+
+@media (max-width: 650px) {
+ .game-content .profile-service-menu { margin-block: 12px 16px; }
+ .game-content .group-forms { margin-block: 14px; }
+ .game-content .group-forms form { gap: 8px; }
+ .game-content .group-forms :is(input,button) { min-height: 44px; }
+ .game-content .profile-section-toolbar>button { min-height: 44px; }
+ .game-content :is(h1,h2) { overflow-wrap: anywhere; }
+}

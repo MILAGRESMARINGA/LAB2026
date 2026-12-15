@@ -42,10 +42,10 @@ async function checkMobileDock(page,selected){
   "Touch or hover on a neighbor should never show a second active tab");
 }
 async function enter(page,address){
- await selectTab(page,"Perfil");
+ await page.goto("http://127.0.0.1:5173/?tab=profile",{waitUntil:"domcontentloaded"});
  await page.getByLabel("E-mail",{exact:true}).fill(address);
  await page.getByLabel("Senha",{exact:true}).fill(password);
- await page.getByRole("button",{name:"ENTRAR NO LABGAME"}).click();
+ await page.getByRole("button",{name:"Entrar no LABGAME"}).click();
  await page.getByText(address,{exact:true}).waitFor();
 }
 // Exercise the private lists with synthetic rows only, after the real auth checks.
@@ -244,7 +244,7 @@ async function checkAtlas(page,screen){
  const face=current.locator(".vt-face");
  const startingTheme=await page.locator("html").getAttribute("data-theme");
  for(const theme of ["day","night"]){
-  const toggle=page.getByRole("button",{name:theme==="day"?"Ativar modo Dia":"Ativar modo Noite",exact:true});
+  const toggle=page.getByRole("button",{name:theme==="day"?/Ativar modo Dia$/:/Ativar modo Noite$/});
   if(await toggle.count())await toggle.click();
   const rest=await face.evaluate(el=>getComputedStyle(el).boxShadow);
   assert.match(rest,/9px/,"The available stage must have depth in "+theme+" mode");
@@ -255,7 +255,7 @@ async function checkAtlas(page,screen){
   await page.mouse.move(1,1);
   await page.mouse.up();
  }
- if(startingTheme==="day")await page.getByRole("button",{name:"Ativar modo Dia",exact:true}).click();
+ if(startingTheme==="day")await page.getByRole("button",{name:/Ativar modo Dia$/}).click();
  if(screen==="mobile"){
   await current.scrollIntoViewIfNeeded();
   const bounds=await current.boundingBox();
@@ -303,20 +303,38 @@ try{
  browser=await chromium.launch({headless:true,executablePath:process.env.LAB_BROWSER_EXECUTABLE_PATH||undefined,args:["--no-sandbox"]});
  const page=await browser.newPage({viewport:{width:1380,height:900}});
  page.setDefaultTimeout(20000);
- await page.goto("http://127.0.0.1:5173/",{waitUntil:"domcontentloaded"});
- await page.getByRole("button",{name:"COMEÇAR MINHA JORNADA"}).click();
- await page.getByTestId("trail-read").click();
+ await page.setViewportSize({width:320,height:640});
+ for(const tab of ["journey","ranking","studies","bible","groups","profile","help","support"]){
+  await page.goto("http://127.0.0.1:5173/?tab="+tab,{waitUntil:"domcontentloaded"});
+  await page.getByRole("heading",{name:"Entre na sua conta"}).waitFor();
+  assert.equal(await page.getByRole("navigation",{name:"Menu LABGAME"}).count(),0);
+ }
+ await page.goto("http://127.0.0.1:5173/?tab=ranking&simulacao=1",{waitUntil:"domcontentloaded"});
+ await page.getByText("Dados simulados",{exact:true}).waitFor();
+ assert.equal(await page.getByRole("navigation",{name:"Menu LABGAME"}).count(),0);
+ await page.getByRole("link",{name:"Voltar ao ranking oficial"}).click();
+ await page.getByText("Entre para abrir o ranking oficial.",{exact:true}).waitFor();
+ await page.getByRole("button",{name:"Voltar ao acesso"}).click();
+ await checkTheme(page,"acesso",false,[".access-page",".access-field input"]);
+ const day=page.getByRole("button",{name:/Ativar modo Dia$/});
+ assert.equal((await day.innerText()).trim(),"Noite");
+ await day.click();
+ const night=page.getByRole("button",{name:/Ativar modo Noite$/});
+ assert.equal((await night.innerText()).trim(),"Dia");
+ await checkTheme(page,"acesso",true,[".access-page",".access-field input"]);
+ await night.click();
+ await page.getByRole("button",{name:"Experimentar a primeira conquista"}).click();
  const trial=page.getByRole("region",{name:"Primeira conquista simulada"});
  for(let chapter=0;chapter<3;chapter++)await trial.getByRole("button",{name:"Simular confirmação"}).click();
  await trial.getByRole("heading",{name:"Primeira conquista!"}).waitFor();
  await trial.getByRole("button",{name:"Começar minha leitura"}).click();
- await page.getByRole("heading",{name:"Sua jornada individual"}).waitFor();
- await page.getByRole("navigation",{name:"Menu LABGAME"})
-  .getByRole("button",{name:"Perfil"}).click();
- await page.getByLabel("E-mail",{exact:true}).fill(email);
- await page.getByLabel("Senha",{exact:true}).fill(password);
- await page.getByRole("button",{name:"ENTRAR NO LABGAME"}).click();
- await page.getByText(email,{exact:true}).waitFor();
+ await page.getByRole("heading",{name:"Vamos começar"}).waitFor();
+ await page.getByRole("button",{name:"Já tenho conta. Entrar"}).click();
+ await page.getByRole("button",{name:"Esqueci minha senha"}).click();
+ await page.getByRole("heading",{name:"Recuperar senha"}).waitFor();
+ await page.getByRole("button",{name:"Voltar ao acesso"}).click();
+ await page.setViewportSize({width:1380,height:900});
+ await enter(page,email);
  const logout=page.getByRole("button",{name:/SAIR DA CONTA/});
  await logout.waitFor({state:"visible"});
  const bounds=await logout.boundingBox();
@@ -358,7 +376,7 @@ try{
  assert.ok(mobileBounds&&mobileBounds.width>=280&&mobileBounds.height>=40,
   "Logout must remain touch-friendly on a narrow mobile screen");
  await logout.click();
- await page.getByRole("button",{name:"ENTRAR NO LABGAME"}).waitFor();
+ await page.getByRole("button",{name:"Entrar no LABGAME"}).waitFor();
  await second.reload({waitUntil:"domcontentloaded"});
  await selectTab(second,"Perfil");
  await second.getByText(secondEmail,{exact:true}).waitFor();
