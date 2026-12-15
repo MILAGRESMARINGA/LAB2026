@@ -84,6 +84,7 @@ function Personal({stats,go,read}:{stats:Progress;go:(to:View)=>void;read:()=>vo
 
 export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:ReactNode;read:()=>void}){
  const [demo,setDemo]=useState(false);
+ const [enrollFromIndividual,setEnrollFromIndividual]=useState(false);
  const [group,setGroup]=useState<ReaderGroup|null>(null);
  const [manageGroup,setManageGroup]=useState<string>();
  const [myGroups,setMyGroups]=useState<ReaderGroup[]>();
@@ -113,6 +114,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
  function go(v:View){
   turn(0);setDemo(false);setError("");tell("");setView(v);
   if(v!=="duels")invite(undefined);
+  if(v!=="enroll")setEnrollFromIndividual(false);
   if(v!=="church")setManageGroup(undefined);
  }
  useEffect(()=>{
@@ -178,6 +180,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
     {nav("church","Encontrar minha igreja",<Church/>)}</div>
    :error?<><p role="alert">{error}</p>{retry}</>:stats?<div className="cup-stack">
     <div className="cup-summary"><span>{stats.place?"Você está em "+stats.place+"º no Global":"Sua pontuação"}</span><strong>{format(stats.points)} pontos</strong></div>
+    {!region&&<button type="button" onClick={()=>{setEnrollFromIndividual(true);go("enroll")}}><Trophy/>Participar do ranking individual</button>}
     <section className="cup-stack" aria-label="Meus grupos"><h2>Meus grupos</h2>
      {groups.length?groups.map(g=><button type="button" className="official-group-card" key={g.id} onClick={()=>{setGroup(g);go("my_group")}}>
       <Users aria-hidden="true"/><span><strong>{g.name}</strong>{myGroups&&<small>{g.church??"Grupo independente"}</small>}</span><ChevronRight aria-hidden="true"/>
@@ -232,7 +235,7 @@ export function Cup({classic,read,openCommunity}:{openCommunity:boolean;classic:
      <p>Equipes com pelo menos três inscritos competem por participação (50%), constância (25%), acertos (15%) e estudos (10%). O elenco da temporada fica fixo ao final do dia de abertura.</p>
     </details>
   </div>}
-  {view==="enroll"&&<Enrollment me={home.me} done={active=>{again();go("world");tell(active?"Inscrição confirmada.":"Você saiu das competições.")}}/>}
+  {view==="enroll"&&<Enrollment me={home.me} done={active=>{again();go(active&&enrollFromIndividual?"personal":"world");tell(active?"Inscrição confirmada.":"Você saiu das competições.")}}/>}
   {view==="church"&&<CupChurch onChange={again} initialTab={manageGroup?"groups":"church"} initialGroup={manageGroup}/>}
   {view==="dashboard"&&<CupDashboard/>}
   {view==="awards"&&(region?<CupAwards/>:<div className="cup-stack"><p>Inscreva-se para participar das ligas e ganhar prêmios.</p>{nav("enroll","Participar do ranking",<UserRound/>)}</div>)}
