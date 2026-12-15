@@ -315,7 +315,7 @@ function AppContent({authQuery,tab,setTab,user,setUser,authLoading,passwordRecov
    {tab==="ranking"&&<section className="game-panel ranking-panel" aria-label="Ranking">
     {new URLSearchParams(window.location.search).get("simulacao")==="1"?<div className="cup cup-ranking">
      <h1><Trophy aria-hidden="true"/> Simulação do ranking</h1>
-     <Suspense fallback={<p role="status">Carregando simulação…</p>}><RankingSimulation area="world" size={8}/></Suspense>
+     <Suspense fallback={<p role="status">Carregando simulação…</p>}><RankingSimulation area="individual"/></Suspense>
      <a className="secondary-cta" href="/?tab=ranking">Voltar ao ranking oficial</a>
     </div>:<>{!user&&<h1><Trophy aria-hidden="true"/> Ranking</h1>}
     {user?journeyVariant==="loading"?<p role="status">Verificando jornada…</p>:<Cup openCommunity={false} key={journeyVariant} read={()=>goTab("journey")} classic={<GroupRankings key={journeyVariant} v2={v2Enabled} onGroups={()=>goTab("groups")} onProfile={()=>goTab("profile")}/>}/>:

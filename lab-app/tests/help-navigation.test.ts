@@ -22,8 +22,8 @@ describe('Navegação, Ajuda e mascote',()=>{
  });
  it('explica regras e separa o ranking do GC da Liga geral e das conquistas pessoais',()=>{
   expect(HELP_ENTRIES.find(e=>e.id==='clock')?.answer).toContain('24 horas');
-  expect(HELP_ENTRIES.find(e=>e.id==='global')?.answer).toContain('Não é uma classificação individual');
-  expect(HELP_ENTRIES.find(e=>e.id==='local')?.destination).toBe('groups');
+  expect(HELP_ENTRIES.find(e=>e.id==='global')?.answer).toContain('até 100 leitores');
+  expect(HELP_ENTRIES.find(e=>e.id==='local')?.destination).toBe('ranking');
   expect(HELP_ENTRIES.find(e=>e.id==='achievements')?.destination).toBe('profile');
  });
  it('oferece atalhos das respostas para as abas sem alterar progresso',async()=>{

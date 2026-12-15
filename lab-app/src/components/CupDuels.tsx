@@ -8,7 +8,7 @@ type Play=Game&{round:number;expires:string;serverNow?:string;correct:number;rep
  question?:{key:string;ref:string;prompt:string;options:string[]};
  review?:{right:boolean;hostRight:boolean;guestRight:boolean;ref:string;answer:string;why:string}};
 type Inbox={games:Game[];total:number;correct:number;quizDone:boolean;pending:number};
-const titles:Record<string,string>={world:"Mundial",country:"País",state:"Estado",city:"Cidade",church:"Igreja",gc:"Grupo",teams:"Liga de grupos",churches:"Igrejas",church_teams:"Grupos da igreja",coord:"Grupos da coordenação",day:"dia",week:"semana",month:"mês",quarter:"trimestre",year:"ano",all:"histórico"};
+const titles:Record<string,string>={world:"Individual",country:"Duelo anterior",state:"Duelo anterior",city:"Duelo anterior",church:"Igreja",gc:"Grupo",teams:"Liga de grupos",churches:"Igrejas",church_teams:"Grupos da igreja",coord:"Grupos da coordenação",day:"dia",week:"semana",month:"mês",quarter:"trimestre",year:"ano",all:"histórico"};
 function status(g:Game){
  switch(g.status){
   case "offered":return g.mine?"Convite enviado":"Convite recebido";

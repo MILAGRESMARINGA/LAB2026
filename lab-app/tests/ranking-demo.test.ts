@@ -1,12 +1,13 @@
 import {describe, expect, it} from "vitest";
+import {rankingCount,rankingPages} from "../src/domain/ranking-window";
 import {
-  rankingDemoBoard, rankingDemoChurches, rankingDemoCities, rankingDemoCountries,
-  rankingDemoGroups, rankingDemoStates, rankingDemoTotals, rankingDemoTeams, rankingDemoProfile,
+  rankingDemoBoard, rankingDemoChurches,
+  rankingDemoGroups, rankingDemoScopes, rankingDemoTotals, rankingDemoTeams, rankingDemoProfile,
   type RankingDemoFilters,
 } from "../src/features/rankingDemo";
 
 const defaults: RankingDemoFilters = {
-  scope: "world", country: "BR", state: "PR", city: "Maringá",
+  scope: "individual",
   churchId: 9, groupId: 9, independentOnly: false,
 };
 const board = (filters: Partial<RankingDemoFilters>) => rankingDemoBoard({...defaults, ...filters});
@@ -34,20 +35,8 @@ describe("Demonstração do ranking", () => {
     expect(new Set(rankingDemoChurches.map(church => church.name)).size).toBe(90);
   });
 
-  it("oferece 26 estados, o Distrito Federal, municípios e outros países", () => {
-    expect(board({scope: "country", country: "BR"})).toHaveLength(1440);
-    for (const {id} of rankingDemoCountries.slice(1)) {
-      expect(board({scope: "country", country: id})).toHaveLength(15);
-    }
-    expect(rankingDemoStates).toHaveLength(27);
-    for (const [state] of rankingDemoStates) {
-      const stateBoard = board({scope: "state", state});
-      expect(stateBoard.length).toBeGreaterThan(0);
-      const cityBoard = rankingDemoCities(state).map(city => board({scope: "city", state, city}));
-      expect(cityBoard.every(readers => readers.length > 0)).toBe(true);
-      expect(cityBoard.flat()).toHaveLength(stateBoard.length);
-    }
-    expect(rankingDemoCities("PR")).toEqual(["Curitiba", "Maringá"]);
+  it("oferece modalidades sem subdivisões geográficas", () => {
+    expect(Object.keys(rankingDemoScopes)).toEqual(["individual","churches","groups","church","group"]);
   });
 
   it("oferece períodos e liga entre igrejas e grupos de tamanho consistente", () => {
@@ -67,6 +56,16 @@ describe("Demonstração do ranking", () => {
     expect(independent).toMatchObject({group:expect.any(String),leader:expect.any(String)});
     expect(independent.church).toBeUndefined();
     expect(independent.pastor).toBeUndefined();
+  });
+
+  it("aplica o Top 100 sem alterar a posição real do leitor", () => {
+    const world=board({});
+    expect(rankingCount(world.length)).toBe(100);
+    expect(rankingPages(world.length)).toBe(10);
+    expect(rankingCount(15)).toBe(15);
+    expect(rankingPages(15)).toBe(2);
+    const reader=world[389];
+    expect(world.findIndex(row=>row.id===reader.id)+1).toBe(390);
   });
 
   it("ordena todos os perfis de forma determinística para a paginação", () => {

@@ -1,3 +1,4 @@
+import {RANKING_LIMIT} from "../domain/ranking-window";
 import {useCallback,useEffect,useState} from "react";
 import {Award,BookOpen,Flame,Medal,RefreshCw,ShieldCheck,Trophy,Users,UserRound} from "lucide-react";
 import {combinedMilestone,groupMilestones} from "../domain/progression-v3";
@@ -78,7 +79,7 @@ export function GCProfile({group,userId,personalXp,onPersonalProfile}:Props){
    <h3>Ranking dos leitores</h3>
    <p className="muted">Ordem: melhor sequência → dias concluídos → XP da tentativa atual (sem acumular tentativas anteriores na V2). Só aparecem participantes que ativaram a participação no ranking.</p>
    {loading?<p className="muted">Carregando as classificações...</p>:ranking.length===0?<p className="muted">Ainda não há participantes que autorizaram aparecer neste ranking. Ative essa opção no seu perfil pessoal.</p>:
-    <div className="gc-profile-people">{ranking.map((entry,index)=><div className="gc-profile-person" key={index}>
+    <div className="gc-profile-people">{ranking.slice(0,RANKING_LIMIT).map((entry,index)=><div className="gc-profile-person" key={index}>
      <strong className="gc-profile-rank">#{index+1}</strong>
      <span className="gc-profile-reader">{entry.participant}</span>
      <div className="gc-profile-person-stats">
