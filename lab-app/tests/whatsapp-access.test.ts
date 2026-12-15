@@ -42,11 +42,11 @@ describe("CPF and Brazilian mobile",()=>{
 });
 
 describe("WhatsApp signup and password recovery",()=>{
- it("requests WhatsApp and only adopts a session after phone confirmation",async()=>{
+ it("uses the phone OTP hook and only adopts a session after phone confirmation",async()=>{
   const access=createWhatsAppAccess();
   await access.register(phone,"Leitor", "Senha123");
   expect(temporary.auth.signUp).toHaveBeenCalledWith({phone,password:"Senha123",options:{
-   channel:"whatsapp",data:{display_name:"Leitor",preferred_mode:"individual"}
+   channel:"sms",data:{display_name:"Leitor",preferred_mode:"individual"}
   }});
   expect(main.auth.setSession).not.toHaveBeenCalled();
   await access.confirmCode(phone,"927184",true);
@@ -62,7 +62,7 @@ describe("WhatsApp signup and password recovery",()=>{
  it("recovers the existing account in isolation and never creates a new one",async()=>{
   const access=createWhatsAppAccess();
   await access.requestCode(phone);
-  expect(temporary.auth.signInWithOtp).toHaveBeenCalledWith({phone,options:{channel:"whatsapp",shouldCreateUser:false}});
+  expect(temporary.auth.signInWithOtp).toHaveBeenCalledWith({phone,options:{channel:"sms",shouldCreateUser:false}});
   await access.confirmCode(phone,"927184",false);
   await access.resetPassword("Nova4321");
   expect(temporary.auth.updateUser).toHaveBeenCalledWith({password:"Nova4321"});

@@ -7,6 +7,9 @@ export function createWhatsAppAccess(){
  const isolated=createIsolatedAuthClient();
  if(!isolated||!supabase)throw Error("A conexão de contas está indisponível.");
  const primary=supabase;
+ // The Supabase Send SMS hook delivers these phone OTPs through Meta Cloud API.
+ // Using the native WhatsApp channel selects a built-in Twilio integration instead.
+ const authChannel="sms";
  return {
   async register(phone:string,name:string,password:string){
    const displayName=name.trim();
@@ -14,7 +17,7 @@ export function createWhatsAppAccess(){
    const problem=passwordPolicyError(password);
    if(problem)throw Error(problem);
    const {data,error}=await isolated.auth.signUp({phone,password,options:{
-    channel:"whatsapp",data:{display_name:displayName,preferred_mode:"individual"}
+    channel:authChannel,data:{display_name:displayName,preferred_mode:"individual"}
    }});
    if(error)throw error;
    if(data.session){
@@ -29,7 +32,7 @@ export function createWhatsAppAccess(){
   },
   async requestCode(phone:string){
    const {error}=await isolated.auth.signInWithOtp({
-    phone,options:{channel:"whatsapp",shouldCreateUser:false}
+    phone,options:{channel:authChannel,shouldCreateUser:false}
    });
    // Use the same response for unknown and known accounts to avoid account discovery.
    if(error&&!["otp_disabled","user_not_found"].includes(error.code??""))throw error;

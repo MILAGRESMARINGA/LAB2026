@@ -46,3 +46,7 @@ verify_jwt = true
 [functions.account-delete]
 # Destructive account actions require a valid Supabase JWT.
 verify_jwt = true
+
+[functions.labgame-whatsapp-code]
+# Supabase Auth authenticates this webhook via its signed body and headers.
+verify_jwt = false
