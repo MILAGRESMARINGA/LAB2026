@@ -1,147 +1,170 @@
-import {useId,useState} from "react";
-import {ArrowLeft,CheckCircle2,Eye,EyeOff,KeyRound,LogIn,Mail,UserRound,Users,UserPlus} from "lucide-react";
+import {useEffect,useId,useRef,useState,type ReactNode} from "react";
+import {ArrowLeft,ArrowRight,BookOpen,Eye,EyeOff,Flame,KeyRound,Mail,UserRound} from "lucide-react";
 import {
  authErrorMessage,requestPasswordReset,resendSignUpConfirmation,
- signIn,signUp,validEmailCode,verifyEmailCode,validateRegistration,type RegistrationMode
+ signIn,signUp,validEmailCode,verifyEmailCode,validateRegistration
 } from "../features/auth";
 import {supabase} from "../lib/supabase";
 import {recoveryAfterOtpPath} from "../lib/auth-urls";
 
-type Mode="login"|"signup"|"reset";
+export type AccessMode="login"|"signup"|"reset";
+
 type Props={
- initialMode?:Mode;
- preferredMode?:RegistrationMode;
- title?:string;
- onLogin?:()=>void;
+ initialMode?:AccessMode;
+ destination?:string;
+ themeControl?:ReactNode;
+ onTry?:()=>void;
+ onBack?:()=>void;
 };
-export function AccountAccess({initialMode="login",preferredMode="individual",title="Sua conta LABGAME",onLogin}:Props){
- const [mode,setMode]=useState<Mode>(initialMode);
+
+export function AccountAccess({initialMode="login",destination,themeControl,onTry,onBack}:Props){
+ const [mode,setMode]=useState(initialMode);
  const [name,setName]=useState("");
  const [email,setEmail]=useState("");
  const [password,setPassword]=useState("");
- const [confirmation,setConfirmation]=useState("");
  const [showPassword,setShowPassword]=useState(false);
- const [participation,setParticipation]=useState<RegistrationMode>(preferredMode);
  const [waitingEmail,setWaitingEmail]=useState(false);
  const [otpCode,setOtpCode]=useState("");
  const [needsConfirmation,setNeedsConfirmation]=useState(false);
  const [message,setMessage]=useState("");
  const [error,setError]=useState("");
  const [busy,setBusy]=useState(false);
- const prefix=useId().replace(/:/g,"");
- const changeMode=(next:Mode)=>{
-  setMode(next);setError("");setMessage("");setWaitingEmail(false);setNeedsConfirmation(false);setOtpCode("");
- };
- const submit=async()=>{
+ const prefix=useId();
+ const heading=useRef<HTMLHeadingElement>(null);
+ const moved=useRef(false);
+ const signup=mode==="signup";
+ const reset=mode==="reset";
+ const login=mode==="login";
+
+ useEffect(()=>{
+  if(moved.current)heading.current?.focus();
+ },[mode,waitingEmail]);
+
+ function changeMode(next:AccessMode){
+  moved.current=true;
+  setMode(next);
+  setPassword("");setShowPassword(false);
+  setError("");setMessage("");setWaitingEmail(false);setNeedsConfirmation(false);setOtpCode("");
+ }
+
+ async function run(action:()=>Promise<void>){
   if(busy)return;
-  setBusy(true);setError("");setMessage("");setNeedsConfirmation(false);
-  try{
-   if(mode==="signup"){
-    const problem=validateRegistration(name,email,password,confirmation);
+  setBusy(true);setError("");setMessage("");
+  try{await action()}
+  catch(e){
+   setError(authErrorMessage(e));
+   if(login&&e instanceof Error&&/Email not confirmed/i.test(e.message))setNeedsConfirmation(true);
+  }finally{setBusy(false)}
+ }
+
+ function submit(){
+  void run(async()=>{
+   setNeedsConfirmation(false);
+   if(signup){
+    const problem=validateRegistration(name,email,password);
     if(problem)throw new Error(problem);
-    const result=await signUp(email,password,name,participation);
+    const result=await signUp(email,password,name);
     if(result.emailConfirmationRequired){
-     setWaitingEmail(true);
-     setMessage("Se este for um novo cadastro, confira o e-mail de confirmação. Se já tem conta, volte ao login ou recupere sua senha.");
-    }else{
-     setMessage("Conta criada. Você já está conectado ao LABGAME.");
-     onLogin?.();
+     moved.current=true;
+     setPassword("");setShowPassword(false);setWaitingEmail(true);
     }
-   }else if(mode==="login"){
-    await signIn(email,password);
-    setMessage("Acesso autorizado.");
-    onLogin?.();
-   }else{
+   }else if(reset){
     await requestPasswordReset(email);
+    moved.current=true;
     setWaitingEmail(true);
-    setMessage("Se sua conta existir, enviaremos um link e um código de recuperação. Confira seu e-mail e a pasta de spam.");
-   }
-  }catch(e){setError(authErrorMessage(e));if(e instanceof Error&&/Email not confirmed/i.test(e.message))setNeedsConfirmation(true)}
-  finally{setBusy(false)}
- };
- const confirmCode=async()=>{
-  if(busy||!validEmailCode(otpCode))return;
-  setBusy(true);setError("");setMessage("");
-  try{
-   await verifyEmailCode(email,otpCode,mode==="reset"?"recovery":"email");
-   setOtpCode("");
-   if(mode==="reset"){
-    window.location.assign(recoveryAfterOtpPath());
    }else{
-    setWaitingEmail(false);
-    setMessage("E-mail confirmado! Sua conta foi ativada.");
-    onLogin?.();
+    await signIn(email,password);
    }
-  }catch(e){setError(authErrorMessage(e))}
-  finally{setBusy(false)}
- };
- const resend=async()=>{
-  if(busy)return;
-  setBusy(true);setError("");setMessage("");
-  try{if(mode==="reset")await requestPasswordReset(email);else await resendSignUpConfirmation(email);setOtpCode("");if(mode==="reset"){setMessage("Se a conta existir, confira o último e-mail de recuperação e a pasta de spam.");return;}setMessage("Solicitação recebida. Se a conta precisar de confirmação e o envio estiver disponível, confira a caixa de entrada e o spam. Se já usa o LABGAME, tente entrar ou recuperar a senha.")}
-  catch(e){setError(authErrorMessage(e))}
-  finally{setBusy(false)}
- };
- return <div className="account-access" aria-label="Cadastro e acesso ao LABGAME">
-  <div className="account-heading">
-   <div className="lab-emblem small"><UserRound size={30}/></div>
-   <span className="eyebrow">CONTA E PERFIL LABGAME</span>
-   <h2>{title}</h2>
-   <p className="muted">{waitingEmail?(mode==="reset"?"Se sua conta existir, confira o e-mail para recuperá-la.":"Se este for um cadastro novo, procure a confirmação. Se já tem conta, entre com sua senha."):mode==="signup"?"Crie uma conta para salvar sua leitura, ganhar XP e entrar em GCs.":mode==="reset"?"Recupere o acesso usando o e-mail de sua conta.":"Entre para acessar seu perfil, conquistas e grupos."}</p>
+  });
+ }
+
+ function confirmCode(){
+  if(!validEmailCode(otpCode))return;
+  void run(async()=>{
+   await verifyEmailCode(email,otpCode,reset?"recovery":"email");
+   if(reset)window.location.assign(recoveryAfterOtpPath());
+  });
+ }
+
+ function resend(){
+  void run(async()=>{
+   if(reset)await requestPasswordReset(email);
+   else await resendSignUpConfirmation(email);
+   setOtpCode("");
+   if(login){
+    moved.current=true;
+    setPassword("");setShowPassword(false);setWaitingEmail(true);setNeedsConfirmation(false);
+   }
+   setMessage("Se o envio estiver disponível, confira o e-mail mais recente e a pasta de spam.");
+  });
+ }
+
+ const title=waitingEmail?"Confira seu e-mail":signup?"Vamos começar":reset?"Recuperar senha":"Entre na sua conta";
+ const description=waitingEmail
+  ?<>{reset?"Se este e-mail estiver cadastrado, você receberá instruções de recuperação em":"Se este e-mail estiver aguardando confirmação, você receberá instruções em"} <strong>{email.trim()}</strong>. Abra o link recebido ou informe o código abaixo.</>
+  :signup?"Crie sua conta para salvar sua leitura. Você pode começar sozinho."
+  :reset?"Informe o e-mail que você usa no LABGAME."
+  :destination?`Entre para abrir ${destination}.`:"Continue sua leitura de onde parou.";
+ const cta=waitingEmail?(reset?"Validar código":"Confirmar e-mail"):signup?"Criar minha conta":reset?"Enviar recuperação":"Entrar no LABGAME";
+ const Icon=waitingEmail?Mail:reset?KeyRound:UserRound;
+
+ return <main className="access-page" aria-label="Acesso ao LABGAME">
+  <header className="access-top">
+   {!login||waitingEmail||onBack
+    ?<button className="access-back" type="button" aria-label="Voltar ao acesso" disabled={busy} onClick={()=>{
+     if(login&&!waitingEmail)onBack?.();else changeMode("login");
+    }}><ArrowLeft size={23}/></button>
+    :<span className="access-brand-icon"><Flame size={22} aria-hidden="true"/></span>}
+   <span>Acesso ao app</span>
+   {themeControl}
+  </header>
+  <div className="access-progress" aria-hidden="true">
+   <span/><span className={waitingEmail?"is-complete":""}/>
   </div>
-  {!supabase&&<p className="feedback-message" role="alert">A conexão de contas está indisponível nesta publicação. Tente mais tarde.</p>}
-  {waitingEmail?<div className="signup-confirmation">
-   <CheckCircle2 size={45}/>
-   <h3>{mode==="reset"?"Recupere sua senha":"Confira seu e-mail"}</h3>
-   <p>{mode==="reset"?"Se o endereço estiver cadastrado, enviamos instruções para":"Se este for um cadastro novo, as instruções de confirmação poderão ser enviadas para"} <strong>{email.trim().toLowerCase()}</strong>. Confira a caixa de entrada e a pasta de spam.</p>
-   <p>Se o e-mail incluir um código, cole todos os dígitos aqui (6 a 10). {mode==="signup"&&"Use a senha que você criou no cadastro. Ela não é enviada por e-mail."}</p>
-   <form className="account-code-form" onSubmit={e=>{e.preventDefault();void confirmCode()}}>
-    <label htmlFor={prefix+"otp"}>Código recebido por e-mail</label>
-    <input id={prefix+"otp"} type="text" inputMode="numeric" autoComplete="one-time-code" pattern="[0-9]{6,10}" required placeholder="Código" value={otpCode} onChange={e=>setOtpCode(e.target.value.replace(/[\s-]/g,""))}/>
-    <button className="primary-cta" type="submit" disabled={busy||!validEmailCode(otpCode)}>{mode==="reset"?"VALIDAR CÓDIGO E TROCAR SENHA":"VALIDAR CÓDIGO DE CONFIRMAÇÃO"}</button>
-   </form>
-   <button type="button" className="secondary-cta" disabled={busy} onClick={()=>void resend()}><Mail size={17}/> REENVIAR E-MAIL</button>
-   <button type="button" className="subtle-button" onClick={()=>changeMode("login")}>JÁ TENHO CONTA · ENTRAR <LogIn size={17}/></button>
-   {mode!=="reset"&&<button type="button" className="subtle-button" onClick={()=>changeMode("reset")}>ESQUECI MINHA SENHA <KeyRound size={17}/></button>}
-  </div>:<>
-   {mode!=="reset"&&<div className="account-mode-tabs" role="group" aria-label="Escolher cadastro ou login">
-    <button type="button" className={mode==="login"?"active":""} aria-pressed={mode==="login"} onClick={()=>changeMode("login")}><LogIn size={16}/> ENTRAR</button>
-    <button type="button" className={mode==="signup"?"active":""} aria-pressed={mode==="signup"} onClick={()=>changeMode("signup")}><UserPlus size={16}/> CRIAR CONTA</button>
-   </div>}
-   <form className="auth-card" onSubmit={e=>{e.preventDefault();void submit()}}>
-    {mode==="signup"&&<>
-     <label htmlFor={prefix+"name"}>Nome que aparecerá no perfil</label>
-     <input id={prefix+"name"} type="text" autoComplete="name" value={name} onChange={e=>setName(e.target.value)} minLength={2} maxLength={60} required placeholder="Seu nome"/>
-    </>}
-    <label htmlFor={prefix+"email"}>E-mail</label>
-    <input id={prefix+"email"} type="email" autoComplete="email" value={email} onChange={e=>setEmail(e.target.value)} required placeholder="voce@exemplo.com"/>
-    {mode!=="reset"&&<>
-     <label htmlFor={prefix+"password"}>Senha</label>
-     <div className="account-password-field">
-      <input id={prefix+"password"} type={showPassword?"text":"password"} value={password} onChange={e=>setPassword(e.target.value)} autoComplete={mode==="signup"?"new-password":"current-password"} minLength={mode==="signup"?8:6} required placeholder={mode==="signup"?"Mín. 8 caracteres, letras e números":"Sua senha"}/>
-      <button type="button" aria-label={showPassword?"Ocultar senha":"Mostrar senha"} onClick={()=>setShowPassword(x=>!x)}>{showPassword?<EyeOff size={18}/>:<Eye size={18}/>}</button>
+  <section className="access-content" aria-labelledby={prefix+"title"}>
+   <div className="access-heading">
+    <span className="access-icon" aria-hidden="true"><Icon size={28}/></span>
+    <h1 id={prefix+"title"} ref={heading} tabIndex={-1}>{title}</h1>
+    <p>{description}</p>
+   </div>
+   <form className="access-form" onSubmit={e=>{e.preventDefault();if(waitingEmail)confirmCode();else submit()}}>
+    {!waitingEmail?<div className="access-fields">
+     {signup&&<div className="access-field">
+      <label htmlFor={prefix+"name"}>Nome</label>
+      <input id={prefix+"name"} name="name" autoComplete="name" value={name} onChange={e=>setName(e.target.value)} minLength={2} maxLength={60} required placeholder="Seu nome"/>
+     </div>}
+     <div className="access-field">
+      <label htmlFor={prefix+"email"}>E-mail</label>
+      <input id={prefix+"email"} name="email" type="email" autoComplete={login?"username":"email"} autoCapitalize="none" spellCheck={false} value={email} onChange={e=>setEmail(e.target.value)} required placeholder="voce@exemplo.com"/>
      </div>
-    </>}
-    {mode==="signup"&&<>
-     <label htmlFor={prefix+"confirmation"}>Confirme a senha</label>
-     <input id={prefix+"confirmation"} type={showPassword?"text":"password"} autoComplete="new-password" value={confirmation} onChange={e=>setConfirmation(e.target.value)} required minLength={8} placeholder="Digite a mesma senha"/>
-     <label htmlFor={prefix+"participation"}>Quero começar</label>
-     <select id={prefix+"participation"} value={participation} onChange={e=>setParticipation(e.target.value as RegistrationMode)}>
-      <option value="individual">Leitura individual</option>
-      <option value="grupo">Com um grupo de crescimento (GC)</option>
-     </select>
-     <p className="small-caption"><Users size={14}/> Depois de confirmar a conta, você poderá criar um GC ou entrar usando o convite do líder.</p>
-    </>}
-    <button type="submit" className="primary-cta" disabled={busy||!supabase}>
-     {busy?"AGUARDE...":mode==="signup"?"CRIAR MINHA CONTA":mode==="reset"?"ENVIAR RECUPERAÇÃO":"ENTRAR NO LABGAME"}
-     {mode==="reset"?<Mail size={18}/>:mode==="signup"?<UserPlus size={18}/>:<LogIn size={18}/>}
-    </button>
+     {!reset&&<div className="access-field">
+      <label htmlFor={prefix+"password"}>Senha</label>
+      <div className="access-password">
+       <input id={prefix+"password"} name="password" type={showPassword?"text":"password"} value={password} onChange={e=>setPassword(e.target.value)} autoComplete={signup?"new-password":"current-password"} minLength={signup?8:undefined} required aria-describedby={signup?prefix+"password-hint":undefined} placeholder="Sua senha"/>
+       <button type="button" aria-label={showPassword?"Ocultar senha":"Mostrar senha"} onClick={()=>setShowPassword(x=>!x)}>{showPassword?<EyeOff size={20}/>:<Eye size={20}/>}</button>
+      </div>
+      {signup&&<small id={prefix+"password-hint"}>Use ao menos 8 caracteres, com letras e números.</small>}
+     </div>}
+     {login&&<button type="button" className="access-text access-recover" disabled={busy} onClick={()=>changeMode("reset")}>Esqueci minha senha</button>}
+    </div>:<div className="access-fields">
+     <div className="access-field">
+      <label htmlFor={prefix+"otp"}>Código do e-mail</label>
+      <input id={prefix+"otp"} name="otp" inputMode="numeric" autoComplete="one-time-code" pattern="[0-9]{6,10}" required placeholder="Cole ou digite o código" value={otpCode} onChange={e=>setOtpCode(e.target.value.replace(/[\s-]/g,""))}/>
+     </div>
+     <button type="button" className="access-text access-recover" disabled={busy} onClick={resend}>Reenviar e-mail</button>
+    </div>}
+    {!supabase&&<p className="access-feedback is-error" role="alert">A conexão de contas está indisponível. Tente mais tarde.</p>}
+    {error&&<p className="access-feedback is-error" role="alert">{error}</p>}
+    {message&&<p className="access-feedback" role="status">{message}</p>}
+    {needsConfirmation&&<button type="button" className="access-text" disabled={busy} onClick={resend}>Reenviar confirmação</button>}
+    <div className="access-actions">
+     <button type="submit" className="access-primary" disabled={busy||!supabase||(waitingEmail&&!validEmailCode(otpCode))}>
+      {busy?"Aguarde…":cta}<ArrowRight size={20} aria-hidden="true"/>
+     </button>
+     <button type="button" className="access-text" disabled={busy} onClick={()=>changeMode(login&&!waitingEmail?"signup":"login")}>{login&&!waitingEmail?"Criar conta":"Já tenho conta. Entrar"}</button>
+    </div>
    </form>
-   {mode==="login"&&<button type="button" className="subtle-button" onClick={()=>changeMode("reset")}><KeyRound size={16}/> Esqueci minha senha</button>}
-   {mode==="reset"&&<button type="button" className="subtle-button" onClick={()=>changeMode("login")}><ArrowLeft size={16}/> Voltar ao login</button>}
-  </>}
-  {error&&<p role="alert" className="feedback-message">{error}</p>}
-  {needsConfirmation&&mode==="login"&&<button type="button" className="secondary-cta" disabled={busy} onClick={()=>void resend()}><Mail size={17}/> REENVIAR CONFIRMAÇÃO</button>}
-  {message&&<p role="status" className="account-success-message">{message}</p>}
- </div>;
+   {login&&!waitingEmail&&onTry&&<button type="button" className="access-demo" onClick={onTry}><BookOpen size={17} aria-hidden="true"/> Experimentar a primeira conquista</button>}
+  </section>
+ </main>;
 }

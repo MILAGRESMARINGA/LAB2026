@@ -23,16 +23,17 @@ export function useAppearance(){
   return()=>window.removeEventListener("storage",update);
  },[]);
  const day=theme==="day";
- const label=day?"Noite":"Dia";
+ const current=day?"Dia":"Noite";
+ const nextLabel=day?"Noite":"Dia";
  function toggle(){
   const next=day?"night":"day";
   setTheme(next);
   try{localStorage.setItem(key,next)}catch{/* A escolha continua válida nesta tela. */}
  }
  const control=<button className="theme-switch" type="button" onClick={toggle}
-  aria-label={"Ativar modo "+label} title={"Ativar modo "+label}>
-  {day?<Moon aria-hidden="true" size={19}/>:<Sun aria-hidden="true" size={19}/>}
-  {label}
+  aria-label={"Modo "+current+" ativo. Ativar modo "+nextLabel} title={`Modo ${current} ativo. Toque para mudar.`}>
+  {day?<Sun aria-hidden="true" size={19}/>:<Moon aria-hidden="true" size={19}/>}
+  {current}
  </button>;
  return {theme,control};
 }

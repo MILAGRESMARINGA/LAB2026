@@ -57,14 +57,15 @@ describe("Cadastro e login reais do LABGAME",()=>{
   expect(authErrorMessage(new Error("Email not confirmed"))).toContain("Confirme");
   expect(authErrorMessage(new Error("rate limit exceeded"))).toContain("Aguarde");
  });
- it("mostra cadastro e login como ações claras, também nas abas Perfil e GC",()=>{
-  const signup=renderToStaticMarkup(createElement(AccountAccess,{initialMode:"signup",title:"Seu perfil"}));
-  expect(signup).toContain("CRIAR MINHA CONTA");
-  expect(signup).toContain("Confirme a senha");
-  expect(signup).toContain("Nome que aparecerá no perfil");
-  const login=renderToStaticMarkup(createElement(AccountAccess,{initialMode:"login",title:"GC"}));
-  expect(login).toContain("ENTRAR NO LABGAME");
+ it("mostra um cadastro curto e conserva o destino do login",()=>{
+  const signup=renderToStaticMarkup(createElement(AccountAccess,{initialMode:"signup",destination:"seu perfil"}));
+  expect(signup).toContain("Criar minha conta");
+  expect(signup).not.toContain("Confirme a senha");
+  expect(signup).toContain('autoComplete="new-password"');
+  const login=renderToStaticMarkup(createElement(AccountAccess,{initialMode:"login",destination:"seus grupos"}));
+  expect(login).toContain("Entrar no LABGAME");
   expect(login).toContain("Esqueci minha senha");
-  expect(login).toContain("CRIAR CONTA");
+  expect(login).toContain("Criar conta");
+  expect(login).toContain("seus grupos");
  });
 });
