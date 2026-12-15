@@ -1,0 +1,213 @@
+.game-app .lab-icon-face {
+  --icon-highlight: #ffd98d;
+  --icon-mid: #e9ae54;
+  --icon-edge: #a76428;
+  --icon-ink: #44250d;
+  --icon-size: 46px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: var(--icon-size);
+  height: var(--icon-size);
+  box-sizing: border-box;
+  border: 1px solid #ffffff68;
+  border-radius: 32%;
+  background: linear-gradient(145deg, var(--icon-highlight), var(--icon-mid) 70%);
+  color: var(--icon-ink);
+  box-shadow: inset 0 2px 3px #ffffff9c, inset 0 -2px 4px #172b272f,
+    0 3px 0 var(--icon-edge), 0 6px 9px #0819204d;
+}
+.game-app .lab-icon-face > svg,
+.game-app .official-study-panel .study-library .study-library-card .lab-icon-face > svg {
+  width: 58%;
+  height: 58%;
+  color: inherit;
+  stroke-width: 2.3;
+  filter: drop-shadow(0 1px 0 #ffffff75) drop-shadow(0 -1px 0 #101d2226);
+}
+.game-app > .game-content .official-study-panel {
+  --study-lighter: #294955;
+  --study-darker: #1c343e;
+  --study-frame: #53727a;
+  --study-base: #122832;
+  --study-selected-top: #385947;
+  --study-selected-bottom: #294739;
+  --study-selection-ink: #1b2d0f;
+  background: linear-gradient(150deg, #24424b, var(--lab-demo-panel) 305px);
+  box-shadow: inset 0 1px 0 #ffffff23, 0 6px 0 #112631, 0 14px 25px #081c253d;
+}
+html[data-theme=day] .game-app > .game-content .official-study-panel {
+  --study-lighter: #fffef6;
+  --study-darker: #eaf2de;
+  --study-frame: #9baa8d;
+  --study-base: #a7b59a;
+  --study-selected-top: #f1f8d9;
+  --study-selected-bottom: #d9e9ba;
+  background: linear-gradient(150deg, #f6f9e8, var(--lab-demo-panel) 305px);
+  box-shadow: inset 0 1px 0 #fff, 0 6px 0 #b4c0a7, 0 14px 24px #29423a19;
+}
+.game-app .official-study-panel .official-demo-header { gap: 14px; }
+.game-app .official-study-panel .official-demo-header .lab-icon-face { --icon-size: 52px; }
+.game-app .official-study-panel .study-library.study-generator { margin: 24px 0 16px; }
+.game-app .official-study-panel .study-library .study-generator-heading { margin-bottom: 12px; }
+.game-app .official-study-panel .study-library .study-generator-heading h2 {
+  font-size: clamp(19px, 5.2vw, 27px);
+}
+.game-app .official-study-panel .study-library-choices { gap: 13px; }
+.game-app .official-study-panel .study-library .study-library-card,
+.game-app .official-study-panel .study-tile {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+  gap: 13px;
+  min-height: 76px;
+  padding: 11px 12px;
+  border: 1px solid var(--study-frame);
+  border-radius: 17px;
+  background: linear-gradient(155deg, var(--study-lighter), var(--study-darker));
+  color: var(--lab-demo-ink);
+  box-shadow: inset 0 1px 0 #ffffff24, 0 4px 0 var(--study-base), 0 7px 11px #081b252b;
+  transition: transform 140ms ease, box-shadow 140ms ease;
+}
+.game-app .official-study-panel .study-library .study-library-guide { min-height: 92px; }
+.game-app .official-study-panel .study-library .study-library-guide .lab-icon-face { --icon-size: 56px; }
+.game-app .official-study-panel .study-library-guide > .study-guide-arrow {
+  width: 20px;
+  height: 20px;
+  color: var(--lab-demo-subtle);
+}
+.game-app .official-study-panel .study-library-copy {
+  display: grid;
+  flex: 1;
+  text-align: left;
+}
+.game-app .official-study-panel label.study-library-card .lab-icon-face,
+.game-app .game-main-navigation [data-tab="studies"] .lab-icon-face {
+  --icon-highlight: #d5bafa;
+  --icon-mid: #ac84e0;
+  --icon-edge: #734fa2;
+  --icon-ink: #30164f;
+}
+.game-app .official-study-panel .study-library .study-library-locked .lab-icon-face {
+  --icon-highlight: #b2c6c7;
+  --icon-mid: #8fa4ab;
+  --icon-edge: #536c74;
+  --icon-ink: #263b42;
+}
+.game-app .official-study-panel .study-library label.study-library-card input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.game-app .official-study-panel .study-choice-indicator {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 25px;
+  height: 25px;
+  border: 1px solid var(--study-frame);
+  border-radius: 8px;
+  background: var(--study-darker);
+  color: var(--study-selection-ink);
+  box-shadow: inset 0 2px 4px #0d211f40, 0 1px 0 #ffffff32;
+  pointer-events: none;
+}
+.game-app .official-study-panel .study-library .study-choice-indicator svg {
+  width: 16px;
+  height: 16px;
+  color: inherit;
+  opacity: 0;
+  stroke-width: 3;
+}
+.game-app .official-study-panel .study-library .study-library-card:has(input:checked) {
+  border-color: #9dc253;
+  background: linear-gradient(155deg, var(--study-selected-top), var(--study-selected-bottom));
+  box-shadow: inset 0 2px 4px #132e274d, 0 2px 0 var(--study-base);
+  outline: none;
+}
+.game-app .official-study-panel .study-library-card input:checked ~ .study-choice-indicator {
+  border-color: #99ba55;
+  background: linear-gradient(#e4f6a6, #b4d863);
+}
+.game-app .official-study-panel .study-library-card input:checked ~ .study-choice-indicator svg { opacity: 1; }
+.game-app .official-study-panel .study-library .study-library-card:has(input:focus-visible),
+.game-app .official-study-panel :is(button,summary):focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+.game-app .official-study-panel > details > summary {
+  padding: 11px 14px;
+  min-height: 48px;
+  border: 1px solid var(--study-frame);
+  border-radius: 13px;
+  background: linear-gradient(155deg, var(--study-lighter), var(--study-darker));
+  box-shadow: 0 3px 0 var(--study-base);
+  cursor: pointer;
+}
+.game-app .official-study-panel .study-tile { flex-wrap: wrap; }
+.game-app .official-study-panel .study-tile small { flex-basis: 100%; }
+.game-app .official-study-panel .study-library-open:enabled {
+  background: linear-gradient(#e1f6a0, #acd34f);
+  color: #20341a;
+  box-shadow: inset 0 2px 0 #ffffff70, 0 4px 0 #55752a;
+}
+.game-app .official-study-panel :is(button.study-library-card, label.study-library-card, .study-tile, .study-library-open:enabled):active {
+  transform: translateY(3px);
+  box-shadow: inset 0 2px 4px #132e274d, 0 1px 0 var(--study-base);
+}
+.game-app .game-main-navigation .lab-icon-face {
+  --icon-size: 29px;
+  --icon-highlight: #a8dddf;
+  --icon-mid: #62a5b0;
+  --icon-edge: #3f7180;
+  --icon-ink: #183744;
+  box-shadow: inset 0 1px 2px #ffffffa0, 0 2px 0 var(--icon-edge), 0 4px 5px #0719234a;
+  transition: transform 130ms ease, box-shadow 130ms ease;
+}
+.game-app .game-main-navigation .lab-icon-face > svg {
+  width: 62%;
+  height: 62%;
+  filter: drop-shadow(0 1px 0 #ffffff75);
+}
+.game-app .game-main-navigation [data-tab="journey"] .lab-icon-face,
+.game-app .game-main-navigation [data-tab="bible"] .lab-icon-face {
+  --icon-highlight: #d8ed9c;
+  --icon-mid: #a5c65a;
+  --icon-edge: #658537;
+  --icon-ink: #223717;
+}
+.game-app .game-main-navigation [data-tab="ranking"] .lab-icon-face {
+  --icon-highlight: #ffe3ad;
+  --icon-mid: #f1b65c;
+  --icon-edge: #a77131;
+  --icon-ink: #4c2e13;
+}
+.game-app .game-main-navigation [data-tab="profile"] .lab-icon-face {
+  --icon-highlight: #f2c3ad;
+  --icon-mid: #df9a7d;
+  --icon-edge: #9e6250;
+  --icon-ink: #502b1d;
+}
+.game-app .game-main-navigation [aria-current="page"] {
+  box-shadow: inset 0 1px 3px #091f3452;
+}
+.game-app .game-main-navigation > :is(button,a):active .lab-icon-face {
+  transform: translateY(2px);
+  box-shadow: inset 0 1px 3px #233e3b66;
+}
+.game-app .game-header :is(.brand-symbol,.header-status) svg {
+  filter: drop-shadow(0 1px 0 #ffffff46) drop-shadow(0 2px 1px #0009);
+}
+.game-app .game-header .theme-switch { box-shadow: inset 0 1px 0 #ffffff55, 0 2px 0 #536c7477; }
+@media (min-width: 1000px) {
+  .game-app .game-main-navigation .lab-icon-face { --icon-size: 36px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .game-app .official-study-panel :is(.study-library-card,.study-tile,.study-library-open),
+  .game-app .game-main-navigation .lab-icon-face { transition: none; }
+  .game-app .official-study-panel :is(.study-library-card,.study-tile,.study-library-open):active,
+  .game-app .game-main-navigation > :is(button,a):active .lab-icon-face { transform: none; }
+}
