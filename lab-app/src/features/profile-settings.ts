@@ -1,5 +1,6 @@
 import {supabase} from "../lib/supabase";
 import {signIn,signOut} from "./auth";
+import {brazilianMobile} from "../domain/brazilian-access";
 
 export type NoticePreferences={
  enabled:boolean;in_app_popup:boolean;email:boolean;
@@ -133,12 +134,17 @@ export async function saveNoticePreferences(input:NoticePreferences):Promise<voi
  failOnError(error);
 }
 /** Password confirmation required even if a UI dialog was bypassed. */
-export async function reauthenticate(password:string):Promise<{email:string}>{
+export async function reauthenticate(password:string):Promise<{email?:string;phone?:string}>{
  if(!password)throw Error("Informe sua senha atual para confirmar.");
  const user=await getAuthenticatedUser();
- if(!user.email)throw Error("Esta conta não tem e-mail associado.");
- await signIn(user.email,password);
- return {email:user.email};
+ if(user.email){
+  await signIn(user.email,password);
+  return {email:user.email};
+ }
+ if(!user.phone||!user.phone_confirmed_at)throw Error("Esta conta não tem um contato confirmado.");
+ const {data,error}=await supabase!.auth.signInWithPassword({phone:user.phone,password});
+ if(error||data.user?.id!==user.id)throw Error("Confira a senha atual da conta.");
+ return {phone:user.phone};
 }
 /** Does not preserve XP, annual medals or previous completed days. */
 export async function resetAllJourneyData(password:string,confirmation:string):Promise<void>{
@@ -150,13 +156,15 @@ export async function resetAllJourneyData(password:string,confirmation:string):P
 /** Only calls a server-side Edge Function with an authenticated JWT.
  * Never use service_role in the client or delete auth.users from browser SQL.
  */
-export async function deleteMyAccount(password:string,confirmation:string,emailTyped:string):Promise<void>{
+export async function deleteMyAccount(password:string,confirmation:string,contactTyped:string):Promise<void>{
  if(confirmation!=="EXCLUIR CONTA")throw Error("Digite EXCLUIR CONTA para confirmar.");
  const u=await reauthenticate(password);
- if(emailTyped.trim().toLowerCase()!==u.email.toLowerCase())
-  throw Error("Confirme o e-mail exato da sua conta.");
+ const email=contactTyped.trim().toLowerCase();
+ const phone=brazilianMobile(contactTyped);
+ if(u.email?email!==u.email.toLowerCase():!phone||phone.replace(/^\+/,"")!==u.phone?.replace(/^\+/,""))
+  throw Error("Confirme o contato da sua conta.");
  const {data,error}=await supabase!.functions.invoke("account-delete",{
-  method:"POST",body:{confirmation,email_confirmation:emailTyped.trim().toLowerCase(),password}
+  method:"POST",body:{confirmation,password,...(u.email?{email_confirmation:email}:{phone_confirmation:phone})}
  });
  if(error)throw Error("Exclusão não concluída. Verifique a disponibilidade e as políticas de exclusão do servidor.");
  if(!data||data.deleted!==true)throw Error(data?.message||"Exclusão não concluída.");

@@ -149,3 +149,8 @@ html[data-theme="day"] .access-page {
   .access-heading p { margin-bottom: 12px; }
   .access-actions { padding-top: 10px; }
 }
+
+.access-progress-whatsapp { grid-template-columns: repeat(3, 1fr); }
+.access-page .access-text:disabled { color: var(--access-muted); cursor: default; }
+
+.access-whatsapp-fields { margin: 0; padding: 0; border: 0; min-width: 0; }

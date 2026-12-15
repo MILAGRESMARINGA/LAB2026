@@ -12,6 +12,8 @@ import {authRouteFromPath,rememberAccessDestination} from "./lib/auth-urls";
 import {watchVerifiedAuth,type VerifiedUser} from "./lib/verified-auth";
 import "./components/access-page.css";
 
+const whatsappAccessEnabled=import.meta.env.VITE_LAB_WHATSAPP_ACCESS==="true";
+const WhatsAppAccess=lazy(()=>import("./components/WhatsAppAccess"));
 const SignedInApp=lazy(()=>import("./SignedInApp"));
 const PublicRanking=lazy(()=>import("./components/PublicRanking").then(module=>({default:module.PublicRanking})));
 type Tab="today"|NavigationTab;
@@ -44,6 +46,7 @@ function SessionApp(){
  const appearance=useAppearance();
  const [tryConquest,setTryConquest]=useState(false);
  const [entryMode,setEntryMode]=useState<AccessMode>("login");
+ const [useEmail,setUseEmail]=useState(false);
  const setTab=useCallback((next:Tab)=>{
   const href=next==="journey"||next==="today"?"/":`/?tab=${next}`;
   // Retain unsaved invitation fragments on browsers without storage.
@@ -91,9 +94,15 @@ function SessionApp(){
    <header className="access-public-header"><button type="button" className="secondary-cta" onClick={()=>setTryConquest(false)}><ArrowLeft size={17}/> Acesso ao app</button>{appearance.control}</header>
    <FirstConquestDemo day={createGamePlan()[0]} onFinish={()=>{setEntryMode("signup");setTryConquest(false)}}/>
   </main>;
+  if(whatsappAccessEnabled&&!useEmail&&authQuery!=="login"&&authQuery!=="reset")return <Suspense fallback={<Loading/>}>
+   <WhatsAppAccess key={tab+String(authQuery)} initialStep={authQuery==="whatsapp-reset"?"recover":authQuery==="whatsapp-login"?"login":"cpf"}
+    themeControl={appearance.control} onUseEmail={()=>setUseEmail(true)}
+    onTry={tab==="journey"?()=>setTryConquest(true):undefined}/>
+  </Suspense>;
   return <AccountAccess key={tab+String(authQuery)} initialMode={authQuery==="reset"?"reset":authQuery==="signup"?"signup":entryMode}
    destination={hasCupInvite()&&tab==="ranking"?"seu convite":accessDestinations[tab]}
    themeControl={appearance.control}
+   onWhatsApp={whatsappAccessEnabled?()=>{setUseEmail(false);setRoute(current=>({...current,auth:null}))}:undefined}
    onBack={tab!=="journey"?()=>{setEntryMode("login");setTab("journey")}:undefined}
    onTry={tab==="journey"?()=>setTryConquest(true):undefined}/>;
 }
