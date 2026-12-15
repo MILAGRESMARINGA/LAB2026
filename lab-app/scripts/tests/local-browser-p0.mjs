@@ -222,6 +222,19 @@ async function checkAtlas(page,screen){
   await page.mouse.up();
  }
  if(startingTheme==="day")await page.getByRole("button",{name:"Ativar modo Dia",exact:true}).click();
+ if(screen==="mobile"){
+  await current.scrollIntoViewIfNeeded();
+  const bounds=await current.boundingBox();
+  assert.ok(bounds);
+  const touch=await page.context().newCDPSession(page);
+  await touch.send("Emulation.setTouchEmulationEnabled",{enabled:true});
+  await touch.send("Input.dispatchTouchEvent",{type:"touchStart",touchPoints:[{x:bounds.x+bounds.width/2,y:bounds.y+bounds.height/2}]});
+  await trail.locator("button.vt-node[data-pressed]").waitFor();
+  await touch.send("Input.dispatchTouchEvent",{type:"touchCancel",touchPoints:[]});
+  await trail.locator("button.vt-node[data-pressed]").waitFor({state:"detached"});
+  await touch.send("Emulation.setTouchEmulationEnabled",{enabled:false});
+  await touch.detach();
+ }
  assert.equal(await trail.locator(".vt-locked button.vt-node").count(),0);
  await page.screenshot({path:"/tmp/labgame-ux/trail-"+screen+".png"});
  await page.getByRole("button",{name:"Opções",exact:true}).click();

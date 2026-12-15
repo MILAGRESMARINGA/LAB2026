@@ -230,7 +230,7 @@
 @media (hover: hover) {
   .vertical-trail button:is(.vt-read, .vt-node):hover > .vt-face { filter: brightness(1.05); }
 }
-.vertical-trail button:is(.vt-read, .vt-node):active > .vt-face {
+.vertical-trail button:is(.vt-read, .vt-node):is(:active, [data-pressed]) > .vt-face {
   transform: translateY(var(--vt-press));
   box-shadow: inset 0 3px 5px #24382055, 0 2px 0 var(--vt-base);
   filter: brightness(.93);
@@ -238,5 +238,5 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .vertical-trail button:is(.vt-read, .vt-node) > .vt-face { transition: none; }
-  .vertical-trail button:is(.vt-read, .vt-node):active > .vt-face { transform: none; }
+  .vertical-trail button:is(.vt-read, .vt-node):is(:active, [data-pressed]) > .vt-face { transform: none; }
 }
