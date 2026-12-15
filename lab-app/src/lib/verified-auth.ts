@@ -1,6 +1,6 @@
 import type {SupabaseClient,User} from "@supabase/supabase-js";
 
-export type VerifiedUser={id:string;email:string;agentAdmin:boolean};
+export type VerifiedUser={id:string;email:string;phone?:string;agentAdmin:boolean};
 type AuthClient=Pick<SupabaseClient["auth"],"onAuthStateChange"|"getUser">;
 type AuthObserver={
  pending:(candidateId:string)=>void;
@@ -43,7 +43,7 @@ export function watchVerifiedAuth(auth:AuthClient,observer:AuthObserver):()=>voi
     if(stopped||current!==revision)return;
     verifiedToken=user?token:undefined;
     if(!user)observer.recovery(false);
-    observer.verified(user?{id:user.id,email:user.email??"",agentAdmin:user.app_metadata?.labgame_orchestrator_admin===true}:null);
+    observer.verified(user?{id:user.id,email:user.email??"",...(user.phone_confirmed_at&&user.phone?{phone:user.phone}:{}),agentAdmin:user.app_metadata?.labgame_orchestrator_admin===true}:null);
    })();
   },0);
  });

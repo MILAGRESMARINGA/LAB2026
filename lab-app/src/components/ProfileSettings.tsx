@@ -1,4 +1,5 @@
 import {useEffect,useId,useRef,useState} from "react";
+import {brazilianMobile,formatBrazilianMobile} from "../domain/brazilian-access";
 import {downloadMyAccountData} from "../features/account-export";
 import {AlertTriangle,Bell,BookOpen,CheckCircle2,ChevronDown,KeyRound,
  LockKeyhole,Mail,MapPin,ShieldAlert,Trash2,UserCircle,Users,X} from "lucide-react";
@@ -9,7 +10,7 @@ import {
 } from "../features/profile-settings";
 
 type DangerousAction="reset"|"delete"|null;
-type Props={accountEmail:string;onReset:()=>Promise<void>;onDeleted:()=>void};
+type Props={accountEmail:string;accountPhone?:string;onReset:()=>Promise<void>;onDeleted:()=>void};
 const civilOptions=[
  ["","Prefiro não informar"],["solteiro","Solteiro(a)"],["casado","Casado(a)"],
  ["uniao_estavel","União estável"],["divorciado","Divorciado(a)"],
@@ -20,7 +21,7 @@ const ROLE_OPTIONS=[
  "Auxiliar","Diácono(a)","Presbítero(a)","Pastor(a)","Missionário(a)","Outro"
 ];
 
-export function ProfileSettings({accountEmail,onReset,onDeleted}:Props){
+export function ProfileSettings({accountEmail,accountPhone,onReset,onDeleted}:Props){
  const prefix=useId().replace(/:/g,"");
  const firstFocus=useRef<HTMLInputElement>(null);
  const [ready,setReady]=useState(false),[loading,setLoading]=useState(true);
@@ -28,7 +29,7 @@ export function ProfileSettings({accountEmail,onReset,onDeleted}:Props){
  const [prefs,setPrefs]=useState<NoticePreferences>({...DEFAULT_NOTICES});
  const [consent,setConsent]=useState(false);
  const [open,setOpen]=useState<DangerousAction>(null);
- const [phrase,setPhrase]=useState(""),[confirmEmail,setConfirmEmail]=useState("");
+ const [phrase,setPhrase]=useState(""),[confirmContact,setConfirmContact]=useState("");
  const [password,setPassword]=useState(""),[ack,setAck]=useState(false);
  const [saving,setSaving]=useState(false),[message,setMessage]=useState("");
  const [preview,setPreview]=useState(false);
@@ -72,7 +73,7 @@ export function ProfileSettings({accountEmail,onReset,onDeleted}:Props){
   }finally{setSaving(false)}
  };
  const requestAction=(action:DangerousAction)=>{
-  setOpen(action);setPhrase("");setConfirmEmail("");setPassword("");setAck(false);setMessage("");
+  setOpen(action);setPhrase("");setConfirmContact("");setPassword("");setAck(false);setMessage("");
  };
  const executeAction=async()=>{
   if(!open||!ack||!password)return;
@@ -85,17 +86,21 @@ export function ProfileSettings({accountEmail,onReset,onDeleted}:Props){
     requestAction(null);
     setMessage("Jornada zerada. Seu cadastro e vínculos com GCs foram preservados.");
    }else{
-    await deleteMyAccount(password,phrase,confirmEmail);
+    await deleteMyAccount(password,phrase,confirmContact);
     onDeleted();
     return;
    }
   }catch(e){setMessage(e instanceof Error?e.message:"A operação não foi concluída.");
   }finally{setSaving(false)}
  };
+ const hasEmail=Boolean(accountEmail);
+ const phoneOnFile=accountPhone&&"+"+accountPhone.replace(/^\+/,"");
+ const contactMatches=hasEmail?confirmContact.trim().toLowerCase()===accountEmail.toLowerCase():
+  Boolean(phoneOnFile&&brazilianMobile(confirmContact)===phoneOnFile);
  const accountDeletionReady=import.meta.env.VITE_ACCOUNT_DELETION_READY==="true";
  const canConfirm=ready&&(open!=="delete"||accountDeletionReady)&&ack&&password.length>0&&
   (open==="reset"?phrase==="ZERAR JORNADA":
-   open==="delete"?phrase==="EXCLUIR CONTA"&&confirmEmail.trim().toLowerCase()===accountEmail.toLowerCase():false);
+   open==="delete"?phrase==="EXCLUIR CONTA"&&contactMatches:false);
  const field=(key:keyof MemberProfile,label:string,opts?:{type?:string;placeholder?:string;maxLength?:number})=>
   <label className="ps-field" key={key} htmlFor={prefix+key}>
    <span>{label}</span>
@@ -213,8 +218,8 @@ export function ProfileSettings({accountEmail,onReset,onDeleted}:Props){
      "Seu perfil e histórico serão removidos. Caso seja responsável por um GC com outros participantes, a exclusão será bloqueada até resolver a liderança. Não será possível restaurar sua conta por este formulário."}</p>
     <label className="ps-field" htmlFor={prefix+"phrase"}><span>Digite <strong>{open==="reset"?"ZERAR JORNADA":"EXCLUIR CONTA"}</strong> para confirmar</span>
      <input ref={firstFocus} id={prefix+"phrase"} value={phrase} onChange={e=>setPhrase(e.target.value)} autoComplete="off" spellCheck={false}/></label>
-    {open==="delete"&&<label className="ps-field" htmlFor={prefix+"confirmEmail"}><span>Digite seu e-mail da conta</span>
-      <input id={prefix+"confirmEmail"} type="email" value={confirmEmail} onChange={e=>setConfirmEmail(e.target.value)} autoComplete="off"/></label>}
+    {open==="delete"&&<label className="ps-field" htmlFor={prefix+"confirmContact"}><span>{hasEmail?"Digite seu e-mail da conta":"Digite seu celular da conta"}</span>
+      <input id={prefix+"confirmContact"} type={hasEmail?"email":"tel"} value={confirmContact} onChange={e=>setConfirmContact(hasEmail?e.target.value:formatBrazilianMobile(e.target.value))} autoComplete="off"/></label>}
     <label className="ps-field" htmlFor={prefix+"password"}><span>Senha atual (confirmação de identidade)</span>
       <input id={prefix+"password"} type="password" value={password} onChange={e=>setPassword(e.target.value)} autoComplete="current-password"/></label>
     <label className="ps-check"><input type="checkbox" checked={ack} onChange={e=>setAck(e.target.checked)}/><span>Li e compreendi que esta operação remove informações permanentemente.</span></label>

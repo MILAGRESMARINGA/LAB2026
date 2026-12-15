@@ -40,19 +40,25 @@ Deno.serve(async req=>{
  if(!url||!serviceKey||!anonKey)return response(503,{message:"Exclusão indisponível."},origin);
  try{
   const payload=await req.json();
-  if(payload?.confirmation!=="EXCLUIR CONTA"||typeof payload?.email_confirmation!=="string"||typeof payload?.password!=="string"||!payload.password)
+  if(payload?.confirmation!=="EXCLUIR CONTA"||typeof payload?.password!=="string"||!payload.password)
    return response(400,{message:"Confirmação explícita obrigatória."},origin);
   const jwt=bearer.replace(/^Bearer\s+/,"");
   const authClient=createClient(url,anonKey,{auth:{autoRefreshToken:false,persistSession:false}});
   const {data:{user},error:authError}=await authClient.auth.getUser(jwt);
-  if(authError||!user?.id||!user.email)return response(401,{message:"Sessão inválida."},origin);
-  if(user.email.trim().toLowerCase()!==payload.email_confirmation.trim().toLowerCase())
-   return response(400,{message:"E-mail não corresponde à conta."},origin);
+  if(authError||!user?.id)return response(401,{message:"Sessão inválida."},origin);
+  const credentials=user.email?{email:user.email}:
+   user.phone&&user.phone_confirmed_at?{phone:user.phone}:null;
+  if(!credentials)return response(401,{message:"Sessão inválida."},origin);
+  const sameContact=credentials.email
+   ? typeof payload.email_confirmation==="string"&&credentials.email.toLowerCase()===payload.email_confirmation.trim().toLowerCase()
+   : typeof payload.phone_confirmation==="string"&&/^\+55\d{11}$/.test(payload.phone_confirmation)&&
+     credentials.phone?.replace(/^\+/,"")===payload.phone_confirmation.slice(1);
+  if(!sameContact)return response(400,{message:"Contato não corresponde à conta."},origin);
   // Never rely only on auth.users.last_sign_in_at: it is shared across all
   // devices/sessions. Require this request to prove the account password.
   // Do not log, persist or return the password or the sign-in tokens.
   const {data:reauthenticated,error:passwordError}=await authClient.auth.signInWithPassword({
-   email:user.email,password:payload.password
+   ...credentials,password:payload.password
   });
   if(passwordError||reauthenticated.user?.id!==user.id)
    return response(403,{message:"Confirme sua senha para excluir a conta."},origin);

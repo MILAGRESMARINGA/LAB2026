@@ -4,17 +4,25 @@ export type RegistrationResult={emailConfirmationRequired:boolean};
 export type RegistrationMode="individual"|"grupo";
 const normalizedEmail=(value:string)=>value.trim().toLowerCase();
 const validEmail=(value:string)=>/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(value);
+export const passwordPolicyError=(password:string)=>{
+ if(password.length<8)return "A senha precisa ter pelo menos 8 caracteres.";
+ if(!/[A-Za-zÀ-ÿ]/.test(password)||!/[0-9]/.test(password))return "Use pelo menos uma letra e um número na senha.";
+ return null;
+};
 export function validateRegistration(name:string,email:string,password:string,confirmation=password):string|null{
  const clean=name.trim();
  if(clean.length<2||clean.length>60)return "Informe seu nome com 2 a 60 caracteres.";
  if(!validEmail(normalizedEmail(email)))return "Informe um e-mail válido.";
- if(password.length<8)return "A senha precisa ter pelo menos 8 caracteres.";
- if(!/[A-Za-zÀ-ÿ]/.test(password)||!/[0-9]/.test(password))return "Use pelo menos uma letra e um número na senha.";
+ const passwordError=passwordPolicyError(password);
+ if(passwordError)return passwordError;
  if(password!==confirmation)return "A confirmação da senha não corresponde.";
  return null;
 }
 export function authErrorMessage(error:unknown):string{
  const raw=error instanceof Error?error.message:String(error);
+ const code=typeof error==="object"&&error!==null&&"code" in error?String(error.code):"";
+ if(code==="email_address_not_authorized"||/email address.*not authorized|Error sending.*email/i.test(raw))
+  return "O serviço de e-mail do LABGAME não conseguiu enviar a mensagem. Tente novamente mais tarde.";
  if(/Invalid login credentials/i.test(raw))return "E-mail ou senha incorretos. Confira seus dados ou recupere sua senha.";
  if(/Email not confirmed/i.test(raw))return "Confirme seu e-mail antes de entrar. Verifique também a pasta de spam.";
  if(/token.*expired|expired.*token|otp_expired|otp.*expired/i.test(raw))return "Código ou link inválido, expirado ou já utilizado. Confira o último e-mail ou solicite outro.";

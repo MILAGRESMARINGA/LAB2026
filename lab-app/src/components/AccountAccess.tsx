@@ -15,9 +15,10 @@ type Props={
  themeControl?:ReactNode;
  onTry?:()=>void;
  onBack?:()=>void;
+ onWhatsApp?:()=>void;
 };
 
-export function AccountAccess({initialMode="login",destination,themeControl,onTry,onBack}:Props){
+export function AccountAccess({initialMode="login",destination,themeControl,onTry,onBack,onWhatsApp}:Props){
  const [mode,setMode]=useState(initialMode);
  const [name,setName]=useState("");
  const [email,setEmail]=useState("");
@@ -164,6 +165,7 @@ export function AccountAccess({initialMode="login",destination,themeControl,onTr
      <button type="button" className="access-text" disabled={busy} onClick={()=>changeMode(login&&!waitingEmail?"signup":"login")}>{login&&!waitingEmail?"Criar conta":"Já tenho conta. Entrar"}</button>
     </div>
    </form>
+   {onWhatsApp&&<button type="button" className="access-demo" disabled={busy} onClick={onWhatsApp}>Acessar com WhatsApp</button>}
    {login&&!waitingEmail&&onTry&&<button type="button" className="access-demo" onClick={onTry}><BookOpen size={17} aria-hidden="true"/> Experimentar a primeira conquista</button>}
   </section>
  </main>;
