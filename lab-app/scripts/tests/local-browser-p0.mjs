@@ -72,6 +72,14 @@ async function cupSmoke(page){
  await rank.getByRole("list",{name:"Resultados simulados"}).getByRole("button").first().click();
  await rank.getByRole("dialog").getByText("Perfil fictício",{exact:true}).waitFor();
  await rank.getByRole("dialog").getByRole("button",{name:"Fechar",exact:true}).click();
+ await demo.getByLabel("Onde disputar").selectOption("churches");
+ await demo.getByText("90 equipes",{exact:true}).waitFor();
+ await demo.getByLabel("Onde disputar").selectOption("groups");
+ await demo.getByText("100 equipes",{exact:true}).waitFor();
+ await demo.getByRole("checkbox",{name:"Só grupos independentes"}).check();
+ await demo.getByText("10 equipes",{exact:true}).waitFor();
+ await demo.getByRole("list",{name:"Resultados simulados"}).getByRole("button").first().click();
+ await demo.getByText("15 leitores",{exact:true}).waitFor();
  await click("Voltar ao placar oficial");
  await rank.getByRole("list",{name:"Resultados"}).getByText("Semeador").waitFor();
  const rankingTabs=rank.getByRole("group",{name:"Modalidade"});
