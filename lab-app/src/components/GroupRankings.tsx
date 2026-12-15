@@ -1,3 +1,4 @@
+import {rankingCount} from "../domain/ranking-window";
 import {useEffect,useState} from "react";
 import {ChevronLeft,ChevronRight,Crown,ShieldCheck,UserRound,Users} from "lucide-react";
 import {listReadingGroups,type ReadingGroup} from "../features/groups";
@@ -94,10 +95,11 @@ function RankingRows({groupId,v2}:{groupId:string|null;v2:boolean}){
  if(!result)return <p role="status">Carregando a classificação…</p>;
  if(!result.rows.length)return <p role="status">{result.kind==="league"?"Nenhum grupo elegível nesta semana.":"Ainda não há leitores classificados neste grupo."}</p>;
  const total=result.rows.length;
- const pages=Math.ceil(total/size);
+ const shown=rankingCount(total);
+ const pages=Math.ceil(shown/size);
  const page=Math.min(pages-1,Math.floor(anchor/size));
  const start=page*size;
- const end=Math.min(total,start+size);
+ const end=Math.min(shown,start+size);
  const count=total+(result.kind==="members"?(total===1?" leitor":" leitores"):(total===1?" grupo":" grupos"));
  return <>
   <div className="rank-range" role="status" aria-atomic="true">

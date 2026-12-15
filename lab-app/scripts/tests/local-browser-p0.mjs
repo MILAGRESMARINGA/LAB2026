@@ -59,8 +59,7 @@ async function cupSmoke(page){
  };
  await click("Participar do ranking");
  await rank.getByLabel("Apelido público").fill("Semeador");
- await rank.getByLabel("Estado (opcional)").selectOption("PR");
- await rank.getByLabel("Cidade (opcional)").fill("Maringá");
+ await rank.getByLabel("Estado (opcional)").waitFor({state:"detached"});
  await rank.getByRole("checkbox").check();
  await click("Confirmar inscrição");
  await rank.getByRole("list",{name:"Resultados"}).getByText("Semeador").waitFor();
@@ -69,6 +68,9 @@ async function cupSmoke(page){
  await click("Ver ranking de exemplo");
  const demo=rank.getByRole("region",{name:"Demonstração do ranking",exact:true});
  await demo.getByText("Dados simulados",{exact:true}).waitFor();
+ await demo.getByText("1 de 10",{exact:true}).waitFor();
+ assert.deepEqual(await demo.getByLabel("Onde disputar").locator("option").allTextContents(),
+  ["Individual","Copa das igrejas","Liga dos GCs","Leitores da igreja","Leitores do grupo"]);
  await rank.getByRole("list",{name:"Resultados simulados"}).getByRole("button").first().click();
  await rank.getByRole("dialog").getByText("Perfil fictício",{exact:true}).waitFor();
  await rank.getByRole("dialog").getByRole("button",{name:"Fechar",exact:true}).click();
@@ -83,8 +85,32 @@ async function cupSmoke(page){
  await click("Voltar ao placar oficial");
  await rank.getByRole("list",{name:"Resultados"}).getByText("Semeador").waitFor();
  const rankingTabs=rank.getByRole("group",{name:"Modalidade"});
- assert.deepEqual(await rankingTabs.getByRole("button").allTextContents(),["Global","Individual"]);
- await click("Individual");
+ assert.deepEqual(await rankingTabs.getByRole("button").allTextContents(),["Individual","Liga dos GCs","Copa das igrejas","Minha jornada"]);
+ await rank.getByRole("complementary",{name:"Sua colocação",exact:true}).getByText("1º lugar",{exact:true}).waitFor();
+ const boardUrl=/\/rest\/v1\/rpc\/lab_cup(?:\?.*)?$/;
+ await page.route(boardUrl,route=>{
+  const request=route.request().postDataJSON();
+  if(request?.p_action!=="board"||request.p_data.scope!=="world")return route.fallback();
+  const {page:pageNumber,size}=request.p_data;
+  assert.equal(size,10);
+  const entries=Array.from({length:size},(_,i)=>{
+   const place=pageNumber*size+i+1;
+   return {name:"Leitor de teste "+place,place,score:10000-place,days:10,members:0,rate:null,mine:false};
+  });
+  return route.fulfill({json:{entries,total:150,start:"2026-12-01",page:pageNumber,mine:{name:"Semeador",place:127,page:12,score:123}}});
+ });
+ await click("Atualizar classificação");
+ await rank.getByRole("complementary",{name:"Sua colocação",exact:true}).getByText("127º lugar",{exact:true}).waitFor();
+ const officialPages=rank.getByRole("navigation",{name:"Páginas de resultados",exact:true});
+ for(let i=0;i<9;i++){
+  await officialPages.getByRole("button",{name:"Próxima"}).click();
+  await officialPages.getByText(`${i+2} de 10`,{exact:true}).waitFor();
+ }
+ await rank.getByRole("list",{name:"Resultados",exact:true}).getByText("Leitor de teste 100",{exact:true}).waitFor();
+ assert.ok(await officialPages.getByRole("button",{name:"Próxima"}).isDisabled());
+ assert.ok(await rank.getByRole("complementary",{name:"Sua colocação",exact:true}).getByText("127º lugar",{exact:true}).isVisible());
+ await page.unroute(boardUrl);
+ await click("Minha jornada");
  await click("Minha igreja");
  await rank.getByRole("button",{name:"Encontrar minha igreja",exact:true}).waitFor();
  if(await rank.getByLabel("Classificação",{exact:true}).count())throw Error("O ranking inicial exibiu filtros geográficos");
@@ -98,7 +124,7 @@ async function cupSmoke(page){
  await photo("duels");
  await click("Voltar");
  await click("Ranking");
- await click("Individual");
+ await click("Minha jornada");
  await rank.getByRole("region",{name:"Meus grupos"}).waitFor();
  await rank.getByText("Minha leitura e conquistas",{exact:true}).click();
  await rank.getByText("Sequência atual").waitFor();

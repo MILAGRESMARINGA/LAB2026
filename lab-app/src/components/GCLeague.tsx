@@ -1,3 +1,4 @@
+import {rankingCount} from "../domain/ranking-window";
 import {useEffect,useState} from "react";
 import {Bell,CheckCircle2,Flame,ShieldCheck,Trophy,Users,RefreshCw,X} from "lucide-react";
 import {getGCLeague,setGCCompetition,type GCLeagueEntry} from "../features/lab-game";
@@ -81,12 +82,12 @@ export function GCLeague({userId,groups,onGroupsChange}:Props){
   </div>
   {participating&&<><div className="gc-league-toolbar"><h3>Classificação semanal</h3><button type="button" disabled={busy} onClick={()=>void load()}><RefreshCw size={16}/> Atualizar</button></div>
    {orderedRows.length===0?<p className="muted">Ainda não há grupos elegíveis nesta semana. São necessários ao menos três participantes com consentimento em cada grupo.</p>:
-    <div className="gc-league-table">{orderedRows.slice(rankPage*3,rankPage*3+3).map(row=><div className="gc-league-row" key={row.group_id}>
+    <div className="gc-league-table">{orderedRows.slice(rankPage*3,Math.min(rankingCount(orderedRows.length),rankPage*3+3)).map(row=><div className="gc-league-row" key={row.group_id}>
      <strong className="gc-league-position">{row.rank_position}º</strong>
      <div className="gc-league-name"><strong>{row.group_name}</strong><span><Users size={13}/>{row.consenting_members} inscritos de {row.members} integrantes</span><span>Média: {Number(row.average_xp_per_member??0).toLocaleString("pt-BR",{maximumFractionDigits:1})} XP por membro</span></div>
      <div className="gc-league-score"><strong>{Number(row.score??row.consistency_pct??row.compliance_pct??0).toLocaleString("pt-BR",{maximumFractionDigits:1})}</strong><span>Pontuação da liga</span><span><Flame size={13}/>{Number(row.consistency_pct??row.compliance_pct??0).toLocaleString("pt-BR",{maximumFractionDigits:1})}% constância</span><small>{row.consistency_multiplier?"×"+Number(row.consistency_multiplier).toLocaleString("pt-BR",{maximumFractionDigits:2}):""}</small></div>
     </div>)}</div>}
-   {pager(orderedRows.length,rankPage,turnRank)}
+   {pager(rankingCount(orderedRows.length),rankPage,turnRank)}
    {orderedRows.length>0&&<p className="gc-league-period"><CheckCircle2 size={16}/> Período: {new Date(orderedRows[0].window_start+"T12:00:00").toLocaleDateString("pt-BR")} a {new Date(orderedRows[0].window_end+"T12:00:00").toLocaleDateString("pt-BR")}</p>}
   </>}
   <p className="gc-league-footnote">Critério justo: média de XP por membro elegível × multiplicador de constância e disciplina coletiva. O tamanho do grupo não gera vantagem por volume bruto; quem não consente fica fora do denominador. A pontuação e a posição são calculadas pelo servidor; o cliente apenas apresenta a ordem recebida. O servidor calcula leitura, estudo e vídeo com idempotência.</p>

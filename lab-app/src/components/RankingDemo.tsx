@@ -1,17 +1,19 @@
 import {useEffect, useRef, useState} from "react";
 import {ChevronLeft, ChevronRight, Crown, Flame, FlaskConical, MessageCircle} from "lucide-react";
 import {
-  rankingDemoBoard, rankingDemoChurches, rankingDemoCities, rankingDemoCountries,
-  rankingDemoGroups, rankingDemoProfile, rankingDemoScopes, rankingDemoStates, rankingDemoTeams, rankingDemoTotals,
+  rankingDemoBoard, rankingDemoChurches,
+  rankingDemoGroups, rankingDemoProfile, rankingDemoScopes, rankingDemoTeams, rankingDemoTotals,
   type DemoPeriod, type DemoReader, type RankingDemoFilters, type RankingDemoScope,
 } from "../features/rankingDemo";
+import {RankingPosition} from "./RankingPosition";
+import {RANKING_PAGE_SIZE as size,rankingCount,rankingPages} from "../domain/ranking-window";
 import "./ranking-demo.css";
 
 const format = new Intl.NumberFormat("pt-BR");
 const firstChurch = rankingDemoChurches[8];
 const firstGroup = rankingDemoGroups.find(group => group.church?.id === firstChurch.id)!;
 const startFilters: RankingDemoFilters = {
-  scope: "world", country: "BR", state: "PR", city: "Maringá",
+  scope: "individual",
   churchId: firstChurch.id, groupId: firstGroup.id, independentOnly: false,
 };
 const scopes = Object.keys(rankingDemoScopes) as RankingDemoScope[];
@@ -23,7 +25,7 @@ function ExampleReader({reader, close}: {reader:DemoReader; close:()=>void}){
   return <dialog ref={ref} className="ranking-demo-profile" onClose={close} aria-labelledby="demo-reader-name">
    <div className="ranking-demo-heading">
     <div><p className="ranking-demo-badge"><FlaskConical aria-hidden="true"/> Perfil fictício</p>
-    <h2 id="demo-reader-name">{reader.name}</h2><p>{reader.city} · {reader.role==="leader"?"Líder de grupo":"Participante do grupo"}</p></div>
+    <h2 id="demo-reader-name">{reader.name}</h2><p>{reader.role==="leader"?"Líder de grupo":"Participante do grupo"}</p></div>
     <button type="button" onClick={()=>ref.current?.close()}>Fechar</button>
    </div>
    <p><Flame size={18} aria-hidden="true"/> {reader.streak} dias seguidos · Recorde de {reader.best} dias</p>
@@ -43,21 +45,25 @@ function ExampleReader({reader, close}: {reader:DemoReader; close:()=>void}){
   </dialog>;
 }
 
-export function RankingDemo({area, size}: {area:"world"|"community"; size:number}){
-  const [filters,setFilters]=useState<RankingDemoFilters>({...startFilters,scope:area==="world"?"world":"churches"});
+export function RankingDemo({area}: {area:"individual"|"community"}){
+  const [filters,setFilters]=useState<RankingDemoFilters>({...startFilters,scope:area==="individual"?"individual":"churches"});
   const [period,setPeriod]=useState<DemoPeriod>("week");
   const [page,setPage]=useState(0);
   const [reader,openReader]=useState<DemoReader>();
-  const {scope,country,state,city,churchId,groupId,independentOnly}=filters;
-  const geographic=scope==="state"||scope==="city";
+  const {scope,churchId,groupId,independentOnly}=filters;
   const collective=scope==="churches"||scope==="groups"?scope:null;
   const rows=collective?[]:rankingDemoBoard(filters,period);
   const teams=collective?rankingDemoTeams(collective,period,independentOnly):[];
   const count=collective?teams.length:rows.length;
-  const pages=Math.ceil(count/size);
+  const pages=rankingPages(count);
+  const demoPlayerId=121;
+  const mineIndex=collective?teams.findIndex(({team})=>team.id===(collective==="churches"?firstChurch.id:firstGroup.id)):
+    rows.findIndex(person=>person.id===demoPlayerId);
+  const mineTeam=teams[mineIndex];
+  const mineReader=rows[mineIndex];
   const current=Math.min(page,Math.max(0,pages-1));
   const start=current*size;
-  const end=Math.min(start+size,count);
+  const end=Math.min(start+size,rankingCount(count));
   function update(patch:Partial<RankingDemoFilters>){
     setFilters(current=>({...current,...patch}));
     setPage(0);
@@ -82,30 +88,28 @@ export function RankingDemo({area, size}: {area:"world"|"community"; size:number
     <label>Período<select value={period} onChange={e=>{setPeriod(e.currentTarget.value as DemoPeriod);setPage(0)}}>
      <option value="day">Hoje</option><option value="week">Últimos 7 dias</option><option value="month">Últimos 30 dias</option>
     </select></label>
-    {scope==="country"&&<label>País<select value={country} onChange={e=>{const next=rankingDemoCountries.find(c=>c.id===e.currentTarget.value);if(next)update({country:next.id})}}>
-     {rankingDemoCountries.map(c=><option key={c.id} value={c.id}>{c.label}</option>)}</select></label>}
-    {geographic&&<label>Estado<select value={state} onChange={e=>{const next=e.currentTarget.value;update({state:next,city:rankingDemoCities(next)[0]??""})}}>
-     {rankingDemoStates.map(([code,label])=><option value={code} key={code}>{label}</option>)}</select></label>}
-    {scope==="city"&&<label>Município<select value={city} onChange={e=>update({city:e.currentTarget.value})}>
-     {rankingDemoCities(state).map(city=><option key={city}>{city}</option>)}</select></label>}
     {scope==="church"&&<label>Igreja<select value={churchId} onChange={e=>update({churchId:Number(e.currentTarget.value)})}>
-     {rankingDemoChurches.map(church=><option key={church.id} value={church.id}>{church.name} · {church.city}</option>)}</select></label>}
+     {rankingDemoChurches.map(church=><option key={church.id} value={church.id}>{church.name}</option>)}</select></label>}
     {scope==="group"&&<label>Grupo<select value={groupId} onChange={e=>update({groupId:Number(e.currentTarget.value)})}>
      {rankingDemoGroups.map(group=><option key={group.id} value={group.id}>{group.name} · {group.church?.name??"Independente"}</option>)}</select></label>}
    </div>
-   {(scope==="world"||scope==="country"||geographic||scope==="groups")&&<label className="ranking-demo-check"><input type="checkbox" checked={independentOnly} onChange={e=>update({independentOnly:e.currentTarget.checked})}/> {scope==="groups"?"Só grupos independentes":"Só leitores de grupos independentes"}</label>}
-   {count?<><div className="rank-range"><span>{format.format(count)} {collective?(count===1?"equipe":"equipes"):(count===1?"leitor":"leitores")}</span>
+   {(scope==="individual"||scope==="groups")&&<label className="ranking-demo-check"><input type="checkbox" checked={independentOnly} onChange={e=>update({independentOnly:e.currentTarget.checked})}/> {scope==="groups"?"Só grupos independentes":"Só leitores de grupos independentes"}</label>}
+   <RankingPosition label={collective?"Sua equipe na simulação":"Sua colocação na simulação"} place={mineIndex+1}
+    name={mineTeam?.team.name??mineReader?.name}
+    score={mineTeam?`${format.format(mineTeam.points)}%`:mineReader?`${format.format(mineReader.points)} pts`:undefined}
+    onReveal={mineIndex>=0&&mineIndex<rankingCount(count)&&Math.floor(mineIndex/size)!==current?()=>setPage(Math.floor(mineIndex/size)):undefined}/>
+   {count?<><div className="rank-range"><span><strong>Top 100</strong> · <span>{format.format(count)} {collective?(count===1?"equipe":"equipes"):(count===1?"leitor":"leitores")}</span></span>
     <span role="status">{start+1} a {end}</span>
    </div>
    <ol className="rank-board" aria-label="Resultados simulados" start={start+1} data-single={count===1}>
-    {collective?teams.slice(start,end).map(({team,count,points},i)=><li key={team.id} value={start+i+1}>
+    {collective?teams.slice(start,end).map(({team,count,points},i)=><li key={team.id} value={start+i+1} className={i+start===mineIndex?"cup-mine":""}>
      <strong className="rank-place" data-place={start+i+1}>{start+i===0&&<Crown size={17}/>}#{start+i+1}</strong>
      <div className="rank-record"><div className="rank-line"><button type="button" className="rank-reader-link" onClick={()=>openTeam(team.id)}>{team.name}</button><b>{format.format(points)}%</b></div>
-     <div className="rank-stats">{count} leitores · {"church" in team?(team.church?.name??"Grupo independente"):team.city}</div></div>
-    </li>):rows.slice(start,end).map((person,i)=><li key={person.id} value={start+i+1}>
+     <div className="rank-stats">{count} leitores{"church" in team&&" · "+(team.church?.name??"Grupo independente")}</div></div>
+    </li>):rows.slice(start,end).map((person,i)=><li key={person.id} value={start+i+1} className={i+start===mineIndex?"cup-mine":""}>
      <strong className="rank-place" data-place={start+i+1}>{start+i===0&&<Crown size={17}/>}#{start+i+1}</strong>
      <div className="rank-record"><div className="rank-line"><button type="button" className="rank-reader-link" onClick={()=>openReader(person)}>{person.name}</button><b>{format.format(person.points)} pts</b></div>
-     <div className="rank-stats">{person.city} · {person.days} {person.days===1?"dia lido":"dias lidos"}</div></div>
+     <div className="rank-stats">{person.days} {person.days===1?"dia lido":"dias lidos"}</div></div>
     </li>)}
    </ol>
    {pages>1&&<nav className="rank-pager" aria-label="Páginas de resultados simulados">

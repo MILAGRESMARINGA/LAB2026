@@ -78,3 +78,38 @@
  .official-study-panel .study-library-choices {grid-template-columns:repeat(2,minmax(0,1fr))}
  .official-study-panel .study-library-choices > :is(legend,h3) {grid-column:1 / -1}
 }
+
+.cup-ranking .ranking-modes {
+ display:grid;
+ grid-template-columns:repeat(4,minmax(0,1fr));
+ gap:9px;
+}
+.cup-ranking .ranking-modes button {
+ min-height:49px;
+ padding:7px 8px;
+ line-height:1.2;
+ border-bottom-width:3px;
+}
+.cup-ranking .ranking-position {
+ display:flex;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:10px;
+ min-height:65px;
+ margin:10px 0;
+ padding:10px 12px;
+ color:var(--lab-demo-ink);
+ border:1px solid var(--lab-demo-outline);
+ border-radius:15px;
+ background:linear-gradient(150deg,var(--lab-demo-selected),var(--lab-demo-card));
+ box-shadow:0 4px 0 var(--lab-demo-outline),inset 0 1px 0 #ffffff36;
+}
+.cup-ranking .ranking-position .lab-icon-face { --icon-size:41px; }
+.cup-ranking .ranking-position > div { display:grid;flex:1;min-width:110px;gap:2px; }
+.cup-ranking .ranking-position small,.cup-ranking .ranking-position div > span {color:var(--lab-demo-subtle)}
+.cup-ranking .ranking-position strong {font-size:clamp(17px,4.5vw,22px);line-height:1.2}
+.cup-ranking .ranking-position > b {color:var(--lab-demo-points)}
+.cup-ranking .ranking-position button {min-height:44px}
+@media (max-width:560px) {
+ .cup-ranking .ranking-modes {grid-template-columns:repeat(2,minmax(0,1fr))}
+}

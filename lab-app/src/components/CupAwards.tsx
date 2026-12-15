@@ -1,6 +1,7 @@
 import {useEffect,useState} from "react";
 import {Award,Gift,Trophy} from "lucide-react";
 import {cup} from "../features/cup";
+import {rankingCount,rankingPages} from "../domain/ranking-window";
 import "./cup-awards.css";
 
 const views={personal:"Meus prêmios",gallery:"Galeria",league:"Divisões dos GCs",cup:"Copa entre igrejas"};
@@ -58,7 +59,9 @@ export function CupAwards(){
   setResult(undefined);setOffset(0);setPage(0);setView(next);setPeriod(p);
  }
  function move(n:number){setOffset(n);setPage(0);setResult(undefined)}
- const pages=Math.ceil((result?.total??0)/size);
+ const total=result?.total??0;
+ const contest=view==="league"||view==="cup";
+ const pages=contest?rankingPages(total,size):Math.ceil(total/size);
  return <section className="cup-prizes" aria-label="Temporadas e prêmios">
   <div className="prize-select">
    <label>Competição
@@ -88,7 +91,7 @@ export function CupAwards(){
      <strong>{result.title??(result.closed?"Temporada encerrada":"Minha meta de leitura")}</strong>
      <progress max={result.target} value={Math.min(result.readings,result.target)} aria-label="Meta de leitura"/>
      <span>{result.readings} {result.readings===1?"dia":"dias"} · Meta de {result.target} {result.target===1?"dia":"dias"} · {result.points} pontos</span>
-     {result.position&&result.points>0&&<span>{result.position}º lugar mundial</span>}
+     {result.position&&result.points>0&&<span>{result.position}º lugar no individual</span>}
      {result.title&&!result.closed&&<span>Meta atingida. Volte após o encerramento para guardar o prêmio.</span>}
      {result.title&&result.closed&&<span>Prêmio guardado na Galeria.</span>}
      {period==="week"&&result.title&&result.closed&&(result.opened?
@@ -110,10 +113,10 @@ export function CupAwards(){
     </details>}
     {!result.total&&<p>{view==="gallery"?"Consulte uma temporada encerrada em Meus prêmios para guardar suas conquistas.":view==="cup"?"Ainda sem duas igrejas elegíveis nesta copa.":"Ainda não há GCs elegíveis nesta temporada."}</p>}
     <ol className="prize-list">
-     {result.rows?.map((row,i)=><li key={i}>
+     {(contest?result.rows?.slice(0,Math.max(0,rankingCount(total)-page*size)):result.rows)?.map((row,i)=><li key={i}>
       {view==="gallery"?<>
        <strong>{row.opened?"Selo Semeador da Semana":row.title}</strong>
-       <span>{date(row.starts)} · {row.position}º mundial</span>
+       <span>{date(row.starts)} · {row.position}º no individual</span>
       </>:<>
        <strong>{row.position}º · {row.label}</strong>
        <span>{row.score.toLocaleString("pt-BR")} pontos {view==="league"?movement(row,result.closed):result.closed&&row.position===1?"· Campeã":""}</span>
