@@ -28,8 +28,6 @@
 .game-app .home-path[data-layout=simple] .vt-read {min-height:64px}
 .game-app .vt-node svg {width:26px;height:26px;position:static}
 .game-app .vt-info .vt-study svg,.game-app .vt-guide svg,.game-app .vt-today svg {width:22px;height:22px;flex:none;position:static}
-.game-app .vertical-trail .vt-node:is(button) {padding:0;cursor:pointer}
-.game-app .vertical-trail .vt-node:is(button):hover {background:#e2f3a1}
 .game-app .vertical-trail .vt-week {list-style:none}
 .game-app .journey-options {
   margin:auto;background:#162c35;color:#f5f8ed;border:1px solid #587985;

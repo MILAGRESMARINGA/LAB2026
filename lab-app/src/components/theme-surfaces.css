@@ -252,7 +252,6 @@ html[data-theme="day"] :is(
   .journey-map-notice,
   .journey-options,
   .journey-options button,
-  .vt-locked .vt-node,
   .bible-reader .strong-open-button,
   .lesson-back,
   .video-quiz-option
@@ -335,7 +334,6 @@ html[data-theme="day"] :is(
   .study-reward-feedback,
   .visual-journey .journey-week-strip button.is-completed,
   .vt-leaf,
-  .vt-done .vt-node,
   .journey-options button[aria-pressed=true],
   .video-quiz-option:has(input:checked)
 ) { background:var(--tint); color:var(--ink); border-color:var(--edge); }
@@ -721,11 +719,9 @@ html[data-theme=day] .game-app .group-entry .gc-select-active {
   background:var(--action);color:var(--action-ink);border-color:#699037
 }
 html[data-theme=day] .game-app .visual-journey .atlas-read-now {background:#29682f;border-color:#194724}
-html[data-theme=day] .game-app .vertical-trail :is(.vt-study,.vt-leaf,.vt-done .vt-node) {
+html[data-theme=day] .game-app .vertical-trail :is(.vt-study,.vt-leaf) {
   color:var(--accent);background:var(--tint);border-color:#96b78b
 }
-html[data-theme=day] .game-app .vertical-trail .vt-node {box-shadow:0 4px 0 #aec2ba}
-html[data-theme=day] .game-app .vertical-trail .vt-locked .vt-node {color:#465e64}
 html[data-theme=day] .game-app :is(.game-panel,.video-modal,.study-screen,.ps-modal,.journey-reader-options) {
   box-shadow:0 6px 24px #123b350d
 }

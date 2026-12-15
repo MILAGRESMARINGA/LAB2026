@@ -1,3 +1,4 @@
+import {useState,type ComponentPropsWithoutRef} from "react";
 import {ArrowRight,BookOpen,Check,CheckCircle2,ChevronDown,Leaf,LockKeyhole} from "lucide-react";
 import type {GameDay} from "../domain/game-plan";
 import {weekWindow} from "../domain/journey-atlas";
@@ -20,6 +21,15 @@ type Props={
  onStudy?:()=>void;
  readLabel?:string;
 };
+
+function TrailButton(props:ComponentPropsWithoutRef<"button">){
+ const [pressed,setPressed]=useState(false);
+ return <button {...props} type="button" data-pressed={pressed||undefined}
+  onPointerDown={event=>{if(event.isPrimary&&event.pointerType!=="mouse")setPressed(true)}}
+  onPointerUp={()=>setPressed(false)}
+  onPointerCancel={()=>setPressed(false)}
+  onLostPointerCapture={()=>setPressed(false)}/>;
+}
 
 const openingTitles=[
  "A Palavra dá o primeiro passo",
@@ -66,9 +76,9 @@ export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRea
    <span className="vt-eyebrow">Semana {week} · Dia {stage} de {plan.length}</span>
    <h2>Leitura de hoje</h2>
    <p className="vt-references">{references(current)}</p>
-   {canRead?<button type="button" className="vt-read" data-testid="trail-read" onClick={onRead}>
-    <BookOpen aria-hidden="true" size={23}/>{readLabel||"Ler agora"}
-   </button>:<p className="vt-notice" role="status">{complete?<CheckCircle2 aria-hidden="true"/>:<LockKeyhole aria-hidden="true"/>}{notice}</p>}
+   {canRead?<TrailButton className="vt-read" data-testid="trail-read" onClick={onRead}>
+    <span className="vt-face"><BookOpen aria-hidden="true" size={23}/>{readLabel||"Ler agora"}</span>
+   </TrailButton>:<p className="vt-notice" role="status">{complete?<CheckCircle2 aria-hidden="true"/>:<LockKeyhole aria-hidden="true"/>}{notice}</p>}
    {canRead&&stage===1&&!timing&&<p className="vt-tip">{preview
     ?"Toque em Ler agora para entrar e fazer sua primeira leitura."
     :timedRules?"O prazo começa ao ativar a leitura. Confirme cada capítulo ao terminar."
@@ -91,9 +101,10 @@ export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRea
     const today=item.day===stage;
     const active=today&&canRead;
     const Icon=done?Check:active?BookOpen:LockKeyhole;
+    const face=<span className="vt-face" aria-hidden="true"><Icon/></span>;
     return <li key={item.day} data-trail-day={item.day} aria-current={today?"step":undefined}
      className={done?"vt-done":active?"vt-current":"vt-locked"}>
-     {active?<button className="vt-node" type="button" aria-label={"Abrir leitura da etapa "+item.day} onClick={onRead}><Icon aria-hidden="true"/></button>:<span className="vt-node"><Icon aria-hidden="true"/></span>}
+     {active?<TrailButton className="vt-node" aria-label={"Abrir leitura da etapa "+item.day} onClick={onRead}>{face}</TrailButton>:<span className="vt-node">{face}</span>}
      <div className="vt-info">
       <span className="vt-eyebrow">Etapa {item.day} · {done?"Concluída":active?"Atual":"Bloqueada"}</span>
       <h3>{dayTitle(item)}</h3>
