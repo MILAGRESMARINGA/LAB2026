@@ -5,7 +5,7 @@ import "./cup-awards.css";
 
 const views={personal:"Meus prêmios",gallery:"Galeria",league:"Divisões dos GCs",cup:"Copa entre igrejas"};
 const periods={day:"Dia",week:"Semana",month:"Mês",quarter:"Trimestre",year:"Ano"};
-const levels=["Estreia","Diamante","Ouro","Prata","Bronze","Semente"];
+const levels=["Estreia","Esmeralda","Safira","Topázio","Ametista","Jaspe"];
 type View=keyof typeof views;
 type Period=keyof typeof periods;
 type Row={title:string;position:number;label:string;score:number;starts:string;tier:number|null;projection:number;opened:boolean};
@@ -106,7 +106,7 @@ export function CupAwards(){
      {result.pastor&&<button type="button" disabled={saving} onClick={()=>void submit("award_register")}>{result.entered?"Cancelar inscrição da igreja":"Inscrever minha igreja"}</button>}
     </details>}
     {view==="league"&&<details><summary>Divisão atual → {result.closed?"Resultado":"Projeção"}</summary>
-     <p>A classificação mensal define a próxima divisão. Diamante até 20º, Ouro até 50º, Prata até 90º, Bronze até 140º e Semente a seguir. Empates preservam a mesma posição. Cada GC precisa de 3 leitores inscritos e pontuação positiva.</p>
+     <p>A classificação mensal define a próxima divisão. Esmeralda até 20º, Safira até 50º, Topázio até 90º, Ametista até 140º e Jaspe a seguir. Os nomes são inspirados nas pedras de Apocalipse 21:19–20. Empates preservam a mesma posição. Cada GC precisa de 3 leitores inscritos e pontuação positiva.</p>
     </details>}
     {!result.total&&<p>{view==="gallery"?"Consulte uma temporada encerrada em Meus prêmios para guardar suas conquistas.":view==="cup"?"Ainda sem duas igrejas elegíveis nesta copa.":"Ainda não há GCs elegíveis nesta temporada."}</p>}
     <ol className="prize-list">

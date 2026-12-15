@@ -145,6 +145,7 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
   <h2>Convite para o grupo de leitura</h2>{message}
   {invite?<><h3>{invite.name}</h3>
    <p>{invite.church?"Este grupo pertence à igreja "+invite.church+". Para ingressar na igreja, envie um pedido em Minha igreja.":"Este é um grupo de leitura independente."} A liderança verá seu vínculo após você aceitar.</p>
+   <p>Você pode entrar com a leitura em andamento. Continue da sua própria etapa. Para pontuar pela equipe, inscreva-se no ranking. Se o elenco da temporada já fechou, você passa a contar no próximo ciclo.</p>
    <button type="button" className="cup-primary" disabled={busy} onClick={()=>apply("accept",{token},"Você entrou no grupo.")}>Entrar neste grupo</button>
   </>:!error&&<p role="status">Conferindo o convite…</p>}
   <button disabled={busy} type="button" onClick={clearInvite}>Descartar convite</button>

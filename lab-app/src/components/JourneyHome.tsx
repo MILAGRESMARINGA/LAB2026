@@ -63,7 +63,7 @@ export function JourneyHome({onStudy,preview,timedRules,timing,...props}:Props){
   }
   const chapters=current?.chapters.map(item=>item.book+" capítulo "+item.chapter).join(", ");
   const text=readingAvailable?
-   "Etapa "+stage+". "+chapters+". "+(preview?"Toque em Ler agora para criar sua conta ou entrar.":"Toque em Ler agora. Ao terminar, confirme a leitura de cada capítulo."):
+   "Etapa "+stage+". "+chapters+". "+(preview?"Toque em Ler agora para testar sua primeira conquista.":"Toque em Ler agora. Ao terminar, confirme a leitura de cada capítulo."):
    completedMessage||"Aguarde a próxima etapa.";
   const utterance=new SpeechSynthesisUtterance(text);
   utterance.lang="pt-BR";utterance.rate=.9;
