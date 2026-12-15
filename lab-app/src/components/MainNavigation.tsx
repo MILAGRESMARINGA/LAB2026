@@ -18,7 +18,7 @@ export function navigationTabFromSearch(search:string):NavigationTab{
 export function MainNavigation({activeTab,onNavigate}:{activeTab:NavigationTab;onNavigate?:(tab:NavigationTab)=>void}){
  const selectedTab=activeTab==='help'||activeTab==='support'?'profile':activeTab;
  return <nav className="game-bottom-nav game-main-navigation" aria-label="Menu LABGAME"><div className="main-navigation-brand" aria-hidden="true"><strong>LAB<span>GAME</span></strong><small>LEITURA ANUAL DA BÍBLIA</small></div>{MAIN_TABS.map(tab=>{
-  const content=<><tab.icon size={22} aria-hidden="true"/><span>{tab.label}</span></>;
-  return onNavigate?<button key={tab.id} type="button" className={selectedTab===tab.id?'active':''} aria-current={selectedTab===tab.id?'page':undefined} onClick={()=>onNavigate(tab.id)}>{content}</button>:<a key={tab.id} href={`/?tab=${tab.id}`} className={selectedTab===tab.id?'active':''} aria-current={selectedTab===tab.id?'page':undefined}>{content}</a>;
+  const content=<><span className="lab-icon-face" aria-hidden="true"><tab.icon size={22}/></span><span>{tab.label}</span></>;
+  return onNavigate?<button key={tab.id} data-tab={tab.id} type="button" className={selectedTab===tab.id?'active':''} aria-current={selectedTab===tab.id?'page':undefined} onClick={()=>onNavigate(tab.id)}>{content}</button>:<a key={tab.id} data-tab={tab.id} href={`/?tab=${tab.id}`} className={selectedTab===tab.id?'active':''} aria-current={selectedTab===tab.id?'page':undefined}>{content}</a>;
  })}<p className="main-navigation-caption">Um encontro diário<br/>com a Palavra.</p></nav>;
 }

@@ -328,6 +328,16 @@ try{
   await selectTab(second,tab);
   await second.locator(selector).first().waitFor({timeout:5500});
   await checkTheme(second,tab,true,[selector]);
+  if(tab==="Estudos"){
+   const nav=second.getByRole("navigation",{name:"Menu LABGAME"});
+   assert.equal(await nav.locator(".lab-icon-face").count(),6);
+   assert.equal(await nav.getByRole("button",{name:"Estudos",exact:true}).getAttribute("aria-current"),"page");
+   const guide=second.getByRole("button",{name:/Como ler a Bíblia/});
+   assert.notEqual(await guide.evaluate(el=>getComputedStyle(el).boxShadow),"none");
+   await guide.click();
+   await second.getByRole("dialog",{name:"Como ler a Bíblia"}).waitFor();
+   await second.getByRole("button",{name:"Fechar estudo"}).click();
+  }
  }
  await selectTab(second,"Perfil");
  const profileActions=second.getByRole("group",{name:"Ajuda e atendimento"});

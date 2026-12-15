@@ -1,4 +1,4 @@
-import {BookOpen,LockKeyhole} from "lucide-react";
+import {ArrowRight,BookOpen,Check,LockKeyhole} from "lucide-react";
 import {CHAPTERS} from "../domain/canon";
 import "./editorial-studies.css";
 import {useEffect,useState} from "react";
@@ -59,9 +59,9 @@ export function StudyReadingSelection({signedIn,includeV2,runId,planLength,layer
  }
 
  return <section className="study-generator study-library" aria-labelledby="study-reading-selection">
-  <div className="study-generator-heading"><h2 id="study-reading-selection">Estude o que você leu</h2><BookOpen size={22} aria-hidden="true"/></div>
+  <div className="study-generator-heading"><h2 id="study-reading-selection">Estude o que você leu</h2></div>
   <button type="button" className="study-library-card study-library-guide" onClick={()=>setReadingGuide(true)}>
-   <BookOpen aria-hidden="true"/><span><strong>Como ler a Bíblia</strong><small>Livre desde o início</small></span>
+   <span className="lab-icon-face" aria-hidden="true"><BookOpen/></span><span className="study-library-copy"><strong>Como ler a Bíblia</strong><small>Livre desde o início</small></span><ArrowRight className="study-guide-arrow" aria-hidden="true"/>
   </button>
   <StudyReadingScreen title="Como ler a Bíblia" open={readingGuide} onClose={()=>setReadingGuide(false)}>
    <article className="study-detail"><ol>
@@ -83,7 +83,7 @@ export function StudyReadingSelection({signedIn,includeV2,runId,planLength,layer
      <legend>Estudos liberados</legend>
      {filtered.slice(0,visible).map(chapter=><label className="study-library-card" key={chapter.id}>
       <input type="checkbox" checked={selectedIds.includes(chapter.id)} onChange={()=>toggle(chapter.id)}/>
-      <BookOpen aria-hidden="true"/><span><strong>{label(chapter)}</strong><small>Estudo liberado</small></span>
+      <span className="lab-icon-face" aria-hidden="true"><BookOpen/></span><span className="study-library-copy"><strong>{label(chapter)}</strong></span><span className="study-choice-indicator" aria-hidden="true"><Check/></span>
      </label>)}
     </fieldset>:<p>Nenhum capítulo lido corresponde à busca.</p>}
     {filtered.length>visible&&<button type="button" className="secondary-cta" onClick={()=>setVisible(value=>value+12)}>Mostrar mais capítulos</button>}
@@ -93,7 +93,7 @@ export function StudyReadingSelection({signedIn,includeV2,runId,planLength,layer
   {history&&locked.length>0&&<section className="study-library-choices" aria-label="Estudos a liberar">
    <h3>A liberar na Jornada</h3>
    {locked.map(chapter=><div className="study-library-card study-library-locked" key={chapter.id}>
-    <LockKeyhole size={21} aria-hidden="true"/><span><strong>{label(chapter)}</strong><small>Conclua o dia dessa leitura</small></span>
+    <span className="lab-icon-face" aria-hidden="true"><LockKeyhole/></span><span className="study-library-copy"><strong>{label(chapter)}</strong><small>Conclua o dia dessa leitura</small></span>
    </div>)}
   </section>}
   <StudyReadingScreen title="Estudo das suas leituras" open={open} onClose={()=>setOpen(false)}>
