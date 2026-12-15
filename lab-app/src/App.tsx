@@ -5,7 +5,7 @@ import {MainNavigation,navigationTabFromSearch,type NavigationTab} from "./compo
 import {HelpCenter} from "./components/HelpCenter";
 import {SupportChat} from "./components/SupportChat";
 import {TypologyReferenceIndex} from "./components/TypologyReferenceIndex";
-import {useCallback,useEffect,useMemo,useState} from "react";
+import {lazy,Suspense,useCallback,useEffect,useMemo,useState} from "react";
 import {ArrowLeft,ArrowRight,ChevronRight,HelpCircle,MessageCircle,Award,BookOpen,CalendarDays,Check,CheckCircle2,Compass,Flame,Library,LockKeyhole,BookMarked,LogIn,LogOut,Play,ExternalLink,Sparkles,Target,Trophy,Crown,Users,UserRound,Video} from "lucide-react";
 import {createGamePlan,GAME_DAYS,verifyGamePlan} from "./domain/game-plan";
 import {categoryOfBook,STUDY_BLOCKS,BIBLEPROJECT_PLAYLISTS,BIBLEPROJECT_OFFICIAL_COLLECTIONS,getBibleProjectVideos,getBibleProjectVideoForChapter} from "./domain/studies";
@@ -47,6 +47,7 @@ import {DailyInAppPopup} from "./components/DailyInAppPopup";
 import {AgentVoiceConsole} from "./components/AgentVoiceConsole";
 import {earnedTalentMilestones} from "./domain/journey-rewards";
 import {chooseJourneyVersion} from "./domain/journey-version";
+const RankingSimulation=lazy(()=>import("./components/RankingDemo").then(({RankingDemo})=>({default:RankingDemo})));
 type Tab="today"|NavigationTab;
 
 const plan=createGamePlan();
@@ -311,9 +312,14 @@ function AppContent({authQuery,tab,setTab,user,setUser,authLoading,passwordRecov
  <p className="small-caption">Conteúdo externo do BibleProject. <a href={BIBLEPROJECT_OFFICIAL_COLLECTIONS.AT} target="_blank" rel="noopener noreferrer">Coleção oficial do AT</a> · <a href={BIBLEPROJECT_OFFICIAL_COLLECTIONS.NT} target="_blank" rel="noopener noreferrer">Coleção oficial do NT</a>.</p>
  </article></section>}
    {tab==="ranking"&&<section className="game-panel ranking-panel" aria-label="Ranking">
-    {!user&&<h1><Trophy aria-hidden="true"/> Ranking</h1>}
+    {new URLSearchParams(window.location.search).get("simulacao")==="1"?<div className="cup cup-ranking">
+     <h1><Trophy aria-hidden="true"/> Simulação do ranking</h1>
+     <Suspense fallback={<p role="status">Carregando simulação…</p>}><RankingSimulation area="world" size={8}/></Suspense>
+     <a className="secondary-cta" href="/?tab=ranking">Voltar ao ranking oficial</a>
+    </div>:<>{!user&&<h1><Trophy aria-hidden="true"/> Ranking</h1>}
     {user?journeyVariant==="loading"?<p role="status">Verificando jornada…</p>:<Cup openCommunity={false} key={journeyVariant} read={()=>goTab("journey")} classic={<GroupRankings key={journeyVariant} v2={v2Enabled} onGroups={()=>goTab("groups")} onProfile={()=>goTab("profile")}/>}/>:
-     <AccountAccess initialMode="login" title={hasCupInvite()?"Entre ou crie uma conta para abrir seu convite":"Entre para ver os campeonatos"}/>}
+     <><a className="secondary-cta" href="/?tab=ranking&simulacao=1">Ver ranking de exemplo</a>
+     <AccountAccess initialMode="login" title={hasCupInvite()?"Entre ou crie uma conta para abrir seu convite":"Entre para ver os campeonatos"}/></>}</>}
    </section>}
    {tab==="groups"&&<section className="game-panel"><span className="eyebrow">COMUNIDADE E CONSTÂNCIA</span><h1>Grupos de <em>leitura.</em></h1><p className="muted">Participe de um grupo de leitura. Sua igreja pode chamá-lo de GC, célula ou pequeno grupo.</p>{authLoading?<p className="muted" role="status">Restaurando sua sessão...</p>:!user?<AccountAccess initialMode="login" title="Entre para criar um grupo ou aceitar um convite"/>:<><div className="cup cup-actions" aria-label="Igreja e grupos de leitura"><button className="cup-primary" type="button" aria-expanded={cupManagement==="create"} onClick={()=>openCommunity("create")}>Criar grupo</button><button type="button" aria-expanded={cupManagement==="church"} onClick={()=>openCommunity("church")}>Minha igreja</button><button type="button" aria-expanded={cupManagement==="groups"} onClick={()=>openCommunity("groups")}>Meus grupos e convites</button></div>{cupManagement&&<div className="cup"><CupChurch key={cupManagement} initialTab={cupManagement} onChange={()=>void refreshGroups().catch(e=>setGroupMessage(describeError(e)))}/></div>}<div className="group-forms"><form onSubmit={e=>{e.preventDefault();void joinGroup()}}><h3>Entrar por convite</h3><label htmlFor="gc-code">Código recebido</label><input id="gc-code" required value={inviteCode} onChange={e=>setInviteCode(e.target.value)} placeholder="Código do líder"/><button type="submit" disabled={groupBusy}>ENTRAR NO GRUPO</button></form></div>{groupMessage&&<p role="status" className="feedback-message">{groupMessage}</p>}<h2>Grupos em que participo</h2>{groups.length===0?<p className="muted">Você ainda não está em nenhum grupo.</p>:groups.slice(groupPage*3,groupPage*3+3).map(g=><div className="group-entry" key={g.id}><div><strong>{g.name}</strong><small>{g.owner_id===user.id?"Líder do grupo":"Participante"}</small></div><button type="button" className={rankingGroup===g.id?"gc-select-active":""} onClick={()=>setRankingGroup(g.id)}>PERFIL DO GRUPO</button>{g.owner_id===user.id&&<button type="button" disabled={groupBusy} onClick={()=>void viewInvite(g.id)}>CONVITE</button>}{g.owner_id!==user.id&&<button type="button" disabled={groupBusy} onClick={()=>void leaveGroup(g.id)}>SAIR DO GRUPO</button>}{invites[g.id]&&<div className="invite-token"><span>{invites[g.id]}</span><button type="button" onClick={()=>void navigator.clipboard?.writeText(invites[g.id])}>COPIAR</button></div>}</div>)}{groups.length>3&&<nav className="rank-pager" aria-label="Páginas dos meus grupos">
    <button className="secondary-cta" disabled={groupPage===0} onClick={()=>groupTurn(n=>n-1)}>Anterior</button>

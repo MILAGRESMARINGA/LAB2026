@@ -42,9 +42,10 @@ const headquarters = [
   ["PR", "Maringá"], ["RS", "Porto Alegre"],
 ] as const;
 
-const membershipSize = 20;
-const groupsPerChurch = 20;
-const independentCount = 200;
+const membershipSize = 15;
+const churchCount = 90;
+const independentGroupCount = 10;
+const branches = ["do Bosque", "da Colina", "do Vale", "do Jardim", "da Estação", "da Ponte", "do Lago", "das Palmeiras", "do Horizonte"];
 const firstNames = ["Ana", "Bruno", "Camila", "Daniel", "Elisa", "Felipe", "Gabriela", "Henrique", "Isabela", "Júlia", "Lucas", "Marina", "Nicolas", "Olívia", "Paulo", "Rafaela", "Samuel", "Teresa", "Vicente", "Yasmin", "Lívia", "Miguel"];
 const surnames = ["Almeida", "Barros", "Campos", "Dias", "Esteves", "Freitas", "Gomes", "Lima", "Macedo", "Neves", "Pereira", "Reis", "Silveira", "Teixeira"];
 const lastNames = ["Azevedo", "Batista", "Cardoso", "Duarte", "Farias", "Lopes", "Miranda", "Nogueira", "Oliveira", "Ribeiro", "Santos", "Soares", "Vieira", "Xavier"];
@@ -59,22 +60,41 @@ function fictionalName(id: number) {
   return [firstNames[first], surnames[middle], lastNames[last]].join(" ");
 }
 
-export const rankingDemoChurches = headquarters.map(([state, city], index) => ({
-  id: index + 1,
-  name: `Comunidade ${ministries[index]}`,
-  pastor: fictionalName(4501 + index * 37),
-  state,
-  city,
-}));
-
-export const rankingDemoGroups = rankingDemoChurches.flatMap(church =>
-  Array.from({length: groupsPerChurch}, (_, index) => {
-    const id = (church.id - 1) * groupsPerChurch + index + 1;
-    return {id, church, name: groupNames[index]};
-  }),
-);
-
 type Country = typeof rankingDemoCountries[number]["id"];
+type Location = {country: Country; state: string; city: string};
+
+const churchLocations = [...headquarters, ...rankingDemoStates.map(([state, , city]) => [state, city] as const)];
+export const rankingDemoChurches = Array.from({length: churchCount}, (_, index) => {
+  const [state, city] = churchLocations[index % churchLocations.length];
+  return {
+    id: index + 1, state, city,
+    name: `Comunidade ${ministries[index % ministries.length]} ${branches[Math.floor(index / ministries.length)]}`,
+    pastor: fictionalName(4501 + index * 37),
+  };
+});
+
+const foreignLocations = [
+  {country: "PT", state: "Lisboa", city: "Lisboa"},
+  {country: "AO", state: "Luanda", city: "Luanda"},
+  {country: "MZ", state: "Maputo", city: "Maputo"},
+  {country: "US", state: "FL", city: "Orlando"},
+] as const;
+const independentLocations: Location[] = [
+  ...headquarters.slice(0, independentGroupCount - foreignLocations.length).map(([state, city]) => ({country:"BR" as const, state, city})),
+  ...foreignLocations,
+];
+
+type DemoGroup = Location & {id: number; name: string; church: typeof rankingDemoChurches[number] | null};
+export const rankingDemoGroups: DemoGroup[] = [
+  ...rankingDemoChurches.map((church, index) => ({
+    id: church.id, church, name: groupNames[index % groupNames.length],
+    country: "BR" as const, state: church.state, city: church.city,
+  })),
+  ...independentLocations.map((location, index) => ({
+    ...location, id: churchCount + index + 1, name: groupNames[index], church: null,
+  })),
+];
+
 export type DemoReader = {
   id: number;
   name: string;
@@ -82,8 +102,8 @@ export type DemoReader = {
   state: string;
   city: string;
   churchId: number | null;
-  groupId: number | null;
-  role: "leader" | "member" | "independent";
+  groupId: number;
+  role: "leader" | "member";
   days: number;
   activity: boolean[];
   streak: number;
@@ -110,48 +130,25 @@ function score(id: number) {
   };
 }
 
-const groupedCount = rankingDemoGroups.length * membershipSize;
-const groupReaders: DemoReader[] = rankingDemoGroups.flatMap(group =>
+const readers: DemoReader[] = rankingDemoGroups.flatMap(group =>
   Array.from({length: membershipSize}, (_, index) => {
     const id = (group.id - 1) * membershipSize + index + 1;
-    const leader = index === 0;
     return {
       id, name: fictionalName(id),
-      country: "BR", state: group.church.state, city: group.church.city,
-      churchId: group.church.id, groupId: group.id, role: leader ? "leader" : "member",
+      country: group.country, state: group.state, city: group.city,
+      churchId: group.church?.id ?? null, groupId: group.id, role: index === 0 ? "leader" : "member",
       ...score(id),
     };
   }),
 );
 
-const foreignLocations = [
-  {country: "PT", state: "Lisboa", city: "Lisboa"},
-  {country: "AO", state: "Luanda", city: "Luanda"},
-  {country: "MZ", state: "Maputo", city: "Maputo"},
-  {country: "US", state: "FL", city: "Orlando"},
-] as const;
-
-const independentReaders: DemoReader[] = Array.from({length: independentCount}, (_, index) => {
-  const id = groupedCount + index + 1;
-  const [state, , city] = rankingDemoStates[index % rankingDemoStates.length];
-  const location = index < 180
-    ? {country: "BR" as const, state, city}
-    : foreignLocations[(index - 180) % foreignLocations.length];
-  return {
-    id, name: fictionalName(id),
-    ...location, churchId: null, groupId: null, role: "independent", ...score(id),
-  };
-});
-
-const readers = [...groupReaders, ...independentReaders].sort(
-  (a, b) => b.points - a.points || b.days - a.days || a.id - b.id,
-);
-
 export const rankingDemoTotals = {
   readers: readers.length,
+  groups: rankingDemoGroups.length,
   leaders: rankingDemoGroups.length,
   churches: rankingDemoChurches.length,
-  independents: independentReaders.length,
+  independentGroups: rankingDemoGroups.length - rankingDemoChurches.length,
+  independentReaders: readers.filter(reader => reader.churchId === null).length,
   membersPerGroup: membershipSize,
 };
 
@@ -181,7 +178,7 @@ export type RankingDemoFilters = {
 export function rankingDemoCities(state: string) {
   const cities = [
     ...rankingDemoStates.filter(([code]) => code === state).map(([, , city]) => city),
-    ...rankingDemoChurches.filter(church => church.state === state).map(church => church.city),
+    ...rankingDemoGroups.filter(group => group.country === "BR" && group.state === state).map(group => group.city),
   ];
   return [...new Set(cities)].sort((a, b) => a.localeCompare(b, "pt-BR"));
 }
@@ -190,14 +187,14 @@ export type DemoPeriod = "day" | "week" | "month";
 
 export function rankingDemoBoard(filters: RankingDemoFilters, period: DemoPeriod = "month") {
   return readers.filter(reader => {
-    if (filters.independentOnly && reader.role !== "independent") return false;
+    if (filters.independentOnly && reader.churchId !== null) return false;
     switch (filters.scope) {
       case "world": return true;
       case "country": return reader.country === filters.country;
       case "state": return reader.country === "BR" && reader.state === filters.state;
       case "city": return reader.country === "BR" && reader.state === filters.state && reader.city === filters.city;
       case "churches": return reader.churchId !== null;
-      case "groups": return reader.groupId !== null;
+      case "groups": return true;
       case "church": return reader.churchId === filters.churchId;
       case "group": return reader.groupId === filters.groupId;
     }
@@ -207,8 +204,8 @@ export function rankingDemoBoard(filters: RankingDemoFilters, period: DemoPeriod
   }).sort((a, b) => b.points - a.points || b.days - a.days || a.id - b.id);
 }
 
-export function rankingDemoTeams(scope: "churches" | "groups", period: DemoPeriod) {
-  const teams = scope === "churches" ? rankingDemoChurches : rankingDemoGroups;
+export function rankingDemoTeams(scope: "churches" | "groups", period: DemoPeriod, independentOnly = false) {
+  const teams = scope === "churches" ? rankingDemoChurches : rankingDemoGroups.filter(group => !independentOnly || !group.church);
   const window = period === "day" ? 1 : period === "week" ? 7 : 30;
   const totals = new Map<number, {readers:number; days:number}>();
   for (const reader of readers) {
@@ -228,6 +225,6 @@ export function rankingDemoTeams(scope: "churches" | "groups", period: DemoPerio
 export function rankingDemoProfile(reader: DemoReader) {
   const church = rankingDemoChurches.find(church => church.id === reader.churchId);
   const group = rankingDemoGroups.find(group => group.id === reader.groupId);
-  const leader = group ? groupReaders.find(person => person.groupId === group.id && person.role === "leader")?.name : undefined;
+  const leader = group ? readers.find(person => person.groupId === group.id && person.role === "leader")?.name : undefined;
   return {church:church?.name, pastor:church?.pastor, group:group?.name, leader};
 }

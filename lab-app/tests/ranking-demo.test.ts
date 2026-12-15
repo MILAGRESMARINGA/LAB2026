@@ -7,7 +7,7 @@ import {
 
 const defaults: RankingDemoFilters = {
   scope: "world", country: "BR", state: "PR", city: "Maringá",
-  churchId: 9, groupId: 161, independentOnly: false,
+  churchId: 9, groupId: 9, independentOnly: false,
 };
 const board = (filters: Partial<RankingDemoFilters>) => rankingDemoBoard({...defaults, ...filters});
 
@@ -15,26 +15,29 @@ describe("Demonstração do ranking", () => {
   it("mantém os participantes, as lideranças e as comunidades consistentes", () => {
     const world = board({});
     expect(rankingDemoTotals).toEqual({
-      readers: 4200, leaders: 200, churches: 10, independents: 200, membersPerGroup: 20,
+      readers: 1500, groups: 100, leaders: 100, churches: 90, independentGroups: 10, independentReaders: 150, membersPerGroup: 15,
     });
-    expect(new Set(world.map(reader => reader.id)).size).toBe(4200);
-    expect(new Set(world.map(reader => reader.name)).size).toBe(4200);
+    expect(new Set(world.map(reader => reader.id)).size).toBe(1500);
+    expect(new Set(world.map(reader => reader.name)).size).toBe(1500);
     for (const church of rankingDemoChurches) {
-      expect(board({scope: "church", churchId: church.id})).toHaveLength(400);
+      expect(board({scope: "church", churchId: church.id})).toHaveLength(15);
     }
     for (const group of rankingDemoGroups) {
       const members = board({scope: "group", groupId: group.id});
-      expect(members).toHaveLength(20);
+      expect(members).toHaveLength(15);
       expect(members.filter(reader => reader.role === "leader")).toHaveLength(1);
     }
-    expect(board({independentOnly: true})).toHaveLength(200);
-    expect(board({independentOnly: true}).every(reader => reader.groupId === null && reader.churchId === null)).toBe(true);
+    const independent = board({independentOnly: true});
+    expect(independent).toHaveLength(150);
+    expect(new Set(independent.map(reader => reader.groupId)).size).toBe(10);
+    expect(independent.every(reader => reader.churchId === null)).toBe(true);
+    expect(new Set(rankingDemoChurches.map(church => church.name)).size).toBe(90);
   });
 
   it("oferece 26 estados, o Distrito Federal, municípios e outros países", () => {
-    expect(board({scope: "country", country: "BR"})).toHaveLength(4180);
+    expect(board({scope: "country", country: "BR"})).toHaveLength(1440);
     for (const {id} of rankingDemoCountries.slice(1)) {
-      expect(board({scope: "country", country: id})).toHaveLength(5);
+      expect(board({scope: "country", country: id})).toHaveLength(15);
     }
     expect(rankingDemoStates).toHaveLength(27);
     for (const [state] of rankingDemoStates) {
@@ -51,13 +54,19 @@ describe("Demonstração do ranking", () => {
     const day = rankingDemoBoard(defaults,"day"), week = rankingDemoBoard(defaults,"week");
     expect(day.every(reader => reader.days <= 1)).toBe(true);
     expect(week.every(reader => reader.days <= 7)).toBe(true);
-    expect(rankingDemoTeams("churches","month")).toHaveLength(10);
-    expect(rankingDemoTeams("groups","week")).toHaveLength(200);
-    expect(rankingDemoTeams("churches","week").every(row => row.count === 400)).toBe(true);
-    expect(rankingDemoTeams("groups","day").every(row => row.count === 20 && row.points >= 0 && row.points <= 100)).toBe(true);
-    const member = board({scope:"group", groupId:161})[0];
+    expect(rankingDemoTeams("churches","month")).toHaveLength(90);
+    expect(rankingDemoTeams("groups","week")).toHaveLength(100);
+    expect(rankingDemoTeams("churches","week").every(row => row.count === 15)).toBe(true);
+    expect(rankingDemoTeams("groups","day").every(row => row.count === 15 && row.points >= 0 && row.points <= 100)).toBe(true);
+    const member = board({scope:"group", groupId:9})[0];
     expect(rankingDemoProfile(member)).toMatchObject({church:expect.any(String), pastor:expect.any(String), group:expect.any(String), leader:expect.any(String)});
-    expect(rankingDemoProfile(board({independentOnly:true})[0]).group).toBeUndefined();
+    const independentTeams = rankingDemoTeams("groups","week",true);
+    expect(independentTeams).toHaveLength(10);
+    expect(independentTeams.every(({count}) => count === 15)).toBe(true);
+    const independent = rankingDemoProfile(board({independentOnly:true})[0]);
+    expect(independent).toMatchObject({group:expect.any(String),leader:expect.any(String)});
+    expect(independent.church).toBeUndefined();
+    expect(independent.pastor).toBeUndefined();
   });
 
   it("ordena todos os perfis de forma determinística para a paginação", () => {
