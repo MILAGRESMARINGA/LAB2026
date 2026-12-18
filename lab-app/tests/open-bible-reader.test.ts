@@ -52,7 +52,7 @@ it("retries a failed book and switches chapters without fetching it again", asyn
  vi.stubGlobal("fetch", fetchMock);
  await withReader(async host => {
   expect(host.querySelector('[role="alert"]')?.textContent).toContain("Não foi possível");
-  await act(async () => host.querySelector<HTMLButtonElement>("article button")?.click());
+  await act(async () => Array.from(host.querySelectorAll<HTMLButtonElement>("article button")).find(button => button.textContent === "Tentar novamente")?.click());
   const [, book, chapter] = Array.from(host.querySelectorAll("select"));
   const select = async (element: HTMLSelectElement, value: string) => {
    await act(async () => {

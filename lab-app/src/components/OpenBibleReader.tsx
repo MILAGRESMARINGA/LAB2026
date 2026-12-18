@@ -1,3 +1,4 @@
+import {DailyBread} from "./DailyBread";
 import {AnimatedFlame} from "./AnimatedFlame";
 import {useEffect, useRef, useState, type ReactNode} from "react";
 import {BookOpen} from "lucide-react";
@@ -162,6 +163,7 @@ export function OpenBibleReader() {
      </select>
     </label>
    </div>
+   <DailyBread key={chapterId} chapterId={chapterId}/>
    <PublicReadingFlame key={`${translation}:${chapterId}`}/>
    {!status ? <p role="status">Carregando leitura…</p> : status.error ? <div>
     <p role="alert">{status.error}</p>

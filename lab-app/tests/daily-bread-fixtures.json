@@ -1,0 +1,48 @@
+{
+  "narrative": {
+    "literary_context": {
+      "author": "O Evangelho é tradicionalmente atribuído a João, filho de Zebedeu.",
+      "audience": "O Evangelho se dirige a leitores chamados a crer em Jesus.",
+      "genre": "Evangelho e narrativa de sinal",
+      "setting": "O sinal de Caná acontece após a reunião dos primeiros discípulos e antes da ida de Jesus a Jerusalém."
+    },
+    "exegesis": {
+      "structure": "A narrativa passa da festa e da falta de vinho ao sinal, e fecha interpretando a reação dos discípulos.",
+      "terms": [{"term":"sinal","explanation":"O narrador usa a ação para revelar quem Jesus é."},{"term":"glória","explanation":"A glória manifestada pelo sinal leva os discípulos à fé."}]
+    },
+    "theology": "O sinal dirige o leitor à identidade de Jesus e ao despertar da fé dos discípulos.",
+    "connections": [
+      {"book_id":30,"chapter":9,"start":13,"end":14,"explanation":"Amós usa a abundância agrícola como imagem de restauração, um paralelo temático à abundância em Caná."},
+      {"book_id":43,"chapter":20,"start":30,"end":31,"explanation":"A conclusão do Evangelho explicita como os sinais apresentados servem ao chamado à fé."}
+    ],
+    "historical_sources": [{"source_id":"ivp-nt","insight":"A narrativa situa as talhas no contexto das práticas judaicas de purificação."}],
+    "reflection": "O narrador dá atenção à fé dos discípulos, enquanto muitos convidados desconhecem de onde veio o vinho.",
+    "tension": "O leitor precisa decidir se vai apenas notar o benefício ou reconhecer o que o sinal revela sobre Jesus.",
+    "learning": "A confiança em Jesus pode amadurecer quando examinamos com atenção o que o texto revela de sua identidade.",
+    "applications": ["Releia João 2:1–11 e anote a diferença entre a reação do mestre-sala e a dos discípulos."],
+    "prayer": "Jesus, ajuda-me a prestar atenção ao que teus sinais revelam e a responder a ti com fé."
+  },
+  "genealogy": {
+    "literary_context": {
+      "author": "A tradição atribui o Pentateuco a Moisés, e o capítulo não identifica seu redator.",
+      "audience": "A genealogia transmite a história ancestral às gerações da comunidade de Israel.",
+      "genre": "Genealogia narrativa",
+      "setting": "A linhagem de Adão por Sete liga os primeiros capítulos de Gênesis à introdução da história de Noé."
+    },
+    "exegesis": {
+      "structure": "O registro repete idade, descendência e morte, interrompe a fórmula em Enoque e termina com a expectativa associada a Noé.",
+      "terms": [{"term":"e morreu","explanation":"A repetição faz da mortalidade um tema, não apenas um dado cronológico."},{"term":"andou com Deus","explanation":"A descrição de Enoque destaca a comunhão com Deus em meio ao padrão da lista."}]
+    },
+    "theology": "A continuidade das gerações conserva a memória da linhagem mesmo sob a mortalidade, e Enoque destaca a vida de fé.",
+    "connections": [
+      {"book_id":1,"chapter":3,"start":17,"end":19,"explanation":"O retorno ao pó dá contexto à repetição da morte na genealogia."},
+      {"book_id":58,"chapter":11,"start":5,"end":6,"explanation":"Hebreus apresenta Enoque como exemplo de fé que agrada a Deus."}
+    ],
+    "historical_sources": [{"source_id":"ivp-at","insight":"Genealogias antigas preservavam memória e identidade de linhagem. O padrão repetido aqui também tem função literária."}],
+    "reflection": "Uma longa sequência de vidas finitas ganha outro relevo quando o texto se detém na caminhada de Enoque.",
+    "tension": "Nossos dias são limitados, e o capítulo nos confronta com o tipo de memória que nossas escolhas transmitem.",
+    "learning": "Uma vida de comunhão com Deus dá direção às responsabilidades que recebemos e às relações que cultivamos.",
+    "applications": ["Anote algo que você recebeu de uma geração anterior e escolha como transmitir esse aprendizado nesta semana."],
+    "prayer": "Senhor, ensina-me a andar contigo no tempo que me deste e a servir bem às pessoas que virão depois de mim."
+  }
+}

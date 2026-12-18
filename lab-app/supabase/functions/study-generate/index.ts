@@ -1,6 +1,6 @@
 // Authenticated, cache-first study generator. Keep all API and service credentials
 // in Edge Function secrets; this function is intentionally not deployed by CI.
-import { createClient } from "npm:@supabase/supabase-js@2";
+import { createClient, type SupabaseClient } from "npm:@supabase/supabase-js@2";
 import {
   createStudyGenerateHandler,
   STUDY_JSON_SCHEMA,
@@ -10,6 +10,9 @@ import {
   MAX_OUTPUT_TOKENS,
   DEFAULT_MODEL,
 } from "./core.mjs";
+
+import { serveDailyBread } from "./daily-bread.mjs";
+import { DAILY_BREAD_VERSION } from "./daily-bread-schema.mjs";
 
 const PROD_ORIGIN = "https://labgame-biblia.vercel.app";
 const allowedPreview = /^labgame-biblia-(?:git-lab-rebuild-2026|[a-z0-9]+)-antonios-projects-0bf892e8\.vercel\.app$/;
@@ -133,6 +136,15 @@ function createResponsesProvider(apiKey: string) {
   }
   return {
     available: apiKey.length > 0,
+    dailyBread({ prompt, schema, name, instructions }: {
+      prompt: string; schema: Record<string, unknown>; name: string; instructions: string;
+    }) {
+      return requestJson({
+        prompt, schema, name, instructions,
+        model: Deno.env.get("DAILY_BREAD_MODEL") || "gpt-5.4-mini",
+        maxOutputTokens: name === "labgame_daily_bread" ? 3800 : 100,
+      });
+    },
     generate({ prompt, model, max_output_tokens }: { prompt: string; model: string; max_output_tokens: number }) {
       return requestJson({
         prompt, model,
@@ -257,6 +269,52 @@ function createRepository(client: any) {
   };
 }
 
+function createDailyBreadRepository(client: SupabaseClient) {
+  function byChapter(book: number, chapter: number) {
+    return client.from("chapter_daily_bread").select("schema_version,study")
+      .eq("book_id", book).eq("chapter_number", chapter);
+  }
+  return {
+    async cached(book: number, chapter: number) {
+      const { data, error } = await byChapter(book, chapter).maybeSingle();
+      if (error) throw error;
+      return data;
+    },
+    async reserve(book: number, chapter: number, user: string, replace: unknown) {
+      const { data, error } = await client.rpc("reserve_chapter_daily_bread", {
+        p_book: book, p_chapter: chapter, p_user: user, p_version: DAILY_BREAD_VERSION, p_replace: replace,
+      });
+      if (error) throw error;
+      return data;
+    },
+    async chapter(id: string) {
+      const { data, error } = await client.from("lab_bible_chapters").select("chapter_id,book_name,verses")
+        .eq("edition", "ONBV").eq("chapter_id", id).single();
+      if (error) throw error;
+      return data;
+    },
+    async passage(id: string, start: number, end: number) {
+      const { data, error } = await client.from("lab_bible_verses").select("verse_number,verse_text")
+        .eq("edition", "ONBV").eq("chapter_id", id).gte("verse_number", start).lte("verse_number", end)
+        .order("verse_number");
+      if (error) throw error;
+      return data ?? [];
+    },
+    async publish(book: number, chapter: number, token: string, study: unknown) {
+      const { data, error } = await client.from("chapter_daily_bread")
+        .update({ study, generated_at: new Date().toISOString(), lease_token: null, lease_until: null })
+        .eq("book_id", book).eq("chapter_number", chapter).eq("lease_token", token)
+        .select("study").single();
+      if (error || !data) throw error ?? new Error("daily bread lease lost");
+    },
+    async release(book: number, chapter: number, token: string) {
+      const { error } = await client.from("chapter_daily_bread").update({ lease_token: null, lease_until: null })
+        .eq("book_id", book).eq("chapter_number", chapter).eq("lease_token", token);
+      if (error) throw error;
+    },
+  };
+}
+
 Deno.serve(async (request: Request) => {
   const origin = permittedOrigin(request.headers.get("origin"));
   if (request.headers.has("origin") && !origin) {
@@ -305,6 +363,12 @@ Deno.serve(async (request: Request) => {
   if (new TextEncoder().encode(rawBody).byteLength > 8192) {
     return jsonResponse(413, { error: "request_too_large" }, origin);
   }
+  let body;
+  try {
+    body = JSON.parse(rawBody);
+  } catch {
+    return jsonResponse(400, { error: "invalid_json" }, origin);
+  }
   const scopedRequest = new Request(request.url, {
     method: "POST",
     headers: request.headers,
@@ -314,10 +378,15 @@ Deno.serve(async (request: Request) => {
   const serviceClient = createClient(url, serviceKey, {
     auth: { autoRefreshToken: false, persistSession: false },
   });
+  const provider = createResponsesProvider(Deno.env.get("OPENAI_API_KEY") ?? "");
+  if (body?.mode === "daily_bread") {
+    const result = await serveDailyBread(body, user.id, createDailyBreadRepository(serviceClient), provider);
+    return jsonResponse(result.status, result.body, origin);
+  }
   const handler = createStudyGenerateHandler({
     authenticate: async () => user,
     repository: createRepository(serviceClient),
-    provider: createResponsesProvider(Deno.env.get("OPENAI_API_KEY") ?? ""),
+    provider,
   });
   const result = await handler(scopedRequest);
   return jsonResponse(result.status, result.body, origin);
