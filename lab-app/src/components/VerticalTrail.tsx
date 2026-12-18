@@ -1,5 +1,5 @@
 import {useState,type ComponentPropsWithoutRef} from "react";
-import {ArrowRight,BookOpen,Check,CheckCircle2,ChevronDown,Leaf,LockKeyhole} from "lucide-react";
+import {BookOpen,Check,CheckCircle2,ChevronDown,LockKeyhole} from "lucide-react";
 import type {GameDay} from "../domain/game-plan";
 import {weekWindow} from "../domain/journey-atlas";
 import {CLOCK_RULES} from "../domain/journey-clock-next";
@@ -19,7 +19,6 @@ type Props={
  simple:boolean;
  preview?:boolean;
  timedRules?:boolean;
- onStudy?:(day?:number)=>void;
  readLabel?:string;
 };
 
@@ -40,22 +39,7 @@ function references(item:GameDay){
  return item.chapters.map(ch=>ch.book+" "+ch.chapter).join(" · ");
 }
 
-function StudyStop({onStudy}:Pick<Props,"onStudy">){
- return <aside className="vt-study" aria-label="Estudo complementar">
-  <span className="vt-leaf"><Leaf aria-hidden="true"/></span>
-  <div>
-   <strong>Dons e fruto do Espírito</strong>
-   <p>Conheça o ensino bíblico sobre os dons e o caráter cristão.</p>
-   <details>
-    <summary>Explorar estudo <ArrowRight size={18} aria-hidden="true"/></summary>
-    <p>Leia 1 Coríntios 12:4–11 e Gálatas 5:22–23. Que dom você pode usar para servir alguém? Como demonstrar o fruto do Espírito nessa situação?</p>
-    {onStudy&&<button type="button" onClick={()=>onStudy()}>Abrir estudos <ArrowRight size={18} aria-hidden="true"/></button>}
-   </details>
-  </div>
- </aside>;
-}
-
-export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRead,completedMessage,timing,simple,preview,timedRules,onStudy,readLabel}:Props){
+export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRead,completedMessage,timing,simple,preview,timedRules,readLabel}:Props){
  const current=plan[stage-1];
  if(!current||current.day!==stage||!current.chapters.length){
   return <section className="vertical-trail" aria-label="Trilha de leitura"><p role="status">A etapa ainda não está disponível.</p></section>;
@@ -77,7 +61,6 @@ export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRea
     ?"Toque em Ler agora para testar sua primeira conquista."
     :timedRules?"O prazo começa ao ativar a leitura. Confirme cada capítulo ao terminar."
     :"Abra a leitura e confirme cada capítulo ao terminar."}</p>}
-   {simple&&onStudy&&FIRST_WEEK_STUDIES[stage-1]&&<button type="button" className="vt-day-study" onClick={()=>onStudy(stage)}>Abrir estudo do dia <ArrowRight size={15} aria-hidden="true"/></button>}
    {timing&&<JourneyTimer timing={timing}/>}
    {timing?.kind==="grace"&&<p className="vt-tip">Você ainda pode concluir a etapa. A carência reduz o XP desta leitura.</p>}
    <details className="vt-guide">
@@ -91,7 +74,7 @@ export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRea
    </details>
   </div>
   {!simple&&<ol className="vt-week" aria-label={"Semana "+week} start={start+1}>
-   {days.map((item,index)=>{
+   {days.map(item=>{
     const done=item.day<=completedStages;
     const today=item.day===stage;
     const active=today&&canRead;
@@ -104,9 +87,7 @@ export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRea
       <span className="vt-eyebrow">Etapa {item.day} · {done?"Concluída":active?"Atual":"Bloqueada"}</span>
       <h3>{dayTitle(item)}</h3>
       <p>{references(item)}</p>
-      {onStudy&&FIRST_WEEK_STUDIES[item.day-1]&&<button type="button" className="vt-day-study" onClick={()=>onStudy(item.day)} aria-label={`Abrir estudo do dia ${item.day}`}>Abrir estudo <ArrowRight size={15} aria-hidden="true"/></button>}
       {today&&done&&<p className="vt-notice"><CheckCircle2 size={18} aria-hidden="true"/>{notice}</p>}
-      {index===2&&<StudyStop onStudy={onStudy}/>}
      </div>
     </li>;
    })}

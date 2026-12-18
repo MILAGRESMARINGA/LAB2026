@@ -4,7 +4,7 @@ import {BiblicalWorldMap} from "./BiblicalWorldMap";
 import {LiteraryJourneyOverview} from "./LiteraryJourneyOverview";
 import {
  ArrowRight,Award,Bird,BookOpen,Check,CheckCircle2,Crown,Flame,
- Gift,Leaf,LockKeyhole,Medal,Sparkles,Star,Trophy
+ Gift,LockKeyhole,Medal,Sparkles,Star,Trophy
 } from "lucide-react";
 import type {GameDay} from "../domain/game-plan";
 import {ConsistencyFlame} from "./ConsistencyFlame";
@@ -26,7 +26,7 @@ type Props={
  onRestart?:()=>void;
  onExploreBible?:()=>void;
 };
-type Detail={kind:"talentos";day:number}|{kind:"dons"}|{kind:"galardao"}|null;
+type Detail={kind:"talentos";day:number}|{kind:"galardao"}|null;
 const titleFor=(day:number):string=>FIRST_WEEK_STUDIES[day-1]?.title??"Leitura diária";
 const chapterNames=(stage:GameDay):string=>stage.chapters.map(ch=>ch.book+" "+ch.chapter).join(" · ");
 
@@ -113,12 +113,6 @@ export function ClassicJourney({plan,game,totalXP,preview=false,onStart,onRestar
         {day===activeDay&&done&&!finished&&<span className="lab-quest-wait"><CheckCircle2 size={15}/> Concluído. Próxima etapa amanhã.</span>}
        </div>
       </div>
-      {index===2&&<div className="lab-quest-special" aria-label="Estudo sobre dons espirituais e fruto do Espírito">
-       <span className="lab-quest-special-icon"><Leaf size={25}/></span>
-       <div><strong>Dons e fruto do Espírito</strong><p>Conheça o ensino bíblico sobre os dons e o caráter cristão.</p>
-        <button type="button" aria-expanded={detail?.kind==="dons"} aria-controls="lab-quest-reward-detail" onClick={()=>showDetail({kind:"dons"})}>EXPLORAR ESTUDO <ArrowRight size={14}/></button>
-       </div>
-      </div>}
       {isWeeklyMilestone(day)&&<div className={"lab-quest-talent "+(bestDays>=day?"earned":"upcoming")}>
        <span className="lab-quest-talent-icon"><TreasureChest/></span>
        <div><strong>Baú de Talentos · {day} dias</strong>
@@ -148,15 +142,6 @@ export function ClassicJourney({plan,game,totalXP,preview=false,onStart,onRestar
     <h3>{bestDays>=detail.day?"Marco conquistado: cuide do que recebeu":"Próximo marco de leitura"}</h3>
     <p>{bestDays>=detail.day?"Reflita: como posso administrar meu tempo e meus dons com fidelidade e servir ao próximo?":"Este baú registra sua constância quando a sequência de "+detail.day+" dias for alcançada. Não concede XP adicional."}</p>
     <small>Para meditar: Mateus 25:14–30. O símbolo não representa mérito espiritual.</small>
-   </>:detail.kind==="dons"?<>
-    <span className="lab-quest-eyebrow"><Leaf size={14}/> FORMAÇÃO BÍBLICA · SEM XP</span>
-    <h3>Dons espirituais e fruto do Espírito</h3>
-    <p>Os dons são concedidos pelo Espírito conforme a vontade de Deus; não são desbloqueados por pontuação. O fruto diz respeito ao caráter formado na vida cristã.</p>
-    <strong>Dons espirituais — exemplos (1 Coríntios 12:8–10)</strong>
-    <div className="lab-quest-tags">{SPIRITUAL_GIFTS_EXAMPLES.map(value=><span key={value}>{value}</span>)}</div>
-    <strong>Fruto do Espírito (Gálatas 5:22–23)</strong>
-    <div className="lab-quest-tags">{FRUIT_OF_THE_SPIRIT.map(value=><span key={value}>{value}</span>)}</div>
-    {onExploreBible&&<button type="button" className="lab-quest-detail-action" onClick={onExploreBible}>ABRIR A BÍBLIA <ArrowRight size={15}/></button>}
    </>:<>
     <span className="lab-quest-eyebrow"><Crown size={14}/> GALARDÃO DA JORNADA</span>
     <h3>{finished?"365 etapas concluídas!":"Uma meta para seguir com constância"}</h3>

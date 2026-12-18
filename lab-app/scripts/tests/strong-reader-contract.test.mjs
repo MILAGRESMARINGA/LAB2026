@@ -5,7 +5,7 @@ const dir=new URL("../../",import.meta.url);
 const sql=readFileSync(new URL("supabase/migrations/202610280001_strong_reader_rpc.sql",dir),"utf8");
 const read=readFileSync(new URL("src/features/strong-lexicon.ts",dir),"utf8");
 const drawer=readFileSync(new URL("src/components/StrongLexiconDrawer.tsx",dir),"utf8");
-const reader=readFileSync(new URL("src/components/BibleReader.tsx",dir),"utf8");
+const reader=readFileSync(new URL("src/components/VerseStudy.tsx",dir),"utf8");
 test("RPC is a pure SECURITY INVOKER published-only reader",()=>{
  assert.match(sql,/security invoker/i);
  assert.match(sql,/v\.review_status='approved'/);
@@ -32,5 +32,5 @@ test("Strong feature opt-in and no exposure of KJV definition in Portuguese",()=
  assert.match(sql,/reviewed_at is not null/);
  assert.match(drawer,/KJV/);
  assert.match(drawer,/O sentido de uma palavra é determinado pelo contexto/);
- assert.match(reader,/STRONG_READER_READY&&/);
+ assert.match(reader,/!STRONG_READER_READY[\s\S]+strongOpen&&<StrongLexiconTerms/);
 });

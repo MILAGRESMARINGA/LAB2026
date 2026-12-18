@@ -7,21 +7,10 @@ type Props={chapterId:string;verse:number;onClose:()=>void};
 function readableLanguage(value:StrongTerm["language"]){
  return value==="greek"?"Grego":value==="aramaic"?"Aramaico":"Hebraico";
 }
-export function StrongLexiconDrawer({chapterId,verse,onClose}:Props){
+export function StrongLexiconTerms({chapterId,verse}:Omit<Props,"onClose">){
  const [items,setItems]=useState<StrongTerm[]>([]);
  const [loading,setLoading]=useState(true);
  const [error,setError]=useState("");
- const dialog=useRef<HTMLDialogElement>(null);
- const ref=bibleReferenceById(chapterId);
- useEffect(()=>{
-  const el=dialog.current;
-  if(!el)return;
-  const prev=document.activeElement instanceof HTMLElement?document.activeElement:null;
-  el.showModal();
-  const previousOverflow=document.body.style.overflow;
-  document.body.style.overflow="hidden";
-  return()=>{el.close();document.body.style.overflow=previousOverflow;prev?.focus()};
- },[]);
  useEffect(()=>{
   let active=true;setLoading(true);setError("");setItems([]);
   void getStrongTerms(chapterId,verse).then(data=>{if(active)setItems(data)})
@@ -29,14 +18,7 @@ export function StrongLexiconDrawer({chapterId,verse,onClose}:Props){
    .finally(()=>{if(active)setLoading(false)});
   return()=>{active=false};
  },[chapterId,verse]);
- return <dialog ref={dialog} className="strong-drawer" onCancel={event=>{event.preventDefault();onClose()}}
-  aria-label={"Léxico Strong de "+ref.book+" "+ref.chapter+":"+verse}>
-  <header className="strong-drawer-header">
-   <div><span className="eyebrow">FERRAMENTA DE ESTUDO · STRONG</span>
-    <h2>{ref.book} {ref.chapter}:{verse}</h2></div>
-   <button type="button" onClick={onClose} aria-label="Fechar léxico Strong"><X size={22}/></button>
-  </header>
-  <div className="strong-drawer-body">
+ return <div className="strong-drawer-body">
    <p className="strong-drawer-disclaimer"><Info size={18} aria-hidden="true"/>
     Os vocábulos hebraicos, aramaicos e gregos vêm dos conjuntos STEPBible TAHOT/TAGNT. A KJV é usada como referência das coordenadas; a leitura principal é a Biblica® Open Nova Bíblia Viva 2007 em português. O alinhamento não é tradução palavra por palavra.
    </p>
@@ -64,6 +46,28 @@ export function StrongLexiconDrawer({chapterId,verse,onClose}:Props){
    </ol>}
    <p className="strong-drawer-footnote"><BookOpen size={16}/> O sentido de uma palavra é determinado pelo contexto do versículo, pela gramática e pelo conjunto das Escrituras. O número Strong não é uma interpretação teológica automática.</p>
    <p className="strong-drawer-attribution">Dados lexicais e marcação de versículos: <a href="https://www.stepbible.org/" target="_blank" rel="noopener noreferrer">STEP Bible</a> / Tyndale House, Cambridge. <a href="https://github.com/STEPBible/STEPBible-Data" target="_blank" rel="noopener noreferrer">Dados e histórico das fontes</a> sob <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. O LABGame normalizou números Strong, vinculou coordenadas à KJV e produziu glosas automáticas para revisão em português. A STEPBible não endossa este aplicativo.</p>
-  </div>
+  </div>;
+}
+
+export function StrongLexiconDrawer({chapterId,verse,onClose}:Props){
+ const dialog=useRef<HTMLDialogElement>(null);
+ const ref=bibleReferenceById(chapterId);
+ useEffect(()=>{
+  const el=dialog.current;
+  if(!el)return;
+  const prev=document.activeElement instanceof HTMLElement?document.activeElement:null;
+  el.showModal();
+  const previousOverflow=document.body.style.overflow;
+  document.body.style.overflow="hidden";
+  return()=>{el.close();document.body.style.overflow=previousOverflow;prev?.focus()};
+ },[]);
+ return <dialog ref={dialog} className="strong-drawer" onCancel={event=>{event.preventDefault();onClose()}}
+  aria-label={"Léxico Strong de "+ref.book+" "+ref.chapter+":"+verse}>
+  <header className="strong-drawer-header">
+   <div><span className="eyebrow">FERRAMENTA DE ESTUDO · STRONG</span>
+    <h2>{ref.book} {ref.chapter}:{verse}</h2></div>
+   <button type="button" onClick={onClose} aria-label="Fechar léxico Strong"><X size={22}/></button>
+  </header>
+  <StrongLexiconTerms chapterId={chapterId} verse={verse}/>
  </dialog>;
 }

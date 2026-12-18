@@ -1,0 +1,48 @@
+.daily-studies-panel{max-width:680px;margin-inline:auto}
+.daily-studies-panel h1{margin:0 0 1.25rem}
+.daily-journey-study{display:grid;gap:1rem}
+.daily-study-day-picker{display:grid;gap:.4rem;font-size:.9rem;font-weight:700}
+.daily-study-day-picker select{width:100%;min-height:44px;padding:.5rem .7rem;font:inherit;color:inherit;border:1px solid #6f888385;border-radius:10px;background:transparent;color-scheme:inherit}
+.daily-study-day-picker option{color:#163931;background:#f0f6ed}
+.daily-study-card{display:grid;gap:1rem;justify-items:start;padding:clamp(1rem,4vw,2rem);border:1px solid #76a48c74;border-radius:18px;background:linear-gradient(135deg,#82c18624,transparent 82%)}
+.daily-study-kicker{font-size:.8rem;font-weight:750;margin:0}
+.daily-study-card h2{margin:.35rem 0;line-height:1.18}
+.daily-study-card p:last-child{margin-bottom:0}
+.daily-study-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:#79a78e32}
+.reader-study-tools,.reader-selection-actions,.reader-study-tabs,.verse-study-pagination{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem}
+.reader-study-tools,.reader-selection-actions{flex:none;padding:.45rem 0}
+.reader-selection-actions{padding-inline:.5rem;font-size:.85rem}
+.reader-study-tools .daily-bread-trigger,.reader-study-tool,.reader-study-tabs button{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-height:40px;padding:.5rem .7rem;border:1px solid #6f888385;border-radius:10px;background:transparent;color:inherit;font:inherit;font-size:.84rem;font-weight:700;cursor:pointer}
+.reader-study-tools .daily-bread-trigger,.reader-study-tabs button[aria-pressed="true"],.reader-study-tool[aria-pressed="true"]{background:#d0ec94;color:#263d22;border-color:#8dad5e}
+.reader-study-tool:disabled,.verse-study-pagination button:disabled{cursor:default;opacity:.55}
+.reader-study-notice{font-size:.85rem;margin:.25rem 0}
+.reader-verse-line{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:.35rem}
+.reader-verse-line[data-selected]{background:#82c18624;border-radius:8px}
+.reader-verse-line input{width:19px;height:19px;align-self:center;margin-inline:.6rem;accent-color:#548138}
+.reader-verse-menu-button{display:grid;place-items:center;align-self:start;width:34px;min-height:36px;border:1px solid transparent;background:none;border-radius:8px;color:inherit;cursor:pointer;opacity:.7}
+.reader-verse-menu-button:hover,.reader-verse-menu-button[aria-expanded="true"]{border-color:#6f888385;opacity:1}
+.reader-verse-actions{display:flex;flex-wrap:wrap;gap:.35rem;padding:.5rem;margin:.2rem 0 .65rem;border:1px solid #6f888385;border-radius:10px;background:#79a78e1c}
+.reader-verse-actions button{padding:.5rem;border:0;border-radius:7px;min-height:42px;background:transparent;color:inherit;font:inherit;font-size:.83rem;font-weight:700;text-align:left;cursor:pointer}
+.reader-verse-actions button:hover{background:#79a78e36}
+.verse-study-content{display:grid;gap:1rem}
+.verse-study-content h3{margin:0 0 .5rem}
+.verse-study-content p{margin:.45rem 0}
+.verse-study-text{margin:0;padding:1rem 1.15rem;border-inline-start:4px solid #83b87e;border-radius:8px;background:#79a78e25;white-space:pre-wrap;font-family:Georgia,serif;font-size:1.18rem}
+.verse-study-pagination{justify-content:space-between}
+.verse-study-pagination button{padding:.5rem .75rem}
+.reader-study-sections{display:grid;gap:.7rem}
+.reader-study-sections details{border:1px solid #6f888385;border-radius:10px;padding:.2rem .85rem .6rem}
+.reader-study-sections details>summary{cursor:pointer;padding:.55rem 0 .25rem;min-height:40px;font-weight:750}
+.reader-study-sections details[open]>summary{border-bottom:1px solid #6f888350;margin-bottom:.55rem}
+.daily-bread-content.reader-study-sections footer{margin:0}
+.chapter-study-verse-link{margin-bottom:.8rem}
+.verse-strong-list{margin:.5rem 0;display:grid;gap:.6rem}
+.verse-strong-list dt{font-weight:750}
+.verse-strong-list bdi{font-size:1.18rem}
+.verse-strong-list dd{margin:0}
+.verse-study-connections{margin:0;padding-inline-start:1.2rem}
+@media(max-width:520px){
+ .reader-study-tools{gap:.35rem}
+ .reader-study-tools .daily-bread-trigger,.reader-study-tool{padding:.45rem .55rem}
+ .reader-verse-menu-button{min-height:44px;width:38px}
+}

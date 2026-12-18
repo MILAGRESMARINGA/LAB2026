@@ -54,6 +54,9 @@ it("opens Pão Diário for the current chapter and shows the skeleton and comple
   expect(host.textContent).toContain("Ponto de tensão");
   expect(host.textContent).toContain("Fontes e conexões-chave bíblicas");
   expect(host.textContent).toContain(fixture.genealogy.prayer);
+  const summaries=Array.from(host.querySelectorAll("details summary"),summary=>summary.textContent);
+  expect(summaries).toContain("Roteiro para grupo");
+  expect(summaries).toContain("Esboço de pregação");
   expect(host.querySelector(".daily-bread-skeleton")).toBeNull();
  }finally{
   act(()=>root.unmount());

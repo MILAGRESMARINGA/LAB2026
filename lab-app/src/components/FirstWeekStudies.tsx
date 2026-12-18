@@ -1,43 +1,73 @@
-import {ArrowRight, BookOpen} from "lucide-react";
+import {useEffect,useState} from "react";
+import {ArrowRight,BookOpen,LockKeyhole} from "lucide-react";
 import type {GameDay} from "../domain/game-plan";
-import {FIRST_WEEK_GUIDES, FIRST_WEEK_STUDIES} from "../domain/first-week-studies";
+import {FIRST_WEEK_GUIDES,FIRST_WEEK_STUDIES} from "../domain/first-week-studies";
+import {literaryBlockFor} from "../domain/literary-blocks";
+import {loadDayStudies,type GeneratedStudy} from "../features/study-generate";
 import {StudyReadingScreen} from "./StudyReadingScreen";
 import "./editorial-studies.css";
+import "./reader-study-tools.css";
 
-export function FirstWeekStudies({plan, selectedDay, onSelect}: {
- plan: readonly GameDay[];
- selectedDay: number | null;
- onSelect: (day: number | null) => void;
-}) {
- const active = selectedDay === null ? undefined : FIRST_WEEK_STUDIES[selectedDay - 1];
- const chapters = selectedDay === null ? [] : plan[selectedDay - 1]?.chapters ?? [];
- return <section className="study-generator study-library" aria-labelledby="first-week-studies">
-  <div className="study-generator-heading"><h2 id="first-week-studies">Estudos da primeira semana</h2></div>
-  <ol className="study-library-choices first-week-study-list">
-   {FIRST_WEEK_STUDIES.map((study, index) => <li key={study.title}>
-    <button type="button" className="study-library-card study-library-guide" onClick={() => onSelect(index + 1)}>
-     <span className="lab-icon-face" aria-hidden="true"><BookOpen/></span>
-     <span className="study-library-copy"><small>Dia {index + 1}</small><strong>{study.title}</strong></span>
-     <ArrowRight className="study-guide-arrow" aria-hidden="true"/>
-    </button>
-   </li>)}
-  </ol>
-  {active && <StudyReadingScreen title={active.title} open onClose={() => onSelect(null)}>
-   <article className="study-detail editorial-study">
-    <span className="eyebrow">DIA {selectedDay} · PRIMEIRA SEMANA</span>
-    <p>{active.focus}</p>
-    <section>
-     <h3>Observe as leituras</h3>
-     <dl>{chapters.map(chapter => {
-      const guide = FIRST_WEEK_GUIDES[chapter.id];
-      return guide && <div key={chapter.id}><dt>{guide.reference}</dt><dd>{guide.observation}</dd></div>;
-     })}</dl>
-    </section>
-    <section><h3>Entenda o tema</h3><p>{active.interpretation}</p></section>
-    <section><h3>Pratique hoje</h3><p>{active.practice}</p></section>
-    <section><h3>Reflita</h3><ol>{active.questions.map(question => <li key={question}>{question}</li>)}</ol></section>
-    <section><h3>Ore</h3><p>{active.prayer}</p></section>
-   </article>
-  </StudyReadingScreen>}
- </section>;
+export function DailyJourneyStudy({plan,completedDays,currentDay,initialDay,onRead}: {
+ plan:readonly GameDay[];
+ completedDays:number;
+ currentDay:number;
+ initialDay?:number|null;
+ onRead:()=>void;
+}){
+ const last=Math.min(plan.length,completedDays);
+ const latest=Math.min(plan.length,Math.max(last,currentDay));
+ const [selected,setSelected]=useState<number|null>(initialDay??null);
+ const day=selected!==null&&selected<=last?selected:latest;
+ const unit=plan[day-1];
+ const ready=!!unit&&day<=last;
+ const authored=FIRST_WEEK_STUDIES[day-1];
+ const title=authored?.title??(unit?.chapters[0]&&literaryBlockFor(unit.chapters[0].book)?.name)??"Leitura diária";
+ const [open,setOpen]=useState(false);
+ const [published,setPublished]=useState<GeneratedStudy[]|null>(null);
+ const [error,setError]=useState(false);
+ useEffect(()=>{
+  if(!open||!ready||authored||!unit)return;
+  let active=true;
+  void loadDayStudies({journeyDay:day,layer:1,chapterRefs:unit.chapters.map(({id})=>id)},{generateIfMissing:false})
+   .then(result=>{if(active)setPublished(result)})
+   .catch(()=>{if(active)setError(true)});
+  return()=>{active=false};
+ },[open,ready,authored,unit,day]);
+ return <div className="daily-journey-study">
+  {last>0&&latest>1&&<label className="daily-study-day-picker">Dia da Jornada
+   <select value={day} onChange={event=>{setSelected(Number(event.target.value));setOpen(false)}}>
+    {latest>last&&<option value={latest}>Dia {latest} · leitura pendente</option>}
+    {plan.slice(0,last).reverse().map(item=><option value={item.day} key={item.day}>Dia {item.day} · {FIRST_WEEK_STUDIES[item.day-1]?.title??item.chapters[0]?.book}</option>)}
+   </select>
+  </label>}
+  <article className="daily-study-card">
+   <span className="daily-study-icon">{ready?<BookOpen aria-hidden="true"/>:<LockKeyhole aria-hidden="true"/>}</span>
+   <div><p className="daily-study-kicker">Estudo do dia {day}</p><h2>{title}</h2>
+    <p>{unit?.chapters.map(ch=>ch.book+" "+ch.chapter).join(" · ")}</p></div>
+   {ready?<button type="button" className="primary-cta" onClick={()=>{setPublished(null);setError(false);setOpen(true)}}>Abrir estudo do dia <ArrowRight size={18} aria-hidden="true"/></button>:
+    <div><p>Confirme a leitura do dia para liberar o estudo.</p><button type="button" className="secondary-cta" onClick={onRead}>Ir para a Jornada</button></div>}
+  </article>
+  <StudyReadingScreen title={title} eyebrow={`Estudo do dia ${day}`} open={open&&ready} onClose={()=>setOpen(false)}>
+   {authored?<article className="study-detail editorial-study">
+    <p>{authored.focus}</p>
+    <section><h3>Observe as leituras</h3><dl>{unit?.chapters.map(chapter=>{
+     const guide=FIRST_WEEK_GUIDES[chapter.id];
+     return guide&&<div key={chapter.id}><dt>{guide.reference}</dt><dd>{guide.observation}</dd></div>;
+    })}</dl></section>
+    <section><h3>Entenda o tema</h3><p>{authored.interpretation}</p></section>
+    <section><h3>Pratique hoje</h3><p>{authored.practice}</p></section>
+    <section><h3>Reflita</h3><ol>{authored.questions.map(question=><li key={question}>{question}</li>)}</ol></section>
+    <section><h3>Ore</h3><p>{authored.prayer}</p></section>
+   </article>:error?<p role="alert">Não foi possível carregar o estudo. Feche esta janela e tente novamente.</p>:
+    !published?<p role="status">Consultando os estudos publicados…</p>:
+    !published.length?<p role="status">O estudo temático deste dia ainda está em preparação.</p>:
+    <div className="reader-study-sections">{published.map(({study_key,title,content})=><details key={study_key} open={published.length===1}>
+     <summary>{title}</summary><p>{content.summary}</p><h3>Contexto</h3><p>{content.context}</p>
+     <h3>Exegese</h3><p>{content.exegesis}</p>
+     {content.theological_connection&&<><h3>Conexão bíblica</h3><p>{content.theological_connection}</p></>}
+     <h3>Aplicação</h3><p>{content.application}</p><h3>Oração</h3><p>{content.prayer}</p>
+    </details>)}</div>}
+  </StudyReadingScreen>
+ </div>;
 }

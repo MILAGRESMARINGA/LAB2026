@@ -6,7 +6,6 @@
 }
 .daily-bread-trigger:focus-visible {outline:2px solid currentColor;outline-offset:2px}
 .daily-bread-content {display:grid;gap:1rem;line-height:1.6}
-.daily-bread-content section {padding:clamp(.8rem,3vw,1.3rem);border-radius:14px;border:1px solid var(--edge,#698582)}
 .daily-bread-content h3 {margin:0 0 .65rem;font-size:1.2rem}
 .daily-bread-content dt {font-weight:800}
 .daily-bread-content dd {margin:.15rem 0 .9rem}

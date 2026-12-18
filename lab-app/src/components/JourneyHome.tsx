@@ -18,10 +18,10 @@ function preference():Mode{
 }
 type Props=ComponentProps<typeof BiblicalWorldMap>&{
  plan:ReadonlyArray<GameDay>;stage:number;readingAvailable:boolean;
- onRead:()=>void;onStudy?:(day?:number)=>void;preview?:boolean;timedRules?:boolean;timing?:JourneyTiming|null
+ onRead:()=>void;preview?:boolean;timedRules?:boolean;timing?:JourneyTiming|null
 };
 
-export function JourneyHome({onStudy,preview,timedRules,timing,...props}:Props){
+export function JourneyHome({preview,timedRules,timing,...props}:Props){
  const [mode,setMode]=useState<Mode>(preference);
  const [atlas,setAtlas]=useState(false);
  const [showChests,setShowChests]=useState(false);
@@ -82,7 +82,7 @@ export function JourneyHome({onStudy,preview,timedRules,timing,...props}:Props){
   </div>
   {atlas?<>{timing&&<JourneyTimer timing={timing}/>}<BiblicalWorldMap {...props}/></>:<VerticalTrail key={stage} plan={plan} stage={stage}
     completedStages={completedStages} readingAvailable={ready} completedMessage={completedMessage}
-    onRead={()=>{if(ready)onRead()}} simple={mode==="simple"} preview={preview} timedRules={timedRules} timing={timing} onStudy={onStudy} readLabel={props.readLabel}/>}
+    onRead={()=>{if(ready)onRead()}} simple={mode==="simple"} preview={preview} timedRules={timedRules} timing={timing} readLabel={props.readLabel}/>}
   {showChests&&<JourneyChests days={plan} completedStages={completedStages} onVideo={onVideo} onClose={()=>setShowChests(false)}/>}
   {options&&<dialog ref={settings} aria-label="Opções da jornada" className="journey-options" onCancel={()=>{stopVoice();setOptions(false)}}>
    <h2>Como prefere ler?</h2>

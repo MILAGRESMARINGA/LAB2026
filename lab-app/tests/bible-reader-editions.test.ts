@@ -59,3 +59,31 @@ describe("Reader optional introductions and edition isolation",()=>{
  });
 
 });
+
+it("opens contextual verse tools, preserves the study text, and reviews a selection in canonical order",async()=>{
+ Object.defineProperties(HTMLDialogElement.prototype,{
+  showModal:{configurable:true,value:function(this:HTMLDialogElement){this.setAttribute("open","")}},
+  close:{configurable:true,value:function(this:HTMLDialogElement){this.removeAttribute("open")}},
+ });
+ mock.read.mockResolvedValue({...chapter("No princípio Deus criou os céus e a terra."),verses:[
+  {number:1,text:"No princípio Deus criou os céus e a terra."},{number:2,text:"A terra era vazia e sem forma definida."},
+ ]});
+ await draw();
+ const click=async(selector:string)=>act(async()=>host.querySelector<HTMLElement>(selector)!.click());
+ const clickText=async(text:string)=>act(async()=>[...host.querySelectorAll("button")].find(button=>button.textContent?.trim()===text)!.click());
+ await click('[aria-label="Opções do versículo 1"]');
+ await clickText("Exegese do versículo");
+ expect(host.querySelector("blockquote")?.textContent).toBe("No princípio Deus criou os céus e a terra.");
+ expect(host.querySelector("dialog")?.textContent).toContain("H7225");
+ await click("dialog .reader-study-tabs button:last-child");
+ expect(host.querySelector("dialog")?.textContent).toContain("João 1:1–5");
+ await click('[aria-label="Fechar estudo"]');
+ await clickText("Selecionar versículos");
+ await click('[aria-label="Selecionar versículo 2"]');
+ await click('[aria-label="Selecionar versículo 1"]');
+ await clickText("Estudar seleção");
+ expect(host.querySelector("dialog")?.getAttribute("aria-label")).toBe("Gênesis 1:1");
+ await clickText("Próximo");
+ expect(host.querySelector("dialog")?.getAttribute("aria-label")).toBe("Gênesis 1:2");
+ expect(host.querySelector("dialog")?.textContent).toContain("terra ainda vazia");
+});

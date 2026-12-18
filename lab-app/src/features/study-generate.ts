@@ -48,7 +48,7 @@ export async function generateStudy(input:{journeyDay:number;layer:1|2|3;chapter
 }
 
 /** Read published curated units under the caller's RLS before any paid generation. */
-export async function loadDayStudies(input:{journeyDay:number;layer:1|2|3;chapterRefs:string[]}):Promise<GeneratedStudy[]>{
+export async function loadDayStudies(input:{journeyDay:number;layer:1|2|3;chapterRefs:string[]},options={generateIfMissing:true}):Promise<GeneratedStudy[]>{
  if(!supabase)throw Error("Serviço de estudos indisponível.");
  const {data,error}=await supabase.from("lab_v2_study_content")
   .select("study_key,title,content,chapter_refs,layer,journey_day,cached_at")
@@ -65,7 +65,7 @@ export async function loadDayStudies(input:{journeyDay:number;layer:1|2|3;chapte
   const key=refs.join(",");
   if(!units.has(key))units.set(key,{study_key:row.study_key,title:row.title,content:row.content,chapter_refs:refs,layer:input.layer,cache:true});
  }
- if(!units.size)return [await generateStudy(input)];
+ if(!units.size)return options.generateIfMissing?[await generateStudy(input)]:[];
  const ordered=[...units.values()].sort((a,b)=>input.chapterRefs.indexOf(a.chapter_refs[0])-input.chapterRefs.indexOf(b.chapter_refs[0]));
  const covered=ordered.flatMap(unit=>unit.chapter_refs);
  if(new Set(covered).size!==covered.length||covered.length!==input.chapterRefs.length||!input.chapterRefs.every(ref=>covered.includes(ref)))

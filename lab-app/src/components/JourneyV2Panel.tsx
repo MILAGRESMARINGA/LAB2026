@@ -13,12 +13,12 @@ import {
  type JourneyV2Chapter,type JourneyV2State,type JourneyV2Length
 } from "../features/journey-v2";
 
-type Props={onStudy?:(day?:number)=>void;userId:string;onVideo?:(resource:BibleProjectResource,book:string)=>void;onState?:(state:JourneyV2State|null)=>void};
+type Props={onStudyUnlocked?:(day:number)=>void;userId:string;onVideo?:(resource:BibleProjectResource,book:string)=>void;onState?:(state:JourneyV2State|null)=>void};
 const chapterName=(id:string)=>{
  const c=CHAPTERS.find(c=>c.id===id);
  return c?c.book+" "+c.chapter:id;
 };
-export function JourneyV2Panel({userId,onState,onVideo,onStudy}:Props){
+export function JourneyV2Panel({userId,onState,onVideo,onStudyUnlocked}:Props){
  const [readerOpened,setReaderOpened]=useState(false);
  const [game,setGame]=useState<JourneyV2State|null>(null);
  const [chapters,setChapters]=useState<JourneyV2Chapter[]>([]);
@@ -104,7 +104,8 @@ export function JourneyV2Panel({userId,onState,onVideo,onStudy}:Props){
  if(loading)return <section className="game-panel" aria-live="polite"><p className="muted">Carregando Jornada V2 protegida...</p></section>;
  return <section className={`game-panel journey-v2 journey-viewport${readerOpened?' is-reading':''}`} aria-label="Jornada Bíblica V2">
   {!readerOpened&&game&&<div className="journey-mini-status" aria-label="Estado da jornada"><span aria-label={`${confirmedCount} de ${todayChapters.length} capítulos confirmados`}>📖 {confirmedCount}/{todayChapters.length}</span><span aria-label={`${game.remaining_lives_this_month} vidas`}>♥ {game.remaining_lives_this_month}</span>{stageFinished&&<span>✓ {canNext?'Liberada':'Concluída'}</span>}</div>}
-  {!readerOpened&&<><JourneyHome timedRules onStudy={onStudy} onVideo={onVideo} stage={mapStage} completedStages={game?.completed_stages??0} chapters={chapters} plan={overviewPlan} onRead={()=>{setReaderOpened(true);if(newStage)void process(()=>activateJourneyV2(game!.run_id,1));else if(canNext)next()}} readingAvailable={!game||(game.status==="active"&&(!stageFinished||canNext)&&!expired)} timing={timing} completedMessage={game?.status==="failed"?"Tentativa encerrada. Inicie uma nova jornada.":game?.status==="completed"?"Você concluiu a Bíblia!":canNext?"Próxima etapa liberada.":expired?"O prazo terminou. Estamos consultando sua jornada.":"Etapa concluída."}/>
+  {!readerOpened&&stageFinished&&game?.stage&&onStudyUnlocked&&<button type="button" className="secondary-cta" onClick={()=>onStudyUnlocked(game.stage!)}>Abrir estudo do dia {game.stage}</button>}
+  {!readerOpened&&<><JourneyHome timedRules onVideo={onVideo} stage={mapStage} completedStages={game?.completed_stages??0} chapters={chapters} plan={overviewPlan} onRead={()=>{setReaderOpened(true);if(newStage)void process(()=>activateJourneyV2(game!.run_id,1));else if(canNext)next()}} readingAvailable={!game||(game.status==="active"&&(!stageFinished||canNext)&&!expired)} timing={timing} completedMessage={game?.status==="failed"?"Tentativa encerrada. Inicie uma nova jornada.":game?.status==="completed"?"Você concluiu a Bíblia!":canNext?"Próxima etapa liberada.":expired?"O prazo terminou. Estamos consultando sua jornada.":"Etapa concluída."}/>
 </>}
   {readerOpened&&<button className="secondary-cta" onClick={()=>setReaderOpened(false)}>← Voltar à jornada</button>}
   {readerOpened&&timing&&<JourneyTimer timing={timing}/>}

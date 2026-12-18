@@ -5,12 +5,12 @@ import {PanoramaScope} from "./panorama-scope";
 import {videoKeyFromUrl} from "../domain/bibleproject-embeds";
 import {supabase} from "../lib/supabase";
 import {useEffect,useRef,useState} from "react";
-import {BookOpen,CheckCircle2,ChevronDown,Minus,Plus,RefreshCw,Settings2,Play,Pause,Square,Volume2} from "lucide-react";
+import {BookOpen,CheckCircle2,ChevronDown,ListChecks,MoreHorizontal,Minus,Plus,RefreshCw,Settings2,Play,Pause,Square,Volume2} from "lucide-react";
 import {readBibleChapter,listBibleEditions,readBibleSpeechSpans,splitVerseSpeech,DEFAULT_EDITION,FALLBACK_BIBLE_EDITIONS,OPEN_PORTUGUESE_EDITION,type BibleEdition,type JesusSpeechSpan,type BibleChapter} from "../features/bible";
 import {BookIntroduction} from "./BookIntroduction";
 import {BiblicalContextPanel} from "./BiblicalContextPanel";
-import {StrongLexiconDrawer} from "./StrongLexiconDrawer";
-import {STRONG_READER_READY} from "../features/strong-lexicon";
+import {VerseStudy,type VerseStudySection} from "./VerseStudy";
+import {loadVerseCollection,toggleSavedVerses} from "../features/verse-collection";
 import {getBibleProjectVideoForChapter,type BibleProjectResource} from "../domain/bibleproject";
 import "./journey-reader.css";
 import "./reader-access.css";
@@ -100,8 +100,13 @@ export function BibleReader({chapterId,onConfirm,onOpen,busy=false,highlightVers
  const [compareEdition,setCompareEdition]=useState("");
  const [compared,setCompared]=useState<BibleChapter|null>(null);
  const [compareError,setCompareError]=useState("");
- const [strongVerse,setStrongVerse]=useState<number|null>(null);
- useEffect(()=>{setStrongVerse(null)},[chapterId,edition]);
+ const [selectedVerses,setSelectedVerses]=useState<number[]|null>(null);
+ const [verseMenu,setVerseMenu]=useState<number|null>(null);
+ const [verseStudy,setVerseStudy]=useState<{numbers:number[];section:VerseStudySection}|null>(null);
+ const [collectionOpen,setCollectionOpen]=useState(false);
+ const [studyNotice,setStudyNotice]=useState("");
+ const [collection,setCollection]=useState<ReturnType<typeof loadVerseCollection>>([]);
+ useEffect(()=>{setSelectedVerses(null);setVerseMenu(null);setVerseStudy(null);setStudyNotice("");setCollectionOpen(false)},[chapterId,edition]);
  const [speech,setSpeech]=useState<Record<number,JesusSpeechSpan[]>>({});
  const [compareSpeech,setCompareSpeech]=useState<Record<number,JesusSpeechSpan[]>>({});
  useEffect(()=>{
@@ -203,8 +208,21 @@ export function BibleReader({chapterId,onConfirm,onOpen,busy=false,highlightVers
   return()=>{current=false};
  },[identity,userId,run,key,recorded]);
  const offerPanorama=candidate&&!videoDismissed&&!recorded&&(!scope||available===identity);
+ const openVerseStudy=(numbers:number[],section:VerseStudySection)=>{
+  setVerseStudy({numbers,section});
+ };
+ useEffect(()=>{setCollection(loadVerseCollection(userId))},[userId]);
+ const savedHere=collection.filter(item=>item.chapterId===chapterId&&item.edition===edition).map(item=>item.number);
+ const saveVerses=(numbers:number[])=>{
+  try{
+   const removed=toggleSavedVerses(userId,chapterId,edition,numbers);
+   setCollection(loadVerseCollection(userId));
+   setStudyNotice(removed?"Removido da coleção neste dispositivo.":"Salvo na coleção neste dispositivo.");
+  }catch{setStudyNotice("Não foi possível atualizar a coleção neste dispositivo.")}
+ };
+ const studyVerses=verseStudy&&chapter?chapter.verses.filter(verse=>verseStudy.numbers.includes(verse.number)):[];
  return <section className={"bible-reader"+(journeyMode?" journey-reader":"")} aria-label="Texto bíblico completo">
-  <div className="bible-reader-header"><div>{!journeyMode&&<span className="eyebrow">LEIA NA PRÓPRIA PLATAFORMA</span>}<strong><BookOpen size={17}/> {journeyMode&&chapter?chapter.book_name+" "+chapter.chapter_number:editionTitle}</strong></div><AnimatedFlame days={flameDays} readingProgress={(flameConfirmed+flameScroll)/Math.max(1,flameChapterCount)}/>{voice.controls}<DailyBread key={chapterId} chapterId={chapterId}/><div className="reader-font-controls"><button type="button" aria-label="Diminuir fonte" disabled={fontSize<=18} onClick={()=>changeSize(-2)}><Minus size={17}/></button><span aria-live="polite">{fontSize} px</span><button type="button" aria-label="Aumentar fonte" disabled={fontSize>=36} onClick={()=>changeSize(2)}><Plus size={17}/></button>{journeyMode&&<button type="button" aria-label="Opções de leitura" onClick={()=>settings.current?.showModal()}><Settings2 size={18}/></button>}</div></div>
+  <div className="bible-reader-header"><div>{!journeyMode&&<span className="eyebrow">LEIA NA PRÓPRIA PLATAFORMA</span>}<strong><BookOpen size={17}/> {journeyMode&&chapter?chapter.book_name+" "+chapter.chapter_number:editionTitle}</strong></div><AnimatedFlame days={flameDays} readingProgress={(flameConfirmed+flameScroll)/Math.max(1,flameChapterCount)}/>{voice.controls}<div className="reader-font-controls"><button type="button" aria-label="Diminuir fonte" disabled={fontSize<=18} onClick={()=>changeSize(-2)}><Minus size={17}/></button><span aria-live="polite">{fontSize} px</span><button type="button" aria-label="Aumentar fonte" disabled={fontSize>=36} onClick={()=>changeSize(2)}><Plus size={17}/></button>{journeyMode&&<button type="button" aria-label="Opções de leitura" onClick={()=>settings.current?.showModal()}><Settings2 size={18}/></button>}</div></div>
   {!journeyMode&&<>
   <div className="reader-editions"><label>Tradução<select aria-label="Tradução" value={edition} onChange={event=>changeEdition(event.target.value)}>{editions.map(item=><option key={item.code} value={item.code} disabled={!item.available}>{item.title}{!item.available?" · indisponível":""}</option>)}</select></label>
    <button type="button" className="secondary-cta" disabled={!alternatives.length} onClick={()=>{setCompare(value=>!value);if(!compareEdition||compareEdition===edition)setCompareEdition(alternatives[0]?.code??"")}}>{compare?"Fechar comparação":"Comparar 2 versões"}</button>
@@ -215,16 +233,60 @@ export function BibleReader({chapterId,onConfirm,onOpen,busy=false,highlightVers
   </>}
   {loading&&<div className="bible-reader-status">Carregando capítulo...</div>}
   {error&&<div className="bible-reader-status" role="alert"><p>{error}</p><button type="button" className="secondary-cta" onClick={()=>setReload(x=>x+1)}><RefreshCw size={16}/> Tentar novamente</button></div>}
-  {chapter&&<>{!journeyMode&&chapter.chapter_number===1&&<BookIntroduction book={chapter.book_name} onVideo={onVideo?(resource,book)=>{voice.stop();onVideo(resource,book)}:undefined}/>}<div id="bible-chapter-text" lang={edition==="KJV"?"en-US":"pt-BR"} className="bible-verse-scroll" tabIndex={0} ref={scrollRef} onScroll={observe} style={{fontSize:fontSize+"px"}} aria-label={"Texto de "+chapter.book_name+" capítulo "+chapter.chapter_number}>
+  {chapter&&<>
+  <div className="reader-study-tools" role="group" aria-label="Ferramentas de estudo">
+   <DailyBread key={chapterId} chapterId={chapterId} onStudyVerses={()=>openVerseStudy(chapter.verses.map(verse=>verse.number),"exegesis")}/>
+   <button type="button" className="reader-study-tool" aria-pressed={selectedVerses!==null} onClick={()=>{setSelectedVerses(value=>value===null?[]:null);setVerseMenu(null)}}>
+    <ListChecks size={16} aria-hidden="true"/> {selectedVerses===null?"Selecionar versículos":"Cancelar seleção"}
+   </button>
+   {savedHere.length>0&&<button type="button" className="reader-study-tool" aria-expanded={collectionOpen} onClick={()=>setCollectionOpen(value=>!value)}>Coleção</button>}
+  </div>
+  {collectionOpen&&savedHere.length>0&&<div className="reader-selection-actions">
+   <strong>Versículos salvos neste capítulo</strong>
+   {savedHere.map(number=><button type="button" className="reader-study-tool" key={number} onClick={()=>openVerseStudy([number],"exegesis")}>v. {number}</button>)}
+  </div>}
+  {selectedVerses!==null&&<div className="reader-selection-actions">
+   <strong aria-live="polite">{selectedVerses.length} {selectedVerses.length===1?"versículo selecionado":"versículos selecionados"}</strong>
+   <button type="button" className="reader-study-tool" disabled={selectedVerses.length===0} onClick={()=>openVerseStudy(selectedVerses,"exegesis")}>Estudar seleção</button>
+   {userId&&<button type="button" className="reader-study-tool" disabled={selectedVerses.length===0} onClick={()=>saveVerses(selectedVerses)}>
+    {selectedVerses.length>0&&selectedVerses.every(number=>savedHere.includes(number))?"Remover da coleção":"Salvar em coleção"}
+   </button>}
+  </div>}
+  {studyNotice&&<p role="status" className="reader-study-notice">{studyNotice}</p>}
+  {!journeyMode&&chapter.chapter_number===1&&<BookIntroduction book={chapter.book_name} onVideo={onVideo?(resource,book)=>{voice.stop();onVideo(resource,book)}:undefined}/>}<div id="bible-chapter-text" lang={edition==="KJV"?"en-US":"pt-BR"} className="bible-verse-scroll" tabIndex={0} ref={scrollRef} onScroll={observe} style={{fontSize:fontSize+"px"}} aria-label={"Texto de "+chapter.book_name+" capítulo "+chapter.chapter_number}>
    {!journeyMode&&<h2>{chapter.book_name} {chapter.chapter_number}</h2>}
-   {chapter.verses.map((verse,index)=>{const second=compared?.verses.find(item=>item.number===verse.number);return <div key={verse.number+"-"+index} data-verse-number={verse.number} className={compare?"bible-comparison-row":""}><div>{compare&&<small>{editionTitle}</small>}<p className={"bible-verse "+(verse.number===highlightVerse?"bible-verse-highlight":"")}><sup>{verse.number}</sup> {renderSpeech(verse.text,speech[verse.number])}</p>{STRONG_READER_READY&&<button type="button" className="strong-open-button" aria-label={`Consultar Strong de ${chapter.book_name} ${chapter.chapter_number} versículo ${verse.number}`} onClick={()=>setStrongVerse(verse.number)}>Strong · v.{verse.number}</button>}</div>{compare&&<div lang={compareEdition==="KJV"?"en-US":"pt-BR"}><small>{editions.find(item=>item.code===compareEdition)?.title??compareEdition}</small><p className="bible-verse">{second?<><sup>{second.number}</sup> {renderSpeech(second.text,compareSpeech[second.number])}</>:compared?"Sem versículo correspondente nesta edição.":"Carregando comparação…"}</p></div>}</div>})}
+   {chapter.verses.map((verse,index)=>{
+    const second=compared?.verses.find(item=>item.number===verse.number);
+    const isSelected=selectedVerses?.includes(verse.number)??false;
+    return <div key={verse.number+"-"+index} data-verse-number={verse.number} className={compare?"bible-comparison-row":""}>
+     <div>
+      {compare&&<small>{editionTitle}</small>}
+      <div className="reader-verse-line" data-selected={isSelected||undefined}>
+       <p className={"bible-verse "+(verse.number===highlightVerse?"bible-verse-highlight":"")}><sup>{verse.number}</sup> {renderSpeech(verse.text,speech[verse.number])}</p>
+       {selectedVerses!==null?<input type="checkbox" aria-label={`Selecionar versículo ${verse.number}`} checked={isSelected}
+        onChange={()=>setSelectedVerses(values=>isSelected?values!.filter(number=>number!==verse.number):[...values!,verse.number])}/>:
+        <button type="button" className="reader-verse-menu-button" aria-label={`Opções do versículo ${verse.number}`} aria-expanded={verseMenu===verse.number}
+         onClick={()=>setVerseMenu(current=>current===verse.number?null:verse.number)}><MoreHorizontal size={20} aria-hidden="true"/></button>}
+      </div>
+      {selectedVerses===null&&verseMenu===verse.number&&<div className="reader-verse-actions" aria-label={`Ferramentas do versículo ${verse.number}`}>
+       <button type="button" onClick={()=>openVerseStudy([verse.number],"exegesis")}>Exegese do versículo</button>
+       <button type="button" onClick={()=>openVerseStudy([verse.number],"connections")}>Referências cruzadas</button>
+       {userId&&<button type="button" onClick={()=>saveVerses([verse.number])}>{savedHere.includes(verse.number)?"Remover da coleção":"Salvar em coleção"}</button>}
+      </div>}
+     </div>
+     {compare&&<div lang={compareEdition==="KJV"?"en-US":"pt-BR"}><small>{editions.find(item=>item.code===compareEdition)?.title??compareEdition}</small>
+      <p className="bible-verse">{second?<><sup>{second.number}</sup> {renderSpeech(second.text,compareSpeech[second.number])}</>:compared?"Sem versículo correspondente nesta edição.":"Carregando comparação…"}</p>
+     </div>}
+    </div>;
+   })}
    {edition===OPEN_PORTUGUESE_EDITION||compared?.edition===OPEN_PORTUGUESE_EDITION?<EditionCredit edition={OPEN_PORTUGUESE_EDITION}/>:null}
    <p className="chapter-finish"><CheckCircle2 size={20}/> Fim do capítulo</p>
   </div>
   {offerPanorama&&chapter&&panorama&&<aside className="journey-panorama-offer" aria-label="Panorama opcional"><Play size={24} aria-hidden="true"/><div><strong>Ver panorama?</strong><small>Opcional · XP extra após validação</small></div><button type="button" onClick={()=>{voice.stop();onVideo?.(panorama,chapter.book_name)}}>Assistir</button><button type="button" className="journey-panorama-skip" onClick={()=>setVideoDismissed(true)}>Agora não</button></aside>}
   {onConfirm&&!readToEnd&&<p className="reader-scroll-hint"><ChevronDown size={16}/> {journeyMode?"Continue a leitura":"Role a leitura até o final para liberar a confirmação."}</p>}
   {onConfirm&&(!journeyMode||readToEnd)&&<button className="primary-cta reader-confirm" type="button" onClick={()=>{voice.stop();onConfirm()}} disabled={busy||!readToEnd}><CheckCircle2 size={20}/>{busy?"REGISTRANDO...":"CONCLUÍ A LEITURA"} </button>}
-  {STRONG_READER_READY&&strongVerse!==null&&<StrongLexiconDrawer key={`${chapterId}:${strongVerse}`} chapterId={chapterId} verse={strongVerse} onClose={()=>setStrongVerse(null)}/>}
+  {verseStudy&&studyVerses.length>0&&<VerseStudy key={`${chapterId}:${edition}`} chapterId={chapterId} edition={edition} verses={studyVerses}
+   initialSection={verseStudy.section} onClose={()=>setVerseStudy(null)}/>}
   {!journeyMode&&<BiblicalContextPanel chapterId={chapterId}/>}
   {!journeyMode&&edition!==OPEN_PORTUGUESE_EDITION&&<p className="reader-attribution">{editions.find(item=>item.code===edition)?.license_label}</p>}
   {!journeyMode&&<p className="reader-attribution">Falas de Jesus em vermelho conforme revisão editorial de cada tradução. A ausência de destaque não indica ausência de fala.</p>}
