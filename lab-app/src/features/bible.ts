@@ -7,6 +7,7 @@ export type BibleVerse={number:number;text:string};
 export type BibleChapter={edition:string;chapter_id:string;book_name:string;chapter_number:number;verses:BibleVerse[]};
 export const DEFAULT_EDITION="ALM1911";
 export const OPEN_PORTUGUESE_EDITION="ONBV";
+export const LICENSED_PORTUGUESE_EDITION="NVI";
 export type BibleEdition={code:string;title:string;available:boolean;requires_auth:boolean;license_label:string};
 export const FALLBACK_BIBLE_EDITIONS:readonly BibleEdition[]=[
  {code:"ALM1911",title:"Almeida 1911",available:true,requires_auth:false,license_label:"Domínio público: edição histórica de 1911"},
@@ -15,15 +16,28 @@ export const FALLBACK_BIBLE_EDITIONS:readonly BibleEdition[]=[
 function validateReference(chapterId:string){try{bibleReferenceById(chapterId)}catch{throw Error("Referência inválida")}}
 export const PUBLIC_BIBLE_EDITIONS=Object.freeze(["ALM1911","KJV",OPEN_PORTUGUESE_EDITION] as const);
 export function isPublicBibleEdition(code:string):boolean{return PUBLIC_BIBLE_EDITIONS.some(edition=>edition===code)}
-function validateEdition(edition:string){if(!isPublicBibleEdition(edition))throw Error("Edição indisponível: escolha uma tradução no leitor.")}
+async function hasBibleAccount(){
+ if(!supabase)return false;
+ const {data,error}=await supabase.auth.getSession();
+ return !error&&!!data.session?.user.id&&!data.session.user.is_anonymous;
+}
+async function validateEdition(edition:string){
+ if(isPublicBibleEdition(edition))return;
+ if(edition===LICENSED_PORTUGUESE_EDITION&&await hasBibleAccount())return;
+ throw Error("Edição indisponível: escolha uma tradução no leitor.");
+}
 export async function listBibleEditions():Promise<BibleEdition[]>{
  if(!supabase)return FALLBACK_BIBLE_EDITIONS.map(edition=>({...edition}));
  const {data,error}=await supabase.from("lab_bible_edition_availability").select("code,title,available,requires_auth,license_label").order("display_order");
  if(error||!Array.isArray(data)||!data.length)return FALLBACK_BIBLE_EDITIONS.map(edition=>({...edition}));
- return (data as BibleEdition[]).filter(e=>isPublicBibleEdition(e.code)&&e.available);
+ const editions=(data as BibleEdition[]).filter(edition=>edition.available);
+ const licensed=editions.some(edition=>edition.code===LICENSED_PORTUGUESE_EDITION&&edition.requires_auth===true)
+  &&await hasBibleAccount();
+ return editions.filter(edition=>isPublicBibleEdition(edition.code)
+  ||(licensed&&edition.code===LICENSED_PORTUGUESE_EDITION&&edition.requires_auth===true));
 }
 export async function readBibleChapter(chapterId:string,edition=DEFAULT_EDITION):Promise<BibleChapter>{
- validateReference(chapterId);validateEdition(edition);
+ validateReference(chapterId);await validateEdition(edition);
  if(!supabase)throw Error("Leitor indisponível: falta configurar a conexão do LABGAME");
  const {data,error}=await supabase.from("lab_bible_chapters")
  .select("edition,chapter_id,book_name,chapter_number,verses")
@@ -35,7 +49,7 @@ export async function readBibleChapter(chapterId:string,edition=DEFAULT_EDITION)
 
 /** Missing/unreviewed annotations never imply that a complete verse is Jesus' speech. */
 export async function readBibleSpeechSpans(chapterId:string,edition=DEFAULT_EDITION):Promise<Record<number,JesusSpeechSpan[]>>{
- validateReference(chapterId);validateEdition(edition);
+ validateReference(chapterId);await validateEdition(edition);
  if(!supabase)return {};
  const {data,error}=await supabase.from("lab_bible_jesus_speech").select("verse_number,start_utf16,end_utf16,source_text").eq("edition",edition).eq("chapter_id",chapterId);
  if(error||!Array.isArray(data))return {};
