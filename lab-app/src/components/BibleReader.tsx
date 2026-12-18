@@ -33,6 +33,39 @@ function savedReaderSize(){
  return 22;
 }
 
+const SPEECH_CHUNK_LIMIT=150;
+
+function chapterSpeechChunks(verses:BibleChapter["verses"]){
+ const words=verses.flatMap(verse=>verse.text.match(/\S+/g)??[]);
+ const chunks:string[]=[];
+ let text="",sentenceEnd=0;
+ for(const word of words){
+  if(text&&text.length+1+word.length>SPEECH_CHUNK_LIMIT){
+   const boundary=sentenceEnd||text.length;
+   chunks.push(text.slice(0,boundary));
+   text=text.slice(boundary).trimStart();
+   sentenceEnd=0;
+   if(text&&text.length+1+word.length>SPEECH_CHUNK_LIMIT){
+    chunks.push(text);
+    text="";
+   }
+  }
+  text=text?text+" "+word:word;
+  if(/[.!?…]["”’»)]*$/.test(word))sentenceEnd=text.length;
+ }
+ if(text)chunks.push(text);
+ return chunks;
+}
+
+function chapterSpeechVoice(engine:SpeechSynthesis,language:string){
+ const lang=language.toLowerCase();
+ const voices=(engine.getVoices?.()??[]).filter(voice=>voice.localService);
+ const exact=voices.filter(voice=>voice.lang.toLowerCase().replace(/_/g,"-")===lang);
+ const matches=exact.length?exact:voices.filter(voice=>voice.lang.toLowerCase().split(/[-_]/)[0]===lang.split("-")[0]);
+ return matches.find(voice=>/\b(natural|enhanced|premium)\b/i.test(voice.name))
+  ??matches.find(voice=>voice.default)??matches[0];
+}
+
 // The voice controls access only the main edition. They never confirm a reading or advance a lesson.
 function useChapterVoice(chapter:BibleChapter|null){
  const engine=typeof window!=="undefined"&&typeof window.SpeechSynthesisUtterance==="function"
@@ -54,21 +87,17 @@ function useChapterVoice(chapter:BibleChapter|null){
   try{
    if(state==="playing"){engine.pause();setState("paused");return}
    if(state==="paused"){engine.resume();setState("playing");return}
-   // Short utterances keep long chapters usable on mobile speech engines.
-   const chunks:string[]=[];
-   for(const verse of chapter.verses){
-    let text="";
-    for(const word of verse.text.trim().split(/\s+/)){
-     if(text&&text.length+word.length>=150){chunks.push(text);text=""}
-     text=text?text+" "+word:word;
-    }
-    if(text)chunks.push(text);
-   }
+   // Keep utterances short for mobile engines and break at sentence boundaries when possible.
+   const chunks=chapterSpeechChunks(chapter.verses);
+   const language=chapter.edition==="KJV"?"en-US":"pt-BR";
+   const voice=chapterSpeechVoice(engine,language);
    const say=(index:number)=>{
     if(index>=chunks.length){active.current=null;setState("idle");return}
     try{
      const speech=new window.SpeechSynthesisUtterance(chunks[index]);
-     speech.lang=chapter.edition==="KJV"?"en-US":"pt-BR";
+     speech.lang=language;
+     speech.rate=0.95;
+     if(voice)speech.voice=voice;
      speech.onend=()=>{if(active.current===speech)say(index+1)};
      speech.onerror=()=>{if(active.current===speech){active.current=null;setState("failed")}};
      active.current=speech;
