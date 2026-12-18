@@ -82,17 +82,18 @@ function extractOutputText(payload: unknown): string | null {
 }
 
 function createResponsesProvider(apiKey: string) {
-  async function requestJson({ prompt, model, maxOutputTokens, schema, name, instructions }: {
+  async function requestJson({ prompt, model, maxOutputTokens, schema, name, instructions, timeoutMs = 25_000 }: {
     prompt: string;
     model: string;
     maxOutputTokens: number;
     schema: Record<string, unknown>;
     name: string;
     instructions: string;
+    timeoutMs?: number;
   }) {
     if (!apiKey) throw new Error("provider unavailable");
     const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 25_000);
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
     try {
       const response = await fetch("https://api.openai.com/v1/responses", {
         method: "POST",
@@ -145,7 +146,8 @@ function createResponsesProvider(apiKey: string) {
       return requestJson({
         prompt, schema, name, instructions,
         model: Deno.env.get("DAILY_BREAD_MODEL") || "gpt-5.4-mini",
-        maxOutputTokens: name === "labgame_daily_bread" ? 3800 : 100,
+        maxOutputTokens: name.endsWith("_review") ? 160 : name.endsWith("_verses") ? 6500 : 9000,
+        timeoutMs: name.endsWith("_review") ? 25_000 : 55_000,
       });
     },
     generate({ prompt, model, max_output_tokens }: { prompt: string; model: string; max_output_tokens: number }) {
@@ -301,6 +303,17 @@ function createDailyBreadRepository(client: SupabaseClient) {
         .eq("edition", "ONBV").eq("chapter_id", id).single();
       if (error) throw error;
       return data;
+    },
+    async context(book: number, chapter: number) {
+      const adjacent = [chapter - 1, chapter + 1].filter(number => number >= 1)
+        .map(number => `${book}:${number}`);
+      const { data, error } = await client.from("lab_bible_chapters").select("chapter_id,verses")
+        .eq("edition", "ONBV").in("chapter_id", adjacent);
+      if (error) throw error;
+      return (data ?? []).filter(row => Array.isArray(row.verses)).map(row => ({
+        chapter_id: row.chapter_id,
+        verses: row.chapter_id === `${book}:${chapter - 1}` ? row.verses.slice(-4) : row.verses.slice(0, 4),
+      }));
     },
     async passage(id: string, start: number, end: number) {
       const { data, error } = await client.from("lab_bible_verses").select("verse_number,verse_text")

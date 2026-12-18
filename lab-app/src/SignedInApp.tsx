@@ -1,3 +1,4 @@
+import {StudyLibrary} from "./components/StudyLibrary";
 import {DailyJourneyStudy} from "./components/FirstWeekStudies";
 import {createNextGamePlan} from "./domain/game-plan-next";
 import {AnimatedFlame} from "./components/AnimatedFlame";
@@ -221,7 +222,9 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
      ?<p role="status">Consultando seu progresso…</p>
      :v2Enabled&&studyProgressStatus==="error"?<p role="alert">Não foi possível consultar as leituras confirmadas. Volte à Jornada e tente novamente.</p>
      :<DailyJourneyStudy key={v2Enabled?v2Game?.run_id:game?.run_id} plan={studyPlan} completedDays={activeDays}
-       currentDay={(v2Enabled?v2Game?.stage:game?.day)??1} initialDay={studyDay} onRead={()=>goTab("journey")}/>}
+       currentDay={(v2Enabled?v2Game?.stage:game?.day)??1} initialDay={studyDay} includePublished={v2Enabled} onRead={()=>goTab("journey")}/>}
+    <StudyLibrary key={v2Game?.run_id??"classic"} completedDays={activeDays} v2Game={v2Enabled?v2Game:null} onVideo={openVideo}
+     onReward={async()=>{if(v2Game)setV2Game(await syncJourneyV2(v2Game.run_id))}}/>
    </section>}
    {tab==="ranking"&&<section className="game-panel ranking-panel" aria-label="Ranking">
     {simulation?<PublicRanking/>:journeyVariant==="loading"?<p role="status">Verificando jornada…</p>:

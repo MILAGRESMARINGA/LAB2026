@@ -1,10 +1,12 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { DAILY_BREAD_VERSION, validDailyBread } from "../../supabase/functions/study-generate/daily-bread-schema.mjs";
+import { DAILY_BREAD_VERSION, validChapterExposition, validDailyBread } from "../../supabase/functions/study-generate/daily-bread-schema.mjs";
 import { DAILY_BREAD_SYSTEM, serveDailyBread } from "../../supabase/functions/study-generate/daily-bread.mjs";
 
 const fixtures = JSON.parse(readFileSync(new URL("../../tests/daily-bread-fixtures.json", import.meta.url), "utf8"));
+const editorial = JSON.parse(readFileSync(new URL("../sql/seeds/genesis-1-exposition.json", import.meta.url), "utf8"));
+const {version,chapter_id,edition,comments,...overview}=editorial.exposition;
 function setup(study) {
  const calls = [];
  const repository = {
@@ -18,7 +20,14 @@ function setup(study) {
  };
  const provider = {available:true,dailyBread:async ({name})=>{
   calls.push([name]);
-  return name.endsWith("review") ? {approved:true} : study;
+  if(name.endsWith("review"))return {approved:true};
+  if(name.endsWith("verses"))return {comments:[comments[0]]};
+  return {...study,exposition:{
+   ...overview,
+   movements:[{...overview.movements[0],end:1}],
+   observations:overview.observations.map(item=>({...item,verse:1})),
+   doctrines:overview.doctrines.map(item=>({...item,verse:1})),
+  }};
  }};
  return {repository,provider,calls};
 }
@@ -30,10 +39,48 @@ for(const [kind,chapterId] of [["narrative",[43,2]],["genealogy",[1,5]]]){
   const {repository,provider,calls}=setup(study);
   const response=await serveDailyBread({book_id:chapterId[0],chapter_number:chapterId[1]},"user",repository,provider);
   assert.equal(response.status,200);
-  assert.deepEqual(response.body,{study,cache:false});
-  assert.deepEqual(calls,[["labgame_daily_bread"],["labgame_daily_bread_review"],["publish",...chapterId,"lease"]]);
+  assert.equal(response.body.cache,false);
+  assert.equal(response.body.study.prayer,study.prayer);
+  assert.ok(validChapterExposition(response.body.study.exposition,chapterId.join(":"),[1]));
+  assert.deepEqual(calls,[["labgame_daily_bread"],["labgame_daily_bread_verses"],["labgame_daily_bread_review"],["publish",...chapterId,"lease"]]);
  });
 }
+test("validates all 31 editorial comments and rejects gaps, repeated entries and a cross-chapter response",()=>{
+ const expected=Array.from({length:31},(_,i)=>i+1);
+ assert.equal(validChapterExposition(editorial.exposition,"1:1",expected),true);
+ assert.equal(validChapterExposition(editorial.exposition,"1:2",expected),false);
+ assert.equal(validChapterExposition({...editorial.exposition,comments:comments.slice(1)},"1:1",expected),false);
+ const repeated=[...comments];
+ repeated[2]={...repeated[2],interpretation:repeated[1].interpretation};
+ assert.equal(validChapterExposition({...editorial.exposition,comments:repeated},"1:1",expected),false);
+});
+test("does not publish if the provider omits a verse from its batch",async()=>{
+ const {repository,provider,calls}=setup(fixtures.narrative);
+ repository.chapter=async id=>({chapter_id:id,verses:[{number:1,text:"Texto"},{number:2,text:"Continuação"}]});
+ const result=await serveDailyBread({book_id:1,chapter_number:1},"user",repository,provider);
+ assert.equal(result.status,502);
+ assert.ok(calls.some(call=>call[0]==="release"));
+ assert.ok(calls.every(call=>call[0]!=="publish"));
+});
+test("a 31-verse chapter is reconstructed from two batches before publishing",async()=>{
+ const {repository,provider,calls}=setup(fixtures.narrative);
+ const targets=[];
+ repository.chapter=async id=>({chapter_id:id,verses:comments.map(item=>({number:item.verse,text:"Texto de teste"}))});
+ provider.dailyBread=async ({name,prompt})=>{
+  if(name.endsWith("review"))return {approved:true};
+  if(name.endsWith("verses")){
+   const verses=JSON.parse(prompt).target_verses;
+   targets.push(verses.length);
+   return {comments:comments.filter(item=>verses.includes(item.verse))};
+  }
+  return {...fixtures.narrative,exposition:overview};
+ };
+ const result=await serveDailyBread({book_id:1,chapter_number:1},"user",repository,provider);
+ assert.equal(result.status,200);
+ assert.deepEqual(targets,[24,7]);
+ assert.deepEqual(result.body.study.exposition.comments.map(item=>item.verse),comments.map(item=>item.verse));
+ assert.equal(calls[0][0],"publish");
+});
 test("cache hits skip quota and AI even when the provider is down",async()=>{
  const {repository,provider,calls}=setup(fixtures.narrative);
  repository.cached=async()=>({schema_version:DAILY_BREAD_VERSION,study:fixtures.narrative});

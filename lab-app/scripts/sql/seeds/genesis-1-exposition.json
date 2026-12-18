@@ -1,0 +1,373 @@
+{
+  "literary_context": {
+    "author": "Gênesis abre o Pentateuco, conjunto tradicionalmente associado a Moisés. O narrador de Gênesis 1 não se identifica. A descrição da estrutura do texto pode ser avaliada sem decidir uma data precisa de composição.",
+    "audience": "Como parte das Escrituras de Israel, a passagem ensina a comunidade a reconhecer Deus como origem e Senhor de toda a criação. O relato estabelece a vocação humana antes da história particular de Abraão e de Israel.",
+    "genre": "Narrativa de criação com composição literária marcada por fórmulas e repetições",
+    "setting": "A unidade abre em Gênesis 1:1 e alcança Gênesis 2:3, onde aparecem o descanso, a bênção e a santificação do sétimo dia. Em 1:2, a descrição da terra e das águas prepara os atos que distinguem espaços e os povoam. Em 2:4, o foco passa para a terra e a humanidade com outra organização narrativa."
+  },
+  "exegesis": {
+    "structure": "Gênesis 1:1–2 apresenta o Criador e a cena inicial. Os dias um a três (1:3–13) organizam luz, águas e terra e introduzem a vegetação. Os dias quatro a seis (1:14–31) retomam esses ambientes com luminares, seres do mar e do céu, animais terrestres e humanidade. A correspondência entre os dias orienta a leitura sem tornar cada detalhe simétrico. O descanso que encerra a unidade está em 2:1–3.",
+    "terms": [
+      {
+        "term": "בְּרֵאשִׁית · bere’shit · H7225 · 1:1",
+        "explanation": "O substantivo re’shit vem precedido da preposição be-. A Nova Bíblia Viva lê a abertura como oração principal. Outra análise liga a expressão ao início da ação de criar, com 1:2 descrevendo a cena e a primeira fala surgindo em 1:3. O debate envolve a sintaxe da abertura, não a identidade do agente."
+      },
+      {
+        "term": "בָּרָא · bara’ · H1254 · 1:1, 21, 27",
+        "explanation": "Em 1:1, é forma verbal singular, com Deus como sujeito. O verbo enfatiza a ação divina. Sua ocorrência em 1:27, ao falar da criação humana, mostra por que a discussão sobre criação do nada deve recorrer ao conjunto da Escritura e não apenas ao dicionário."
+      },
+      {
+        "term": "אֱלֹהִים · ’elohim · H430 · 1:1",
+        "explanation": "Apesar da forma plural do substantivo, a concordância com o verbo na terceira pessoa do singular identifica aqui um único agente. A cristologia da criação ganha formulação explícita no Novo Testamento, especialmente em João 1:1–3."
+      },
+      {
+        "term": "Céus e terra · 1:1",
+        "explanation": "O par abre a narrativa nomeando o conjunto do mundo criado. Em 2:1, o retorno a essa expressão, acompanhado da menção a tudo que neles há, ajuda a reconhecer a ligação entre a abertura e a conclusão da unidade."
+      },
+      {
+        "term": "Imagem e semelhança · 1:26–28",
+        "explanation": "O versículo 26 aproxima imagem e tarefa. O paralelismo de 1:27 estende a imagem à humanidade, homem e mulher, e 1:28 coloca a incumbência na palavra de bênção. Representação e dignidade iluminam a vocação sem esgotar o debate sobre a imagem de Deus."
+      }
+    ]
+  },
+  "theology": "O capítulo afirma que as realidades naturais e a humanidade dependem do Criador. Sua palavra organiza e sustenta um mundo que ele mesmo declara bom. A autoridade humana é delegada, exercida dentro de uma criação que já tem valor para Deus antes de nos servir. Na leitura cristã, João 1:1–3 explicita a participação da Palavra na criação. É a releitura canônica que sustenta essa formulação cristológica, enquanto Gênesis introduz a ação soberana de Deus.",
+  "connections": [
+    {
+      "book_id": 19,
+      "chapter": 104,
+      "start": 24,
+      "end": 30,
+      "explanation": "Paralelo de sabedoria e sustento. O salmo celebra a diversidade terrestre e marítima e relaciona a renovação da vida à ação divina. Gênesis 1 narra a formação dos ambientes; o salmo põe em relevo a dependência contínua das criaturas."
+    },
+    {
+      "book_id": 43,
+      "chapter": 1,
+      "start": 1,
+      "end": 3,
+      "explanation": "Eco literário e desenvolvimento cristológico. João retoma a linguagem do princípio e apresenta a Palavra como agente por meio de quem tudo veio a existir. O prólogo desenvolve o tema da criação à luz de Cristo."
+    },
+    {
+      "book_id": 58,
+      "chapter": 11,
+      "start": 3,
+      "end": 3,
+      "explanation": "Desenvolvimento teológico. Hebreus atribui a formação do mundo à palavra de Deus e relaciona o visível ao que não se vê, sustentando a reflexão cristã sobre a dependência do mundo em relação ao Criador."
+    },
+    {
+      "book_id": 66,
+      "chapter": 21,
+      "start": 1,
+      "end": 5,
+      "explanation": "Correspondência canônica entre criação e consumação. Gênesis abre com céus e terra. Apocalipse apresenta novos céus e nova terra no contexto da presença de Deus e do fim da morte; trata-se de um desenvolvimento posterior do tema."
+    }
+  ],
+  "historical_sources": [
+    {
+      "source_id": "net-gn1",
+      "insight": "As notas de Gênesis 1:1–4 documentam a análise sintática da abertura, a concordância do verbo singular com ’elohim e o par céus e terra como expressão da totalidade."
+    },
+    {
+      "source_id": "augustine-city-xi-6",
+      "insight": "No livro XI, capítulo 6, Agostinho entende que o início do mundo coincide com o início do tempo. É uma reflexão identificada da tradição cristã e serve de comparação com a pergunta moderna sobre a cronologia do relato."
+    },
+    {
+      "source_id": "ivp-at",
+      "insight": "Leitura complementar para comparar com cuidado imagens do mundo antigo, como águas e firmamento, sem atribuir ao narrador uma teoria moderna nem deduzir dependência literária de uma semelhança."
+    }
+  ],
+  "reflection": "Gênesis começa mostrando um Deus que age e avalia o que faz. A criação já é chamada boa antes do aparecimento da humanidade, e a humanidade recebe um lugar dentro dela como imagem de Deus. Na prática, essa ordem narrativa muda a pergunta de quanto podemos tirar de cada recurso para como exercer uma responsabilidade que recebemos, diante de quem chama sua obra de boa.",
+  "tension": "A capacidade humana de transformar a terra pode servir ao bem comum ou converter a autoridade recebida em licença para explorar. O texto fundamenta a dignidade de quem exerce essa responsabilidade e a bondade da criação sobre a qual a exerce.",
+  "learning": "Poder delegado implica prestação de contas. A bondade do mundo antecede sua utilidade para nós, e a dignidade do próximo se apoia na origem que ele partilha conosco.",
+  "applications": [
+    "Identifique uma pessoa cujo trabalho é tratado como invisível na sua rotina. Reconheça uma contribuição concreta e reveja uma prática que a desvaloriza.",
+    "Escolha um recurso que você administra em casa, no trabalho ou na igreja. Observe como é usado e adote uma medida verificável de cuidado ou redução do desperdício nesta semana.",
+    "Leia Gênesis 1:26–31 com alguém. Compare a bênção, a incumbência e a provisão, e conversem sobre uma decisão em que exercer autoridade exige cuidado."
+  ],
+  "prayer": "Deus Criador, dá-nos gratidão pelo mundo que recebemos. Ensina-nos a reconhecer tua imagem no próximo e a cuidar daquilo que está sob nossa responsabilidade. Que nosso trabalho sirva à vida e honre a tua bondade. Amém.",
+  "exposition": {
+    "version": "chapter-guide-1.1.0",
+    "chapter_id": "1:1",
+    "edition": "ONBV",
+    "thesis": "Deus cria, ordena e avalia o mundo por sua palavra e entrega à humanidade, feita à sua imagem, uma responsabilidade dentro da criação.",
+    "summary": "A narrativa começa com Deus como agente da criação e descreve uma terra ainda por ordenar. Sua palavra distingue a luz da escuridão, dispõe as águas, faz aparecer a terra seca e chama a vegetação a brotar. Em seguida, luminares marcam o tempo, seres vivos ocupam mar e céu, e animais povoam a terra. Homem e mulher partilham a imagem de Deus e recebem a incumbência de governar dentro do mundo que o Criador lhes entrega. A Deus pertence a avaliação final: a criação inteira é muito boa. O sétimo dia completa essa unidade literária em Gênesis 2:1–3.",
+    "reading_method": "Acompanhe a disposição dos seis dias pelas fórmulas de ordem, realização, avaliação e encerramento. As repetições dão unidade, enquanto as variações destacam acontecimentos como a bênção dos seres vivos, a criação humana e o juízo final de que tudo é muito bom.",
+    "movements": [
+      {
+        "title": "O Criador e a cena inicial",
+        "start": 1,
+        "end": 2,
+        "explanation": "A abertura atribui a Deus a origem da criação. O segundo versículo aproxima o olhar do leitor da terra e das águas, fornecendo a situação de partida para o ordenar, nomear e povoar que vem depois."
+      },
+      {
+        "title": "A palavra distingue e organiza o tempo",
+        "start": 3,
+        "end": 5,
+        "explanation": "Deus fala, a luz aparece, é avaliada, separada e nomeada. O primeiro encerramento apresenta a cadência temporal com a qual o leitor percorrerá os dias seguintes."
+      },
+      {
+        "title": "Espaço para habitar e solo fecundo",
+        "start": 6,
+        "end": 13,
+        "explanation": "A separação das águas (vv. 6–8) e o aparecimento da parte seca (vv. 9–10) criam ambientes distintos. A vegetação (vv. 11–13) introduz sementes e frutos, elementos retomados mais adiante na provisão de alimento."
+      },
+      {
+        "title": "Luminares servem ao tempo das criaturas",
+        "start": 14,
+        "end": 19,
+        "explanation": "O quarto dia retoma luz, separação e tempo, agora pela função dos luminares. O texto insiste no serviço que prestam à terra: iluminar e marcar os ritmos de dias, estações e anos."
+      },
+      {
+        "title": "Os ambientes recebem vida",
+        "start": 20,
+        "end": 25,
+        "explanation": "Mar e céu se enchem de vida, com a fecundidade abençoada no quinto dia. O sexto dia começa com os animais terrestres, que já recebem a avaliação positiva antes de aparecer a humanidade."
+      },
+      {
+        "title": "Imagem divina e autoridade recebida",
+        "start": 26,
+        "end": 28,
+        "explanation": "A deliberação do versículo 26 introduz a imagem e a tarefa. O paralelismo poético do versículo 27 afirma a condição partilhada por homem e mulher. A bênção do versículo 28 dirige a incumbência aos dois."
+      },
+      {
+        "title": "Alimento e avaliação do conjunto",
+        "start": 29,
+        "end": 31,
+        "explanation": "A vegetação do terceiro dia volta como provisão a humanos e animais. A aprovação final abrange o conjunto das obras, preparando o repouso do sétimo dia, narrado no início do capítulo seguinte."
+      }
+    ],
+    "observations": [
+      {
+        "verse": 3,
+        "insight": "A fala e a realização aparecem na mesma frase. O ritmo da narrativa atribui o acontecimento à eficácia da palavra divina."
+      },
+      {
+        "verse": 16,
+        "insight": "A apresentação dos luminares privilegia o que fazem no mundo ordenado. Sua função é recebida, como a de outras criaturas."
+      },
+      {
+        "verse": 27,
+        "insight": "A linguagem da imagem é aplicada à humanidade como homem e mulher. A dignidade atribuída à condição humana precede à incumbência do versículo seguinte."
+      },
+      {
+        "verse": 31,
+        "insight": "O termo de avaliação passa de bom a muito bom quando Deus contempla o conjunto. O leitor é convidado a avaliar a obra pela perspectiva do Criador."
+      }
+    ],
+    "biblical_theology": "A Bíblia abre com Deus trazendo o mundo à existência e avaliando sua obra. O Salmo 104 retoma a criação em forma de louvor ao Deus que sustenta a vida. João 1 volta à linguagem do princípio para afirmar a atuação da Palavra, e Apocalipse 21 volta ao par céu e terra ao descrever a consumação. Essas conexões desenvolvem a mensagem cristã de criação e nova criação. Em Gênesis 1, a primeira leitura deve acompanhar a ordem literária, a bondade do mundo e a vocação humana.",
+    "doctrines": [
+      {
+        "title": "Deus Criador",
+        "verse": 1,
+        "teaching": "O narrador atribui a Deus o ato criador e reúne céus e terra como horizonte de sua obra. A palavra que realiza as obras posteriores é a palavra do mesmo agente.",
+        "limit": "A expressão hebraica de abertura suscita discussão sintática. O versículo sozinho não resolve a sequência física de todos os eventos nem o sentido de cada dia."
+      },
+      {
+        "title": "Imagem de Deus e dignidade humana",
+        "verse": 27,
+        "teaching": "O paralelismo apresenta a humanidade, homem e mulher, como portadora da imagem de Deus. A tarefa do verso seguinte se apoia nessa vocação comum.",
+        "limit": "O texto relaciona imagem e responsabilidade, sem reduzir o valor de uma pessoa ao seu trabalho, capacidade ou função social."
+      },
+      {
+        "title": "Bondade da criação e responsabilidade",
+        "verse": 31,
+        "teaching": "O Criador declara bom o conjunto da obra. Essa avaliação, lida com a autoridade delegada em 1:28 e a provisão em 1:29–30, fundamenta o cuidado com a vida.",
+        "limit": "O capítulo oferece uma base teológica para o cuidado. Decisões ambientais específicas requerem discernimento e conhecimento da situação concreta."
+      }
+    ],
+    "interpretive_care": "Os dias têm estrutura reconhecível e o texto deve ser ouvido como narrativa de criação. Leitores cristãos diferem sobre a relação entre essa estrutura e uma cronologia física. Agostinho, em A Cidade de Deus XI.6, refletiu sobre o tempo como parte da criação. Essa é uma voz histórica identificável. A gramática de ’elohim em 1:1 identifica o agente singular; uma leitura cristã trinitária deve ser argumentada com textos como João 1:1–3, evitando deduzi-la da terminação de um substantivo. O sétimo dia está em 2:1–3.",
+    "questions": [
+      "Como o quarto dia retoma elementos do primeiro e que novas funções aparecem no relato?",
+      "O que Gênesis 1:26–28 afirma acerca da imagem de Deus e onde começa a interpretação sobre sua relação com o domínio?",
+      "Que relação João 1:1–3 estabelece com a abertura de Gênesis e o que o prólogo apresenta de maneira explícita?"
+    ],
+    "exercise": "Faça duas colunas com os dias 1–3 e 4–6. Sublinhe as expressões repetidas e ligue apenas os pares que o próprio vocabulário sustenta. Leia 2:1–3 e acrescente a conclusão literária ao esquema. Depois, marque com uma cor diferente as conexões que dependem de João 1.",
+    "comments": [
+      {
+        "verse": 1,
+        "observation": "O versículo apresenta Deus como agente e põe céus e terra sob o alcance do mesmo ato.",
+        "interpretation": "O par céus e terra funciona como expressão da totalidade e volta em 2:1, quando a obra é declarada concluída. Na leitura seguida pela Nova Bíblia Viva, o narrador começa pela ação criadora, descreve a situação da terra no v. 2 e introduz a primeira fala no v. 3. Assim, a autoridade da palavra de Deus pertence ao Criador já identificado, e não a uma força emergente das águas.",
+        "limit": "A construção admite discussão sintática. A criação do nada é uma síntese teológica mais ampla que a glosa de H1254."
+      },
+      {
+        "verse": 2,
+        "observation": "O foco passa para a terra ainda vazia e para a presença do Espírito de Deus sobre as águas.",
+        "interpretation": "A cena inicial apresenta o que os dias vindouros irão ordenar e povoar. O vazio narrado explica o crescimento da diversidade, e a menção à ação divina sobre as águas impede que a descrição inicial seja lida como um cenário sem Deus.",
+        "limit": "O versículo descreve a cena; não narra uma queda anterior ao começo do capítulo."
+      },
+      {
+        "verse": 3,
+        "observation": "A primeira ordem de Deus e o aparecimento da luz ocupam a mesma frase curta.",
+        "interpretation": "A sequência entre dizer e acontecer estabelece o padrão narrativo. A luz chega por iniciativa de Deus e prepara a distinção de dia e noite; os luminares serão apresentados por sua função no quarto dia.",
+        "limit": "A frase afirma a eficácia da ordem, sem descrever o mecanismo físico da luz."
+      },
+      {
+        "verse": 4,
+        "observation": "À aprovação da luz segue a ação de separar luz e escuridão.",
+        "interpretation": "A separação prepara os nomes do versículo 5. Ela dá lugares distintos a experiências que as criaturas reconhecerão, e introduz o ordenar como parte da obra criadora.",
+        "limit": "Neste ponto, escuridão funciona no ciclo temporal, sem receber uma avaliação moral."
+      },
+      {
+        "verse": 5,
+        "observation": "Dia e noite recebem nomes, e a fórmula de encerramento aparece pela primeira vez.",
+        "interpretation": "Nomear acompanha a delimitação das funções. A expressão sobre as duas partes do dia torna o tempo uma dimensão da obra ordenada e oferece ao leitor o primeiro marco da sequência.",
+        "limit": "A função do refrão na narrativa é mais diretamente verificável que uma inferência isolada sobre cronologia física."
+      },
+      {
+        "verse": 6,
+        "observation": "A segunda ordem dá atenção a uma expansão que separa as águas.",
+        "interpretation": "O capítulo desloca o foco do tempo para o espaço. A separação do versículo 6 cria o quadro em que aparecerão os ambientes secos e os movimentos dos seres do mar e do céu.",
+        "limit": "As imagens pertencem ao modo do narrador descrever o mundo e não fornecem uma medição atmosférica."
+      },
+      {
+        "verse": 7,
+        "observation": "A narrativa executa a ordem anterior e diferencia águas acima e abaixo.",
+        "interpretation": "A repetição se concentra na realização, uma etapa distinta da fala. O padrão mostra que as separações são ações de Deus e fixa o lugar da expansão na arquitetura do relato.",
+        "limit": "A descrição não fornece a composição material do firmamento em termos modernos."
+      },
+      {
+        "verse": 8,
+        "observation": "O nome céu é dado ao firmamento e o versículo encerra o segundo dia.",
+        "interpretation": "Assim como nomear dia e noite fixou o vocabulário do primeiro ato, nomear o céu dá estabilidade ao novo ambiente. Esse espaço será retomado quando se descrevem luminares e aves.",
+        "limit": "O uso da palavra céu aqui deve ser interpretado a partir deste ambiente narrado."
+      },
+      {
+        "verse": 9,
+        "observation": "A ordem reúne as águas que estão abaixo do céu e faz aparecer a parte seca.",
+        "interpretation": "Surge um espaço habitável pela delimitação das águas. O movimento dá continuidade à organização do dia anterior e permite a passagem da terra exposta para a terra que produz.",
+        "limit": "O texto não identifica continentes ou sistemas marítimos por nome."
+      },
+      {
+        "verse": 10,
+        "observation": "Deus dá nomes à porção seca e às águas e avalia positivamente a obra.",
+        "interpretation": "Terra e mares se tornam ambientes delimitados. A aprovação divina mostra que a iniciativa de Deus abrange os dois, mesmo que o restante da narrativa acompanhe criaturas com habitats diferentes.",
+        "limit": "A satisfação divina se refere à ordem da criação descrita neste trecho."
+      },
+      {
+        "verse": 11,
+        "observation": "O solo recém-exposto recebe a ordem de produzir plantas, árvores, frutos e sementes.",
+        "interpretation": "A narrativa passa de delimitar lugares para dotá-los de fecundidade. A semente prepara a continuidade da provisão, retomada em 1:29–30, quando plantas se tornam alimento.",
+        "limit": "A expressão por espécies é descritiva no relato e não é uma classificação biológica formal."
+      },
+      {
+        "verse": 12,
+        "observation": "A terra produz a variedade vegetal segundo a ordem, e Deus avalia o resultado.",
+        "interpretation": "O versículo espelha a fala anterior e faz da terra participante subordinada ao comando. A avaliação vem depois da execução e confirma que a fertilidade faz parte do mundo bom.",
+        "limit": "A atuação da terra é dependente da ordem divina no encadeamento do relato."
+      },
+      {
+        "verse": 13,
+        "observation": "A fórmula de tarde e manhã encerra um dia com duas ações criadoras distintas.",
+        "interpretation": "A reunião das águas e o aparecimento das plantas não são dias separados. O encerramento ajuda a ver como a delimitação do solo abre espaço para sua fecundidade.",
+        "limit": "O marcador conclui a unidade narrativa iniciada no versículo 9."
+      },
+      {
+        "verse": 14,
+        "observation": "As luzes do firmamento são ligadas à separação temporal e à marcação de períodos.",
+        "interpretation": "O quarto dia corresponde ao primeiro, deslocando o foco do aparecimento da luz para a função dos luminares no ritmo da vida. Sinais, estações, dias e anos descrevem a organização do calendário.",
+        "limit": "A função de marcar o tempo não autoriza usar os astros como oráculos pessoais."
+      },
+      {
+        "verse": 15,
+        "observation": "A ordem define também a iluminação que as luzes fornecem à terra.",
+        "interpretation": "O relato destaca a relação entre o que está no céu e a vida na terra. A confirmação de que a ordem ocorreu retoma a cadência das separações anteriores.",
+        "limit": "O verso fala da função da luz para os habitantes do mundo narrado."
+      },
+      {
+        "verse": 16,
+        "observation": "Duas grandes luzes recebem funções distintas, e as estrelas aparecem na mesma série.",
+        "interpretation": "A hierarquia de maior e menor se explica pelo governo do dia e da noite. A narrativa atribui a criação de todas essas luzes ao mesmo Deus, de quem elas recebem sua função.",
+        "limit": "A passagem descreve luz e função; seu propósito imediato não é calcular a natureza física dos astros."
+      },
+      {
+        "verse": 17,
+        "observation": "Deus coloca os luminares no firmamento para iluminar a terra.",
+        "interpretation": "O espaço que foi nomeado no segundo dia é retomado por seu uso. Esta correspondência mostra que a sequência avança por vínculos literários entre os dias.",
+        "limit": "A colocação pertence à imagem espacial do relato, sem indicar órbitas ou distâncias."
+      },
+      {
+        "verse": 18,
+        "observation": "O texto retoma o governo de dia e noite, enfatiza a separação e registra a aprovação divina.",
+        "interpretation": "A ordem estabelecida no primeiro dia retorna com instrumentos que servem ao seu ritmo. A avaliação divina abrange a função ordenadora, e não o prestígio religioso dos astros.",
+        "limit": "Governo descreve a função das luzes; a autoridade criadora continua pertencendo a Deus."
+      },
+      {
+        "verse": 19,
+        "observation": "O quarto dia termina segundo o mesmo refrão usado nos dias anteriores.",
+        "interpretation": "O refrão fecha a unidade dos luminares e prepara a passagem para o povoamento dos espaços. O leitor reconhece a ordem do capítulo mesmo quando o assunto muda.",
+        "limit": "O versículo cumpre função de transição, com conteúdo dependente do trecho que encerra."
+      },
+      {
+        "verse": 20,
+        "observation": "Águas e céu passam a ser descritos como ambientes de peixes e aves.",
+        "interpretation": "Os espaços que antes eram delimitados recebem seres que se movem neles. O vocabulário de encher indica que o objetivo do ordenar inclui abundância de vida.",
+        "limit": "O versículo apresenta grupos em relação a seus ambientes, sem esgotar todas as formas de vida."
+      },
+      {
+        "verse": 21,
+        "observation": "Grandes seres do mar, vida aquática e aves são reunidos sob o ato criador e a mesma avaliação.",
+        "interpretation": "O texto inclui criaturas de grande porte entre as obras de Deus. Sua força ou tamanho não as torna rival do Criador, de modo que a cena se integra ao padrão de ordem e aprovação.",
+        "limit": "O texto não exige identificar cada criatura marinha com uma espécie moderna."
+      },
+      {
+        "verse": 22,
+        "observation": "A bênção é expressa como fecundidade das criaturas marítimas e das aves.",
+        "interpretation": "A primeira bênção explícita a seres vivos projeta a obra para além da existência de indivíduos. A multiplicação lhes permite ocupar os ambientes que Deus havia preparado.",
+        "limit": "A bênção diz respeito ao conjunto da vida animal no relato, sem ser promessa individual."
+      },
+      {
+        "verse": 23,
+        "observation": "Tarde e manhã encerram o dia em que animais aquáticos e aves receberam a bênção.",
+        "interpretation": "O refrão põe a fecundidade juntamente com a criação dos seres do céu e das águas. A bênção passa a fazer parte da cadência ordenada que o leitor reconhece.",
+        "limit": "O verso remete às criaturas e à bênção descritas nos três versículos anteriores."
+      },
+      {
+        "verse": 24,
+        "observation": "A ordem volta-se para os seres terrestres e nomeia grupos de animais.",
+        "interpretation": "O sexto dia inicia com a vida na terra antes de introduzir a humanidade. O cenário humano já tem habitantes e valor dentro do projeto criador.",
+        "limit": "O agrupamento serve à narrativa; seus limites não devem ser identificados com categorias científicas modernas."
+      },
+      {
+        "verse": 25,
+        "observation": "O narrador retoma os animais selvagens, domésticos e outros seres da terra e os declara bons.",
+        "interpretation": "A aprovação antecede a incumbência humana. Ler as duas passagens juntas ajuda a entender que a autoridade sobre os animais será exercida sobre criaturas cujo valor já foi reconhecido por Deus.",
+        "limit": "A passagem louva a criação animal em seu contexto; ela não define toda a ética do cuidado."
+      },
+      {
+        "verse": 26,
+        "observation": "A fala divina reúne imagem, semelhança e exercício de autoridade sobre as criaturas.",
+        "interpretation": "A vizinhança entre imagem e responsabilidade sustenta a leitura de uma vocação representativa. A deliberação distingue esta cena das anteriores e dirige a atenção do leitor para o papel especial que será entregue à humanidade.",
+        "limit": "O plural façamos tem interpretações discutidas; a relação com a Trindade depende de uma síntese canônica posterior."
+      },
+      {
+        "verse": 27,
+        "observation": "O paralelismo repete criação e imagem e fala de homem e mulher.",
+        "interpretation": "A repetição dá destaque à procedência e à condição dos humanos. Que a imagem seja dita a respeito de ambos significa que a dignidade antecede papéis sociais e pertence à humanidade no quadro do capítulo.",
+        "limit": "A passagem fundamenta dignidade compartilhada, sem definir todos os debates posteriores sobre a imagem divina."
+      },
+      {
+        "verse": 28,
+        "observation": "Deus abençoa os humanos e dirige a ambos a incumbência de povoar e governar.",
+        "interpretation": "A humanidade recebe autoridade por palavra de outro. Lida com o mundo já declarado bom, a autoridade tem a forma de tarefa confiada dentro de uma relação com o Criador.",
+        "limit": "O texto autoriza responsabilidade, sem resolver isoladamente todos os debates sobre práticas ambientais."
+      },
+      {
+        "verse": 29,
+        "observation": "A vegetação que dá sementes e frutos é concedida como alimento humano.",
+        "interpretation": "O capítulo volta à diversidade do terceiro dia e mostra sua relação com a sobrevivência humana. O recurso entra no relato como algo recebido, ligando trabalho, gratidão e dependência.",
+        "limit": "A passagem descreve a provisão inicial, sem formular a totalidade das normas alimentares bíblicas."
+      },
+      {
+        "verse": 30,
+        "observation": "A provisão alcança também seres vivos da terra e do céu.",
+        "interpretation": "A comunidade da vida partilha dependência do Criador. Ao pôr plantas à disposição de diferentes criaturas, o texto amplia o olhar além dos beneficiários humanos.",
+        "limit": "A cena pertence à descrição inicial e não resolve a dieta das criaturas em todos os contextos."
+      },
+      {
+        "verse": 31,
+        "observation": "A última avaliação abrange tudo o que Deus fez e encerra o sexto dia.",
+        "interpretation": "A aprovação do conjunto retoma as avaliações parciais e as reúne num único veredito. A conclusão amplia o alcance da bondade além de partes isoladas, antes de a unidade terminar com o repouso.",
+        "limit": "A menção ao sexto dia confirma que o repouso de Deus ainda virá, em Gênesis 2:1–3."
+      }
+    ]
+  }
+}

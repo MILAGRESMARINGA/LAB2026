@@ -177,10 +177,17 @@ export function connectionsForVerse(chapterId:string,verse:number){
 }
 
 export const GENESIS_1_1_STRONG=[
- {code:"H7225",lemma:"רֵאשִׁית",transliteration:"re’shit",note:"Início. A forma no versículo inclui a preposição que introduz a abertura do relato."},
- {code:"H1254",lemma:"בָּרָא",transliteration:"bara’",note:"Criar. O sujeito desta ocorrência é Deus. O verbo identifica o ato, e a interpretação de como aconteceu requer considerar o texto mais amplo."},
- {code:"H430",lemma:"אֱלֹהִים",transliteration:"’elohim",note:"Deus. Neste versículo, o substantivo está associado a um verbo no singular, que apresenta Deus como agente da criação."},
- {code:"H853",lemma:"אֵת",transliteration:"’et",note:"Marcador gramatical de objeto direto. O hebraico o usa duas vezes na frase, antes de céus e terra."},
- {code:"H8064",lemma:"שָׁמַיִם",transliteration:"shamayim",note:"Céus. O termo integra o par com terra que abre o relato."},
- {code:"H776",lemma:"אֶרֶץ",transliteration:"’erets",note:"Terra. Com céus, abrange o cenário inteiro que o capítulo passa a descrever."},
+ {code:"H7225",lemma:"רֵאשִׁית",transliteration:"re’shit",note:"A palavra está na expressão be-re’shit, com a preposição hebraica be-. A Nova Bíblia Viva lê a expressão como abertura de uma oração completa. Outra análise liga a expressão à ação de começar a criar. Ambas levam o leitor aos versículos 2 e 3 para compreender o estado inicial da terra e o início da sequência de falas divinas."},
+ {code:"H1254",lemma:"בָּרָא",transliteration:"bara’",note:"A forma verbal está na terceira pessoa do singular, com Deus como sujeito. O verbo volta em 1:21 e três vezes em 1:27. Comparar as ocorrências evidencia a continuidade da ação criadora de Deus. A doutrina da criação do nada é uma síntese sobre a dependência de tudo que existe, sustentada pelo conjunto das Escrituras."},
+ {code:"H430",lemma:"אֱלֹהִים",transliteration:"’elohim",note:"O substantivo tem forma plural, mas rege aqui o verbo no singular. O narrador apresenta um único agente para o ato de criar. A leitura cristã pode relacionar a passagem à Palavra de João 1:1–3, onde essa relação é explícita e pertence à revelação posterior."},
+ {code:"H853",lemma:"אֵת",transliteration:"’et",note:"Marcador do objeto direto definido. Ocorre antes dos dois nomes que a tradução portuguesa une com e. A repetição ajuda a reconhecer a construção sintática como dois objetos do mesmo verbo e não recebe equivalente léxico independente no português."},
+ {code:"H8064",lemma:"שָׁמַיִם",transliteration:"shamayim",note:"Céus, o primeiro polo da expressão que nomeia a totalidade. O próprio livro retoma o par em 2:1, quando a obra já tem ambientes e habitantes. O uso em 1:1 é mais abrangente que a simples nomeação do firmamento no versículo 8."},
+ {code:"H776",lemma:"אֶרֶץ",transliteration:"’erets",note:"Terra, o segundo polo da expressão inicial. No versículo 2, a narrativa volta seu foco para a condição da terra; nos versículos 9–10, descreve a porção seca já distinguida das águas. O contexto determina o alcance de cada ocorrência."},
 ] as const;
+
+export const GENESIS_1_1_EXEGESIS={
+ verse:1,
+ observation:"Deus ocupa o lugar de agente da criação, e céus e terra estão ligados ao mesmo verbo. A expressão retorna em Gênesis 2:1, que encerra a sequência com a obra e seus habitantes já formados.",
+ interpretation:"O narrador começa pela identidade de quem cria. A cena de Gênesis 1:2 e a primeira fala em 1:3 devem ser lidas a partir dessa abertura. A alternativa de entender o versículo 1 como introdução temporal ajuda a perceber por que a gramática é relevante: ela altera a relação entre as primeiras frases, sem deslocar de Deus o ato criador. O par céus e terra abrange o mundo inteiro na forma de dois polos, o que a conclusão em 2:1 torna ainda mais claro.",
+ limit:"A gramática singular de bara’ identifica o agente desta oração. Uma formulação sobre a participação do Filho se apoia na releitura de João 1:1–3. A criação do nada é uma síntese doutrinária fundamentada no conjunto canônico, não uma definição que se lê diretamente no número Strong do verbo.",
+};

@@ -17,3 +17,12 @@
 .daily-bread-skeleton span:nth-child(3){width:65%}
 @keyframes daily-bread-pulse {50%{opacity:.35}}
 @media(prefers-reduced-motion:reduce){.daily-bread-skeleton span{animation:none}}
+.exposition-opening{padding:1rem 1.15rem;border-inline-start:4px solid #83b87e;background:#79a78e25;border-radius:8px}
+.exposition-opening p{margin:.45rem 0 1rem}
+.exposition-opening p:last-child{margin-bottom:0}
+.exposition-modes{margin:.2rem 0 1rem}
+.exposition-verse-select{display:flex;gap:.55rem;align-items:center}
+.exposition-verse-select select{padding:.4rem;color:inherit;background:transparent}
+.exposition-verse-select option{color:#173a37;background:#eef4e8}
+.exposition-comment dt{font-weight:750}
+.exposition-comment dd{margin:.25rem 0 .9rem}

@@ -46,3 +46,8 @@
  .reader-study-tools .daily-bread-trigger,.reader-study-tool{padding:.45rem .55rem}
  .reader-verse-menu-button{min-height:44px;width:38px}
 }
+.study-library-panel{display:grid;gap:.8rem;margin-top:1.6rem;padding-top:1rem;border-top:1px solid #6f888385}
+.study-library-panel h2{margin-bottom:0}
+.study-library-panel .reader-study-tabs button[aria-expanded="true"]{background:#d0ec94;color:#263d22;border-color:#8dad5e}
+.study-library-panel .study-grid{margin:0}
+.study-library-panel .study-detail{margin:0}
