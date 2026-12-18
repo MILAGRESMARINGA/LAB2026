@@ -7,7 +7,7 @@ import {DAILY_BREAD_SOURCES,type DailyBread as DailyBreadContent} from "../../su
 import {StudyReadingScreen} from "./StudyReadingScreen";
 import "./daily-bread.css";
 
-function Study({study}: {study:DailyBreadContent}) {
+function Study({study,editorial}: {study:DailyBreadContent;editorial?:boolean}) {
  const context=study.literary_context;
  return <article className="study-detail daily-bread-content" lang="pt-BR">
   <section>
@@ -38,7 +38,7 @@ function Study({study}: {study:DailyBreadContent}) {
     <dt>Oração</dt><dd>{study.prayer}</dd>
    </dl>
   </section>
-  <footer>Estudo preparado com IA a partir da Biblica® Open Nova Bíblia Viva™. Copyright © 2007, 2010 by Biblica, Inc. <a href="/sobre">Atribuição e licença CC BY-SA 4.0</a>.</footer>
+  <footer>{editorial?"Estudo editorial do LABGAME. Base bíblica":"Estudo preparado com IA a partir da"}  Biblica® Open Nova Bíblia Viva™. Copyright © 2007, 2010 by Biblica, Inc. <a href="/sobre">Atribuição e licença CC BY-SA 4.0</a>.</footer>
  </article>;
 }
 
@@ -70,7 +70,7 @@ export function DailyBread({chapterId}: {chapterId:string}) {
    <BookOpen size={16} aria-hidden="true"/> Pão Diário
   </button>
   <StudyReadingScreen title={title} open={open} onClose={()=>setOpen(false)}>
-   {result?.kind==="ready" ? <Study study={result.study}/> : error ? <div className="daily-bread-status">
+   {result?.kind==="ready" ? <Study study={result.study} editorial={result.editorial}/> : error ? <div className="daily-bread-status">
     <p role="alert">{error}</p><button type="button" className="secondary-cta" onClick={retry}>Tentar novamente</button>
    </div> : result?.kind==="sign-in" ? <div className="daily-bread-status">
     <p>Este capítulo ainda não tem um estudo salvo. Entre no LABGAME para preparar o primeiro estudo.</p>

@@ -24,11 +24,17 @@ export async function serveDailyBread(input, userId, repository, provider) {
   }
   let token;
   try {
+    if (!(await repository.isReleased(userId, `${book}:${chapter}`))) {
+      return reply(403, { error: "chapter_not_released" });
+    }
     const cached = await repository.cached(book, chapter);
     if (cached?.schema_version === DAILY_BREAD_VERSION && validDailyBread(cached.study)) {
-      return reply(200, { study: cached.study, cache: true });
+      return reply(200, { study: cached.study, cache: true, source_kind: cached.source_kind });
     }
-    if (!provider.available) return reply(503, { error: "study_generation_unavailable" });
+    if (!provider.available) {
+      console.warn("daily_bread_provider_unconfigured");
+      return reply(503, { error: "daily_bread_provider_unconfigured" });
+    }
     const result = await repository.reserve(book, chapter, userId, cached?.study ?? null);
     if (result?.status === "cached" && validDailyBread(result.study)) return reply(200, { study: result.study, cache: true });
     if (result?.status === "pending") return reply(202, { pending: true });
@@ -63,7 +69,12 @@ export async function serveDailyBread(input, userId, repository, provider) {
     await repository.publish(book, chapter, token, study);
     token = undefined;
     return reply(200, { study, cache: false });
-  } catch {
+  } catch (error) {
+    console.warn("daily_bread_failed", {
+      stage: token ? "generation_or_validation" : "access_or_reservation",
+      status: error?.status,
+      code: error?.code,
+    });
     return reply(503, { error: "study_generation_unavailable" });
   } finally {
     if (token) await repository.release(book, chapter, token).catch(() => {});

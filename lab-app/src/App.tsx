@@ -14,7 +14,6 @@ import "./components/access-page.css";
 
 const SignedInApp=lazy(()=>import("./SignedInApp"));
 const PublicRanking=lazy(()=>import("./components/PublicRanking").then(module=>({default:module.PublicRanking})));
-const OpenBibleReader=lazy(()=>import("./components/OpenBibleReader").then(module=>({default:module.OpenBibleReader})));
 const OpenBibleAbout=lazy(()=>import("./components/OpenBibleReader").then(module=>({default:module.OpenBibleAbout})));
 type Tab="today"|NavigationTab;
 
@@ -24,9 +23,7 @@ function Loading(){
 
 export default function App(){
  const path=typeof window==="undefined"?"/":window.location.pathname.replace(/\/$/,"");
- if(path==="/leitura"||path==="/sobre")return <Suspense fallback={<Loading/>}>
-  {path==="/leitura"?<OpenBibleReader/>:<OpenBibleAbout/>}
- </Suspense>;
+ if(path==="/sobre")return <Suspense fallback={<Loading/>}><OpenBibleAbout/></Suspense>;
  const authRoute=authRouteFromPath(path||"/");
  if(authRoute!=="none")return <AuthFlow route={authRoute}/>;
  return <SessionApp/>;
@@ -34,7 +31,7 @@ export default function App(){
 function currentRoute(){
  const search=new URLSearchParams(window.location.search);
  const auth=search.get("auth");
- const tab=auth&&!search.has("tab")?"profile":navigationTabFromSearch(window.location.search);
+ const tab=window.location.pathname.replace(/\/$/,"")==="/leitura"?"bible":auth&&!search.has("tab")?"profile":navigationTabFromSearch(window.location.search);
  return {tab,simulation:tab==="ranking"&&search.get("simulacao")==="1",auth};
 }
 const accessDestinations:Partial<Record<Tab,string>>={

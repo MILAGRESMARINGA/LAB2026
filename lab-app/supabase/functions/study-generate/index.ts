@@ -14,6 +14,9 @@ import {
 import { serveDailyBread } from "./daily-bread.mjs";
 import { DAILY_BREAD_VERSION } from "./daily-bread-schema.mjs";
 
+const studyApiKey = Deno.env.get("OPENAI_API_KEY")?.trim() ?? "";
+if (!studyApiKey) console.warn("study_provider_unconfigured");
+
 const PROD_ORIGIN = "https://labgame-biblia.vercel.app";
 const allowedPreview = /^labgame-biblia-(?:git-lab-rebuild-2026|[a-z0-9]+)-antonios-projects-0bf892e8\.vercel\.app$/;
 
@@ -119,7 +122,7 @@ function createResponsesProvider(apiKey: string) {
           store: false,
         }),
       });
-      if (!response.ok) throw new Error("provider request failed");
+      if (!response.ok) throw Object.assign(new Error("provider request failed"), { status: response.status });
       const payload = await response.json().catch(() => null);
       const text = extractOutputText(payload);
       if (!text) throw new Error("provider response missing structured output");
@@ -271,10 +274,16 @@ function createRepository(client: any) {
 
 function createDailyBreadRepository(client: SupabaseClient) {
   function byChapter(book: number, chapter: number) {
-    return client.from("chapter_daily_bread").select("schema_version,study")
+    return client.from("chapter_daily_bread").select("schema_version,study,source_kind")
       .eq("book_id", book).eq("chapter_number", chapter);
   }
   return {
+    async isReleased(user: string, chapter: string) {
+      const { data, error } = await client.rpc("lab_released_chapters_for", { p_user: user })
+        .eq("chapter_id", chapter).limit(1);
+      if (error) throw error;
+      return Boolean(data?.length);
+    },
     async cached(book: number, chapter: number) {
       const { data, error } = await byChapter(book, chapter).maybeSingle();
       if (error) throw error;
@@ -302,7 +311,7 @@ function createDailyBreadRepository(client: SupabaseClient) {
     },
     async publish(book: number, chapter: number, token: string, study: unknown) {
       const { data, error } = await client.from("chapter_daily_bread")
-        .update({ study, generated_at: new Date().toISOString(), lease_token: null, lease_until: null })
+        .update({ study, source_kind: "generated", generated_at: new Date().toISOString(), lease_token: null, lease_until: null })
         .eq("book_id", book).eq("chapter_number", chapter).eq("lease_token", token)
         .select("study").single();
       if (error || !data) throw error ?? new Error("daily bread lease lost");
@@ -378,7 +387,7 @@ Deno.serve(async (request: Request) => {
   const serviceClient = createClient(url, serviceKey, {
     auth: { autoRefreshToken: false, persistSession: false },
   });
-  const provider = createResponsesProvider(Deno.env.get("OPENAI_API_KEY") ?? "");
+  const provider = createResponsesProvider(studyApiKey);
   if (body?.mode === "daily_bread") {
     const result = await serveDailyBread(body, user.id, createDailyBreadRepository(serviceClient), provider);
     return jsonResponse(result.status, result.body, origin);

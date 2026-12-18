@@ -60,7 +60,7 @@ export type BibleSearchHit={
 };
 const normalizeSearch=(text:string)=>text.normalize("NFD").replace(/\p{M}/gu,"").toLocaleLowerCase("pt-BR");
 
-export async function searchBibleVerses(query:string,limit=40):Promise<BibleSearchHit[]>{
+export async function searchBibleVerses(query:string,limit=40,released?:ReadonlySet<string>):Promise<BibleSearchHit[]>{
  const term=query.trim();
  if(term.length<2||term.length>100)throw Error("Digite de 2 a 100 caracteres para pesquisar");
  const words=normalizeSearch(term).match(/[\p{L}\p{N}]+/gu);
@@ -70,13 +70,18 @@ export async function searchBibleVerses(query:string,limit=40):Promise<BibleSear
  try{
   for(let offset=0;offset<catalog.books.length&&matches.length<maximum;offset+=6){
    const batch=catalog.books.slice(offset,offset+6);
-   const books=await Promise.all(batch.map(loadOpenBibleBook));
+   const books=await Promise.all(batch.map((book,index)=>{
+    const prefix=(offset+index+1)+":";
+    return !released||Array.from(released).some(id=>id.startsWith(prefix))?loadOpenBibleBook(book):[];
+   }));
    for(const [index,chapters] of books.entries()){
     for(const [chapter,blocks] of chapters.entries()){
+     const chapterId=`${offset+index+1}:${chapter+1}`;
+     if(released&&!released.has(chapterId))continue;
      for(const verse of openBibleVerses(blocks)){
       const verseWords=new Set(normalizeSearch(verse.text).match(/[\p{L}\p{N}]+/gu));
       if(!words.every(word=>verseWords.has(word)))continue;
-      matches.push({book_name:batch[index].name,chapter_id:`${offset+index+1}:${chapter+1}`,
+      matches.push({book_name:batch[index].name,chapter_id:chapterId,
        chapter_number:chapter+1,verse_number:verse.number,verse_text:verse.text});
       if(matches.length===maximum)return matches;
      }

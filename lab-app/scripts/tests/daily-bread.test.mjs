@@ -8,6 +8,7 @@ const fixtures = JSON.parse(readFileSync(new URL("../../tests/daily-bread-fixtur
 function setup(study) {
  const calls = [];
  const repository = {
+  isReleased: async () => true,
   cached: async () => null,
   reserve: async () => ({status:"reserved",token:"lease"}),
   chapter: async id => ({chapter_id:id,verses:[{number:1,text:"Texto de teste"}]}),
@@ -61,5 +62,15 @@ test("concurrent requests respect the pending lease and quota",async()=>{
  assert.equal((await serveDailyBread({book_id:1,chapter_number:5},"user",repository,provider)).status,202);
  repository.reserve=async()=>({status:"limited"});
  assert.equal((await serveDailyBread({book_id:1,chapter_number:5},"user",repository,provider)).status,429);
+ assert.deepEqual(calls,[]);
+});
+
+
+test("blocks a future chapter before accessing even a cached study",async()=>{
+ const {repository,provider,calls}=setup(fixtures.narrative);
+ repository.isReleased=async()=>false;
+ repository.cached=async()=>{throw Error("future chapter cache consulted")};
+ const denied=await serveDailyBread({book_id:43,chapter_number:2},"user",repository,provider);
+ assert.equal(denied.status,403);
  assert.deepEqual(calls,[]);
 });
