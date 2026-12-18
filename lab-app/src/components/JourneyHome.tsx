@@ -18,7 +18,7 @@ function preference():Mode{
 }
 type Props=ComponentProps<typeof BiblicalWorldMap>&{
  plan:ReadonlyArray<GameDay>;stage:number;readingAvailable:boolean;
- onRead:()=>void;onStudy?:()=>void;preview?:boolean;timedRules?:boolean;timing?:JourneyTiming|null
+ onRead:()=>void;onStudy?:(day?:number)=>void;preview?:boolean;timedRules?:boolean;timing?:JourneyTiming|null
 };
 
 export function JourneyHome({onStudy,preview,timedRules,timing,...props}:Props){

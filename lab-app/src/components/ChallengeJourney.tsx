@@ -3,7 +3,7 @@ import type {GameDay} from "../domain/game-plan";
 import type {LabGameState} from "../features/lab-game";
 import {JourneyHome} from "./JourneyHome";
 import {parseJourneyTime,useJourneyNow,useRefreshAtJourneyTime,type JourneyTiming} from "./JourneyTimer";
-type Props={plan:ReadonlyArray<GameDay>;game:LabGameState|null;totalXP:number;preview?:boolean;onVideo?:(resource:BibleProjectResource,book:string)=>void;onStart:()=>void;onStudy?:()=>void;onUpgrade?:()=>void;onRestart?:()=>void;onExploreBible?:()=>void;onStageBoundary?:()=>Promise<void>};
+type Props={plan:ReadonlyArray<GameDay>;game:LabGameState|null;totalXP:number;preview?:boolean;onVideo?:(resource:BibleProjectResource,book:string)=>void;onStart:()=>void;onStudy?:(day?:number)=>void;onUpgrade?:()=>void;onRestart?:()=>void;onExploreBible?:()=>void;onStageBoundary?:()=>Promise<void>};
 export function ChallengeJourney({plan,game,preview=false,onStart,onUpgrade,onRestart,onVideo,onStudy,onStageBoundary}:Props){
  const current=Math.max(1,Math.min(plan.length,game?.day??1)),day=plan[current-1];
  const done=Boolean(game&&(game.finished||game.completed_days>=current||day?.chapters.every(ch=>game.checked.includes(ch.id))));

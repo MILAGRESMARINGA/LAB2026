@@ -13,7 +13,7 @@ import {
  type JourneyV2Chapter,type JourneyV2State,type JourneyV2Length
 } from "../features/journey-v2";
 
-type Props={onStudy?:()=>void;userId:string;onVideo?:(resource:BibleProjectResource,book:string)=>void;onState?:(state:JourneyV2State|null)=>void};
+type Props={onStudy?:(day?:number)=>void;userId:string;onVideo?:(resource:BibleProjectResource,book:string)=>void;onState?:(state:JourneyV2State|null)=>void};
 const chapterName=(id:string)=>{
  const c=CHAPTERS.find(c=>c.id===id);
  return c?c.book+" "+c.chapter:id;

@@ -3,6 +3,7 @@ import {ArrowRight,BookOpen,Check,CheckCircle2,ChevronDown,Leaf,LockKeyhole} fro
 import type {GameDay} from "../domain/game-plan";
 import {weekWindow} from "../domain/journey-atlas";
 import {CLOCK_RULES} from "../domain/journey-clock-next";
+import {FIRST_WEEK_STUDIES} from "../domain/first-week-studies";
 import {literaryBlockFor} from "../domain/literary-blocks";
 import {JourneyTimer,type JourneyTiming} from "./JourneyTimer";
 import "./vertical-trail.css";
@@ -18,7 +19,7 @@ type Props={
  simple:boolean;
  preview?:boolean;
  timedRules?:boolean;
- onStudy?:()=>void;
+ onStudy?:(day?:number)=>void;
  readLabel?:string;
 };
 
@@ -31,16 +32,9 @@ function TrailButton(props:ComponentPropsWithoutRef<"button">){
   onLostPointerCapture={()=>setPressed(false)}/>;
 }
 
-const openingTitles=[
- "A Palavra dá o primeiro passo",
- "Conhecendo a Deus",
- "Vida em comunhão",
- "Obediência na prática",
- "Crescendo na Palavra"
-];
 function dayTitle(item:GameDay){
  const first=item.chapters[0];
- return openingTitles[item.day-1]??(first&&literaryBlockFor(first.book)?.name)??"Leitura diária";
+ return FIRST_WEEK_STUDIES[item.day-1]?.title??(first&&literaryBlockFor(first.book)?.name)??"Leitura diária";
 }
 function references(item:GameDay){
  return item.chapters.map(ch=>ch.book+" "+ch.chapter).join(" · ");
@@ -55,7 +49,7 @@ function StudyStop({onStudy}:Pick<Props,"onStudy">){
    <details>
     <summary>Explorar estudo <ArrowRight size={18} aria-hidden="true"/></summary>
     <p>Leia 1 Coríntios 12:4–11 e Gálatas 5:22–23. Que dom você pode usar para servir alguém? Como demonstrar o fruto do Espírito nessa situação?</p>
-    {onStudy&&<button type="button" onClick={onStudy}>Abrir estudos <ArrowRight size={18} aria-hidden="true"/></button>}
+    {onStudy&&<button type="button" onClick={()=>onStudy()}>Abrir estudos <ArrowRight size={18} aria-hidden="true"/></button>}
    </details>
   </div>
  </aside>;
@@ -83,6 +77,7 @@ export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRea
     ?"Toque em Ler agora para testar sua primeira conquista."
     :timedRules?"O prazo começa ao ativar a leitura. Confirme cada capítulo ao terminar."
     :"Abra a leitura e confirme cada capítulo ao terminar."}</p>}
+   {simple&&onStudy&&FIRST_WEEK_STUDIES[stage-1]&&<button type="button" className="vt-day-study" onClick={()=>onStudy(stage)}>Abrir estudo do dia <ArrowRight size={15} aria-hidden="true"/></button>}
    {timing&&<JourneyTimer timing={timing}/>}
    {timing?.kind==="grace"&&<p className="vt-tip">Você ainda pode concluir a etapa. A carência reduz o XP desta leitura.</p>}
    <details className="vt-guide">
@@ -109,6 +104,7 @@ export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRea
       <span className="vt-eyebrow">Etapa {item.day} · {done?"Concluída":active?"Atual":"Bloqueada"}</span>
       <h3>{dayTitle(item)}</h3>
       <p>{references(item)}</p>
+      {onStudy&&FIRST_WEEK_STUDIES[item.day-1]&&<button type="button" className="vt-day-study" onClick={()=>onStudy(item.day)} aria-label={`Abrir estudo do dia ${item.day}`}>Abrir estudo <ArrowRight size={15} aria-hidden="true"/></button>}
       {today&&done&&<p className="vt-notice"><CheckCircle2 size={18} aria-hidden="true"/>{notice}</p>}
       {index===2&&<StudyStop onStudy={onStudy}/>}
      </div>

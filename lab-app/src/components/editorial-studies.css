@@ -34,3 +34,5 @@
 .editorial-study-tabs button[aria-pressed=true] {background:#c4e871;color:#153020;border-color:transparent}
 .editorial-study-content {background:var(--surface);border:1px solid var(--edge);border-radius:16px;padding:.85rem}
 .editorial-study-content section {margin-top:.8rem}
+.first-week-study-list {list-style:none}
+.first-week-study-list button {cursor:pointer}

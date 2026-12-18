@@ -1,3 +1,4 @@
+import {FIRST_WEEK_STUDIES} from "../domain/first-week-studies";
 import {useState} from "react";
 import {BiblicalWorldMap} from "./BiblicalWorldMap";
 import {LiteraryJourneyOverview} from "./LiteraryJourneyOverview";
@@ -26,14 +27,7 @@ type Props={
  onExploreBible?:()=>void;
 };
 type Detail={kind:"talentos";day:number}|{kind:"dons"}|{kind:"galardao"}|null;
-const STAGE_TITLES:Record<number,string>={
- 1:"A Palavra dá o primeiro passo",
- 2:"Conhecendo a Deus",
- 3:"Vida em comunhão",
- 4:"Obediência na prática",
- 5:"Crescendo na Palavra"
-};
-const titleFor=(day:number):string=>STAGE_TITLES[day]??"Leitura diária";
+const titleFor=(day:number):string=>FIRST_WEEK_STUDIES[day-1]?.title??"Leitura diária";
 const chapterNames=(stage:GameDay):string=>stage.chapters.map(ch=>ch.book+" "+ch.chapter).join(" · ");
 
 function TreasureChest(){return <svg className="lab-chest-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false">
