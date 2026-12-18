@@ -165,6 +165,7 @@ export function AccountAccess({initialMode="login",destination,themeControl,onTr
     </div>
    </form>
    {login&&!waitingEmail&&onTry&&<button type="button" className="access-demo" onClick={onTry}><BookOpen size={17} aria-hidden="true"/> Experimentar a primeira conquista</button>}
+   {login&&!waitingEmail&&<a className="access-text" href="/leitura">Leitura bíblica</a>}
   </section>
  </main>;
 }

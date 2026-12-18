@@ -14,6 +14,8 @@ import "./components/access-page.css";
 
 const SignedInApp=lazy(()=>import("./SignedInApp"));
 const PublicRanking=lazy(()=>import("./components/PublicRanking").then(module=>({default:module.PublicRanking})));
+const ApiBibleReader=lazy(()=>import("./components/ApiBibleReader").then(module=>({default:module.ApiBibleReader})));
+const ApiBibleAbout=lazy(()=>import("./components/ApiBibleReader").then(module=>({default:module.ApiBibleAbout})));
 type Tab="today"|NavigationTab;
 
 function Loading(){
@@ -21,7 +23,11 @@ function Loading(){
 }
 
 export default function App(){
- const authRoute=typeof window==="undefined"?"none":authRouteFromPath(window.location.pathname);
+ const path=typeof window==="undefined"?"/":window.location.pathname.replace(/\/$/,"");
+ if(path==="/leitura"||path==="/sobre")return <Suspense fallback={<Loading/>}>
+  {path==="/leitura"?<ApiBibleReader/>:<ApiBibleAbout/>}
+ </Suspense>;
+ const authRoute=authRouteFromPath(path||"/");
  if(authRoute!=="none")return <AuthFlow route={authRoute}/>;
  return <SessionApp/>;
 }

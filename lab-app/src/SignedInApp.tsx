@@ -325,7 +325,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
     if(v2Enabled){if(v2Game)void syncJourneyV2(v2Game.run_id).then(next=>setV2Game(next)).catch(e=>setMessage(describeError(e)))}
     else {setGame(prev=>prev?{...prev,total_xp:total}:prev);void refreshScorecard()}
    }}/>}
-  <footer className="game-footer">LABGAME · {CANON.length} livros · {totalChapters.toLocaleString("pt-BR")} capítulos · {validPlan?"Plano íntegro":"Erro no plano"}</footer>
+  <footer className="game-footer">LABGAME · {CANON.length} livros · {totalChapters.toLocaleString("pt-BR")} capítulos · {validPlan?"Plano íntegro":"Erro no plano"} · <a href="/leitura">Leitura bíblica</a> · <a href="/sobre">Sobre</a></footer>
  </div>;
 }
 
