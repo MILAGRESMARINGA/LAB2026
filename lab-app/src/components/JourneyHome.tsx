@@ -1,6 +1,6 @@
 import {useEffect,useRef,useState} from "react";
 import type {ComponentProps} from "react";
-import {Footprints,Gift,Map as MapIcon,Settings2,Volume2,Square} from "lucide-react";
+import {BookOpen,Footprints,Gift,Map as MapIcon,Settings2,Volume2,Square} from "lucide-react";
 import {BiblicalWorldMap} from "./BiblicalWorldMap";
 import {JourneyChests} from "./JourneyChests";
 import {VerticalTrail} from "./VerticalTrail";
@@ -18,10 +18,10 @@ function preference():Mode{
 }
 type Props=ComponentProps<typeof BiblicalWorldMap>&{
  plan:ReadonlyArray<GameDay>;stage:number;readingAvailable:boolean;
- onRead:()=>void;preview?:boolean;timedRules?:boolean;timing?:JourneyTiming|null
+ onRead:()=>void;onStudyUnlocked?:(day:number)=>void;preview?:boolean;timedRules?:boolean;timing?:JourneyTiming|null
 };
 
-export function JourneyHome({preview,timedRules,timing,...props}:Props){
+export function JourneyHome({preview,timedRules,timing,onStudyUnlocked,...props}:Props){
  const [mode,setMode]=useState<Mode>(preference);
  const [atlas,setAtlas]=useState(false);
  const [showChests,setShowChests]=useState(false);
@@ -73,11 +73,14 @@ export function JourneyHome({preview,timedRules,timing,...props}:Props){
  }
  const ready=readingAvailable&&stage>completedStages&&Boolean(current);
  return <div ref={wrapper} className={"journey-home "+(atlas?"home-map":"home-path")} data-layout={atlas?"atlas":mode==="simple"?"simple":"trail"}>
-  <div className="journey-tools" role="group" aria-label="Visualização da jornada">
+  <div className="journey-tools" role="group" aria-label="Ações da jornada">
    <button type="button" data-testid="switch-atlas" onClick={()=>{stopVoice();setAtlas(!atlas)}}>
     {atlas?<><Footprints/>Ver trilha</>:<><MapIcon/>Mapa 3D</>}
    </button>
    {!atlas&&<button type="button" className="trail-gift" onClick={()=>setShowChests(true)}><Gift/>Baús</button>}
+   {onStudyUnlocked&&plan[completedStages-1]&&<button type="button" className="journey-daily-bread" onClick={()=>onStudyUnlocked(completedStages)}>
+    <BookOpen aria-hidden="true"/>Pão Diário · Dia {completedStages}
+   </button>}
    <button type="button" aria-haspopup="dialog" onClick={()=>{setError("");setOptions(true)}}><Settings2/>Opções</button>
   </div>
   {atlas?<>{timing&&<JourneyTimer timing={timing}/>}<BiblicalWorldMap {...props}/></>:<VerticalTrail key={stage} plan={plan} stage={stage}

@@ -1,9 +1,9 @@
 // @vitest-environment jsdom
-import {act,createElement,Fragment} from "react";
+import {act,createElement} from "react";
 import {createRoot} from "react-dom/client";
 import {expect,it,vi} from "vitest";
 import {DailyJourneyStudy} from "../src/components/FirstWeekStudies";
-import {VerticalTrail} from "../src/components/VerticalTrail";
+import {JourneyHome} from "../src/components/JourneyHome";
 import {FIRST_WEEK_GUIDES,FIRST_WEEK_STUDIES} from "../src/domain/first-week-studies";
 import {createGamePlan} from "../src/domain/game-plan";
 import {createNextGamePlan} from "../src/domain/game-plan-next";
@@ -20,7 +20,7 @@ it("provides one distinct study and every observed reading for each day of all t
   }
  }
 });
-it("keeps future studies off the trail and opens a daily theme only after confirmation",()=>{
+it("keeps the most recent Pão Diário openable until the following reading is fully confirmed",()=>{
  const host=document.createElement("div");
  document.body.append(host);
  const root=createRoot(host);
@@ -29,29 +29,51 @@ it("keeps future studies off the trail and opens a daily theme only after confir
   showModal:{configurable:true,value:function(this:HTMLDialogElement){this.setAttribute("open","")}},
   close:{configurable:true,value:function(this:HTMLDialogElement){this.removeAttribute("open")}},
  });
- function draw(completedDays:number,initialDay?:number){
-  act(()=>root.render(createElement(Fragment,null,
-   createElement(VerticalTrail,{plan:plans[0],stage:6,completedStages:completedDays,readingAvailable:true,onRead:()=>{},simple:false}),
-   createElement(DailyJourneyStudy,{plan:plans[0],currentDay:6,completedDays,initialDay,onRead:()=>{}}),
+ const selectStudy=vi.fn();
+ function draw(completedDays:number,stage:number){
+  act(()=>root.render(createElement("div",null,
+   createElement(JourneyHome,{plan:plans[0],stage,completedStages:completedDays,chapters:[],readingAvailable:true,onRead:()=>{},onStudyUnlocked:selectStudy}),
+   createElement(DailyJourneyStudy,{plan:plans[0],completedDays,onRead:()=>{}}),
   )));
  }
+ const open=()=>act(()=>host.querySelector<HTMLButtonElement>(".daily-study-card .primary-cta")!.click());
+ const close=()=>act(()=>host.querySelector<HTMLButtonElement>("dialog header button")!.click());
  try{
-  draw(5);
-  expect(host.querySelector(".vertical-trail")?.textContent).not.toMatch(/Abrir estudo|Dons e fruto/);
-  expect(host.querySelector(".daily-journey-study")?.textContent).toContain("Confirme a leitura do dia");
+  draw(0,1);
+  expect(host.querySelector(".journey-daily-bread")).toBeNull();
   expect(host.querySelector(".daily-study-card .primary-cta")).toBeNull();
-  draw(6);
-  act(()=>host.querySelector<HTMLButtonElement>(".daily-study-card .primary-cta")!.click());
-  const dialog=host.querySelector("dialog");
-  expect(dialog?.getAttribute("aria-label")).toBe("Vivendo pela fé");
-  expect(dialog?.textContent).toContain("João 4");
-  act(()=>dialog!.querySelector<HTMLButtonElement>("button")!.click());
-  expect(host.querySelector("dialog")).toBeNull();
-  const select=host.querySelector<HTMLSelectElement>(".daily-study-day-picker select")!;
-  expect(Array.from(select.options,v=>v.value)).toEqual(["6","5","4","3","2","1"]);
-  act(()=>{select.value="1";select.dispatchEvent(new Event("change",{bubbles:true}))});
-  act(()=>host.querySelector<HTMLButtonElement>(".daily-study-card .primary-cta")!.click());
+
+  draw(1,1);
+  open();
   expect(host.querySelector("dialog")?.textContent).toContain("Salmos 1");
+  close();
+  draw(1,2);
+  expect(host.querySelector(".daily-study-card .daily-study-kicker")?.textContent).toContain("Dia 1");
+  expect(host.querySelector(".daily-study-next")?.textContent).toContain("Dia 2 libera");
+  expect(host.querySelector(".daily-study-day-picker select")).toBeNull();
+  const shortcut=host.querySelector<HTMLButtonElement>(".journey-daily-bread")!;
+  expect(shortcut.textContent).toContain("Dia 1");
+  act(()=>shortcut.click());
+  expect(selectStudy).toHaveBeenCalledWith(1);
+  open();
+  expect(host.querySelector("dialog header")?.textContent).toContain("Dia 1");
+  close();
+
+  draw(2,2);
+  expect(host.querySelector(".journey-daily-bread")?.textContent).toContain("Dia 2");
+  open();
+  expect(host.querySelector("dialog header")?.textContent).toContain("Dia 2");
+  close();
+  const history=host.querySelector<HTMLSelectElement>(".daily-study-day-picker select")!;
+  expect(Array.from(history.options,item=>item.value)).toEqual(["2","1"]);
+  act(()=>{history.value="1";history.dispatchEvent(new Event("change",{bubbles:true}))});
+  open();
+  expect(host.querySelector("dialog header")?.textContent).toContain("Dia 1");
+
+  act(()=>root.render(createElement(DailyJourneyStudy,{key:"shortcut",plan:plans[0],completedDays:2,initialDay:2,onRead:()=>{}})));
+  expect(host.querySelector("dialog header")?.textContent).toContain("Dia 2");
+  act(()=>root.render(createElement(DailyJourneyStudy,{key:"future",plan:plans[0],completedDays:2,initialDay:3,onRead:()=>{}})));
+  expect(host.querySelector("dialog")).toBeNull();
  }finally{
   act(()=>root.unmount());
   host.remove();

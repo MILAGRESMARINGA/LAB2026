@@ -8,48 +8,53 @@ import {StudyReadingScreen} from "./StudyReadingScreen";
 import "./editorial-studies.css";
 import "./reader-study-tools.css";
 
-export function DailyJourneyStudy({plan,completedDays,currentDay,initialDay,onRead,includePublished=false}: {
+export function DailyJourneyStudy({plan,completedDays,initialDay,onRead,includePublished=false}: {
  plan:readonly GameDay[];
  completedDays:number;
- currentDay:number;
  initialDay?:number|null;
  onRead:()=>void;
  includePublished?:boolean;
 }){
- const last=Math.min(plan.length,completedDays);
- const latest=Math.min(plan.length,Math.max(last,currentDay));
- const [selected,setSelected]=useState<number|null>(initialDay??null);
- const day=selected!==null&&selected<=last?selected:latest;
- const unit=plan[day-1];
- const ready=!!unit&&day<=last;
- const authored=FIRST_WEEK_STUDIES[day-1];
- const title=authored?.title??(unit?.chapters[0]&&literaryBlockFor(unit.chapters[0].book)?.name)??"Leitura diária";
- const [open,setOpen]=useState(false);
+ const last=Math.max(0,Math.min(plan.length,completedDays));
+ const [selected,setSelected]=useState<number|null>(null);
+ const day=selected!==null&&selected<=last?selected:last||1;
+ const current=plan[day-1];
+ const next=plan[last];
+ const [openDay,setOpenDay]=useState(initialDay??null);
+ const readingDay=openDay!==null&&openDay>=1&&openDay<=last?openDay:null;
+ const unit=readingDay!==null?plan[readingDay-1]:undefined;
+ const authored=readingDay!==null?FIRST_WEEK_STUDIES[readingDay-1]:undefined;
  const [published,setPublished]=useState<GeneratedStudy[]|null>(null);
  const [error,setError]=useState(false);
  useEffect(()=>{
-  if(!open||!ready||!unit||(!includePublished&&authored))return;
+  if(readingDay===null||!unit||(!includePublished&&authored))return;
   let active=true;
-  void loadDayStudies({journeyDay:day,layer:1,chapterRefs:unit.chapters.map(({id})=>id)},{generateIfMissing:false})
+  void loadDayStudies({journeyDay:readingDay,layer:1,chapterRefs:unit.chapters.map(({id})=>id)},{generateIfMissing:false})
    .then(result=>{if(active)setPublished(result)})
    .catch(()=>{if(active)setError(true)});
   return()=>{active=false};
- },[open,ready,authored,includePublished,unit,day]);
- return <div className="daily-journey-study">
-  {last>0&&latest>1&&<label className="daily-study-day-picker">Dia da Jornada
-   <select value={day} onChange={event=>{setSelected(Number(event.target.value));setOpen(false)}}>
-    {latest>last&&<option value={latest}>Dia {latest} · leitura pendente</option>}
-    {plan.slice(0,last).reverse().map(item=><option value={item.day} key={item.day}>Dia {item.day} · {FIRST_WEEK_STUDIES[item.day-1]?.title??item.chapters[0]?.book}</option>)}
+ },[readingDay,authored,includePublished,unit]);
+ const titleFor=(entry:GameDay)=>FIRST_WEEK_STUDIES[entry.day-1]?.title
+  ?? (entry.chapters[0]&&literaryBlockFor(entry.chapters[0].book)?.name)??"Leitura diária";
+ return <section className="daily-journey-study" aria-labelledby="daily-bread-day">
+  <h2 id="daily-bread-day">Pão Diário</h2>
+  {last>1&&<label className="daily-study-day-picker">Leituras concluídas
+   <select value={day} onChange={event=>{
+    const choice=Number(event.target.value);
+    setSelected(choice===last?null:choice);
+   }}>
+    {plan.slice(0,last).reverse().map(item=><option value={item.day} key={item.day}>Dia {item.day} · {titleFor(item)}</option>)}
    </select>
   </label>}
-  <article className="daily-study-card">
-   <span className="daily-study-icon">{ready?<BookOpen aria-hidden="true"/>:<LockKeyhole aria-hidden="true"/>}</span>
-   <div><p className="daily-study-kicker">Estudo do dia {day}</p><h2>{title}</h2>
-    <p>{unit?.chapters.map(ch=>ch.book+" "+ch.chapter).join(" · ")}</p></div>
-   {ready?<button type="button" className="primary-cta" onClick={()=>{setPublished(null);setError(false);setOpen(true)}}>Abrir estudo do dia <ArrowRight size={18} aria-hidden="true"/></button>:
-    <div><p>Confirme a leitura do dia para liberar o estudo.</p><button type="button" className="secondary-cta" onClick={onRead}>Ir para a Jornada</button></div>}
-  </article>
-  <StudyReadingScreen title={title} eyebrow={`Estudo do dia ${day}`} open={open&&ready} onClose={()=>setOpen(false)}>
+  {current&&<article className="daily-study-card">
+   <span className="daily-study-icon">{last>0?<BookOpen aria-hidden="true"/>:<LockKeyhole aria-hidden="true"/>}</span>
+   <div><p className="daily-study-kicker">Dia {day} · {last>0?"Leitura concluída":"Leitura pendente"}</p><h3>{titleFor(current)}</h3>
+    <p>{current.chapters.map(ch=>ch.book+" "+ch.chapter).join(" · ")}</p></div>
+   {last>0?<button type="button" className="primary-cta" onClick={()=>{setPublished(null);setError(false);setOpenDay(day)}}>Abrir Pão Diário <ArrowRight size={18} aria-hidden="true"/></button>:
+    <div><p>Confirme a leitura do dia para liberar o Pão Diário.</p><button type="button" className="secondary-cta" onClick={onRead}>Ir para a Jornada</button></div>}
+   {last>0&&next&&<p className="daily-study-next"><LockKeyhole size={16} aria-hidden="true"/> Dia {next.day} libera após confirmar toda a leitura.</p>}
+  </article>}
+  {unit&&<StudyReadingScreen key={unit.day} title={titleFor(unit)} eyebrow={`Pão Diário · Dia ${unit.day}`} open onClose={()=>setOpenDay(null)}>
    {authored&&<article className="study-detail editorial-study">
     <p>{authored.focus}</p>
     <section><h3>Observe as leituras</h3><dl>{unit?.chapters.map(chapter=>{
@@ -73,6 +78,6 @@ export function DailyJourneyStudy({plan,completedDays,currentDay,initialDay,onRe
      <h3>Reflexão</h3><ol>{content.reflection_questions.map(question=><li key={question}>{question}</li>)}</ol>
      <h3>Oração</h3><p>{content.prayer}</p>
     </details>)}</div>)}
-  </StudyReadingScreen>
- </div>;
+  </StudyReadingScreen>}
+ </section>;
 }

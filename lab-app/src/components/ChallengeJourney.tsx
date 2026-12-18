@@ -3,8 +3,8 @@ import type {GameDay} from "../domain/game-plan";
 import type {LabGameState} from "../features/lab-game";
 import {JourneyHome} from "./JourneyHome";
 import {parseJourneyTime,useJourneyNow,useRefreshAtJourneyTime,type JourneyTiming} from "./JourneyTimer";
-type Props={plan:ReadonlyArray<GameDay>;game:LabGameState|null;totalXP:number;preview?:boolean;onVideo?:(resource:BibleProjectResource,book:string)=>void;onStart:()=>void;onUpgrade?:()=>void;onRestart?:()=>void;onExploreBible?:()=>void;onStageBoundary?:()=>Promise<void>};
-export function ChallengeJourney({plan,game,preview=false,onStart,onUpgrade,onRestart,onVideo,onStageBoundary}:Props){
+type Props={plan:ReadonlyArray<GameDay>;game:LabGameState|null;totalXP:number;preview?:boolean;onVideo?:(resource:BibleProjectResource,book:string)=>void;onStart:()=>void;onStudyUnlocked?:(day:number)=>void;onUpgrade?:()=>void;onRestart?:()=>void;onExploreBible?:()=>void;onStageBoundary?:()=>Promise<void>};
+export function ChallengeJourney({plan,game,preview=false,onStart,onUpgrade,onRestart,onVideo,onStageBoundary,onStudyUnlocked}:Props){
  const current=Math.max(1,Math.min(plan.length,game?.day??1)),day=plan[current-1];
  const done=Boolean(game&&(game.finished||game.completed_days>=current||day?.chapters.every(ch=>game.checked.includes(ch.id))));
  const now=useJourneyNow(game?.server_at);
@@ -19,7 +19,7 @@ export function ChallengeJourney({plan,game,preview=false,onStart,onUpgrade,onRe
   ?"Atualize a jornada para carregar a etapa disponível."
   :timing?.kind==="wait"?"Etapa concluída.":"Concluído. Próxima etapa amanhã.";
  return <section className="journey-clean journey-viewport" aria-label="Jornada de leitura">
-  <JourneyHome preview={preview} onVideo={onVideo} stage={current} completedStages={game?.completed_days??0} chapters={[]} plan={plan} onRead={onStart} readingAvailable={!done&&!expired} completedMessage={notice} timing={timing}/>
+  <JourneyHome preview={preview} onStudyUnlocked={onStudyUnlocked} onVideo={onVideo} stage={current} completedStages={game?.completed_days??0} chapters={[]} plan={plan} onRead={onStart} readingAvailable={!done&&!expired} completedMessage={notice} timing={timing}/>
 
   {expired&&onStageBoundary&&<button type="button" className="secondary-cta" onClick={()=>void onStageBoundary()}>Atualizar jornada</button>}
   {game?.finished&&onRestart&&<button className="secondary-cta" onClick={onRestart}>INICIAR NOVO CICLO</button>}

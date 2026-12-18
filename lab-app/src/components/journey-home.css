@@ -9,7 +9,7 @@
 .game-app .journey-home.home-map {display:flex;flex-direction:column;min-height:410px}
 .game-app .home-map>.journey-world {flex:1;min-height:345px;margin:0}
 .game-app .journey-home .journey-tools {
-  display:flex;flex:none;align-items:center;justify-content:flex-end;gap:8px;
+  display:flex;flex:none;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:8px;
   width:100%;margin:0 auto 12px;
 }
 .game-app .home-path .journey-tools {max-width:880px}
@@ -21,6 +21,7 @@
 .game-app .journey-tools button:hover,.game-app .journey-options button:hover {background:#294c59}
 .game-app .journey-tools button:first-child {margin-right:auto}
 .game-app .journey-tools .trail-gift {color:#ffe5a7;border-color:#9c8555;background:#423a26}
+.game-app .journey-tools .journey-daily-bread {border-color:#73965e;font-weight:800}
 .game-app .journey-tools svg {height:20px;width:20px;flex:none}
 .game-app .journey-home :is(button,summary):focus-visible {outline:3px solid #fee48f;outline-offset:2px}
 .game-app .journey-home .vertical-trail {font-size:18px}
@@ -50,6 +51,9 @@
  .game-app .vertical-trail .vt-week .vt-info p {font-size:16px}
  .game-app .vertical-trail .vt-week .vt-eyebrow {font-size:13px;letter-spacing:.035em}
  .game-app .journey-mini-status {font-size:14px}
+}
+@media(max-width:430px){
+ .game-app .journey-home .journey-daily-bread {order:1;flex-basis:100%}
 }
 @media(max-width:350px){
  .game-app .journey-tools button {font-size:13px}

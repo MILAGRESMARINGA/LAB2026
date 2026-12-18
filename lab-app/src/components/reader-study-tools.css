@@ -6,7 +6,7 @@
 .daily-study-day-picker option{color:#163931;background:#f0f6ed}
 .daily-study-card{display:grid;gap:1rem;justify-items:start;padding:clamp(1rem,4vw,2rem);border:1px solid #76a48c74;border-radius:18px;background:linear-gradient(135deg,#82c18624,transparent 82%)}
 .daily-study-kicker{font-size:.8rem;font-weight:750;margin:0}
-.daily-study-card h2{margin:.35rem 0;line-height:1.18}
+.daily-study-card h3{margin:.35rem 0;line-height:1.18}
 .daily-study-card p:last-child{margin-bottom:0}
 .daily-study-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:#79a78e32}
 .reader-study-tools,.reader-selection-actions,.reader-study-tabs,.verse-study-pagination{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem}
@@ -51,3 +51,6 @@
 .study-library-panel .reader-study-tabs button[aria-expanded="true"]{background:#d0ec94;color:#263d22;border-color:#8dad5e}
 .study-library-panel .study-grid{margin:0}
 .study-library-panel .study-detail{margin:0}
+.daily-journey-study>h2{margin:0}
+.daily-study-next{display:flex;align-items:center;gap:.45rem;font-size:.86rem}
+.daily-study-next svg{flex:none}
