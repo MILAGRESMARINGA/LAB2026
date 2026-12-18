@@ -1,4 +1,5 @@
-export const STUDY_CONTENT_VERSION = "2026-12-ai-v3-reviewed";
+export const STUDY_BIBLE_EDITION = "ONBV";
+export const STUDY_CONTENT_VERSION = "2026-12-ai-v4-onbv";
 export const DEFAULT_MODEL = "gpt-6-luna";
 export const MAX_OUTPUT_TOKENS = 1200;
 export const MAX_PROMPT_BYTES = 64000;
@@ -156,6 +157,7 @@ export function selectVerifiedChapters(prepared, requestedRefs) {
       !Array.isArray(prepared.chapters) || prepared.chapter_refs.length !== prepared.chapters.length) {
     return { error: "source_unavailable" };
   }
+  if (prepared.source_edition !== STUDY_BIBLE_EDITION) return { error: "source_unavailable" };
   const fullRefs = prepared.chapter_refs;
   if (fullRefs.some((ref) => typeof ref !== "string") || new Set(fullRefs).size !== fullRefs.length) {
     return { error: "source_unavailable" };
@@ -246,6 +248,7 @@ export function buildStudyPrompt(prepared, selection) {
     3: "Camada 3: Teologia completa e fim dos tempos",
   };
   const safeData = JSON.stringify({
+    bible_edition: "Biblica® Open Nova Bíblia Viva 2007",
     journey_day: prepared.journey_day,
     layer: prepared.layer,
     layer_title: prepared.layer_title,
@@ -342,6 +345,7 @@ function cacheResult(row) {
     content: row.content,
     chapter_refs: row.chapter_refs,
     layer: row.layer,
+    ...(row.content_version === STUDY_CONTENT_VERSION ? { source_edition: STUDY_BIBLE_EDITION } : {}),
     cache: true,
   });
 }
@@ -511,6 +515,7 @@ export function createStudyGenerateHandler({ authenticate, repository, provider 
         content: checked.value,
         chapter_refs: selected.value.chapter_refs,
         layer: input.layer,
+        source_edition: STUDY_BIBLE_EDITION,
         cache: false,
       });
     } catch {

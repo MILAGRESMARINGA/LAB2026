@@ -6,20 +6,24 @@ const mock=vi.hoisted(()=>({read:vi.fn(),editions:vi.fn(),speech:vi.fn()}));
 vi.mock("../src/features/bible",async()=>{const actual=await vi.importActual<typeof import('../src/features/bible')>("../src/features/bible");return {...actual,readBibleChapter:mock.read,listBibleEditions:mock.editions,readBibleSpeechSpans:mock.speech}});
 import {BibleReader} from "../src/components/BibleReader";
 let host:HTMLDivElement,root:Root;
-const chapter=(text:string,chapterId="1:1",edition="ALM1911")=>({edition,chapter_id:chapterId,book_name:"Gênesis",chapter_number:Number(chapterId.split(":")[1]),verses:[{number:1,text}]});
+const chapter=(text:string,chapterId="1:1",edition="ONBV")=>({edition,chapter_id:chapterId,book_name:"Gênesis",chapter_number:Number(chapterId.split(":")[1]),verses:[{number:1,text}]});
 const flush=()=>act(async()=>{await new Promise(resolve=>setTimeout(resolve,0))});
 const draw=(chapterId="1:1",onVideo=vi.fn())=>act(async()=>{root.render(React.createElement(BibleReader,{chapterId,onVideo}));await new Promise(resolve=>setTimeout(resolve,0))});
 beforeEach(()=>{
  (globalThis as any).IS_REACT_ACT_ENVIRONMENT=true;
  mock.read.mockReset();mock.editions.mockReset();mock.speech.mockReset();
  mock.speech.mockResolvedValue({});mock.read.mockResolvedValue(chapter("Texto principal"));
- mock.editions.mockResolvedValue([{code:"ALM1911",title:"Almeida 1911",available:true},{code:"TEST",title:"Edição teste",available:true},{code:"NVI",title:"NVI",available:false}]);
+ mock.editions.mockResolvedValue([{code:"ONBV",title:"Nova Bíblia Viva",available:true},{code:"KJV",title:"King James",available:true}]);
  host=document.createElement("div");document.body.append(host);root=createRoot(host);
 });
 afterEach(async()=>{await act(async()=>root.unmount());host.remove()});
 describe("Reader optional introductions and edition isolation",()=>{
  it("keeps chapter text available without video and opens the existing internal callback",async()=>{
+  localStorage.setItem("lab.reader.edition","ALM1911");
   const open=vi.fn();await draw("1:1",open);
+  expect(mock.read).toHaveBeenCalledWith("1:1","ONBV");
+  expect(host.querySelector<HTMLSelectElement>('select[aria-label="Tradução"]')?.value).toBe("ONBV");
+  localStorage.removeItem("lab.reader.edition");
   expect(host.textContent).toContain("Texto principal");
   const video=[...host.querySelectorAll('button')].find(item=>item.textContent?.includes("Assistir &"))!;
   await act(async()=>video.click());expect(open).toHaveBeenCalledWith(expect.objectContaining({title:"Gênesis 1–11"}),"Gênesis");
@@ -34,12 +38,12 @@ describe("Reader optional introductions and edition isolation",()=>{
  });
  it("clears comparison on navigation and ignores stale translation responses",async()=>{
   let oldResolve!:(value:unknown)=>void;
-  mock.read.mockImplementation((id:string,edition:string)=>edition==="TEST"&&id==="1:1"?new Promise(resolve=>{oldResolve=resolve}):Promise.resolve(chapter(edition==="TEST"?"Tradução nova":"Texto principal",id,edition)));
+  mock.read.mockImplementation((id:string,edition:string)=>edition==="KJV"&&id==="1:1"?new Promise(resolve=>{oldResolve=resolve}):Promise.resolve(chapter(edition==="KJV"?"Tradução nova":"Texto principal",id,edition)));
   await draw();const toggle=[...host.querySelectorAll('button')].find(item=>item.textContent?.includes("Comparar 2"))!;
   await act(async()=>toggle.click());await draw("1:2");
-  await act(async()=>oldResolve(chapter("Tradução obsoleta","1:1","TEST")));await flush();
+  await act(async()=>oldResolve(chapter("Tradução obsoleta","1:1","KJV")));await flush();
   expect(host.textContent).toContain("Tradução nova");expect(host.textContent).not.toContain("Tradução obsoleta");
-  expect(host.querySelector('option[value="NVI"]')?.hasAttribute('disabled')).toBe(true);
+  expect(host.querySelector('option[value="NVI"]')).toBeNull();
  });
  it("keeps journey reading immediate and lets the reader skip the optional panorama",async()=>{
   const open=vi.fn(),confirm=vi.fn(),begin=vi.fn(async()=>{});

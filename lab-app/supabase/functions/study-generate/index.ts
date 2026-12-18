@@ -174,7 +174,7 @@ function createRepository(client: any) {
       chapter_refs: string[];
     }) {
       const { data, error } = await client.from("lab_v2_study_content")
-        .select("study_key,title,content,chapter_refs,layer,cached_at")
+        .select("study_key,title,content,chapter_refs,layer,cached_at,content_version")
         .eq("journey_key", args.journey_key)
         .eq("journey_day", args.journey_day)
         .eq("layer", args.layer)
@@ -189,7 +189,8 @@ function createRepository(client: any) {
     async getByStudyKey(studyKey: string) {
       if (typeof studyKey !== "string") return null;
       const { data, error } = await client.from("lab_v2_study_content")
-        .select("study_key,title,content,chapter_refs,layer")
+        .select("study_key,title,content,chapter_refs,layer,content_version")
+        .eq("content_version", STUDY_CONTENT_VERSION)
         .eq("study_key", studyKey)
         .eq("publication_status", "published")
         .maybeSingle();

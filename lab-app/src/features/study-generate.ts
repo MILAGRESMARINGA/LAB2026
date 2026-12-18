@@ -18,6 +18,7 @@ export type GeneratedStudy={
  chapter_refs:string[];
  layer:1|2|3;
  cache:boolean;
+ source_edition?:"ONBV";
 };
 
 function idempotencyKey():string{

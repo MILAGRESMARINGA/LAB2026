@@ -17,6 +17,7 @@ import {
 
 const prepared = {
   status: "prepared",
+  source_edition: "ONBV",
   run_id: "11111111-1111-4111-8111-111111111111",
   plan_length: 365,
   journey_key: "bible-annual",
@@ -341,7 +342,7 @@ test("prompt separates interpretation from tradition, corrects facts, and protec
   assert.match(prompt, /nunca bloqueia a leitura diária/);
   assert.match(prompt, /nenhuma obra humana foi recuperada aqui/);
   assert.match(prompt, /"separate_chapter_refs":\["19:1"\]/);
-  assert.equal(STUDY_CONTENT_VERSION, "2026-12-ai-v3-reviewed");
+  assert.equal(STUDY_CONTENT_VERSION, "2026-12-ai-v4-onbv");
 });
 
 
@@ -433,3 +434,10 @@ test("review service failure releases the reservation and does not publish", asy
   assert.equal(calls.fail, 1);
 });
 
+
+
+test("refuses a legacy study source before selecting text", () => {
+  assert.deepEqual(selectVerifiedChapters({...prepared, source_edition: "ALM1911"}), {
+    error: "source_unavailable",
+  });
+});

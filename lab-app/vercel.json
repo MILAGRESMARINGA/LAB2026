@@ -2,7 +2,7 @@
   "framework": "vite",
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/((?!api/|bible/onbv/).*)",
       "destination": "/index.html"
     }
   ],

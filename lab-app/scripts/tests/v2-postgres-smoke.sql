@@ -746,6 +746,10 @@ SELECT 'LAB SERVER-SIDE READING SPEED GUARDS PASSED' AS result;
 \i supabase/migrations/202610160110_lab_v2_study_content_cache.sql
 \i supabase/migrations/202610160111_lab_v2_gc_fair_xp_ranking.sql
 \i supabase/migrations/202610160112_lab_v2_study_generation_limits.sql
+\i supabase/migrations/20261218000100_onbv_study_and_reading.sql
+INSERT INTO public.lab_bible_verses(edition,chapter_id,verse_number,verse_text)
+SELECT 'ONBV', chapter_id, verse_number, verse_text
+  FROM public.lab_bible_verses WHERE edition='ALM1911';
 
 DO $study_seed$
 DECLARE n integer;
@@ -1098,12 +1102,12 @@ SELECT 'LAB GC 3/20/100 FAIRNESS AND ZERO XP DENOMINATOR PASSED' AS result;
 -- capped at three requests per user and ten requests globally per UTC day.
 INSERT INTO public.lab_bible_verses(edition,chapter_id,verse_number,verse_text)
 VALUES
- ('ALM1911','1:2',1,'Fixture de teste do capítulo 1:2.'),
- ('ALM1911','1:3',1,'Fixture de teste do capítulo 1:3.'),
- ('ALM1911','43:2',1,'Fixture de teste do capítulo 43:2.'),
- ('ALM1911','1:4',1,'Fixture de teste do capítulo 1:4.'),
- ('ALM1911','1:5',1,'Fixture de teste do capítulo 1:5.'),
- ('ALM1911','19:2',1,'Fixture de teste do capítulo 19:2.')
+ ('ONBV','1:2',1,'Fixture de teste do capítulo 1:2.'),
+ ('ONBV','1:3',1,'Fixture de teste do capítulo 1:3.'),
+ ('ONBV','43:2',1,'Fixture de teste do capítulo 43:2.'),
+ ('ONBV','1:4',1,'Fixture de teste do capítulo 1:4.'),
+ ('ONBV','1:5',1,'Fixture de teste do capítulo 1:5.'),
+ ('ONBV','19:2',1,'Fixture de teste do capítulo 19:2.')
 ON CONFLICT (edition,chapter_id,verse_number) DO NOTHING;
 
 INSERT INTO auth.users(id)
@@ -1211,6 +1215,7 @@ BEGIN
     RAISE EXCEPTION 'FAIL: progressive study layer gate failed (% / % / %)',locked,layer2,layer3;
   END IF;
   IF layer2->'chapter_refs' IS DISTINCT FROM '["1:1","19:1","43:1"]'::jsonb
+     OR layer2->>'source_edition' IS DISTINCT FROM 'ONBV'
      OR jsonb_array_length(layer2->'chapters')<>3 THEN
     RAISE EXCEPTION 'FAIL: preparation did not return verified plan refs and Bible data: %',layer2;
   END IF;

@@ -61,6 +61,7 @@ export function GeneratedStudyCard({study,index=0}:{study:GeneratedStudy;index?:
   </article>
   <StudyReadingScreen id={contentId} title={study.title} open={open} onClose={()=>setOpen(false)}>
    <div className="study-screen-content">
+    {study.source_edition==="ONBV"&&<p>Fonte bíblica: Biblica® Open Nova Bíblia Viva™ · Copyright © 2007, 2010 by Biblica, Inc. · <a href="/sobre">Atribuição e licença CC BY-SA 4.0</a>.</p>}
     {generatedByAI&&<p className="study-guide-limits" role="note">Estudo gerado por IA, ainda sem revisão humana. Confira as referências na Bíblia; o estudo é um apoio à leitura.</p>}
     <p className="study-guide-breadcrumb">Seção {sectionIndex} · {reference?.book??"Bíblia"} · Capítulo {reference?.chapter??"referenciado"} · Unidade {unit+1}</p>
     <section className="generated-study-references" aria-label="Referências bíblicas"><h4>Referências bíblicas</h4>

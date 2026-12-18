@@ -38,7 +38,7 @@ export function StrongLexiconDrawer({chapterId,verse,onClose}:Props){
   </header>
   <div className="strong-drawer-body">
    <p className="strong-drawer-disclaimer"><Info size={18} aria-hidden="true"/>
-    Os vocábulos hebraicos, aramaicos e gregos vêm dos conjuntos STEPBible TAHOT/TAGNT. A KJV é usada como referência das coordenadas; a leitura principal é a Almeida 1911 em português. O alinhamento não é tradução palavra por palavra.
+    Os vocábulos hebraicos, aramaicos e gregos vêm dos conjuntos STEPBible TAHOT/TAGNT. A KJV é usada como referência das coordenadas; a leitura principal é a Biblica® Open Nova Bíblia Viva 2007 em português. O alinhamento não é tradução palavra por palavra.
    </p>
    {loading&&<p role="status">Consultando os termos disponíveis…</p>}
    {error&&<p role="alert">{error} <button type="button" onClick={()=>{setError("");setLoading(true);void getStrongTerms(chapterId,verse).then(setItems).catch(()=>setError("Consulta indisponível.")).finally(()=>setLoading(false))}}>Tentar novamente</button></p>}

@@ -45,12 +45,12 @@ BEGIN
  IF (SELECT count(*) FROM onbv_release) <> 1189
     OR (SELECT sum(jsonb_array_length(verses)) FROM onbv_release) <> 31105
     OR EXISTS (
-     SELECT chapter_id FROM public.lab_bible_chapters WHERE edition='ALM1911'
+     SELECT chapter_id FROM public.lab_bible_chapters WHERE edition='KJV'
      EXCEPT SELECT chapter_id FROM onbv_release
     )
     OR EXISTS (
      SELECT chapter_id FROM onbv_release EXCEPT
-     SELECT chapter_id FROM public.lab_bible_chapters WHERE edition='ALM1911'
+     SELECT chapter_id FROM public.lab_bible_chapters WHERE edition='KJV'
     ) THEN
   RAISE EXCEPTION 'ONBV does not match the complete LABGAME chapter canon';
  END IF;
@@ -64,7 +64,7 @@ $verify$;
 INSERT INTO public.lab_bible_chapters(edition,chapter_id,book_name,chapter_number,verses)
 SELECT 'ONBV',release.chapter_id,canon.book_name,canon.chapter_number,release.verses
 FROM onbv_release release JOIN public.lab_bible_chapters canon
- ON canon.edition='ALM1911' AND canon.chapter_id=release.chapter_id
+ ON canon.edition='KJV' AND canon.chapter_id=release.chapter_id
 ON CONFLICT(edition,chapter_id) DO UPDATE SET verses=excluded.verses;
 
 INSERT INTO public.lab_bible_verses(edition,chapter_id,verse_number,verse_text)
@@ -83,6 +83,13 @@ $verify$;
 UPDATE public.lab_bible_edition_availability
  SET content_ready=true, available=true
  WHERE code='ONBV';
+DO $finalize$
+BEGIN
+ IF to_regprocedure('public.lab_finish_onbv_publication()') IS NOT NULL THEN
+  PERFORM public.lab_finish_onbv_publication();
+ END IF;
+END;
+$finalize$;
 COMMIT;
 """
 
@@ -143,7 +150,7 @@ BEGIN
  SELECT 'ONBV',incoming.chapter_id,canon.book_name,canon.chapter_number,incoming.verses
  FROM jsonb_to_recordset(payload::jsonb) incoming(chapter_id text,verses jsonb)
  JOIN public.lab_bible_chapters canon
-   ON canon.edition='ALM1911' AND canon.chapter_id=incoming.chapter_id
+   ON canon.edition='KJV' AND canon.chapter_id=incoming.chapter_id
  ON CONFLICT(edition,chapter_id) DO UPDATE SET verses=excluded.verses;
 END;
 $onbv_chunk$;
@@ -213,6 +220,9 @@ BEGIN
   RAISE EXCEPTION 'ONBV verse count differs from the verified source';
  END IF;
  UPDATE public.lab_bible_edition_availability SET content_ready=true, available=true WHERE code='ONBV';
+ IF to_regprocedure('public.lab_finish_onbv_publication()') IS NOT NULL THEN
+  PERFORM public.lab_finish_onbv_publication();
+ END IF;
 END;
 $onbv_publish$;
 """

@@ -13,8 +13,7 @@ const backfill=source("scripts/sql/releases/01-strong-stepbible-provenance-20261
 const release=source("scripts/sql/releases/02-strong-publication-after-restore-20261101.sql");
 const qa=source("scripts/sql/releases/03-strong-portuguese-auto-qa-20261101.sql");
 test("reader exposes only approved catalog codes",()=>{
- assert.match(app,/PUBLIC_BIBLE_EDITIONS=Object\.freeze\(\["ALM1911","KJV",OPEN_PORTUGUESE_EDITION\]/);
- assert.match(app,/isPublicBibleEdition\(e\.code\)&&e\.available/);
+ assert.match(app,/PUBLIC_BIBLE_EDITIONS=Object\.freeze\(\[OPEN_PORTUGUESE_EDITION,KING_JAMES_EDITION\]/);
  assert.match(app,/validateEdition\(edition\)/);
  assert.match(rights,/where code in \('NVI','NAA','ARA','NTLH'\)/i);
  assert.match(rights,/rights_evidence_url=null/i);

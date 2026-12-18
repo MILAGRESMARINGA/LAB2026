@@ -34,3 +34,12 @@ python3 lab-app/scripts/prepare-onbv-release.py poronbv_vpl.zip --connector-dir 
 2. Envie cada arquivo `load-*.sql` completo à operação de execução SQL. Cada lote confere a integridade do payload SHA-256 e aplica registros somente enquanto a edição estiver oculta. Lotes podem ser repetidos com o mesmo pacote e cada falha deve ser resolvida antes de continuar.
 3. Consulte a quantidade de capítulos ONBV e confirme 1.189. Envie `publish.sql` uma vez. Ele confere números e ordem dos versículos e o hash do texto de todos os capítulos e só então publica 31.105 versículos na mesma transação.
 4. Confirme que `lab_bible_edition_availability` marca ONBV como disponível e que a leitura pública e a atribuição estão visíveis no aplicativo. Se a transação falhar, a tradução permanece oculta e o catálogo pode receber novamente os lotes antes de nova tentativa.
+
+
+## Transição dos estudos e da leitura
+
+A importação confere os identificadores canônicos com os capítulos da King James
+já presentes no banco. Aplique as migrações de ONBV para estudos e para o catálogo
+com o corpus completo antes de publicar a Edge Function e o frontend atualizados.
+A versão do cache gerado identifica a nova fonte. Estudos de curadoria e registros
+históricos são preservados. A Almeida 1911 fica fora do catálogo público.
