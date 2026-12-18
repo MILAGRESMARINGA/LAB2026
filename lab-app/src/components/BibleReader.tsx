@@ -1,3 +1,4 @@
+import {AnimatedFlame} from "./AnimatedFlame";
 import {useContext} from "react";
 import {PanoramaScope} from "./panorama-scope";
 import {videoKeyFromUrl} from "../domain/bibleproject-embeds";
@@ -89,7 +90,7 @@ function useChapterVoice(chapter:BibleChapter|null){
  return {controls,stop};
 }
 
-export function BibleReader({chapterId,onConfirm,onOpen,busy=false,highlightVerse,onVideo,journeyMode=false}:{chapterId:string;onConfirm?:()=>void;onOpen?:(chapterId:string)=>Promise<unknown>;busy?:boolean;highlightVerse?:number|null;onVideo?:(resource:BibleProjectResource,book:string)=>void;journeyMode?:boolean}){
+export function BibleReader({chapterId,onConfirm,onOpen,busy=false,highlightVerse,onVideo,journeyMode=false,flameDays=0,flameConfirmed=0,flameChapterCount=1}:{chapterId:string;onConfirm?:()=>void;onOpen?:(chapterId:string)=>Promise<unknown>;busy?:boolean;highlightVerse?:number|null;onVideo?:(resource:BibleProjectResource,book:string)=>void;journeyMode?:boolean;flameDays?:number;flameConfirmed?:number;flameChapterCount?:number}){
  const settings=useRef<HTMLDialogElement>(null);
  const [videoDismissed,setVideoDismissed]=useState(false);
  const [editions,setEditions]=useState<readonly BibleEdition[]>(FALLBACK_BIBLE_EDITIONS);
@@ -137,6 +138,7 @@ export function BibleReader({chapterId,onConfirm,onOpen,busy=false,highlightVers
   setFontSize(next);
   try{window.localStorage.setItem(SIZE_KEY,String(next))}catch{/* Keep the session preference. */}
  };
+ const [flameScroll,setFlameScroll]=useState(0);
  const [readToEnd,setReadToEnd]=useState(false);
  const [reload,setReload]=useState(0);
  const scrollRef=useRef<HTMLDivElement>(null);
@@ -144,7 +146,7 @@ export function BibleReader({chapterId,onConfirm,onOpen,busy=false,highlightVers
  onOpenRef.current=onOpen;
  useEffect(()=>{
   let current=true;
-  setLoading(true);setChapter(null);setError("");setReadToEnd(false);setVideoDismissed(false);
+  setLoading(true);setChapter(null);setError("");setReadToEnd(false);setFlameScroll(0);setVideoDismissed(false);
   void (async()=>{
    try{
     // The server records the start before the chapter becomes visible; no client clock is submitted.
@@ -174,6 +176,10 @@ export function BibleReader({chapterId,onConfirm,onOpen,busy=false,highlightVers
  },[chapter,highlightVerse]);
  const observe=()=>{
   const el=scrollRef.current;
+  if(el&&el.scrollHeight>el.clientHeight){
+   const progress=Math.floor(25*el.scrollTop/(el.scrollHeight-el.clientHeight))/25;
+   setFlameScroll(value=>Math.max(value,progress));
+  }
   if(el&&(el.scrollTop+el.clientHeight>=el.scrollHeight-65))setReadToEnd(true);
  };
  const panorama=chapter?getBibleProjectVideoForChapter(chapter.book_name,chapter.chapter_number):null;
@@ -197,7 +203,7 @@ export function BibleReader({chapterId,onConfirm,onOpen,busy=false,highlightVers
  },[identity,userId,run,key,recorded]);
  const offerPanorama=candidate&&!videoDismissed&&!recorded&&(!scope||available===identity);
  return <section className={"bible-reader"+(journeyMode?" journey-reader":"")} aria-label="Texto bíblico completo">
-  <div className="bible-reader-header"><div>{!journeyMode&&<span className="eyebrow">LEIA NA PRÓPRIA PLATAFORMA</span>}<strong><BookOpen size={17}/> {journeyMode&&chapter?chapter.book_name+" "+chapter.chapter_number:editionTitle}</strong></div>{voice.controls}<div className="reader-font-controls"><button type="button" aria-label="Diminuir fonte" disabled={fontSize<=18} onClick={()=>changeSize(-2)}><Minus size={17}/></button><span aria-live="polite">{fontSize} px</span><button type="button" aria-label="Aumentar fonte" disabled={fontSize>=36} onClick={()=>changeSize(2)}><Plus size={17}/></button>{journeyMode&&<button type="button" aria-label="Opções de leitura" onClick={()=>settings.current?.showModal()}><Settings2 size={18}/></button>}</div></div>
+  <div className="bible-reader-header"><div>{!journeyMode&&<span className="eyebrow">LEIA NA PRÓPRIA PLATAFORMA</span>}<strong><BookOpen size={17}/> {journeyMode&&chapter?chapter.book_name+" "+chapter.chapter_number:editionTitle}</strong></div><AnimatedFlame days={flameDays} readingProgress={(flameConfirmed+flameScroll)/Math.max(1,flameChapterCount)}/>{voice.controls}<div className="reader-font-controls"><button type="button" aria-label="Diminuir fonte" disabled={fontSize<=18} onClick={()=>changeSize(-2)}><Minus size={17}/></button><span aria-live="polite">{fontSize} px</span><button type="button" aria-label="Aumentar fonte" disabled={fontSize>=36} onClick={()=>changeSize(2)}><Plus size={17}/></button>{journeyMode&&<button type="button" aria-label="Opções de leitura" onClick={()=>settings.current?.showModal()}><Settings2 size={18}/></button>}</div></div>
   {!journeyMode&&<>
   <div className="reader-editions"><label>Tradução<select aria-label="Tradução" value={edition} onChange={event=>changeEdition(event.target.value)}>{editions.map(item=><option key={item.code} value={item.code} disabled={!item.available}>{item.title}{!item.available?" · indisponível":""}</option>)}</select></label>
    <button type="button" className="secondary-cta" disabled={!alternatives.length} onClick={()=>{setCompare(value=>!value);if(!compareEdition||compareEdition===edition)setCompareEdition(alternatives[0]?.code??"")}}>{compare?"Fechar comparação":"Comparar 2 versões"}</button>

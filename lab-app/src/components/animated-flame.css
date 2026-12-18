@@ -1,0 +1,95 @@
+.animated-flame {
+  --flame-box: 36px;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 3px;
+  color: var(--ink, #eaf3ee);
+}
+.animated-flame-reading { --flame-box: clamp(62px, 12vw, 86px); }
+.consistency-flame-icon .animated-flame { --flame-box: 78px; }
+.animated-flame-frame {
+  width: var(--flame-box);
+  height: var(--flame-box);
+  display: grid;
+  place-items: center;
+  position: relative;
+  scale: var(--flame-scale);
+  transition: scale 360ms ease-out;
+}
+.animated-flame-shape {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-origin: 50% 85%;
+  animation: flame-flicker 2.1s ease-in-out infinite alternate;
+  filter: drop-shadow(0 0 calc(3px + 6px * var(--flame-warmth)) #f48d4c88);
+}
+.animated-flame-frame .animated-flame-outer,
+.animated-flame-frame .animated-flame-core { position: absolute; width: 100%; height: 100%; inset: 0; }
+.animated-flame-outer { fill: #ff8a37; stroke: #fbbb69; stroke-width: 1.35; }
+.animated-flame-frame .animated-flame-core {
+  inset: auto 22% 11%;
+  width: 56%;
+  height: 56%;
+  fill: #fff1ae;
+  stroke: #ffe08b;
+  stroke-width: 1.1;
+  transform-origin: bottom;
+  animation: flame-core 1.5s ease-in-out infinite alternate;
+}
+.animated-flame[data-state="enfraquecida"] .animated-flame-shape {
+  filter: saturate(calc(.25 + var(--flame-warmth) * .6)) hue-rotate(calc((1 - var(--flame-warmth)) * 145deg))
+    drop-shadow(0 0 3px #86c0e96b);
+}
+.animated-flame[data-state="gelada"] .animated-flame-shape { animation: none; filter: drop-shadow(0 0 4px #79abd35c); }
+.animated-flame[data-state="gelada"] .animated-flame-outer { fill: #43617c; stroke: #8eaac0; }
+.animated-flame[data-state="gelada"] .animated-flame-core { fill: #8ca7bc; stroke: #abc2d2; animation: none; }
+.animated-flame-embers { position: absolute; inset: 0; opacity: var(--flame-warmth); pointer-events: none; }
+.animated-flame-embers i {
+  position: absolute;
+  width: max(2px, 5%);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #ffd879;
+  top: 28%;
+  left: 25%;
+  animation: flame-spark 2s ease-out infinite;
+}
+.animated-flame-embers i:nth-child(2) { left: 66%; top: 36%; animation-delay: -.8s; }
+.animated-flame-embers i:nth-child(3) { left: 48%; top: 22%; animation-delay: -1.4s; }
+@keyframes flame-flicker {
+  0%, 100% { transform: rotate(-4deg) scale(.94, 1.04); }
+  44% { transform: rotate(3deg) scale(1.03, .97); }
+  73% { transform: rotate(-2deg) scale(.98, 1.06); }
+}
+@keyframes flame-core { from { transform: scale(.86, .91); } to { transform: scale(1, 1.08); } }
+@keyframes flame-spark { from { transform: translateY(3px) scale(.9); opacity: .95; } to { transform: translateY(-18px) scale(.35); opacity: 0; } }
+.bible-reader-header:has(.animated-flame-reading) { flex-wrap: wrap; gap: 4px 10px; }
+.bible-reader-header .animated-flame-reading { margin-inline-start: auto; }
+.api-reading-flame-bar {
+  position: sticky;
+  z-index: 2;
+  top: 0;
+  display: flex;
+  justify-content: flex-end;
+  pointer-events: none;
+  margin-block: .4rem .35rem;
+}
+.api-reading-flame-bar .animated-flame {
+  border-radius: 20px;
+  padding-inline: 5px;
+  background: var(--panel, #203940);
+  box-shadow: 0 4px 12px #08192136;
+}
+@media(max-width:620px) {
+  .consistency-flame-icon .animated-flame { --flame-box: 58px; }
+  .header-status .animated-flame { --flame-box: 31px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .animated-flame-frame { transition: none; }
+  .animated-flame-frame .animated-flame-shape,
+  .animated-flame-frame .animated-flame-core,
+  .animated-flame-embers i { animation: none; }
+  .animated-flame-embers { display: none; }
+}

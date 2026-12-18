@@ -1,4 +1,5 @@
-import {useEffect, useState, type ReactNode} from "react";
+import {AnimatedFlame} from "./AnimatedFlame";
+import {useEffect, useRef, useState, type ReactNode} from "react";
 import {BookOpen} from "lucide-react";
 import edition from "../data/onbv.json";
 import {readBibleChapter, type BibleChapter} from "../features/bible";
@@ -66,6 +67,28 @@ function ChapterText({blocks, reference}: {blocks: OpenBibleBlock[]; reference: 
    <ol>{notes.map((note, index) => <li key={index}>{note}</li>)}</ol>
   </details>}
  </section>;
+}
+
+function PublicReadingFlame() {
+ const bar = useRef<HTMLDivElement>(null);
+ const [progress, setProgress] = useState(0);
+ useEffect(() => {
+  const element = bar.current;
+  const card = element?.closest("article");
+  const anchor = element?.previousElementSibling;
+  if (!element || !card || !anchor) return;
+  const update = () => {
+   const start = anchor.getBoundingClientRect().bottom;
+   const length = card.getBoundingClientRect().bottom - start - window.innerHeight;
+   if (length > 0) {
+    const step = Math.floor(25 * Math.max(0, Math.min(1, -start / length))) / 25;
+    setProgress(previous => Math.max(previous, step));
+   }
+  };
+  window.addEventListener("scroll", update, {passive: true});
+  return () => window.removeEventListener("scroll", update);
+ }, []);
+ return <div className="api-reading-flame-bar" ref={bar}><AnimatedFlame readingProgress={progress}/></div>;
 }
 
 export function OpenBibleReader() {
@@ -139,6 +162,7 @@ export function OpenBibleReader() {
      </select>
     </label>
    </div>
+   <PublicReadingFlame key={`${translation}:${chapterId}`}/>
    {!status ? <p role="status">Carregando leitura…</p> : status.error ? <div>
     <p role="alert">{status.error}</p>
     <button type="button" onClick={() => setAttempt(value => value + 1)}>Tentar novamente</button>

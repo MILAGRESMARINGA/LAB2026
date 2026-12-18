@@ -1,5 +1,5 @@
 import "./help-center.css";
-import {Flame} from "lucide-react";
+import {AnimatedFlame} from "./AnimatedFlame";
 import {flamePresentation,type FlameStatus,type FlameTiming} from "../domain/flame-presentation";
 
 export function ConsistencyFlame({completedDays,status="active",timing,compact=false}:{completedDays:number;status?:FlameStatus;timing?:FlameTiming;compact?:boolean}){
@@ -10,7 +10,7 @@ export function ConsistencyFlame({completedDays,status="active",timing,compact=f
   <span>Chama Viva<strong>{view.completedDays} {view.completedDays===1?'dia':'dias'}</strong></span>
  </aside>;
  return <section className={"consistency-flame tone-"+view.tone} aria-label={"Chama Viva: "+view.completedDays+" "+dayLabel}>
-  <span className="consistency-flame-icon" aria-hidden="true"><Flame size={view.iconSize} strokeWidth={1.8}/></span>
+  <span className="consistency-flame-icon" aria-hidden="true"><AnimatedFlame days={view.completedDays} ended={status==="failed"} lifeRatio={view.urgency==="normal"?1:.5}/></span>
   <div className="consistency-flame-copy">
    <span className="eyebrow">CHAMA VIVA · CONSTÂNCIA REGISTRADA</span>
    <strong>{view.title}</strong>

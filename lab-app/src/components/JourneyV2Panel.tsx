@@ -7,7 +7,6 @@ import type {BibleProjectResource} from "../domain/bibleproject";
 import {CHAPTERS} from "../domain/canon";
 import {brazilianLeapDayStartAvailable} from "../domain/journey-plan-eligibility";
 import {BibleReader} from "./BibleReader";
-import {ConsistencyFlame} from "./ConsistencyFlame";
 import {
  activateJourneyV2,beginJourneyV2Chapter,confirmJourneyV2Chapter,getJourneyV2Chapters,
  getJourneyV2Checks,loadLatestJourneyV2,startJourneyV2,
@@ -159,7 +158,7 @@ export function JourneyV2Panel({userId,onState,onVideo,onStudy}:Props){
     </div></details>
     {!stageFinished&&!expired&&selected&&!checkedSet.has(selected)&&
      <div className="v2-reading" key={selected}>
-      <BibleReader journeyMode chapterId={selected} onVideo={onVideo} onOpen={beginSelectedChapter} busy={busy} onConfirm={read}/>
+      <BibleReader journeyMode flameDays={game.completed_stages} flameConfirmed={confirmedCount} flameChapterCount={currentTotal} chapterId={selected} onVideo={onVideo} onOpen={beginSelectedChapter} busy={busy} onConfirm={read}/>
      </div>}
     {stageFinished&&<div className="v2-start" role="status">
      <h3><CheckCircle2 size={23}/> Etapa completa!</h3>

@@ -1,5 +1,5 @@
 import {describe,it,expect} from "vitest";
-import {flamePresentation} from "../src/domain/flame-presentation";
+import {flameEnergy,flamePresentation} from "../src/domain/flame-presentation";
 
 describe("visual da Chama Viva",()=>{
  it("altera tamanho e intensidade pelos dias confirmados",()=>{
@@ -39,5 +39,21 @@ describe("visual da Chama Viva",()=>{
   });
   expect(view.urgency).toBe("grace");
   expect(view.title).toContain("alerta");
+ });
+ it("cools and shrinks progressively as lives are lost",()=>{
+  const full=flameEnergy(10,undefined,1);
+  const reduced=flameEnergy(10,undefined,1/3);
+  const lost=flameEnergy(10,undefined,0);
+  expect(full.warmth).toBeGreaterThan(reduced.warmth);
+  expect(reduced.scale).toBeGreaterThan(lost.scale);
+  expect(flameEnergy(10,undefined,1,true).warmth).toBe(0);
+ });
+ it("keeps the reading flame large and warm and grows with scrolling",()=>{
+  const start=flameEnergy(0,0,0);
+  const end=flameEnergy(0,1,0);
+  expect(start.warmth).toBe(1);
+  expect(start.scale).toBeGreaterThan(.75);
+  expect(end.scale).toBeGreaterThan(start.scale);
+  expect(flameEnergy(0,2).scale).toBe(end.scale);
  });
 });

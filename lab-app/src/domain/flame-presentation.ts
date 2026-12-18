@@ -49,3 +49,15 @@ export function flamePresentation(completedDays:number,status:FlameStatus="activ
   urgency
  };
 }
+
+/** Visual energy only. Reading progress never changes the persisted day count or lives. */
+export function flameEnergy(completedDays:number,readingProgress:number|undefined,lifeRatio=1,ended=false){
+ const days=Number.isFinite(completedDays)?Math.max(0,completedDays):0;
+ const growth=Math.min(1,Math.log1p(days)/Math.log(31));
+ const warmth=ended?0:Math.min(1,Math.max(0,Number.isFinite(lifeRatio)?lifeRatio:1));
+ if(readingProgress!==undefined){
+  const progress=Math.min(1,Math.max(0,Number.isFinite(readingProgress)?readingProgress:0));
+  return {warmth:1,scale:.77+growth*.10+progress*.13};
+ }
+ return {warmth,scale:(.58+growth*.42)*(.65+.35*warmth)};
+}
