@@ -1,3 +1,4 @@
+import type {ReadingLifeOffer} from "../domain/journey-rescue";
 import {supabase} from "../lib/supabase";
 import type {GCLeagueEntry,GCGroupSummary,LabRankingEntry} from "./lab-game";
 
@@ -33,6 +34,7 @@ export type JourneyV2State={
  cycle_award?:{cycle_number:number;bonus_xp:number;perfect_constancy:boolean;awarded_at:string}|null;
  best_completed_stages:number;
  remaining_lives_this_month:number;
+ rescue?:ReadingLifeOffer|null;
  server_at:string;
 };
 export type JourneyV2Chapter={day_number:number;slot:number;chapter_id:string};
@@ -55,7 +57,7 @@ function validLength(days:number):JourneyV2Length{
  if(days!==365&&days!==366)throw Error("Plano inválido.");
  return days;
 }
-async function requestV2(rpc:string,args:Record<string,string|number>):Promise<JourneyV2State>{
+async function requestV2(rpc:string,args:Record<string,string|number|boolean>):Promise<JourneyV2State>{
  assertV2ClientEnabled();
  const {data,error}=await supabase!.rpc(rpc,args);
  if(error)throw error;
@@ -74,6 +76,11 @@ export function startJourneyV2(days:JourneyV2Length){
 export function syncJourneyV2(runId:string){
  return requestV2("lab_v2_sync",{p_run:validRunId(runId)});
 }
+export function decideJourneyV2Life(runId:string,offer:ReadingLifeOffer,useLife:boolean){
+ return requestV2("lab_v2_life_action",{
+  p_run:validRunId(runId),p_expired_at:offer.expired_at,p_use_life:useLife,
+ });
+}
 export function activateJourneyV2(runId:string,stage:number){
  return requestV2("lab_v2_activate",{
   p_run:validRunId(runId),p_stage:validStage(stage)
@@ -83,10 +90,11 @@ export function activateJourneyV2(runId:string,stage:number){
 export async function beginJourneyV2Chapter(runId:string,stage:number,chapterId:string):Promise<void>{
  assertV2ClientEnabled();
  if(!/^\d{1,2}:\d{1,3}$/.test(chapterId))throw Error("Capítulo inválido.");
- const {error}=await supabase!.rpc("lab_v2_begin_chapter",{
+ const {data,error}=await supabase!.rpc("lab_v2_begin_chapter",{
   p_run:validRunId(runId),p_stage:validStage(stage),p_chapter:chapterId
  });
  if(error)throw error;
+ if(data?.rescue_required||data?.finished)throw Error("A janela de leitura terminou. Volte à Jornada para consultar o prazo.");
 }
 export function confirmJourneyV2Chapter(runId:string,stage:number,chapterId:string){
  if(!/^\d{1,2}:\d{1,3}$/.test(chapterId))throw Error("Capítulo inválido.");

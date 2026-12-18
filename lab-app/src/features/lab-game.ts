@@ -1,5 +1,9 @@
 import {supabase} from "../lib/supabase";
+import type {ReadingLifeOffer} from "../domain/journey-rescue";
 export type LabGameState={
+ status?:"active"|"failed"|"completed";
+ remaining_lives_this_month?:number;
+ rescue?:ReadingLifeOffer|null;
  run_id:string;day:number;completed_days:number;best_days:number;
  total_xp:number;total_completed_days:number;checked:string[];today:string;
  finished?:boolean;display_name?:string;leaderboard_opt_in?:boolean;
@@ -21,6 +25,7 @@ export async function beginGameChapter(chapterId:string):Promise<LabGameChapterR
  if(!/^\d{1,2}:\d{1,3}$/.test(chapterId))throw Error("Capítulo inválido.");
  const {data,error}=await supabase.rpc("lab_game_begin_chapter",{p_chapter_id:chapterId});
  if(error)throw error;
+ if(data?.rescue_required)throw Error("Tempo expirado. Volte à Jornada para usar uma vida.");
  if(!data||typeof data.minimum_read_seconds!=="number")
   throw Error("O servidor não iniciou a validação da leitura.");
  return data as LabGameChapterReadingStart;
@@ -42,6 +47,13 @@ export async function getGameRanking(groupId:string):Promise<LabRankingEntry[]>{
  const {data,error}=await supabase.rpc("lab_game_group_ranking",{p_group_id:groupId});
  if(error)throw error;
  return (data??[]) as LabRankingEntry[];
+}
+
+export async function decideGameLife(runId:string,offer:ReadingLifeOffer,useLife:boolean):Promise<LabGameState>{
+ if(!supabase)throw Error("Serviço de leitura indisponível.");
+ const {data,error}=await supabase.rpc("lab_game_life_action",{p_run:runId,p_expired_at:offer.expired_at,p_use_life:useLife});
+ if(error)throw Error(error.message);
+ return data as LabGameState;
 }
 
 export async function startNewGameCycle():Promise<LabGameState>{

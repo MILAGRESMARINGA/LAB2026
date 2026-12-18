@@ -12,7 +12,9 @@ begin
  perform set_config('request.jwt.claim.sub',b::text,true);
  perform public.lab_cup('enroll','{"alias":"Lia","country":"BR","state":"RJ","city":"Rio","consent":true}');
  perform set_config('request.jwt.claim.sub',a::text,true);
- insert into lab_cup.quiz_results values(a,lab_cup.today(),5),(b,lab_cup.today(),5);
+ insert into public.lab_game_runs(user_id,started_on)
+ values(a,lab_cup.today()),(b,lab_cup.today());
+ insert into lab_cup.quiz_results(user_id,day,correct) values(a,lab_cup.today(),5),(b,lab_cup.today(),5);
  j:=public.lab_cup('home');
  if j->'me'->>'alias'<>'Rosa' then raise exception 'perfil';end if;
  foreach per in array array['day','week','month','quarter','year','all'] loop

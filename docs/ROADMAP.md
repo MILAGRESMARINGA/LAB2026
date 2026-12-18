@@ -1,5 +1,7 @@
 # LABGAME 2.0 — Roadmap de execução
 
+As regras vigentes de cadastro, resgate de vidas e pontuação da tentativa estão em [Acesso, vidas e placares](ACESSO-VIDAS-E-PLACARES.md). As seções históricas abaixo descrevem as entregas e decisões de cada versão.
+
 Atualização: 11/10/2026. Branch: `lab-rebuild-2026` do repositório `MILAGRESMARINGA/LAB2026`.
 
 **Visão:** aplicativo de leitura bíblica integral em formato de jornada de aprendizagem, com disciplina diária, progressão visual, recorde pessoal, GCs e material de estudo bíblico. Identidade gráfica própria; as telas do Duolingo são inspiração de experiência, não de reprodução de marca ou personagem.

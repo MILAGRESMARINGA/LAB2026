@@ -59,7 +59,7 @@ export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRea
    </TrailButton>:<p className="vt-notice" role="status">{complete?<CheckCircle2 aria-hidden="true"/>:<LockKeyhole aria-hidden="true"/>}{notice}</p>}
    {canRead&&stage===1&&!timing&&<p className="vt-tip">{preview
     ?"Toque em Ler agora para testar sua primeira conquista."
-    :timedRules?"O prazo começa ao ativar a leitura. Confirme cada capítulo ao terminar."
+    :timedRules?"Confirme cada capítulo dentro do prazo da etapa."
     :"Abra a leitura e confirme cada capítulo ao terminar."}</p>}
    {timing&&<JourneyTimer timing={timing}/>}
    {timing?.kind==="grace"&&<p className="vt-tip">Você ainda pode concluir a etapa. A carência reduz o XP desta leitura.</p>}
@@ -70,7 +70,7 @@ export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRea
      <li>Leia e confirme cada capítulo. A etapa termina quando todos estiverem confirmados.</li>
      <li>A próxima etapa abre quando for liberada. Quando houver uma contagem regressiva, ela aparece aqui.</li>
     </ol>
-    {timedRules&&<p>Você tem {CLOCK_RULES.normalHours} horas por etapa ativada e {CLOCK_RULES.graceHours} horas de carência com desconto no XP. Depois da carência, o jogo usa as vidas disponíveis. Você recebe {CLOCK_RULES.monthlyLives} por mês.</p>}
+    {timedRules&&<p>Você tem {CLOCK_RULES.normalHours} horas para concluir a etapa. Quando o tempo termina, cada vida usada concede mais {CLOCK_RULES.lifeExtensionHours} horas na mesma etapa. São {CLOCK_RULES.monthlyLives} vidas por mês.</p>}
    </details>
   </div>
   {!simple&&<ol className="vt-week" aria-label={"Semana "+week} start={start+1}>

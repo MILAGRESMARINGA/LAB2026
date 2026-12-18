@@ -1,0 +1,75 @@
+import {describe,expect,it,vi} from "vitest";
+import {createCpfAccessHandler,type CpfDependencies} from "../supabase/functions/labgame-cpf-access/handler";
+import {brazilianContactPhone,formatCpf,validCpf} from "../src/domain/brazilian-access";
+
+const cpf="52998224725";
+const origin="https://labgame-biblia.vercel.app";
+function mockDependencies(){
+ return {
+  consume:vi.fn(async(..._args:Parameters<CpfDependencies["consume"]>)=>true),
+  prepare:vi.fn(async(..._args:Parameters<CpfDependencies["prepare"]>)=>"opaque-claim"),
+  lookup:vi.fn(async(..._args:Parameters<CpfDependencies["lookup"]>):Promise<string|null>=>"known@example.com"),
+  authenticate:vi.fn(async(..._args:Parameters<CpfDependencies["authenticate"]>):Promise<Awaited<ReturnType<CpfDependencies["authenticate"]>>>=>null),
+  getUser:vi.fn(async(..._args:Parameters<CpfDependencies["getUser"]>):Promise<Awaited<ReturnType<CpfDependencies["getUser"]>>>=>null),
+  linked:vi.fn(async(..._args:Parameters<CpfDependencies["linked"]>)=>false),
+  link:vi.fn(async(..._args:Parameters<CpfDependencies["link"]>)=>true),
+ };
+}
+function request(body:object,headers:Record<string,string>={}){
+ return new Request(origin,{method:"POST",body:JSON.stringify(body),headers:{origin,...headers}});
+}
+describe("CPF e telefone brasileiros",()=>{
+ it("confere os dígitos do CPF e aceita telefone fixo ou celular com DDD",()=>{
+  expect(validCpf(formatCpf(cpf))).toBe(true);
+  expect(validCpf("000.000.000-00")).toBe(false);
+  expect(validCpf("529.982.247-24")).toBe(false);
+  expect(brazilianContactPhone("(44) 3333-9999")).toBe("+554433339999");
+  expect(brazilianContactPhone("+55 (44) 99999-0000")).toBe("+5544999990000");
+  expect(brazilianContactPhone("+1 44 99999-0000")).toBeNull();
+ });
+});
+describe("Edge de acesso por CPF",()=>{
+ it("iguala as respostas para senha errada e CPF desconhecido",async()=>{
+  const deps=mockDependencies(),handle=createCpfAccessHandler(deps);
+  const body={action:"login",cpf,password:"senha incorreta"};
+  const wrongPassword=await handle(request(body));
+  deps.lookup.mockResolvedValueOnce(null);
+  const unknownCpf=await handle(request(body));
+  expect(wrongPassword.status).toBe(401);
+  expect(unknownCpf.status).toBe(401);
+  expect(await wrongPassword.text()).toEqual(await unknownCpf.text());
+  expect(deps.authenticate).toHaveBeenNthCalledWith(2,expect.stringMatching(/@invalid\.example$/),body.password);
+ });
+ it("retorna apenas os tokens da sessão autenticada",async()=>{
+  const deps=mockDependencies();
+  deps.authenticate.mockResolvedValue({accessToken:"access",refreshToken:"refresh"});
+  const res=await createCpfAccessHandler(deps)(request({action:"login",cpf,password:"senha correta"}));
+  expect(await res.json()).toEqual({accessToken:"access",refreshToken:"refresh"});
+  expect(res.headers.get("cache-control")).toBe("no-store");
+ });
+ it("nega RPC de autenticação quando a janela de tentativas se esgota",async()=>{
+  const deps=mockDependencies();deps.consume.mockResolvedValue(false);
+  const res=await createCpfAccessHandler(deps)(request({action:"login",cpf,password:"senha"},
+   {"x-forwarded-for":"198.51.100.1,203.0.113.2"}));
+  expect(res.status).toBe(429);
+  expect(deps.consume).toHaveBeenCalledWith("login",cpf,null);
+  expect(deps.lookup).not.toHaveBeenCalled();
+ });
+ it("responde com comprovante opaco para cadastro por confirmação de e-mail",async()=>{
+  const deps=mockDependencies();
+  const res=await createCpfAccessHandler(deps)(request({action:"prepare_registration",cpf,email:" A@Example.com ",phone:"(44) 99999-9999"},
+   {"x-forwarded-for":"198.51.100.2"}));
+  expect(await res.json()).toEqual({signupToken:"opaque-claim"});
+  expect(deps.consume).toHaveBeenCalledWith("prepare_registration",cpf,"198.51.100.2");
+  expect(deps.prepare).toHaveBeenCalledWith(cpf,"a@example.com","+5544999999999");
+ });
+ it("só vincula CPF para a identidade confirmada na sessão",async()=>{
+  const deps=mockDependencies(),handle=createCpfAccessHandler(deps);
+  const body={action:"link",cpf,userId:"ignored"};
+  expect((await handle(request(body))).status).toBe(401);
+  expect(deps.link).not.toHaveBeenCalled();
+  deps.getUser.mockResolvedValueOnce({id:"verified-owner",email_confirmed_at:"2026-01-01"});
+  expect((await handle(request(body,{authorization:"Bearer verified-token"}))).status).toBe(200);
+  expect(deps.link).toHaveBeenCalledWith("verified-owner",cpf);
+ });
+});

@@ -12,7 +12,7 @@ describe("P0 — cadastro existente não promete e-mail novo",()=>{
  });
  it("evita declarar envio garantido na abertura de cadastro",()=>{
   const html=renderToStaticMarkup(createElement(AccountAccess,{initialMode:"signup"}));
-  expect(html).toContain("Criar minha conta");
+  expect(html).toContain("Qual é seu nome?");
   expect(html).not.toContain("E-mail enviado!");
  });
 });

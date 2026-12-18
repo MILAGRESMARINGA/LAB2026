@@ -1,0 +1,17 @@
+.journey-rescue-dialog{
+ width:min(calc(100% - 1.5rem),28rem);
+ max-height:calc(100dvh - 1.5rem);
+ overflow:auto;padding:1.4rem;
+ border:2px solid #a8d96a;border-radius:1rem;
+ background:#132c39;color:#f1f9ed;
+}
+.journey-rescue-dialog::backdrop{background:#071218cc}
+.journey-rescue-dialog>svg{color:#c3f066}
+.journey-rescue-dialog h2{margin:.5rem 0}
+.journey-rescue-dialog p{line-height:1.52}
+.journey-rescue-dialog button{width:100%;margin:.25rem 0;min-height:44px;white-space:normal}
+
+.game-app[data-theme="day"] .journey-rescue-dialog{
+ background:#f2f9e9;color:#153839;
+}
+.game-app[data-theme="day"] .journey-rescue-dialog>svg{color:#556c25}

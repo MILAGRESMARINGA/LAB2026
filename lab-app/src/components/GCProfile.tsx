@@ -5,9 +5,9 @@ import {combinedMilestone,groupMilestones} from "../domain/progression-v3";
 import {getGameRanking,loadGroupSummary,type GCGroupSummary,type LabRankingEntry} from "../features/lab-game";
 import {getV2FairGroupScorecard,getV2GroupRanking,getV2GroupSummary,type V2FairGroupScorecard} from "../features/journey-v2";
 import type {ReadingGroup} from "../features/groups";
-type Props={group:ReadingGroup;userId:string;personalXp?:number|null;onPersonalProfile:()=>void};
+type Props={group:ReadingGroup;userId:string;personalXp?:number|null;v2?:boolean;onPersonalProfile:()=>void};
 const errorText=(e:unknown)=>e instanceof Error?e.message:"Não foi possível abrir o perfil do GC";
-export function GCProfile({group,userId,personalXp,onPersonalProfile}:Props){
+export function GCProfile({group,userId,personalXp,v2=false,onPersonalProfile}:Props){
  const [summary,setSummary]=useState<GCGroupSummary|null>(null);
  const [fairScore,setFairScore]=useState<V2FairGroupScorecard|null>(null);
  const [ranking,setRanking]=useState<LabRankingEntry[]>([]);
@@ -16,7 +16,6 @@ export function GCProfile({group,userId,personalXp,onPersonalProfile}:Props){
  const refresh=useCallback(async()=>{
   setLoading(true);setError("");
   try{
-   const v2=import.meta.env.VITE_LAB_V2_READY==="true";
    const [info,people]=await Promise.all([
     v2?getV2GroupSummary(group.id):loadGroupSummary(group.id),
     v2?getV2GroupRanking(group.id):getGameRanking(group.id)
@@ -29,7 +28,7 @@ export function GCProfile({group,userId,personalXp,onPersonalProfile}:Props){
    setSummary(info);setRanking(people);setFairScore(nextFairScore);
   }catch(e){setSummary(null);setRanking([]);setFairScore(null);setError(errorText(e))}
   finally{setLoading(false)}
- },[group.id]);
+ },[group.id,v2]);
  useEffect(()=>{void refresh()},[refresh]);
  const percent=Number(summary?.compliance_pct??0);
  const achievementSource=summary?{consentingMembers:summary.consenting_members,completedMemberDays7:summary.completed_member_days_7,compliancePct:percent}:null;
@@ -77,14 +76,14 @@ export function GCProfile({group,userId,personalXp,onPersonalProfile}:Props){
   <div className="gc-profile-ranking">
    <span className="eyebrow">CLASSIFICAÇÃO INDIVIDUAL NO GC</span>
    <h3>Ranking dos leitores</h3>
-   <p className="muted">Ordem: melhor sequência → dias concluídos → XP da tentativa atual (sem acumular tentativas anteriores na V2). Só aparecem participantes que ativaram a participação no ranking.</p>
+   <p className="muted">Classificação por XP da tentativa atual, com dias concluídos como critério de desempate. Participam os leitores que deram consentimento no perfil.</p>
    {loading?<p className="muted">Carregando as classificações...</p>:ranking.length===0?<p className="muted">Ainda não há participantes que autorizaram aparecer neste ranking. Ative essa opção no seu perfil pessoal.</p>:
     <div className="gc-profile-people">{ranking.slice(0,RANKING_LIMIT).map((entry,index)=><div className="gc-profile-person" key={index}>
      <strong className="gc-profile-rank">#{index+1}</strong>
      <span className="gc-profile-reader">{entry.participant}</span>
      <div className="gc-profile-person-stats">
-      <span><Flame size={14}/>{entry.best_days} dias</span>
-      <span><BookOpen size={14}/>{entry.completed_days} dias totais</span>
+      <span><Flame size={14}/>Recorde de {entry.best_days} dias</span>
+      <span><BookOpen size={14}/>{entry.completed_days} dias nesta tentativa</span>
       <span><Award size={14}/>{entry.total_xp} XP</span>
      </div>
     </div>)}</div>}

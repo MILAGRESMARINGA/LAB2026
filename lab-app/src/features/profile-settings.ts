@@ -71,6 +71,14 @@ export async function loadMemberSettings():Promise<{profile:MemberProfile;notifi
   )}
  };
 }
+/** Take the city and UF from the reader's own profile for the church directory. */
+export async function loadMemberCity():Promise<{city:string;state:string}>{
+ const user=await getAuthenticatedUser();
+ const {data,error}=await supabase!.from("lab_member_profiles")
+  .select("city,state_code").eq("user_id",user.id).maybeSingle();
+ failOnError(error);
+ return {city:data?.city??"",state:data?.state_code??""};
+}
 /** Read only notice preferences; used on the Journey without loading sensitive profile fields. */
 export async function loadNoticePreferencesOnly():Promise<NoticePreferences>{
  const u=await getAuthenticatedUser();

@@ -10,8 +10,8 @@ type Props={
 const COPY:Record<JourneyNoticeKind,{title:string;message:string;button:string;icon:"bell"|"clock"|"flame"}>={
  reading:{title:"Um dia de cada vez",message:"Sua etapa de leitura está disponível. Continue quando for um bom momento para você.",button:"ABRIR LEITURA",icon:"bell"},
  closing:{title:"Sua janela diária está perto do fim",message:"O prazo normal se encerra em até duas horas. Se puder, retome a leitura pela Jornada.",button:"CONTINUAR LEITURA",icon:"clock"},
- grace:{title:"Sua chama precisa de cuidado",message:"O prazo normal passou e a janela de carência está aberta. Confira a etapa e continue sua leitura.",button:"RETOMAR LEITURA",icon:"flame"},
- late:{title:"Sua etapa está atrasada",message:"A janela e a carência passaram. Abra a Jornada para consultar as opções de recuperação e retomar seu ritmo.",button:"VER JORNADA",icon:"flame"}
+ grace:{title:"Sua chama precisa de cuidado",message:"Confira na Jornada o prazo disponível para continuar a leitura.",button:"RETOMAR LEITURA",icon:"flame"},
+ late:{title:"Sua etapa está atrasada",message:"O prazo terminou. Abra a Jornada para consultar as opções de resgate.",button:"VER JORNADA",icon:"flame"}
 };
 function seen(key:string):boolean{
  try{if(window.localStorage.getItem(key))return true}catch{/* private browsing */}

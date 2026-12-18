@@ -57,15 +57,17 @@ describe("Cadastro e login reais do LABGAME",()=>{
   expect(authErrorMessage(new Error("Email not confirmed"))).toContain("Confirme");
   expect(authErrorMessage(new Error("rate limit exceeded"))).toContain("Aguarde");
  });
- it("mostra um cadastro curto e conserva o destino do login",()=>{
+ it("começa pelo nome e conserva o destino do login",()=>{
   const signup=renderToStaticMarkup(createElement(AccountAccess,{initialMode:"signup",destination:"seu perfil"}));
-  expect(signup).toContain("Criar minha conta");
-  expect(signup).not.toContain("Confirme a senha");
-  expect(signup).toContain('autoComplete="new-password"');
+  expect(signup).toContain("Qual é seu nome?");
+  expect(signup).toContain("Etapa 1 de 6");
+  expect(signup).not.toContain('name="password"');
+  expect(signup).not.toContain('name="email"');
   const login=renderToStaticMarkup(createElement(AccountAccess,{initialMode:"login",destination:"seus grupos"}));
   expect(login).toContain("Entrar no LABGAME");
   expect(login).toContain("Esqueci minha senha");
   expect(login).toContain("Criar conta");
+  expect(login).toContain("Entrar com e-mail");
   expect(login).toContain("seus grupos");
  });
 });

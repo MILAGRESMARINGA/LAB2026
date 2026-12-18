@@ -7,10 +7,10 @@ import type {ReadingGroup} from "../features/groups";
 import {loadNoticePreferencesOnly} from "../features/profile-settings";
 import {gcAggregateNoticeStorageKey,GC_AGGREGATE_NOTICE_COPY,saoPauloWeekStart,shouldShowGcAggregateNotice} from "../domain/notification-period";
 
-type Props={userId:string;groups:ReadingGroup[];onGroupsChange:()=>Promise<void>};
-const leagueRequest=()=>import.meta.env.VITE_LAB_V2_READY==="true"?getV2GCLeague():getGCLeague();
+type Props={userId:string;groups:ReadingGroup[];v2?:boolean;onGroupsChange:()=>Promise<void>};
+const leagueRequest=(v2:boolean)=>v2?getV2GCLeague():getGCLeague();
 const errorText=(e:unknown)=>e instanceof Error?e.message:"Erro ao carregar a liga";
-export function GCLeague({userId,groups,onGroupsChange}:Props){
+export function GCLeague({userId,groups,v2=false,onGroupsChange}:Props){
  const [groupPage,turnGroup]=useState(0);
  const [rankPage,turnRank]=useState(0);
  const pager=(total:number,page:number,turn:(page:number)=>void)=>total>3&&<nav aria-label="Páginas da liga" className="rank-pager">
@@ -42,16 +42,16 @@ export function GCLeague({userId,groups,onGroupsChange}:Props){
  const load=async()=>{
   if(!participating){setRows([]);return}
   setBusy(true);setMessage("");
-  try{setRows(await leagueRequest())}
+  try{setRows(await leagueRequest(v2))}
   catch(e){setRows([]);setMessage(errorText(e))}
   finally{setBusy(false)}
  };
  useEffect(()=>{
   if(!participating){setRows([]);return}
   let active=true;
-  void leagueRequest().then(data=>{if(active)setRows(data)}).catch(e=>{if(active)setMessage(errorText(e))});
+  void leagueRequest(v2).then(data=>{if(active)setRows(data)}).catch(e=>{if(active)setMessage(errorText(e))});
   return()=>{active=false};
- },[participating,groups.map(g=>g.id+":"+g.competition_opt_in).join("|")]);
+ },[participating,v2,groups.map(g=>g.id+":"+g.competition_opt_in).join("|")]);
  const toggle=async(id:string,opt:boolean)=>{
   setBusy(true);setMessage("");
   try{

@@ -33,19 +33,19 @@ describe('Mapa único, contexto e calendário',()=>{
   expect(html.match(/data-trail-day=/g)).toHaveLength(7);
   expect(html).not.toContain('Dia de teste');
  });
- it('separa a regra anterior da nova e não apresenta um relógio inventado',()=>{
+ it('aplica a regra de resgate a ambos os planos e evita mostrar um relógio sem prazo',()=>{
   const old=renderToStaticMarkup(createElement(JourneyRules,{mode:'legacy'}));
-  expect(old).toContain('regulamento anterior');expect(old).not.toContain('role="timer"');
+  expect(old).toContain('mantém o plano original');expect(old).not.toContain('role="timer"');
   const fresh=renderToStaticMarkup(createElement(JourneyRules,{mode:'v2'}));
   expect(fresh).toContain('Relógio ainda não iniciado');expect(fresh).toContain('3 / 3');
-  expect(fresh).toContain('3 XP');expect(fresh).toContain('6 XP');
+  expect(fresh).toContain('Jesus, me salva');expect(fresh).toContain('Você confirma cada resgate');
  });
- it('mostra o prazo e a carência sem liberar a próxima etapa cedo',()=>{
+ it('mostra a expiração e mantém a próxima etapa no horário previsto',()=>{
   const base={status:'active',activated_at:'2026-10-22T12:00:00Z',normal_deadline_at:'2026-10-23T12:00:00Z',grace_deadline_at:'2026-10-23T18:00:00Z',remaining_lives_this_month:2} as JourneyV2State;
   const normal=renderToStaticMarkup(createElement(JourneyRules,{mode:'v2',game:base,now:Date.parse('2026-10-22T13:00:00Z')}));
   expect(normal).toContain('23:00:00');expect(normal).toContain('2 / 3');
-  const grace=renderToStaticMarkup(createElement(JourneyRules,{mode:'v2',game:base,now:Date.parse('2026-10-23T14:00:00Z')}));
-  expect(grace).toContain('Carência restante');expect(grace).toContain('04:00:00');
+  const expired=renderToStaticMarkup(createElement(JourneyRules,{mode:'v2',game:base,now:Date.parse('2026-10-23T14:00:00Z')}));
+  expect(expired).toContain('Tempo expirado');expect(expired).not.toContain('role="timer" aria-label="Relógio da leitura"><div><b>Carência');
   const wait=renderToStaticMarkup(createElement(JourneyRules,{mode:'v2',game:{...base,completed_at:'2026-10-22T13:00:00Z',next_eligible_at:'2026-10-23T12:00:00Z'},now:Date.parse('2026-10-22T14:00:00Z')}));
   expect(wait).toContain('Próxima etapa em');expect(wait).toContain('22:00:00');
  });

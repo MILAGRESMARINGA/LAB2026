@@ -2,13 +2,15 @@ import {useEffect,useRef,useState} from "react";
 import type {ReactNode} from "react";
 import {setGCCompetition} from "../features/lab-game";
 import {cup} from "../features/cup";
+import type {VerifiedChurch as ChurchResult} from "../features/church-directory";
+import {loadMemberCity} from "../features/profile-settings";
+import {ChurchCitySearch} from "./ChurchCitySearch";
 import "./cup-church.css";
 
 const roles={pastor:"Pastor ou gestor",coordinator:"Coordenador",leader:"Líder de grupo",member:"Participante"};
 type Role=keyof typeof roles;
 type Member={id:string;label:string;role:Role;available:boolean};
 type Item={id:string;label:string;name?:string;location?:string};
-type ChurchResult={id:string;name:string;city:string;neighborhood:string;pastor:string;state?:string};
 type JoinedGroup={id:string;name:string;church:string|null;role:string};
 type Group={church_name?:string;coleader?:string;co_candidates?:string[];id:string;name:string;mine:boolean;count:number;linked:boolean;pending:boolean;protocol:string|null;owner:string|null;coordinator:string|null;league:boolean;owner_approved:boolean;can_edit:boolean;can_manage:boolean;can_transfer:boolean;location:string;archive_request:string|null};
 type Archive={id:string;name:string;count:number;at:string};
@@ -95,6 +97,8 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
  const [focusedGroup,setFocusedGroup]=useState(initialGroup);
  const [linked,setLinked]=useState(false);
  const [search,setSearch]=useState("");
+ const [searchCity,setSearchCity]=useState("");
+ const [searchState,setSearchState]=useState("");
  const [churchName,setChurchName]=useState("");
  const [results,setResults]=useState<ChurchResult[]>();
  const [label,setLabel]=useState("");
@@ -107,6 +111,17 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
  const [filter,setFilter]=useState("");
  const [share,setShare]=useState<Share>();
  const pending=useRef(false);
+ const canFindChurch=Boolean(tab==="church"&&home&&!home.church&&!home.pending);
+ useEffect(()=>{
+  if(!canFindChurch)return;
+  let active=true;
+  void loadMemberCity().then(location=>{
+   if(!active)return;
+   setSearchCity(current=>current||location.city);
+   setSearchState(current=>current||location.state);
+  }).catch(()=>{}); // Manual city search remains available.
+  return()=>{active=false};
+ },[canFindChurch]);
  useEffect(()=>{
   let live=true;
   setError("");
@@ -344,6 +359,14 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
       <Pages items={results} empty="Nenhuma igreja encontrada. Tente parte do nome." render={c=><><strong>{c.name}</strong><small>{[c.city,c.state,c.neighborhood,c.pastor&&"Pr. "+c.pastor].filter(Boolean).join(" · ")}</small>
        <button type="button" disabled={label.trim().length<2} onClick={()=>request(c.id)}>Solicitar ingresso</button></>}/>
      </>}
+     <details className="cg-city-search"><summary>Buscar por cidade e UF</summary>
+      <div className="cg-city-fields">
+       <label>Cidade<input maxLength={100} value={searchCity} onChange={e=>setSearchCity(e.target.value)}/></label>
+       <label>UF<input maxLength={2} value={searchState} onChange={e=>setSearchState(e.target.value.toUpperCase())}/></label>
+      </div>
+      <ChurchCitySearch city={searchCity} state={searchState} selectLabel="Solicitar ingresso"
+       selectionDisabled={label.trim().length<2} onSelect={church=>request(church.id)}/>
+     </details>
      {home.direct_registration&&registration}
     </>)}
    {tab==="create"&&home.reading_groups_enabled&&<>

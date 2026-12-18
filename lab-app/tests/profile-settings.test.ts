@@ -7,7 +7,7 @@ const {getUser,upsert,from,rpc}=vi.hoisted(()=>({
 vi.mock("../src/lib/supabase",()=>({supabase:{auth:{getUser},from,rpc}}));
 vi.mock("../src/features/auth",()=>({signIn:vi.fn(),signOut:vi.fn()}));
 import {
- saveNoticePreferences,saveMemberProfile,resetAllJourneyData,
+ saveNoticePreferences,saveMemberProfile,loadMemberCity,resetAllJourneyData,
  EMPTY_MEMBER_PROFILE,DEFAULT_NOTICES,clearReligiousDetails
 } from "../src/features/profile-settings";
 import {ProfileSettings} from "../src/components/ProfileSettings";
@@ -34,7 +34,9 @@ describe("Configurações privadas LABGAME",()=>{
   expect(html).toContain("E-mails automáticos ainda não estão disponíveis");
   expect(html).toContain("Zerar toda a minha jornada");
   expect(html).toContain("Excluir minha conta definitivamente");
-  expect(html).toContain("Documentos (CPF/RG)");
+  expect(html).toContain("CPF de acesso");
+  expect(html).toContain("Buscar igrejas da cidade");
+  expect(html).toContain("Endereço <small>(opcional)</small>");
  });
  it("notificações desligadas anulam todos os canais e categorias no banco",async()=>{
   await saveNoticePreferences({
@@ -62,6 +64,16 @@ describe("Configurações privadas LABGAME",()=>{
   expect(saved.enabled).toBe(true);
   expect(saved.in_app_popup).toBe(true);
   expect(saved.email).toBe(true);
+ });
+ it("lê só cidade e UF do usuário autenticado para localizar igrejas",async()=>{
+  const maybeSingle=vi.fn().mockResolvedValue({data:{city:"Maringá",state_code:"PR"},error:null});
+  const eq=vi.fn().mockReturnValue({maybeSingle});
+  const select=vi.fn().mockReturnValue({eq});
+  from.mockReturnValue({select});
+  await expect(loadMemberCity()).resolves.toEqual({city:"Maringá",state:"PR"});
+  expect(from).toHaveBeenCalledWith("lab_member_profiles");
+  expect(select).toHaveBeenCalledWith("city,state_code");
+  expect(eq).toHaveBeenCalledWith("user_id","member-one");
  });
  it("grava dados ministeriais apenas com consentimento explícito",async()=>{
   await saveMemberProfile({...EMPTY_MEMBER_PROFILE,church_name:"Igreja Exemplo"},true);
