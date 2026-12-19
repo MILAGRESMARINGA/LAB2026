@@ -3,11 +3,11 @@ import {act,createElement} from "react";
 import {createRoot} from "react-dom/client";
 import {afterEach,beforeEach,describe,expect,it,vi} from "vitest";
 
-const {invoke,rpc,signInWithPassword,resetPasswordForEmail,setSession,verifyOtp}=vi.hoisted(()=>({
- invoke:vi.fn(),rpc:vi.fn(),signInWithPassword:vi.fn(),resetPasswordForEmail:vi.fn(),setSession:vi.fn(),verifyOtp:vi.fn(),
+const {invoke,rpc,setSession}=vi.hoisted(()=>({
+ invoke:vi.fn(),rpc:vi.fn(),setSession:vi.fn(),
 }));
 vi.mock("../src/lib/supabase",()=>({
- supabase:{rpc,auth:{signInWithPassword,resetPasswordForEmail,setSession,verifyOtp},functions:{invoke}},
+ supabase:{rpc,auth:{setSession},functions:{invoke}},
 }));
 import {AccountAccess} from "../src/components/AccountAccess";
 import {RequiredCpf} from "../src/components/RequiredCpf";
@@ -43,53 +43,57 @@ describe("Cadastro em etapas e acesso por CPF",()=>{
   act(()=>button.click());
  }
  it("pede CPF e e-mail antes de permitir o formulário de cadastro",async()=>{
-  invoke.mockResolvedValueOnce({data:{challenge:"contact"}})
+  invoke.mockResolvedValueOnce({data:{exists:false}})
+   .mockResolvedValueOnce({data:{challenge:"contact"}})
    .mockResolvedValueOnce({data:{outcome:"registration",registrationToken:"verified"}})
-   .mockResolvedValueOnce({data:{created:true}});
-  signInWithPassword.mockResolvedValue({data:{session:{}}});
+   .mockResolvedValueOnce({data:{created:true}})
+   .mockResolvedValueOnce({data:{accessToken:"access",refreshToken:"refresh"}});
+  setSession.mockResolvedValue({data:{session:{}}});
   act(()=>root.render(createElement(AccountAccess,{initialMode:"signup"})));
   expect([...host.querySelectorAll("input")].map(input=>input.name)).toEqual(["cpf"]);
   fill("cpf","11111111111");await submit();
   expect(host.querySelector("[role=alert]")?.textContent).toMatch(/CPF válido/);
+  expect(invoke).not.toHaveBeenCalled();
   fill("cpf","52998224725");await submit();
   expect([...host.querySelectorAll("input")].map(input=>input.name)).toEqual(["email"]);
-  expect(invoke).not.toHaveBeenCalled();
+  expect(invoke).toHaveBeenLastCalledWith("labgame-cpf-access",{body:{action:"check_cpf",cpf:"52998224725"}});
   fill("email","leitor@example.com");await submit();
   expect(invoke).toHaveBeenLastCalledWith("labgame-cpf-access",{body:{
    action:"start_contact",cpf:"52998224725",email:"leitor@example.com",
   }});
   expect(host.querySelector("input")?.name).toBe("otp");
   expect(host.textContent).toContain("Etapa 3 de 4");
-  expect(host.textContent).toContain("l•••@example.com");
+  expect(host.textContent).toContain("l***@example.com");
   fill("otp","12345678");await submit();
   expect(invoke).toHaveBeenLastCalledWith("labgame-cpf-access",{body:{action:"verify_contact",challenge:"contact",code:"12345678"}});
   expect([...host.querySelectorAll("input")].map(input=>input.name)).toEqual(["name","tel","password"]);
   fill("name","Pessoa Leitora");fill("tel","(44) 99999-9999");fill("password","Leitura123");
   await submit();
-  expect(invoke).toHaveBeenLastCalledWith("labgame-cpf-access",{body:{
+  expect(invoke).toHaveBeenCalledWith("labgame-cpf-access",{body:{
    action:"finish_registration",cpf:"52998224725",phone:"+5544999999999",email:"leitor@example.com",
    name:"Pessoa Leitora",password:"Leitura123",mode:"individual",registrationToken:"verified",
   }});
  });
- it.each(["Entrar","Recuperar senha"])("identifica a conta existente após confirmar o e-mail e permite %s",async(action)=>{
-  vi.useFakeTimers();
-  invoke.mockResolvedValueOnce({data:{challenge:"old"}})
-   .mockResolvedValueOnce({data:{challenge:"fresh"}})
-   .mockResolvedValueOnce({data:{outcome:"existing"}});
+ it.each(["Entrar","Recuperar senha"])("bloqueia na primeira etapa e oferece %s com o CPF preenchido",async(action)=>{
+  invoke.mockResolvedValueOnce({data:{exists:true}});
+  act(()=>root.render(createElement(AccountAccess,{initialMode:"signup"})));
+  fill("cpf","52998224725");await submit();
+  expect(invoke).toHaveBeenCalledOnce();
+  expect(host.textContent).toContain("Este CPF já tem cadastro no LABGAME");
+  expect(host.querySelector("input")).toBeNull();
+  expect([...host.querySelectorAll(".access-content button")].map(button=>button.textContent)).toEqual(["Entrar","Recuperar senha"]);
+  click(action);
+  const identifier=host.querySelector<HTMLInputElement>(action==="Entrar"?'[name="username"]':'[name="cpf"]');
+  expect(identifier?.value).toBe("529.982.247-25");
+ });
+ it("permanece na etapa de e-mail quando o servidor indica que já está em uso",async()=>{
+  invoke.mockResolvedValueOnce({data:{exists:false}})
+   .mockResolvedValueOnce({error:{context:Response.json({reason:"existing_email"},{status:409})}});
   act(()=>root.render(createElement(AccountAccess,{initialMode:"signup"})));
   fill("cpf","52998224725");await submit();
   fill("email","leitor@example.com");await submit();
-  expect(host.textContent).not.toContain("Este e-mail já tem uma conta");
-  await act(async()=>{vi.advanceTimersByTime(60_000)});
-  expect(host.querySelector<HTMLInputElement>('[name="otp"]')?.disabled).toBe(true);
-  await act(async()=>{click("Solicitar novo código")});
-  fill("otp","12345678");await submit();
-  expect(invoke).toHaveBeenLastCalledWith("labgame-cpf-access",{body:{action:"verify_contact",challenge:"fresh",code:"12345678"}});
-  expect(host.textContent).toContain("Este e-mail já tem uma conta");
-  expect(host.querySelector("input")).toBeNull();
-  click(action);
-  const identifier=host.querySelector<HTMLInputElement>(action==="Entrar"?'[name="username"]':'[name="email"]');
-  expect(identifier?.value).toBe("leitor@example.com");
+  expect(host.querySelector("[role=alert]")?.textContent).toContain("Este e-mail já está em uso");
+  expect([...host.querySelectorAll("input")].map(input=>input.name)).toEqual(["email"]);
  });
  it("leva o CPF entre primeiro acesso e login sem consultar o cadastro",()=>{
   act(()=>root.render(createElement(AccountAccess)));
@@ -97,31 +101,32 @@ describe("Cadastro em etapas e acesso por CPF",()=>{
   click("Primeiro acesso");
   expect(host.querySelector<HTMLInputElement>('[name="cpf"]')?.value).toBe("529.982.247-25");
   fill("cpf","11144477735");
-  click("Entrar com meu CPF");
+  click("Já tenho conta. Entrar");
   expect(host.querySelector<HTMLInputElement>('[name="username"]')?.value).toBe("111.444.777-35");
   expect(invoke).not.toHaveBeenCalled();
  });
- it("abre a recuperação no primeiro passo sem iniciar o cadastro ou enviar código",()=>{
-  act(()=>root.render(createElement(AccountAccess,{initialMode:"signup"})));
+ it("pede CPF e celular antes de mostrar uma dica de e-mail",async()=>{
+  invoke.mockResolvedValueOnce({data:{maskedEmail:"l***@example.com"}});
+  act(()=>root.render(createElement(AccountAccess)));
+  click("Esqueci meu e-mail");
   fill("cpf","52998224725");
-  click("Recuperar senha");
-  expect(host.querySelector("h1")?.textContent).toBe("Recuperar senha");
-  expect([...host.querySelectorAll("input")].map(input=>input.name)).toEqual(["email"]);
-  expect(invoke).not.toHaveBeenCalled();
-  expect(resetPasswordForEmail).not.toHaveBeenCalled();
+  fill("tel","(44) 99999-9999");
+  await submit();
+  expect(invoke).toHaveBeenCalledWith("labgame-cpf-access",{body:{action:"email_hint",cpf:"52998224725",phone:"+5544999999999"}});
+  expect(host.textContent).toContain("l***@example.com");
+  expect(host.textContent).not.toContain("leitor@example.com");
  });
- it("entra com CPF, celular e e-mail no mesmo campo",async()=>{
+ it("entra com CPF e e-mail pelo mesmo endpoint protegido",async()=>{
   invoke.mockResolvedValue({data:{accessToken:"access",refreshToken:"refresh"}});
   setSession.mockResolvedValue({data:{session:{}}});
-  signInWithPassword.mockResolvedValue({data:{session:{}}});
   act(()=>root.render(createElement(AccountAccess)));
   fill("username","52998224725");fill("password","Leitura123");await submit();
   expect(invoke).toHaveBeenCalledWith("labgame-cpf-access",{body:{action:"login",identifier:"52998224725",password:"Leitura123"}});
   expect(setSession).toHaveBeenCalledWith({access_token:"access",refresh_token:"refresh"});
   fill("username","(44) 99999-9999");await submit();
-  expect(invoke).toHaveBeenLastCalledWith("labgame-cpf-access",{body:{action:"login",identifier:"+5544999999999",password:"Leitura123"}});
+  expect(invoke).toHaveBeenCalledTimes(1);
   fill("username","legado@example.com");fill("password","Leitura123");await submit();
-  expect(signInWithPassword).toHaveBeenCalledWith({email:"legado@example.com",password:"Leitura123"});
+  expect(invoke).toHaveBeenLastCalledWith("labgame-cpf-access",{body:{action:"login",identifier:"legado@example.com",password:"Leitura123"}});
  });
  it("exige o CPF na primeira entrada da conta antiga e mantém a sessão existente",async()=>{
   rpc.mockResolvedValue({data:false});
@@ -140,26 +145,27 @@ describe("Cadastro em etapas e acesso por CPF",()=>{
  });
  it("expira o código de recuperação após 60 segundos e exige uma nova solicitação",async()=>{
   vi.useFakeTimers();
-  resetPasswordForEmail.mockResolvedValue({error:null});
-  verifyOtp.mockResolvedValue({error:new Error("Código inválido")});
+  invoke.mockResolvedValueOnce({data:{challenge:"first",maskedEmail:"l***@example.com"}})
+   .mockResolvedValueOnce({error:{context:Response.json({reason:"invalid"},{status:400})}})
+   .mockResolvedValueOnce({data:{challenge:"second",maskedEmail:"l***@example.com"}});
   act(()=>root.render(createElement(AccountAccess)));
-  fill("username","leitor@example.com");
+  fill("username","52998224725");
   click("Esqueci minha senha");
   await submit();
-  expect(resetPasswordForEmail).toHaveBeenCalledTimes(1);
-  expect(resetPasswordForEmail).toHaveBeenCalledWith("leitor@example.com",expect.anything());
-  fill("otp","123456");
+  expect(invoke).toHaveBeenCalledWith("labgame-cpf-access",{body:{action:"start_recovery",cpf:"52998224725"}});
+  expect(host.textContent).toContain("l***@example.com");
+  fill("otp","12345678");
   await act(async()=>{vi.advanceTimersByTime(59_000)});
   await submit();
-  expect(verifyOtp).toHaveBeenCalledOnce();
-  expect(verifyOtp).toHaveBeenCalledWith({email:"leitor@example.com",token:"123456",type:"recovery"});
+  expect(invoke).toHaveBeenCalledTimes(2);
+  expect(invoke).toHaveBeenLastCalledWith("labgame-cpf-access",{body:{action:"verify_recovery",challenge:"first",code:"12345678"}});
   await act(async()=>{vi.advanceTimersByTime(1_000)});
   expect(host.textContent).toContain("Código expirado");
   expect(host.querySelector<HTMLInputElement>('[name="otp"]')?.disabled).toBe(true);
   await submit();
-  expect(verifyOtp).toHaveBeenCalledOnce();
+  expect(invoke).toHaveBeenCalledTimes(2);
   await act(async()=>{click("Solicitar novo código")});
-  expect(resetPasswordForEmail).toHaveBeenCalledTimes(2);
+  expect(invoke).toHaveBeenCalledTimes(3);
   expect(host.querySelector<HTMLInputElement>('[name="otp"]')?.value).toBe("");
   expect(host.querySelector<HTMLInputElement>('[name="otp"]')?.disabled).toBe(false);
  });

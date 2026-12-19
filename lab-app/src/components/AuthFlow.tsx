@@ -26,7 +26,6 @@ export function AuthFlow({route}:{route:Exclude<AuthRoute,"none">}){
  const [reveal,setReveal]=useState(false);
  const [working,setWorking]=useState(false);
  const [updated,setUpdated]=useState(false);
- const [userEmail,setUserEmail]=useState("");
 
  useEffect(()=>{
   let active=true;
@@ -65,7 +64,6 @@ export function AuthFlow({route}:{route:Exclude<AuthRoute,"none">}){
     const {data:userData,error:userError}=await supabase.auth.getUser();
     if(userError||!userData.user)throw userError||new Error("Sessão inválida.");
     if(!active)return;
-    setUserEmail(userData.user.email||"");
     setStatus(route==="reset"?"recovery":"confirmed");
     // Strip one-time tokens only after Supabase consumes them.
     window.history.replaceState(null,"",window.location.pathname);
@@ -112,8 +110,7 @@ export function AuthFlow({route}:{route:Exclude<AuthRoute,"none">}){
    </>}
    {status==="recovery"&&!updated&&<>
     <h1>Defina sua nova senha</h1>
-    {userEmail&&<p>Conta: <strong>{userEmail}</strong></p>}
-    <p>Seu link foi validado. Escolha uma senha que não tenha sido utilizada anteriormente.</p>
+    <p>Escolha uma senha que você ainda não usou nesta conta.</p>
     <form className="auth-flow-form" onSubmit={e=>{e.preventDefault();void savePassword()}}>
      <label htmlFor="lab-reset-new-password">Nova senha</label>
      <div className="auth-flow-password">

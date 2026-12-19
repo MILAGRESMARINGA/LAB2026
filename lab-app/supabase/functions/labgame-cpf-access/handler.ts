@@ -8,17 +8,30 @@ const authFailure="Identificador ou senha incorretos.";
 const failure="Serviço de acesso indisponível.";
 const invalidCode="Código inválido ou expirado.";
 const registrationFailure="Não foi possível concluir o cadastro. Confira seus dados ou volte ao acesso.";
+const limited="Muitas tentativas. Aguarde alguns minutos.";
 const opaqueId=/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i;
 
 type AuthUser={id:string;email_confirmed_at?:string};
 type Result={accessToken:string;refreshToken:string};
-type ContactCheck={outcome:"existing"}|{outcome:"registration";registrationToken:string};
+type Purpose="signup"|"recovery";
+type AccessScope="cpf_lookup"|"send_code"|"login"|"email_hint";
+type SignupConflict="existing_cpf"|"existing_email";
+type Started={outcome:"started";challenge:string};
+type ContactStart=Started|{outcome:SignupConflict|"limited"|"invalid"};
+type RecoveryStart=(Started&{email:string})|{outcome:"missing"|"limited"|"invalid"};
+type ContactCheck={outcome:SignupConflict|"expired"|"exhausted"|"invalid"}|
+ {outcome:"registration";registrationToken:string}|{outcome:"recovery";email:string;userId:string};
 type NewAccount={email:string;password:string;name:string;mode:"individual"|"grupo";claim:string};
 export type CpfDependencies={
  consume:(scope:"link",cpf:string,source:string|null)=>Promise<boolean>;
- startContact:(cpf:string,email:string,code:string,source:string|null)=>Promise<string|null>;
- sendContactCode:((email:string,code:string)=>Promise<void>)|null;
- verifyContact:(challenge:string,code:string)=>Promise<ContactCheck|null>;
+ consumeIp:(scope:AccessScope,source:string|null)=>Promise<boolean>;
+ cpfExists:(cpf:string)=>Promise<boolean>;
+ startContact:(cpf:string,email:string,code:string,source:string|null)=>Promise<ContactStart>;
+ startRecovery:(cpf:string,code:string)=>Promise<RecoveryStart>;
+ sendContactCode:((email:string,code:string,purpose:Purpose)=>Promise<void>)|null;
+ checkCode:(purpose:Purpose,challenge:string,code:string)=>Promise<ContactCheck>;
+ emailHint:(cpf:string,phone:string)=>Promise<string|null>;
+ recoverSession:(email:string,userId:string)=>Promise<Result|null>;
  prepareVerified:(registrationToken:string,cpf:string,email:string,phone:string)=>Promise<string|null>;
  createAccount:(account:NewAccount)=>Promise<boolean>;
  consumeLogin:(identifier:LoginIdentifier,source:string|null)=>Promise<boolean>;
@@ -45,10 +58,18 @@ function json(status:number,body:unknown,origin:string|null){
 
 function sourceAddress(headers:Headers):string|null{
  // Use the hosted gateway's forwarded address only for an unambiguous single hop.
- // Ambiguous chains never select a caller-supplied first element. Global and CPF
- // limits are always enforced independently of this supplemental bucket.
+ // Ambiguous chains never select a caller-supplied element and use a shared bucket.
  const forwarded=headers.get("x-forwarded-for")?.trim();
  return forwarded&&isIP(forwarded)?forwarded:null;
+}
+
+const rateScopes={
+ check_cpf:"cpf_lookup",start_contact:"send_code",start_recovery:"send_code",email_hint:"email_hint",login:"login",
+} as const satisfies Record<string,AccessScope>;
+
+function maskedEmail(email:string){
+ const split=email.lastIndexOf("@");
+ return split>0?Array.from(email.slice(0,split))[0]+"***"+email.slice(split):"";
 }
 
 async function readBody(request:Request):Promise<Record<string,unknown>|null>{
@@ -84,14 +105,30 @@ export function createCpfAccessHandler(deps:CpfDependencies,local=false){
   if(!body)return json(400,{message:"Solicitação inválida."},origin);
   const action=body.action;
   if(action==="prepare_registration")return json(409,{message:registrationFailure},origin);
-  if(action!=="login"&&action!=="status"&&action!=="link"&&action!=="start_contact"&&action!=="verify_contact"&&action!=="finish_registration")
+  if(action!=="login"&&action!=="status"&&action!=="link"&&action!=="check_cpf"&&
+     action!=="start_contact"&&action!=="verify_contact"&&action!=="finish_registration"&&
+     action!=="start_recovery"&&action!=="verify_recovery"&&action!=="email_hint")
    return json(400,{message:"Solicitação inválida."},origin);
   try{
-   if(action==="verify_contact"){
-    if(typeof body.challenge!=="string"||!opaqueId.test(body.challenge)||typeof body.code!=="string"||!/^\d{8}$/.test(body.code))
+   const source=sourceAddress(request.headers);
+   if(action in rateScopes&&!await deps.consumeIp(rateScopes[action as keyof typeof rateScopes],source))
+    return json(429,{message:limited},origin);
+   function conflict(reason:SignupConflict){
+    return json(409,{reason,message:reason==="existing_cpf"?"Este CPF já tem cadastro no LABGAME":"Este e-mail já está em uso."},origin);
+   }
+   if(action==="verify_contact"||action==="verify_recovery"){
+    if(typeof body.challenge!=="string"||!opaqueId.test(body.challenge))
      return json(400,{message:invalidCode},origin);
-    const result=await deps.verifyContact(body.challenge,body.code);
-    return result?json(200,result,origin):json(400,{message:invalidCode},origin);
+    const code=typeof body.code==="string"&&/^\d{8}$/.test(body.code)?body.code:"";
+    const purpose=action==="verify_contact"?"signup":"recovery";
+    const result=await deps.checkCode(purpose,body.challenge,code);
+    if(result.outcome==="existing_cpf"||result.outcome==="existing_email")return conflict(result.outcome);
+    if(result.outcome==="registration"&&purpose==="signup")return json(200,result,origin);
+    if(result.outcome==="recovery"&&purpose==="recovery"){
+     const session=await deps.recoverSession(result.email,result.userId);
+     return session?json(200,session,origin):json(503,{reason:"recovery_failed",message:failure},origin);
+    }
+    return json(400,{reason:result.outcome,message:invalidCode},origin);
    }
    let user:AuthUser|null=null;
    if(action==="status"||action==="link"){
@@ -101,16 +138,15 @@ export function createCpfAccessHandler(deps:CpfDependencies,local=false){
     if(!user?.email_confirmed_at)return json(401,{message:"Sessão inválida."},origin);
     if(action==="status")return json(200,{linked:await deps.linked(user.id)},origin);
    }
-   const source=sourceAddress(request.headers);
    if(action==="login"){
     // Keep the original CPF request shape valid for installed builds.
     const raw=typeof body.identifier==="string"?body.identifier:
      typeof body.cpf==="string"&&validCpf(body.cpf)?body.cpf:"";
     const identifier=parseLoginIdentifier(raw);
-    if(!identifier||typeof body.password!=="string"||!body.password||body.password.length>256)
+    if(!identifier||identifier.kind==="phone"||typeof body.password!=="string"||!body.password||body.password.length>256)
      return json(401,{message:authFailure},origin);
     if(!await deps.consumeLogin(identifier,source))
-     return json(429,{message:"Muitas tentativas. Aguarde alguns minutos."},origin);
+     return json(429,{message:limited},origin);
     const email=identifier.kind==="email"?identifier.value:await deps.lookup(identifier);
     const session=await deps.authenticate(email??`${crypto.randomUUID()}@invalid.example`,body.password);
     return email&&session?json(200,session,origin):json(401,{message:authFailure},origin);
@@ -118,16 +154,27 @@ export function createCpfAccessHandler(deps:CpfDependencies,local=false){
    if(typeof body.cpf!=="string"||!validCpf(body.cpf))
     return json(400,{message:"CPF inválido."},origin);
    const cpf=body.cpf.replace(/\D/g,"");
+   if(action==="check_cpf")return json(200,{exists:await deps.cpfExists(cpf)},origin);
+   if(action==="start_recovery"){
+    const code=String(randomInt(100_000_000)).padStart(8,"0");
+    const result=await deps.startRecovery(cpf,code);
+    if(result.outcome==="missing")return json(404,{message:"Não foi possível localizar um e-mail confirmado para esse CPF."},origin);
+    if(result.outcome==="limited")return json(429,{message:limited},origin);
+    if(result.outcome!=="started"||!deps.sendContactCode)return json(503,{message:failure},origin);
+    await deps.sendContactCode(result.email,code,"recovery");
+    return json(200,{challenge:result.challenge,maskedEmail:maskedEmail(result.email)},origin);
+   }
    if(action==="start_contact"||action==="finish_registration"){
     const email=typeof body.email==="string"?parseLoginIdentifier(body.email):null;
     if(email?.kind!=="email")return json(400,{message:"Informe um e-mail válido."},origin);
     if(action==="start_contact"){
-     if(!deps.sendContactCode)return json(503,{message:failure},origin);
      const code=String(randomInt(100_000_000)).padStart(8,"0");
-     const challenge=await deps.startContact(cpf,email.value,code,source);
-     if(!challenge)return json(429,{message:"Aguarde antes de solicitar outro código."},origin);
-     await deps.sendContactCode(email.value,code);
-     return json(200,{challenge},origin);
+     const result=await deps.startContact(cpf,email.value,code,source);
+     if(result.outcome==="existing_cpf"||result.outcome==="existing_email")return conflict(result.outcome);
+     if(result.outcome==="limited")return json(429,{message:limited},origin);
+     if(result.outcome!=="started"||!deps.sendContactCode)return json(503,{message:failure},origin);
+     await deps.sendContactCode(email.value,code,"signup");
+     return json(200,{challenge:result.challenge},origin);
     }
     const name=typeof body.name==="string"?body.name.trim():"";
     const password=typeof body.password==="string"?body.password:"";
@@ -143,6 +190,11 @@ export function createCpfAccessHandler(deps:CpfDependencies,local=false){
    }
    const phone=typeof body.phone==="string"?brazilianContactPhone(body.phone):null;
    if(!phone)return json(400,{message:"Informe um telefone brasileiro com DDD."},origin);
+   if(action==="email_hint"){
+    const email=await deps.emailHint(cpf,phone);
+    return email?json(200,{maskedEmail:maskedEmail(email)},origin):
+     json(404,{message:"O CPF e o celular informados não correspondem a uma conta."},origin);
+   }
    if(!await deps.consume("link",cpf,source))
     return json(429,{message:"Muitas tentativas. Aguarde alguns minutos."},origin);
 
