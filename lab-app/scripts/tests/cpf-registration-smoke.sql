@@ -39,7 +39,7 @@ BEGIN
  RETURNING token INTO v_old_claim;
  INSERT INTO auth.users(id,email,raw_user_meta_data) VALUES(v_user,v_email,jsonb_build_object('lab_cpf_signup_token',v_claim));
 
- IF public.lab_cpf_lookup_email(v_cpf) IS NOT NULL OR public.lab_access_lookup_phone(v_phone) IS NOT NULL THEN
+ IF public.lab_cpf_lookup_email(v_cpf) IS NOT NULL OR public.lab_access_email_hint(v_cpf,v_phone) IS NOT NULL THEN
   RAISE EXCEPTION 'CPF password login must wait for email confirmation';
  END IF;
  BEGIN
@@ -57,8 +57,7 @@ BEGIN
 
  UPDATE auth.users SET email_confirmed_at=now() WHERE id=v_user;
  IF public.lab_cpf_lookup_email(v_cpf) IS DISTINCT FROM v_email OR
-    public.lab_access_lookup_phone(v_phone) IS DISTINCT FROM v_email OR
-    NOT public.lab_cpf_linked(v_user) OR NOT EXISTS(
+    public.lab_access_email_hint(v_cpf,v_phone) IS DISTINCT FROM v_email OR NOT EXISTS(
   SELECT 1 FROM public.lab_member_profiles WHERE user_id=v_user AND phone=v_phone
  ) THEN RAISE EXCEPTION 'Email and CPF must resolve to the same confirmed account'; END IF;
 
@@ -75,7 +74,8 @@ BEGIN
  IF public.lab_access_link_user(v_existing,v_existing_cpf,v_phone) THEN RAISE EXCEPTION 'Linking must not transfer a phone alias'; END IF;
  IF NOT public.lab_access_link_user(v_existing,v_existing_cpf,v_existing_phone) THEN RAISE EXCEPTION 'Existing account must accept its CPF'; END IF;
  IF NOT public.lab_access_link_user(v_existing,v_existing_cpf,v_existing_phone) THEN RAISE EXCEPTION 'Linking the same CPF must be idempotent'; END IF;
- IF NOT public.lab_cpf_linked(v_existing) OR public.lab_cpf_lookup_email(v_existing_cpf) IS DISTINCT FROM 'cpf-legacy@example.test' THEN
+ PERFORM set_config('request.jwt.claim.sub',v_existing::text,true);
+ IF NOT public.lab_access_is_linked() OR public.lab_cpf_lookup_email(v_existing_cpf) IS DISTINCT FROM 'cpf-legacy@example.test' THEN
   RAISE EXCEPTION 'Linking CPF must preserve the original account';
  END IF;
 END;
@@ -83,59 +83,96 @@ $$;
 
 DO $$
 DECLARE
- v_known text:='52998224725';
- v_fresh text:='12345678909';
- v_email text:='cpf-primary@example.test';
- v_other_email text:='other-contact@example.test';
- v_fresh_email text:='fresh-contact@example.test';
- v_phone text:='+5544999999997';
- v_otp text:='82345678';
+ v_known constant text:='52998224725';
+ v_fresh constant text:='12345678909';
+ v_email constant text:='cpf-primary@example.test';
+ v_other_email constant text:='other-contact@example.test';
+ v_fresh_email constant text:='fresh-contact@example.test';
+ v_phone constant text:='+5544999999997';
+ v_otp constant text:='82345678';
+ v_ip constant inet:='198.51.100.1';
  v_id uuid;
  v_token uuid;
  v_claim uuid;
  v_result jsonb;
+ v_attempt integer;
+ v_scope text;
 BEGIN
- IF has_function_privilege('anon','public.lab_access_start_contact(text,text,text,inet)','EXECUTE') OR
-    has_function_privilege('authenticated','public.lab_access_verify_contact(uuid,text)','EXECUTE') OR
+ IF to_regprocedure('public.lab_access_start_contact(text,text,text,inet)') IS NOT NULL OR
+    to_regprocedure('public.lab_access_verify_contact(uuid,text)') IS NOT NULL OR
+    to_regprocedure('public.lab_access_lookup_phone(text)') IS NOT NULL OR
+    to_regprocedure('public.lab_cpf_linked(uuid)') IS NOT NULL THEN
+  RAISE EXCEPTION 'Superseded access RPCs must be removed';
+ END IF;
+ IF has_function_privilege('anon','public.lab_access_open_signup(text,text,text,inet)','EXECUTE') OR
+    has_function_privilege('authenticated','public.lab_access_check_code(text,uuid,text)','EXECUTE') OR
+    has_function_privilege('anon','public.lab_access_email_hint(text,text)','EXECUTE') OR
     has_function_privilege('anon','public.lab_access_prepare_verified_signup(uuid,text,text,text)','EXECUTE') THEN
   RAISE EXCEPTION 'Contact verification must remain service-only';
  END IF;
 
- v_id:=public.lab_access_start_contact(v_known,v_email,v_otp,'198.51.100.1');
- IF v_id IS NULL OR NOT EXISTS (SELECT FROM lab_cpf_private.contact_challenges
-   WHERE id=v_id AND valid_until-requested_at=interval '60 seconds' AND code_fingerprint IS NOT NULL)
- THEN RAISE EXCEPTION 'The contact code must expire after exactly 60 seconds'; END IF;
- IF public.lab_access_start_contact(v_known,v_email,v_otp,'198.51.100.1') IS NOT NULL THEN
-  RAISE EXCEPTION 'A contact cannot receive another code within the same minute';
+ IF NOT public.lab_access_cpf_exists(v_known) OR public.lab_access_cpf_exists(v_fresh) THEN
+  RAISE EXCEPTION 'CPF lookup must distinguish linked and available CPFs';
  END IF;
- IF public.lab_access_verify_contact(v_id,'00000000') IS NOT NULL THEN
-  RAISE EXCEPTION 'An incorrect code cannot expose the account status';
- END IF;
- IF public.lab_access_verify_contact(v_id,v_otp) IS DISTINCT FROM '{"outcome":"existing"}'::jsonb OR
-    public.lab_access_verify_contact(v_id,v_otp) IS NOT NULL THEN
-  RAISE EXCEPTION 'Correct linked contact must unlock existing account once';
+ IF public.lab_access_open_signup(v_known,v_other_email,v_otp,v_ip) IS DISTINCT FROM '{"outcome":"existing_cpf"}'::jsonb OR
+    public.lab_access_open_signup(v_fresh,upper(v_email),v_otp,v_ip) IS DISTINCT FROM '{"outcome":"existing_email"}'::jsonb OR
+    EXISTS (SELECT FROM lab_cpf_private.contact_challenges WHERE purpose='signup' AND email IN (v_other_email,v_email)) THEN
+  RAISE EXCEPTION 'An occupied CPF or email must block challenge creation';
  END IF;
 
- v_id:=public.lab_access_start_contact(v_known,v_other_email,v_otp,'198.51.100.1');
- v_result:=public.lab_access_verify_contact(v_id,v_otp);
- IF v_result->>'outcome' IS DISTINCT FROM 'registration' OR
-    public.lab_access_prepare_verified_signup((v_result->>'registrationToken')::uuid,v_known,v_other_email,v_phone) IS NOT NULL THEN
-  RAISE EXCEPTION 'Another email must neither expose nor claim the existing account';
+ FOREACH v_scope IN ARRAY ARRAY['cpf_lookup','send_code','login','email_hint'] LOOP
+  FOR v_attempt IN 1..5 LOOP
+   IF NOT public.lab_access_consume_ip(v_scope,v_ip) THEN
+    RAISE EXCEPTION 'The first five operations per scope and IP must be allowed';
+   END IF;
+  END LOOP;
+  IF public.lab_access_consume_ip(v_scope,v_ip) OR NOT public.lab_access_consume_ip(v_scope,'198.51.100.2') THEN
+   RAISE EXCEPTION 'A sixth operation must block only the matching scope and IP';
+  END IF;
+ END LOOP;
+
+ IF public.lab_access_email_hint(v_known,v_phone) IS NOT NULL THEN
+  RAISE EXCEPTION 'An unrelated phone cannot locate an account email';
+ END IF;
+ v_result:=public.lab_access_open_recovery(v_known,v_otp);
+ IF v_result->>'outcome' IS DISTINCT FROM 'started' OR v_result->>'email' IS DISTINCT FROM v_email THEN
+  RAISE EXCEPTION 'Recovery must use the confirmed email linked to the CPF';
+ END IF;
+ v_id:=(v_result->>'challenge')::uuid;
+ IF public.lab_access_check_code('signup',v_id,v_otp) IS DISTINCT FROM '{"outcome":"expired"}'::jsonb THEN
+  RAISE EXCEPTION 'A recovery code cannot be used for registration';
+ END IF;
+ FOR v_attempt IN 1..3 LOOP
+  v_result:=public.lab_access_check_code('recovery',v_id,'00000000');
+  IF v_result->>'outcome' IS DISTINCT FROM (CASE WHEN v_attempt<3 THEN 'invalid' ELSE 'exhausted' END) THEN
+   RAISE EXCEPTION 'Three wrong codes must invalidate the challenge';
+  END IF;
+ END LOOP;
+ IF public.lab_access_check_code('recovery',v_id,v_otp) IS DISTINCT FROM '{"outcome":"exhausted"}'::jsonb THEN
+  RAISE EXCEPTION 'A spent recovery code cannot be used';
  END IF;
 
- v_id:=public.lab_access_start_contact(v_fresh,v_fresh_email,v_otp,'198.51.100.1');
+ v_result:=public.lab_access_open_signup(v_fresh,v_fresh_email,v_otp,v_ip);
+ v_id:=(v_result->>'challenge')::uuid;
+ IF v_result->>'outcome' IS DISTINCT FROM 'started' OR NOT EXISTS (
+   SELECT FROM lab_cpf_private.contact_challenges
+   WHERE id=v_id AND valid_until-requested_at=interval '60 seconds' AND code_fingerprint IS NOT NULL
+ ) THEN RAISE EXCEPTION 'A registration code must expire after exactly 60 seconds'; END IF;
+ IF public.lab_access_open_signup(v_fresh,v_fresh_email,v_otp,v_ip) IS DISTINCT FROM '{"outcome":"limited"}'::jsonb THEN
+  RAISE EXCEPTION 'A live code must suppress another signup email';
+ END IF;
  UPDATE lab_cpf_private.contact_challenges
- SET requested_at=clock_timestamp()-interval '61 seconds',valid_until=clock_timestamp()-interval '1 second' WHERE id=v_id;
- IF public.lab_access_verify_contact(v_id,v_otp) IS NOT NULL THEN
+ SET valid_until=clock_timestamp()-interval '1 second' WHERE id=v_id;
+ IF public.lab_access_check_code('signup',v_id,v_otp) IS DISTINCT FROM '{"outcome":"expired"}'::jsonb THEN
   RAISE EXCEPTION 'Expired code must be rejected';
  END IF;
- v_id:=public.lab_access_start_contact(v_fresh,v_fresh_email,v_otp,'198.51.100.1');
- v_result:=public.lab_access_verify_contact(v_id,v_otp);
+ v_id:=(public.lab_access_open_signup(v_fresh,v_fresh_email,v_otp,v_ip)->>'challenge')::uuid;
+ v_result:=public.lab_access_check_code('signup',v_id,v_otp);
  v_token:=(v_result->>'registrationToken')::uuid;
  IF v_token IS NULL OR v_token=v_id OR v_result->>'outcome' IS DISTINCT FROM 'registration' OR
     public.lab_access_prepare_verified_signup(v_token,v_fresh,v_other_email,v_phone) IS NOT NULL OR
     public.lab_access_prepare_verified_signup(v_token,v_known,v_fresh_email,v_phone) IS NOT NULL THEN
-  RAISE EXCEPTION 'Verified registration token must be private and bound to the verified CPF and email';
+  RAISE EXCEPTION 'Verified registration token must be bound to the approved CPF and email';
  END IF;
  v_claim:=public.lab_access_prepare_verified_signup(v_token,v_fresh,v_fresh_email,v_phone);
  IF v_claim IS NULL OR public.lab_access_prepare_verified_signup(v_token,v_fresh,v_fresh_email,v_phone) IS NOT NULL THEN
@@ -144,7 +181,7 @@ BEGIN
  INSERT INTO auth.users(id,email,email_confirmed_at,raw_user_meta_data)
  VALUES(gen_random_uuid(),v_fresh_email,now(),jsonb_build_object('lab_cpf_signup_token',v_claim));
  IF public.lab_cpf_lookup_email(v_fresh) IS DISTINCT FROM v_fresh_email THEN
-  RAISE EXCEPTION 'Verified signup must bind the existing email proof to the account CPF';
+  RAISE EXCEPTION 'Verified signup must bind the approved email to the account CPF';
  END IF;
 END;
 $$;

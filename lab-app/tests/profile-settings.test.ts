@@ -5,7 +5,7 @@ const {getUser,upsert,from,rpc}=vi.hoisted(()=>({
  getUser:vi.fn(),upsert:vi.fn(),from:vi.fn(),rpc:vi.fn()
 }));
 vi.mock("../src/lib/supabase",()=>({supabase:{auth:{getUser},from,rpc}}));
-vi.mock("../src/features/auth",()=>({signIn:vi.fn(),signOut:vi.fn()}));
+vi.mock("../src/features/auth",()=>({reauthenticateWithPassword:vi.fn(),signOut:vi.fn()}));
 import {
  saveNoticePreferences,saveMemberProfile,resetAllJourneyData,
  EMPTY_MEMBER_PROFILE,DEFAULT_NOTICES,clearReligiousDetails

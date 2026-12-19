@@ -1,5 +1,5 @@
 import {supabase} from "../lib/supabase";
-import {signIn,signOut} from "./auth";
+import {reauthenticateWithPassword,signOut} from "./auth";
 
 export type NoticePreferences={
  enabled:boolean;in_app_popup:boolean;email:boolean;
@@ -137,7 +137,7 @@ export async function reauthenticate(password:string):Promise<{email:string}>{
  if(!password)throw Error("Informe sua senha atual para confirmar.");
  const user=await getAuthenticatedUser();
  if(!user.email)throw Error("Esta conta não tem e-mail associado.");
- await signIn(user.email,password);
+ await reauthenticateWithPassword(user.email,password);
  return {email:user.email};
 }
 /** Does not preserve XP, annual medals or previous completed days. */

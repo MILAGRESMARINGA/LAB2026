@@ -26,12 +26,12 @@
 1. Consolidar changelog/ADR/testes e revisão de segurança, propriedade do projeto Supabase confirmada.
 2. Executar `npm run verify:engineering && npm test && npm run build`.
 3. Verificar migrações sem destruição inadvertida e backup de banco. Não aplicar `project/supabase/migrations`.
-4. Deploy preview → READY, verificar HTML 200 de `/auth/callback` e `/auth/reset-password` e login real; testar regras server-side.
+4. No preview, verificar o login, a entrega do código e os bloqueios de acordo com as [Regras oficiais de acesso](./REGRAS_ACESSO.md).
 5. Aprovar manualmente mudança de alias em Vercel; documentar deploy ID/commit/testador.
 6. Smoke pós-release e monitorar erros. Se regressão: reatribuir alias para último READY e verificar compatibilidade de migrações; não fazer downgrade de SQL sem avaliação.
 
 ## Release blockers de segurança
-- Auth SMTP não homologada para novos usuários;
+- Entrega do código de acesso pelo Resend sem homologação;
 - RLS ou privilégio de funções quebrados;
 - XPath/chapters ou XP duplicando sob concorrência;
 - Segredo real no frontend/git/log;
@@ -43,4 +43,4 @@
 PR deve conter: requisito ID, risco, arquivos, migração e reversão, critérios de aceite, comando executado, resultado CI, ID do deploy, capturas sem PII, links de ADR e pendências. Se não executou, marcar **NÃO TESTADO**.
 
 ## Capstone final
-Cenário real: criar conta → receber confirmação SMTP → login → completar Gênesis/Salmos/João do dia 1 → reconciliação XP → GC com segundo participante e consentimento → vídeo extra sem avanço → gerar exegese auditável + mapa/flashcards (quando motor de IA existir) → restaurar conta → liberar/retirar estudo. Critério: testes reproduzíveis + revisão editorial/security.
+Cenário real: concluir o Primeiro acesso com CPF e código recebido pelo Resend → login → completar Gênesis/Salmos/João do dia 1 → reconciliação XP → GC com segundo participante e consentimento → vídeo extra sem avanço → gerar exegese auditável + mapa/flashcards (quando motor de IA existir) → restaurar conta → liberar/retirar estudo. Critério: testes reproduzíveis + revisão editorial/security.

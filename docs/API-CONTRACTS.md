@@ -38,7 +38,7 @@
 
 | Módulo | Cliente / endpoint |
 |---|---|
-| `src/features/auth.ts` | Supabase `signUp`, `signInWithPassword`, `resend`, `resetPasswordForEmail`, `verifyOtp`, `updateUser` |
+| `src/features/auth.ts` | Edge Function `labgame-cpf-access` e sessão do Supabase Auth. Consulte as [Regras oficiais de acesso](./REGRAS_ACESSO.md). |
 | `src/features/lab-game.ts` | `lab_game_*` RPCs; `LabGameState`, `LabScorecard`, `GCGroupSummary`, ranking |
 | `src/features/groups.ts` | `reading_groups`, `reading_group_invites`, RPC `join_reading_group` |
 | `src/features/bible.ts` | `lab_bible_chapters`, `lab_bible_search`, texto/versos públicos |

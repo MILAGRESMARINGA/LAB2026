@@ -17,7 +17,8 @@
 - [Roadmap](./ROADMAP.md): entregas reais e pendências.
 - [Regras da leitura competitiva](./LABGAME-2.0-RULES.md): 365 etapas, capítulo, XP, ranking e consentimento.
 - [Bíblia e mídias](./BIBLE-DATA-AND-MEDIA.md): licença Almeida 1911 e BibleProject.
-- [Autenticação e e-mails P0](./P0-AUTH-RECOVERY-RUNBOOK.md): DNS, Supabase e SMTP.
+- [Regras oficiais de acesso](./REGRAS_ACESSO.md) reúne Primeiro acesso, login, recuperação e limites.
+- [Histórico de autenticação e e-mails P0](./P0-AUTH-RECOVERY-RUNBOOK.md) registra a configuração anterior.
 - [Backup e endurecimento do banco P0](./P0-DATABASE-BACKUP-AND-HARDENING.md): Supabase Free sem backup automático, script Windows, inventário, restauração e gate SQL.
 - [Gate de backup, restore PG17 e ranking justo](./P0-CI-BACKUP-RESTORE-GATE.md): gatilho de release, restore efêmero, migrations condicionadas e fórmula/testes de score e cache.
 

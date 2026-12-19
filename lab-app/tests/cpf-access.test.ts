@@ -19,10 +19,9 @@ function mockDependencies(){
   recoverSession:vi.fn<CpfDependencies["recoverSession"]>().mockResolvedValue(null),
   prepareVerified:vi.fn(async(..._args:Parameters<CpfDependencies["prepareVerified"]>):Promise<string|null>=>"opaque-claim"),
   createAccount:vi.fn(async(..._args:Parameters<CpfDependencies["createAccount"]>)=>true),
-  lookup:vi.fn(async(..._args:Parameters<CpfDependencies["lookup"]>):Promise<string|null>=>"known@example.com"),
+  lookupCpfEmail:vi.fn<CpfDependencies["lookupCpfEmail"]>().mockResolvedValue("known@example.com"),
   authenticate:vi.fn(async(..._args:Parameters<CpfDependencies["authenticate"]>):Promise<Awaited<ReturnType<CpfDependencies["authenticate"]>>>=>null),
   getUser:vi.fn(async(..._args:Parameters<CpfDependencies["getUser"]>):Promise<Awaited<ReturnType<CpfDependencies["getUser"]>>>=>null),
-  linked:vi.fn(async(..._args:Parameters<CpfDependencies["linked"]>)=>false),
   link:vi.fn(async(..._args:Parameters<CpfDependencies["link"]>)=>true),
  };
 }
@@ -44,7 +43,7 @@ describe("Edge de acesso por CPF",()=>{
   const deps=mockDependencies(),handle=createCpfAccessHandler(deps);
   const body={action:"login",cpf,password:"senha incorreta"};
   const wrongPassword=await handle(request(body));
-  deps.lookup.mockResolvedValueOnce(null);
+  deps.lookupCpfEmail.mockResolvedValueOnce(null);
   const unknownCpf=await handle(request(body));
   expect(wrongPassword.status).toBe(401);
   expect(unknownCpf.status).toBe(401);
@@ -64,7 +63,7 @@ describe("Edge de acesso por CPF",()=>{
   const res=await createCpfAccessHandler(deps)(request({action:"login",identifier:" Known@Example.com ",password:"senha correta"}));
   expect(res.status).toBe(200);
   expect(deps.consumeIp).toHaveBeenCalledWith("login",null);
-  expect(deps.lookup).not.toHaveBeenCalled();
+  expect(deps.lookupCpfEmail).not.toHaveBeenCalled();
   expect(deps.authenticate).toHaveBeenCalledWith("known@example.com","senha correta");
  });
  it("nega RPC de autenticação quando a janela de tentativas se esgota",async()=>{
@@ -74,7 +73,7 @@ describe("Edge de acesso por CPF",()=>{
   expect(res.status).toBe(429);
   expect(deps.consumeIp).toHaveBeenCalledWith("login",null);
   expect(deps.consumeLogin).not.toHaveBeenCalled();
-  expect(deps.lookup).not.toHaveBeenCalled();
+  expect(deps.lookupCpfEmail).not.toHaveBeenCalled();
  });
  it("envia código de cadastro quando o banco aceita o CPF e o e-mail",async()=>{
   const deps=mockDependencies();
@@ -84,7 +83,7 @@ describe("Edge de acesso por CPF",()=>{
   expect(deps.startContact).toHaveBeenCalledWith(cpf,"a@example.com",expect.stringMatching(/^\d{8}$/),"198.51.100.2");
   expect(deps.sendContactCode).toHaveBeenCalledWith("a@example.com",deps.startContact.mock.calls[0][2],"signup");
   expect(deps.consumeIp).toHaveBeenCalledWith("send_code","198.51.100.2");
-  expect(deps.lookup).not.toHaveBeenCalled();
+  expect(deps.lookupCpfEmail).not.toHaveBeenCalled();
  });
  it.each(["existing_cpf","existing_email"] as const)("bloqueia %s sem disparar o Resend",async(outcome)=>{
   const deps=mockDependencies(),handle=createCpfAccessHandler(deps);
@@ -139,10 +138,16 @@ describe("Edge de acesso por CPF",()=>{
   expect((await handle(request(body,{authorization:"Bearer verified-token"}))).status).toBe(200);
   expect(deps.link).toHaveBeenCalledWith("verified-owner",cpf,"+5544999999999");
  });
- it("rejeita o preparo legado igualmente e só cria conta com comprovante válido",async()=>{
+ it("recusa as ações antigas de acesso",async()=>{
   const deps=mockDependencies(),handle=createCpfAccessHandler(deps);
-  const legacy=await handle(request({action:"prepare_registration",cpf,email:"outro@example.test",phone:"(44) 99999-9999"}));
-  expect(legacy.status).toBe(409);
+  for(const action of ["prepare_registration","status"]){
+   expect((await handle(request({action,cpf}))).status).toBe(400);
+  }
+  expect(deps.getUser).not.toHaveBeenCalled();
+  expect(deps.prepareVerified).not.toHaveBeenCalled();
+ });
+ it("só cria conta com comprovante válido",async()=>{
+  const deps=mockDependencies(),handle=createCpfAccessHandler(deps);
   const body={
    action:"finish_registration",cpf,email:"a@example.com",phone:"(44) 99999-9999",
    registrationToken:challenge,name:"Pessoa Leitora",password:"Senha123",mode:"individual",

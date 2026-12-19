@@ -2,7 +2,7 @@ import {useEffect,useState} from "react";
 import {ArrowLeft,CheckCircle2,Eye,EyeOff,KeyRound,Mail,ShieldCheck} from "lucide-react";
 import {supabase} from "../lib/supabase";
 import {
- accessAfterVerification,authRedirectError,authRouteFromPath,
+ accessAfterVerification,authRedirectError,
  type AuthRoute
 } from "../lib/auth-urls";
 import {authErrorMessage,updateAccountPassword} from "../features/auth";
@@ -100,7 +100,7 @@ export function AuthFlow({route}:{route:Exclude<AuthRoute,"none">}){
    <div className="auth-flow-icon">{status==="confirmed"||updated?<CheckCircle2 size={34}/>:route==="reset"?<KeyRound size={34}/>:<Mail size={34}/>}</div>
    <span className="eyebrow">LABGAME · ACESSO SEGURO</span>
    {status==="checking"&&<>
-    <h1>Validando seu link</h1>
+    <h1>Validando seu acesso</h1>
     <p role="status">Aguarde enquanto confirmamos seu acesso com o Supabase.</p>
    </>}
    {status==="confirmed"&&<>
@@ -130,13 +130,10 @@ export function AuthFlow({route}:{route:Exclude<AuthRoute,"none">}){
    {status==="error"&&<>
     <h1>Não conseguimos validar o link</h1>
     <p role="alert">{error||"O link expirou ou não foi reconhecido."}</p>
-    <a className="primary-cta auth-flow-link" href={route==="reset"?recoveryRequestUrl:loginUrl}><Mail size={18}/> {route==="reset"?"SOLICITAR NOVO LINK":"ENTRAR OU REENVIAR CONFIRMAÇÃO"}</a>
+    <a className="primary-cta auth-flow-link" href={route==="reset"?recoveryRequestUrl:loginUrl}><Mail size={18}/> {route==="reset"?"SOLICITAR NOVO CÓDIGO":"VOLTAR PARA ENTRAR"}</a>
    </>}
    {status==="recovery"&&error&&<p className="feedback-message" role="alert">{error}</p>}
    <a className="auth-flow-back" href={loginUrl}><ArrowLeft size={17}/> Voltar ao LABGAME</a>
   </section>
  </main>;
-}
-export function isAuthPage(pathname:string):boolean{
- return authRouteFromPath(pathname)!=="none";
 }

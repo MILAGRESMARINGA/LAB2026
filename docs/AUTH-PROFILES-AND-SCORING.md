@@ -10,6 +10,8 @@ Alias Vercel vinculado ao build READY `dpl_CWvVxqJc3WkHKfKqKpoQven46P6i` (commit
 
 ## Cadastro e login
 
+Esta seção registra o fluxo de outubro de 2026. Consulte o padrão atual em [Regras oficiais de acesso](./REGRAS_ACESSO.md).
+
 1. Abrir LABGAME e tocar em **Perfil** ou **GCs**. As duas abas exibem imediatamente o formulário de acesso se ainda não houver sessão.
 2. Escolher **Criar conta**, informar nome (2–60 caracteres), e-mail válido, senha com no mínimo 8 caracteres, uma letra e um número, e confirmar a senha.
 3. Informar modalidade inicial individual ou GC (ambas podem ser utilizadas posteriormente).

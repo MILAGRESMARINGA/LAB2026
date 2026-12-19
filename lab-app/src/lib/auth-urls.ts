@@ -1,48 +1,9 @@
-/**
- * Auth links have one stable origin per release channel:
- * production stays on the published domain; LABGAME 3.0 preview stays on the
- * branch alias, even when opened from a short-lived Vercel deployment URL.
- * Never trust an arbitrary query parameter, Referer or unrecognized host.
- */
-export const PRODUCTION_APP_ORIGIN="https://labgame-biblia.vercel.app";
-export const LAB_REBUILD_APP_ORIGIN="https://labgame-biblia-git-lab-rebuild-2026-antonios-projects-0bf892e8.vercel.app";
-
-export function resolvePublicAppOrigin(configured:string|undefined,hostname:string|undefined):string{
- const current=(hostname||"").toLowerCase();
- // A preview deployment can be assigned the public alias without rebuilding.
- // Never let the PREVIEW build-time env redirect public visitors to the SSO preview.
- if(current===new URL(PRODUCTION_APP_ORIGIN).hostname)return PRODUCTION_APP_ORIGIN;
- const branchHost=new URL(LAB_REBUILD_APP_ORIGIN).hostname;
- const isBranch=current===branchHost;
- const isKnownPreview=/^labgame-biblia-[a-z0-9]+-antonios-projects-0bf892e8\.vercel\.app$/.test(current);
- if(isBranch||isKnownPreview)return LAB_REBUILD_APP_ORIGIN;
- try{
-  const origin=new URL((configured||PRODUCTION_APP_ORIGIN).trim());
-  if(origin.protocol!=="https:"||origin.username||origin.password||
-    origin.search||origin.hash||origin.pathname!=="/")
-   throw Error("Invalid auth origin");
-  return origin.origin;
- }catch{
-  return PRODUCTION_APP_ORIGIN;
- }
-}
-
-export const PUBLIC_APP_ORIGIN=resolvePublicAppOrigin(
- import.meta.env.VITE_PUBLIC_APP_URL,
- typeof window==="undefined"?undefined:window.location.hostname
-);
-export const confirmationRedirectUrl=()=>PUBLIC_APP_ORIGIN+"/auth/callback";
-export const recoveryRedirectUrl=()=>PUBLIC_APP_ORIGIN+"/auth/reset-password";
-/**
- * After a user verifies the 6-digit OTP inside the already-open app, the
- * Supabase session is stored at THAT browser origin. Navigate by relative
- * path to preserve the session (unlike emailed links which must be canonical).
- */
+/** Keep the verified recovery session on the origin where the code was entered. */
 export const recoveryAfterOtpPath=()=>"/auth/reset-password";
 export type AuthRoute="callback"|"reset"|"none";
 export function authRouteFromPath(pathname:string):AuthRoute{
  if(pathname==="/auth/callback"||pathname==="/auth/callback/")return "callback";
- if(pathname==="/auth/reset-password"||pathname==="/auth/reset-password/")return "reset";
+ if(pathname===recoveryAfterOtpPath()||pathname===recoveryAfterOtpPath()+"/")return "reset";
  return "none";
 }
 /** Supabase may return a description through either query or fragment. */

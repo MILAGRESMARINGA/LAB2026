@@ -57,6 +57,5 @@ verify_jwt = true
 verify_jwt = true
 
 [functions.labgame-cpf-access]
-# CPF login and registration preparation precede the session.
-# The handler validates Auth JWTs for account-specific linking and status.
+# Access and recovery start before login. Linking validates the account's Auth JWT.
 verify_jwt = false

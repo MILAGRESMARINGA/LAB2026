@@ -16,9 +16,9 @@ test("signup and password recovery templates honor Supabase allowlisted Redirect
    name+" must not hardcode old production redirects");
  }
 });
-test("application still uses explicit route-specific Supabase redirectTo, not untrusted email input",()=>{
- const auth=read("../../src/features/auth.ts");
- assert.match(auth,/emailRedirectTo:confirmationRedirectUrl\(\)/);
- assert.match(auth,/redirectTo:recoveryRedirectUrl\(\)/);
- assert.match(auth,/emailRedirectTo:confirmationRedirectUrl\(\)/);
+test("completed CPF recovery navigates to the password page on the current origin",()=>{
+ const access=read("../../src/components/AccountAccess.tsx");
+ const urls=read("../../src/lib/auth-urls.ts");
+ assert.match(access,/await verifyCpfRecovery\(challenge,otp\);\s+window\.location\.assign\(recoveryAfterOtpPath\(\)\)/);
+ assert.match(urls,/recoveryAfterOtpPath=\(\)=>"\/auth\/reset-password"/);
 });

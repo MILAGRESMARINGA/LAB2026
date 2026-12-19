@@ -1,5 +1,7 @@
 # P0 — Autenticação e entregabilidade do LABGAME
 
+Este runbook registra o fluxo histórico do P0. As regras vigentes do LABGAME estão em [Regras oficiais de acesso](./REGRAS_ACESSO.md).
+
 **Projeto Supabase exclusivo:** `LABGAME` — ref `azejfxvaamgkmfmwdzjn`.
 **Repositório/branch:** `MILAGRESMARINGA/LAB2026` / `lab-rebuild-2026`.
 **Domínio de produção (inalterado):** `https://labgame-biblia.vercel.app`.

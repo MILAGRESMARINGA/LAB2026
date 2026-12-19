@@ -26,10 +26,10 @@ flowchart LR
 | React/Vite PWA | `lab-app/src/App.tsx`, `components/` | Navegação Hoje/Bíblia/Jornada/Estudos/GCs/Perfil, leitura, estado de interface | Browser **não** é fonte autoritativa de XP |
 | Domínio determinístico | `src/domain/` | Cânon 66 livros/1.189 capítulos, plano v1, estudos editoriais, regras puras | Testes de integridade/cobertura |
 | Gateway de cliente | `src/features/`, `src/lib/supabase.ts` | Chamadas autenticadas a Auth/RPC e tratamento de erros | Chave publishable no cliente, nunca service_role |
-| Supabase Auth | Serviço gerenciado | Cadastro, sessão, recuperação, validação OTP | URLs HTTPS canônicas, SMTP personalizado pendente |
+| Acesso | Edge Function e Supabase Auth | Primeiro acesso, autenticação, sessão e recuperação | [Regras oficiais de acesso](./REGRAS_ACESSO.md) |
 | PostgreSQL | `lab-app/supabase/migrations/` | Estado da leitura/recorde, tabelas Bíblia, GC, convites, pontos e RLS | RPC server-side com transações e `auth.uid()` |
 | Mídia | BibleProject, Mux/YouTube | Panoramas incorporados, atribuição e créditos | Externo, nenhuma credencial do app nos embeds |
-| SMTP | Resend + domínio verificado (PENDENTE) | E-mails de autenticação | Segredo só no Supabase Auth |
+| Resend | Serviço externo integrado à Edge Function | Entrega de códigos de acesso | Credencial disponível somente no servidor |
 | IA Backend | Edge Function isolada (PLANEJADO) | RAG, exegese, mapa mental, flashcards, validação de fontes | Chaves apenas server-side e política editorial |
 
 ## 3. Fluxos e invariantes
@@ -40,9 +40,9 @@ flowchart LR
 - `lab_game_scorecard`: reconcilia XP e registros históricos (10 XP por capítulo válido; 5 XP por panorama único confirmado). Vídeo/IA/estudo livre **não** completa leitura.
 - Se não concluiu etapa até virar o dia, recomeça tentativa no primeiro dia sem apagar recorde. GCs consultam rankings mediante autorização e opt-in individual.
 
-### Cadastro
-- Frontend usa URLs fixas `/auth/callback` e `/auth/reset-password`; SDK Supabase valida sessão após link/token/código.
-- Modelos de e-mail e Resend SMTP precisam de **ativação/homologação real no painel Supabase**. Uma tela compilada NÃO comprova e-mail entregue.
+### Acesso
+
+O frontend usa a Edge Function **labgame-cpf-access** para Primeiro acesso, login e recuperação. Comportamento e limites seguem as [Regras oficiais de acesso](./REGRAS_ACESSO.md).
 
 ### IA, ainda não implementada
 - Backend confere identidade, limite e orçamento; recupera texto bíblico do banco e corpus verificado com licença; constrói contexto **de dados, não instruções**; gera JSON conforme schema; valida exegese/referências; publica somente conteúdo aprovado.

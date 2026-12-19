@@ -40,13 +40,12 @@ export function brazilianContactPhone(value:string):string|null{
  return /^(?:\d{2}[2-5]\d{7}|\d{2}9\d{8})$/.test(phone)?"+55"+phone:null;
 }
 
-export type LoginIdentifier={kind:"cpf"|"email"|"phone";value:string};
+export type LoginIdentifier={kind:"cpf"|"email";value:string};
 
 export function parseLoginIdentifier(input:string):LoginIdentifier|null{
  const value=input.trim();
  if(value.length>254)return null;
  if(/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(value))return {kind:"email",value:value.toLowerCase()};
  if(!value.includes(" ")&&validCpf(value))return {kind:"cpf",value:digits(value)};
- const phone=brazilianContactPhone(value);
- return phone?{kind:"phone",value:phone}:null;
+ return null;
 }

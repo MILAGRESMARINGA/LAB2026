@@ -35,10 +35,9 @@ export type CpfDependencies={
  prepareVerified:(registrationToken:string,cpf:string,email:string,phone:string)=>Promise<string|null>;
  createAccount:(account:NewAccount)=>Promise<boolean>;
  consumeLogin:(identifier:LoginIdentifier,source:string|null)=>Promise<boolean>;
- lookup:(identifier:LoginIdentifier)=>Promise<string|null>;
+ lookupCpfEmail:(cpf:string)=>Promise<string|null>;
  authenticate:(email:string,password:string)=>Promise<Result|null>;
  getUser:(jwt:string)=>Promise<AuthUser|null>;
- linked:(userId:string)=>Promise<boolean>;
  link:(userId:string,cpf:string,phone:string)=>Promise<boolean>;
 };
 
@@ -104,8 +103,7 @@ export function createCpfAccessHandler(deps:CpfDependencies,local=false){
   try{body=await readBody(request)}catch{body=null}
   if(!body)return json(400,{message:"Solicitação inválida."},origin);
   const action=body.action;
-  if(action==="prepare_registration")return json(409,{message:registrationFailure},origin);
-  if(action!=="login"&&action!=="status"&&action!=="link"&&action!=="check_cpf"&&
+  if(action!=="login"&&action!=="link"&&action!=="check_cpf"&&
      action!=="start_contact"&&action!=="verify_contact"&&action!=="finish_registration"&&
      action!=="start_recovery"&&action!=="verify_recovery"&&action!=="email_hint")
    return json(400,{message:"Solicitação inválida."},origin);
@@ -131,23 +129,22 @@ export function createCpfAccessHandler(deps:CpfDependencies,local=false){
     return json(400,{reason:result.outcome,message:invalidCode},origin);
    }
    let user:AuthUser|null=null;
-   if(action==="status"||action==="link"){
+   if(action==="link"){
     const authorization=request.headers.get("authorization");
     const jwt=authorization?.match(/^Bearer (\S+)$/i)?.[1];
     user=jwt?await deps.getUser(jwt):null;
     if(!user?.email_confirmed_at)return json(401,{message:"Sessão inválida."},origin);
-    if(action==="status")return json(200,{linked:await deps.linked(user.id)},origin);
    }
    if(action==="login"){
     // Keep the original CPF request shape valid for installed builds.
     const raw=typeof body.identifier==="string"?body.identifier:
      typeof body.cpf==="string"&&validCpf(body.cpf)?body.cpf:"";
     const identifier=parseLoginIdentifier(raw);
-    if(!identifier||identifier.kind==="phone"||typeof body.password!=="string"||!body.password||body.password.length>256)
+    if(!identifier||typeof body.password!=="string"||!body.password||body.password.length>256)
      return json(401,{message:authFailure},origin);
     if(!await deps.consumeLogin(identifier,source))
      return json(429,{message:limited},origin);
-    const email=identifier.kind==="email"?identifier.value:await deps.lookup(identifier);
+    const email=identifier.kind==="email"?identifier.value:await deps.lookupCpfEmail(identifier.value);
     const session=await deps.authenticate(email??`${crypto.randomUUID()}@invalid.example`,body.password);
     return email&&session?json(200,session,origin):json(401,{message:authFailure},origin);
    }

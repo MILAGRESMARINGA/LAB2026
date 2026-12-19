@@ -45,9 +45,7 @@ if(!url||!anonKey||!serviceKey){
    return !error&&Boolean(data.user);
   },
   consumeLogin:({kind,value},source)=>rpc<boolean>("lab_access_consume_login",{p_kind:kind,p_value:value,p_source:source}),
-  lookup:({kind,value})=>kind==="cpf"
-   ?rpc<string|null>("lab_cpf_lookup_email",{p_cpf:value})
-   :rpc<string|null>("lab_access_lookup_phone",{p_phone:value}),
+  lookupCpfEmail:cpf=>rpc<string|null>("lab_cpf_lookup_email",{p_cpf:cpf}),
   async authenticate(email,password){
    const isolated=createClient(url,anonKey,options);
    const {data,error}=await isolated.auth.signInWithPassword({email,password});
@@ -59,7 +57,6 @@ if(!url||!anonKey||!serviceKey){
    const {data,error}=await isolated.auth.getUser(jwt);
    return error?null:data.user;
   },
-  linked:user=>rpc<boolean>("lab_cpf_linked",{p_user_id:user}),
   link:(user,cpf,phone)=>rpc<boolean>("lab_access_link_user",{p_user_id:user,p_cpf:cpf,p_phone:phone}),
  },Deno.env.get("LAB_CPF_ALLOW_LOCALHOST")==="true"));
 }

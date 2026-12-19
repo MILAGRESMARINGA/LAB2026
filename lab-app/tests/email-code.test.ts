@@ -1,20 +1,18 @@
 import {expect,it,vi} from "vitest";
-import {verifyEmailCode} from "../src/features/auth";
-const verify=vi.hoisted(()=>vi.fn());
-vi.mock("../src/lib/supabase",()=>({supabase:{auth:{verifyOtp:verify}}}));
-const email="test@example.com";
-it("preserves the entire code including leading zeroes",async()=>{
- for(const type of ["email","recovery"] as const){
-  for(const token of ["012345","01234567","0123456789"]){
-   verify.mockResolvedValueOnce({data:{session:{}},error:null});
-   await verifyEmailCode(email,token,type);
-   expect(verify).toHaveBeenLastCalledWith({email,token,type});
-  }
- }
+import {verifyCpfRecovery,verifyFirstAccessCode} from "../src/features/auth";
+const {invoke,setSession}=vi.hoisted(()=>({invoke:vi.fn(),setSession:vi.fn()}));
+vi.mock("../src/lib/supabase",()=>({supabase:{auth:{setSession},functions:{invoke}}}));
+const code="01234567";
+const challenge="issued-by-edge";
+it("preserva os oito dígitos do cadastro, incluindo o zero inicial",async()=>{
+ invoke.mockResolvedValueOnce({data:{outcome:"registration",registrationToken:"proof"}});
+ await expect(verifyFirstAccessCode(challenge,code)).resolves.toBe("proof");
+ expect(invoke).toHaveBeenLastCalledWith("labgame-cpf-access",{body:{action:"verify_contact",challenge,code}});
 });
-it("rejects malformed codes without truncating or sending them",async()=>{
- verify.mockClear();
- for(const token of ["12345","12345678901","123X4567"])
-  await expect(verifyEmailCode(email,token,"recovery")).rejects.toThrow();
- expect(verify).not.toHaveBeenCalled();
+it("troca somente o código e o desafio da recuperação pela sessão",async()=>{
+ invoke.mockResolvedValueOnce({data:{accessToken:"access",refreshToken:"refresh"}});
+ setSession.mockResolvedValueOnce({data:{session:{}}});
+ await verifyCpfRecovery(challenge,code);
+ expect(invoke).toHaveBeenLastCalledWith("labgame-cpf-access",{body:{action:"verify_recovery",challenge,code}});
+ expect(setSession).toHaveBeenCalledWith({access_token:"access",refresh_token:"refresh"});
 });

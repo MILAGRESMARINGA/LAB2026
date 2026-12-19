@@ -1,21 +1,20 @@
 import {afterEach,beforeEach,describe,expect,it,vi} from "vitest";
 import {createElement} from "react";
 import {renderToStaticMarkup} from "react-dom/server";
-const {signInMock,resendMock,invokeMock,sessionMock}=vi.hoisted(()=>({
- signInMock:vi.fn(),resendMock:vi.fn(),invokeMock:vi.fn(),sessionMock:vi.fn()
+const {signInMock,invokeMock,sessionMock}=vi.hoisted(()=>({
+ signInMock:vi.fn(),invokeMock:vi.fn(),sessionMock:vi.fn()
 }));
 vi.mock("../src/lib/supabase",()=>({
- supabase:{auth:{signInWithPassword:signInMock,resend:resendMock,setSession:sessionMock},functions:{invoke:invokeMock}}
+ supabase:{auth:{signInWithPassword:signInMock,setSession:sessionMock},functions:{invoke:invokeMock}}
 }));
 import {
- authErrorMessage,signIn,signUp,resendSignUpConfirmation,validateRegistration
+ authErrorMessage,reauthenticateWithPassword,signUp,validateRegistration
 } from "../src/features/auth";
 import {AccountAccess} from "../src/components/AccountAccess";
-import {PUBLIC_APP_ORIGIN} from "../src/lib/auth-urls";
 
 describe("Cadastro e login reais do LABGAME",()=>{
  beforeEach(()=>{
-  signInMock.mockReset();resendMock.mockReset();invokeMock.mockReset();sessionMock.mockReset();
+  signInMock.mockReset();invokeMock.mockReset();sessionMock.mockReset();
   vi.stubGlobal("window",{location:{origin:"https://labgame-biblia.vercel.app"}});
  });
  afterEach(()=>vi.unstubAllGlobals());
@@ -50,20 +49,14 @@ describe("Cadastro e login reais do LABGAME",()=>{
   })).rejects.toThrow(/Não foi possível concluir/);
   expect(signInMock).not.toHaveBeenCalled();
  });
- it("permite login somente quando existe sessão válida",async()=>{
+ it("exige sessão na reautenticação do perfil",async()=>{
   signInMock.mockResolvedValue({data:{session:null},error:null});
-  await expect(signIn("x@example.com","Senha123")).rejects.toThrow("sessão");
+  await expect(reauthenticateWithPassword("x@example.com","Senha123")).rejects.toThrow("sessão");
   signInMock.mockResolvedValue({data:{session:{access_token:"test"}},error:null});
-  await expect(signIn(" x@example.com ","Senha123")).resolves.toBeUndefined();
+  await expect(reauthenticateWithPassword(" x@example.com ","Senha123")).resolves.toBeUndefined();
   expect(signInMock).toHaveBeenLastCalledWith({email:"x@example.com",password:"Senha123"});
  });
- it("permite reenviar ativação e traduz erros de autenticação",async()=>{
-  resendMock.mockResolvedValue({error:null});
-  await resendSignUpConfirmation("Leitor@EXAMPLE.com");
-  expect(resendMock).toHaveBeenCalledWith({
-   type:"signup",email:"leitor@example.com",
-   options:{emailRedirectTo:PUBLIC_APP_ORIGIN+"/auth/callback"}
-  });
+ it("traduz erros de autenticação",()=>{
   expect(authErrorMessage(new Error("Invalid login credentials"))).toContain("incorretos");
   expect(authErrorMessage(new Error("Email not confirmed"))).toContain("Confirme");
   expect(authErrorMessage(new Error("rate limit exceeded"))).toContain("Aguarde");

@@ -1,10 +1,9 @@
 import {beforeEach,describe,expect,it,vi} from "vitest";
-const {resend,invoke}=vi.hoisted(()=>({resend:vi.fn(),invoke:vi.fn()}));
-vi.mock("../src/lib/supabase",()=>({supabase:{auth:{resend},functions:{invoke}}}));
-import {authErrorMessage,resendSignUpConfirmation,sendFirstAccessCode} from "../src/features/auth";
-import {confirmationRedirectUrl} from "../src/lib/auth-urls";
-describe("Confirmação de cadastro Supabase",()=>{
- beforeEach(()=>{resend.mockReset();invoke.mockReset()});
+const {invoke}=vi.hoisted(()=>({invoke:vi.fn()}));
+vi.mock("../src/lib/supabase",()=>({supabase:{functions:{invoke}}}));
+import {authErrorMessage,sendFirstAccessCode} from "../src/features/auth";
+describe("Primeiro acesso LABGAME",()=>{
+ beforeEach(()=>invoke.mockReset());
  it("normaliza o endereço antes de solicitar o código de primeiro acesso",async()=>{
   invoke.mockResolvedValue({data:{challenge:"opaque-challenge"},error:null});
   await expect(sendFirstAccessCode("529.982.247-25"," Leitor@Example.Com "))
@@ -12,11 +11,6 @@ describe("Confirmação de cadastro Supabase",()=>{
   expect(invoke).toHaveBeenCalledWith("labgame-cpf-access",{body:{
    action:"start_contact",cpf:"52998224725",email:"leitor@example.com",
   }});
- });
- it("permite reenviar confirmação pela API Auth existente",async()=>{
-  resend.mockResolvedValue({error:null});
-  await expect(resendSignUpConfirmation(" LEITOR@example.com ")).resolves.toBeUndefined();
-  expect(resend).toHaveBeenCalledWith({type:"signup",email:"leitor@example.com",options:{emailRedirectTo:confirmationRedirectUrl()}});
  });
  it("trata colisão de cadastro sem afirmar se o endereço tem conta",()=>{
   expect(authErrorMessage(new Error("User already registered"))).toBe(

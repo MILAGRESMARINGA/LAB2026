@@ -1,7 +1,7 @@
 import {supabase} from "../lib/supabase";
 import {brazilianContactPhone,parseLoginIdentifier,validCpf} from "../domain/brazilian-access";
-import {confirmationRedirectUrl,recoveryRedirectUrl} from "../lib/auth-urls";
 export type RegistrationMode="individual"|"grupo";
+export const EMAIL_CODE_TTL_MS=60_000;
 const normalizedEmail=(value:string)=>value.trim().toLowerCase();
 const validEmail=(value:string)=>/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(value);
 export function validateRegistration(name:string,email:string,password:string,confirmation=password):string|null{
@@ -25,7 +25,8 @@ export function authErrorMessage(error:unknown):string{
  if(/network|fetch|failed to fetch/i.test(raw))return "Não foi possível conectar ao servidor. Confira sua internet e tente novamente.";
  return raw||"Não foi possível autenticar. Tente novamente.";
 }
-export async function signIn(email:string,password:string){
+// Existing sessions recheck the current password before sensitive profile actions.
+export async function reauthenticateWithPassword(email:string,password:string){
  if(!supabase)throw Error("Supabase não configurado");
  if(!validEmail(normalizedEmail(email))||!password)throw Error("Informe seu e-mail e sua senha.");
  const {data,error}=await supabase.auth.signInWithPassword({email:normalizedEmail(email),password});
@@ -88,7 +89,7 @@ async function saveAccessSession({accessToken,refreshToken}:CpfResult){
 }
 export async function signInWithIdentifier(value:string,password:string){
  const identifier=parseLoginIdentifier(value);
- if(!identifier||identifier.kind==="phone"||!password)throw Error("Informe seu CPF ou e-mail e sua senha.");
+ if(!identifier||!password)throw Error("Informe seu CPF ou e-mail e sua senha.");
  await saveAccessSession(await cpfRequest({action:"login",identifier:identifier.value,password}));
 }
 export async function getCpfLinked():Promise<boolean>{
@@ -165,13 +166,6 @@ export async function signUp(email:string,password:string,displayName:string,mod
   throw Error("Conta criada. Use Entrar com seu e-mail e a senha que você acabou de criar.");
  }
 }
-export async function resendSignUpConfirmation(email:string):Promise<void>{
- if(!supabase)throw Error("Supabase não configurado");
- const normalized=normalizedEmail(email);
- if(!validEmail(normalized))throw Error("Informe um e-mail válido.");
- const {error}=await supabase.auth.resend({type:"signup",email:normalized,options:{emailRedirectTo:confirmationRedirectUrl()}});
- if(error)throw error;
-}
 export async function signOut(){
  if(!supabase)throw Error("Supabase não configurado");
  // End only this browser/device session. A global revoke can fail on unstable networks
@@ -179,30 +173,9 @@ export async function signOut(){
  const {error}=await supabase.auth.signOut({scope:"local"});
  if(error)throw error;
 }
-export async function requestPasswordReset(email:string):Promise<void>{
- if(!supabase)throw Error("Supabase não configurado");
- const normalized=normalizedEmail(email);
- if(!validEmail(normalized))throw Error("Informe um endereço de e-mail válido");
- const {error}=await supabase.auth.resetPasswordForEmail(normalized,{redirectTo:recoveryRedirectUrl()});
- if(error)throw error;
-}
 export async function updateAccountPassword(password:string):Promise<void>{
  if(!supabase)throw Error("Supabase não configurado");
  if(password.length<8)throw Error("A nova senha deve ter pelo menos 8 caracteres");
  const {error}=await supabase.auth.updateUser({password});
  if(error)throw error;
-}
-
-/** Manual OTP fallback for email links opened in another browser or PWA context. */
-export const EMAIL_CODE_TTL_MS=60_000;
-export const validEmailCode=(value:string)=>/^\d{6,10}$/.test(value);
-export async function verifyEmailCode(email:string,code:string,type:"email"|"recovery"){
- if(!supabase)throw Error("Supabase não configurado");
- const clean=normalizedEmail(email);
- const token=code.replace(/\s|-/g,"");
- if(!validEmail(clean))throw Error("Informe um e-mail válido.");
- if(!validEmailCode(token))throw Error("Informe o código completo de 6 a 10 dígitos recebido por e-mail.");
- const {data,error}=await supabase.auth.verifyOtp({email:clean,token,type});
- if(error)throw error;
- if(!data.session)throw Error("O código não criou uma sessão válida. Solicite um novo e-mail.");
 }
