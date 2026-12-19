@@ -1,4 +1,4 @@
-import {useState,type ComponentPropsWithoutRef} from "react";
+import {useId,useState,type ComponentPropsWithoutRef} from "react";
 import {BookOpen,Check,CheckCircle2,ChevronDown,LockKeyhole} from "lucide-react";
 import type {GameDay} from "../domain/game-plan";
 import {weekWindow} from "../domain/journey-atlas";
@@ -14,6 +14,7 @@ type Props={
  completedStages:number;
  readingAvailable:boolean;
  onRead:()=>void;
+ onReread?:(day:number)=>void;
  completedMessage?:string;
  timing?:JourneyTiming|null;
  simple:boolean;
@@ -39,7 +40,9 @@ function references(item:GameDay){
  return item.chapters.map(ch=>ch.book+" "+ch.chapter).join(" · ");
 }
 
-export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRead,completedMessage,timing,simple,preview,timedRules,readLabel}:Props){
+export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRead,onReread,completedMessage,timing,simple,preview,timedRules,readLabel}:Props){
+ const [pastDay,setPastDay]=useState<number|null>(null);
+ const pastDaySelect=useId();
  const current=plan[stage-1];
  if(!current||current.day!==stage||!current.chapters.length){
   return <section className="vertical-trail" aria-label="Trilha de leitura"><p role="status">A etapa ainda não está disponível.</p></section>;
@@ -48,6 +51,8 @@ export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRea
  const week=1+Math.floor(start/7);
  const complete=completedStages>=stage;
  const canRead=readingAvailable&&!complete;
+ const pastStages=onReread?plan.slice(0,Math.min(completedStages,simple?plan.length:start)):[];
+ const chosenPastDay=pastStages.find(item=>item.day===pastDay)?.day??pastStages.at(-1)?.day;
  const notice=completedMessage||(completedStages>=plan.length?"Plano concluído.":complete?"Etapa concluída. Aguarde a próxima liberação.":"Aguarde a liberação da leitura.");
  return <section className="vertical-trail" aria-label="Trilha de leitura">
   <div className="vt-today">
@@ -73,20 +78,32 @@ export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRea
     {timedRules&&<p>Você tem {CLOCK_RULES.normalHours} horas por etapa ativada e {CLOCK_RULES.graceHours} horas de carência com desconto no XP. Depois da carência, o jogo usa as vidas disponíveis. Você recebe {CLOCK_RULES.monthlyLives} por mês.</p>}
    </details>
   </div>
+  {onReread&&chosenPastDay!==undefined&&<details className="vt-today vt-past">
+   <summary><BookOpen size={18} aria-hidden="true"/> Reler etapas anteriores</summary>
+   <div className="vt-past-choice">
+    <label htmlFor={pastDaySelect}>Escolha a etapa</label>
+    <select id={pastDaySelect} value={chosenPastDay} onChange={event=>setPastDay(Number(event.target.value))}>
+     {[...pastStages].reverse().map(item=><option key={item.day} value={item.day}>Etapa {item.day} · {references(item)}</option>)}
+    </select>
+   </div>
+   <button type="button" onClick={()=>onReread(chosenPastDay)}>Reler etapa {chosenPastDay}</button>
+  </details>}
   {!simple&&<ol className="vt-week" aria-label={"Semana "+week} start={start+1}>
    {days.map(item=>{
     const done=item.day<=completedStages;
     const today=item.day===stage;
     const active=today&&canRead;
+    const reread=done&&onReread?()=>onReread(item.day):undefined;
     const Icon=done?Check:active?BookOpen:LockKeyhole;
     const face=<span className="vt-face" aria-hidden="true"><Icon/></span>;
     return <li key={item.day} data-trail-day={item.day} aria-current={today?"step":undefined}
      className={done?"vt-done":active?"vt-current":"vt-locked"}>
-     {active?<TrailButton className="vt-node" aria-label={"Abrir leitura da etapa "+item.day} onClick={onRead}>{face}</TrailButton>:<span className="vt-node">{face}</span>}
+     {active||reread?<TrailButton className="vt-node" aria-label={reread?`Reler etapa ${item.day}`:`Abrir leitura da etapa ${item.day}`} onClick={reread??onRead}>{face}</TrailButton>:<span className="vt-node">{face}</span>}
      <div className="vt-info">
       <span className="vt-eyebrow">Etapa {item.day} · {done?"Concluída":active?"Atual":"Bloqueada"}</span>
       <h3>{dayTitle(item)}</h3>
       <p>{references(item)}</p>
+      {reread&&<button type="button" className="vt-reread" onClick={reread}>Reler capítulos</button>}
       {today&&done&&<p className="vt-notice"><CheckCircle2 size={18} aria-hidden="true"/>{notice}</p>}
      </div>
     </li>;

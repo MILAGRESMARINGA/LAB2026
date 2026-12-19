@@ -98,6 +98,8 @@
 }
 .vertical-trail .vt-locked h3 { color: #d4e1e3; }
 .vertical-trail .vt-info p { margin: 0; color: var(--vt-muted); }
+.vertical-trail .vt-past { margin-top: 12px; }
+.vertical-trail .vt-info .vt-reread { color: var(--vt-ink); text-decoration: underline; }
 .vertical-trail p.vt-notice {
   display: flex;
   align-items: flex-start;

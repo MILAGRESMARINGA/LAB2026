@@ -24,6 +24,15 @@ describe('Jornada explorável e tela de estudo',()=>{
    expect(read).toHaveBeenCalledOnce();expect(host.querySelector('button[data-week-day="2"]')?.getAttribute('aria-disabled')).toBe('true');
    expect(host.textContent).not.toContain('Ver jornada inteira');
    expect(host.querySelectorAll('button[data-week-day]')).toHaveLength(7);
+
+   const reread=vi.fn();
+   await act(async()=>root.render(React.createElement(BiblicalWorldMap,{stage:2,completedStages:2,chapters:[],plan:createNextGamePlan(365).stages,onRead:read,onReread:reread,readingAvailable:false})));
+   const completed=host.querySelector<HTMLButtonElement>('button[data-week-day="1"]')!;
+   expect(completed.getAttribute('aria-disabled')).toBe('false');
+   await act(async()=>completed.click());
+   expect(reread.mock.calls).toEqual([[1]]);
+   expect(read).toHaveBeenCalledOnce();
+   expect(host.querySelector('button[data-week-day="3"]')?.getAttribute('aria-disabled')).toBe('true');
   }finally{await act(async()=>root.unmount());host.remove()}
  });
  it('monta o conteúdo somente ao abrir e fecha pelo cancelamento nativo',async()=>{

@@ -14,13 +14,13 @@ import {getBibleProjectVideoForChapter,type BibleProjectResource} from '../domai
 const JourneyScene3D=lazy(()=>import('./JourneyScene3D').then(module=>({default:module.JourneyScene3D})));
 import './biblical-world-map.css';
 
-type Props={stage:number|null;completedStages:number;chapters:readonly {chapter_id:string}[];plan?:ReadonlyArray<GameDay>;onRead?:()=>void;readingAvailable?:boolean;readLabel?:string;completedMessage?:string;onVideo?:(resource:BibleProjectResource,book:string)=>void;focusBook?:string;focusChapter?:number;initialView?:'world'|'region'|'episode'};
+type Props={stage:number|null;completedStages:number;chapters:readonly {chapter_id:string}[];plan?:ReadonlyArray<GameDay>;onRead?:()=>void;onReread?:(day:number)=>void;readingAvailable?:boolean;readLabel?:string;completedMessage?:string;onVideo?:(resource:BibleProjectResource,book:string)=>void;focusBook?:string;focusChapter?:number;initialView?:'world'|'region'|'episode'};
 type Projection={day:number;x:number;y:number};
 type AtlasStyle=CSSProperties & {'--block-color'?:string;'--journey-color'?:string};
 const statusName={current:'Atual',completed:'Concluída',locked:'Bloqueada'} as const;
 const fallbackPosition=(index:number,count:number)=>({left:`${50+Math.sin(index*1.18)*23}%`,top:`${14+(count===1?30:index/(count-1)*65)}%`});
 
-function AtlasJourney({stage,completedStages,chapters,plan,onRead,readingAvailable=true,readLabel,completedMessage,onVideo,focusBook,focusChapter,initialView='episode'}:Props){
+function AtlasJourney({stage,completedStages,chapters,plan,onRead,onReread,readingAvailable=true,readLabel,completedMessage,onVideo,focusBook,focusChapter,initialView='episode'}:Props){
  const id=useId().replace(/:/g,''),dialog=useRef<HTMLDialogElement>(null),guide=useRef<HTMLDialogElement>(null);
  const [chests,setChests]=useState(false);
  const [viewMode,setViewMode]=useState<'world'|'region'|'episode'>(initialView),[zoom,setZoom]=useState(1),[resetViewKey,setResetViewKey]=useState(0);
@@ -51,6 +51,7 @@ function AtlasJourney({stage,completedStages,chapters,plan,onRead,readingAvailab
  const openings=useMemo(()=>day?.chapters.filter(item=>item.chapter===1)??[],[day]);
  const gateChapter=openings.find(item=>item.id===gateChapterId)??openings[0];
  const canRead=readingAvailable&&current>completedStages;
+ const canReread=(number:number)=>Boolean(onReread&&number<=completedStages);
  useEffect(()=>{setGate(false);setNotice('');setFocusedChapterId('')},[current,focusBook,focusChapter]);
  useEffect(()=>{
   const media=window.matchMedia?.('(prefers-reduced-motion: reduce)');if(!media)return;
@@ -77,9 +78,10 @@ function AtlasJourney({stage,completedStages,chapters,plan,onRead,readingAvailab
  const handleUnavailable=useCallback(()=>{setUnavailable(true);setMoving(false);setProjected([])},[]);
  const choose=useCallback((number:number)=>{
   if(moving)return;
+  if(number<=completedStages&&onReread){onReread(number);return}
   if(number!==current||!canRead){setNotice(number<=completedStages?'Etapa já concluída.':number===current?(completedMessage??'Aguarde a próxima liberação.'):'Esta etapa ainda está bloqueada.');return}
   setNotice('');setTutorial(false);try{sessionStorage.setItem('lab-journey-map-tip','done')}catch{/* Optional hint only. */}onRead?.();
- },[moving,current,canRead,completedStages,completedMessage,openings,chapter,onRead]);
+ },[moving,current,canRead,completedStages,completedMessage,onRead,onReread]);
  if(!day||!chapter||!active||!context)return <section className="journey-world"><p role="status">O plano de leitura ainda não está disponível.</p></section>;
  const currentLabel=`${chapter.book} ${chapter.chapter}`;
  return <section className="journey-world isometric-journey visual-journey" aria-label="Mapa das etapas da Jornada" aria-busy={moving} data-view-mode={viewMode} style={{'--journey-color':block?.color??'#0072B2'} as AtlasStyle}>
@@ -96,7 +98,7 @@ function AtlasJourney({stage,completedStages,chapters,plan,onRead,readingAvailab
    {unavailable&&<div className="atlas-accessible-terrain" aria-hidden="true"><div className="atlas-fallback-river"/><span className="atlas-fallback-label">{active.place.name}</span></div>}
    <div className="journey-map-labels" aria-hidden="true">{mapLabels.map(label=><span key={label.id} style={{left:label.x,top:label.y}}>{label.label}</span>)}</div>
    {viewMode==='episode'&&<div className="atlas-week-controls" aria-label="Bandeiras no mapa">
-    {visibleNodes.map((node,index)=>{const projection=projected.find(point=>point.day===node.day);if(!projection&&!unavailable)return null;const style={...(projection&&!unavailable?{left:projection.x,top:projection.y}:fallbackPosition(index,1)),'--block-color':node.color} as AtlasStyle;const reading=week.days.find(item=>item.day===node.day)!;return <button type="button" key={node.day} data-journey-day={node.day} className={`atlas-day-button is-${node.status}`} style={style} aria-current={node.status==='current'?'step':undefined} aria-disabled={moving||node.day!==current||!canRead} aria-label={`Etapa ${node.day}, ${statusName[node.status]}, ${reading.chapters.map(item=>`${item.book} ${item.chapter}`).join(' · ')}`} onClick={()=>choose(node.day)} title={`${node.name} · ${statusName[node.status]}`}><Flag size={18} fill="currentColor"/><span className="atlas-day-number">{node.day}</span><span className="atlas-day-status" aria-hidden="true">{node.status==='completed'?'✓':node.status==='current'?'LER':'🔒'}</span>{node.status==='current'&&<span className="atlas-current-tag" aria-hidden="true">VOCÊ ESTÁ AQUI</span>}</button>})}
+    {visibleNodes.map((node,index)=>{const projection=projected.find(point=>point.day===node.day);if(!projection&&!unavailable)return null;const style={...(projection&&!unavailable?{left:projection.x,top:projection.y}:fallbackPosition(index,1)),'--block-color':node.color} as AtlasStyle;const reading=week.days.find(item=>item.day===node.day)!;return <button type="button" key={node.day} data-journey-day={node.day} className={`atlas-day-button is-${node.status}`} style={style} aria-current={node.status==='current'?'step':undefined} aria-disabled={moving||(!canReread(node.day)&&(node.day!==current||!canRead))} aria-label={`Etapa ${node.day}, ${statusName[node.status]}, ${reading.chapters.map(item=>`${item.book} ${item.chapter}`).join(' · ')}`} onClick={()=>choose(node.day)} title={`${node.name} · ${statusName[node.status]}`}><Flag size={18} fill="currentColor"/><span className="atlas-day-number">{node.day}</span><span className="atlas-day-status" aria-hidden="true">{node.status==='completed'?'✓':node.status==='current'?'LER':'🔒'}</span>{node.status==='current'&&<span className="atlas-current-tag" aria-hidden="true">VOCÊ ESTÁ AQUI</span>}</button>})}
    </div>}
    {viewMode!=='episode'&&<div className="journey-map-invitation"><h3>{active.place.name}</h3><button type="button" className="primary-cta" disabled={moving} onClick={()=>changeView('episode')}>Minha etapa →</button></div>}
    <div className="demo-atlas-place"><Compass size={16}/><span>{active.place.name}</span></div>
@@ -106,7 +108,7 @@ function AtlasJourney({stage,completedStages,chapters,plan,onRead,readingAvailab
   </div>
   </div>
   {viewMode==='episode'&&<footer className="demo-atlas-footer">
-   <div className="journey-week-strip" role="group" aria-label="Sete etapas da semana">{week.days.map(item=><button type="button" key={item.day} data-week-day={item.day} aria-current={item.day===current?'step':undefined} aria-disabled={moving||item.day!==current||!canRead} className={item.day<=completedStages?'is-completed':item.day===current?'is-current':'is-locked'} aria-label={`Etapa ${item.day}, ${item.day<=completedStages?'Concluída':item.day===current?'Atual':'Bloqueada'}, ${item.chapters.map(c=>`${c.book} ${c.chapter}`).join(' · ')}`} onClick={()=>choose(item.day)}>{item.day<=completedStages?<Check size={15}/>:<BookOpen size={14}/>}<strong>{item.day}</strong></button>)}</div>
+   <div className="journey-week-strip" role="group" aria-label="Sete etapas da semana">{week.days.map(item=><button type="button" key={item.day} data-week-day={item.day} aria-current={item.day===current?'step':undefined} aria-disabled={moving||(!canReread(item.day)&&(item.day!==current||!canRead))} className={item.day<=completedStages?'is-completed':item.day===current?'is-current':'is-locked'} aria-label={`Etapa ${item.day}, ${item.day<=completedStages?'Concluída':item.day===current?'Atual':'Bloqueada'}, ${item.chapters.map(c=>`${c.book} ${c.chapter}`).join(' · ')}`} onClick={()=>choose(item.day)}>{item.day<=completedStages?<Check size={15}/>:<BookOpen size={14}/>}<strong>{item.day}</strong></button>)}</div>
    <div className="demo-atlas-reading">
     <div><strong>{block?.name??'Leitura bíblica'}</strong>
      {canRead&&tutorial&&<div className="journey-first-tip" role="status"><span aria-hidden="true">☝</span><span>Toque na bandeira para ler</span><button type="button" aria-label="Dispensar dica" onClick={dismissTutorial}>✕</button></div>}

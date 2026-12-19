@@ -4,6 +4,7 @@ import {BookOpen,Footprints,Gift,Map as MapIcon,Settings2,Volume2,Square} from "
 import {BiblicalWorldMap} from "./BiblicalWorldMap";
 import {JourneyChests} from "./JourneyChests";
 import {VerticalTrail} from "./VerticalTrail";
+import {JourneyRereading} from "./JourneyRereading";
 import {JourneyTimer,type JourneyTiming} from "./JourneyTimer";
 import type {GameDay} from "../domain/game-plan";
 
@@ -16,7 +17,7 @@ function preference():Mode{
  }catch{/* Device storage is optional. */}
  return "trail";
 }
-type Props=ComponentProps<typeof BiblicalWorldMap>&{
+type Props=Omit<ComponentProps<typeof BiblicalWorldMap>,"onReread">&{
  plan:ReadonlyArray<GameDay>;stage:number;readingAvailable:boolean;
  onRead:()=>void;onStudyUnlocked?:(day:number)=>void;preview?:boolean;timedRules?:boolean;timing?:JourneyTiming|null
 };
@@ -28,11 +29,18 @@ export function JourneyHome({preview,timedRules,timing,onStudyUnlocked,...props}
  const [options,setOptions]=useState(false);
  const [voice,setVoice]=useState(false);
  const [error,setError]=useState("");
+ const [rereadDay,setRereadDay]=useState<number|null>(null);
  const settings=useRef<HTMLDialogElement>(null);
  const speech=useRef<SpeechSynthesisUtterance|null>(null);
  const wrapper=useRef<HTMLDivElement>(null);
  const {plan,stage,completedStages,onRead,readingAvailable,completedMessage,onVideo}=props;
  const current=plan[stage-1];
+ const previous=rereadDay!==null&&rereadDay<=completedStages?plan[rereadDay-1]:undefined;
+ const openRereading=preview?undefined:(day:number)=>{
+  if(day<1||day>completedStages||!plan[day-1]?.chapters.length)return;
+  stopVoice();
+  setRereadDay(day);
+ };
  function stopVoice(){
   if(!speech.current)return;
   speech.current=null;
@@ -83,9 +91,10 @@ export function JourneyHome({preview,timedRules,timing,onStudyUnlocked,...props}
    </button>}
    <button type="button" aria-haspopup="dialog" onClick={()=>{setError("");setOptions(true)}}><Settings2/>Opções</button>
   </div>
-  {atlas?<>{timing&&<JourneyTimer timing={timing}/>}<BiblicalWorldMap {...props}/></>:<VerticalTrail key={stage} plan={plan} stage={stage}
+  {atlas?<>{timing&&<JourneyTimer timing={timing}/>}<BiblicalWorldMap {...props} onReread={openRereading}/></>:<VerticalTrail key={stage} plan={plan} stage={stage}
     completedStages={completedStages} readingAvailable={ready} completedMessage={completedMessage}
-    onRead={()=>{if(ready)onRead()}} simple={mode==="simple"} preview={preview} timedRules={timedRules} timing={timing} readLabel={props.readLabel}/>}
+    onRead={()=>{if(ready)onRead()}} onReread={openRereading} simple={mode==="simple"} preview={preview} timedRules={timedRules} timing={timing} readLabel={props.readLabel}/>}
+  {previous&&<JourneyRereading key={previous.day} day={previous.day} chapters={previous.chapters} onClose={()=>setRereadDay(null)}/>}
   {showChests&&<JourneyChests days={plan} completedStages={completedStages} onVideo={onVideo} onClose={()=>setShowChests(false)}/>}
   {options&&<dialog ref={settings} aria-label="Opções da jornada" className="journey-options" onCancel={()=>{stopVoice();setOptions(false)}}>
    <h2>Como prefere ler?</h2>
