@@ -18,13 +18,10 @@ type Props={
 };
 
 const registrationSteps=[
- {title:"Qual é seu nome?",description:"Esse nome aparece no seu perfil do LABGAME."},
- {title:"Informe seu CPF",description:"Seu CPF identifica sua conta de forma única."},
- {title:"Qual é seu telefone?",description:"Informe um telefone brasileiro com DDD."},
- {title:"Qual é seu e-mail?",description:"Vamos enviar um código de confirmação para este endereço."},
- {title:"Crie sua senha",description:"Use ao menos 8 caracteres, com letras e números."},
+ {title:"Informe seu CPF",description:"Seu CPF identifica sua conta no LABGAME."},
+ {title:"Complete seu cadastro",description:"Vamos enviar a confirmação para o e-mail informado."},
 ] as const;
-const passwordStep=registrationSteps.length-1;
+const totalRegistrationSteps=registrationSteps.length+1;
 
 export function AccountAccess({initialMode="login",destination,themeControl,onBack}:Props){
  const [mode,setMode]=useState(initialMode);
@@ -51,6 +48,9 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
  const signup=mode==="signup";
  const reset=mode==="reset";
  const login=mode==="login";
+ const showLoginForm=login&&!waitingEmail;
+ const registrationDetails=signup&&signupStep===1;
+ const currentRegistrationStep=waitingEmail?totalRegistrationSteps:signupStep+1;
 
  useEffect(()=>{
   if(moved.current)heading.current?.focus();
@@ -71,10 +71,14 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
  }
 
  function changeMode(next:AccessMode){
+  if(next==="login"&&signup&&validCpf(cpf))setIdentifier(formatCpf(cpf));
+  const loginIdentifier=parseLoginIdentifier(identifier);
   moved.current=true;
   setMode(next);
   setSignupStep(0);
-  setCpf("");setPhone("");
+  setCpf(next==="signup"&&loginIdentifier?.kind==="cpf"?formatCpf(loginIdentifier.value):"");
+  setPhone("");
+  if(next==="reset")setEmail(loginIdentifier?.kind==="email"?loginIdentifier.value:"");
   setPassword("");setShowPassword(false);setCodeDeadline(0);setSecondsLeft(0);
   setError("");setMessage("");setWaitingEmail(false);setNeedsConfirmation(false);setOtpCode("");
  }
@@ -90,13 +94,9 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
  }
 
  function submit(){
-  if(signup&&signupStep<passwordStep){
-   const problem=signupStep===0&&(name.trim().length<2||name.trim().length>60)?"Informe seu nome com 2 a 60 caracteres.":
-    signupStep===1&&!validCpf(cpf)?"Informe um CPF válido.":
-    signupStep===2&&!brazilianContactPhone(phone)?"Informe um telefone brasileiro com DDD.":
-    signupStep===3&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.trim())?"Informe um e-mail válido.":"";
-   setError(problem);
-   if(!problem){moved.current=true;setSignupStep(step=>step+1)}
+  if(signup&&signupStep===0){
+   if(!validCpf(cpf)){setError("Informe um CPF válido.");return}
+   setError("");moved.current=true;setSignupStep(1);
    return;
   }
   void run(async()=>{
@@ -151,12 +151,13 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
  }
 
  const title=waitingEmail?"Confira seu e-mail":signup?registrationSteps[signupStep].title:reset?"Recuperar senha":"Entre na sua conta";
+ const maskedEmail=email.trim().replace(/^([^@])[^@]*(@.+)$/,"$1•••$2");
  const description=waitingEmail
-  ?<>{reset?"Se este e-mail estiver cadastrado, você receberá instruções de recuperação em":"Se este e-mail estiver aguardando confirmação, você receberá instruções em"} <strong>{email.trim()}</strong>. Informe o código recebido em até 60 segundos.</>
+  ?<>{reset?"Se este e-mail estiver cadastrado, você receberá o código em":"Confira o código de confirmação enviado a"} <strong>{maskedEmail}</strong>. Use o código em até 60 segundos.</>
   :signup?registrationSteps[signupStep].description
   :reset?"Informe o e-mail que você usa no LABGAME."
   :destination?`Entre para abrir ${destination}.`:"Continue sua leitura de onde parou.";
- const cta=waitingEmail?(reset?"Validar código":"Confirmar e-mail"):signup?(signupStep===passwordStep?"Criar minha conta":"Continuar"):reset?"Enviar código":"Entrar no LABGAME";
+ const cta=waitingEmail?(reset?"Validar código":"Confirmar e-mail"):signup?(registrationDetails?"Criar minha conta":"Continuar"):reset?"Enviar código":"Entrar no LABGAME";
  const Icon=waitingEmail?Mail:reset?KeyRound:UserRound;
 
  return <main className="access-page" aria-label="Acesso ao LABGAME">
@@ -172,30 +173,30 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
    {themeControl}
   </header>
   {signup&&<div className="access-step">
-   <span>Etapa {waitingEmail?registrationSteps.length+1:signupStep+1} de {registrationSteps.length+1}</span>
+   <span>Etapa {currentRegistrationStep} de {totalRegistrationSteps}</span>
    <div className="access-progress" aria-hidden="true">
-    {Array.from({length:registrationSteps.length+1},(_,index)=><span key={index} className={waitingEmail||index<=signupStep?"is-complete":""}/>)}
+    {Array.from({length:totalRegistrationSteps},(_,index)=><span key={index} className={index<currentRegistrationStep?"is-complete":""}/>)}
    </div>
   </div>}
   <section className="access-content" aria-labelledby={prefix+"title"}>
    <div className="access-heading">
-    <span className="access-icon" aria-hidden="true"><Icon size={28}/></span>
+    {!showLoginForm&&<span className="access-icon" aria-hidden="true"><Icon size={28}/></span>}
     <h1 id={prefix+"title"} ref={heading} tabIndex={-1}>{title}</h1>
     <p>{description}</p>
    </div>
-   <form className="access-form" onSubmit={e=>{e.preventDefault();if(waitingEmail)confirmCode();else submit()}}>
+   <form className="access-form access-account-form" onSubmit={e=>{e.preventDefault();if(waitingEmail)confirmCode();else submit()}}>
     {!waitingEmail?<div className="access-fields">
      {signup&&signupStep===0&&<div className="access-field">
+      <label htmlFor={prefix+"cpf"}>CPF</label>
+      <input id={prefix+"cpf"} name="cpf" inputMode="numeric" enterKeyHint="next" autoComplete="off" value={cpf}
+       onChange={e=>setCpf(formatCpf(e.target.value))} required placeholder="000.000.000-00"/>
+     </div>}
+     {registrationDetails&&<div className="access-field">
       <label htmlFor={prefix+"name"}>Nome</label>
       <input id={prefix+"name"} name="name" autoComplete="name" value={name} onChange={e=>setName(e.target.value)} minLength={2} maxLength={60} required placeholder="Seu nome"/>
      </div>}
-     {signup&&signupStep===1&&<div className="access-field">
-      <label htmlFor={prefix+"cpf"}>CPF</label>
-      <input id={prefix+"cpf"} name="cpf" inputMode="numeric" autoComplete="off" value={cpf}
-       onChange={e=>setCpf(formatCpf(e.target.value))} required placeholder="000.000.000-00"/>
-     </div>}
-     {signup&&signupStep===2&&<div className="access-field">
-      <label htmlFor={prefix+"phone"}>Telefone</label>
+     {registrationDetails&&<div className="access-field">
+      <label htmlFor={prefix+"phone"}>Celular com DDD</label>
       <input id={prefix+"phone"} name="tel" type="tel" autoComplete="tel" value={phone}
        onChange={e=>setPhone(e.target.value)} required maxLength={25} placeholder="(44) 90000-0000"/>
      </div>}
@@ -204,26 +205,22 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
       <input id={prefix+"identifier"} name="username" autoComplete="username" autoCapitalize="none" spellCheck={false}
        value={identifier} onChange={e=>{setIdentifier(e.target.value);setNeedsConfirmation(false)}} required maxLength={254}
        placeholder="Informe um dos três" aria-describedby={prefix+"identifier-hint"}/>
-      <small id={prefix+"identifier-hint"}>Para entrar com o celular, use o DDD entre parênteses ou inclua +55.</small>
+      <small id={prefix+"identifier-hint"}>Para celular, use o DDD entre parênteses ou inclua +55.</small>
      </div>}
-     {(reset||(signup&&signupStep===3))&&<div className="access-field">
+     {(reset||registrationDetails)&&<div className="access-field">
       <label htmlFor={prefix+"email"}>E-mail</label>
       <input id={prefix+"email"} name="email" type="email" autoComplete="email" autoCapitalize="none" spellCheck={false} value={email} onChange={e=>setEmail(e.target.value)} required placeholder="voce@exemplo.com"/>
      </div>}
-     {(login||(signup&&signupStep===passwordStep))&&<div className="access-field">
+     {(login||registrationDetails)&&<div className="access-field">
       <label htmlFor={prefix+"password"}>Senha</label>
       <div className="access-password">
-       <input id={prefix+"password"} name="password" type={showPassword?"text":"password"} value={password} onChange={e=>setPassword(e.target.value)} autoComplete={signup?"new-password":"current-password"} minLength={signup?8:undefined} required aria-describedby={signup?prefix+"password-hint":undefined} placeholder="Sua senha"/>
+       <input id={prefix+"password"} name="password" type={showPassword?"text":"password"} value={password} onChange={e=>setPassword(e.target.value)} enterKeyHint="go" autoComplete={signup?"new-password":"current-password"} minLength={signup?8:undefined} required aria-describedby={signup?prefix+"password-hint":undefined} placeholder="Sua senha"/>
        <button type="button" aria-label={showPassword?"Ocultar senha":"Mostrar senha"} onClick={()=>setShowPassword(x=>!x)}>{showPassword?<EyeOff size={20}/>:<Eye size={20}/>}</button>
       </div>
       {signup&&<small id={prefix+"password-hint"}>Use ao menos 8 caracteres, com letras e números.</small>}
      </div>}
      {login&&<div className="access-login-options">
-      <button type="button" className="access-text access-recover" disabled={busy} onClick={()=>{
-       const parsed=parseLoginIdentifier(identifier);
-       if(parsed?.kind==="email")setEmail(parsed.value);
-       changeMode("reset");
-      }}>Esqueci minha senha</button>
+      <button type="button" className="access-text access-recover" disabled={busy} onClick={()=>changeMode("reset")}>Esqueci minha senha</button>
      </div>}
     </div>:<div className="access-fields">
      <div className="access-field">
@@ -243,10 +240,16 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
      <button type="submit" className="access-primary" disabled={busy||!supabase||(waitingEmail&&(codeExpired||!validEmailCode(otpCode)))}>
       {busy?"Aguarde…":cta}<ArrowRight size={20} aria-hidden="true"/>
      </button>
-     <button type="button" className="access-text" disabled={busy} onClick={()=>changeMode(login&&!waitingEmail?"signup":"login")}>{login&&!waitingEmail?"Criar conta":"Já tenho conta. Entrar"}</button>
+     {!showLoginForm&&<button type="button" className="access-text" disabled={busy} onClick={()=>changeMode("login")}>Já tenho conta. Entrar</button>}
     </div>
    </form>
-   {login&&!waitingEmail&&<a className="access-text" href="/leitura">Leitura bíblica</a>}
+   {showLoginForm&&<>
+    <div className="access-first-visit">
+     <p>Crie sua conta com CPF.</p>
+     <button type="button" className="access-secondary" disabled={busy} onClick={()=>changeMode("signup")}>Primeiro acesso</button>
+    </div>
+    <a className="access-text" href="/leitura">Leitura bíblica</a>
+   </>}
   </section>
  </main>;
 }

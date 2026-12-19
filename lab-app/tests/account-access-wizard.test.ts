@@ -42,29 +42,44 @@ describe("Cadastro em etapas e acesso por CPF",()=>{
   const button=[...host.querySelectorAll("button")].find(item=>item.textContent===label)!;
   act(()=>button.click());
  }
- it("pede um dado por etapa, preserva ao voltar e mantém a confirmação por código",async()=>{
+ it("começa pelo CPF, preserva os dados ao voltar e mantém a confirmação por código",async()=>{
   invoke.mockResolvedValue({data:{signupToken:"opaque-claim"}});
   signUp.mockResolvedValue({data:{user:{id:"pending"},session:null}});
   verifyOtp.mockResolvedValue({data:{session:{}}});
   act(()=>root.render(createElement(AccountAccess,{initialMode:"signup"})));
-  expect([...host.querySelectorAll("input")].map(input=>input.name)).toEqual(["name"]);
-  fill("name","Pessoa Leitora");await submit();
+  expect([...host.querySelectorAll("input")].map(input=>input.name)).toEqual(["cpf"]);
   fill("cpf","11111111111");await submit();
   expect(host.querySelector("[role=alert]")?.textContent).toMatch(/CPF válido/);
   fill("cpf","52998224725");await submit();
-  fill("tel","(44) 99999-9999");await submit();
+  expect([...host.querySelectorAll("input")].map(input=>input.name)).toEqual(["name","tel","email","password"]);
+  expect(invoke).not.toHaveBeenCalled();
+  fill("name","Pessoa Leitora");
+  fill("tel","(44) 99999-9999");
   act(()=>host.querySelector<HTMLButtonElement>(".access-back")!.click());
-  expect(host.querySelector("input")?.value).toBe("(44) 99999-9999");
+  expect(host.querySelector("input")?.value).toBe("529.982.247-25");
   await submit();
-  fill("email","leitor@example.com");await submit();
+  expect(host.querySelector<HTMLInputElement>('[name="tel"]')?.value).toBe("(44) 99999-9999");
+  fill("email","leitor@example.com");
   fill("password","Leitura123");await submit();
   expect(invoke).toHaveBeenCalledWith("labgame-cpf-access",{body:{action:"prepare_registration",cpf:"52998224725",phone:"+5544999999999",email:"leitor@example.com"}});
   expect(signUp).toHaveBeenCalledWith(expect.objectContaining({options:expect.objectContaining({data:{
    display_name:"Pessoa Leitora",preferred_mode:"individual",lab_cpf_signup_token:"opaque-claim",
   }})}));
   expect(host.querySelector("input")?.name).toBe("otp");
+  expect(host.textContent).toContain("Etapa 3 de 3");
+  expect(host.textContent).toContain("l•••@example.com");
   fill("otp","123456");await submit();
   expect(verifyOtp).toHaveBeenCalledWith({email:"leitor@example.com",token:"123456",type:"email"});
+ });
+ it("leva o CPF entre primeiro acesso e login sem consultar o cadastro",()=>{
+  act(()=>root.render(createElement(AccountAccess)));
+  fill("username","52998224725");
+  click("Primeiro acesso");
+  expect(host.querySelector<HTMLInputElement>('[name="cpf"]')?.value).toBe("529.982.247-25");
+  fill("cpf","11144477735");
+  click("Já tenho conta. Entrar");
+  expect(host.querySelector<HTMLInputElement>('[name="username"]')?.value).toBe("111.444.777-35");
+  expect(invoke).not.toHaveBeenCalled();
  });
  it("entra com CPF, celular e e-mail no mesmo campo",async()=>{
   invoke.mockResolvedValue({data:{accessToken:"access",refreshToken:"refresh"}});

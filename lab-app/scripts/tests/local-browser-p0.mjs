@@ -326,8 +326,8 @@ try{
  await night.click();
  assert.equal(await page.getByRole("button",{name:"Experimentar a primeira conquista"}).count(),0);
  assert.equal(await page.getByRole("button",{name:"Entrar com e-mail",exact:true}).count(),0);
- await page.getByRole("button",{name:"Criar conta",exact:true}).click();
- await page.getByRole("heading",{name:"Qual é seu nome?"}).waitFor();
+ await page.getByRole("button",{name:"Primeiro acesso",exact:true}).click();
+ await page.getByRole("heading",{name:"Informe seu CPF",exact:true}).waitFor();
  await page.getByRole("button",{name:"Já tenho conta. Entrar"}).click();
  await page.getByRole("button",{name:"Esqueci minha senha"}).click();
  await page.getByRole("heading",{name:"Recuperar senha"}).waitFor();

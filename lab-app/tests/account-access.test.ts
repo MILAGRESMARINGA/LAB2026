@@ -63,10 +63,10 @@ describe("Cadastro e login reais do LABGAME",()=>{
   expect(authErrorMessage(new Error("Email not confirmed"))).toContain("Confirme");
   expect(authErrorMessage(new Error("rate limit exceeded"))).toContain("Aguarde");
  });
- it("começa pelo nome e conserva o destino do login",()=>{
+ it("começa pelo CPF e conserva o destino do login",()=>{
   const signup=renderToStaticMarkup(createElement(AccountAccess,{initialMode:"signup",destination:"seu perfil"}));
-  expect(signup).toContain("Qual é seu nome?");
-  expect(signup).toContain("Etapa 1 de 6");
+  expect(signup).toContain("Informe seu CPF");
+  expect(signup).toContain("Etapa 1 de 3");
   expect(signup).not.toContain('name="password"');
   expect(signup).not.toContain('name="email"');
   const login=renderToStaticMarkup(createElement(AccountAccess,{initialMode:"login",destination:"seus grupos"}));
@@ -74,7 +74,7 @@ describe("Cadastro e login reais do LABGAME",()=>{
   expect(login).not.toContain("access-progress");
   expect(login).toContain("Entrar no LABGAME");
   expect(login).toContain("Esqueci minha senha");
-  expect(login).toContain("Criar conta");
+  expect(login).toContain("Primeiro acesso");
   expect(login).toContain("CPF, celular ou e-mail");
   expect(login).not.toContain("Entrar com e-mail");
   expect(login).not.toContain("Experimentar a primeira conquista");

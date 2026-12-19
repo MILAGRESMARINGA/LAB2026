@@ -51,8 +51,8 @@ html[data-theme="day"] .access-page {
 .access-wordmark { letter-spacing: -.04em; font-size: 19px; font-weight: 850; }
 .access-wordmark span { color: var(--access-accent); }
 .access-step { margin-top: 18px; color: var(--access-muted); font-size: 13px; font-weight: 700; }
-.access-progress { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-top: 7px; }
-.access-progress span { height: 5px; border-radius: 8px; background: var(--access-border); }
+.access-progress { display: flex; gap: 6px; margin-top: 7px; }
+.access-progress span { flex: 1; height: 5px; border-radius: 8px; background: var(--access-border); }
 .access-progress .is-complete { background: var(--access-accent); }
 
 .access-content {
@@ -69,6 +69,7 @@ html[data-theme="day"] .access-page {
 }
 .access-heading p { color: var(--access-muted); line-height: 1.45; margin: 10px 0 20px; overflow-wrap: anywhere; }
 .access-form { display: flex; flex-direction: column; flex: 1; gap: 10px; }
+.access-account-form { flex: 0 0 auto; }
 .access-fields, .access-field { display: grid; }
 .access-fields { gap: 12px; }
 .access-field { gap: 6px; }
@@ -108,7 +109,8 @@ html[data-theme="day"] .access-page {
   padding-top: 16px;
   border-top: 1px solid var(--access-border);
 }
-.access-primary, .access-text {
+.access-account-form .access-actions { margin-top: 0; padding-top: 0; border-top: 0; }
+.access-primary, .access-secondary, .access-text {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -120,6 +122,18 @@ html[data-theme="day"] .access-page {
 }
 .access-primary { min-height: 52px; border-radius: 14px; border: 0; padding: 10px 15px; background: var(--access-button); color: var(--access-button-ink); }
 .access-primary:disabled { opacity: .55; cursor: default; }
+.access-first-visit {
+  display: grid;
+  gap: 6px;
+  margin-top: 14px;
+  padding: 10px 12px;
+  border: 1px solid var(--access-border);
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--access-surface) 60%, var(--access-bg));
+}
+.access-first-visit p { margin: 0; font-size: 14px; color: var(--access-muted); }
+.access-secondary { border: 1px solid var(--access-border); border-radius: 11px; background: var(--access-surface); color: var(--access-ink); }
+.access-secondary:disabled { opacity: .55; cursor: default; }
 .access-text { padding: 6px 8px; border: 0; background: transparent; color: var(--access-accent); }
 .access-login-options { display: flex; flex-wrap: wrap; column-gap: 16px; justify-content: space-between; }
 .access-recover { justify-self: start; padding-inline: 0; margin-top: -5px; }
