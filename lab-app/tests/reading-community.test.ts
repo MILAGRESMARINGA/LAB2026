@@ -4,7 +4,7 @@ import {createRoot} from "react-dom/client";
 import {afterEach,beforeEach,expect,it,vi} from "vitest";
 import {captureCupInvite,currentCupInvite} from "../src/features/cup";
 import {readingCommunity} from "../src/features/reading-community";
-import {ChurchRanking,ReadingGroups,ReadingInvite} from "../src/components/ReadingGroups";
+import {ChurchRanking,ReadingGroups,ReadingInvite,ReadingRankings} from "../src/components/ReadingGroups";
 
 vi.mock("../src/features/reading-community",()=>({readingCommunity:vi.fn()}));
 const rpc=vi.mocked(readingCommunity);
@@ -84,8 +84,8 @@ it("mostra apenas o placar dos grupos da igreja",async()=>{
 
 it("oferece convites e pedidos ao colíder e mantém o leitor sem esse comando",async()=>{
  rpc.mockResolvedValue([
-  {id:"lead",name:"GC um",church:"Minha Igreja",role:"Colíder",can_invite:true},
-  {id:"member",name:"Família",church:null,role:"Participante",can_invite:false},
+  {id:"lead",name:"GC um",church:"Minha Igreja",role:"Colíder",can_invite:true,can_manage:true,is_member:true},
+  {id:"member",name:"Família",church:null,role:"Participante",can_invite:false,can_manage:false,is_member:true},
  ]);
  const onManage=vi.fn();
  await act(async()=>root.render(createElement(ReadingGroups,{revision:0,joined:false,onCreate:vi.fn(),
@@ -116,4 +116,40 @@ it("abre apenas a própria equipe e mantém o período ao voltar",async()=>{
  await click("Voltar");
  expect(element.querySelector('button[aria-pressed="true"]')?.textContent).toBe("Esta semana");
  expect(element.textContent).not.toContain("Leitor líder");
+});
+
+it("lista grupos da igreja e independentes no ranking e abre o independente",async()=>{
+ rpc.mockImplementation(async(action,data)=>{
+  if(action==="my_groups")return [
+   {id:"gc",name:"GC O Caminho",church:"Igreja local",is_member:true},
+   {id:"familia",name:"Família",church:null,is_member:true},
+   {id:"managed",name:"GC sob gestão",church:"Igreja local",is_member:false,can_manage:true},
+  ];
+  expect(action).toBe("group_board");
+  expect(data?.group).toBe("familia");
+  return {name:"Família",total:1,entries:[{name:"Leitora",place:1,points:120,days:1,mine:false}]};
+ });
+ await act(async()=>root.render(createElement(ReadingRankings,{onGroups:vi.fn()})));
+ expect(element.textContent).toContain("GC O Caminho");
+ expect(element.textContent).not.toContain("GC sob gestão");
+ await click("FamíliaGrupo independente");
+ expect(element.textContent).toContain("Leitora");
+ await click("Voltar");
+ expect(element.textContent).toContain("GC O Caminho");
+});
+
+it("oculta o painel para leitor comum e separa gestão de acesso ao placar",async()=>{
+ const props={revision:0,joined:false,onCreate:vi.fn(),onChurch:vi.fn(),onLeave:async()=>{},onManage:vi.fn()};
+ const reader={id:"member",name:"Família",church:null,role:"Participante",can_invite:false,can_manage:false,is_member:true};
+ rpc.mockResolvedValueOnce([reader]);
+ await act(async()=>root.render(createElement(ReadingGroups,props)));
+ expect(element.textContent).not.toContain("Painel de liderança");
+ rpc.mockResolvedValueOnce([reader,{id:"manager",name:"GC sob gestão",church:"Igreja local",role:"Gestão",can_invite:false,can_manage:true,is_member:false}]);
+ await act(async()=>root.render(createElement(ReadingGroups,{...props,revision:1})));
+ const panel=element.querySelector('[aria-label="Painel de liderança"]');
+ expect(panel?.textContent).toContain("GC sob gestão");
+ expect(panel?.textContent).not.toContain("Ver classificação do grupo");
+ expect(panel?.textContent).not.toContain("Família");
+ await click("Gerenciar grupo");
+ expect(props.onManage).toHaveBeenCalledWith("manager");
 });

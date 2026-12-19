@@ -20,7 +20,7 @@ import {signOut,updateAccountPassword} from "./features/auth";
 import {loadGameState,loadGameScorecard,beginGameChapter,confirmGameChapter,saveGameProfile,startNewGameCycle,type LabGameState,type LabScorecard} from "./features/lab-game";
 import {BibleReader} from "./components/BibleReader";
 import {BibleLibrary} from "./components/BibleLibrary";
-import {ChurchRanking,ReadingGroups,ReadingInvite} from "./components/ReadingGroups";
+import {ReadingRankings,ReadingGroups,ReadingInvite} from "./components/ReadingGroups";
 import {CupChurch} from "./components/CupChurch";
 import {InstallApp,NetworkStatus} from "./components/InstallApp";
 import {BibleProjectPlayer} from "./components/BibleProjectPlayer";
@@ -221,7 +221,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
      onReward={async()=>{if(v2Game)setV2Game(await syncJourneyV2(v2Game.run_id))}}/>
    </section>}
    {tab==="ranking"&&<section className="game-panel ranking-panel" aria-label="Ranking">
-    {simulation?<PublicRanking/>:<ChurchRanking key={communityRevision} onGroups={()=>goTab("groups")}/>}
+    {simulation?<PublicRanking/>:<ReadingRankings key={communityRevision} onGroups={()=>goTab("groups")}/>}
    </section>}
    {tab==="groups"&&<section className="game-panel">
     <ReadingGroups revision={communityRevision} joined={joinedGroup} onCreate={()=>showManagement("create")}

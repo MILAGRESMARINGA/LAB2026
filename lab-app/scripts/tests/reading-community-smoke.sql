@@ -111,6 +111,22 @@ begin
  answer:=public.lab_reading_community('board','{"period":"month"}');
  if answer->'mine'->>'points'<>'0' then raise exception 'A tentativa encerrada ainda pontuou: %',answer; end if;
 
+ answer:=public.lab_reading_community('my_groups');
+ if jsonb_array_length(answer)<>3 or not (answer @> jsonb_build_array(
+  jsonb_build_object('id',g1,'is_member',true,'can_manage',false),
+  jsonb_build_object('id',i1,'is_member',true,'can_manage',false),
+  jsonb_build_object('id',i2,'is_member',true,'can_manage',false))) then
+   raise exception 'O leitor deve ver seus três grupos sem gestão: %',answer;
+ end if;
+ perform set_config('request.jwt.claim.sub',l1::text,true);
+ answer:=public.lab_reading_community('my_groups');
+ if not (answer @> jsonb_build_array(
+  jsonb_build_object('id',g1,'is_member',true,'can_manage',true,'can_invite',true),
+  jsonb_build_object('id',g2,'is_member',false,'can_manage',true,'can_invite',false)))
+  or answer @> jsonb_build_array(jsonb_build_object('id',g3)) then
+   raise exception 'A gestão deve ficar limitada aos grupos pertinentes: %',answer;
+ end if;
+
  perform set_config('request.jwt.claim.sub',outsider::text,true);
  answer:=public.lab_reading_community('board');
  if answer->>'church' is not null then raise exception 'Leitor de fora abriu o placar'; end if;

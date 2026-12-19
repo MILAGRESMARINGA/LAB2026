@@ -1,6 +1,6 @@
 import {supabase} from "../lib/supabase";
 
-export type CommunityGroup={id:string;name:string;church:string|null;role:"Líder"|"Colíder"|"Participante";can_invite:boolean};
+export type CommunityGroup={id:string;name:string;church:string|null;role:"Líder"|"Colíder"|"Gestão"|"Participante";can_invite:boolean;can_manage:boolean;is_member:boolean};
 export type GroupResult={id:string;name:string;church:string|null;city:string|null;state:string|null;status:"member"|"pending"|"declined"|null};
 export type GroupRequest={reader:string;name:string};
 export type GroupPoints={points:number;days:number};

@@ -34,3 +34,8 @@
 .community-standing li[data-openable=true] button {justify-content:start;text-align:start;background:transparent;color:inherit;border:0;padding:0;box-shadow:none}
 .community-standing li[data-openable=true] button::after {content:"";position:absolute;inset:0;border-radius:inherit}
 .community-standing li[data-openable=true] button:focus-visible::after {outline:3px solid var(--focus);outline-offset:3px}
+.community-group-picker {display:grid;gap:8px;list-style:none;margin:0;padding:0}
+.community-group-picker button {display:grid;width:100%;grid-template-columns:auto minmax(0,1fr) auto;min-height:60px;padding:10px 14px;text-align:start;gap:10px}
+.community-group-picker span {display:grid;gap:4px;overflow-wrap:anywhere}
+.community-group-picker svg {color:var(--accent)}
+.community-group-picker small {font-weight:500;color:var(--subtle)}
