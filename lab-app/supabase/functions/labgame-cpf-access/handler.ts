@@ -1,17 +1,26 @@
 import {isIP} from "node:net";
+import {randomInt} from "node:crypto";
 import {brazilianContactPhone,parseLoginIdentifier,validCpf,type LoginIdentifier} from "../_shared/brazilian-access.ts";
 
 const PRODUCTION="https://labgame-biblia.vercel.app";
 const MAX_REQUEST_BYTES=4096;
 const authFailure="Identificador ou senha incorretos.";
 const failure="Serviço de acesso indisponível.";
+const invalidCode="Código inválido ou expirado.";
+const registrationFailure="Não foi possível concluir o cadastro. Confira seus dados ou volte ao acesso.";
+const opaqueId=/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i;
 
 type AuthUser={id:string;email_confirmed_at?:string};
 type Result={accessToken:string;refreshToken:string};
-type Scope="login"|"prepare_registration"|"link";
+type ContactCheck={outcome:"existing"}|{outcome:"registration";registrationToken:string};
+type NewAccount={email:string;password:string;name:string;mode:"individual"|"grupo";claim:string};
 export type CpfDependencies={
- consume:(scope:Scope,cpf:string,source:string|null)=>Promise<boolean>;
- prepare:(cpf:string,email:string,phone:string)=>Promise<string|null>;
+ consume:(scope:"link",cpf:string,source:string|null)=>Promise<boolean>;
+ startContact:(cpf:string,email:string,code:string,source:string|null)=>Promise<string|null>;
+ sendContactCode:((email:string,code:string)=>Promise<void>)|null;
+ verifyContact:(challenge:string,code:string)=>Promise<ContactCheck|null>;
+ prepareVerified:(registrationToken:string,cpf:string,email:string,phone:string)=>Promise<string|null>;
+ createAccount:(account:NewAccount)=>Promise<boolean>;
  consumeLogin:(identifier:LoginIdentifier,source:string|null)=>Promise<boolean>;
  lookup:(identifier:LoginIdentifier)=>Promise<string|null>;
  authenticate:(email:string,password:string)=>Promise<Result|null>;
@@ -74,9 +83,16 @@ export function createCpfAccessHandler(deps:CpfDependencies,local=false){
   try{body=await readBody(request)}catch{body=null}
   if(!body)return json(400,{message:"Solicitação inválida."},origin);
   const action=body.action;
-  if(action!=="login"&&action!=="prepare_registration"&&action!=="status"&&action!=="link")
+  if(action==="prepare_registration")return json(409,{message:registrationFailure},origin);
+  if(action!=="login"&&action!=="status"&&action!=="link"&&action!=="start_contact"&&action!=="verify_contact"&&action!=="finish_registration")
    return json(400,{message:"Solicitação inválida."},origin);
   try{
+   if(action==="verify_contact"){
+    if(typeof body.challenge!=="string"||!opaqueId.test(body.challenge)||typeof body.code!=="string"||!/^\d{8}$/.test(body.code))
+     return json(400,{message:invalidCode},origin);
+    const result=await deps.verifyContact(body.challenge,body.code);
+    return result?json(200,result,origin):json(400,{message:invalidCode},origin);
+   }
    let user:AuthUser|null=null;
    if(action==="status"||action==="link"){
     const authorization=request.headers.get("authorization");
@@ -102,20 +118,36 @@ export function createCpfAccessHandler(deps:CpfDependencies,local=false){
    if(typeof body.cpf!=="string"||!validCpf(body.cpf))
     return json(400,{message:"CPF inválido."},origin);
    const cpf=body.cpf.replace(/\D/g,"");
+   if(action==="start_contact"||action==="finish_registration"){
+    const email=typeof body.email==="string"?parseLoginIdentifier(body.email):null;
+    if(email?.kind!=="email")return json(400,{message:"Informe um e-mail válido."},origin);
+    if(action==="start_contact"){
+     if(!deps.sendContactCode)return json(503,{message:failure},origin);
+     const code=String(randomInt(100_000_000)).padStart(8,"0");
+     const challenge=await deps.startContact(cpf,email.value,code,source);
+     if(!challenge)return json(429,{message:"Aguarde antes de solicitar outro código."},origin);
+     await deps.sendContactCode(email.value,code);
+     return json(200,{challenge},origin);
+    }
+    const name=typeof body.name==="string"?body.name.trim():"";
+    const password=typeof body.password==="string"?body.password:"";
+    const phone=typeof body.phone==="string"?brazilianContactPhone(body.phone):null;
+    const mode=body.mode;
+    if(typeof body.registrationToken!=="string"||!opaqueId.test(body.registrationToken)||!phone||
+       name.length<2||name.length>60||password.length<8||password.length>256||
+       !/[A-Za-zÀ-ÿ]/.test(password)||!/[0-9]/.test(password)||(mode!=="individual"&&mode!=="grupo"))
+     return json(400,{message:registrationFailure},origin);
+    const claim=await deps.prepareVerified(body.registrationToken,cpf,email.value,phone);
+    const created=claim&&await deps.createAccount({email:email.value,password,name,mode,claim});
+    return created?json(200,{created:true},origin):json(409,{message:registrationFailure},origin);
+   }
    const phone=typeof body.phone==="string"?brazilianContactPhone(body.phone):null;
    if(!phone)return json(400,{message:"Informe um telefone brasileiro com DDD."},origin);
-   if(!await deps.consume(action,cpf,source))
+   if(!await deps.consume("link",cpf,source))
     return json(429,{message:"Muitas tentativas. Aguarde alguns minutos."},origin);
 
-   if(action==="link"){
-    const linked=await deps.link(user!.id,cpf,phone);
-    return linked?json(200,{linked},origin):json(409,{message:"Não foi possível vincular os dados de acesso."},origin);
-   }
-   const email=typeof body.email==="string"?body.email.trim().toLowerCase():"";
-   if(email.length>254||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email))
-    return json(400,{message:"Informe um e-mail válido."},origin);
-   const signupToken=await deps.prepare(cpf,email,phone);
-   return signupToken?json(200,{signupToken},origin):json(409,{message:"Não foi possível iniciar este cadastro."},origin);
+   const linked=await deps.link(user!.id,cpf,phone);
+   return linked?json(200,{linked},origin):json(409,{message:"Não foi possível vincular os dados de acesso."},origin);
   }catch{
    // Request data and upstream auth messages never enter the application logs.
    return json(503,{message:failure},origin);

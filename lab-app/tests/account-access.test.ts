@@ -1,11 +1,11 @@
 import {afterEach,beforeEach,describe,expect,it,vi} from "vitest";
 import {createElement} from "react";
 import {renderToStaticMarkup} from "react-dom/server";
-const {signUpMock,signInMock,resendMock,invokeMock}=vi.hoisted(()=>({
- signUpMock:vi.fn(),signInMock:vi.fn(),resendMock:vi.fn(),invokeMock:vi.fn()
+const {signInMock,resendMock,invokeMock}=vi.hoisted(()=>({
+ signInMock:vi.fn(),resendMock:vi.fn(),invokeMock:vi.fn()
 }));
 vi.mock("../src/lib/supabase",()=>({
- supabase:{auth:{signUp:signUpMock,signInWithPassword:signInMock,resend:resendMock},functions:{invoke:invokeMock}}
+ supabase:{auth:{signInWithPassword:signInMock,resend:resendMock},functions:{invoke:invokeMock}}
 }));
 import {
  authErrorMessage,signIn,signUp,resendSignUpConfirmation,validateRegistration
@@ -15,7 +15,7 @@ import {PUBLIC_APP_ORIGIN} from "../src/lib/auth-urls";
 
 describe("Cadastro e login reais do LABGAME",()=>{
  beforeEach(()=>{
-  signUpMock.mockReset();signInMock.mockReset();resendMock.mockReset();invokeMock.mockReset();
+  signInMock.mockReset();resendMock.mockReset();invokeMock.mockReset();
   vi.stubGlobal("window",{location:{origin:"https://labgame-biblia.vercel.app"}});
  });
  afterEach(()=>vi.unstubAllGlobals());
@@ -27,23 +27,24 @@ describe("Cadastro e login reais do LABGAME",()=>{
   expect(validateRegistration("Leitor","leitor@example.com","Senha12345","OutraSenha123")).toContain("não corresponde");
   expect(validateRegistration("Leitor","leitor@example.com","Senha12345","Senha12345")).toBeNull();
  });
- it("cadastra com perfil e informa quando a confirmação por e-mail é obrigatória",async()=>{
-  invokeMock.mockResolvedValue({data:{signupToken:"opaque-claim"},error:null});
-  signUpMock.mockResolvedValue({data:{user:{id:"test-user"},session:null},error:null});
-  const result=await signUp("  Pessoa@Example.com ","MinhaSenha123","  Leitor de Teste  ","grupo",{cpf:"529.982.247-25",phone:"(44) 99999-9999"});
-  expect(result.emailConfirmationRequired).toBe(true);
-  expect(signUpMock).toHaveBeenCalledWith({
-   email:"pessoa@example.com",password:"MinhaSenha123",
-   options:{
-    emailRedirectTo:PUBLIC_APP_ORIGIN+"/auth/callback",
-    data:{display_name:"Leitor de Teste",preferred_mode:"grupo",lab_cpf_signup_token:"opaque-claim"}
-   }
+ it("cria a conta com o contato confirmado e entra por e-mail",async()=>{
+  invokeMock.mockResolvedValue({data:{created:true},error:null});
+  signInMock.mockResolvedValue({data:{session:{access_token:"test"}},error:null});
+  await signUp("  Pessoa@Example.com ","MinhaSenha123","  Leitor de Teste  ","grupo",{
+   cpf:"529.982.247-25",phone:"(44) 99999-9999",registrationToken:"proof",
   });
+  expect(invokeMock).toHaveBeenCalledWith("labgame-cpf-access",{body:{
+   action:"finish_registration",cpf:"52998224725",phone:"+5544999999999",email:"pessoa@example.com",
+   name:"Leitor de Teste",password:"MinhaSenha123",mode:"grupo",registrationToken:"proof",
+  }});
+  expect(signInMock).toHaveBeenCalledWith({email:"pessoa@example.com",password:"MinhaSenha123"});
  });
- it("bloqueia a criação do usuário quando não pode reservar o CPF",async()=>{
+ it("bloqueia a criação se o servidor rejeitar a confirmação do contato",async()=>{
   invokeMock.mockResolvedValue({data:null,error:{context:{status:409}}});
-  await expect(signUp("pessoa@example.test","MinhaSenha123","Leitor de Teste","individual",{cpf:"529.982.247-25",phone:"(44) 99999-9999"})).rejects.toThrow(/Se você já tem conta/);
-  expect(signUpMock).not.toHaveBeenCalled();
+  await expect(signUp("pessoa@example.test","MinhaSenha123","Leitor de Teste","individual",{
+   cpf:"52998224725",phone:"(44) 99999-9999",registrationToken:"invalid-proof",
+  })).rejects.toThrow(/Não foi possível concluir/);
+  expect(signInMock).not.toHaveBeenCalled();
  });
  it("permite login somente quando existe sessão válida",async()=>{
   signInMock.mockResolvedValue({data:{session:null},error:null});
@@ -66,7 +67,7 @@ describe("Cadastro e login reais do LABGAME",()=>{
  it("começa pelo CPF e conserva o destino do login",()=>{
   const signup=renderToStaticMarkup(createElement(AccountAccess,{initialMode:"signup",destination:"seu perfil"}));
   expect(signup).toContain("Informe seu CPF");
-  expect(signup).toContain("Etapa 1 de 3");
+  expect(signup).toContain("Etapa 1 de 4");
   expect(signup).not.toContain('name="password"');
   expect(signup).not.toContain('name="email"');
   const login=renderToStaticMarkup(createElement(AccountAccess,{initialMode:"login",destination:"seus grupos"}));

@@ -1,5 +1,6 @@
 import {createClient} from "npm:@supabase/supabase-js@2";
 import {createCpfAccessHandler} from "./handler.ts";
+import {createContactMailer} from "./contact-mail.ts";
 
 const url=Deno.env.get("SUPABASE_URL");
 const anonKey=Deno.env.get("SUPABASE_ANON_KEY");
@@ -17,7 +18,20 @@ if(!url||!anonKey||!serviceKey){
  }
  Deno.serve(createCpfAccessHandler({
   consume:(scope,cpf,source)=>rpc<boolean>("lab_cpf_consume_attempt",{p_scope:scope,p_cpf:cpf,p_source:source}),
-  prepare:(cpf,email,phone)=>rpc<string|null>("lab_cpf_prepare_signup",{p_cpf:cpf,p_email:email,p_phone:phone}),
+  sendContactCode:createContactMailer(
+   Deno.env.get("LAB_ACCESS_RESEND_API_KEY")??Deno.env.get("RESEND_API_KEY"),
+   Deno.env.get("LAB_ACCESS_EMAIL_FROM")??"LABGAME <acesso@lab.institutoavivamento.com.br>",
+  ),
+  startContact:(cpf,email,code,source)=>rpc<string|null>("lab_access_start_contact",{p_cpf:cpf,p_email:email,p_code:code,p_source:source}),
+  verifyContact:(challenge,code)=>rpc("lab_access_verify_contact",{p_challenge:challenge,p_code:code}),
+  prepareVerified:(registrationToken,cpf,email,phone)=>rpc<string|null>("lab_access_prepare_verified_signup",{p_registration:registrationToken,p_cpf:cpf,p_email:email,p_phone:phone}),
+  async createAccount({email,password,name,mode,claim}){
+   const {data,error}=await admin.auth.admin.createUser({
+    email,password,email_confirm:true,
+    user_metadata:{display_name:name,preferred_mode:mode,lab_cpf_signup_token:claim},
+   });
+   return !error&&Boolean(data.user);
+  },
   consumeLogin:({kind,value},source)=>rpc<boolean>("lab_access_consume_login",{p_kind:kind,p_value:value,p_source:source}),
   lookup:({kind,value})=>kind==="cpf"
    ?rpc<string|null>("lab_cpf_lookup_email",{p_cpf:value})

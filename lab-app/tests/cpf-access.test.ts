@@ -3,12 +3,17 @@ import {createCpfAccessHandler,type CpfDependencies} from "../supabase/functions
 import {brazilianContactPhone,formatCpf,validCpf} from "../src/domain/brazilian-access";
 
 const cpf="52998224725";
+const challenge="e1a05a64-3e11-419f-b8cf-d7a5b10462c8";
 const origin="https://labgame-biblia.vercel.app";
 function mockDependencies(){
  return {
   consume:vi.fn(async(..._args:Parameters<CpfDependencies["consume"]>)=>true),
   consumeLogin:vi.fn(async(..._args:Parameters<CpfDependencies["consumeLogin"]>)=>true),
-  prepare:vi.fn(async(..._args:Parameters<CpfDependencies["prepare"]>):Promise<string|null>=>"opaque-claim"),
+  startContact:vi.fn(async(..._args:Parameters<CpfDependencies["startContact"]>):Promise<string|null>=>challenge),
+  sendContactCode:vi.fn(async(_email:string,_code:string)=>{}),
+  verifyContact:vi.fn(async(..._args:Parameters<CpfDependencies["verifyContact"]>):Promise<Awaited<ReturnType<CpfDependencies["verifyContact"]>>>=>null),
+  prepareVerified:vi.fn(async(..._args:Parameters<CpfDependencies["prepareVerified"]>):Promise<string|null>=>"opaque-claim"),
+  createAccount:vi.fn(async(..._args:Parameters<CpfDependencies["createAccount"]>)=>true),
   lookup:vi.fn(async(..._args:Parameters<CpfDependencies["lookup"]>):Promise<string|null>=>"known@example.com"),
   authenticate:vi.fn(async(..._args:Parameters<CpfDependencies["authenticate"]>):Promise<Awaited<ReturnType<CpfDependencies["authenticate"]>>>=>null),
   getUser:vi.fn(async(..._args:Parameters<CpfDependencies["getUser"]>):Promise<Awaited<ReturnType<CpfDependencies["getUser"]>>>=>null),
@@ -64,13 +69,22 @@ describe("Edge de acesso por CPF",()=>{
   expect(deps.consumeLogin).toHaveBeenCalledWith({kind:"cpf",value:cpf},null);
   expect(deps.lookup).not.toHaveBeenCalled();
  });
- it("responde com comprovante opaco para cadastro por confirmação de e-mail",async()=>{
+ it("inicia o desafio com resposta neutra e sem consultar se o CPF existe",async()=>{
   const deps=mockDependencies();
-  const res=await createCpfAccessHandler(deps)(request({action:"prepare_registration",cpf,email:" A@Example.com ",phone:"(44) 99999-9999"},
+  const res=await createCpfAccessHandler(deps)(request({action:"start_contact",cpf,email:" A@Example.com "},
    {"x-forwarded-for":"198.51.100.2"}));
-  expect(await res.json()).toEqual({signupToken:"opaque-claim"});
-  expect(deps.consume).toHaveBeenCalledWith("prepare_registration",cpf,"198.51.100.2");
-  expect(deps.prepare).toHaveBeenCalledWith(cpf,"a@example.com","+5544999999999");
+  expect(await res.json()).toEqual({challenge});
+  expect(deps.startContact).toHaveBeenCalledWith(cpf,"a@example.com",expect.stringMatching(/^\d{8}$/),"198.51.100.2");
+  expect(deps.sendContactCode).toHaveBeenCalledWith("a@example.com",deps.startContact.mock.calls[0][2]);
+  expect(deps.lookup).not.toHaveBeenCalled();
+ });
+ it("só retorna a conta existente quando o servidor aceita o código",async()=>{
+  const deps=mockDependencies();
+  const handle=createCpfAccessHandler(deps);
+  const body={action:"verify_contact",challenge,code:"12345678"};
+  expect((await handle(request(body))).status).toBe(400);
+  deps.verifyContact.mockResolvedValueOnce({outcome:"existing"});
+  expect(await (await handle(request(body))).json()).toEqual({outcome:"existing"});
  });
  it("só vincula CPF para a identidade confirmada na sessão",async()=>{
   const deps=mockDependencies(),handle=createCpfAccessHandler(deps);
@@ -81,10 +95,20 @@ describe("Edge de acesso por CPF",()=>{
   expect((await handle(request(body,{authorization:"Bearer verified-token"}))).status).toBe(200);
   expect(deps.link).toHaveBeenCalledWith("verified-owner",cpf,"+5544999999999");
  });
- it("não emite comprovante de cadastro quando o CPF está indisponível",async()=>{
-  const deps=mockDependencies();deps.prepare.mockResolvedValue(null);
-  const res=await createCpfAccessHandler(deps)(request({action:"prepare_registration",cpf,email:"outro@example.test",phone:"(44) 99999-9999"}));
-  expect(res.status).toBe(409);
-  expect(await res.json()).toEqual({message:"Não foi possível iniciar este cadastro."});
+ it("rejeita o preparo legado igualmente e só cria conta com comprovante válido",async()=>{
+  const deps=mockDependencies(),handle=createCpfAccessHandler(deps);
+  const legacy=await handle(request({action:"prepare_registration",cpf,email:"outro@example.test",phone:"(44) 99999-9999"}));
+  expect(legacy.status).toBe(409);
+  const body={
+   action:"finish_registration",cpf,email:"a@example.com",phone:"(44) 99999-9999",
+   registrationToken:challenge,name:"Pessoa Leitora",password:"Senha123",mode:"individual",
+  };
+  deps.prepareVerified.mockResolvedValueOnce(null);
+  expect((await handle(request(body))).status).toBe(409);
+  expect(deps.createAccount).not.toHaveBeenCalled();
+  expect(await (await handle(request(body))).json()).toEqual({created:true});
+  expect(deps.createAccount).toHaveBeenCalledWith({
+   email:"a@example.com",password:"Senha123",name:"Pessoa Leitora",mode:"individual",claim:"opaque-claim",
+  });
  });
 });

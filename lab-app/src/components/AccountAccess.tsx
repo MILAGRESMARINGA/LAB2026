@@ -1,8 +1,8 @@
 import {useEffect,useId,useRef,useState,type ReactNode} from "react";
 import {ArrowLeft,ArrowRight,Eye,EyeOff,Flame,KeyRound,Mail,UserRound} from "lucide-react";
 import {
- authErrorMessage,EMAIL_CODE_TTL_MS,requestPasswordReset,resendSignUpConfirmation,
- signInWithIdentifier,signUp,validEmailCode,verifyEmailCode,validateRegistration
+ authErrorMessage,EMAIL_CODE_TTL_MS,requestPasswordReset,resendSignUpConfirmation,sendFirstAccessCode,
+ signInWithIdentifier,signUp,validEmailCode,verifyEmailCode,verifyFirstAccessCode
 } from "../features/auth";
 import {brazilianContactPhone,formatCpf,parseLoginIdentifier,validCpf} from "../domain/brazilian-access";
 import {supabase} from "../lib/supabase";
@@ -19,7 +19,8 @@ type Props={
 
 const registrationSteps=[
  {title:"Informe seu CPF",description:"Seu CPF identifica sua conta no LABGAME."},
- {title:"Complete seu cadastro",description:"Vamos enviar a confirmação para o e-mail informado."},
+ {title:"Confirme seu contato",description:"Informe seu e-mail. Se você já usa o LABGAME, use o mesmo endereço da sua conta."},
+ {title:"Complete seu cadastro",description:"Agora informe seu nome, celular e uma senha para entrar."},
 ] as const;
 const totalRegistrationSteps=registrationSteps.length+1;
 
@@ -34,6 +35,9 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
  const [password,setPassword]=useState("");
  const [showPassword,setShowPassword]=useState(false);
  const [waitingEmail,setWaitingEmail]=useState(false);
+ const [contactChallenge,setContactChallenge]=useState("");
+ const [registrationToken,setRegistrationToken]=useState("");
+ const [existingContact,setExistingContact]=useState(false);
  const [otpCode,setOtpCode]=useState("");
  const [codeDeadline,setCodeDeadline]=useState(0);
  const [secondsLeft,setSecondsLeft]=useState(0);
@@ -49,12 +53,13 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
  const reset=mode==="reset";
  const login=mode==="login";
  const showLoginForm=login&&!waitingEmail;
- const registrationDetails=signup&&signupStep===1;
- const currentRegistrationStep=waitingEmail?totalRegistrationSteps:signupStep+1;
+ const registrationDetails=signup&&signupStep===2;
+ const enteringEmail=signup&&signupStep===1;
+ const currentRegistrationStep=registrationDetails?totalRegistrationSteps:waitingEmail?3:signupStep+1;
 
  useEffect(()=>{
   if(moved.current)heading.current?.focus();
- },[mode,waitingEmail,signupStep]);
+ },[mode,waitingEmail,signupStep,existingContact]);
 
  useEffect(()=>{
   if(!codeDeadline)return;
@@ -71,16 +76,36 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
  }
 
  function changeMode(next:AccessMode){
-  if(next==="login"&&signup&&validCpf(cpf))setIdentifier(formatCpf(cpf));
+  if(next==="login"&&signup){
+   if(existingContact)setIdentifier(email.trim());
+   else if(validCpf(cpf))setIdentifier(formatCpf(cpf));
+  }
   const loginIdentifier=parseLoginIdentifier(identifier);
   moved.current=true;
   setMode(next);
   setSignupStep(0);
   setCpf(next==="signup"&&loginIdentifier?.kind==="cpf"?formatCpf(loginIdentifier.value):"");
   setPhone("");
-  if(next==="reset")setEmail(loginIdentifier?.kind==="email"?loginIdentifier.value:"");
+  if(next==="signup")setEmail(loginIdentifier?.kind==="email"?loginIdentifier.value:"");
+  if(next==="reset")setEmail(existingContact?email:loginIdentifier?.kind==="email"?loginIdentifier.value:"");
   setPassword("");setShowPassword(false);setCodeDeadline(0);setSecondsLeft(0);
   setError("");setMessage("");setWaitingEmail(false);setNeedsConfirmation(false);setOtpCode("");
+  setContactChallenge("");setRegistrationToken("");setExistingContact(false);
+ }
+
+ function backToEmail(){
+  moved.current=true;
+  setSignupStep(1);setWaitingEmail(false);setExistingContact(false);
+  setContactChallenge("");setRegistrationToken("");setCodeDeadline(0);setSecondsLeft(0);
+  setOtpCode("");setPassword("");setShowPassword(false);setError("");setMessage("");
+ }
+
+ async function sendContactConfirmation(){
+  const requestedAt=Date.now();
+  setContactChallenge(await sendFirstAccessCode(cpf,email));
+  startCodeWindow(requestedAt);
+  moved.current=true;
+  setWaitingEmail(true);
  }
 
  async function run(action:()=>Promise<void>){
@@ -102,15 +127,10 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
   void run(async()=>{
    setNeedsConfirmation(false);
    const requestedAt=Date.now();
-   if(signup){
-    const problem=validateRegistration(name,email,password);
-    if(problem)throw new Error(problem);
-    const result=await signUp(email,password,name,"individual",{cpf,phone});
-    if(result.emailConfirmationRequired){
-     moved.current=true;
-     startCodeWindow(requestedAt);
-     setPassword("");setShowPassword(false);setCpf("");setPhone("");setWaitingEmail(true);
-    }
+   if(enteringEmail){
+    await sendContactConfirmation();
+   }else if(registrationDetails){
+    await signUp(email,password,name,"individual",{cpf,phone,registrationToken});
    }else if(reset){
     await requestPasswordReset(email);
     startCodeWindow(requestedAt);
@@ -123,11 +143,22 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
  }
 
  function confirmCode(){
-  if(!validEmailCode(otpCode))return;
+  if(!validEmailCode(otpCode)||signup&&otpCode.length!==8)return;
   void run(async()=>{
    if(Date.now()>=codeDeadline){
     setSecondsLeft(0);
     throw Error("O código expirou. Solicite um novo código.");
+   }
+   if(signup){
+    const proof=await verifyFirstAccessCode(contactChallenge,otpCode);
+    moved.current=true;
+    setWaitingEmail(false);setCodeDeadline(0);setSecondsLeft(0);setOtpCode("");setContactChallenge("");
+    if(proof.outcome==="existing")setExistingContact(true);
+    else{
+     setRegistrationToken(proof.registrationToken);
+     setSignupStep(2);
+    }
+    return;
    }
    await verifyEmailCode(email,otpCode,reset?"recovery":"email");
    if(reset)window.location.assign(recoveryAfterOtpPath());
@@ -136,6 +167,7 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
 
  function resend(){
   void run(async()=>{
+   if(signup){await sendContactConfirmation();return}
    const requestedAt=Date.now();
    const target=login&&!waitingEmail?identifier:email;
    if(reset)await requestPasswordReset(target);
@@ -150,29 +182,31 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
   });
  }
 
- const title=waitingEmail?"Confira seu e-mail":signup?registrationSteps[signupStep].title:reset?"Recuperar senha":"Entre na sua conta";
+ const title=existingContact?"Sua conta está pronta para entrar":waitingEmail?"Confira seu e-mail":signup?registrationSteps[signupStep].title:reset?"Recuperar senha":"Entre na sua conta";
  const maskedEmail=email.trim().replace(/^([^@])[^@]*(@.+)$/,"$1•••$2");
  const description=waitingEmail
   ?<>{reset?"Se este e-mail estiver cadastrado, você receberá o código em":"Confira o código de confirmação enviado a"} <strong>{maskedEmail}</strong>. Use o código em até 60 segundos.</>
+  :existingContact?"Seu e-mail foi confirmado. Entre com sua senha ou solicite uma recuperação."
   :signup?registrationSteps[signupStep].description
   :reset?"Informe o e-mail que você usa no LABGAME."
   :destination?`Entre para abrir ${destination}.`:"Continue sua leitura de onde parou.";
- const cta=waitingEmail?(reset?"Validar código":"Confirmar e-mail"):signup?(registrationDetails?"Criar minha conta":"Continuar"):reset?"Enviar código":"Entrar no LABGAME";
+ const cta=waitingEmail?(reset?"Validar código":"Confirmar e-mail"):registrationDetails?"Criar minha conta":enteringEmail||reset?"Enviar código":signup?"Continuar":"Entrar no LABGAME";
  const Icon=waitingEmail?Mail:reset?KeyRound:UserRound;
 
  return <main className="access-page" aria-label="Acesso ao LABGAME">
   <header className="access-top">
    {!login||waitingEmail||onBack
-    ?<button className="access-back" type="button" aria-label={signup&&!waitingEmail&&signupStep>0?"Voltar uma etapa":"Voltar ao acesso"} disabled={busy} onClick={()=>{
-     if(signup&&!waitingEmail&&signupStep>0){
-      moved.current=true;setError("");setSignupStep(step=>step-1);
+    ?<button className="access-back" type="button" aria-label={signup&&signupStep>0?"Voltar uma etapa":"Voltar ao acesso"} disabled={busy} onClick={()=>{
+     if(signup&&(waitingEmail||registrationDetails||existingContact))backToEmail();
+     else if(enteringEmail){
+      moved.current=true;setError("");setSignupStep(0);
      }else if(login&&!waitingEmail)onBack?.();else changeMode("login");
     }}><ArrowLeft size={23}/></button>
     :<span className="access-brand-icon"><Flame size={22} aria-hidden="true"/></span>}
    <span className="access-wordmark">LAB<span>GAME</span></span>
    {themeControl}
   </header>
-  {signup&&<div className="access-step">
+  {signup&&!existingContact&&<div className="access-step">
    <span>Etapa {currentRegistrationStep} de {totalRegistrationSteps}</span>
    <div className="access-progress" aria-hidden="true">
     {Array.from({length:totalRegistrationSteps},(_,index)=><span key={index} className={index<currentRegistrationStep?"is-complete":""}/>)}
@@ -184,7 +218,10 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
     <h1 id={prefix+"title"} ref={heading} tabIndex={-1}>{title}</h1>
     <p>{description}</p>
    </div>
-   <form className="access-form access-account-form" onSubmit={e=>{e.preventDefault();if(waitingEmail)confirmCode();else submit()}}>
+   {existingContact?<div className="access-actions">
+    <button type="button" className="access-primary" onClick={()=>changeMode("login")}>Entrar<ArrowRight size={20} aria-hidden="true"/></button>
+    <button type="button" className="access-text" onClick={()=>changeMode("reset")}>Recuperar senha</button>
+   </div>:<form className="access-form access-account-form" onSubmit={e=>{e.preventDefault();if(waitingEmail)confirmCode();else submit()}}>
     {!waitingEmail?<div className="access-fields">
      {signup&&signupStep===0&&<div className="access-field">
       <label htmlFor={prefix+"cpf"}>CPF</label>
@@ -207,7 +244,7 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
        placeholder="Informe um dos três" aria-describedby={prefix+"identifier-hint"}/>
       <small id={prefix+"identifier-hint"}>Para celular, use o DDD entre parênteses ou inclua +55.</small>
      </div>}
-     {(reset||registrationDetails)&&<div className="access-field">
+     {(reset||enteringEmail)&&<div className="access-field">
       <label htmlFor={prefix+"email"}>E-mail</label>
       <input id={prefix+"email"} name="email" type="email" autoComplete="email" autoCapitalize="none" spellCheck={false} value={email} onChange={e=>setEmail(e.target.value)} required placeholder="voce@exemplo.com"/>
      </div>}
@@ -225,7 +262,7 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
     </div>:<div className="access-fields">
      <div className="access-field">
       <label htmlFor={prefix+"otp"}>Código do e-mail</label>
-      <input id={prefix+"otp"} name="otp" inputMode="numeric" autoComplete="one-time-code" pattern="[0-9]{6,10}" required disabled={codeExpired} placeholder="Cole ou digite o código" value={otpCode} onChange={e=>setOtpCode(e.target.value.replace(/[\s-]/g,""))}/>
+      <input id={prefix+"otp"} name="otp" inputMode="numeric" autoComplete="one-time-code" pattern={signup?"[0-9]{8}":"[0-9]{6,10}"} required disabled={codeExpired} placeholder="Cole ou digite o código" value={otpCode} onChange={e=>setOtpCode(e.target.value.replace(/[\s-]/g,""))}/>
      </div>
      {codeExpired
       ?<p className="access-feedback" role="status">Código expirado. Solicite um novo.</p>
@@ -237,12 +274,12 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
     {message&&<p className="access-feedback" role="status">{message}</p>}
     {needsConfirmation&&<button type="button" className="access-text" disabled={busy} onClick={resend}>Reenviar confirmação</button>}
     <div className="access-actions">
-     <button type="submit" className="access-primary" disabled={busy||!supabase||(waitingEmail&&(codeExpired||!validEmailCode(otpCode)))}>
+     <button type="submit" className="access-primary" disabled={busy||!supabase||(waitingEmail&&(codeExpired||!validEmailCode(otpCode)||signup&&otpCode.length!==8))}>
       {busy?"Aguarde…":cta}<ArrowRight size={20} aria-hidden="true"/>
      </button>
      {!showLoginForm&&<button type="button" className="access-text" disabled={busy} onClick={()=>changeMode("login")}>Já tenho conta. Entrar</button>}
     </div>
-   </form>
+   </form>}
    {showLoginForm&&<>
     <div className="access-first-visit">
      <p>Crie sua conta com CPF.</p>

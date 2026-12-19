@@ -1,7 +1,6 @@
 import {supabase} from "../lib/supabase";
 import {brazilianContactPhone,parseLoginIdentifier,validCpf} from "../domain/brazilian-access";
 import {confirmationRedirectUrl,recoveryRedirectUrl} from "../lib/auth-urls";
-export type RegistrationResult={emailConfirmationRequired:boolean};
 export type RegistrationMode="individual"|"grupo";
 const normalizedEmail=(value:string)=>value.trim().toLowerCase();
 const validEmail=(value:string)=>/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(value);
@@ -33,10 +32,12 @@ export async function signIn(email:string,password:string){
  if(error)throw error;
  if(!data.session)throw Error("Não foi possível iniciar uma sessão. Tente novamente.");
 }
-type RegistrationContact={cpf:string;phone:string};
-type CpfRequest={action:"prepare_registration";cpf:string;phone:string;email:string}|
+type RegistrationContact={cpf:string;phone:string;registrationToken:string};
+type CpfRequest={action:"start_contact";cpf:string;email:string}|
+ {action:"verify_contact";challenge:string;code:string}|
+ {action:"finish_registration";registrationToken:string;cpf:string;phone:string;email:string;password:string;name:string;mode:RegistrationMode}|
  {action:"login";identifier:string;password:string}|{action:"link";cpf:string;phone:string};
-type CpfResult={signupToken?:string;accessToken?:string;refreshToken?:string;linked?:boolean};
+type CpfResult={accessToken?:string;refreshToken?:string;linked?:boolean;challenge?:string;outcome?:string;registrationToken?:string;created?:boolean};
 const cpfUnavailable="Não foi possível conectar ao serviço de acesso. Tente novamente.";
 const cpfCredentialsError="CPF, celular, e-mail ou senha incorretos. Confira seus dados ou recupere sua senha.";
 async function cpfRequest(body:CpfRequest):Promise<CpfResult>{
@@ -47,7 +48,8 @@ async function cpfRequest(body:CpfRequest):Promise<CpfResult>{
   const status=(error.context as Response|undefined)?.status;
   if(status===429)throw Error("Muitas tentativas em pouco tempo. Aguarde alguns minutos e tente novamente.");
   if(body.action==="login"&&status===401)throw Error(cpfCredentialsError);
-  if(body.action==="prepare_registration"&&status===409)throw Error("Não foi possível iniciar este cadastro. Se você já tem conta, entre com seu CPF ou e-mail, ou recupere a senha.");
+  if(body.action==="verify_contact"&&status===400)throw Error("Código inválido ou expirado. Confira o último e-mail ou solicite outro código.");
+  if(body.action==="finish_registration"&&status===409)throw Error("Não foi possível concluir o cadastro. Confira os dados ou use Entrar e Recuperar senha.");
   if(body.action==="link"&&status===409)throw Error("Não foi possível vincular este CPF e telefone à sua conta. Confira os dados informados.");
   if(body.action==="link"&&status===401)throw Error("Entre novamente para vincular seu CPF.");
   throw Error(cpfUnavailable);
@@ -79,32 +81,36 @@ export async function linkCpf(cpf:string,contactPhone:string):Promise<void>{
  if(linked!==true)throw Error(cpfUnavailable);
 }
 
-export async function signUp(email:string,password:string,displayName:string,mode:RegistrationMode,contact:RegistrationContact):Promise<RegistrationResult>{
- if(!supabase)throw Error("Supabase não configurado");
- const clean=displayName.trim();
- if(clean.length<2||clean.length>60)throw Error("Informe um nome com 2 a 60 caracteres.");
- const validated=validateRegistration(clean,email,password);
+export async function sendFirstAccessCode(cpf:string,email:string):Promise<string>{
+ const address=normalizedEmail(email);
+ if(!validCpf(cpf))throw Error("Informe um CPF válido.");
+ if(!validEmail(address))throw Error("Informe um e-mail válido.");
+ const {challenge}=await cpfRequest({action:"start_contact",cpf:cpf.replace(/\D/g,""),email:address});
+ if(typeof challenge!=="string")throw Error(cpfUnavailable);
+ return challenge;
+}
+
+export async function verifyFirstAccessCode(challenge:string,code:string){
+ const {outcome,registrationToken}=await cpfRequest({action:"verify_contact",challenge,code});
+ if(outcome==="existing")return {outcome} as const;
+ if(outcome==="registration"&&typeof registrationToken==="string")return {outcome,registrationToken} as const;
+ throw Error(cpfUnavailable);
+}
+
+export async function signUp(email:string,password:string,displayName:string,mode:RegistrationMode,contact:RegistrationContact):Promise<void>{
+ const validated=validateRegistration(displayName,email,password);
  if(validated)throw Error(validated);
  const phone=brazilianContactPhone(contact.phone);
  if(!validCpf(contact.cpf))throw Error("Informe um CPF válido.");
  if(!phone)throw Error("Informe um telefone brasileiro com DDD.");
- const {signupToken}=await cpfRequest({action:"prepare_registration",cpf:contact.cpf.replace(/\D/g,""),phone,email:normalizedEmail(email)});
- if(!signupToken)throw Error(cpfUnavailable);
- const {data,error}=await supabase.auth.signUp({
-  email:normalizedEmail(email),
-  password,
-  options:{
-   emailRedirectTo:confirmationRedirectUrl(),
-   data:{display_name:clean,preferred_mode:mode,lab_cpf_signup_token:signupToken}
-  }
+ const {created}=await cpfRequest({
+  action:"finish_registration",cpf:contact.cpf.replace(/\D/g,""),phone,email:normalizedEmail(email),
+  name:displayName.trim(),password,mode,registrationToken:contact.registrationToken,
  });
- if(error){
-  if(/database error saving new user/i.test(error.message))
-   throw Error("Não foi possível concluir este cadastro. Se você já tem conta, entre ou recupere a senha.");
-  throw error;
+ if(created!==true)throw Error(cpfUnavailable);
+ try{await signIn(email,password)}catch{
+  throw Error("Conta criada. Use Entrar com seu e-mail e a senha que você acabou de criar.");
  }
- if(!data.user)throw Error("O cadastro não foi concluído. Tente novamente.");
- return {emailConfirmationRequired:!data.session};
 }
 export async function resendSignUpConfirmation(email:string):Promise<void>{
  if(!supabase)throw Error("Supabase não configurado");

@@ -21,6 +21,8 @@ Aplique a migração `20261219160924_lab_cpf_access` e publique a função `labg
 
 Para abrir o login a partir de `localhost`, defina `LAB_CPF_ALLOW_LOCALHOST=true` no ambiente local da função.
 
+Para o primeiro acesso, aplique também a migração de confirmação de contato. Configure `LAB_ACCESS_RESEND_API_KEY` nos segredos da Edge Function ou reutilize `RESEND_API_KEY` se ela já tiver permissão de envio pelo domínio do LABGAME. O remetente padrão é `acesso@lab.institutoavivamento.com.br`. Use `LAB_ACCESS_EMAIL_FROM` para escolher outro endereço verificado. Valide o envio para um destinatário de teste antes da publicação. O código de primeiro acesso vence em 60 segundos no banco. A recuperação de senha continua usando a validade configurada no Supabase Auth.
+
 ## Leitor da Biblica® Open Nova Bíblia Viva 2007
 
 Abra `/leitura` para navegar pelos 66 livros e `/sobre` para consultar a atribuição oficial. O catálogo acompanha o aplicativo e o leitor busca o JSON estático de cada livro sob demanda. A leitura padrão em português do Brasil usa esses arquivos sem chave de tradução ou conta Supabase. A King James Version, em inglês, é a única tradução alternativa e utiliza o acervo existente no Supabase.
