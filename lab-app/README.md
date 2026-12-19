@@ -17,7 +17,7 @@ A versão inicial implementa cânon, calendário anual completo e marcações ap
 
 A tela usa o mesmo campo para CPF, telefone com DDD e e-mail. O CPF é obrigatório e único. Quem já tinha conta entra com seu e-mail e senha e completa o cadastro com CPF e telefone na primeira entrada. O ID interno do Supabase, o progresso e os grupos dessa conta são reaproveitados.
 
-Aplique a migração `20261219150500_lab_cpf_access` e publique a função `labgame-cpf-access` antes da interface. Confirme no Supabase Auth hospedado que a confirmação de e-mail está ativa e que **Email OTP expiration** está em **60 segundos**. Os modelos de confirmação de cadastro e recuperação precisam incluir `{{ .Token }}`. A configuração local usa os mesmos 60 segundos. Use o correio descartável para testar validade, reenvio e uso único.
+Aplique a migração `20261219160924_lab_cpf_access` e publique a função `labgame-cpf-access` antes da interface. Confirme no Supabase Auth hospedado que a confirmação de e-mail está ativa e que **Email OTP expiration** está em **60 segundos**. Os modelos de confirmação de cadastro e recuperação precisam incluir `{{ .Token }}`. A configuração local usa os mesmos 60 segundos. Use o correio descartável para testar validade, reenvio e uso único.
 
 Para abrir o login a partir de `localhost`, defina `LAB_CPF_ALLOW_LOCALHOST=true` no ambiente local da função.
 
