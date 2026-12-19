@@ -34,7 +34,7 @@ describe("Configurações privadas LABGAME",()=>{
   expect(html).toContain("E-mails automáticos ainda não estão disponíveis");
   expect(html).toContain("Zerar toda a minha jornada");
   expect(html).toContain("Excluir minha conta definitivamente");
-  expect(html).toContain("Documentos (CPF/RG)");
+  expect(html).toContain("CPF de acesso");
  });
  it("notificações desligadas anulam todos os canais e categorias no banco",async()=>{
   await saveNoticePreferences({

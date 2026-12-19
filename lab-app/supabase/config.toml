@@ -46,3 +46,8 @@ verify_jwt = true
 [functions.account-delete]
 # Destructive account actions require a valid Supabase JWT.
 verify_jwt = true
+
+[functions.labgame-cpf-access]
+# CPF login and registration preparation precede the session.
+# The handler validates Auth JWTs for account-specific linking and status.
+verify_jwt = false

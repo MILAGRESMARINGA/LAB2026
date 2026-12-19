@@ -1,0 +1,71 @@
+BEGIN;
+DO $$
+DECLARE
+ v_cpf constant text:='52998224725';
+ v_existing_cpf constant text:='11144477735';
+ v_user constant uuid:='c9100000-0000-4000-8000-000000000001';
+ v_existing constant uuid:='c9100000-0000-4000-8000-000000000002';
+ v_duplicate constant uuid:='c9100000-0000-4000-8000-000000000003';
+ v_email constant text:='cpf-primary@example.test';
+ v_second_email constant text:='cpf-duplicate@example.test';
+ v_phone constant text:='+5544999999999';
+ v_claim uuid;
+ v_old_claim uuid;
+BEGIN
+ IF has_function_privilege('anon','public.lab_cpf_lookup_email(text)','EXECUTE') OR
+    has_function_privilege('authenticated','public.lab_cpf_link_user(uuid,text)','EXECUTE') OR
+    has_schema_privilege('authenticated','lab_cpf_private','USAGE') THEN
+  RAISE EXCEPTION 'CPF operations must stay private';
+ END IF;
+
+ BEGIN
+  INSERT INTO auth.users(id,email) VALUES(v_duplicate,v_second_email);
+  RAISE EXCEPTION 'Unconfirmed signup must require a CPF claim';
+ EXCEPTION WHEN check_violation THEN NULL;
+ END;
+
+ v_claim:=public.lab_cpf_prepare_signup(v_cpf,v_email,v_phone);
+ IF v_claim IS NULL OR public.lab_cpf_prepare_signup(v_cpf,v_email,v_phone) IS DISTINCT FROM v_claim THEN
+  RAISE EXCEPTION 'A pending registration must allow a retry for the same email';
+ END IF;
+ IF public.lab_cpf_prepare_signup(v_cpf,v_second_email,v_phone) IS NOT NULL THEN
+  RAISE EXCEPTION 'A second email must not reserve the same CPF';
+ END IF;
+
+ -- Model a claim already issued by the previous version before the unique rule.
+ INSERT INTO lab_cpf_private.signup_claims(email,fingerprint,phone,expires_at)
+ VALUES(v_second_email,lab_cpf_private.fingerprint('cpf',v_cpf),v_phone,statement_timestamp()+interval '1 hour')
+ RETURNING token INTO v_old_claim;
+ INSERT INTO auth.users(id,email,raw_user_meta_data) VALUES(v_user,v_email,jsonb_build_object('lab_cpf_signup_token',v_claim));
+
+ IF public.lab_cpf_lookup_email(v_cpf) IS NOT NULL THEN
+  RAISE EXCEPTION 'CPF password login must wait for email confirmation';
+ END IF;
+ BEGIN
+  INSERT INTO auth.users(id,email,raw_user_meta_data)
+  VALUES(v_duplicate,v_second_email,jsonb_build_object('lab_cpf_signup_token',v_old_claim));
+  RAISE EXCEPTION 'A duplicate CPF must abort Auth creation';
+ EXCEPTION WHEN unique_violation THEN NULL;
+ END;
+ IF EXISTS(SELECT 1 FROM auth.users WHERE id=v_duplicate) THEN
+  RAISE EXCEPTION 'No duplicate Auth user may survive the rejected registration';
+ END IF;
+ IF public.lab_cpf_prepare_signup(v_cpf,v_second_email,v_phone) IS NOT NULL THEN
+  RAISE EXCEPTION 'A CPF assigned to an unconfirmed account must stay reserved';
+ END IF;
+
+ UPDATE auth.users SET email_confirmed_at=now() WHERE id=v_user;
+ IF public.lab_cpf_lookup_email(v_cpf) IS DISTINCT FROM v_email OR NOT public.lab_cpf_linked(v_user) OR NOT EXISTS(
+  SELECT 1 FROM public.lab_member_profiles WHERE user_id=v_user AND phone=v_phone
+ ) THEN RAISE EXCEPTION 'Email and CPF must resolve to the same confirmed account'; END IF;
+
+ INSERT INTO auth.users(id,email,email_confirmed_at) VALUES(v_existing,'cpf-legacy@example.test',now());
+ IF public.lab_cpf_link_user(v_existing,v_cpf) THEN RAISE EXCEPTION 'Linking must not transfer a CPF'; END IF;
+ IF NOT public.lab_cpf_link_user(v_existing,v_existing_cpf) THEN RAISE EXCEPTION 'Existing account must accept its CPF'; END IF;
+ IF NOT public.lab_cpf_link_user(v_existing,v_existing_cpf) THEN RAISE EXCEPTION 'Linking the same CPF must be idempotent'; END IF;
+ IF NOT public.lab_cpf_linked(v_existing) OR public.lab_cpf_lookup_email(v_existing_cpf) IS DISTINCT FROM 'cpf-legacy@example.test' THEN
+  RAISE EXCEPTION 'Linking CPF must preserve the original account';
+ END IF;
+END;
+$$;
+ROLLBACK;

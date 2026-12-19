@@ -43,6 +43,7 @@ async function checkMobileDock(page,selected){
 }
 async function enter(page,address){
  await page.goto("http://127.0.0.1:5173/?tab=profile",{waitUntil:"domcontentloaded"});
+ await page.getByRole("button",{name:"Entrar com e-mail",exact:true}).click();
  await page.getByLabel("E-mail",{exact:true}).fill(address);
  await page.getByLabel("Senha",{exact:true}).fill(password);
  await page.getByRole("button",{name:"Entrar no LABGAME"}).click();
@@ -328,7 +329,7 @@ try{
  for(let chapter=0;chapter<3;chapter++)await trial.getByRole("button",{name:"Simular confirmação"}).click();
  await trial.getByRole("heading",{name:"Primeira conquista!"}).waitFor();
  await trial.getByRole("button",{name:"Começar minha leitura"}).click();
- await page.getByRole("heading",{name:"Vamos começar"}).waitFor();
+ await page.getByRole("heading",{name:"Qual é seu nome?"}).waitFor();
  await page.getByRole("button",{name:"Já tenho conta. Entrar"}).click();
  await page.getByRole("button",{name:"Esqueci minha senha"}).click();
  await page.getByRole("heading",{name:"Recuperar senha"}).waitFor();

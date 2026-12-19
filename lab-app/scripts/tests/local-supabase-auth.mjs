@@ -18,10 +18,10 @@ assert.ok(url?.startsWith("http://127.0.0.1:")||url?.startsWith("http://localhos
 assert.ok(anon&&service,"Supabase local keys unavailable");
 if(process.env.GITHUB_ACTIONS==="true"){
  const test=spawnSync("docker",["exec","-i","supabase_db_labgame-free-ci","psql","-U","postgres","-d","postgres","-v","ON_ERROR_STOP=1"],{
-  input:["cup-smoke.sql","league-progress-smoke.sql","reading-community-smoke.sql"].map(file=>readFileSync(new URL("./"+file,import.meta.url),"utf8")).join("\n"),encoding:"utf8"
+  input:["cup-smoke.sql","league-progress-smoke.sql","reading-community-smoke.sql","cpf-registration-smoke.sql"].map(file=>readFileSync(new URL("./"+file,import.meta.url),"utf8")).join("\n"),encoding:"utf8"
  });
  console.log(test.stdout);
- if(test.status!==0)throw Error(test.stderr||"Falha nos campeonatos");
+  if(test.status!==0)throw Error(test.stderr||"Falha nos testes de banco");
 }
 const opts={auth:{autoRefreshToken:false,persistSession:false,detectSessionInUrl:false}};
 const admin=createClient(url,service,opts);
@@ -185,13 +185,24 @@ try{
  // Real signup must require email verification before the first login.
  const emailToVerify=prefix+"-verify@example.test";
  const unverified=userClient();
+ const fixtureCpf="52998224725";
+ const {data:signupToken,error:signupClaimError}=await admin.rpc("lab_cpf_prepare_signup",{
+  p_cpf:fixtureCpf,p_email:emailToVerify,p_phone:"+5544999999999"
+ });
+ assert.ifError(signupClaimError);
+ assert.ok(signupToken,"Registration must reserve CPF before Auth signup");
  const {data:signup,error:signupErr}=await unverified.auth.signUp({
-  email:emailToVerify,password
+  email:emailToVerify,password,options:{data:{lab_cpf_signup_token:signupToken}}
  });
  assert.ifError(signupErr);
  assert.ok(signup?.user?.id);
  assert.equal(signup.session,null,"Registration must wait for email confirmation");
  ids.push(signup.user.id);
+ const {data:duplicateClaim,error:duplicateClaimError}=await admin.rpc("lab_cpf_prepare_signup",{
+  p_cpf:fixtureCpf,p_email:prefix+"-duplicate@example.test",p_phone:"+5544999999999"
+ });
+ assert.ifError(duplicateClaimError);
+ assert.equal(duplicateClaim,null,"CPF must belong to one Auth ID before email confirmation");
  const {error:deniedLogin}=await unverified.auth.signInWithPassword({
   email:emailToVerify,password
  });
@@ -209,6 +220,10 @@ try{
  });
  assert.ifError(verifiedErr);
  assert.ok(verified.session);
+ assert.equal(verified.user?.id,signup.user.id);
+ const {data:loginEmail,error:lookupError}=await admin.rpc("lab_cpf_lookup_email",{p_cpf:fixtureCpf});
+ assert.ifError(lookupError);
+ assert.equal(loginEmail,emailToVerify,"CPF must resolve the confirmed email on the original account");
  await unverified.auth.signOut({scope:"local"});
 
  // Password recovery follows the real Mailpit message, not an admin bypass.
