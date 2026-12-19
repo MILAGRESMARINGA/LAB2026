@@ -22,9 +22,3 @@ export async function joinReadingGroup(token:string):Promise<void>{
  const {error}=await supabase.rpc("join_reading_group",{p_invite_token:trimmed});
  if(error)throw error;
 }
-export async function getGroupInvite(groupId:string):Promise<string>{
- if(!supabase)throw Error("Supabase não configurado");
- const {data,error}=await supabase.from("reading_group_invites").select("invite_token").eq("group_id",groupId).single();
- if(error)throw error;
- return data.invite_token;
-}
