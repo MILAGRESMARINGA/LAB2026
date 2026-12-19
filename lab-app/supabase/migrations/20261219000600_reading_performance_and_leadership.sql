@@ -96,6 +96,20 @@ language sql stable security invoker set search_path='' as $$
 $$;
 revoke all on function lab_cup.group_performance_roster(uuid) from public,anon,authenticated;
 
+-- Older deployments may have completed journeys without the legacy award ledger.
+create function lab_cup.legacy_reading_cycle_awards(p_user uuid)
+returns table(awarded_at timestamptz,cycle_number integer)
+language plpgsql stable security invoker set search_path='' as $$
+begin
+ if to_regclass('public.lab_game_cycle_awards') is not null then
+  return query execute
+   'select a.awarded_at,a.cycle_number from public.lab_game_cycle_awards a where a.user_id=$1'
+   using p_user;
+ end if;
+end
+$$;
+revoke all on function lab_cup.legacy_reading_cycle_awards(uuid) from public,anon,authenticated;
+
 create function lab_cup.reading_performance(p_action text,p_data jsonb)
 returns jsonb language plpgsql security definer set search_path='' as $$
 declare
@@ -250,7 +264,7 @@ begin
    where r.user_id=actor and v.confirmed_at>=from_time
  ), awards as (
   select a.awarded_at as awarded,'Coroa da Jornada · Ciclo '||a.cycle_number title,true galardao
-  from public.lab_game_cycle_awards a where a.user_id=actor
+  from lab_cup.legacy_reading_cycle_awards(actor) a
   union all
   select a.awarded_at,'Coroa da Jornada · Ciclo '||a.cycle_number,true from public.lab_v2_cycle_awards a where a.user_id=actor
   union all
@@ -289,6 +303,8 @@ begin
   'bibles',(select count(*) from public.lab_game_runs r where r.user_id=actor and r.status='completed')
     +(select count(*) from public.lab_v2_runs r where r.user_id=actor and r.status='completed'),
   'galardoes',(select count(*) from awards where galardao),
+  'legacy_awards_missing',to_regclass('public.lab_game_cycle_awards') is null
+   and exists(select from public.lab_game_runs r where r.user_id=actor and r.status='completed'),
   'achievements',(select count(*) from awards where awarded>=from_time),
   'awards',coalesce((select jsonb_agg(a.title order by a.awarded desc,a.title) from visible_awards a),'[]'::jsonb)
  ) into response;

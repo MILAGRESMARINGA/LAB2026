@@ -53,6 +53,7 @@ export function ReaderPerformancePanel({reader,group,initialPeriod="month",onBac
    <Metrics rows={[["Nível",individualMilestone(data.xp)?.metal??"Iniciante"],["XP",data.xp],
     ["Maior sequência",number(data.best)+" dias"],["Vidas disponíveis neste mês",data.lives??"Indisponível"],
     ["Bíblias completas",data.bibles],["Galardões",data.galardoes],["Talentos",earnedTalentMilestones(data.best)]]}/>
+   {data.legacy_awards_missing&&<p>As leituras completas antigas estão no histórico. O total de galardões considera os prêmios registrados.</p>}
    <h2>Conquistas do período</h2>
    {data.awards.length?<><ul className="performance-awards">{data.awards.map((award,index)=><li key={index}>{award}</li>)}</ul>
     {data.achievements>data.awards.length&&<p>{number(data.achievements)} conquistas no total. A lista mostra as mais recentes.</p>}</>
