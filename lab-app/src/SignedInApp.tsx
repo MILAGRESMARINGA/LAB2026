@@ -10,7 +10,7 @@ import {MainNavigation,type NavigationTab} from "./components/MainNavigation";
 import {HelpCenter} from "./components/HelpCenter";
 import {SupportChat} from "./components/SupportChat";
 import {useCallback,useEffect,useMemo,useState,type ReactNode} from "react";
-import {ArrowLeft,ArrowRight,ChevronRight,HelpCircle,MessageCircle,Award,BookOpen,CalendarDays,CheckCircle2,Compass,Flame,LockKeyhole,BookMarked,LogIn,LogOut,Play,Target,Trophy,Crown,Users,UserRound,Video} from "lucide-react";
+import {ArrowLeft,ArrowRight,Award,BookOpen,CalendarDays,CheckCircle2,Compass,Flame,BookMarked,LogIn,Play,Target,Trophy,Crown,Users,UserRound,Video} from "lucide-react";
 import {createGamePlan,GAME_DAYS,verifyGamePlan} from "./domain/game-plan";
 import {categoryOfBook,getBibleProjectVideos,getBibleProjectVideoForChapter} from "./domain/studies";
 import {CANON,totalChapters} from "./domain/canon";
@@ -32,7 +32,7 @@ import {JourneyV2Panel} from "./components/JourneyV2Panel";
 import {syncJourneyV2,loadLatestJourneyV2,type JourneyV2State} from "./features/journey-v2";
 import {ProfileSettings} from "./components/ProfileSettings";
 import {DailyInAppPopup} from "./components/DailyInAppPopup";
-import {AgentVoiceConsole} from "./components/AgentVoiceConsole";
+import {ProfilePage} from "./components/ProfilePage";
 import {earnedTalentMilestones} from "./domain/journey-rewards";
 import {chooseJourneyVersion} from "./domain/journey-version";
 import {PublicRanking} from "./components/PublicRanking";
@@ -74,6 +74,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
  const [lastConfirmed,setLastConfirmed]=useState<{book:string;chapter:number}|null>(null);
  const [showPerformance,setShowPerformance]=useState(false);
  const [profileName,setProfileName]=useState(""),[optIn,setOptIn]=useState(false);
+ const [displayName,setDisplayName]=useState("Leitor LAB");
  const [cupManagement,setCupManagement]=useState<{tab:"create"|"church"|"groups";group?:string}|null>(null);
  const openCommunity=(tab:"create"|"church"|"groups"|null,group?:string)=>setCupManagement(tab?{tab,group}:null);
  const [communityRevision,refreshCommunity]=useState(0);
@@ -86,7 +87,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
  const [studyProgressStatus,setStudyProgressStatus]=useState<"loading"|"ready"|"error">("loading");
  const [showStages,setShowStages]=useState(28);
  const refreshScorecard=useCallback(async()=>{try{setScorecard(await loadGameScorecard())}catch(e){setMessage(describeError(e))}},[]);
- const refreshGame=useCallback(async()=>{if(v2Enabled||journeyVariant==="loading")return;setLoading(true);try{const state=await loadGameState();setGame(state);setProfileName(state.display_name||"Leitor LAB");setOptIn(Boolean(state.leaderboard_opt_in));setMessage("")}catch(e){setMessage(describeError(e))}finally{setLoading(false)}},[v2Enabled,journeyVariant]);
+ const refreshGame=useCallback(async()=>{if(v2Enabled||journeyVariant==="loading")return;setLoading(true);try{const state=await loadGameState();setGame(state);setProfileName(state.display_name||"Leitor LAB");setDisplayName(state.display_name||"Leitor LAB");setOptIn(Boolean(state.leaderboard_opt_in));setMessage("")}catch(e){setMessage(describeError(e))}finally{setLoading(false)}},[v2Enabled,journeyVariant]);
  useEffect(()=>{
   if(!user||!v2FeatureEnabled||passwordRecoveryMode){setVariantDecision(null);return}
   let active=true;
@@ -110,18 +111,22 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
    let active=true;
    void Promise.resolve(supabase!.from("lab_game_stats").select("display_name,leaderboard_opt_in")
     .eq("user_id",user.id).maybeSingle()).then(({data})=>{
-     if(active){setProfileName(data?.display_name??"Leitor LAB");setOptIn(Boolean(data?.leaderboard_opt_in))}}).catch(()=>undefined);
+     if(active){setProfileName(data?.display_name??"Leitor LAB");setDisplayName(data?.display_name??"Leitor LAB");setOptIn(Boolean(data?.leaderboard_opt_in))}}).catch(()=>undefined);
    return()=>{active=false};
   }
   void refreshGame();void refreshScorecard();
  },[user?.id,refreshGame,refreshScorecard,passwordRecoveryMode,journeyVariant]);
  useEffect(()=>{
-  if(!v2Enabled||passwordRecoveryMode||tab!=="studies")return;
+  if(!v2Enabled||passwordRecoveryMode||(tab!=="studies"&&tab!=="profile"))return;
   let active=true;
-  setStudyProgressStatus("loading");
+  const loadingForStudies=tab==="studies";
+  if(loadingForStudies)setStudyProgressStatus("loading");
   void loadLatestJourneyV2().then(next=>{
-   if(active){setV2Game(next);setStudyProgressStatus("ready")}
-  }).catch(()=>{if(active)setStudyProgressStatus("error")});
+   if(active){
+    setV2Game(next);
+    if(loadingForStudies)setStudyProgressStatus("ready");
+   }
+  }).catch(()=>{if(active&&loadingForStudies)setStudyProgressStatus("error")});
   return()=>{active=false};
  },[tab,v2Enabled,user.id,passwordRecoveryMode]);
   const stage=game?plan[Math.max(0,Math.min(GAME_DAYS-1,game.day-1))]:plan[0];
@@ -151,7 +156,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
   if(!data?.length)throw Error("Não foi possível sair deste grupo. Atualize a página e tente novamente.");
  };
 
- const saveProfile=async()=>{setBusy(true);setMessage("");try{await saveGameProfile(profileName,optIn);if(!v2Enabled)await refreshGame();setMessage("Preferências atualizadas.")}catch(e){setMessage(describeError(e))}finally{setBusy(false)}};
+ const saveProfile=async()=>{setBusy(true);setMessage("");try{await saveGameProfile(profileName,optIn);setDisplayName(profileName.trim());if(!v2Enabled)await refreshGame();setMessage("Preferências atualizadas.")}catch(e){setMessage(describeError(e))}finally{setBusy(false)}};
  const logout=async()=>{
   if(busy)return;
   setBusy(true);setMessage("");
@@ -160,7 +165,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
    // Remove all account-specific UI state, including any previously revealed GC invite.
    setUser(null);setGame(null);setV2Game(null);setScorecard(null);
    setActiveVideo(null);setLessonOpen(false);setLastConfirmed(null);
-   setProfileName("");setOptIn(false);setPasswordRecoveryMode(false);
+   setProfileName("");setDisplayName("Leitor LAB");setOptIn(false);setPasswordRecoveryMode(false);
    setTab("profile");
    setMessage("Você saiu da conta neste dispositivo. Entre com outra conta quando quiser.");
   }catch(e){
@@ -237,23 +242,13 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
     </div>
    </section>}
    {tab==="profile"&&showPerformance&&<section className="game-panel"><ReaderPerformancePanel onBack={()=>setShowPerformance(false)}/></section>}
-   {tab==="profile"&&!showPerformance&&<section className="game-panel"><span className="eyebrow">PERFIL E CONQUISTAS</span><h1>Minha <em>jornada.</em></h1>
-    <div className="cup"><button className="cup-primary" type="button" onClick={()=>setShowPerformance(true)}><Trophy aria-hidden="true"/>Meu desempenho</button></div>
-    <div className="profile-service-menu" role="group" aria-label="Ajuda e atendimento">
-     <button type="button" onClick={()=>goTab("help")}>
-      <HelpCircle size={24} aria-hidden="true"/>
-      <span><strong>Ajuda</strong><small>Como jogar e regras da jornada</small></span>
-      <ChevronRight size={20} aria-hidden="true"/>
-     </button>
-     <button type="button" onClick={()=>goTab("support")}>
-      <MessageCircle size={24} aria-hidden="true"/>
-      <span><strong>Suporte</strong><small>Envie sua pergunta e acompanhe a conversa</small></span>
-      <ChevronRight size={20} aria-hidden="true"/>
-     </button>
-    </div>
-    <p className="muted">{user.email}</p><div className="profile-rank"><Trophy size={34}/><div><span>SEU NÍVEL</span><strong>{rankLevel}</strong><small>Seu crescimento é medido em dias de leitura confirmados, não em valor espiritual.</small></div></div><div className="journey-stats"><div><Flame/><strong>{activeDays}</strong><span>Constância</span></div><div><Trophy/><strong>{bestDays}</strong><span>Recorde</span></div><div><Award/><strong>{totalXP}</strong><span>XP total</span></div></div>{!v2Enabled&&<section className="personal-scorecard" aria-label="Pontuação individual detalhada">
- <span className="eyebrow">MEUS PONTOS</span>
- <h2>Como ganho XP?</h2>
+   {tab==="profile"&&!showPerformance&&<ProfilePage
+    displayName={displayName} email={user.email} level={rankLevel} activeDays={activeDays} bestDays={bestDays} totalXP={totalXP}
+    onPerformance={()=>setShowPerformance(true)}
+    scoreDetails={v2Enabled?<section className="personal-scorecard" aria-label="Pontuação da tentativa">
+     <h3>{v2Game?.run_xp??0} XP nesta sequência</h3>
+     <p className="muted">Históricos antigos são recordes a superar. A pontuação desta tentativa começa do zero.</p>
+    </section>:<section className="personal-scorecard" aria-label="Pontuação individual detalhada">
  <div className="scorecard-breakdown">
   <div><BookOpen size={20}/><strong>{scorecard?.reading_xp??0}</strong><span>XP de leitura</span><small>{scorecard?.chapters_confirmed??0} capítulos × 10 XP</small></div>
   <div><Video size={20}/><strong>{scorecard?.video_xp??0}</strong><span>XP extra por vídeo</span><small>{scorecard?.panoramas_confirmed??0} panoramas × 5 XP</small></div>
@@ -272,20 +267,36 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
    </div>)}</div>
   </div>}
  </section>}
- {v2Enabled&&<section className="personal-scorecard" aria-label="Pontuação da tentativa V2">
-  <span className="eyebrow">PONTUAÇÃO ATUAL · V2</span>
-  <h2>{v2Game?.run_xp??0} XP nesta sequência</h2>
-  <p className="muted">Históricos antigos são recordes a superar; não entram na pontuação da tentativa atual.</p>
-  <p className="muted">{v2Game?.completed_bibles_historical??0} Bíblia(s) completa(s) registrada(s).</p>
- </section>}
- {journeyVariant==="v1"&&game&&<details className="profile-classic">
-  <summary>Trilha clássica e conquistas</summary>
-  <ClassicJourney plan={plan} game={game} totalXP={totalXP}
-   onStart={()=>{setLastConfirmed(null);setTab("today");setLessonOpen(true)}}
-   onRestart={()=>void restartChallenge()} onExploreBible={()=>goTab("bible")}/>
- </details>}
- <h2>Meus marcos</h2><div className="milestone-list">{[1,7,30,100,180,365].map(goal=><div className={"milestone "+(bestDays>=goal?"earned":"")} key={goal}><Award size={19}/><span>{goal===365?"Bíblia completa":goal+" dias seguidos"}</span><strong>{bestDays>=goal?"CONQUISTADO":"BLOQUEADO"}</strong></div>)}</div><form className="profile-form" onSubmit={e=>{e.preventDefault();void saveProfile()}}><h2>Identidade no GC</h2><label htmlFor="display-name">Nome exibido</label><input id="display-name" value={profileName} minLength={2} maxLength={60} required onChange={e=>setProfileName(e.target.value)}/><label className="toggle-rank"><input type="checkbox" checked={optIn} onChange={e=>setOptIn(e.target.checked)}/> Quero aparecer nos rankings privados dos meus GCs.</label><button className="secondary-cta" disabled={busy} type="submit">SALVAR PERFIL</button></form><section className="account-security"><h2><LockKeyhole size={21}/> Segurança da conta</h2><p className="muted">Encerre sua sessão neste dispositivo. Seus dados e pontos serão preservados.</p><button className="logout-cta" type="button" disabled={busy} onClick={()=>void logout()}><LogOut size={18}/> {busy?"SAINDO...":"SAIR DA CONTA"}</button></section>
-{import.meta.env.VITE_AGENT_CONSOLE_ENABLED==="true"&&user.agentAdmin&&<AgentVoiceConsole/>}<ProfileSettings accountEmail={user.email} onReset={async()=>{setVideoCredit({key:"",scope:""});if(v2Enabled){setV2Game(null);setV2Epoch(n=>n+1)}else{await refreshGame();await refreshScorecard()}setLessonOpen(false);setLastConfirmed(null);setTab("journey")}} onDeleted={()=>{setUser(null);setGame(null);setV2Game(null);setScorecard(null);setLessonOpen(false);setTab("profile");setMessage("Conta excluída. Você pode criar uma nova conta quando quiser.")}}/>{message&&<p role="status" className="feedback-message">{message}</p>}<InstallApp/></section>}
+    classicJourney={journeyVariant==="v1"&&game?<ClassicJourney plan={plan} game={game} totalXP={totalXP}
+     onStart={()=>{setLastConfirmed(null);setTab("today");setLessonOpen(true)}}
+     onRestart={()=>void restartChallenge()} onExploreBible={()=>goTab("bible")}/>
+     :v2Enabled?<p className="muted">{v2Game?.completed_bibles_historical??0} leitura(s) integral(is) da Bíblia no histórico.</p>
+     :<p className="muted">Carregando a trilha…</p>}
+    account={<>
+     <ProfileSettings accountEmail={user.email}
+      identity={<form className="profile-form" onSubmit={e=>{e.preventDefault();void saveProfile()}}>
+       <h2>Identidade no GC</h2>
+       <label htmlFor="display-name">Nome exibido</label>
+       <input id="display-name" value={profileName} minLength={2} maxLength={60} required
+        onChange={e=>setProfileName(e.target.value)} autoComplete="nickname"/>
+       <label className="toggle-rank"><input type="checkbox" checked={optIn} onChange={e=>setOptIn(e.target.checked)}/>
+        Quero aparecer nos rankings privados dos meus GCs.
+       </label>
+       <button className="secondary-cta" disabled={busy} type="submit">Salvar</button>
+       {message&&<p role="status" className="feedback-message">{message}</p>}
+      </form>}
+      signOutPending={busy} onSignOut={()=>void logout()} onHelp={()=>goTab("help")} onSupport={()=>goTab("support")}
+      onReset={async()=>{
+       setVideoCredit({key:"",scope:""});
+       if(v2Enabled){setV2Game(null);setV2Epoch(n=>n+1)}else{await refreshGame();await refreshScorecard()}
+       setLessonOpen(false);setLastConfirmed(null);setTab("journey");
+      }}
+      onDeleted={()=>{
+       setUser(null);setGame(null);setV2Game(null);setScorecard(null);setLessonOpen(false);setTab("profile");
+       setMessage("Conta excluída. Você pode criar uma nova conta quando quiser.");
+      }}/>
+     <InstallApp/>
+    </>}/>}
   </main></PanoramaScope.Provider>
   <MainNavigation activeTab={tab==="today"?"journey":tab} onNavigate={goTab}/>
   {activeVideo&&<BibleProjectPlayer key={activeVideo.resource.url} resource={activeVideo.resource} book={activeVideo.book} signedIn={Boolean(user)} runId={v2Enabled?v2Game?.status==="active"?v2Game.run_id:null:null} onClose={()=>setActiveVideo(null)} onRecorded={()=>setVideoCredit({scope:videoScope,key:videoKeyFromUrl(activeVideo.resource.url)})} onBonus={total=>{

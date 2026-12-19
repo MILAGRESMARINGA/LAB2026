@@ -25,7 +25,8 @@ describe("Configurações privadas LABGAME",()=>{
   expect(DEFAULT_NOTICES.email).toBe(false);
   expect(DEFAULT_NOTICES.in_app_popup).toBe(false);
   const html=renderToStaticMarkup(createElement(ProfileSettings,{
-   accountEmail:"a@example.org",onReset:async()=>{},onDeleted:()=>{}
+   accountEmail:"a@example.org",identity:undefined,signOutPending:false,onSignOut:()=>{},
+   onHelp:()=>{},onSupport:()=>{},onReset:async()=>{},onDeleted:()=>{}
   }));
   expect(html).toContain("Notificações");
   expect(html).toContain("Ritmo e prazo da jornada");
@@ -35,6 +36,11 @@ describe("Configurações privadas LABGAME",()=>{
   expect(html).toContain("Zerar toda a minha jornada");
   expect(html).toContain("Excluir minha conta definitivamente");
   expect(html).toContain("CPF de acesso");
+  expect(html).toContain("Dados civis e contatos");
+  expect(html).toContain("Escolaridade e qualificações");
+  expect(html).toContain("Grupos independentes");
+  expect(html).toMatch(/<input[^>]+readonly[^>]+value="a@example.org"/);
+  expect(html).not.toMatch(/<details[^>]+\bopen(?=[\s=>])/);
  });
  it("notificações desligadas anulam todos os canais e categorias no banco",async()=>{
   await saveNoticePreferences({
@@ -64,26 +70,28 @@ describe("Configurações privadas LABGAME",()=>{
   expect(saved.email).toBe(true);
  });
  it("grava dados ministeriais apenas com consentimento explícito",async()=>{
-  await saveMemberProfile({...EMPTY_MEMBER_PROFILE,church_name:"Igreja Exemplo"},true);
+  await saveMemberProfile("community",{...EMPTY_MEMBER_PROFILE,church_name:"Igreja Exemplo",independent_groups:"Grupo Exemplo"},true);
   expect(upsert.mock.calls[0][0].church_name).toBe("Igreja Exemplo");
   expect(upsert.mock.calls[0][0].religious_data_consent_at).toBeTruthy();
+  expect(upsert.mock.calls[0][0].independent_groups).toBe("Grupo Exemplo");
  });
  it("não envia dados religiosos quando o consentimento for retirado",async()=>{
-  await saveMemberProfile({
+  await saveMemberProfile("community",{
    ...EMPTY_MEMBER_PROFILE,full_name:"Ana da Silva",
    church_name:"Igreja Exemplo",pastor_name:"Pastor",
-   ministry_role:"Membro / ovelha",gc_name:"GC Esperança"
+   ministry_role:"Membro / ovelha",gc_name:"GC Esperança",independent_groups:"Grupo Exemplo"
   },false);
   expect(upsert.mock.calls[0][0].religious_data_consent_at).toBeNull();
   expect(upsert.mock.calls[0][0].church_name).toBeNull();
   expect(upsert.mock.calls[0][0].pastor_name).toBeNull();
   expect(upsert.mock.calls[0][0].ministry_role).toBeNull();
+  expect(upsert.mock.calls[0][0].independent_groups).toBeNull();
  });
  it("retirar consentimento também apaga dados sensíveis da interface sem afetar nome e endereço",()=>{
   const cleared=clearReligiousDetails({
    ...EMPTY_MEMBER_PROFILE,full_name:"Pessoa Teste",city:"Maringá",
    church_name:"Igreja Teste",pastor_name:"Nome do pastor",
-   ministry_role:"Líder de GC",gc_name:"GC Teste",
+   ministry_role:"Líder de GC",gc_name:"GC Teste",independent_groups:"Grupo Teste",
    religious_data_consent_at:"2026-10-16T12:00:00.000Z"
   });
   expect(cleared.full_name).toBe("Pessoa Teste");
@@ -92,11 +100,24 @@ describe("Configurações privadas LABGAME",()=>{
   expect(cleared.pastor_name).toBe("");
   expect(cleared.ministry_role).toBe("");
   expect(cleared.gc_name).toBe("");
+  expect(cleared.independent_groups).toBe("");
   expect(cleared.religious_data_consent_at).toBeNull();
  });
  it("recusa apagar jornada se a frase for incorreta, sem acessar o banco",async()=>{
   await expect(resetAllJourneyData("senha-ficticia","ZERAR"))
    .rejects.toThrow("ZERAR JORNADA");
   expect(rpc).not.toHaveBeenCalled();
+ });
+ it("salva cada seção separadamente e preserva dados preenchidos nas outras",async()=>{
+  const profile={...EMPTY_MEMBER_PROFILE,education_level:"superior_completo",qualifications:"Gestão de projetos",
+   profession:"Administração",church_name:"Igreja Exemplo",state_code:"pr",postal_code:"87000-000"};
+  await saveMemberProfile("education",profile);
+  expect(upsert).toHaveBeenLastCalledWith({
+   user_id:"member-one",education_level:"superior_completo",profession:"Administração",qualifications:"Gestão de projetos"
+  },{onConflict:"user_id"});
+  await saveMemberProfile("address",profile);
+  expect(upsert.mock.lastCall?.[0]).toMatchObject({postal_code:"87000-000",state_code:"PR"});
+  expect(upsert.mock.lastCall?.[0]).not.toHaveProperty("church_name");
+  expect(upsert.mock.lastCall?.[0]).not.toHaveProperty("education_level");
  });
 });

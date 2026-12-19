@@ -21,26 +21,29 @@ export const DEFAULT_NOTICES:NoticePreferences={
 };
 export type MemberProfile={
  full_name:string;phone:string;date_of_birth:string;marital_status:string;
- profession:string;postal_code:string;state_code:string;city:string;district:string;
+ education_level:string;profession:string;qualifications:string;
+ postal_code:string;state_code:string;city:string;district:string;
  street_address:string;address_number:string;address_extra:string;
- church_name:string;pastor_name:string;ministry_role:string;gc_name:string;
+ church_name:string;pastor_name:string;ministry_role:string;gc_name:string;independent_groups:string;
  religious_data_consent_at:string|null;
 };
+export type MemberProfileSection="civil"|"education"|"address"|"community";
 export const EMPTY_MEMBER_PROFILE:MemberProfile={
- full_name:"",phone:"",date_of_birth:"",marital_status:"",profession:"",
+ full_name:"",phone:"",date_of_birth:"",marital_status:"",education_level:"",profession:"",qualifications:"",
  postal_code:"",state_code:"",city:"",district:"",street_address:"",
  address_number:"",address_extra:"",church_name:"",pastor_name:"",
- ministry_role:"",gc_name:"",religious_data_consent_at:null
+ ministry_role:"",gc_name:"",independent_groups:"",religious_data_consent_at:null
 };
 export const PERSONAL_FIELDS=[
- "full_name","phone","date_of_birth","marital_status","profession",
+ "full_name","phone","date_of_birth","marital_status","education_level","profession","qualifications",
  "postal_code","state_code","city","district","street_address",
  "address_number","address_extra"
 ] as const;
-export const RELIGIOUS_FIELDS=["church_name","pastor_name","ministry_role","gc_name"] as const;
+const RELIGIOUS_LIMITS={church_name:130,pastor_name:120,ministry_role:100,gc_name:130,independent_groups:350} as const;
+export const RELIGIOUS_FIELDS=Object.keys(RELIGIOUS_LIMITS) as (keyof typeof RELIGIOUS_LIMITS)[];
 /** Mirror the confirmed server-side consent withdrawal in the visible form. */
 export function clearReligiousDetails(profile:MemberProfile):MemberProfile{
- return {...profile,church_name:"",pastor_name:"",ministry_role:"",gc_name:"",religious_data_consent_at:null};
+ return {...profile,...Object.fromEntries(RELIGIOUS_FIELDS.map(key=>[key,""])),religious_data_consent_at:null};
 }
 
 const clean=(x:string,max=160)=>x.trim().slice(0,max);
@@ -83,27 +86,35 @@ export async function loadNoticePreferencesOnly():Promise<NoticePreferences>{
     .map(k=>[k,Boolean(data?.[k])])
  )};
 }
-export async function saveMemberProfile(input:MemberProfile,agreedReligiousData:boolean):Promise<void>{
+export async function saveMemberProfile(section:MemberProfileSection,input:MemberProfile,agreedReligiousData=false):Promise<string|null>{
  const u=await getAuthenticatedUser();
- const religion=RELIGIOUS_FIELDS.some(k=>Boolean(input[k].trim()));
- // Withdrawing consent ALWAYS clears stored religious fields, even when
- // stale text is still visible in the form at save time.
- const body:Record<string,string|null>={
-  user_id:u.id,full_name:clean(input.full_name,120)||null,
-  phone:clean(input.phone,30)||null,date_of_birth:input.date_of_birth||null,
-  marital_status:input.marital_status||null,profession:clean(input.profession,100)||null,
-  postal_code:clean(input.postal_code,12)||null,
-  state_code:clean(input.state_code,2).toUpperCase()||null,
-  city:clean(input.city,100)||null,district:clean(input.district,100)||null,
-  street_address:clean(input.street_address,160)||null,
-  address_number:clean(input.address_number,20)||null,
-  address_extra:clean(input.address_extra,100)||null
+ const fields={
+  civil:{
+   full_name:clean(input.full_name,120)||null,phone:clean(input.phone,30)||null,
+   date_of_birth:input.date_of_birth||null,marital_status:input.marital_status||null
+  },
+  education:{
+   education_level:input.education_level||null,profession:clean(input.profession,100)||null,
+   qualifications:clean(input.qualifications,500)||null
+  },
+  address:{
+   postal_code:clean(input.postal_code,12)||null,street_address:clean(input.street_address,160)||null,
+   address_number:clean(input.address_number,20)||null,address_extra:clean(input.address_extra,100)||null,
+   district:clean(input.district,100)||null,city:clean(input.city,100)||null,
+   state_code:clean(input.state_code,2).toUpperCase()||null
+  },
+  community:Object.fromEntries(RELIGIOUS_FIELDS.map(key=>[
+   key,agreedReligiousData?clean(input[key],RELIGIOUS_LIMITS[key])||null:null
+  ]))
  };
- for(const f of RELIGIOUS_FIELDS)body[f]=agreedReligiousData?clean(input[f],130)||null:null;
- body.religious_data_consent_at=agreedReligiousData&&religion?
-  (input.religious_data_consent_at??new Date().toISOString()):null;
+ const body:Record<string,string|null>={user_id:u.id,...fields[section]};
+ if(section==="community"){
+  body.religious_data_consent_at=Object.values(fields.community).some(Boolean)?
+   (input.religious_data_consent_at??new Date().toISOString()):null;
+ }
  const {error}=await supabase!.from("lab_member_profiles").upsert(body,{onConflict:"user_id"});
  failOnError(error);
+ return body.religious_data_consent_at??null;
 }
 export async function saveNoticePreferences(input:NoticePreferences):Promise<void>{
  const u=await getAuthenticatedUser();

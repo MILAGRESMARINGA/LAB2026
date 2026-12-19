@@ -106,7 +106,6 @@ html[data-theme="day"] :is(
   .generated-study,
   .generated-study-questions,
   .study-connection-rule.tema,
-  .agent-manager-history li,
   .video-reward fieldset,
   .biblical-context-panel details,
   .biblical-context-panel article
@@ -224,7 +223,6 @@ html[data-theme="day"] :is(
   .tone-ember .consistency-flame-icon,
   .study-layer-card,
   .study-layer-icon,
-  .agent-manager,
   .biblical-context-panel,
   .study-reading-dialog>header,
   .strong-open-button,
@@ -283,7 +281,6 @@ html[data-theme="day"] :is(
   .ps-field input,.ps-field select,
   .ps-modal,
   .study-roadmap,.study-generator,
-  .agent-message-input,
   .biblical-context-panel input,.biblical-context-panel select,
   .study-reading-dialog,
   .strong-drawer,
@@ -739,7 +736,7 @@ html[data-theme=day] .game-app .lesson-head .flame-indicator {color:#8b470d}
 html[data-theme=day] .game-app .xp-counter {color:#64428a}
 html[data-theme=day] .game-app .video-reward progress::-webkit-progress-bar {background:#d8e5e2}
 html[data-theme=day] .game-app .video-reward .video-quiz-option:has(:checked) {border-color:var(--accent)}
-html[data-theme=day] :is(.help-search,.ps-field,.agent-manager,.auth-flow-form) :is(input,textarea)::placeholder {color:var(--subtle)}
+html[data-theme=day] :is(.help-search,.ps-field,.auth-flow-form) :is(input,textarea)::placeholder {color:var(--subtle)}
 html[data-theme=day] .game-app .ps-danger-card :is(button,strong,svg) {color:var(--red)}
 html[data-theme=day] .game-app .logout-cta {background:#fff3ef;color:var(--red);border-color:#ca9b91}
 html[data-theme=day] :is(.auth-flow-card,.signup-confirmation,.account-success-message) {color:var(--ink)}
