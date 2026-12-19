@@ -2,6 +2,7 @@ import {useEffect,useRef,useState} from "react";
 import type {ReactNode} from "react";
 import {setGCCompetition} from "../features/lab-game";
 import {cup} from "../features/cup";
+import {readingGroupInviteLinks} from "../features/reading-group-invite";
 import type {VerifiedChurch as ChurchResult} from "../features/church-directory";
 import {loadMemberCity} from "../features/profile-settings";
 import {ChurchCitySearch} from "./ChurchCitySearch";
@@ -177,7 +178,6 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
  const queue=[...applications,...nominations,...requests,...links];
  const normalized=filter.toLocaleLowerCase("pt-BR");
  const matches=(value:string)=>value.toLocaleLowerCase("pt-BR").includes(normalized);
- const url=share?window.location.origin+"/?tab=ranking#convite="+share.token:"";
  function inviteGroup(g:Group){
   void run(async()=>{
    const info=await cup<{token:string;expires:string}>("church_invite",{group:g.id});
@@ -211,13 +211,15 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
     "Vincular "+g.name+" à igreja "+home?.church+"?")}/>;
  }
  function groupCard(g:Group){
+  const activeShare=share?.group===g.id?share:undefined;
+  const inviteLinks=activeShare&&readingGroupInviteLinks(window.location.origin,activeShare.token,activeShare.name);
   return <><strong>{g.name}</strong>
    <p>{g.linked?g.church_name??home?.church??"Grupo da igreja":"Grupo independente"}</p>
    <p>{g.count} {g.count===1?"participante":"participantes"} · {g.league?"Na liga":"Fora da liga"}</p>
    {g.pending&&<p>Aguardando aprovação da igreja · Protocolo {g.protocol}</p>}
    {g.mine&&!g.linked&&!g.pending&&(home?.church?linkGroup(g):<button type="button" onClick={()=>setTab("church")}>Encontrar igreja para vincular</button>)}
    {g.linked&&<p>Líder {g.owner??"não informado"} · {g.coordinator?"Coordenação de "+g.coordinator:"Sem coordenador"}</p>}
-   <details><summary>Gerenciar grupo de leitura</summary>
+   <details open={focusedGroup===g.id||undefined}><summary>Gerenciar grupo de leitura</summary>
     {g.can_edit&&<GroupChange title="Editar nome" field="Nome do grupo" initial={g.name} reason={false}
       action={value=>apply("group_rename",{group:g.id,value},"Nome atualizado.")}/>}
     {g.location&&<p>Localização · {g.location}</p>}
@@ -240,13 +242,14 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
      }}>{g.league?"Sair da liga":"Inscrever grupo na liga"}</button>
      <button type="button" className="cup-primary" onClick={()=>inviteGroup(g)}>Gerar novo link de convite</button>
      <small>Válido por 7 dias. Substitui o link anterior deste grupo.</small>
-     {share?.group===g.id&&<>
-      <a target="_blank" rel="noreferrer noopener" href={"https://wa.me/?text="+encodeURIComponent("Vamos ler a Bíblia juntos? Participe do grupo "+share.name+" no LABGAME!\n"+url)}>Compartilhar no WhatsApp</a>
-      <button type="button" onClick={()=>void run(async()=>{await navigator.clipboard.writeText(url);setNotice("Link copiado.")})}>Copiar link</button>
-      <input readOnly aria-label="Link de convite" value={url} onFocus={e=>e.target.select()}/>
-      <small>Válido até {new Date(share.expires).toLocaleString("pt-BR")}.</small>
+     {activeShare&&inviteLinks&&<>
+      <a target="_blank" rel="noreferrer noopener" href={inviteLinks.whatsapp}>Compartilhar no WhatsApp</a>
+      <a target="_blank" rel="noreferrer noopener" href={inviteLinks.telegram}>Compartilhar no Telegram</a>
+      <button type="button" onClick={()=>void run(async()=>{await navigator.clipboard.writeText(inviteLinks.url);setNotice("Link copiado.")})}>Copiar link</button>
+      <input readOnly aria-label="Link de convite" value={inviteLinks.url} onFocus={e=>e.target.select()}/>
+      <small>Válido até {new Date(activeShare.expires).toLocaleString("pt-BR")}.</small>
      </>}
-     <button type="button" onClick={()=>apply("revoke",{group:g.id},"Link cancelado.","Cancelar o link de WhatsApp atual?")}>Cancelar link</button>
+     <button type="button" onClick={()=>apply("revoke",{group:g.id},"Link cancelado.","Cancelar o link de convite atual?")}>Cancelar link</button>
     </>}
     {g.linked&&g.coleader&&<p>Co-líder: {g.coleader}</p>}
     {g.linked&&pastor&&Boolean(g.co_candidates?.length||g.coleader)&&<label>Co-liderança
@@ -386,7 +389,7 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
     <label>{pastor?"Nomes dos grupos, um por linha (até 250)":"Nome do grupo"}
      <textarea rows={pastor?5:2} maxLength={pastor?25250:100} value={names} onChange={e=>setNames(e.target.value)} placeholder="GC O Caminho"/>
     </label>
-    <p>{pastor?"Criados em sua igreja. Depois transfira a liderança em Grupos que administro.":"Seu grupo será vinculado à sua igreja. Depois, envie o convite por WhatsApp."}</p>
+    <p>{pastor?"Criados em sua igreja. Depois transfira a liderança em Grupos que administro.":"Seu grupo será vinculado à sua igreja. Depois, compartilhe o convite pelo WhatsApp ou Telegram."}</p>
     <button className="cup-primary" type="button" disabled={!names.trim()} onClick={()=>apply("create",{names:names.split(/\r?\n/).map(n=>n.trim()).filter(Boolean)},"Cadastro concluído.")}>Criar {pastor?"grupos":"grupo"}</button>
    </>}
    {(tab==="groups"||tab==="members")&&<label>Buscar por nome<input type="search" value={filter} onChange={e=>{setFocusedGroup(undefined);setFilter(e.target.value)}}/></label>}
