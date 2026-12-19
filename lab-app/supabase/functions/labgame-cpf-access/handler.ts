@@ -57,10 +57,10 @@ function json(status:number,body:unknown,origin:string|null){
 }
 
 function sourceAddress(headers:Headers):string|null{
- // Use the hosted gateway's forwarded address only for an unambiguous single hop.
- // Ambiguous chains never select a caller-supplied element and use a shared bucket.
- const forwarded=headers.get("x-forwarded-for")?.trim();
- return forwarded&&isIP(forwarded)?forwarded:null;
+ // Supabase's Cloudflare gateway supplies this address to the function.
+ // Client-provided forwarding chains are never used for the rate-limit key.
+ const address=headers.get("cf-connecting-ip")?.trim();
+ return address&&isIP(address)?address:null;
 }
 
 const rateScopes={

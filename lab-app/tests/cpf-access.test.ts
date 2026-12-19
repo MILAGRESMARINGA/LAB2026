@@ -79,7 +79,7 @@ describe("Edge de acesso por CPF",()=>{
  it("envia código de cadastro quando o banco aceita o CPF e o e-mail",async()=>{
   const deps=mockDependencies();
   const res=await createCpfAccessHandler(deps)(request({action:"start_contact",cpf,email:" A@Example.com "},
-   {"x-forwarded-for":"198.51.100.2"}));
+   {"cf-connecting-ip":"198.51.100.2","x-forwarded-for":"203.0.113.1"}));
   expect(await res.json()).toEqual({challenge});
   expect(deps.startContact).toHaveBeenCalledWith(cpf,"a@example.com",expect.stringMatching(/^\d{8}$/),"198.51.100.2");
   expect(deps.sendContactCode).toHaveBeenCalledWith("a@example.com",deps.startContact.mock.calls[0][2],"signup");
