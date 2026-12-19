@@ -11,16 +11,54 @@ export async function cup<T>(action:string,data:Record<string,unknown>={}):Promi
  return res.data as T;
 }
 
+const inviteKey="labgame.cup.invite";
+const savedKey="labgame.reading.invites";
+const isInvite=(token:string|null):token is string=>Boolean(token&&/^[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/i.test(token));
+
+function savedInvites():string[]{
+ try{
+  const values:unknown=JSON.parse(localStorage.getItem(savedKey)??"[]");
+  return Array.isArray(values)?values.filter(token=>typeof token==="string"&&isInvite(token)):[];
+ }catch{return []}
+}
+
+export function currentCupInvite():string|null{
+ if(typeof window==="undefined")return null;
+ const fromLink=new URLSearchParams(window.location.hash.slice(1)).get("convite");
+ if(isInvite(fromLink))return fromLink;
+ try{
+  const active=sessionStorage.getItem(inviteKey);
+  if(isInvite(active))return active;
+ }catch{/* Read the persistent list if available. */}
+ return savedInvites()[0]??null;
+}
+
 export function captureCupInvite(){
  if(typeof window==="undefined")return;
  const token=new URLSearchParams(window.location.hash.slice(1)).get("convite");
- if(!token||!/^[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/i.test(token))return;
+ if(!isInvite(token))return;
  try{
-  sessionStorage.setItem("labgame.cup.invite",token);
-  history.replaceState(null,"",window.location.pathname+"?tab=ranking");
- }catch{/* The original invitation remains in the URL if storage is unavailable. */}
+  sessionStorage.setItem(inviteKey,token);
+  localStorage.setItem(savedKey,JSON.stringify([...savedInvites().filter(value=>value!==token),token].slice(-20)));
+  const url=new URL(window.location.href);
+  url.hash="";
+  url.searchParams.set("tab","groups");
+  history.replaceState(null,"",url);
+ }catch{/* The original invitation stays in the URL if storage is unavailable. */}
 }
-export function hasCupInvite(){
- if(typeof window!=="undefined"&&/^#convite=[0-9a-f-]{36}$/i.test(window.location.hash))return true;
- try{return Boolean(sessionStorage.getItem("labgame.cup.invite"))}catch{return false}
+
+export function finishCupInvite(token:string){
+ try{
+  if(sessionStorage.getItem(inviteKey)===token)sessionStorage.removeItem(inviteKey);
+ }catch{/* Storage can be unavailable in private mode. */}
+ try{
+  localStorage.setItem(savedKey,JSON.stringify(savedInvites().filter(saved=>saved!==token)));
+ }catch{/* The current client can still dismiss this entry. */}
+ const url=new URL(window.location.href);
+ if(new URLSearchParams(url.hash.slice(1)).get("convite")===token){
+  url.hash="";
+  history.replaceState(null,"",url);
+ }
 }
+
+export const hasCupInvite=()=>Boolean(currentCupInvite());

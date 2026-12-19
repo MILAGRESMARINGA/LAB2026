@@ -18,14 +18,10 @@ import {supabase} from "./lib/supabase";
 import type {VerifiedUser} from "./lib/verified-auth";
 import {signOut,updateAccountPassword} from "./features/auth";
 import {loadGameState,loadGameScorecard,beginGameChapter,confirmGameChapter,saveGameProfile,startNewGameCycle,type LabGameState,type LabScorecard} from "./features/lab-game";
-import {joinReadingGroup,listReadingGroups,type ReadingGroup} from "./features/groups";
 import {BibleReader} from "./components/BibleReader";
 import {BibleLibrary} from "./components/BibleLibrary";
-import {GCLeague} from "./components/GCLeague";
-import {Cup} from "./components/Cup";
+import {ChurchRanking,ReadingGroups,ReadingInvite} from "./components/ReadingGroups";
 import {CupChurch} from "./components/CupChurch";
-import {GroupRankings} from "./components/GroupRankings";
-import {GCProfile} from "./components/GCProfile";
 import {InstallApp,NetworkStatus} from "./components/InstallApp";
 import {BibleProjectPlayer} from "./components/BibleProjectPlayer";
 import type {BibleProjectResource} from "./domain/bibleproject";
@@ -78,11 +74,12 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
  const [profileName,setProfileName]=useState(""),[optIn,setOptIn]=useState(false);
  const [cupManagement,setCupManagement]=useState<{tab:"create"|"church"|"groups";group?:string}|null>(null);
  const openCommunity=(tab:"create"|"church"|"groups"|null,group?:string)=>setCupManagement(tab?{tab,group}:null);
- const [groupPage,groupTurn]=useState(0);
- const [groups,setGroups]=useState<ReadingGroup[]>([]);
- const [inviteCode,setInviteCode]=useState("");
- const [groupBusy,setGroupBusy]=useState(false),[groupMessage,setGroupMessage]=useState("");
- const [rankingGroup,setRankingGroup]=useState("");
+ const [communityRevision,refreshCommunity]=useState(0);
+ const [joinedGroup,setJoinedGroup]=useState(false);
+ const showManagement=(tab:"create"|"church"|"groups",group?:string)=>{
+  openCommunity(tab,group);
+  requestAnimationFrame(()=>document.getElementById("reading-group-management")?.scrollIntoView({block:"start"}));
+ };
  const [studyDay,setStudyDay]=useState<number|null>(null);
  const [studyProgressStatus,setStudyProgressStatus]=useState<"loading"|"ready"|"error">("loading");
  const [showStages,setShowStages]=useState(28);
@@ -106,7 +103,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
   }).catch(()=>{if(active)setVariantDecision({userId,mode:"v1"})});
   return()=>{active=false};
  },[user?.id,passwordRecoveryMode]);
- useEffect(()=>{if(!user){setGame(null);setScorecard(null);setV2Game(null);setGroups([]);return}if(passwordRecoveryMode||journeyVariant==="loading")return;
+ useEffect(()=>{if(!user){setGame(null);setScorecard(null);setV2Game(null);return}if(passwordRecoveryMode||journeyVariant==="loading")return;
   if(v2Enabled){
    let active=true;
    void Promise.resolve(supabase!.from("lab_game_stats").select("display_name,leaderboard_opt_in")
@@ -116,12 +113,6 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
   }
   void refreshGame();void refreshScorecard();
  },[user?.id,refreshGame,refreshScorecard,passwordRecoveryMode,journeyVariant]);
- useEffect(()=>{
-  if(!user||passwordRecoveryMode||(tab!=="groups"&&tab!=="profile"))return;
-  let active=true;
-  void listReadingGroups().then(data=>{if(active){setGroups(data);groupTurn(0);setRankingGroup(prev=>data.some(g=>g.id===prev)?prev:data[0]?.id||"")}}).catch(e=>{if(active)setGroupMessage(describeError(e))});
-  return()=>{active=false};
- },[tab,user?.id,passwordRecoveryMode]);
  useEffect(()=>{
   if(!v2Enabled||passwordRecoveryMode||tab!=="studies")return;
   let active=true;
@@ -151,9 +142,12 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
  }catch(e){setRecoveryNotice(describeError(e))}finally{setBusy(false)}};
  const confirm=async()=>{if(!nextChapter||!user||busy)return;setBusy(true);setMessage("");try{const chapter=nextChapter;const updated=await confirmGameChapter(chapter.id);setGame(updated);setLastConfirmed({book:chapter.book,chapter:chapter.chapter});void refreshScorecard()}catch(e){setMessage(describeError(e));void refreshGame()}finally{setBusy(false)}};
  const restartChallenge=async()=>{if(!user||busy)return;setBusy(true);setMessage("");try{const next=await startNewGameCycle();setGame(next);setLessonOpen(false);setLastConfirmed(null);void refreshScorecard()}catch(e){setMessage(describeError(e))}finally{setBusy(false)}};
-  const refreshGroups=async()=>{const data=await listReadingGroups();setGroups(data);if(!rankingGroup&&data[0])setRankingGroup(data[0].id)};
- const joinGroup=async()=>{setGroupBusy(true);setGroupMessage("");try{await joinReadingGroup(inviteCode);setInviteCode("");await refreshGroups();setGroupMessage("Você entrou no grupo.")}catch(e){setGroupMessage(describeError(e))}finally{setGroupBusy(false)}};
- const leaveGroup=async(id:string)=>{if(!window.confirm("Sair deste grupo? Sua pontuação individual permanece; o grupo deixa de contar sua participação a partir da saída."))return;setGroupBusy(true);try{if(!supabase)throw Error("Supabase não configurado");const {data:{user},error:authError}=await supabase.auth.getUser();if(authError||!user)throw Error("Entre na sua conta.");const {error}=await supabase.from("reading_group_members").delete().eq("group_id",id).eq("user_id",user.id);if(error)throw error;await refreshGroups();setRankingGroup("");setGroupMessage("Você saiu do grupo. Sua pontuação individual foi preservada.")}catch(e){setGroupMessage(describeError(e))}finally{setGroupBusy(false)}};
+ const leaveGroup=async(id:string)=>{
+  if(!supabase)throw Error("Conecte-se para abrir seus grupos.");
+  const {data,error}=await supabase.from("reading_group_members").delete().eq("group_id",id).eq("user_id",user.id).select("group_id");
+  if(error)throw error;
+  if(!data?.length)throw Error("Não foi possível sair deste grupo. Atualize a página e tente novamente.");
+ };
 
  const saveProfile=async()=>{setBusy(true);setMessage("");try{await saveGameProfile(profileName,optIn);if(!v2Enabled)await refreshGame();setMessage("Preferências atualizadas.")}catch(e){setMessage(describeError(e))}finally{setBusy(false)}};
  const logout=async()=>{
@@ -162,9 +156,9 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
   try{
    await signOut();
    // Remove all account-specific UI state, including any previously revealed GC invite.
-   setUser(null);setGame(null);setV2Game(null);setScorecard(null);setGroups([]);
-   setRankingGroup("");setActiveVideo(null);setLessonOpen(false);setLastConfirmed(null);
-   setProfileName("");setOptIn(false);setGroupMessage("");setPasswordRecoveryMode(false);
+   setUser(null);setGame(null);setV2Game(null);setScorecard(null);
+   setActiveVideo(null);setLessonOpen(false);setLastConfirmed(null);
+   setProfileName("");setOptIn(false);setPasswordRecoveryMode(false);
    setTab("profile");
    setMessage("Você saiu da conta neste dispositivo. Entre com outra conta quando quiser.");
   }catch(e){
@@ -202,6 +196,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
    onRead={()=>{if(v2Enabled){setTab("journey")}else{setTab("today");setLessonOpen(true);setLastConfirmed(null)}}}/>
   <PanoramaScope.Provider value={user&&videoScope?{userId:user.id,runId:v2Enabled?videoScope:null,completed:videoCredit.scope===videoScope?videoCredit.key:""}:null}>
   <main className="game-content">
+   <ReadingInvite onJoin={()=>{setJoinedGroup(true);refreshCommunity(n=>n+1);goTab("groups")}}/>
    {tab==="today"&&user&&game&&lessonOpen?<section className="lesson-screen game-panel"><div className="lesson-head"><button type="button" className="lesson-back" aria-label="Sair da leitura" onClick={()=>{setLessonOpen(false);setLastConfirmed(null);setTab("journey")}}><ArrowLeft size={23}/></button><div className="lesson-screen-progress"><div style={{width:String(stageProgress)+"%"}}/></div>{lastConfirmed&&<AnimatedFlame days={activeDays} readingProgress={stageProgress/100}/>}</div>{lastConfirmed?<div className="lesson-feedback"><div className="victory-icon"><CheckCircle2 size={47}/></div><span className="eyebrow">LEITURA REGISTRADA</span><h1>Excelente!</h1><p>Você confirmou {lastConfirmed.book} {lastConfirmed.chapter} e recebeu <strong>+10 XP</strong>.</p>{game?.finished&&scorecard?.cycle_awards?.filter(award=>award.run_id===game.run_id).map(award=><div className="lab-cycle-victory" role="status" key={award.run_id}><Crown size={30}/><div><strong>Coroa {award.cycle_number} conquistada!</strong><p>Bíblia completa · bônus confirmado de +{award.bonus_xp.toLocaleString("pt-BR")} XP</p></div></div>)}{bookJustFinished&&<div className="finished-book-panel"><h2>Livro concluído!</h2><p>Quer conhecer o panorama completo de {lastConfirmed.book}? Este recurso é opcional e não altera seu XP.</p><div className="finished-book-links">{getBibleProjectVideos(lastConfirmed.book).map(resource=><button type="button" key={resource.url} onClick={()=>openVideo(resource,lastConfirmed.book)}><Video size={17}/><span>{resource.title}</span><Video size={14}/></button>)}</div></div>}{game.completed_days>=stage.day&&<button type="button" className="secondary-cta" onClick={()=>openDailyStudy(stage.day)}>Pão Diário · Dia {stage.day}</button>}<button type="button" className="primary-cta" onClick={()=>{setLastConfirmed(null);if(!nextChapter){setLessonOpen(false);setTab("journey")}}}>{nextChapter?"PRÓXIMO CAPÍTULO":"CONCLUIR ETAPA"} <ArrowRight size={18}/></button></div>:nextChapter?<div className="lesson-reading"><BibleReader journeyMode flameDays={activeDays} flameConfirmed={completedIds.size} flameChapterCount={stage.chapters.length} key={nextChapter.id} chapterId={nextChapter.id} onVideo={openVideo} onOpen={beginGameChapter} onConfirm={()=>void confirm()} busy={busy}/></div>:<div className="lesson-feedback"><Trophy size={50}/><h1>Dia conquistado!</h1><p>Seu próximo desafio será liberado amanhã.</p><button className="primary-cta" onClick={()=>{setLessonOpen(false);setTab("journey")}}>VOLTAR À JORNADA</button></div>}{message&&<p role="status" className="feedback-message">{message}</p>}</section>:(tab==="journey"||tab==="today")&&<div className="today-layout">
     {journeyVariant==="loading"?<section className="game-panel"><p role="status" className="muted">Verificando a versão da sua Jornada...</p></section>:v2Enabled?<JourneyV2Panel onStudyUnlocked={openDailyStudy} key={user.id+"-"+v2Epoch} userId={user.id} onVideo={openVideo} onState={handleV2State}/>:game?<ChallengeJourney onStageBoundary={refreshGame} onStudyUnlocked={openDailyStudy} onVideo={openVideo} plan={plan} game={game} totalXP={totalXP} onUpgrade={v2FeatureEnabled?()=>setVariantDecision({userId:user.id,mode:"v2"}):undefined} onStart={()=>{setLastConfirmed(null);setTab("today");setLessonOpen(true)}} onRestart={()=>void restartChallenge()} onExploreBible={()=>goTab("bible")}/>:<section className="game-panel"><p className="muted" role="status">{loading?"Carregando seu desafio...":message||"Aguardando a sincronização da leitura."}</p></section>}{message&&game&&<p role="status" className="feedback-message">{message}</p>}
    </div>}
@@ -226,15 +221,19 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
      onReward={async()=>{if(v2Game)setV2Game(await syncJourneyV2(v2Game.run_id))}}/>
    </section>}
    {tab==="ranking"&&<section className="game-panel ranking-panel" aria-label="Ranking">
-    {simulation?<PublicRanking/>:journeyVariant==="loading"?<p role="status">Verificando jornada…</p>:
-     <Cup openCommunity={false} key={journeyVariant} read={()=>goTab("journey")} classic={<GroupRankings key={journeyVariant} v2={v2Enabled} onGroups={()=>goTab("groups")} onProfile={()=>goTab("profile")}/>}/>}
+    {simulation?<PublicRanking/>:<ChurchRanking key={communityRevision} onGroups={()=>goTab("groups")}/>}
    </section>}
-   {tab==="groups"&&<section className="game-panel"><span className="eyebrow">COMUNIDADE E CONSTÂNCIA</span><h1>Grupos de <em>leitura.</em></h1><p className="muted">Participe de um grupo de leitura. Sua igreja pode chamá-lo de GC, célula ou pequeno grupo.</p><div id="reading-group-management" className="cup cup-actions" aria-label="Igreja e grupos de leitura"><button className="cup-primary" type="button" aria-expanded={cupManagement?.tab==="create"} onClick={()=>openCommunity("create")}>Criar grupo</button><button type="button" aria-expanded={cupManagement?.tab==="church"} onClick={()=>openCommunity("church")}>Minha igreja</button><button type="button" aria-expanded={cupManagement?.tab==="groups"} onClick={()=>openCommunity("groups")}>Meus grupos e convites</button></div>{cupManagement&&<div className="cup"><CupChurch key={cupManagement.tab+":"+cupManagement.group} initialTab={cupManagement.tab} initialGroup={cupManagement.group} onChange={()=>void refreshGroups().catch(e=>setGroupMessage(describeError(e)))}/></div>}<div className="group-forms"><form onSubmit={e=>{e.preventDefault();void joinGroup()}}><h3>Entrar por convite</h3><label htmlFor="gc-code">Código recebido</label><input id="gc-code" required value={inviteCode} onChange={e=>setInviteCode(e.target.value)} placeholder="Código do líder"/><button type="submit" disabled={groupBusy}>ENTRAR NO GRUPO</button></form></div>{groupMessage&&<p role="status" className="feedback-message">{groupMessage}</p>}<h2>Grupos em que participo</h2>{groups.length===0?<p className="muted">Você ainda não está em nenhum grupo.</p>:groups.slice(groupPage*3,groupPage*3+3).map(g=><div className="group-entry" key={g.id}><div><strong>{g.name}</strong><small>{g.owner_id===user.id?"Líder do grupo":"Participante"}</small></div><button type="button" className={rankingGroup===g.id?"gc-select-active":""} onClick={()=>setRankingGroup(g.id)}>PERFIL DO GRUPO</button>{g.owner_id===user.id&&<button type="button" onClick={()=>{openCommunity("groups",g.id);document.getElementById("reading-group-management")?.scrollIntoView()}}>Convites</button>}{g.owner_id!==user.id&&<button type="button" disabled={groupBusy} onClick={()=>void leaveGroup(g.id)}>SAIR DO GRUPO</button>}</div>)}{groups.length>3&&<nav className="rank-pager" aria-label="Páginas dos meus grupos">
-   <button className="secondary-cta" disabled={groupPage===0} onClick={()=>groupTurn(n=>n-1)}>Anterior</button>
-   <span>{groupPage+1} de {Math.ceil(groups.length/3)}</span>
-   <button className="secondary-cta" disabled={(groupPage+1)*3>=groups.length} onClick={()=>groupTurn(n=>n+1)}>Próxima</button>
-  </nav>}{groups.length>0&&<GCProfile key={rankingGroup||groups[0].id} group={groups.find(g=>g.id===rankingGroup)??groups[0]} userId={user.id} personalXp={scorecard?.total_xp??game?.total_xp??null} onPersonalProfile={()=>goTab("profile")}/>}
-<GCLeague userId={user.id} groups={groups} onGroupsChange={refreshGroups}/></section>}
+   {tab==="groups"&&<section className="game-panel">
+    <ReadingGroups revision={communityRevision} joined={joinedGroup} onCreate={()=>showManagement("create")}
+     onChurch={()=>showManagement("church")} onManage={id=>showManagement("groups",id)} onLeave={leaveGroup}/>
+    <div id="reading-group-management">
+     {cupManagement&&<div className="cup community-card">
+      <button type="button" onClick={()=>openCommunity(null)}>Fechar gerenciamento</button>
+      <CupChurch key={cupManagement.tab+":"+cupManagement.group} initialTab={cupManagement.tab}
+       initialGroup={cupManagement.group} onChange={()=>refreshCommunity(n=>n+1)}/>
+     </div>}
+    </div>
+   </section>}
    {tab==="profile"&&<section className="game-panel"><span className="eyebrow">PERFIL E CONQUISTAS</span><h1>Minha <em>jornada.</em></h1>
     <div className="profile-service-menu" role="group" aria-label="Ajuda e atendimento">
      <button type="button" onClick={()=>goTab("help")}>
@@ -282,7 +281,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
    onRestart={()=>void restartChallenge()} onExploreBible={()=>goTab("bible")}/>
  </details>}
  <h2>Meus marcos</h2><div className="milestone-list">{[1,7,30,100,180,365].map(goal=><div className={"milestone "+(bestDays>=goal?"earned":"")} key={goal}><Award size={19}/><span>{goal===365?"Bíblia completa":goal+" dias seguidos"}</span><strong>{bestDays>=goal?"CONQUISTADO":"BLOQUEADO"}</strong></div>)}</div><form className="profile-form" onSubmit={e=>{e.preventDefault();void saveProfile()}}><h2>Identidade no GC</h2><label htmlFor="display-name">Nome exibido</label><input id="display-name" value={profileName} minLength={2} maxLength={60} required onChange={e=>setProfileName(e.target.value)}/><label className="toggle-rank"><input type="checkbox" checked={optIn} onChange={e=>setOptIn(e.target.checked)}/> Quero aparecer nos rankings privados dos meus GCs.</label><button className="secondary-cta" disabled={busy} type="submit">SALVAR PERFIL</button></form><section className="account-security"><h2><LockKeyhole size={21}/> Segurança da conta</h2><p className="muted">Encerre sua sessão neste dispositivo. Seus dados e pontos serão preservados.</p><button className="logout-cta" type="button" disabled={busy} onClick={()=>void logout()}><LogOut size={18}/> {busy?"SAINDO...":"SAIR DA CONTA"}</button></section>
-{import.meta.env.VITE_AGENT_CONSOLE_ENABLED==="true"&&user.agentAdmin&&<AgentVoiceConsole/>}<ProfileSettings accountEmail={user.email} onReset={async()=>{setVideoCredit({key:"",scope:""});if(v2Enabled){setV2Game(null);setV2Epoch(n=>n+1)}else{await refreshGame();await refreshScorecard()}setLessonOpen(false);setLastConfirmed(null);setTab("journey")}} onDeleted={()=>{setUser(null);setGame(null);setV2Game(null);setScorecard(null);setGroups([]);setLessonOpen(false);setTab("profile");setMessage("Conta excluída. Você pode criar uma nova conta quando quiser.")}}/>{message&&<p role="status" className="feedback-message">{message}</p>}<InstallApp/></section>}
+{import.meta.env.VITE_AGENT_CONSOLE_ENABLED==="true"&&user.agentAdmin&&<AgentVoiceConsole/>}<ProfileSettings accountEmail={user.email} onReset={async()=>{setVideoCredit({key:"",scope:""});if(v2Enabled){setV2Game(null);setV2Epoch(n=>n+1)}else{await refreshGame();await refreshScorecard()}setLessonOpen(false);setLastConfirmed(null);setTab("journey")}} onDeleted={()=>{setUser(null);setGame(null);setV2Game(null);setScorecard(null);setLessonOpen(false);setTab("profile");setMessage("Conta excluída. Você pode criar uma nova conta quando quiser.")}}/>{message&&<p role="status" className="feedback-message">{message}</p>}<InstallApp/></section>}
   </main></PanoramaScope.Provider>
   <MainNavigation activeTab={tab==="today"?"journey":tab} onNavigate={goTab}/>
   {activeVideo&&<BibleProjectPlayer key={activeVideo.resource.url} resource={activeVideo.resource} book={activeVideo.book} signedIn={Boolean(user)} runId={v2Enabled?v2Game?.status==="active"?v2Game.run_id:null:null} onClose={()=>setActiveVideo(null)} onRecorded={()=>setVideoCredit({scope:videoScope,key:videoKeyFromUrl(activeVideo.resource.url)})} onBonus={total=>{

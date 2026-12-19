@@ -41,7 +41,7 @@ const accessDestinations:Partial<Record<Tab,string>>={
 function SessionApp(){
  const [route,setRoute]=useState(()=>{
   const current=currentRoute();
-  return hasCupInvite()&&!current.simulation?{...current,tab:"ranking" as Tab}:current;
+  return hasCupInvite()&&!current.simulation?{...current,tab:"groups" as Tab}:current;
  });
  const {tab,simulation,auth:authQuery}=route;
  const appearance=useAppearance();
@@ -95,7 +95,7 @@ function SessionApp(){
    <FirstConquestDemo day={createGamePlan()[0]} onFinish={()=>{setEntryMode("signup");setTryConquest(false)}}/>
   </main>;
   return <AccountAccess key={tab+String(authQuery)} initialMode={authQuery==="reset"?"reset":authQuery==="signup"?"signup":entryMode}
-   destination={hasCupInvite()&&tab==="ranking"?"seu convite":accessDestinations[tab]}
+   destination={hasCupInvite()?"seu convite":accessDestinations[tab]}
    themeControl={appearance.control}
    onBack={tab!=="journey"?()=>{setEntryMode("login");setTab("journey")}:undefined}
    onTry={tab==="journey"?()=>setTryConquest(true):undefined}/>;

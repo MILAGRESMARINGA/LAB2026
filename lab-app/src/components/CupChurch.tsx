@@ -3,6 +3,7 @@ import type {ReactNode} from "react";
 import {setGCCompetition} from "../features/lab-game";
 import {cup} from "../features/cup";
 import {readingGroupInviteLinks} from "../features/reading-group-invite";
+import {GroupRequests} from "./ReadingGroups";
 import "./cup-church.css";
 
 const roles={pastor:"Pastor ou gestor",coordinator:"Coordenador",leader:"Líder de grupo",member:"Participante"};
@@ -15,14 +16,6 @@ type Group={church_name?:string;coleader?:string;co_candidates?:string[];id:stri
 type Archive={id:string;name:string;count:number;at:string};
 type Home={church_groups?:{id:string;name:string}[];direct_registration?:boolean;pending_registration?:boolean;responsible?:boolean;reading_groups_enabled?:boolean;joined_groups?:JoinedGroup[];archives?:Archive[];available:boolean;protocol:string|null;personal:string|null;church:string|null;pending:string|null;role:Role|null;groups:Group[]|null;admin:boolean;members:Member[]|null;requests:Item[]|null;links:Item[]|null;applications:Item[]|null;nominations:Item[]|null};
 type Share={group:string;name:string;token:string;expires:string};
-type Invitation={name:string;church:string|null};
-const inviteKey="labgame.cup.invite";
-function pendingInvite(){
- if(typeof window==="undefined")return "";
- const value=new URLSearchParams(window.location.hash.slice(1)).get("convite");
- if(value&&/^[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/i.test(value))return value;
- try{return sessionStorage.getItem(inviteKey)||""}catch{return ""}
-}
 const explain=(e:unknown)=>e instanceof Error?e.message:"Não foi possível concluir. Tente novamente.";
 
 function Pages<T extends {id:string}>({items,render,empty}:{items:T[];render:(row:T)=>ReactNode;empty:string}){
@@ -85,8 +78,6 @@ function GroupReassign({action,searchChurch,forChurch=false}:{action:(church:str
 }
 
 export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:()=>void;initialTab?:string;initialGroup?:string}){
- const [token,setToken]=useState(pendingInvite);
- const [invite,setInvite]=useState<Invitation>();
  const [home,setHome]=useState<Home>();
  const [busy,setBusy]=useState(false);
  const [notice,setNotice]=useState("");
@@ -111,20 +102,9 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
  useEffect(()=>{
   let live=true;
   setError("");
-  if(token){
-   void cup<Invitation>("church_preview",{token}).then(data=>{if(live)setInvite(data)}).catch(e=>{if(live)setError(explain(e))});
-  }else{
-   void cup<Home>("church_home").then(data=>{if(live)setHome(data)}).catch(e=>{if(live)setError(explain(e))});
-  }
+  void cup<Home>("church_home").then(data=>{if(live)setHome(data)}).catch(e=>{if(live)setError(explain(e))});
   return ()=>{live=false};
- },[revision,token]);
- function clearInvite(){
-  try{sessionStorage.removeItem(inviteKey)}catch{/* Private mode. */}
-  if(new URLSearchParams(window.location.hash.slice(1)).has("convite")){
-   try{history.replaceState(null,"",window.location.pathname+window.location.search)}catch{/* Private mode. */}
-  }
-  setInvite(undefined);setToken("");
- }
+ },[revision]);
  async function run(job:()=>Promise<void>){
   if(pending.current)return;
   pending.current=true;setBusy(true);setError("");setNotice("");
@@ -135,22 +115,12 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
   if(confirmText&&!window.confirm(confirmText))return;
   void run(async()=>{
    await cup("church_"+action,data);
-   if(action==="accept")clearInvite();
    if(action==="create"||action==="create_reading_group"){setNames("");setTab("groups")}
    if(action==="leave"){setTab("church");setResults(undefined)}
    setShare(undefined);setNotice(message);setFilter("");setHome(undefined);setRevision(n=>n+1);onChange();
   });
  }
  const message=<>{notice&&<p role="status">{notice}</p>}{error&&<p role="alert">{error}</p>}</>;
- if(token)return <section className="cg-pane">
-  <h2>Convite para o grupo de leitura</h2>{message}
-  {invite?<><h3>{invite.name}</h3>
-   <p>{invite.church?"Este grupo pertence à igreja "+invite.church+". Para ingressar na igreja, envie um pedido em Minha igreja.":"Este é um grupo de leitura independente."} A liderança verá seu vínculo após você aceitar.</p>
-   <p>Você pode entrar com a leitura em andamento. Continue da sua própria etapa. Para pontuar pela equipe, inscreva-se no ranking. Se o elenco da temporada já fechou, você passa a contar no próximo ciclo.</p>
-   <button type="button" className="cup-primary" disabled={busy} onClick={()=>apply("accept",{token},"Você entrou no grupo.")}>Entrar neste grupo</button>
-  </>:!error&&<p role="status">Conferindo o convite…</p>}
-  <button disabled={busy} type="button" onClick={clearInvite}>Descartar convite</button>
- </section>;
  if(!home)return error?<>{message}<button type="button" onClick={()=>setRevision(n=>n+1)}>Tentar novamente</button></>:<p role="status">Abrindo sua comunidade…</p>;
  const pastor=home.role==="pastor";
  const canCreate=home.role==="pastor"||home.role==="leader";
@@ -221,6 +191,7 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
       action={(church,code,reason)=>apply("group_reassign",{group:g.id,church,code,reason},"Vínculo e liderança atualizados.",
        "Confirmar a regularização deste grupo? Os convites anteriores serão cancelados.")}/>}
     {g.owner_approved&&<>
+     <GroupRequests group={g.id}/>
      <button type="button" onClick={()=>{
       if(!window.confirm(g.league?"Retirar este grupo dos campeonatos coletivos?":"Inscrever este grupo nas ligas? O nome e as estatísticas coletivas ficarão visíveis nos campeonatos."))return;
       void run(async()=>{await setGCCompetition(g.id,!g.league);setRevision(n=>n+1);onChange();setNotice("Participação atualizada.")});

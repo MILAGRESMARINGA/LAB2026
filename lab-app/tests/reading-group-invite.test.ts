@@ -7,7 +7,7 @@ describe("convites para grupos de leitura",()=>{
   const group="Fé, Oração & Ação";
   const links=readingGroupInviteLinks("https://labgame.example",token,group);
   const invite=new URL(links.url);
-  expect(invite.searchParams.get("tab")).toBe("ranking");
+  expect(invite.searchParams.get("tab")).toBe("groups");
   expect(new URLSearchParams(invite.hash.slice(1)).get("convite")).toBe(token);
   const message=`Vamos ler a Bíblia juntos? Participe do grupo ${group} no LABGAME!`;
   const whatsapp=new URL(links.whatsapp);
