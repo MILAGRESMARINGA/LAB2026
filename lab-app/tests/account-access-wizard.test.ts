@@ -71,7 +71,7 @@ describe("Cadastro em etapas e acesso por CPF",()=>{
    name:"Pessoa Leitora",password:"Leitura123",mode:"individual",registrationToken:"verified",
   }});
  });
- it.each(["Entrar","Recuperar senha"])("oferece %s só após comprovar o e-mail da conta existente",async(action)=>{
+ it.each(["Entrar","Recuperar senha"])("identifica a conta existente após confirmar o e-mail e permite %s",async(action)=>{
   vi.useFakeTimers();
   invoke.mockResolvedValueOnce({data:{challenge:"old"}})
    .mockResolvedValueOnce({data:{challenge:"fresh"}})
@@ -89,7 +89,7 @@ describe("Cadastro em etapas e acesso por CPF",()=>{
   expect(host.querySelector("input")).toBeNull();
   click(action);
   const identifier=host.querySelector<HTMLInputElement>(action==="Entrar"?'[name="username"]':'[name="email"]');
-  expect(identifier?.value).toBe("leitor@example.com");
+  expect(identifier?.value).toBe(action==="Entrar"?"529.982.247-25":"leitor@example.com");
  });
  it("leva o CPF entre primeiro acesso e login sem consultar o cadastro",()=>{
   act(()=>root.render(createElement(AccountAccess)));
@@ -97,9 +97,18 @@ describe("Cadastro em etapas e acesso por CPF",()=>{
   click("Primeiro acesso");
   expect(host.querySelector<HTMLInputElement>('[name="cpf"]')?.value).toBe("529.982.247-25");
   fill("cpf","11144477735");
-  click("Já tenho conta. Entrar");
+  click("Entrar com meu CPF");
   expect(host.querySelector<HTMLInputElement>('[name="username"]')?.value).toBe("111.444.777-35");
   expect(invoke).not.toHaveBeenCalled();
+ });
+ it("abre a recuperação no primeiro passo sem iniciar o cadastro ou enviar código",()=>{
+  act(()=>root.render(createElement(AccountAccess,{initialMode:"signup"})));
+  fill("cpf","52998224725");
+  click("Recuperar senha");
+  expect(host.querySelector("h1")?.textContent).toBe("Recuperar senha");
+  expect([...host.querySelectorAll("input")].map(input=>input.name)).toEqual(["email"]);
+  expect(invoke).not.toHaveBeenCalled();
+  expect(resetPasswordForEmail).not.toHaveBeenCalled();
  });
  it("entra com CPF, celular e e-mail no mesmo campo",async()=>{
   invoke.mockResolvedValue({data:{accessToken:"access",refreshToken:"refresh"}});

@@ -18,8 +18,8 @@ type Props={
 };
 
 const registrationSteps=[
- {title:"Informe seu CPF",description:"Seu CPF identifica sua conta no LABGAME."},
- {title:"Confirme seu contato",description:"Informe seu e-mail. Se você já usa o LABGAME, use o mesmo endereço da sua conta."},
+ {title:"Informe seu CPF",description:"Se você já tem conta, escolha Entrar com meu CPF. Para começar um cadastro, escolha Continuar cadastro."},
+ {title:"Confirme seu e-mail",description:"Use o e-mail da sua conta se você já usa o LABGAME."},
  {title:"Complete seu cadastro",description:"Agora informe seu nome, celular e uma senha para entrar."},
 ] as const;
 const totalRegistrationSteps=registrationSteps.length+1;
@@ -55,6 +55,7 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
  const showLoginForm=login&&!waitingEmail;
  const registrationDetails=signup&&signupStep===2;
  const enteringEmail=signup&&signupStep===1;
+ const choosingAccess=signup&&!waitingEmail&&!existingContact&&!registrationDetails;
  const currentRegistrationStep=registrationDetails?totalRegistrationSteps:waitingEmail?3:signupStep+1;
 
  useEffect(()=>{
@@ -77,8 +78,8 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
 
  function changeMode(next:AccessMode){
   if(next==="login"&&signup){
-   if(existingContact)setIdentifier(email.trim());
-   else if(validCpf(cpf))setIdentifier(formatCpf(cpf));
+   if(validCpf(cpf))setIdentifier(formatCpf(cpf));
+   else if(existingContact)setIdentifier(email.trim());
   }
   const loginIdentifier=parseLoginIdentifier(identifier);
   moved.current=true;
@@ -87,7 +88,7 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
   setCpf(next==="signup"&&loginIdentifier?.kind==="cpf"?formatCpf(loginIdentifier.value):"");
   setPhone("");
   if(next==="signup")setEmail(loginIdentifier?.kind==="email"?loginIdentifier.value:"");
-  if(next==="reset")setEmail(existingContact?email:loginIdentifier?.kind==="email"?loginIdentifier.value:"");
+  if(next==="reset")setEmail(signup&&email.trim()?email.trim():loginIdentifier?.kind==="email"?loginIdentifier.value:"");
   setPassword("");setShowPassword(false);setCodeDeadline(0);setSecondsLeft(0);
   setError("");setMessage("");setWaitingEmail(false);setNeedsConfirmation(false);setOtpCode("");
   setContactChallenge("");setRegistrationToken("");setExistingContact(false);
@@ -190,7 +191,7 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
   :signup?registrationSteps[signupStep].description
   :reset?"Informe o e-mail que você usa no LABGAME."
   :destination?`Entre para abrir ${destination}.`:"Continue sua leitura de onde parou.";
- const cta=waitingEmail?(reset?"Validar código":"Confirmar e-mail"):registrationDetails?"Criar minha conta":enteringEmail||reset?"Enviar código":signup?"Continuar":"Entrar no LABGAME";
+ const cta=waitingEmail?(reset?"Validar código":"Confirmar e-mail"):registrationDetails?"Criar minha conta":enteringEmail||reset?"Enviar código":signup?"Continuar cadastro":"Entrar no LABGAME";
  const Icon=waitingEmail?Mail:reset?KeyRound:UserRound;
 
  return <main className="access-page" aria-label="Acesso ao LABGAME">
@@ -277,7 +278,11 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
      <button type="submit" className="access-primary" disabled={busy||!supabase||(waitingEmail&&(codeExpired||!validEmailCode(otpCode)||signup&&otpCode.length!==8))}>
       {busy?"Aguarde…":cta}<ArrowRight size={20} aria-hidden="true"/>
      </button>
-     {!showLoginForm&&<button type="button" className="access-text" disabled={busy} onClick={()=>changeMode("login")}>Já tenho conta. Entrar</button>}
+    {choosingAccess&&<>
+     <button type="button" className="access-secondary" disabled={busy} onClick={()=>changeMode("login")}>Entrar com meu CPF</button>
+     <button type="button" className="access-text" disabled={busy} onClick={()=>changeMode("reset")}>Recuperar senha</button>
+    </>}
+    {!showLoginForm&&!choosingAccess&&<button type="button" className="access-text" disabled={busy} onClick={()=>changeMode("login")}>Já tenho conta. Entrar</button>}
     </div>
    </form>}
    {showLoginForm&&<>
