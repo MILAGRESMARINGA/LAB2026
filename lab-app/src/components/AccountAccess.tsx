@@ -115,12 +115,15 @@ export function AccountAccess({initialMode="login",destination,themeControl,onTr
      if(login&&!waitingEmail)onBack?.();else changeMode("login");
     }}><ArrowLeft size={23}/></button>
     :<span className="access-brand-icon"><Flame size={22} aria-hidden="true"/></span>}
-   <span>Acesso ao app</span>
+   <span className="access-wordmark">LAB<span>GAME</span></span>
    {themeControl}
   </header>
-  <div className="access-progress" aria-hidden="true">
-   <span/><span className={waitingEmail?"is-complete":""}/>
-  </div>
+  {signup&&<div className="access-step">
+   <span>Etapa {waitingEmail?2:1} de 2</span>
+   <div className="access-progress" aria-hidden="true">
+    <span className="is-complete"/><span className={waitingEmail?"is-complete":""}/>
+   </div>
+  </div>}
   <section className="access-content" aria-labelledby={prefix+"title"}>
    <div className="access-heading">
     <span className="access-icon" aria-hidden="true"><Icon size={28}/></span>

@@ -1,13 +1,13 @@
 .access-page {
-  --access-bg: #131418;
-  --access-surface: #202127;
-  --access-border: #464752;
-  --access-ink: #f8f6f1;
-  --access-muted: #c2c0ca;
-  --access-accent: #ffab72;
-  --access-button: #ffab72;
-  --access-button-ink: #241308;
-  --access-error: #ffafa8;
+  --access-bg: var(--canvas);
+  --access-surface: var(--surface);
+  --access-border: color-mix(in srgb, var(--edge) 65%, var(--ink));
+  --access-ink: var(--ink);
+  --access-muted: var(--subtle);
+  --access-accent: var(--accent);
+  --access-button: var(--action);
+  --access-button-ink: var(--action-ink);
+  --access-error: var(--red);
   width: min(100%, 480px);
   min-height: 100dvh;
   margin-inline: auto;
@@ -16,20 +16,12 @@
   display: flex;
   flex-direction: column;
   color: var(--access-ink);
-  background: var(--access-bg);
+  background: radial-gradient(ellipse at top right, color-mix(in srgb, #218b90 20%, var(--access-bg)) 0, var(--access-bg) 57%);
   color-scheme: dark;
 }
 
 html[data-theme="day"] .access-page {
-  --access-bg: #faf8f2;
-  --access-surface: #fff;
-  --access-border: #aaa297;
-  --access-ink: #24211e;
-  --access-muted: #5d564f;
-  --access-accent: #8b3b12;
-  --access-button: #9b4118;
-  --access-button-ink: #fff;
-  --access-error: #a22a27;
+  --access-surface: var(--panel);
   color-scheme: light;
 }
 
@@ -56,9 +48,12 @@ html[data-theme="day"] .access-page {
 .access-brand-icon, .access-back { width: 44px; height: 44px; }
 .access-back { border: 1px solid var(--access-border); color: var(--access-ink); background: var(--access-surface); }
 .access-icon { width: 55px; height: 55px; margin-bottom: 15px; }
-.access-progress { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; margin-top: 15px; }
+.access-wordmark { letter-spacing: -.04em; font-size: 19px; font-weight: 850; }
+.access-wordmark span { color: var(--access-accent); }
+.access-step { margin-top: 18px; color: var(--access-muted); font-size: 13px; font-weight: 700; }
+.access-progress { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; margin-top: 7px; }
 .access-progress span { height: 5px; border-radius: 8px; background: var(--access-border); }
-.access-progress span:first-child, .access-progress .is-complete { background: var(--access-accent); }
+.access-progress .is-complete { background: var(--access-accent); }
 
 .access-content {
   display: flex;
@@ -130,8 +125,8 @@ html[data-theme="day"] .access-page {
 .access-demo { color: var(--access-muted); font-size: 14px; }
 .access-feedback { margin: 0; padding: 9px 11px; border-radius: 10px; color: var(--access-ink); background: var(--access-surface); }
 .access-feedback.is-error { color: var(--access-error); }
-.access-page :is(button,input):focus-visible {
-  outline: 2px solid var(--access-accent);
+.access-page :is(button,input,a):focus-visible {
+  outline: 2px solid var(--focus);
   outline-offset: 2px;
 }
 .access-heading h1:focus { outline: none; }

@@ -60,9 +60,12 @@ describe("Cadastro e login reais do LABGAME",()=>{
  it("mostra um cadastro curto e conserva o destino do login",()=>{
   const signup=renderToStaticMarkup(createElement(AccountAccess,{initialMode:"signup",destination:"seu perfil"}));
   expect(signup).toContain("Criar minha conta");
+  expect(signup).toMatch(/Etapa (?:<!-- -->)?1(?:<!-- -->)? de 2/);
   expect(signup).not.toContain("Confirme a senha");
   expect(signup).toContain('autoComplete="new-password"');
   const login=renderToStaticMarkup(createElement(AccountAccess,{initialMode:"login",destination:"seus grupos"}));
+  expect(login).toContain('class="access-wordmark">LAB<span>GAME</span>');
+  expect(login).not.toContain("access-progress");
   expect(login).toContain("Entrar no LABGAME");
   expect(login).toContain("Esqueci minha senha");
   expect(login).toContain("Criar conta");
