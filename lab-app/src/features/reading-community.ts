@@ -6,7 +6,15 @@ export type GroupRequest={reader:string;name:string};
 export type GroupPoints={points:number;days:number};
 export type ChurchStanding=GroupPoints&{name:string;place:number;mine:boolean};
 export type ChurchStandings={church:string|null;total:number;entries:ChurchStanding[];mine?:ChurchStanding|null;my_group_id?:string|null};
-export type GroupStandings={name:string;total:number;entries:ChurchStanding[]};
+export type GroupReader={reader:string;name:string;mine:boolean;leader:boolean;points:number|null;days:number|null;place:number|null;can_view:boolean};
+export type GroupStandings={name:string;total:number;entries:GroupReader[];can_hide:boolean;hidden:boolean};
+export type PerformancePeriod="week"|"month"|"all";
+export type ReaderPerformance={name:string;group:string|null;mine:boolean;score:number;days:number;xp:number;
+ studies:number;videos:number;duels:number;wins:number;losses:number;best:number;lives:number|null;
+ bibles:number;galardoes:number;achievements:number;awards:string[]};
+export type LeadershipOverview={id:string;name:string;members:number;readers:number};
+export type LeadershipReport={name:string;member_count:number;active:number;support:number;inactive:number;failed:number;
+ departures:number;exhausted:number;private_total:number;entries:{reader:string;name:string;days:number;points:number;status:"inactive"|"support"|"active"}[]};
 export type PendingGroupInvite={name?:string;church?:string|null;joined?:boolean;dismissed?:boolean};
 
 export async function readingCommunity<T>(action:string,data:Record<string,unknown>={}):Promise<T>{

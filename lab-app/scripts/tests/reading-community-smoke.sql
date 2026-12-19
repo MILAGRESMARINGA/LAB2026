@@ -10,6 +10,8 @@ declare
  invite uuid; second_invite uuid;
  run_id uuid;
  answer jsonb;
+ hamilton text;
+ anonymous_reader text;
  at_time timestamptz:=lab_cup.today()::timestamp at time zone 'America/Sao_Paulo';
 begin
  insert into auth.users(id) values(l1),(l2),(l3),(coleader),(reader),(applicant),(outsider);
@@ -74,7 +76,7 @@ begin
  perform set_config('request.jwt.claim.sub',coleader::text,true);
  perform public.lab_reading_community('review',jsonb_build_object('group',g1,'reader',applicant,'approve',true));
 
- update public.reading_group_members set joined_at=at_time where user_id=reader;
+ update public.reading_group_members set joined_at=at_time+interval '2 hour' where user_id=reader;
  insert into public.lab_v2_runs(user_id,plan_length,status,started_at) values(reader,365,'active',at_time) returning id into run_id;
  insert into public.lab_v2_stages(run_id,day_number,activated_at,completed_at,late_penalty)
  values(run_id,1,at_time-interval '25 hour',at_time+interval '1 hour',3);
@@ -92,14 +94,59 @@ begin
  if answer->>'my_group_id'<>g1::text or answer::text like '%Leitor que autorizou%' then
   raise exception 'O placar da igreja não deve devolver participantes: %',answer;
  end if;
- answer:=public.lab_reading_community('group_board',jsonb_build_object('group',g1));
- if answer->>'total'<>'1' or answer->'entries'->0->>'points'<>'100'
+ answer:=public.lab_reading_community('performance_group_board',jsonb_build_object('group',g1));
+ if answer->>'total'<>'4' or answer->'entries'->0->>'points'<>'100'
    or answer->'entries'->0->>'name'<>'Leitor que autorizou' or (answer->'entries'->0) ? 'user_id' then
   raise exception 'Classificação individual ou preferência de privacidade incorreta: %',answer;
  end if;
+ if public.lab_reading_community('group_board',jsonb_build_object('group',g1))->>'total'<>'1' then
+  raise exception 'O placar de clientes anteriores precisa continuar filtrando o ranking';
+ end if;
+ hamilton:=answer->'entries'->0->>'reader';
+ select e->>'reader' into anonymous_reader from jsonb_array_elements(answer->'entries') e where e->>'name'='Leitor reservado';
+ if not exists(select from jsonb_array_elements(answer->'entries') e where e->>'reader'=anonymous_reader and e->>'points' is null)
+ then raise exception 'Pontuação privada ficou visível'; end if;
+ answer:=public.lab_reading_community('reader_performance',jsonb_build_object('group',g1,'reader',hamilton));
+ if answer->>'score'<>'100' or answer->>'lives'<>'3' or answer->>'best'<>'1' then
+  raise exception 'Painel pessoal incorreto: %',answer;
+ end if;
+ begin
+  perform public.lab_reading_community('reader_performance',jsonb_build_object('group',g1,'reader',anonymous_reader));
+  raise exception 'Desempenho de leitor reservado foi exibido';
+ exception when raise_exception then
+  if sqlerrm<>'Este leitor não compartilha o desempenho neste grupo.' then raise; end if;
+ end;
+ begin
+  perform public.lab_reading_community('leader_visibility',jsonb_build_object('group',g1,'hidden',true));
+  raise exception 'Leitor conseguiu usar configuração de liderança';
+ exception when raise_exception then
+  if sqlerrm<>'A opção pertence à liderança deste grupo.' then raise; end if;
+ end;
+ perform set_config('request.jwt.claim.sub',applicant::text,true);
+ answer:=public.lab_reading_community('reader_performance',jsonb_build_object('group',g1,'reader',hamilton));
+ if answer->>'mine'<>'false' or answer->>'score'<>'100' then raise exception 'Integrante comum não consultou o colega'; end if;
+ perform set_config('request.jwt.claim.sub',coleader::text,true);
+ insert into public.lab_game_runs(user_id,started_on,status,completed_days)
+ values(coleader,lab_cup.today(),'active',1);
+ perform public.lab_reading_community('leader_visibility',jsonb_build_object('group',g1,'hidden',true));
+ answer:=public.lab_reading_community('performance_group_board',jsonb_build_object('group',g1));
+ if answer->>'hidden'<>'true' or answer->>'can_hide'<>'true' or answer->>'total'<>'4' then
+  raise exception 'Colíder deveria continuar na lista'; end if;
+ answer:=public.lab_reading_community('my_points',jsonb_build_object('group',g1));
+ if answer->>'points'<>'120' then raise exception 'Ocultar pontuação mudou os pontos pessoais: %',answer; end if;
+ answer:=public.lab_reading_community('board');
+ if answer->'mine'->>'points'<>'100' then raise exception 'O líder que ocultou pontos ainda pontuou pelo grupo: %',answer; end if;
+ answer:=public.lab_reading_community('leadership_overview');
+ if jsonb_array_length(answer)<>1 or answer->0->>'readers'<>'2' then raise exception 'Visão de liderança fora do escopo: %',answer; end if;
+ answer:=public.lab_reading_community('leadership',jsonb_build_object('group',g1));
+ if answer->>'member_count'<>'4' or answer->>'support'<>'2' then raise exception 'Acompanhamento incorreto: %',answer; end if;
+ delete from public.reading_group_members where group_id=g1 and user_id=applicant;
+ answer:=public.lab_reading_community('leadership',jsonb_build_object('group',g1));
+ if answer->>'departures'<>'1' then raise exception 'Saída não registrada: %',answer; end if;
+
  perform set_config('request.jwt.claim.sub',l2::text,true);
  begin
-  perform public.lab_reading_community('group_board',jsonb_build_object('group',g1));
+  perform public.lab_reading_community('performance_group_board',jsonb_build_object('group',g1));
   raise exception 'Liderança de outro grupo leu a classificação privada';
  exception when raise_exception then
   if sqlerrm<>'Apenas integrantes podem ver a classificação deste grupo.' then raise; end if;

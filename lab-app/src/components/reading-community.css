@@ -39,3 +39,10 @@
 .community-group-picker span {display:grid;gap:4px;overflow-wrap:anywhere}
 .community-group-picker svg {color:var(--accent)}
 .community-group-picker small {font-weight:500;color:var(--subtle)}
+.performance-metrics {display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:9px;margin:0}
+.performance-metrics div,.performance-readers li,.performance-awards li {padding:12px;border:1px solid var(--edge);background:var(--surface);border-radius:14px}
+.performance-metrics dt {font-size:.88rem;color:var(--subtle)}
+.performance-metrics dd {margin:4px 0 0;color:var(--accent);font-size:1.18rem;font-weight:800}
+.performance-readers,.performance-awards {display:grid;gap:7px;list-style:none;margin:0;padding:0}
+.performance-readers label {display:grid;gap:6px;margin-top:5px;color:var(--subtle);font-size:.9rem}
+.performance-readers progress {width:100%;accent-color:var(--accent)}

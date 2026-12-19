@@ -537,7 +537,7 @@ begin;
 do $social_test$
 declare
   a uuid:=gen_random_uuid(); b uuid:=gen_random_uuid(); outsider uuid:=gen_random_uuid();
-  a_public uuid; b_public uuid; chat uuid; request_key uuid:=gen_random_uuid();
+  a_public uuid; b_public uuid; chat uuid; shared_gc uuid; request_key uuid:=gen_random_uuid();
   message_id uuid; settings jsonb; result jsonb;
   chat_on jsonb:='{"show_activity":true,"show_community":false,"allow_chat":true,"adult_confirmed":true}';
 begin
@@ -570,8 +570,14 @@ begin
   perform set_config('request.jwt.claim.sub',b::text,true);
   perform public.lab_reader_social('save_settings',chat_on);
   result:=public.lab_reader_social('profile',jsonb_build_object('player',a_public));
-  if not (result ? 'best') or result ? 'church' or result->>'can_invite'<>'true' then
-    raise exception 'Preferências de perfil não respeitadas';
+  if result ? 'best' or result ? 'church' or result->>'can_invite'<>'true' then
+    raise exception 'Desempenho apareceu fora do grupo compartilhado';
+  end if;
+  insert into public.reading_groups(name,owner_id,independent_open) values('GC Privado Social',a,true) returning id into shared_gc;
+  insert into public.reading_group_members(group_id,user_id,role) values(shared_gc,b,'member');
+  result:=public.lab_reader_social('profile',jsonb_build_object('player',a_public));
+  if not (result ? 'best') or result ? 'group' or result ? 'church' then
+    raise exception 'Perfil social com grupo em comum deveria mostrar atividade autorizada sem afiliação';
   end if;
 
   perform set_config('request.jwt.claim.sub',a::text,true);

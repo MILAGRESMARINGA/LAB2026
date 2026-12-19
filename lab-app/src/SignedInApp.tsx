@@ -20,6 +20,7 @@ import {signOut,updateAccountPassword} from "./features/auth";
 import {loadGameState,loadGameScorecard,beginGameChapter,confirmGameChapter,saveGameProfile,startNewGameCycle,type LabGameState,type LabScorecard} from "./features/lab-game";
 import {BibleReader} from "./components/BibleReader";
 import {BibleLibrary} from "./components/BibleLibrary";
+import {ReaderPerformancePanel} from "./components/ReadingPerformance";
 import {ReadingRankings,ReadingGroups,ReadingInvite} from "./components/ReadingGroups";
 import {CupChurch} from "./components/CupChurch";
 import {InstallApp,NetworkStatus} from "./components/InstallApp";
@@ -71,6 +72,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
  const videoScope=v2Enabled?v2Game?.run_id??"": "v1";
  const openVideo=(resource:BibleProjectResource,book:string)=>setActiveVideo({resource,book});
  const [lastConfirmed,setLastConfirmed]=useState<{book:string;chapter:number}|null>(null);
+ const [showPerformance,setShowPerformance]=useState(false);
  const [profileName,setProfileName]=useState(""),[optIn,setOptIn]=useState(false);
  const [cupManagement,setCupManagement]=useState<{tab:"create"|"church"|"groups";group?:string}|null>(null);
  const openCommunity=(tab:"create"|"church"|"groups"|null,group?:string)=>setCupManagement(tab?{tab,group}:null);
@@ -166,7 +168,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
   }finally{setBusy(false)}
  };
 
- const goTab=(next:Tab)=>{setStudyDay(null);openCommunity(null);setMessage("");setLessonOpen(false);setLastConfirmed(null);setTab(next);window.scrollTo(0,0);if(next==="journey"&&user&&!v2Enabled)void refreshGame()};
+ const goTab=(next:Tab)=>{setShowPerformance(false);setStudyDay(null);openCommunity(null);setMessage("");setLessonOpen(false);setLastConfirmed(null);setTab(next);window.scrollTo(0,0);if(next==="journey"&&user&&!v2Enabled)void refreshGame()};
  const studyPlanLength=v2Game?.plan_length??365;
  const studyPlan=useMemo(()=>v2Enabled?createNextGamePlan(studyPlanLength).stages:plan,[v2Enabled,studyPlanLength]);
  const openDailyStudy=(day:number)=>{goTab("studies");setStudyDay(day)};
@@ -234,7 +236,9 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
      </div>}
     </div>
    </section>}
-   {tab==="profile"&&<section className="game-panel"><span className="eyebrow">PERFIL E CONQUISTAS</span><h1>Minha <em>jornada.</em></h1>
+   {tab==="profile"&&showPerformance&&<section className="game-panel"><ReaderPerformancePanel onBack={()=>setShowPerformance(false)}/></section>}
+   {tab==="profile"&&!showPerformance&&<section className="game-panel"><span className="eyebrow">PERFIL E CONQUISTAS</span><h1>Minha <em>jornada.</em></h1>
+    <div className="cup"><button className="cup-primary" type="button" onClick={()=>setShowPerformance(true)}><Trophy aria-hidden="true"/>Meu desempenho</button></div>
     <div className="profile-service-menu" role="group" aria-label="Ajuda e atendimento">
      <button type="button" onClick={()=>goTab("help")}>
       <HelpCircle size={24} aria-hidden="true"/>
