@@ -7,6 +7,7 @@ import {
 import {formatCpf,parseLoginIdentifier,validCpf} from "../domain/brazilian-access";
 import {supabase} from "../lib/supabase";
 import {recoveryAfterOtpPath} from "../lib/auth-urls";
+import {LostEmailRequest} from "./EmailChange";
 
 export type AccessMode="login"|"signup"|"reset";
 type Screen="login"|"signupCpf"|"signupEmail"|"signupCode"|"signupDetails"|"cpfExists"|
@@ -272,6 +273,7 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
      </div>:<button type="button" className="access-text" disabled={busy} onClick={()=>open("login")}>Já tenho conta. Entrar</button>}
     </div>
    </form>}
+   {recovery&&<LostEmailRequest initialCpf={cpf}/>}
    {screen==="login"&&<>
     <div className="access-first-visit">
      <button type="button" className="access-secondary" disabled={busy} onClick={()=>open("signupCpf")}>Primeiro acesso</button>

@@ -273,7 +273,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
      :v2Enabled?<p className="muted">{v2Game?.completed_bibles_historical??0} leitura(s) integral(is) da Bíblia no histórico.</p>
      :<p className="muted">Carregando a trilha…</p>}
     account={<>
-     <ProfileSettings accountEmail={user.email}
+     <ProfileSettings accountEmail={user.email} onEmailChanged={email=>setUser({...user,email})}
       identity={<form className="profile-form" onSubmit={e=>{e.preventDefault();void saveProfile()}}>
        <h2>Identidade no GC</h2>
        <label htmlFor="display-name">Nome exibido</label>

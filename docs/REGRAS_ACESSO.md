@@ -1,6 +1,6 @@
 # Regras oficiais de acesso do LABGAME
 
-Este arquivo é a referência vigente para Primeiro acesso, login e recuperação de conta. As regras são aplicadas pela Edge Function **labgame-cpf-access** e pelo Postgres. O Supabase Auth mantém a sessão e o Resend entrega os códigos.
+Este arquivo é a referência vigente para Primeiro acesso, login, recuperação de conta e troca de e-mail. As Edge Functions **labgame-cpf-access** e **labgame-email-change** aplicam as regras em conjunto com o Postgres. O Supabase Auth mantém a sessão e o Resend entrega os códigos.
 
 ## Primeiro acesso
 
@@ -22,7 +22,15 @@ Este arquivo é a referência vigente para Primeiro acesso, login e recuperaçã
 
 ## Troca de e-mail
 
-**Pendente.** O Perfil exibe o e-mail atual. Trocar o endereço no Perfil e recuperar a conta após perder acesso à caixa de entrada ficam para a próxima etapa.
+- **Conta → Segurança da conta → Alterar e-mail** pede a senha atual e o novo endereço. A Edge Function valida a sessão, a senha e o formato do endereço. Endereços já vinculados a outra conta são bloqueados antes do envio. São permitidas cinco solicitações por IP em dez minutos.
+- O Resend envia um código de seis dígitos ao novo endereço, válido por 60 segundos e de uso único. O terceiro erro invalida o código. A confirmação autoriza a atualização no Supabase Auth e no registro de unicidade do banco. A alteração concluída gera auditoria e enfileira um alerta para o e-mail antigo.
+- **Não tenho mais acesso ao meu e-mail** fica na recuperação de acesso. CPF e celular cadastrado precisam corresponder à mesma conta e o novo endereço precisa estar disponível. A equipe recebe o nome informado, o novo endereço, o IP e a data na fila privada do Suporte com status **pendente_troca_email**. CPF e celular ficam cifrados no registro, com finais resumidos na interface. São permitidas cinco solicitações por IP em dez minutos.
+- A equipe autorizada analisa o pedido na Caixa de atendimento. Depois de confirmar a identidade por outro canal, um administrador pode aprová-lo. A aprovação substitui a credencial anterior, altera o e-mail, revoga as sessões e os tokens de renovação anteriores, registra a auditoria e envia ao novo endereço um link de redefinição. Se o link vencer, a recuperação por CPF envia um novo código ao endereço atualizado.
+- A fila conserva as notificações pendentes de entrega para reenvio. Tokens de acesso já emitidos seguem o prazo de expiração do Supabase Auth.
+
+## Convites pelo WhatsApp
+
+**labgame-whatsapp-code** conserva o nome de implantação e aceita apenas convites de grupos sob responsabilidade do solicitante autenticado. O envio pelo provedor usa o modelo de convite aprovado em **LAB_META_WHATSAPP_INVITE_TEMPLATE**, com os parâmetros de nome do grupo e link, e mantém o modo de envio já configurado. O compartilhamento de convite pelo aplicativo continua disponível.
 
 ## Verificação
 

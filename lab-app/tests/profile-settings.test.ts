@@ -25,7 +25,7 @@ describe("Configurações privadas LABGAME",()=>{
   expect(DEFAULT_NOTICES.email).toBe(false);
   expect(DEFAULT_NOTICES.in_app_popup).toBe(false);
   const html=renderToStaticMarkup(createElement(ProfileSettings,{
-   accountEmail:"a@example.org",identity:undefined,signOutPending:false,onSignOut:()=>{},
+   accountEmail:"a@example.org",identity:undefined,signOutPending:false,onSignOut:()=>{},onEmailChanged:()=>{},
    onHelp:()=>{},onSupport:()=>{},onReset:async()=>{},onDeleted:()=>{}
   }));
   expect(html).toContain("Notificações");

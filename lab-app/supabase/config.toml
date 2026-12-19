@@ -59,3 +59,11 @@ verify_jwt = true
 [functions.labgame-cpf-access]
 # Access and recovery start before login. Linking validates the account's Auth JWT.
 verify_jwt = false
+
+[functions.labgame-email-change]
+# The lost-email form is public. The handler verifies Auth JWTs for all other actions.
+verify_jwt = false
+
+[functions.labgame-whatsapp-code]
+# Legacy function name retained. Only authenticated group invitations are accepted.
+verify_jwt = true

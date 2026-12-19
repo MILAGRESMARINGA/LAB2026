@@ -1,6 +1,7 @@
 import {useCallback, useEffect, useRef, useState, type FormEvent} from "react";
 import {MessageCircle, Send} from "lucide-react";
 import {supabase} from "../lib/supabase";
+import {EmailChangeReviewQueue} from "./EmailChange";
 import "./support-chat.css";
 
 type Ticket = {id: string; subject: string; status: "open" | "closed"; updated_at: string};
@@ -158,6 +159,7 @@ function SupportConversation() {
     {loadError && <p role="alert">{loadError}</p>}
     {error && <p role="alert">{error}</p>}
     {notice && <p role="status">{notice}</p>}
+    {master && inbox && !selected && <EmailChangeReviewQueue/>}
     {!selected && <div>
       <h3>{inbox ? "Caixa de atendimento" : "Minhas conversas"}</h3>
       {loading ? <p role="status">Carregando conversas…</p> : tickets.length === 0 ? <p>Nenhuma conversa para mostrar.</p> :

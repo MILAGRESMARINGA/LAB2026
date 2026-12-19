@@ -10,12 +10,14 @@ import {
  type MemberProfile,type MemberProfileSection,type NoticePreferences
 } from "../features/profile-settings";
 import {ProfileDisclosure} from "./ProfilePage";
+import {ChangeEmailPanel} from "./EmailChange";
 
 type DangerousAction="reset"|"delete"|null;
 type Props={
  accountEmail:string;
  identity:ReactNode;
  onSignOut:()=>void;
+ onEmailChanged:(email:string)=>void;
  signOutPending:boolean;
  onHelp:()=>void;
  onSupport:()=>void;
@@ -50,7 +52,7 @@ const noticeOptions=[
  ["Novos estudos e discipulados","study_popup","study_email"]
 ] as const;
 
-export function ProfileSettings({accountEmail,identity,onSignOut,signOutPending,onHelp,onSupport,onReset,onDeleted}:Props){
+export function ProfileSettings({accountEmail,identity,onSignOut,onEmailChanged,signOutPending,onHelp,onSupport,onReset,onDeleted}:Props){
  const prefix=useId();
  const firstFocus=useRef<HTMLInputElement>(null);
  const [ready,setReady]=useState(false),[loading,setLoading]=useState(true);
@@ -250,6 +252,7 @@ export function ProfileSettings({accountEmail,identity,onSignOut,signOutPending,
   <section className="account-security">
    <h2><LockKeyhole size={20} aria-hidden="true"/> Segurança da conta</h2>
    <p className="muted">CPF de acesso vinculado à sua conta.</p>
+   <ChangeEmailPanel onChanged={onEmailChanged}/>
    <button className="logout-cta" type="button" disabled={signOutPending} onClick={onSignOut}>
     <LogOut size={18} aria-hidden="true"/> {signOutPending?"Saindo…":"Sair da conta"}
    </button>
