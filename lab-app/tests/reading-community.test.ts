@@ -95,3 +95,25 @@ it("oferece convites e pedidos ao colíder e mantém o leitor sem esse comando",
  await click("Convidar e ver pedidos");
  expect(onManage).toHaveBeenCalledWith("lead");
 });
+
+it("abre apenas a própria equipe e mantém o período ao voltar",async()=>{
+ rpc.mockImplementation(async action=>{
+  if(action==="group_board")return {name:"GC O Caminho",total:2,entries:[
+   {name:"Leitor líder",place:1,points:120,days:1,mine:false},
+   {name:"Leitora do grupo",place:2,points:100,days:1,mine:true},
+  ]};
+  return {church:"Minha Igreja",total:2,my_group_id:"caminho",mine:{name:"GC O Caminho",place:1,points:220,days:2,mine:true},
+   entries:[{name:"GC O Caminho",place:1,points:220,days:2,mine:true},{name:"Outro grupo",place:2,points:120,days:1,mine:false}]};
+ });
+ await act(async()=>root.render(createElement(ChurchRanking,{onGroups:vi.fn()})));
+ expect([...element.querySelectorAll("button")].some(button=>button.textContent?.includes("Outro grupo"))).toBe(false);
+ expect(element.textContent).not.toContain("Leitor líder");
+ await click("Esta semana");
+ await click("GC O CaminhoVer classificação do grupo");
+ expect(rpc).toHaveBeenCalledWith("group_board",{group:"caminho",period:"week",page:0});
+ expect(element.textContent).toContain("Leitor líder");
+ expect(element.textContent).toContain("120 pontos");
+ await click("Voltar");
+ expect(element.querySelector('button[aria-pressed="true"]')?.textContent).toBe("Esta semana");
+ expect(element.textContent).not.toContain("Leitor líder");
+});

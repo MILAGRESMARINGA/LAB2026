@@ -86,6 +86,27 @@ begin
  for answer in select public.lab_reading_community('my_points',jsonb_build_object('group',id)) from unnest(array[g1,i1,i2]) id loop
   if answer->>'points'<>'100' then raise exception 'O atraso deveria valer em todos os grupos: %',answer; end if;
  end loop;
+ insert into public.lab_game_stats(user_id,display_name,leaderboard_opt_in) values
+ (reader,'Leitor que autorizou',true),(applicant,'Leitor reservado',false);
+ answer:=public.lab_reading_community('board','{"period":"month"}');
+ if answer->>'my_group_id'<>g1::text or answer::text like '%Leitor que autorizou%' then
+  raise exception 'O placar da igreja não deve devolver participantes: %',answer;
+ end if;
+ answer:=public.lab_reading_community('group_board',jsonb_build_object('group',g1));
+ if answer->>'total'<>'1' or answer->'entries'->0->>'points'<>'100'
+   or answer->'entries'->0->>'name'<>'Leitor que autorizou' or (answer->'entries'->0) ? 'user_id' then
+  raise exception 'Classificação individual ou preferência de privacidade incorreta: %',answer;
+ end if;
+ perform set_config('request.jwt.claim.sub',l2::text,true);
+ begin
+  perform public.lab_reading_community('group_board',jsonb_build_object('group',g1));
+  raise exception 'Liderança de outro grupo leu a classificação privada';
+ exception when raise_exception then
+  if sqlerrm<>'Apenas integrantes podem ver a classificação deste grupo.' then raise; end if;
+ end;
+ answer:=public.lab_reading_community('board','{"period":"month"}');
+ if answer->>'my_group_id'<>g2::text then raise exception 'Apenas o próprio grupo deve abrir'; end if;
+ perform set_config('request.jwt.claim.sub',reader::text,true);
  update public.lab_v2_runs r set status='failed',finished_at=at_time+interval '2 hour' where r.id=run_id;
  answer:=public.lab_reading_community('board','{"period":"month"}');
  if answer->'mine'->>'points'<>'0' then raise exception 'A tentativa encerrada ainda pontuou: %',answer; end if;

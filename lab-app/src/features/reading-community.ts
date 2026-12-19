@@ -5,7 +5,8 @@ export type GroupResult={id:string;name:string;church:string|null;city:string|nu
 export type GroupRequest={reader:string;name:string};
 export type GroupPoints={points:number;days:number};
 export type ChurchStanding=GroupPoints&{name:string;place:number;mine:boolean};
-export type ChurchStandings={church:string|null;total:number;entries:ChurchStanding[];mine?:ChurchStanding|null};
+export type ChurchStandings={church:string|null;total:number;entries:ChurchStanding[];mine?:ChurchStanding|null;my_group_id?:string|null};
+export type GroupStandings={name:string;total:number;entries:ChurchStanding[]};
 export type PendingGroupInvite={name?:string;church?:string|null;joined?:boolean;dismissed?:boolean};
 
 export async function readingCommunity<T>(action:string,data:Record<string,unknown>={}):Promise<T>{

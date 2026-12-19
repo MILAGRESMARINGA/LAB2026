@@ -1,7 +1,7 @@
-import {useEffect,useState} from "react";
+import {useEffect,useRef,useState} from "react";
 import {BookOpen,Church,ChevronLeft,ChevronRight,Mail,Search,ShieldCheck,Trophy,Users} from "lucide-react";
 import {currentCupInvite,finishCupInvite} from "../features/cup";
-import {readingCommunity,type ChurchStandings,type CommunityGroup,type GroupPoints,type GroupRequest,type GroupResult,type PendingGroupInvite} from "../features/reading-community";
+import {readingCommunity,type ChurchStandings,type CommunityGroup,type GroupPoints,type GroupRequest,type GroupResult,type GroupStandings,type PendingGroupInvite} from "../features/reading-community";
 import {RankingPosition} from "./RankingPosition";
 import "./cup.css";
 import "./reading-community.css";
@@ -59,11 +59,67 @@ export function ReadingInvite({onJoin}:{onJoin:()=>void}){
  </section>;
 }
 
+type RankingPeriod="week"|"month";
+type GroupSelection={id:string;name:string};
+
+function PeriodButtons({value,onChange}:{value:RankingPeriod;onChange:(period:RankingPeriod)=>void}){
+ return <div className="community-actions" role="group" aria-label="Período da classificação">
+  <button type="button" aria-pressed={value==="week"} onClick={()=>onChange("week")}>Esta semana</button>
+  <button type="button" aria-pressed={value==="month"} onClick={()=>onChange("month")}>Este mês</button>
+ </div>;
+}
+
+function RankingPages({page,total,onChange}:{page:number;total:number;onChange:(page:number)=>void}){
+ if(total<=pageSize)return null;
+ return <nav className="community-actions" aria-label="Páginas da classificação">
+  <button type="button" disabled={!page} onClick={()=>onChange(page-1)}><ChevronLeft aria-hidden="true"/>Anterior</button>
+  <span>{page+1} de {Math.ceil(total/pageSize)}</span>
+  <button type="button" disabled={(page+1)*pageSize>=total} onClick={()=>onChange(page+1)}>Próxima<ChevronRight aria-hidden="true"/></button>
+ </nav>;
+}
+
+function PrivateGroupRanking({group,initialPeriod,onBack}:{group:GroupSelection;initialPeriod:RankingPeriod;onBack:()=>void}){
+ const [period,setPeriod]=useState(initialPeriod);
+ const [page,setPage]=useState(0);
+ const [revision,reload]=useState(0);
+ const [board,setBoard]=useState<GroupStandings>();
+ const heading=useRef<HTMLHeadingElement>(null);
+ useEffect(()=>{heading.current?.focus()},[]);
+ const [error,setError]=useState("");
+ useEffect(()=>{
+  let live=true;
+  setBoard(undefined);setError("");
+  void readingCommunity<GroupStandings>("group_board",{group:group.id,period,page}).then(data=>{if(live)setBoard(data)})
+   .catch(e=>{if(live)setError(describe(e))});
+  return()=>{live=false};
+ },[group.id,period,page,revision]);
+ return <div className="cup reading-community">
+  <button type="button" className="community-back" onClick={onBack}><ChevronLeft aria-hidden="true"/>Voltar</button>
+  <h1 ref={heading} tabIndex={-1}><Trophy aria-hidden="true"/>{board?.name??group.name}</h1>
+  <p>Só integrantes deste grupo podem ver. A lista mostra quem ativou a participação no ranking em Perfil.</p>
+  <PeriodButtons value={period} onChange={next=>{setPeriod(next);setPage(0)}}/>
+  {error?<><p role="alert">{error}</p><button type="button" onClick={()=>reload(n=>n+1)}>Tentar de novo</button></>
+   :!board?<p role="status">Carregando a classificação do grupo…</p>
+   :board.total===0?<p>Nenhum integrante ativou a participação no ranking privado em Perfil.</p>
+   :<>
+    <ol className="community-standing" aria-label="Classificação dos integrantes">
+     {board.entries.map((row,index)=><li key={index} value={row.place} data-mine={row.mine}>
+      <span aria-label={row.place+"º lugar"}>{row.place}º</span>
+      <strong>{row.name}<small>{row.mine?"Você · ":""}{format(row.days)} {row.days===1?"dia lido":"dias lidos"}</small></strong>
+      <b>{format(row.points)} <small>pontos</small></b>
+     </li>)}
+    </ol>
+    <RankingPages page={page} total={board.total} onChange={setPage}/>
+   </>}
+ </div>;
+}
+
 export function ChurchRanking({onGroups}:{onGroups:()=>void}){
- const [period,setPeriod]=useState<"week"|"month">("month");
+ const [period,setPeriod]=useState<RankingPeriod>("month");
  const [page,setPage]=useState(0);
  const [revision,reload]=useState(0);
  const [board,setBoard]=useState<ChurchStandings>();
+ const [selected,setSelected]=useState<GroupSelection>();
  const [error,setError]=useState("");
  useEffect(()=>{
   let live=true;
@@ -72,6 +128,10 @@ export function ChurchRanking({onGroups}:{onGroups:()=>void}){
    .catch(e=>{if(live)setError(describe(e))});
   return()=>{live=false};
  },[period,page,revision]);
+ if(selected)return <PrivateGroupRanking group={selected} initialPeriod={period} onBack={()=>setSelected(undefined)}/>;
+ const openMyGroup=()=>{
+  if(board?.my_group_id&&board.mine)setSelected({id:board.my_group_id,name:board.mine.name});
+ };
  return <div className="cup reading-community">
   <h1><Trophy aria-hidden="true"/> Ranking da igreja</h1>
   {error?<><p role="alert">{error}</p><button type="button" onClick={()=>reload(n=>n+1)}>Tentar de novo</button></>
@@ -80,24 +140,23 @@ export function ChurchRanking({onGroups}:{onGroups:()=>void}){
    <button type="button" className="cup-primary" onClick={onGroups}>Encontrar meu grupo</button></>
   :<>
    <p className="community-church"><Church size={20} aria-hidden="true"/>{board.church}</p>
-   <div className="community-actions" role="group" aria-label="Período da classificação">
-    <button type="button" aria-pressed={period==="week"} onClick={()=>{setPeriod("week");setPage(0)}}>Esta semana</button>
-    <button type="button" aria-pressed={period==="month"} onClick={()=>{setPeriod("month");setPage(0)}}>Este mês</button>
-   </div>
+   <PeriodButtons value={period} onChange={next=>{setPeriod(next);setPage(0)}}/>
    {board.mine&&<RankingPosition label="Seu grupo" place={board.mine.place} name={board.mine.name} score={format(board.mine.points)+" pontos"}/>}
+   {board.my_group_id&&!board.entries.some(row=>row.mine)&&<button type="button" onClick={openMyGroup}>Ver classificação do meu grupo</button>}
    {board.total===0?<p>Sua igreja ainda não tem grupos de leitura.</p>:<>
     <ol className="community-standing" aria-label="Classificação dos grupos">
-     {board.entries.map((row,index)=><li key={index} value={row.place} data-mine={row.mine}>
-      <span aria-label={row.place+"º lugar"}>{row.place}º</span>
-      <strong>{row.name}{row.mine&&<small>Seu grupo</small>}</strong>
-      <b>{format(row.points)} <small>pontos</small></b>
-     </li>)}
+     {board.entries.map((row,index)=>{
+      const opens=Boolean(row.mine&&board.my_group_id);
+      return <li key={index} value={row.place} data-mine={row.mine} data-openable={opens}>
+       <span aria-label={row.place+"º lugar"}>{row.place}º</span>
+       {opens?<button type="button" onClick={openMyGroup} aria-label={row.name+" · Ver classificação do grupo"}>
+        <strong>{row.name}<small>Ver classificação do grupo</small></strong>
+       </button>:<strong>{row.name}{row.mine&&<small>Seu grupo</small>}</strong>}
+       <b>{format(row.points)} <small>pontos</small></b>
+      </li>;
+     })}
     </ol>
-    {board.total>pageSize&&<nav className="community-actions" aria-label="Páginas da classificação">
-     <button type="button" disabled={!page} onClick={()=>setPage(n=>n-1)}><ChevronLeft aria-hidden="true"/>Anterior</button>
-     <span>{page+1} de {Math.ceil(board.total/pageSize)}</span>
-     <button type="button" disabled={(page+1)*pageSize>=board.total} onClick={()=>setPage(n=>n+1)}>Próxima<ChevronRight aria-hidden="true"/></button>
-    </nav>}
+    <RankingPages page={page} total={board.total} onChange={setPage}/>
    </>}
    <details><summary>Como o grupo ganha pontos?</summary><p>Conclua a leitura da Jornada. Cada dia de leitura vale 100 pontos, mais 20 dentro do prazo. A mesma leitura conta uma vez em cada grupo em que você já participava.</p></details>
   </>}
@@ -109,6 +168,7 @@ export function ReadingGroups({revision,joined,onCreate,onChurch,onManage,onLeav
  const [error,setError]=useState("");
  const [retry,reload]=useState(0);
  const [search,showSearch]=useState(false);
+ const [selected,setSelected]=useState<GroupSelection>();
  const leading=groups?.filter(group=>group.can_invite)??[];
  const otherGroups=groups?.filter(group=>!group.can_invite)??[];
  const leave=async(id:string)=>{await onLeave(id);reload(n=>n+1)};
@@ -118,6 +178,7 @@ export function ReadingGroups({revision,joined,onCreate,onChurch,onManage,onLeav
   void readingCommunity<CommunityGroup[]>("mine").then(items=>{if(live)setGroups(items)}).catch(e=>{if(live)setError(describe(e))});
   return()=>{live=false};
  },[revision,retry]);
+ if(selected)return <PrivateGroupRanking group={selected} initialPeriod="month" onBack={()=>setSelected(undefined)}/>;
  return <div className="cup reading-community">
   <h1><Users aria-hidden="true"/> Grupos de leitura</h1>
   {joined&&<p className="community-success" role="status">Você entrou no grupo!</p>}
@@ -129,17 +190,17 @@ export function ReadingGroups({revision,joined,onCreate,onChurch,onManage,onLeav
   {search&&<FindGroup key={revision}/>}
   {leading.length>0&&<section className="community-leadership" aria-label="Painel de liderança">
    <h2><ShieldCheck aria-hidden="true"/> Painel de liderança</h2>
-   {leading.map(group=><MyGroup key={group.id} group={group} onManage={onManage} onLeave={leave}/>)}
+   {leading.map(group=><MyGroup key={group.id} group={group} onManage={onManage} onLeave={leave} onRanking={()=>setSelected(group)}/>)}
   </section>}
   <h2>{leading.length?"Outros grupos":"Meus grupos"}</h2>
   {error?<><p role="alert">{error}</p><button type="button" onClick={()=>reload(n=>n+1)}>Tentar de novo</button></>
-   :groups?otherGroups.length?otherGroups.map(group=><MyGroup key={group.id} group={group} onManage={onManage} onLeave={leave}/>)
+   :groups?otherGroups.length?otherGroups.map(group=><MyGroup key={group.id} group={group} onManage={onManage} onLeave={leave} onRanking={()=>setSelected(group)}/>)
     :<p>{leading.length?"Você ainda não participa de outros grupos.":"Você ainda não participa de nenhum grupo."}</p>
    :<p role="status">Carregando seus grupos…</p>}
  </div>;
 }
 
-function MyGroup({group,onManage,onLeave}:{group:CommunityGroup;onManage:(id:string)=>void;onLeave:(id:string)=>Promise<void>}){
+function MyGroup({group,onManage,onLeave,onRanking}:{group:CommunityGroup;onManage:(id:string)=>void;onLeave:(id:string)=>Promise<void>;onRanking:()=>void}){
  const [points,setPoints]=useState<GroupPoints>();
  const [error,setError]=useState("");
  const [open,setOpen]=useState(false);
@@ -157,6 +218,7 @@ function MyGroup({group,onManage,onLeave}:{group:CommunityGroup;onManage:(id:str
    {leader&&<strong className="community-role">{group.role}</strong>}</header>
   <div className="community-actions">
    {group.can_invite&&<button className="cup-primary" type="button" onClick={()=>onManage(group.id)}>Convidar e ver pedidos</button>}
+   <button type="button" onClick={onRanking}><Trophy aria-hidden="true"/>Ver classificação do grupo</button>
    <button type="button" aria-expanded={open} onClick={()=>setOpen(v=>!v)}><BookOpen aria-hidden="true"/>Minha leitura no grupo</button>
   </div>
   {open&&<div className="community-actions">

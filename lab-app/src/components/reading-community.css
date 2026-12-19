@@ -25,3 +25,12 @@
 .community-leadership {display:grid;gap:12px;padding:14px;border:1px solid var(--accent);border-radius:16px;background:var(--pill)}
 .community-leadership h2 {display:flex;align-items:center;gap:8px}
 .community-leadership h2 svg {color:var(--accent);flex:none}
+.reading-community .community-back {justify-self:start}
+.reading-community .ranking-position {display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--edge);border-radius:15px;background:var(--surface)}
+.reading-community .ranking-position>div {display:grid;gap:2px;flex:1;min-width:8rem}
+.reading-community .ranking-position>small,.reading-community .ranking-position>div>small {color:var(--subtle)}
+.reading-community .ranking-position>b {color:var(--accent)}
+.community-standing li[data-openable=true] {position:relative}
+.community-standing li[data-openable=true] button {justify-content:start;text-align:start;background:transparent;color:inherit;border:0;padding:0;box-shadow:none}
+.community-standing li[data-openable=true] button::after {content:"";position:absolute;inset:0;border-radius:inherit}
+.community-standing li[data-openable=true] button:focus-visible::after {outline:3px solid var(--focus);outline-offset:3px}
