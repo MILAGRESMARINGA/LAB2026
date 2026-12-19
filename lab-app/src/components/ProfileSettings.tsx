@@ -1,8 +1,6 @@
 import {useEffect,useId,useRef,useState} from "react";
-import {formatCpf,validCpf} from "../domain/brazilian-access";
-import {getCpfLinked,linkCpf} from "../features/auth";
 import {downloadMyAccountData} from "../features/account-export";
-import {AlertTriangle,Bell,BookOpen,CheckCircle2,ChevronDown,KeyRound,
+import {AlertTriangle,Bell,BookOpen,CheckCircle2,ChevronDown,
  LockKeyhole,Mail,MapPin,ShieldAlert,Trash2,UserCircle,Users,X} from "lucide-react";
 import {
  DEFAULT_NOTICES,EMPTY_MEMBER_PROFILE,loadMemberSettings,clearReligiousDetails,
@@ -11,7 +9,6 @@ import {
 } from "../features/profile-settings";
 
 type DangerousAction="reset"|"delete"|null;
-type CpfStatus="loading"|"linked"|"missing"|"unavailable";
 type Props={accountEmail:string;onReset:()=>Promise<void>;onDeleted:()=>void};
 const civilOptions=[
  ["","Prefiro não informar"],["solteiro","Solteiro(a)"],["casado","Casado(a)"],
@@ -35,12 +32,6 @@ export function ProfileSettings({accountEmail,onReset,onDeleted}:Props){
  const [password,setPassword]=useState(""),[ack,setAck]=useState(false);
  const [saving,setSaving]=useState(false),[message,setMessage]=useState("");
  const [preview,setPreview]=useState(false);
- const [cpfOpen,setCpfOpen]=useState(false);
- const [cpfStatus,setCpfStatus]=useState<CpfStatus>("loading");
- const [cpfRevision,setCpfRevision]=useState(0);
- const [cpf,setCpf]=useState("");
- const [cpfSaving,setCpfSaving]=useState(false);
- const [cpfMessage,setCpfMessage]=useState("");
  useEffect(()=>{
   let active=true;
   setLoading(true);
@@ -57,23 +48,6 @@ export function ProfileSettings({accountEmail,onReset,onDeleted}:Props){
  useEffect(()=>{
   if(open){firstFocus.current?.focus()}
  },[open]);
- useEffect(()=>{
-  if(!cpfOpen)return;
-  let active=true;
-  setCpfStatus("loading");
-  void getCpfLinked().then(linked=>{if(active)setCpfStatus(linked?"linked":"missing")})
-   .catch(()=>{if(active)setCpfStatus("unavailable")});
-  return()=>{active=false};
- },[accountEmail,cpfOpen,cpfRevision]);
- async function persistCpf(){
-  if(cpfSaving||!validCpf(cpf))return;
-  setCpfSaving(true);setCpfMessage("");
-  try{
-   await linkCpf(cpf);
-   setCpf("");setCpfStatus("linked");
-  }catch(e){setCpfMessage(e instanceof Error?e.message:"Não foi possível vincular seu CPF.")}
-  finally{setCpfSaving(false)}
- }
  const change=(key:keyof MemberProfile,value:string)=>{
   setProfile(prev=>({...prev,[key]:value}));
  };
@@ -155,7 +129,7 @@ export function ProfileSettings({accountEmail,onReset,onDeleted}:Props){
       {field("address_extra","Complemento",{maxLength:100})}
      </div>
      <p className="ps-private-note"><ShieldAlert size={15}/> Endereço e informações pessoais não são exibidos em rankings nem nos perfis dos GCs.</p>
-     <div className="ps-document-note"><LockKeyhole size={18}/><div><strong>CPF de acesso</strong><p>Use a seção CPF de acesso abaixo para vincular o documento de forma privada à conta que você já usa.</p></div></div>
+     <div className="ps-document-note"><LockKeyhole size={18}/><div><strong>CPF de acesso</strong><p>Seu CPF está vinculado de forma privada e identifica sua conta no LABGAME.</p></div></div>
      <h3>Vida comunitária e ministerial</h3>
      <p className="small-caption">Informações religiosas são dados sensíveis. O preenchimento é opcional e não altera sua pontuação ou posição nos GCs.</p>
      <div className="ps-field-grid">
@@ -177,33 +151,6 @@ export function ProfileSettings({accountEmail,onReset,onDeleted}:Props){
      <button type="submit" className="secondary-cta ps-save" disabled={!ready||saving}>SALVAR DADOS DO PERFIL</button>
     </fieldset>
    </form>
-  </details>
-  <details className="ps-section" onToggle={event=>{
-   setCpfOpen(event.currentTarget.open);
-   if(!event.currentTarget.open){setCpf("");setCpfMessage("")}
-  }}>
-   <summary><span><KeyRound size={19}/> CPF de acesso</span><ChevronDown size={18}/></summary>
-   <div className="ps-settings-body">
-    {cpfStatus==="loading"&&<p role="status">Consultando CPF de acesso…</p>}
-    {cpfStatus==="linked"&&<p role="status">CPF vinculado. Você já pode usá-lo para entrar na conta.</p>}
-    {cpfStatus==="unavailable"&&<>
-     <p role="status">Não foi possível consultar o CPF de acesso neste momento.</p>
-     <button className="secondary-cta" type="button" onClick={()=>setCpfRevision(n=>n+1)}>Tentar novamente</button>
-    </>}
-    {cpfStatus==="missing"&&<form onSubmit={e=>{e.preventDefault();void persistCpf()}}>
-     <fieldset disabled={cpfSaving} className="ps-fieldset">
-      <p className="muted">Vincule seu CPF para usá-lo como identificador na hora de entrar.</p>
-      <label className="ps-field" htmlFor={prefix+"login-cpf"}><span>CPF</span>
-       <input id={prefix+"login-cpf"} inputMode="numeric" autoComplete="off" value={cpf}
-        onChange={e=>setCpf(formatCpf(e.target.value))} placeholder="000.000.000-00"/>
-      </label>
-      <button type="submit" className="secondary-cta ps-save" disabled={cpfSaving||!validCpf(cpf)}>
-       {cpfSaving?"Vinculando CPF…":"Vincular CPF"}
-      </button>
-      {cpfMessage&&<p role="alert">{cpfMessage}</p>}
-     </fieldset>
-    </form>}
-   </div>
   </details>
   <details className="ps-section">
    <summary><span><Bell size={19}/> Notificações</span><ChevronDown size={18}/></summary>

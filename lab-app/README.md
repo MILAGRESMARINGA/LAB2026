@@ -15,11 +15,9 @@ A versão inicial implementa cânon, calendário anual completo e marcações ap
 
 ## Publicar o acesso com CPF
 
-O login por CPF usa a senha da mesma conta Supabase. Quem já tem conta pode entrar pelo e-mail e vincular o CPF em **Perfil → CPF de acesso**. Contas antigas preservam o ID, a Jornada e os grupos.
+A tela usa o mesmo campo para CPF, telefone com DDD e e-mail. O CPF é obrigatório e único. Quem já tinha conta entra com seu e-mail e senha e completa o cadastro com CPF e telefone na primeira entrada. O ID interno do Supabase, o progresso e os grupos dessa conta são reaproveitados.
 
-Valide em homologação a confirmação de e-mail obrigatória no Supabase Auth. Aplique as migrações `20261218201402_lab_cpf_access` e `20261219000700_enforce_unique_cpf_registration` e publique a função `labgame-cpf-access`. Libere a interface no mesmo ciclo. A função exige sessão verificada para consultar ou vincular um CPF. O campo de identificação fica na estrutura privada do banco.
-
-Antes de liberar, teste o vínculo de uma conta existente, o cadastro com código de e-mail e a recusa ao reutilizar um CPF em outro cadastro. Use o banco e o correio descartáveis para os testes. A primeira migração cria as tabelas e a segunda bloqueia o cadastro duplicado no momento da criação do usuário.
+Aplique a migração `20261219150500_lab_cpf_access` e publique a função `labgame-cpf-access` antes da interface. Confirme no Supabase Auth hospedado que a confirmação de e-mail está ativa e que **Email OTP expiration** está em **60 segundos**. Os modelos de confirmação de cadastro e recuperação precisam incluir `{{ .Token }}`. A configuração local usa os mesmos 60 segundos. Use o correio descartável para testar validade, reenvio e uso único.
 
 Para abrir o login a partir de `localhost`, defina `LAB_CPF_ALLOW_LOCALHOST=true` no ambiente local da função.
 

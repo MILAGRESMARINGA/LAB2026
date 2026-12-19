@@ -1,3 +1,4 @@
+import {createLocalAccount} from "./local-auth-fixture.mjs";
 /**
  * Free local-only GoTrue/PostgREST P0 smoke, against ephemeral Docker Supabase.
  * Uses fake example.test accounts. Never read production env or hosted credentials.
@@ -30,7 +31,7 @@ const password="lab-LOCAL-TEST-2026-Strong-53!";
 const prefix="lab-ci-"+process.pid+"-"+Date.now();
 const emails=[prefix+"-a@example.test",prefix+"-b@example.test"];
 const ids=[];
-async function localMessageLink(recipient){
+async function localEmailCode(recipient,previousMessageId){
  const mailBase=kv.MAILPIT_URL||kv.INBUCKET_URL||"http://127.0.0.1:55324";
  assert.ok(/^http:\/\/(127\.0\.0\.1|localhost):\d+\/?$/.test(mailBase),"Local mail catcher only");
  for(let attempt=0;attempt<25;attempt++){
@@ -40,21 +41,22 @@ async function localMessageLink(recipient){
    for(const message of box.messages??[]){
     const addresses=(message.To??[]).map(item=>String(item.Address||item.address||item.Email||"").toLowerCase());
     if(!addresses.includes(recipient.toLowerCase()))continue;
+    if(message.ID===previousMessageId)continue;
     const detail=await fetch(mailBase+"/api/v1/message/"+encodeURIComponent(message.ID));
     if(!detail.ok)continue;
     const data=await detail.json();
     const body=[data.HTML,data.Text,data.HTMLBody,data.TextBody].filter(Boolean).join(" ");
-    const url=body.replaceAll("&amp;","&").match(/https?:\/\/(?:localhost|127\.0\.0\.1):54321\/auth\/v1\/verify\?[^\s"'<>]+/i)?.[0];
-    if(url)return url;
+    const token=body.match(/<p\b[^>]*\bdata-lab-otp[^>]*>\s*([0-9]{6,10})\s*<\/p>/i)?.[1];
+    if(token)return {token,messageId:message.ID};
    }
   }
   await new Promise(resolve=>setTimeout(resolve,300));
  }
- throw Error("No confirmation URL arrived in the free local mail catcher");
+ throw Error("No one-time code arrived in the local mail catcher");
 }
 try{
  for(const email of emails){
-  const {data,error}=await admin.auth.admin.createUser({email,password,email_confirm:true});
+  const {data,error}=await createLocalAccount(admin,{email,password});
   assert.ifError(error); assert.ok(data?.user?.id);
   ids.push(data.user.id);
  }
@@ -208,13 +210,12 @@ try{
  });
  assert.ok(deniedLogin?.message?.match(/not confirmed/i),
   "Email not confirmed must prevent password authentication");
- const localUrl=await localMessageLink(emailToVerify);
- const parsed=new URL(localUrl);
- assert.ok(parsed.hostname==="localhost"||parsed.hostname==="127.0.0.1");
- assert.equal(parsed.pathname,"/auth/v1/verify");
- const confirmed=await fetch(localUrl,{redirect:"manual"});
- assert.ok([200,302,303].includes(confirmed.status),
-  "Verification link from local SMTP must be accepted");
+ const signupCode=await localEmailCode(emailToVerify);
+ const {data:confirmed,error:confirmationError}=await unverified.auth.verifyOtp({
+  email:emailToVerify,token:signupCode.token,type:"email",
+ });
+ assert.ifError(confirmationError);
+ assert.equal(confirmed.user?.id,signup.user.id);
  const {data:verified,error:verifiedErr}=await unverified.auth.signInWithPassword({
   email:emailToVerify,password
  });
@@ -231,24 +232,29 @@ try{
   redirectTo:"http://localhost:5173/auth/reset-password"
  });
  assert.ifError(recoveryRequestError);
- const recoveryLink=await localMessageLink(emails[0]);
- const recovery=await fetch(recoveryLink,{redirect:"manual"});
- assert.ok([302,303].includes(recovery.status),"Recovery link must redirect with session credentials");
- const location=recovery.headers.get("location")||"";
- const recoveryUrl=new URL(location);
- assert.equal(recoveryUrl.hostname,"localhost");
- const fragment=new URLSearchParams(recoveryUrl.hash.replace(/^#/,""));
- const access_token=fragment.get("access_token");
- const refresh_token=fragment.get("refresh_token");
- assert.ok(access_token&&refresh_token,"Recovery must provide a real password reset session");
- const recoveryClient=userClient();
- const {error:setRecoverySessionError}=await recoveryClient.auth.setSession({
-  access_token,refresh_token
+ const firstCode=await localEmailCode(emails[0]);
+ // Age the challenge in the isolated local stack without delaying the CI runner.
+ assert.match(ids[0],/^[a-f0-9-]{36}$/i);
+ const ageRecovery=spawnSync("docker",["exec","-i","supabase_db_labgame-free-ci","psql","-U","postgres","-d","postgres","-v","ON_ERROR_STOP=1"],{
+  input:`UPDATE auth.users SET recovery_sent_at=now()-interval '61 seconds' WHERE id='${ids[0]}'::uuid;`, encoding:"utf8"
  });
- assert.ifError(setRecoverySessionError);
+ assert.equal(ageRecovery.status,0,ageRecovery.stderr||"Could not age the local code");
+ const recoveryClient=userClient();
+ const expired=await recoveryClient.auth.verifyOtp({email:emails[0],token:firstCode.token,type:"recovery"});
+ assert.equal(expired.data.session,null);
+ assert.equal(expired.error?.code,"otp_expired");
+ const resent=await a.auth.resetPasswordForEmail(emails[0]);
+ assert.ifError(resent.error);
+ const newCode=await localEmailCode(emails[0],firstCode.messageId);
+ const recovered=await recoveryClient.auth.verifyOtp({email:emails[0],token:newCode.token,type:"recovery"});
+ assert.ifError(recovered.error);
+ assert.equal(recovered.data.user?.id,ids[0]);
  const newPassword=password+"-renewed";
  const {error:changePasswordError}=await recoveryClient.auth.updateUser({password:newPassword});
  assert.ifError(changePasswordError);
+ const replay=await userClient().auth.verifyOtp({email:emails[0],token:newCode.token,type:"recovery"});
+ assert.equal(replay.data.session,null,"Used recovery codes cannot be replayed");
+ assert.ok(replay.error);
  await recoveryClient.auth.signOut({scope:"local"});
  const newLogin=userClient();
  const {data:passwordUpdated,error:passwordUpdatedError}=await newLogin.auth.signInWithPassword({

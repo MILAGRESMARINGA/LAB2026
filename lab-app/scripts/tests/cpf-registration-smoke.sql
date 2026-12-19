@@ -9,11 +9,12 @@ DECLARE
  v_email constant text:='cpf-primary@example.test';
  v_second_email constant text:='cpf-duplicate@example.test';
  v_phone constant text:='+5544999999999';
+ v_existing_phone constant text:='+5544999999998';
  v_claim uuid;
  v_old_claim uuid;
 BEGIN
  IF has_function_privilege('anon','public.lab_cpf_lookup_email(text)','EXECUTE') OR
-    has_function_privilege('authenticated','public.lab_cpf_link_user(uuid,text)','EXECUTE') OR
+    has_function_privilege('authenticated','public.lab_access_link_user(uuid,text,text)','EXECUTE') OR
     has_schema_privilege('authenticated','lab_cpf_private','USAGE') THEN
   RAISE EXCEPTION 'CPF operations must stay private';
  END IF;
@@ -38,7 +39,7 @@ BEGIN
  RETURNING token INTO v_old_claim;
  INSERT INTO auth.users(id,email,raw_user_meta_data) VALUES(v_user,v_email,jsonb_build_object('lab_cpf_signup_token',v_claim));
 
- IF public.lab_cpf_lookup_email(v_cpf) IS NOT NULL THEN
+ IF public.lab_cpf_lookup_email(v_cpf) IS NOT NULL OR public.lab_access_lookup_phone(v_phone) IS NOT NULL THEN
   RAISE EXCEPTION 'CPF password login must wait for email confirmation';
  END IF;
  BEGIN
@@ -55,14 +56,25 @@ BEGIN
  END IF;
 
  UPDATE auth.users SET email_confirmed_at=now() WHERE id=v_user;
- IF public.lab_cpf_lookup_email(v_cpf) IS DISTINCT FROM v_email OR NOT public.lab_cpf_linked(v_user) OR NOT EXISTS(
+ IF public.lab_cpf_lookup_email(v_cpf) IS DISTINCT FROM v_email OR
+    public.lab_access_lookup_phone(v_phone) IS DISTINCT FROM v_email OR
+    NOT public.lab_cpf_linked(v_user) OR NOT EXISTS(
   SELECT 1 FROM public.lab_member_profiles WHERE user_id=v_user AND phone=v_phone
  ) THEN RAISE EXCEPTION 'Email and CPF must resolve to the same confirmed account'; END IF;
 
+ BEGIN
+  INSERT INTO auth.users(id,email,email_confirmed_at) VALUES(v_duplicate,v_second_email,now());
+  RAISE EXCEPTION 'A confirmed email alone must not bypass the CPF requirement';
+ EXCEPTION WHEN check_violation THEN NULL;
+ END;
+ -- Create a legacy row as if it had existed before the migration.
+ ALTER TABLE auth.users DISABLE TRIGGER lab_cpf_finish_signup;
  INSERT INTO auth.users(id,email,email_confirmed_at) VALUES(v_existing,'cpf-legacy@example.test',now());
- IF public.lab_cpf_link_user(v_existing,v_cpf) THEN RAISE EXCEPTION 'Linking must not transfer a CPF'; END IF;
- IF NOT public.lab_cpf_link_user(v_existing,v_existing_cpf) THEN RAISE EXCEPTION 'Existing account must accept its CPF'; END IF;
- IF NOT public.lab_cpf_link_user(v_existing,v_existing_cpf) THEN RAISE EXCEPTION 'Linking the same CPF must be idempotent'; END IF;
+ ALTER TABLE auth.users ENABLE TRIGGER lab_cpf_finish_signup;
+ IF public.lab_access_link_user(v_existing,v_cpf,v_existing_phone) THEN RAISE EXCEPTION 'Linking must not transfer a CPF'; END IF;
+ IF public.lab_access_link_user(v_existing,v_existing_cpf,v_phone) THEN RAISE EXCEPTION 'Linking must not transfer a phone alias'; END IF;
+ IF NOT public.lab_access_link_user(v_existing,v_existing_cpf,v_existing_phone) THEN RAISE EXCEPTION 'Existing account must accept its CPF'; END IF;
+ IF NOT public.lab_access_link_user(v_existing,v_existing_cpf,v_existing_phone) THEN RAISE EXCEPTION 'Linking the same CPF must be idempotent'; END IF;
  IF NOT public.lab_cpf_linked(v_existing) OR public.lab_cpf_lookup_email(v_existing_cpf) IS DISTINCT FROM 'cpf-legacy@example.test' THEN
   RAISE EXCEPTION 'Linking CPF must preserve the original account';
  END IF;

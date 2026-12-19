@@ -75,7 +75,9 @@ describe("Cadastro e login reais do LABGAME",()=>{
   expect(login).toContain("Entrar no LABGAME");
   expect(login).toContain("Esqueci minha senha");
   expect(login).toContain("Criar conta");
-  expect(login).toContain("Entrar com e-mail");
+  expect(login).toContain("CPF, celular ou e-mail");
+  expect(login).not.toContain("Entrar com e-mail");
+  expect(login).not.toContain("Experimentar a primeira conquista");
   expect(login).toContain("seus grupos");
  });
 });

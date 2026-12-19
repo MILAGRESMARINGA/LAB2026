@@ -7,6 +7,7 @@ const origin="https://labgame-biblia.vercel.app";
 function mockDependencies(){
  return {
   consume:vi.fn(async(..._args:Parameters<CpfDependencies["consume"]>)=>true),
+  consumeLogin:vi.fn(async(..._args:Parameters<CpfDependencies["consumeLogin"]>)=>true),
   prepare:vi.fn(async(..._args:Parameters<CpfDependencies["prepare"]>):Promise<string|null>=>"opaque-claim"),
   lookup:vi.fn(async(..._args:Parameters<CpfDependencies["lookup"]>):Promise<string|null>=>"known@example.com"),
   authenticate:vi.fn(async(..._args:Parameters<CpfDependencies["authenticate"]>):Promise<Awaited<ReturnType<CpfDependencies["authenticate"]>>>=>null),
@@ -47,12 +48,20 @@ describe("Edge de acesso por CPF",()=>{
   expect(await res.json()).toEqual({accessToken:"access",refreshToken:"refresh"});
   expect(res.headers.get("cache-control")).toBe("no-store");
  });
+ it("resolve o celular normalizado pela mesma conta antes de verificar a senha",async()=>{
+  const deps=mockDependencies();
+  deps.authenticate.mockResolvedValue({accessToken:"access",refreshToken:"refresh"});
+  const res=await createCpfAccessHandler(deps)(request({action:"login",identifier:"(44) 99999-9999",password:"senha correta"}));
+  expect(res.status).toBe(200);
+  expect(deps.lookup).toHaveBeenCalledWith({kind:"phone",value:"+5544999999999"});
+  expect(deps.authenticate).toHaveBeenCalledWith("known@example.com","senha correta");
+ });
  it("nega RPC de autenticação quando a janela de tentativas se esgota",async()=>{
-  const deps=mockDependencies();deps.consume.mockResolvedValue(false);
+  const deps=mockDependencies();deps.consumeLogin.mockResolvedValue(false);
   const res=await createCpfAccessHandler(deps)(request({action:"login",cpf,password:"senha"},
    {"x-forwarded-for":"198.51.100.1,203.0.113.2"}));
   expect(res.status).toBe(429);
-  expect(deps.consume).toHaveBeenCalledWith("login",cpf,null);
+  expect(deps.consumeLogin).toHaveBeenCalledWith({kind:"cpf",value:cpf},null);
   expect(deps.lookup).not.toHaveBeenCalled();
  });
  it("responde com comprovante opaco para cadastro por confirmação de e-mail",async()=>{
@@ -65,12 +74,12 @@ describe("Edge de acesso por CPF",()=>{
  });
  it("só vincula CPF para a identidade confirmada na sessão",async()=>{
   const deps=mockDependencies(),handle=createCpfAccessHandler(deps);
-  const body={action:"link",cpf,userId:"ignored"};
+  const body={action:"link",cpf,phone:"(44) 99999-9999",userId:"ignored"};
   expect((await handle(request(body))).status).toBe(401);
   expect(deps.link).not.toHaveBeenCalled();
   deps.getUser.mockResolvedValueOnce({id:"verified-owner",email_confirmed_at:"2026-01-01"});
   expect((await handle(request(body,{authorization:"Bearer verified-token"}))).status).toBe(200);
-  expect(deps.link).toHaveBeenCalledWith("verified-owner",cpf);
+  expect(deps.link).toHaveBeenCalledWith("verified-owner",cpf,"+5544999999999");
  });
  it("não emite comprovante de cadastro quando o CPF está indisponível",async()=>{
   const deps=mockDependencies();deps.prepare.mockResolvedValue(null);

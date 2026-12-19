@@ -1,9 +1,9 @@
 import {isIP} from "node:net";
-import {brazilianContactPhone,validCpf} from "../_shared/brazilian-access.ts";
+import {brazilianContactPhone,parseLoginIdentifier,validCpf,type LoginIdentifier} from "../_shared/brazilian-access.ts";
 
 const PRODUCTION="https://labgame-biblia.vercel.app";
 const MAX_REQUEST_BYTES=4096;
-const authFailure="CPF ou senha incorretos.";
+const authFailure="Identificador ou senha incorretos.";
 const failure="Serviço de acesso indisponível.";
 
 type AuthUser={id:string;email_confirmed_at?:string};
@@ -12,11 +12,12 @@ type Scope="login"|"prepare_registration"|"link";
 export type CpfDependencies={
  consume:(scope:Scope,cpf:string,source:string|null)=>Promise<boolean>;
  prepare:(cpf:string,email:string,phone:string)=>Promise<string|null>;
- lookup:(cpf:string)=>Promise<string|null>;
+ consumeLogin:(identifier:LoginIdentifier,source:string|null)=>Promise<boolean>;
+ lookup:(identifier:LoginIdentifier)=>Promise<string|null>;
  authenticate:(email:string,password:string)=>Promise<Result|null>;
  getUser:(jwt:string)=>Promise<AuthUser|null>;
  linked:(userId:string)=>Promise<boolean>;
- link:(userId:string,cpf:string)=>Promise<boolean>;
+ link:(userId:string,cpf:string,phone:string)=>Promise<boolean>;
 };
 
 function allowedOrigin(value:string|null,local:boolean){
@@ -84,32 +85,37 @@ export function createCpfAccessHandler(deps:CpfDependencies,local=false){
     if(!user?.email_confirmed_at)return json(401,{message:"Sessão inválida."},origin);
     if(action==="status")return json(200,{linked:await deps.linked(user.id)},origin);
    }
-   if(typeof body.cpf!=="string"||!validCpf(body.cpf)){
-    return json(action==="login"?401:400,{message:action==="login"?authFailure:"CPF inválido."},origin);
+   const source=sourceAddress(request.headers);
+   if(action==="login"){
+    // Keep the original CPF request shape valid for installed builds.
+    const raw=typeof body.identifier==="string"?body.identifier:
+     typeof body.cpf==="string"&&validCpf(body.cpf)?body.cpf:"";
+    const identifier=parseLoginIdentifier(raw);
+    if(!identifier||typeof body.password!=="string"||!body.password||body.password.length>256)
+     return json(401,{message:authFailure},origin);
+    if(!await deps.consumeLogin(identifier,source))
+     return json(429,{message:"Muitas tentativas. Aguarde alguns minutos."},origin);
+    const email=identifier.kind==="email"?identifier.value:await deps.lookup(identifier);
+    const session=await deps.authenticate(email??`${crypto.randomUUID()}@invalid.example`,body.password);
+    return email&&session?json(200,session,origin):json(401,{message:authFailure},origin);
    }
+   if(typeof body.cpf!=="string"||!validCpf(body.cpf))
+    return json(400,{message:"CPF inválido."},origin);
    const cpf=body.cpf.replace(/\D/g,"");
-   if(action==="login"&&(typeof body.password!=="string"||!body.password||body.password.length>256))
-    return json(401,{message:authFailure},origin);
-   if(!await deps.consume(action,cpf,sourceAddress(request.headers)))
+   const phone=typeof body.phone==="string"?brazilianContactPhone(body.phone):null;
+   if(!phone)return json(400,{message:"Informe um telefone brasileiro com DDD."},origin);
+   if(!await deps.consume(action,cpf,source))
     return json(429,{message:"Muitas tentativas. Aguarde alguns minutos."},origin);
 
    if(action==="link"){
-    const linked=await deps.link(user!.id,cpf);
-    return linked?json(200,{linked},origin):json(409,{message:"Não foi possível vincular o CPF."},origin);
+    const linked=await deps.link(user!.id,cpf,phone);
+    return linked?json(200,{linked},origin):json(409,{message:"Não foi possível vincular os dados de acesso."},origin);
    }
-   if(action==="prepare_registration"){
-    const email=typeof body.email==="string"?body.email.trim().toLowerCase():"";
-    const phone=typeof body.phone==="string"?brazilianContactPhone(body.phone):null;
-    if(!phone||email.length>254||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email))
-     return json(400,{message:"Informe e-mail e telefone válidos."},origin);
-    const signupToken=await deps.prepare(cpf,email,phone);
-    return signupToken?json(200,{signupToken},origin):json(409,{message:"Não foi possível iniciar este cadastro."},origin);
-   }
-   const email=await deps.lookup(cpf);
-   // Unknown and known identities both go through Auth password verification.
-   // A random reserved address keeps the lookup response private and the code paths alike.
-   const session=await deps.authenticate(email??`${crypto.randomUUID()}@invalid.example`,body.password as string);
-   return email&&session?json(200,session,origin):json(401,{message:authFailure},origin);
+   const email=typeof body.email==="string"?body.email.trim().toLowerCase():"";
+   if(email.length>254||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email))
+    return json(400,{message:"Informe um e-mail válido."},origin);
+   const signupToken=await deps.prepare(cpf,email,phone);
+   return signupToken?json(200,{signupToken},origin):json(409,{message:"Não foi possível iniciar este cadastro."},origin);
   }catch{
    // Request data and upstream auth messages never enter the application logs.
    return json(503,{message:failure},origin);

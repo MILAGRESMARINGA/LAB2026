@@ -3,13 +3,14 @@ import {act,createElement} from "react";
 import {createRoot} from "react-dom/client";
 import {afterEach,beforeEach,describe,expect,it,vi} from "vitest";
 
-const {invoke,signUp,signInWithPassword,setSession,verifyOtp}=vi.hoisted(()=>({
- invoke:vi.fn(),signUp:vi.fn(),signInWithPassword:vi.fn(),setSession:vi.fn(),verifyOtp:vi.fn(),
+const {invoke,rpc,signUp,signInWithPassword,resetPasswordForEmail,setSession,verifyOtp}=vi.hoisted(()=>({
+ invoke:vi.fn(),rpc:vi.fn(),signUp:vi.fn(),signInWithPassword:vi.fn(),resetPasswordForEmail:vi.fn(),setSession:vi.fn(),verifyOtp:vi.fn(),
 }));
 vi.mock("../src/lib/supabase",()=>({
- supabase:{auth:{signUp,signInWithPassword,setSession,verifyOtp},functions:{invoke}},
+ supabase:{rpc,auth:{signUp,signInWithPassword,resetPasswordForEmail,setSession,verifyOtp},functions:{invoke}},
 }));
 import {AccountAccess} from "../src/components/AccountAccess";
+import {RequiredCpf} from "../src/components/RequiredCpf";
 
 describe("Cadastro em etapas e acesso por CPF",()=>{
  let host:HTMLDivElement;
@@ -24,6 +25,7 @@ describe("Cadastro em etapas e acesso por CPF",()=>{
  afterEach(()=>{
   act(()=>root.unmount());
   host.remove();
+  vi.useRealTimers();
   vi.unstubAllGlobals();
  });
  async function submit(){
@@ -64,16 +66,57 @@ describe("Cadastro em etapas e acesso por CPF",()=>{
   fill("otp","123456");await submit();
   expect(verifyOtp).toHaveBeenCalledWith({email:"leitor@example.com",token:"123456",type:"email"});
  });
- it("entra com CPF ou pelo e-mail das contas anteriores",async()=>{
+ it("entra com CPF, celular e e-mail no mesmo campo",async()=>{
   invoke.mockResolvedValue({data:{accessToken:"access",refreshToken:"refresh"}});
   setSession.mockResolvedValue({data:{session:{}}});
   signInWithPassword.mockResolvedValue({data:{session:{}}});
   act(()=>root.render(createElement(AccountAccess)));
   fill("username","52998224725");fill("password","Leitura123");await submit();
-  expect(invoke).toHaveBeenCalledWith("labgame-cpf-access",{body:{action:"login",cpf:"52998224725",password:"Leitura123"}});
+  expect(invoke).toHaveBeenCalledWith("labgame-cpf-access",{body:{action:"login",identifier:"52998224725",password:"Leitura123"}});
   expect(setSession).toHaveBeenCalledWith({access_token:"access",refresh_token:"refresh"});
-  click("Entrar com e-mail");
-  fill("email","legado@example.com");fill("password","Leitura123");await submit();
+  fill("username","(44) 99999-9999");await submit();
+  expect(invoke).toHaveBeenLastCalledWith("labgame-cpf-access",{body:{action:"login",identifier:"+5544999999999",password:"Leitura123"}});
+  fill("username","legado@example.com");fill("password","Leitura123");await submit();
   expect(signInWithPassword).toHaveBeenCalledWith({email:"legado@example.com",password:"Leitura123"});
+ });
+ it("exige o CPF na primeira entrada da conta antiga e mantém a sessão existente",async()=>{
+  rpc.mockResolvedValue({data:false});
+  invoke.mockResolvedValue({data:{linked:true}});
+  await act(async()=>root.render(createElement(
+   RequiredCpf,{themeControl:null,children:createElement("div",null,"Jornada da mesma conta")}
+  )));
+  expect(host.textContent).toContain("Complete seu acesso");
+  expect(host.textContent).not.toContain("Jornada da mesma conta");
+  fill("cpf","52998224725");fill("tel","(44) 99999-9999");await submit();
+  expect(invoke).toHaveBeenCalledWith("labgame-cpf-access",{body:{
+   action:"link",cpf:"52998224725",phone:"+5544999999999",
+  }});
+  expect(setSession).not.toHaveBeenCalled();
+  expect(host.textContent).toContain("Jornada da mesma conta");
+ });
+ it("expira o código de recuperação após 60 segundos e exige uma nova solicitação",async()=>{
+  vi.useFakeTimers();
+  resetPasswordForEmail.mockResolvedValue({error:null});
+  verifyOtp.mockResolvedValue({error:new Error("Código inválido")});
+  act(()=>root.render(createElement(AccountAccess)));
+  fill("username","leitor@example.com");
+  click("Esqueci minha senha");
+  await submit();
+  expect(resetPasswordForEmail).toHaveBeenCalledTimes(1);
+  expect(resetPasswordForEmail).toHaveBeenCalledWith("leitor@example.com",expect.anything());
+  fill("otp","123456");
+  await act(async()=>{vi.advanceTimersByTime(59_000)});
+  await submit();
+  expect(verifyOtp).toHaveBeenCalledOnce();
+  expect(verifyOtp).toHaveBeenCalledWith({email:"leitor@example.com",token:"123456",type:"recovery"});
+  await act(async()=>{vi.advanceTimersByTime(1_000)});
+  expect(host.textContent).toContain("Código expirado");
+  expect(host.querySelector<HTMLInputElement>('[name="otp"]')?.disabled).toBe(true);
+  await submit();
+  expect(verifyOtp).toHaveBeenCalledOnce();
+  await act(async()=>{click("Solicitar novo código")});
+  expect(resetPasswordForEmail).toHaveBeenCalledTimes(2);
+  expect(host.querySelector<HTMLInputElement>('[name="otp"]')?.value).toBe("");
+  expect(host.querySelector<HTMLInputElement>('[name="otp"]')?.disabled).toBe(false);
  });
 });

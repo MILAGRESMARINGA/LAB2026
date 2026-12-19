@@ -1,3 +1,4 @@
+import {createLocalAccount} from "./local-auth-fixture.mjs";
 /** Real local GoTrue/JWT RLS test for LABGAME V2. No remote credentials. */
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
@@ -38,8 +39,8 @@ try{
  const participants=[];
  for(let i=0;i<2;i++){
   const email=`v2-local-${process.pid}-${Date.now()}-${i}@example.test`;
-  const {data,error}=await service.auth.admin.createUser({
-   email,password:pwd,email_confirm:true
+  const {data,error}=await createLocalAccount(service,{
+   email,password:pwd
   });
   assert.ifError(error);assert.ok(data.user?.id);ids.push(data.user.id);
   const c=client();

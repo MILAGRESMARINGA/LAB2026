@@ -1,3 +1,4 @@
+import {createLocalAccount} from "./local-auth-fixture.mjs";
 import {checkTheme} from "./check-theme.mjs";
 /**
  * Browser P0 regression: free ephemeral Chrome + local Supabase.
@@ -43,8 +44,7 @@ async function checkMobileDock(page,selected){
 }
 async function enter(page,address){
  await page.goto("http://127.0.0.1:5173/?tab=profile",{waitUntil:"domcontentloaded"});
- await page.getByRole("button",{name:"Entrar com e-mail",exact:true}).click();
- await page.getByLabel("E-mail",{exact:true}).fill(address);
+ await page.getByLabel("CPF, celular ou e-mail",{exact:true}).fill(address);
  await page.getByLabel("Senha",{exact:true}).fill(password);
  await page.getByRole("button",{name:"Entrar no LABGAME"}).click();
  await page.getByText(address,{exact:true}).waitFor();
@@ -299,7 +299,7 @@ async function checkAtlas(page,screen){
  await selectTab(page,"Perfil");
 }
 try{
- const {data,error}=await admin.auth.admin.createUser({email,password,email_confirm:true});
+ const {data,error}=await createLocalAccount(admin,{email,password});
  assert.ifError(error);userId=data.user?.id;assert.ok(userId);
  browser=await chromium.launch({headless:true,executablePath:process.env.LAB_BROWSER_EXECUTABLE_PATH||undefined,args:["--no-sandbox"]});
  const page=await browser.newPage({viewport:{width:1380,height:900}});
@@ -324,11 +324,9 @@ try{
  assert.equal((await night.innerText()).trim(),"Dia");
  await checkTheme(page,"acesso",true,[".access-page",".access-field input"]);
  await night.click();
- await page.getByRole("button",{name:"Experimentar a primeira conquista"}).click();
- const trial=page.getByRole("region",{name:"Primeira conquista simulada"});
- for(let chapter=0;chapter<3;chapter++)await trial.getByRole("button",{name:"Simular confirmação"}).click();
- await trial.getByRole("heading",{name:"Primeira conquista!"}).waitFor();
- await trial.getByRole("button",{name:"Começar minha leitura"}).click();
+ assert.equal(await page.getByRole("button",{name:"Experimentar a primeira conquista"}).count(),0);
+ assert.equal(await page.getByRole("button",{name:"Entrar com e-mail",exact:true}).count(),0);
+ await page.getByRole("button",{name:"Criar conta",exact:true}).click();
  await page.getByRole("heading",{name:"Qual é seu nome?"}).waitFor();
  await page.getByRole("button",{name:"Já tenho conta. Entrar"}).click();
  await page.getByRole("button",{name:"Esqueci minha senha"}).click();
@@ -360,7 +358,7 @@ try{
 
  mkdirSync("/tmp/labgame-ux",{recursive:true});
  await page.screenshot({path:"/tmp/labgame-ux/profile-desktop.png",fullPage:true});
- const other=await admin.auth.admin.createUser({email:secondEmail,password,email_confirm:true});
+ const other=await createLocalAccount(admin,{email:secondEmail,password});
  assert.ifError(other.error);secondId=other.data.user?.id;assert.ok(secondId&&secondId!==userId);
  const second=await browser.newPage({viewport:{width:390,height:844}});
  second.setDefaultTimeout(20000);

@@ -178,7 +178,7 @@ jobs:
           npx --yes supabase@2.121.0 stop --no-backup >/dev/null 2>&1 || true
           docker ps -aq --filter 'name=supabase_.*_labgame-free-ci' | xargs -r docker rm -f >/dev/null 2>&1 || true
           # All fictional sessions originate from this runner. Change only its local config.
-          printf '\n[auth.rate_limit]\ntoken_refresh = 12000\n' >> supabase/config.toml
+          printf '\n[auth.rate_limit]\ntoken_refresh = 12000\nemail_sent = 20\n' >> supabase/config.toml
           success=0
           for attempt in 1 2 3; do
             if npx --yes supabase@2.121.0 start --exclude realtime,storage,functions,studio,analytics,pooler > /tmp/labgame-supabase-start.log 2>&1; then

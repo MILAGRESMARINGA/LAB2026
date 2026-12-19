@@ -1,5 +1,5 @@
 import {supabase} from "../lib/supabase";
-import {brazilianContactPhone,validCpf} from "../domain/brazilian-access";
+import {brazilianContactPhone,parseLoginIdentifier,validCpf} from "../domain/brazilian-access";
 import {confirmationRedirectUrl,recoveryRedirectUrl} from "../lib/auth-urls";
 export type RegistrationResult={emailConfirmationRequired:boolean};
 export type RegistrationMode="individual"|"grupo";
@@ -35,10 +35,10 @@ export async function signIn(email:string,password:string){
 }
 type RegistrationContact={cpf:string;phone:string};
 type CpfRequest={action:"prepare_registration";cpf:string;phone:string;email:string}|
- {action:"login";cpf:string;password:string}|{action:"status"}|{action:"link";cpf:string};
+ {action:"login";identifier:string;password:string}|{action:"link";cpf:string;phone:string};
 type CpfResult={signupToken?:string;accessToken?:string;refreshToken?:string;linked?:boolean};
-const cpfUnavailable="A conexão para acesso com CPF está indisponível. Tente novamente.";
-const cpfCredentialsError="CPF ou senha incorretos. Confira seus dados ou entre com e-mail.";
+const cpfUnavailable="Não foi possível conectar ao serviço de acesso. Tente novamente.";
+const cpfCredentialsError="CPF, celular, e-mail ou senha incorretos. Confira seus dados ou recupere sua senha.";
 async function cpfRequest(body:CpfRequest):Promise<CpfResult>{
  if(!supabase)throw Error(cpfUnavailable);
  const {data,error}=await supabase.functions.invoke<CpfResult>("labgame-cpf-access",{body});
@@ -48,29 +48,34 @@ async function cpfRequest(body:CpfRequest):Promise<CpfResult>{
   if(status===429)throw Error("Muitas tentativas em pouco tempo. Aguarde alguns minutos e tente novamente.");
   if(body.action==="login"&&status===401)throw Error(cpfCredentialsError);
   if(body.action==="prepare_registration"&&status===409)throw Error("Não foi possível iniciar este cadastro. Se você já tem conta, entre com seu CPF ou e-mail, ou recupere a senha.");
-  if(body.action==="link"&&status===409)throw Error("Não foi possível vincular esse CPF à sua conta.");
-  if((body.action==="status"||body.action==="link")&&status===401)throw Error("Entre novamente para vincular seu CPF.");
+  if(body.action==="link"&&status===409)throw Error("Não foi possível vincular este CPF e telefone à sua conta. Confira os dados informados.");
+  if(body.action==="link"&&status===401)throw Error("Entre novamente para vincular seu CPF.");
   throw Error(cpfUnavailable);
  }
  if(!data||typeof data!=="object")throw Error(cpfUnavailable);
  return data;
 }
-export async function signInWithCpf(cpf:string,password:string){
+export async function signInWithIdentifier(value:string,password:string){
  if(!supabase)throw Error(cpfUnavailable);
- if(!validCpf(cpf)||!password)throw Error("Informe um CPF válido e sua senha.");
- const {accessToken,refreshToken}=await cpfRequest({action:"login",cpf:cpf.replace(/\D/g,""),password});
+ const identifier=parseLoginIdentifier(value);
+ if(!identifier||!password)throw Error("Informe seu CPF, celular com DDD ou e-mail e sua senha.");
+ if(identifier.kind==="email")return signIn(identifier.value,password);
+ const {accessToken,refreshToken}=await cpfRequest({action:"login",identifier:identifier.value,password});
  if(!accessToken||!refreshToken)throw Error(cpfUnavailable);
  const {data,error}=await supabase.auth.setSession({access_token:accessToken,refresh_token:refreshToken});
  if(error||!data.session)throw Error(cpfUnavailable);
 }
 export async function getCpfLinked():Promise<boolean>{
- const {linked}=await cpfRequest({action:"status"});
- if(typeof linked!=="boolean")throw Error(cpfUnavailable);
- return linked;
+ if(!supabase)throw Error(cpfUnavailable);
+ const {data,error}=await supabase.rpc("lab_access_is_linked");
+ if(error||typeof data!=="boolean")throw Error(cpfUnavailable);
+ return data;
 }
-export async function linkCpf(cpf:string):Promise<void>{
+export async function linkCpf(cpf:string,contactPhone:string):Promise<void>{
  if(!validCpf(cpf))throw Error("Informe um CPF válido.");
- const {linked}=await cpfRequest({action:"link",cpf:cpf.replace(/\D/g,"")});
+ const phone=brazilianContactPhone(contactPhone);
+ if(!phone)throw Error("Informe um telefone brasileiro com DDD.");
+ const {linked}=await cpfRequest({action:"link",cpf:cpf.replace(/\D/g,""),phone});
  if(linked!==true)throw Error(cpfUnavailable);
 }
 
@@ -130,6 +135,7 @@ export async function updateAccountPassword(password:string):Promise<void>{
 }
 
 /** Manual OTP fallback for email links opened in another browser or PWA context. */
+export const EMAIL_CODE_TTL_MS=60_000;
 export const validEmailCode=(value:string)=>/^\d{6,10}$/.test(value);
 export async function verifyEmailCode(email:string,code:string,type:"email"|"recovery"){
  if(!supabase)throw Error("Supabase não configurado");

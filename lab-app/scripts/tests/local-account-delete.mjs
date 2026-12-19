@@ -1,3 +1,4 @@
+import {createLocalAccount} from "./local-auth-fixture.mjs";
 /**
  * End-to-end Edge Function deletion contract against a disposable local Supabase.
  * No hosted accounts, remote APIs, or production credentials.
@@ -31,7 +32,7 @@ try{
  const actors=[];
  for(const letter of ["a","b"]){
   const email=`lab-delete-${Date.now()}-${process.pid}-${letter}@example.test`;
-  const {data,error}=await admin.auth.admin.createUser({email,password:secretPwd,email_confirm:true});
+  const {data,error}=await createLocalAccount(admin,{email,password:secretPwd});
   assert.ifError(error);assert.ok(data.user);
   accounts.push(data.user.id);
   const c=anon();

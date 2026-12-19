@@ -1,3 +1,4 @@
+import {createLocalAccount} from "./local-auth-fixture.mjs";
 import assert from "node:assert/strict";
 import { randomBytes } from "node:crypto";
 import { appendFileSync, readFileSync } from "node:fs";
@@ -53,8 +54,8 @@ async function runProfile(index) {
   const number = String(index + 1).padStart(3, "0");
   const email = `simulation-${run}-${number}@example.test`;
   const password = `Lab-${randomBytes(18).toString("base64url")}-9a!`;
-  const provisioned = expectData(await admin.auth.admin.createUser({
-    email, password, email_confirm: true,
+  const provisioned = expectData(await createLocalAccount(admin,{
+    email, password,
   }), "Criar conta sintética");
   const id = provisioned.user.id;
   assert.ok(!ids.has(id), "ID Auth repetido");

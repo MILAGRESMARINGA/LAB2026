@@ -1,11 +1,10 @@
 import {lazy,Suspense,useCallback,useEffect,useState} from "react";
 import {ArrowLeft} from "lucide-react";
-import {AccountAccess,type AccessMode} from "./components/AccountAccess";
+import {AccountAccess} from "./components/AccountAccess";
 import {AuthFlow} from "./components/AuthFlow";
-import {FirstConquestDemo} from "./components/FirstConquestDemo";
+import {RequiredCpf} from "./components/RequiredCpf";
 import {useAppearance} from "./components/Appearance";
 import {navigationTabFromSearch,type NavigationTab} from "./components/MainNavigation";
-import {createGamePlan} from "./domain/game-plan";
 import {hasCupInvite} from "./features/cup";
 import {supabase} from "./lib/supabase";
 import {authRouteFromPath,rememberAccessDestination} from "./lib/auth-urls";
@@ -45,8 +44,6 @@ function SessionApp(){
  });
  const {tab,simulation,auth:authQuery}=route;
  const appearance=useAppearance();
- const [tryConquest,setTryConquest]=useState(false);
- const [entryMode,setEntryMode]=useState<AccessMode>("login");
  const setTab=useCallback((next:Tab)=>{
   const href=next==="journey"||next==="today"?"/":`/?tab=${next}`;
   // Retain unsaved invitation fragments on browsers without storage.
@@ -80,23 +77,18 @@ function SessionApp(){
  if(authLoading)return <Loading/>;
  // Give each account a fresh tree so in-flight updates from one session
  // cannot populate the next account's progress, invites or profile.
- if(user)return <Suspense fallback={<Loading/>}>
+ if(user)return <RequiredCpf key={user.id} themeControl={appearance.control}><Suspense fallback={<Loading/>}>
   <SignedInApp key={user.id} {...{tab,simulation,setTab,user,setUser,passwordRecoveryMode,setPasswordRecoveryMode}}
    theme={appearance.theme} themeControl={appearance.control}/>
- </Suspense>;
+ </Suspense></RequiredCpf>;
   if(simulation)return <main className="access-public">
    <header className="access-public-header"><a href="/" className="secondary-cta"><ArrowLeft size={17}/> Acesso ao app</a>{appearance.control}</header>
    <section className="game-panel ranking-panel" aria-label="Ranking">
     <Suspense fallback={<p role="status">Carregando simulação…</p>}><PublicRanking/></Suspense>
    </section>
   </main>;
-  if(tryConquest&&tab==="journey")return <main className="access-public">
-   <header className="access-public-header"><button type="button" className="secondary-cta" onClick={()=>setTryConquest(false)}><ArrowLeft size={17}/> Acesso ao app</button>{appearance.control}</header>
-   <FirstConquestDemo day={createGamePlan()[0]} onFinish={()=>{setEntryMode("signup");setTryConquest(false)}}/>
-  </main>;
-  return <AccountAccess key={tab+String(authQuery)} initialMode={authQuery==="reset"?"reset":authQuery==="signup"?"signup":entryMode}
+  return <AccountAccess key={tab+String(authQuery)} initialMode={authQuery==="reset"?"reset":authQuery==="signup"?"signup":"login"}
    destination={hasCupInvite()?"seu convite":accessDestinations[tab]}
    themeControl={appearance.control}
-   onBack={tab!=="journey"?()=>{setEntryMode("login");setTab("journey")}:undefined}
-   onTry={tab==="journey"?()=>setTryConquest(true):undefined}/>;
+   onBack={tab!=="journey"?()=>setTab("journey"):undefined}/>;
 }
