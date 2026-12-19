@@ -15,7 +15,7 @@ type JoinedGroup={id:string;name:string;church:string|null;role:string};
 type Group={church_name?:string;coleader?:string;co_candidates?:string[];id:string;name:string;mine:boolean;count:number;linked:boolean;pending:boolean;protocol:string|null;owner:string|null;coordinator:string|null;league:boolean;owner_approved:boolean;can_edit:boolean;can_manage:boolean;can_transfer:boolean;location:string;archive_request:string|null};
 type Archive={id:string;name:string;count:number;at:string};
 type Home={church_groups?:{id:string;name:string}[];direct_registration?:boolean;pending_registration?:boolean;responsible?:boolean;reading_groups_enabled?:boolean;joined_groups?:JoinedGroup[];archives?:Archive[];available:boolean;protocol:string|null;personal:string|null;church:string|null;pending:string|null;role:Role|null;groups:Group[]|null;admin:boolean;members:Member[]|null;requests:Item[]|null;links:Item[]|null;applications:Item[]|null;nominations:Item[]|null};
-type Share={group:string;name:string;token:string;expires:string};
+type Share={token:string;expires:string};
 const explain=(e:unknown)=>e instanceof Error?e.message:"Não foi possível concluir. Tente novamente.";
 
 function Pages<T extends {id:string}>({items,render,empty}:{items:T[];render:(row:T)=>ReactNode;empty:string}){
@@ -97,7 +97,8 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
  const [address,setAddress]=useState("");
  const [names,setNames]=useState("");
  const [filter,setFilter]=useState("");
- const [share,setShare]=useState<Share>();
+ const [shares,setShares]=useState<Record<string,Share>>({});
+ const [copyFeedback,setCopyFeedback]=useState<{token:string;message:string;copied:boolean}>();
  const pending=useRef(false);
  useEffect(()=>{
   let live=true;
@@ -117,7 +118,7 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
    await cup("church_"+action,data);
    if(action==="create"||action==="create_reading_group"){setNames("");setTab("groups")}
    if(action==="leave"){setTab("church");setResults(undefined)}
-   setShare(undefined);setNotice(message);setFilter("");setHome(undefined);setRevision(n=>n+1);onChange();
+   setShares({});setCopyFeedback(undefined);setNotice(message);setFilter("");setHome(undefined);setRevision(n=>n+1);onChange();
   });
  }
  const message=<>{notice&&<p role="status">{notice}</p>}{error&&<p role="alert">{error}</p>}</>;
@@ -133,11 +134,32 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
  const queue=[...applications,...nominations,...requests,...links];
  const normalized=filter.toLocaleLowerCase("pt-BR");
  const matches=(value:string)=>value.toLocaleLowerCase("pt-BR").includes(normalized);
- function inviteGroup(g:Group){
+ function inviteGroup(g:Group,openWhatsApp=false){
   void run(async()=>{
-   const info=await cup<{token:string;expires:string}>("church_invite",{group:g.id});
-   setShare({...info,group:g.id,name:g.name});
+   const current=shares[g.id];
+   const invite=openWhatsApp&&current&&Date.parse(current.expires)>Date.now()
+    ?current:await cup<Share>("church_invite",{group:g.id});
+   setShares(previous=>({...previous,[g.id]:invite}));
+   setCopyFeedback(undefined);
+   if(openWhatsApp){
+    const links=readingGroupInviteLinks(window.location.origin,invite.token,g.name);
+    // Reuse the current tab so mobile browsers can hand off after the server reply.
+    window.open(links.whatsapp,"_self");
+   }
   });
+ }
+ async function copyInvite(invite:Share,url:string){
+  setCopyFeedback(undefined);
+  if(Date.parse(invite.expires)<=Date.now()){
+   setCopyFeedback({token:invite.token,message:"O link expirou. Gere um novo convite.",copied:false});
+   return;
+  }
+  try{
+   await navigator.clipboard.writeText(url);
+   setCopyFeedback({token:invite.token,message:"Link copiado!",copied:true});
+  }catch{
+   setCopyFeedback({token:invite.token,message:"Selecione o link abaixo para copiar manualmente.",copied:false});
+  }
  }
  function assign(g:Group,kind:"leader"|"coord"){
   const options=kind==="coord"?members.filter(m=>m.role==="coordinator"):members.filter(m=>m.available);
@@ -166,8 +188,8 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
     "Vincular "+g.name+" à igreja "+home?.church+"?")}/>;
  }
  function groupCard(g:Group){
-  const activeShare=share?.group===g.id?share:undefined;
-  const inviteLinks=activeShare&&readingGroupInviteLinks(window.location.origin,activeShare.token,activeShare.name);
+  const activeShare=shares[g.id];
+  const inviteLinks=activeShare&&readingGroupInviteLinks(window.location.origin,activeShare.token,g.name);
   return <><strong>{g.name}</strong>
    <p>{g.linked?g.church_name??home?.church??"Grupo da igreja":"Grupo independente"}</p>
    <p>{g.count} {g.count===1?"participante":"participantes"} · {g.league?"Na liga":"Fora da liga"}</p>
@@ -196,13 +218,14 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
       if(!window.confirm(g.league?"Retirar este grupo dos campeonatos coletivos?":"Inscrever este grupo nas ligas? O nome e as estatísticas coletivas ficarão visíveis nos campeonatos."))return;
       void run(async()=>{await setGCCompetition(g.id,!g.league);setRevision(n=>n+1);onChange();setNotice("Participação atualizada.")});
      }}>{g.league?"Sair da liga":"Inscrever grupo na liga"}</button>
-     <button type="button" className="cup-primary" onClick={()=>inviteGroup(g)}>Gerar novo link de convite</button>
-     <small>Válido por 7 dias. Substitui o link anterior deste grupo.</small>
+     <button type="button" className="cup-primary" disabled={busy} onClick={()=>inviteGroup(g,true)}>Convidar pelo WhatsApp</button>
+     <button type="button" disabled={busy} onClick={()=>inviteGroup(g)}>Gerar novo link de convite</button>
+     <small>O convite vale por 7 dias. Gerar um novo link substitui o anterior.</small>
      {activeShare&&inviteLinks&&<>
-      <a target="_blank" rel="noreferrer noopener" href={inviteLinks.whatsapp}>Compartilhar no WhatsApp</a>
-      <a target="_blank" rel="noreferrer noopener" href={inviteLinks.telegram}>Compartilhar no Telegram</a>
-      <button type="button" onClick={()=>void run(async()=>{await navigator.clipboard.writeText(inviteLinks.url);setNotice("Link copiado.")})}>Copiar link</button>
+      <button type="button" disabled={busy} onClick={()=>void copyInvite(activeShare,inviteLinks.url)}>Copiar link do convite</button>
+      {copyFeedback?.token===activeShare.token&&<p role={copyFeedback.copied?"status":"alert"}>{copyFeedback.message}</p>}
       <input readOnly aria-label="Link de convite" value={inviteLinks.url} onFocus={e=>e.target.select()}/>
+      <a target="_blank" rel="noreferrer noopener" href={inviteLinks.telegram}>Compartilhar no Telegram</a>
       <small>Válido até {new Date(activeShare.expires).toLocaleString("pt-BR")}.</small>
      </>}
      <button type="button" onClick={()=>apply("revoke",{group:g.id},"Link cancelado.","Cancelar o link de convite atual?")}>Cancelar link</button>

@@ -30,7 +30,9 @@ Este arquivo é a referência vigente para Primeiro acesso, login, recuperação
 
 ## Convites pelo WhatsApp
 
-**labgame-whatsapp-code** conserva o nome de implantação e aceita apenas convites de grupos sob responsabilidade do solicitante autenticado. O envio pelo provedor usa o modelo de convite aprovado em **LAB_META_WHATSAPP_INVITE_TEMPLATE**, com os parâmetros de nome do grupo e link, e mantém o modo de envio já configurado. O compartilhamento de convite pelo aplicativo continua disponível.
+A liderança autorizada pode usar **Convidar pelo WhatsApp** para abrir `https://wa.me/?text=...` com o nome do grupo e o link do convite. A própria pessoa escolhe o destinatário e envia a mensagem no WhatsApp. Em **Gerar novo link de convite**, a opção **Copiar link do convite** permite compartilhar por qualquer canal. O convite continua válido por sete dias, e gerar um novo link substitui o anterior.
+
+A Edge Function **labgame-whatsapp-code** foi removida do repositório e pode ser despublicada no Supabase. O LABGAME gera o link pelo fluxo de grupos e abre o compartilhamento direto no WhatsApp.
 
 ## Verificação
 

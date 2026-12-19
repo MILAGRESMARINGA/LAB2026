@@ -1,6 +1,5 @@
 import {describe,expect,it,vi} from "vitest";
 import {createEmailChangeHandler,emailAddress,type Dependencies} from "../supabase/functions/labgame-email-change/handler";
-import {createWhatsAppInviteHandler} from "../supabase/functions/labgame-whatsapp-code/handler";
 
 const origin="https://labgame-biblia.vercel.app",id="87600000-0000-4000-8000-000000000001";
 const other="87600000-0000-4000-8000-000000000002";
@@ -105,34 +104,5 @@ describe("Troca segura de e-mail",()=>{
   expect(d.saveLink).toHaveBeenCalledWith(other,"lease",expect.stringContaining("/auth/reset-password#token_hash="));
   expect(d.mail).toHaveBeenCalledWith(expect.objectContaining({to:email,subject:expect.stringContaining("Redefina")}));
   expect(d.mail).toHaveBeenCalledWith(expect.objectContaining({to:user.email,subject:expect.stringContaining("alterado")}));
- });
-});
-
-describe("WhatsApp restrito a convites",()=>{
- it("recusa o contrato antigo de OTP sem autenticação nem chamadas ao provedor",async()=>{
-  const deps={user:vi.fn(),limit:vi.fn(),invite:vi.fn()};
-  const http=vi.fn<typeof fetch>();
-  const handle=createWhatsAppInviteHandler(()=>undefined,deps,http);
-  expect((await handle(post({sms:{phone:"5544999990000",otp:"123456"}}))).status).toBe(400);
-  expect(deps.user).not.toHaveBeenCalled();
-  expect(http).not.toHaveBeenCalled();
- });
- it("envia o convite oficial somente com autorização e modelo de convite",async()=>{
-  const deps={user:vi.fn().mockResolvedValue(id),limit:vi.fn().mockResolvedValue(true),
-   invite:vi.fn().mockResolvedValue({name:"GC Teste",token:other})};
-  const env:Record<string,string>={LAB_WHATSAPP_SEND_MODE:"pilot",LAB_WHATSAPP_PILOT_RECIPIENT:"5544999990000",
-   LAB_META_WHATSAPP_PHONE_ID:"1234567",LAB_META_WHATSAPP_ACCESS_TOKEN:"synthetic",
-   LAB_META_WHATSAPP_INVITE_TEMPLATE:"labgame_group_invite",LAB_META_WHATSAPP_TEMPLATE:"old_otp",
-   LAB_WHATSAPP_SENDER:"5544999990718"};
-  const http=vi.fn<typeof fetch>().mockResolvedValueOnce(Response.json({display_phone_number:"5544999990718"}))
-   .mockResolvedValueOnce(Response.json({messages:[{id:"fixture"}]}));
-  const handle=createWhatsAppInviteHandler(key=>env[key],deps,http);
-  const body={action:"send_group_invite",groupId:id,phone:"5544999990000"};
-  expect((await handle(post({...body,recipientAuthorized:false}))).status).toBe(400);
-  expect(http).not.toHaveBeenCalled();
-  expect((await handle(post({...body,recipientAuthorized:true}))).status).toBe(200);
-  const sent=JSON.parse(String(http.mock.calls[1][1]?.body));
-  expect(sent.template.name).toBe("labgame_group_invite");
-  expect(sent.template.components[0].parameters[1].text).toBe(origin+"/?tab=groups#convite="+other);
  });
 });
