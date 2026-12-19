@@ -79,17 +79,17 @@ describe("Cadastro em etapas e acesso por CPF",()=>{
   act(()=>root.render(createElement(AccountAccess,{initialMode:"signup"})));
   fill("cpf","52998224725");await submit();
   fill("email","leitor@example.com");await submit();
-  expect(host.textContent).not.toContain("Sua conta está pronta para entrar");
+  expect(host.textContent).not.toContain("Este e-mail já tem uma conta");
   await act(async()=>{vi.advanceTimersByTime(60_000)});
   expect(host.querySelector<HTMLInputElement>('[name="otp"]')?.disabled).toBe(true);
   await act(async()=>{click("Solicitar novo código")});
   fill("otp","12345678");await submit();
   expect(invoke).toHaveBeenLastCalledWith("labgame-cpf-access",{body:{action:"verify_contact",challenge:"fresh",code:"12345678"}});
-  expect(host.textContent).toContain("Sua conta está pronta para entrar");
+  expect(host.textContent).toContain("Este e-mail já tem uma conta");
   expect(host.querySelector("input")).toBeNull();
   click(action);
   const identifier=host.querySelector<HTMLInputElement>(action==="Entrar"?'[name="username"]':'[name="email"]');
-  expect(identifier?.value).toBe(action==="Entrar"?"529.982.247-25":"leitor@example.com");
+  expect(identifier?.value).toBe("leitor@example.com");
  });
  it("leva o CPF entre primeiro acesso e login sem consultar o cadastro",()=>{
   act(()=>root.render(createElement(AccountAccess)));

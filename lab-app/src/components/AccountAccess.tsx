@@ -78,8 +78,8 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
 
  function changeMode(next:AccessMode){
   if(next==="login"&&signup){
-   if(validCpf(cpf))setIdentifier(formatCpf(cpf));
-   else if(existingContact)setIdentifier(email.trim());
+   if(existingContact)setIdentifier(email.trim());
+   else if(validCpf(cpf))setIdentifier(formatCpf(cpf));
   }
   const loginIdentifier=parseLoginIdentifier(identifier);
   moved.current=true;
@@ -183,11 +183,11 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
   });
  }
 
- const title=existingContact?"Sua conta está pronta para entrar":waitingEmail?"Confira seu e-mail":signup?registrationSteps[signupStep].title:reset?"Recuperar senha":"Entre na sua conta";
+ const title=existingContact?"Este e-mail já tem uma conta":waitingEmail?"Confira seu e-mail":signup?registrationSteps[signupStep].title:reset?"Recuperar senha":"Entre na sua conta";
  const maskedEmail=email.trim().replace(/^([^@])[^@]*(@.+)$/,"$1•••$2");
  const description=waitingEmail
   ?<>{reset?"Se este e-mail estiver cadastrado, você receberá o código em":"Confira o código de confirmação enviado a"} <strong>{maskedEmail}</strong>. Use o código em até 60 segundos.</>
-  :existingContact?"Seu e-mail foi confirmado. Entre com sua senha ou solicite uma recuperação."
+  :existingContact?"Entre com o e-mail que você confirmou ou recupere a senha dessa conta."
   :signup?registrationSteps[signupStep].description
   :reset?"Informe o e-mail que você usa no LABGAME."
   :destination?`Entre para abrir ${destination}.`:"Continue sua leitura de onde parou.";
