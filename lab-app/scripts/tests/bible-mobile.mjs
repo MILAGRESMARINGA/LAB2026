@@ -11,6 +11,14 @@ try{
    const text=page.locator(".bible-verse-scroll");
    await expect(text.locator("[data-verse-number]").last()).toHaveAttribute("data-verse-number","31");
    if(!await text.evaluate(el=>el.clientHeight>=el.scrollHeight-1&&document.documentElement.scrollWidth<=innerWidth+1))throw Error("Capítulo cortado");
+   const buttons=await page.locator(".reader-study-tools").evaluate(el=>{
+    const box=selector=>{const r=el.querySelector(selector).getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height}};
+    return [box(".reader-voice button"),box(".daily-bread-trigger"),box(".bible-panorama-action"),box(".bible-save-action"),box(".reader-study-tool")];
+   });
+   if(Math.abs(buttons[0].y-buttons[1].y)>1||Math.abs(buttons[0].w-buttons[1].w)>1||
+    Math.abs(buttons[2].y-buttons[3].y)>1||Math.abs(buttons[3].y-buttons[4].y)>1||
+    Math.abs(buttons[2].w-buttons[4].w)>1)throw Error("Grade de ações desalinhada");
+   await page.screenshot({path:"/tmp/bible-spacing-"+device.replace(/[^a-z0-9]/gi,"")+"-"+theme+".png"});
    await page.getByLabel("Ajustes de leitura").click();
    await page.getByLabel("Aumentar fonte").click();
    await page.getByLabel("Fechar opções").click();

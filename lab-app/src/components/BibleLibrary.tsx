@@ -106,10 +106,10 @@ function ReleasedLibrary({chapters,onVideo}:{chapters:Chapter[];onVideo:Props["o
    </div>}
   </form>}
   <div className="bible-library-reader"><BibleReader key={current.id} chapterId={current.id} highlightVerse={verse} libraryActions={<>
-   <button type="button" className="bible-save-button" disabled={busy} onClick={()=>void toggleFavorite()} aria-pressed={isFavorite}>
-    <Bookmark size={19}/>{isFavorite?"Salvo nos favoritos":"Salvar capítulo"}
+   <button type="button" className="bible-save-button bible-save-action" aria-label={isFavorite?"Remover capítulo salvo":"Salvar capítulo"} disabled={busy} onClick={()=>void toggleFavorite()} aria-pressed={isFavorite}>
+    <Bookmark size={19}/>{isFavorite?"Salvo":"Salvar"}
    </button>
-   <button type="button" className="bible-save-button" aria-expanded={videos} onClick={()=>setVideos(!videos)}><Video size={19}/> Panorama</button>
+   <button type="button" className="bible-save-button bible-panorama-action" aria-expanded={videos} onClick={()=>setVideos(!videos)}><Video size={19}/> Panorama</button>
    {videos&&<Panoramas current={panorama} onVideo={onVideo}/>}
    </>}/></div>
   <div className="bible-library-actions">
