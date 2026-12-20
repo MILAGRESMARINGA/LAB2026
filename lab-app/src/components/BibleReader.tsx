@@ -238,7 +238,7 @@ export function BibleReader({chapterId,libraryActions,onConfirm,onOpen,busy=fals
    {libraryActions&&voice.controls}
    <DailyBread key={chapterId} chapterId={chapterId} onStudyVerses={()=>openVerseStudy(chapter.verses.map(verse=>verse.number),"exegesis")}/>
    <button type="button" className="reader-study-tool" aria-pressed={selectedVerses!==null} onClick={()=>{setSelectedVerses(value=>value===null?[]:null);setVerseMenu(null)}}>
-    <ListChecks size={16} aria-hidden="true"/> {selectedVerses===null?"Selecionar versículos":"Cancelar seleção"}
+    <ListChecks size={16} aria-hidden="true"/> {libraryActions?(selectedVerses===null?"Selecionar":"Cancelar"):(selectedVerses===null?"Selecionar versículos":"Cancelar seleção")}
    </button>
    {libraryActions}
    {!libraryActions&&savedHere.length>0&&<button type="button" className="reader-study-tool" aria-expanded={collectionOpen} onClick={()=>setCollectionOpen(value=>!value)}>Coleção</button>}
