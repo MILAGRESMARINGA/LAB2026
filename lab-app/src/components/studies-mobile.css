@@ -1,0 +1,33 @@
+.game-panel.daily-studies-panel {padding:clamp(16px,4vw,28px);border:0;background:transparent}
+.daily-studies-panel {display:grid;gap:24px;min-width:0}
+.daily-studies-panel>header h1 {margin:0}
+.daily-studies-panel .daily-study-card {padding:16px;gap:12px;background:var(--surface);border:1px solid var(--edge);box-shadow:none}
+.daily-studies-panel .daily-study-card>button {width:100%;min-height:48px}
+.study-library-panel .reader-study-tabs {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.study-library-panel .reader-study-tabs button {min-height:60px;padding:10px 6px;line-height:1.35;font-size:14px;min-width:0;border-color:var(--edge);background:var(--surface);color:var(--ink)}
+.study-library-panel .study-grid {grid-template-columns:1fr;gap:10px}
+.study-library-panel .study-tile {display:grid;grid-template-columns:40px minmax(0,1fr);align-items:center;gap:12px;padding:14px;min-height:68px;color:var(--ink);background:var(--surface);border:1px solid var(--edge);text-align:left}
+.study-library-panel .study-tile strong {font-size:16px;line-height:1.45}
+.study-library-panel .study-tile .lab-icon-face {width:40px;height:40px}
+.study-library-panel .study-reading-dialog {box-sizing:border-box;overflow:auto;color:var(--ink);background:var(--surface)}
+.study-library-panel .study-reading-dialog>header {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:16px;background:var(--surface);border-color:var(--edge)}
+.study-library-panel .study-reading-dialog header h2 {font-size:20px;overflow-wrap:anywhere}
+.study-library-panel .study-reading-dialog header button {min-height:44px;padding:10px;font-size:13px;max-width:112px}
+.study-library-panel .study-reading-body {padding:20px;line-height:1.85;font-size:18px;overflow-wrap:anywhere}
+.study-library-panel .study-reading-body p {color:var(--ink);line-height:inherit}
+.study-library-panel .study-reading-body .study-detail {padding:0;border:0}
+.study-library-panel .reference-list {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.study-library-panel .reference-list span {padding:10px;color:var(--ink);background:var(--pill)}
+.study-library-panel .lab-formation-tracks {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.study-library-panel .lab-formation-tracks button {min-height:64px;padding:12px;min-width:0}
+.study-library-panel .lab-formation-detail {padding:16px;min-width:0}
+.study-library-panel .lab-formation-detail button {width:100%;min-height:48px;text-align:left;white-space:normal}
+.study-library-panel .bibleproject-section {padding:16px;border:1px solid var(--edge);background:var(--surface)}
+.study-library-panel .bibleproject-select {width:100%;min-width:0;min-height:48px;box-sizing:border-box}
+.study-library-panel .book-video-item {width:100%;min-height:64px;box-sizing:border-box}
+.study-library-panel .book-video-item>span {min-width:0;overflow-wrap:anywhere}
+.study-library-panel .study-playlists {margin-block:16px}
+.study-library-panel .study-playlists summary {min-height:44px;cursor:pointer}
+.study-library-panel .study-reading-dialog>header .eyebrow {display:none}
+.study-library-panel .study-reading-dialog>header {grid-template-columns:minmax(0,1fr) 76px}
+.study-library-panel .study-reading-body>.study-detail>.eyebrow,.study-library-panel .study-reading-body>.study-detail>h2 {display:none}

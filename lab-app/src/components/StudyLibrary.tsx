@@ -11,6 +11,7 @@ import {StudyLayerRoadmap} from "./StudyLayerRoadmap";
 import {StudyReadingScreen} from "./StudyReadingScreen";
 import {TypologyReferenceIndex} from "./TypologyReferenceIndex";
 import "./reader-study-tools.css";
+import "./studies-mobile.css";
 
 type Group="themes"|"formation"|"resources";
 const groups=[
@@ -61,7 +62,7 @@ export function StudyLibrary({completedDays,v2Game,onVideo,onReward}:{
     onClick={()=>setGroup(group===item.id?null:item.id)}>{item.label}</button>)}
   </div>
   {group==="themes"&&<>
-  <div className="study-grid">{STUDY_BLOCKS.map(b=><button key={b.id} className={"study-tile "+(selectedStudy===b.id?"selected":"")} onClick={()=>{setSelectedStudy(b.id);setNotice("");setStudyAcknowledged(false)}}><span className="lab-icon-face" aria-hidden="true"><Library size={22}/></span><strong>{b.title}</strong><small>{b.type==="conexão"?"Conexão bíblica":"Tema de estudo separado"}</small></button>)}</div><StudyReadingScreen title={selectedBlock.title} open={selectedStudy!==null} onClose={()=>setSelectedStudy(null)}><article className="study-detail"><span className="eyebrow">APROFUNDAMENTO · {selectedBlock.type==="conexão"?"CHAVE CONECTADA":"LEITURAS SEPARADAS"}</span><h2>{selectedBlock.title}</h2><p>{selectedBlock.intro}</p><h3>Leia e compare</h3><div className="reference-list">{selectedBlock.references.map(ref=><span key={ref}><BookOpen size={15}/>{ref}</span>)}</div>{selectedBlock.id==="criacao"?<CreationAndWordStudy/>:<>
+  <div className="study-grid">{STUDY_BLOCKS.map(b=><button key={b.id} className={"study-tile "+(selectedStudy===b.id?"selected":"")} onClick={()=>{setSelectedStudy(b.id);setNotice("");setStudyAcknowledged(false)}}><span className="lab-icon-face" aria-hidden="true"><Library size={22}/></span><strong>{b.title}</strong></button>)}</div><StudyReadingScreen backLabel="Voltar" title={selectedBlock.title} open={selectedStudy!==null} onClose={()=>setSelectedStudy(null)}><article className="study-detail"><span className="eyebrow">APROFUNDAMENTO · {selectedBlock.type==="conexão"?"CHAVE CONECTADA":"LEITURAS SEPARADAS"}</span><h2>{selectedBlock.title}</h2><p>{selectedBlock.intro}</p><h3>Leia e compare</h3><div className="reference-list">{selectedBlock.references.map(ref=><span key={ref}><BookOpen size={15}/>{ref}</span>)}</div>{selectedBlock.id==="criacao"?<CreationAndWordStudy/>:<>
 <div className={"study-connection-rule "+selectedBlock.type}><strong>{selectedBlock.type==="conexão"?"Conexão textual/canônica":"Exegese independente"}</strong><p>{selectedBlock.type==="conexão"?"As referências são estudadas em seus próprios contextos e unificadas somente quando a relação bíblica é demonstrável.":"As referências permanecem separadas, sem forçar uma harmonização ou um tema único."}</p></div><p className="small-caption">Roteiro temático introdutório.</p>
  </>}{v2Game&&<div className="v2-study-check" aria-label="Pontuação opcional do estudo">
   <h3>Conclusão de estudo · +15 XP</h3>{notice&&<p role="status">{notice}</p>}
@@ -81,11 +82,12 @@ export function StudyLibrary({completedDays,v2Game,onVideo,onReward}:{
    <article className="study-detail bibleproject-section">
  <span className="eyebrow">66 LIVROS · VÍDEOS EM PORTUGUÊS</span>
  <h3>Panoramas BibleProject</h3>
- <p>Assista a um panorama antes ou depois de ler. Alguns livros têm dois vídeos e outros compartilham um panorama. O bônus de XP é opcional, depende da reprodução validada e das perguntas, e nunca bloqueia a leitura ou a sequência diária.</p>
- <div className="playlist-links">
+ <p>Escolha um livro para assistir ao panorama.</p>
+ <details className="study-playlists"><summary>Playlists e fontes</summary><div className="playlist-links">
   <a href={BIBLEPROJECT_PLAYLISTS.AT} target="_blank" rel="noopener noreferrer"><Video size={20}/><span><strong>Playlist Antigo Testamento</strong><small>YouTube · 39 livros</small></span><ExternalLink size={16}/></a>
   <a href={BIBLEPROJECT_PLAYLISTS.NT} target="_blank" rel="noopener noreferrer"><Video size={20}/><span><strong>Playlist Novo Testamento</strong><small>YouTube · 27 livros</small></span><ExternalLink size={16}/></a>
  </div>
+ </details>
  <label className="video-book-label" htmlFor="bibleproject-book">Escolha o livro bíblico</label>
  <select id="bibleproject-book" className="bibleproject-select" value={selectedBook} onChange={e=>setSelectedBook(e.target.value)}>
   <optgroup label="Antigo Testamento">{OLD_TESTAMENT.map(([book])=><option key={book} value={book}>{book}</option>)}</optgroup>
