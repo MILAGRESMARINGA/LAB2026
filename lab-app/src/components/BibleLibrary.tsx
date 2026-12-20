@@ -33,7 +33,7 @@ export function BibleLibrary({signedIn,onVideo}:Props){
   {!signedIn?<a href="/leitura">Entrar para continuar</a>:error?
    <><p role="alert">{error}</p><button type="button" className="secondary-cta" onClick={()=>{setError("");setAttempt(value=>value+1)}}>Tentar novamente</button></>:
    !chapters?<p role="status">Consultando os capítulos liberados…</p>:
-   !chapters.length?<p>Ative a leitura pela <a href="/">Jornada</a> para abrir os capítulos da etapa.</p>:
+   !chapters.length?<><p>Ative a leitura pela <a href="/?tab=journey">Jornada</a> para abrir os capítulos da etapa.</p><Panoramas onVideo={onVideo}/></>:
    <ReleasedLibrary chapters={chapters} onVideo={onVideo}/>}
  </section>;
 }
@@ -110,9 +110,7 @@ function ReleasedLibrary({chapters,onVideo}:{chapters:Chapter[];onVideo:Props["o
     <Bookmark size={19}/>{isFavorite?"Salvo nos favoritos":"Salvar capítulo"}
    </button>
    <button type="button" className="bible-save-button" aria-expanded={videos} onClick={()=>setVideos(!videos)}><Video size={19}/> Panorama</button>
-   {videos&&<div className="panorama-picker"><label>Escolher panorama<select defaultValue={panorama?.url} onChange={e=>{const entry=Object.entries(BIBLEPROJECT_VIDEO_LINKS).flatMap(([book,items])=>items.map(resource=>({book,resource}))).find(item=>item.resource.url===e.target.value);if(entry)onVideo(entry.resource,entry.book)}}>
-   {Object.entries(BIBLEPROJECT_VIDEO_LINKS).map(([book,items])=><optgroup key={book} label={book}>{items.map(item=><option key={item.url} value={item.url}>{item.title}</option>)}</optgroup>)}</select></label>
-   {panorama&&<button onClick={()=>onVideo(panorama,current.book)}>Assistir ao panorama do capítulo</button>}</div>}
+   {videos&&<Panoramas current={panorama} onVideo={onVideo}/>}
    </>}/></div>
   <div className="bible-library-actions">
    <button className="secondary-cta" type="button" disabled={index===0} onClick={()=>open(chapters[index-1].id)}><ArrowLeft size={16}/> Anterior</button>
@@ -126,4 +124,14 @@ function ReleasedLibrary({chapters,onVideo}:{chapters:Chapter[];onVideo:Props["o
   </details>
   <div className="bible-study-note"><BookOpen size={18}/><span>Para registrar sua leitura, use a aba <a href="/?tab=journey">Jornada</a>.</span></div>
  </>;
+}
+
+function Panoramas({current,onVideo}:{current?:BibleProjectResource;onVideo:Props["onVideo"]}){
+ const catalog=useMemo(()=>Array.from(new Map(Object.entries(BIBLEPROJECT_VIDEO_LINKS)
+  .flatMap(([book,items])=>items.map(resource=>[resource.url,{book,resource}] as const))).values()),[]);
+ const [url,setUrl]=useState(current?.url??catalog[0]?.resource.url);
+ const selected=catalog.find(item=>item.resource.url===url);
+ return <div className="panorama-picker"><label>Escolher panorama<select value={url} onChange={event=>setUrl(event.target.value)}>
+  {catalog.map(({resource})=><option key={resource.url} value={resource.url}>{resource.title}</option>)}</select></label>
+  <button disabled={!selected} onClick={()=>selected&&onVideo(selected.resource,selected.book)}>Assistir ao panorama</button></div>;
 }

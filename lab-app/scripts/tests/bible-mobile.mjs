@@ -20,7 +20,7 @@ try{
    await expect(page.locator("#bible-chapter-select")).toHaveValue("1:2");
    await page.getByRole("button",{name:"Anterior"}).click();
    await page.getByRole("button",{name:"Panorama",exact:true}).click();
-   await page.getByRole("button",{name:"Assistir ao panorama do capítulo"}).click();
+   await page.getByRole("button",{name:"Assistir ao panorama"}).click();
    console.log("PASS",device,theme);
   }
   await page.close();

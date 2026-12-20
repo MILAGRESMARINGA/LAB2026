@@ -241,7 +241,7 @@ export function BibleReader({chapterId,libraryActions,onConfirm,onOpen,busy=fals
     <ListChecks size={16} aria-hidden="true"/> {selectedVerses===null?"Selecionar versículos":"Cancelar seleção"}
    </button>
    {libraryActions}
-   {savedHere.length>0&&<button type="button" className="reader-study-tool" aria-expanded={collectionOpen} onClick={()=>setCollectionOpen(value=>!value)}>Coleção</button>}
+   {!libraryActions&&savedHere.length>0&&<button type="button" className="reader-study-tool" aria-expanded={collectionOpen} onClick={()=>setCollectionOpen(value=>!value)}>Coleção</button>}
   </div>
   {collectionOpen&&savedHere.length>0&&<div className="reader-selection-actions">
    <strong>Versículos salvos neste capítulo</strong>
@@ -289,6 +289,7 @@ export function BibleReader({chapterId,libraryActions,onConfirm,onOpen,busy=fals
   {onConfirm&&(!journeyMode||readToEnd)&&<button className="primary-cta reader-confirm" type="button" onClick={()=>{voice.stop();onConfirm()}} disabled={busy||!readToEnd}><CheckCircle2 size={20}/>{busy?"REGISTRANDO...":"CONCLUÍ A LEITURA"} </button>}
   {verseStudy&&studyVerses.length>0&&<VerseStudy key={`${chapterId}:${edition}`} chapterId={chapterId} edition={edition} verses={studyVerses}
    initialSection={verseStudy.section} onClose={()=>setVerseStudy(null)}/>}
+  {libraryActions&&<details><summary>Coleção</summary>{savedHere.length?<div className="reader-selection-actions">{savedHere.map(number=><button key={number} onClick={()=>openVerseStudy([number],"exegesis")}>Versículo {number}</button>)}</div>:<p>Nenhum versículo salvo neste capítulo.</p>}</details>}
   {!journeyMode&&<BiblicalContextPanel chapterId={chapterId}/>}
   {!journeyMode&&edition!==OPEN_PORTUGUESE_EDITION&&<p className="reader-attribution">{editions.find(item=>item.code===edition)?.license_label}</p>}
   {!journeyMode&&<p className="reader-attribution">Falas de Jesus em vermelho conforme revisão editorial de cada tradução. A ausência de destaque não indica ausência de fala.</p>}
@@ -302,7 +303,7 @@ export function BibleReader({chapterId,libraryActions,onConfirm,onOpen,busy=fals
   {!alternatives.length&&<p className="reader-attribution">A comparação requer duas traduções disponíveis.</p>}
   {compareError&&<p role="status">{compareError}</p>}
 
-   {chapter&&<><BiblicalContextPanel chapterId={chapterId}/>{edition===OPEN_PORTUGUESE_EDITION?<EditionCredit edition={edition}/>:<p className="reader-attribution">{editions.find(item=>item.code===edition)?.license_label}</p>}<p className="reader-attribution">Falas de Jesus em vermelho conforme revisão editorial de cada tradução.</p></>}
+   {journeyMode&&chapter&&<><BiblicalContextPanel chapterId={chapterId}/>{edition===OPEN_PORTUGUESE_EDITION?<EditionCredit edition={edition}/>:<p className="reader-attribution">{editions.find(item=>item.code===edition)?.license_label}</p>}<p className="reader-attribution">Falas de Jesus em vermelho conforme revisão editorial de cada tradução.</p></>}
   </dialog>}
  </section>;
 }
