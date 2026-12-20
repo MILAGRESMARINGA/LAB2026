@@ -27,14 +27,14 @@ begin
   on conflict(user_id) do update set total_xp=excluded.total_xp,best_days=excluded.best_days;
  insert into lab_cup.prizes(owner_id,period,starts,points,readings,title) values
   (leader,'day',lab_cup.today()-1,120,1,'Medalha do dia'),(leader,'week',lab_cup.today()-7,480,4,'Baú da semana');
- insert into lab_cup.churches(id,name,verified) values(church_key,'Igreja do teste',true);
+ insert into lab_cup.churches(cnpj,id,name,verified) values('10000000000001',church_key,'Igreja do teste',true);
  insert into lab_cup.memberships(user_id,church_id,role,label) values(leader,church_key,'member','Leitor Teste');
 
  set local role authenticated;
  if public.lab_reading_community('group_create',creation)->>'id' is distinct from family::text
   or public.lab_reading_community('group_create',creation)->>'id' is distinct from family::text then raise exception 'Criação e tentativa repetida'; end if;
  perform public.lab_reading_community('group_create',jsonb_build_object('kind','independent','name','Amigos','linked',false,'request',independent));
- perform public.lab_reading_community('group_create',jsonb_build_object('kind','church','name','Célula','linked',true,'request',church_group));
+ perform public.lab_reading_community('registry_create_church_group',jsonb_build_object('leader','Líder Teste','pastor','Pastor Teste','name','Célula','linked',true,'request',church_group));
  item:=(select value from jsonb_array_elements(public.lab_reading_community('groups_home')->'groups') where value->>'id'=family::text);
  if item->>'kind' is distinct from 'family' or item->'formed' is distinct from 'false'::jsonb
   or item->>'role' is distinct from 'Líder' or item->>'member_count' is distinct from '1' then

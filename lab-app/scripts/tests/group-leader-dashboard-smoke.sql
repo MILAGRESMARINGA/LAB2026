@@ -32,14 +32,14 @@ begin
  group_key:=(public.lab_cup('church_create_reading_group',
    '{"name":"Etapa C independente","linked":false,"hierarchy":{"advisor":"  Ana Silva ","church":"","leader":"Rosa Silva"}}')->>'id')::uuid;
  reset role;
- group_data:=jsonb_build_object('group',group_key);
+ group_data:=jsonb_build_object('group',group_key,'code',(select code from lab_cup.discovery_codes where group_id=group_key));
  if not exists(select from public.reading_group_members m where (m.group_id,m.user_id,m.role)=(group_key,leader,'leader'))
  then raise exception 'O criador precisa virar líder sem se inscrever no ranking'; end if;
 
- insert into lab_cup.churches(id,name,verified) values(church_key,'Igreja de Teste da Etapa C',true);
+ insert into lab_cup.churches(cnpj,id,name,verified) values('10000000000001',church_key,'Igreja de Teste da Etapa C',true);
  insert into lab_cup.memberships(user_id,church_id,role,label) values(leader,church_key,'member','Rosa Silva');
  set local role authenticated;
- linked_group:=(public.lab_cup('church_create_reading_group','{"name":"Etapa C da igreja","linked":true}')->>'id')::uuid;
+ linked_group:=(public.lab_cup('church_create_reading_group','{"name":"Etapa C da igreja","linked":true,"hierarchy":{"leader":"Líder Teste","president":"Pastor Teste"}}')->>'id')::uuid;
  reset role;
  if not exists(select from lab_cup.teams t where (t.group_id,t.church_id)=(linked_group,church_key))
   then raise exception 'Membro comum de igreja verificada deve poder criar e liderar um grupo vinculado'; end if;

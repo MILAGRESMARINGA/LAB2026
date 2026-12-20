@@ -24,9 +24,9 @@ if(!url||!anon||!service){
    if(error)throw Error("Push receipt unavailable");
    return data as Delivery|null;
   },
-  async send(device,config){
+  async send(device,config,kind){
    await webpush.sendNotification({endpoint:device.endpoint,keys:{p256dh:device.p256dh,auth:device.auth_key}},
-    JSON.stringify({kind:"group-reading"}),{TTL:900,urgency:"high",timeout:4500,
+    JSON.stringify({kind:kind??"group-reading"}),{TTL:900,urgency:"high",timeout:4500,
      vapidDetails:{subject:"https://labgame-biblia.vercel.app",...config}});
   },
   async confirm(alert,sender){

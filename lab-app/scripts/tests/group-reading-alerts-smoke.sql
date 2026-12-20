@@ -29,9 +29,11 @@ begin
  insert into public.lab_v2_monthly_lives(user_id,month_start,used_lives) values(member,lab_cup.start_day('month'),1);
 
  perform set_config('request.jwt.claim.sub',leader::text,true);
+ insert into lab_cup.churches(cnpj,name,verified) values('17136313000174','Igreja informada',true);
+ insert into lab_cup.memberships(user_id,church_id) select leader,id from lab_cup.churches where cnpj='17136313000174';
  set local role authenticated;
- result:=public.lab_reading_community('group_wizard_create',jsonb_build_object(
-  'kind','church','linked',false,'request',grp,'name','Grupo teste','church_name','Igreja informada'));
+ result:=public.lab_reading_community('registry_create_church_group',jsonb_build_object(
+  'leader','Líder Teste','pastor','Pastor Teste','linked',true,'request',grp,'name','Grupo teste','church_name','Igreja informada'));
  if result->>'id' is distinct from grp::text then raise exception 'Criação da igreja declarada'; end if;
  perform public.lab_reading_community('group_wizard_create',jsonb_build_object(
   'kind','family','linked',false,'request',grp2,'name','Segunda família'));

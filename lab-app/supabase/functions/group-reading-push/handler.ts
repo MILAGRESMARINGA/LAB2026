@@ -1,11 +1,11 @@
 const allowedHosts=new Set(["fcm.googleapis.com","updates.push.services.mozilla.com","web.push.apple.com"]);
 const receiptPattern=/^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/i;
 export type Device={endpoint:string;p256dh:string;auth_key:string};
-export type Delivery={config:{publicKey:string;privateKey:string};devices:Device[]};
+export type Delivery={kind?:"group-invite";config:{publicKey:string;privateKey:string};devices:Device[]};
 type Dependencies={
  user:(token:string)=>Promise<string|null>;
  claim:(alert:string,sender:string)=>Promise<Delivery|null>;
- send:(device:Device,config:Delivery["config"])=>Promise<void>;
+ send:(device:Device,config:Delivery["config"],kind?:"group-invite")=>Promise<void>;
  confirm:(alert:string,sender:string)=>Promise<void>;
 };
 
@@ -39,7 +39,7 @@ export function createGroupPushHandler({user,claim,send,confirm}:Dependencies,or
    const delivery=await claim(alert,sender);
    if(!delivery)return Response.json({sent:0},{headers});
    const results=await Promise.allSettled(delivery.devices.filter(device=>validEndpoint(device.endpoint))
-    .map(device=>send(device,delivery.config)));
+    .map(device=>send(device,delivery.config,delivery.kind)));
    const sent=results.filter(value=>value.status==="fulfilled").length;
    if(sent)await confirm(alert,sender);
    return Response.json({sent},{headers});

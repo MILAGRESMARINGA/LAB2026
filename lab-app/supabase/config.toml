@@ -67,3 +67,6 @@ verify_jwt = false
 [functions.group-reading-push]
 # Both the gateway and the handler check the sender's identity.
 verify_jwt = true
+
+[functions.church-registry]
+verify_jwt = true

@@ -11,22 +11,23 @@ const kinds=[
 ] as const;
 export const groupKindLabel=(kind:GroupKind)=>kinds.find(item=>item.kind===kind)?.label??"Independente";
 
-export function CreateReadingGroup({church,onCreated,onOpen,onBack}:{
- church:string|null;onCreated:()=>void;onOpen:(id:string)=>void;onBack:()=>void;
+export function CreateReadingGroup({church,onCreated,onOpen,onBack,initialChurch=false,onLink}:{
+ initialChurch?:boolean;onLink?:()=>void;church:string|null;onCreated:()=>void;onOpen:(id:string)=>void;onBack:()=>void;
 }){
  const heading=useRef<HTMLHeadingElement>(null);
  const pending=useRef(false);
  const request=useRef<string>();
- const [kind,setKind]=useState<GroupKind>();
+ const [kind,setKind]=useState<GroupKind|undefined>(initialChurch?"church":undefined);
  const [name,setName]=useState("");
- const [churchName,setChurchName]=useState("");
+ const [leader,setLeader]=useState("");
+ const [pastor,setPastor]=useState("");
  const [created,setCreated]=useState<string>();
  const [busy,setBusy]=useState(false);
  const [error,setError]=useState("");
  const cleanName=name.trim().replace(/\s+/g," ");
- const cleanChurch=churchName.trim().replace(/\s+/g," ");
+ const cleanChurch=church??"";
  const step=created?3:kind?2:1;
- const linked=kind==="church"&&Boolean(church)&&cleanChurch.toLocaleLowerCase("pt-BR")===church?.trim().toLocaleLowerCase("pt-BR");
+ const linked=kind==="church"&&Boolean(church);
 
  useEffect(()=>{
   heading.current?.focus();
@@ -34,7 +35,7 @@ export function CreateReadingGroup({church,onCreated,onOpen,onBack}:{
  },[step]);
 
  function back(){
-  if(step===2){setKind(undefined);setError("");return}
+  if(step===2&&!initialChurch){setKind(undefined);setError("");return}
   onBack();
  }
 
@@ -44,9 +45,9 @@ export function CreateReadingGroup({church,onCreated,onOpen,onBack}:{
   pending.current=true;setBusy(true);setError("");
   try{
    request.current??=crypto.randomUUID();
-   const result=await readingCommunity<{id:string}>("group_wizard_create",{
+   const result=await readingCommunity<{id:string}>(kind==="church"?"registry_create_church_group":"group_wizard_create",{
     kind,name:cleanName,linked,request:request.current,
-    ...(kind==="church"?{church_name:cleanChurch}:{}),
+    ...(kind==="church"?{leader:leader.trim(),pastor:pastor.trim()}:{}),
    });
    setCreated(result.id);onCreated();
   }catch(e){setError(e instanceof Error?e.message:"Não foi possível criar o grupo. Tente novamente.")}
@@ -84,17 +85,18 @@ export function CreateReadingGroup({church,onCreated,onOpen,onBack}:{
     </div>
     {kind==="church"&&<div className="access-field">
      <label htmlFor="group-wizard-church">Igreja</label>
-     <input id="group-wizard-church" value={churchName} list={church?"group-my-church":undefined}
-      onChange={e=>{setChurchName(e.target.value);request.current=undefined}} required minLength={2} maxLength={100} disabled={busy}/>
-     {church&&<datalist id="group-my-church"><option value={church}/></datalist>}
+     <input id="group-wizard-church" value={cleanChurch} readOnly/>
+     {!church&&<button type="button" onClick={onLink}>Vincular minha igreja</button>}
+     <label>Líder<input required minLength={2} maxLength={120} value={leader} onChange={e=>setLeader(e.target.value)}/></label>
+     <label>Pastor<input required minLength={2} maxLength={120} value={pastor} onChange={e=>setPastor(e.target.value)}/></label>
     </div>}
     {error&&<p className="access-feedback" role="alert">{error}</p>}
-    <button type="submit" className="access-primary" disabled={busy||cleanName.length<2||(kind==="church"&&cleanChurch.length<2)}>
+    <button type="submit" className="access-primary" disabled={busy||cleanName.length<2||(kind==="church"&&(!church||leader.trim().length<2||pastor.trim().length<2))}>
      {busy?"Criando…":"Concluir e criar grupo"}<ArrowRight size={20} aria-hidden="true"/>
     </button>
    </form>:<div className="group-type-options">
     {kinds.map(({kind:item,label,detail,Icon})=><button type="button" key={item} className="access-secondary group-type-card" onClick={()=>{
-     setKind(item);setChurchName(item==="church"?church??"":"");request.current=undefined;
+     setKind(item);request.current=undefined;
     }}><Icon aria-hidden="true"/><span><strong>{label}</strong><small>{detail}</small></span></button>)}
    </div>}
   </div>

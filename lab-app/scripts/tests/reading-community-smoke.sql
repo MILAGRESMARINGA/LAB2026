@@ -15,7 +15,7 @@ declare
  at_time timestamptz:=lab_cup.today()::timestamp at time zone 'America/Sao_Paulo';
 begin
  insert into auth.users(id) values(l1),(l2),(l3),(coleader),(reader),(applicant),(outsider);
- insert into lab_cup.churches(id,name,verified) values(c1,'Igreja Teste Um',true),(c2,'Igreja Teste Dois',true);
+ insert into lab_cup.churches(cnpj,id,name,verified) values('10000000000001',c1,'Igreja Teste Um',true),('10000000000002',c2,'Igreja Teste Dois',true);
  insert into lab_cup.memberships(user_id,church_id,role)
  values(l1,c1,'pastor'),(l2,c1,'leader'),(l3,c2,'leader'),(coleader,c1,'member');
  insert into public.reading_groups(id,name,owner_id,independent_open)
@@ -53,8 +53,8 @@ begin
 
  answer:=public.lab_reading_community('search','{"name":"esperanca igreja teste"}');
  if answer->0->>'name'<>'PG Esperança' then raise exception 'Busca sem acentuação falhou: %',answer; end if;
- perform public.lab_reading_community('request',jsonb_build_object('group',i1));
- perform public.lab_reading_community('request',jsonb_build_object('group',i2));
+ perform public.lab_reading_community('request',jsonb_build_object('code',(select code from lab_cup.discovery_codes where group_id=i1),'group',i1));
+ perform public.lab_reading_community('request',jsonb_build_object('code',(select code from lab_cup.discovery_codes where group_id=i2),'group',i2));
  begin
   perform public.lab_reading_community('requests',jsonb_build_object('group',i1));
   raise exception 'Leitor abriu pedidos de liderança';

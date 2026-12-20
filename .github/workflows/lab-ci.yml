@@ -101,7 +101,7 @@ jobs:
       - name: Type-check study generation Edge Function without secrets
         run: deno check supabase/functions/study-generate/index.ts
       - name: Type-check reading alerts Edge Function without secrets
-        run: deno check --node-modules-dir=none supabase/functions/group-reading-push/index.ts
+        run: deno check --node-modules-dir=none supabase/functions/group-reading-push/index.ts supabase/functions/church-registry/index.ts
 
   v2-postgres:
     name: V2 isolated PostgreSQL ${{ matrix.postgres }} integration and RLS
@@ -205,6 +205,8 @@ jobs:
         run: cat scripts/tests/simplified-groups-smoke.sql | docker exec -i supabase_db_labgame-free-ci psql -U postgres -d postgres -v ON_ERROR_STOP=1
       - name: Verify group rosters, reading alert privacy and daily quota
         run: cat scripts/tests/group-reading-alerts-smoke.sql | docker exec -i supabase_db_labgame-free-ci psql -U postgres -d postgres -v ON_ERROR_STOP=1
+      - name: Verify church registry, discovery privacy and invitation consent
+        run: cat scripts/tests/church-group-discovery-smoke.sql | docker exec -i supabase_db_labgame-free-ci psql -U postgres -d postgres -v ON_ERROR_STOP=1
       - name: Exercise two real local Auth sessions and RLS
         env:
           LAB_SUPABASE_LOCAL_ENV_FILE: /tmp/labgame-supabase-ci.env

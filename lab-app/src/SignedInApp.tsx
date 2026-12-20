@@ -1,3 +1,6 @@
+import {ChurchJourney} from "./components/ChurchJourney";
+import {readingCommunity} from "./features/reading-community";
+import {hasCupInvite} from "./features/cup";
 import {StudyLibrary} from "./components/StudyLibrary";
 import {DailyJourneyStudy} from "./components/FirstWeekStudies";
 import {createNextGamePlan} from "./domain/game-plan-next";
@@ -172,6 +175,21 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
  const studyPlan=useMemo(()=>v2Enabled?createNextGamePlan(studyPlanLength).stages:plan,[v2Enabled,studyPlanLength]);
  const openDailyStudy=(day:number)=>{goTab("studies");setStudyDay(day)};
 
+ const [openingGroup,setOpeningGroup]=useState<string>();
+ const [intro,setIntro]=useState<"ask"|"church">();
+ const [introError,setIntroError]=useState("");
+ useEffect(()=>{let live=true;setIntro(undefined);
+  const linked=hasCupInvite();
+  void readingCommunity<boolean>("registry_intro").then(async show=>{
+   if(!live||!show)return;
+   if(linked)await readingCommunity("registry_dismiss_intro");else setIntro("ask");
+  }).catch(()=>undefined);return()=>{live=false};
+ },[user.id]);
+ if(!passwordRecoveryMode&&intro)return <div data-theme={theme} className="game-app"><main className="game-content">
+ {intro==="ask"?<section className="cup community-card"><h1>Você frequenta ou é membro de uma igreja?</h1><div className="community-actions">
+ <button className="cup-primary" onClick={()=>setIntro("church")}>Sim</button>
+ <button onClick={()=>void readingCommunity("registry_dismiss_intro").then(()=>setIntro(undefined)).catch(()=>setIntroError("Tente novamente."))}>Não</button></div>{introError&&<p role="alert">{introError}</p>}</section>
+ :<ChurchJourney onChanged={()=>refreshCommunity(n=>n+1)} onClose={()=>{setIntro(undefined);goTab("groups")}} onOpen={id=>{setOpeningGroup(id);setIntro(undefined);goTab("groups")}}/>}</main></div>;
  if(passwordRecoveryMode&&user)return <div className="password-recovery-mask">
    <form className="password-recovery-modal" aria-label="Criar nova senha" onSubmit={e=>{e.preventDefault();void changePassword()}}>
     <span className="eyebrow">SEGURANÇA DA CONTA</span>
@@ -226,7 +244,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
     {simulation?<PublicRanking/>:<ReadingRankings key={communityRevision} onGroups={()=>goTab("groups")}/>}
    </section>}
    {tab==="groups"&&<section className="group-tab-content">
-    <ReadingGroups revision={communityRevision} joined={joinedGroup} onChanged={()=>refreshCommunity(n=>n+1)}
+    <ReadingGroups openingGroup={openingGroup} onOpened={()=>setOpeningGroup(undefined)} revision={communityRevision} joined={joinedGroup} onChanged={()=>refreshCommunity(n=>n+1)}
      onRead={()=>goTab("journey")} onLeave={leaveGroup}/>
    </section>}
    {tab==="profile"&&showPerformance&&<section className="game-panel"><ReaderPerformancePanel onBack={()=>setShowPerformance(false)}/></section>}

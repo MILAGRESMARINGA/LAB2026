@@ -11,13 +11,13 @@ export function GroupRequests({group,onChange}:{group:string;onChange?:()=>void}
  const [error,setError]=useState("");
  const [notice,setNotice]=useState("");
  useEffect(()=>{
-  if(!open)return;
+
   let live=true;
   setRequests(undefined);setError("");
   void readingCommunity<GroupRequest[]>("requests",{group}).then(items=>{if(live)setRequests(items)})
    .catch(e=>{if(live)setError(describe(e))});
   return()=>{live=false};
- },[group,open,retry]);
+ },[group,retry]);
  async function review(reader:string,approve:boolean){
   if(busy)return;
   setBusy(true);setError("");setNotice("");
@@ -28,7 +28,7 @@ export function GroupRequests({group,onChange}:{group:string;onChange?:()=>void}
   }catch(e){setError(describe(e))}finally{setBusy(false)}
  }
  return <div className="cup-stack">
-  <button type="button" aria-expanded={open} onClick={()=>setOpen(v=>!v)}>Pedidos para entrar</button>
+  <button type="button" aria-expanded={open} onClick={()=>setOpen(v=>!v)}>Pedidos pendentes{requests?` (${requests.length===30?"30+":requests.length})`:""}</button>
   {open&&<>
    {notice&&<p role="status">{notice}</p>}
    {error&&<><p role="alert">{error}</p><button type="button" onClick={()=>reload(n=>n+1)}>Atualizar pedidos</button></>}
@@ -36,7 +36,7 @@ export function GroupRequests({group,onChange}:{group:string;onChange?:()=>void}
    {requests?.length===0&&<p>Nenhum pedido aguardando resposta.</p>}
    {requests?.map(p=><div className="community-search-result" key={p.reader}><strong>{p.name}</strong>
     <div className="community-actions">
-     <button type="button" disabled={busy} onClick={()=>void review(p.reader,true)}>Aceitar pedido</button>
+     <button type="button" disabled={busy} onClick={()=>void review(p.reader,true)}>Aprovar pedido</button>
      <button type="button" disabled={busy} onClick={()=>void review(p.reader,false)}>Recusar pedido</button>
     </div>
    </div>)}

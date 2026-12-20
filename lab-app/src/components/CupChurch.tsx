@@ -1,11 +1,11 @@
+import {CreateReadingGroup} from "./CreateReadingGroup";
+import {ChurchJourney} from "./ChurchJourney";
 import {useEffect,useRef,useState} from "react";
 import type {ReactNode} from "react";
 import {setGCCompetition} from "../features/lab-game";
 import {cup} from "../features/cup";
 import {readingGroupInviteLinks} from "../features/reading-group-invite";
 import {GroupRequests} from "./ReadingGroups";
-import {GroupHierarchyFields} from "./GroupLeaderDashboard";
-import type {GroupHierarchy} from "../features/group-dashboard";
 import "./cup-church.css";
 
 const roles={pastor:"Pastor ou gestor",coordinator:"Coordenador",leader:"Líder de grupo",member:"Participante"};
@@ -87,18 +87,7 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
  const [revision,setRevision]=useState(0);
  const [tab,setTab]=useState(initialTab);
  const [focusedGroup,setFocusedGroup]=useState(initialGroup);
- const [linked,setLinked]=useState(false);
- const [hierarchy,setHierarchy]=useState<GroupHierarchy>({});
- const [search,setSearch]=useState("");
- const [churchName,setChurchName]=useState("");
- const [results,setResults]=useState<ChurchResult[]>();
- const [label,setLabel]=useState("");
- const [city,setCity]=useState("");
- const [state,setState]=useState("PR");
- const [neighborhood,setNeighborhood]=useState("");
- const [pastorName,setPastorName]=useState("");
- const [address,setAddress]=useState("");
- const [names,setNames]=useState("");
+ const [registering,setRegistering]=useState(false);
  const [filter,setFilter]=useState("");
  const [shares,setShares]=useState<Record<string,Share>>({});
  const [copyFeedback,setCopyFeedback]=useState<{token:string;message:string;copied:boolean}>();
@@ -119,8 +108,8 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
   if(confirmText&&!window.confirm(confirmText))return;
   void run(async()=>{
    await cup("church_"+action,data);
-   if(action==="create"||action==="create_reading_group"){setNames("");setHierarchy({});setTab("groups")}
-   if(action==="leave"){setTab("church");setResults(undefined)}
+   if(action==="create"||action==="create_reading_group"){setTab("groups")}
+   if(action==="leave"){setTab("church")}
    setShares({});setCopyFeedback(undefined);setNotice(message);setFilter("");setHome(undefined);setRevision(n=>n+1);onChange();
   });
  }
@@ -266,23 +255,7 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
     <option value="remove">Remover da igreja</option>
    </select></label>}</>;
  }
- function request(target:string){
-  apply("request",{target,label},"Pedido de ingresso enviado à igreja.",
-   "Você autoriza registrar seu vínculo religioso e compartilhar seu nome de apresentação com a gestão desta igreja?");
- }
- const ownerConsent="Você tem autorização para cadastrar e administrar esta igreja no LABGAME? O cadastro aparecerá na busca de igrejas.";
- const registration=<details><summary>{home.pending_registration?"Preencher dados do cadastro":"Cadastrar uma igreja"}</summary>
-  <p>Quem cadastra a igreja assume a administração no LABGAME. Se a igreja já estiver na busca, solicite ingresso ou fale com o suporte.</p>
-  <label>Seu nome de apresentação<input maxLength={60} value={label} onChange={e=>setLabel(e.target.value)}/></label>
-  <label>Nome oficial da igreja<input maxLength={100} value={churchName} onChange={e=>setChurchName(e.target.value)}/></label>
-  <label>Cidade<input maxLength={80} value={city} onChange={e=>setCity(e.target.value)}/></label>
-  <label>UF<input maxLength={2} value={state} onChange={e=>setState(e.target.value.toUpperCase())}/></label>
-  <label>Bairro<input maxLength={80} value={neighborhood} onChange={e=>setNeighborhood(e.target.value)}/></label>
-  <label>Pastor responsável<input maxLength={80} value={pastorName} onChange={e=>setPastorName(e.target.value)}/></label>
-  <label>Endereço da congregação (opcional)<input maxLength={160} value={address} onChange={e=>setAddress(e.target.value)}/></label>
-  <button type="button" className="cup-primary" disabled={label.trim().length<2||churchName.trim().length<2||city.trim().length<2||state.trim().length!==2||neighborhood.trim().length<2||pastorName.trim().length<2}
-   onClick={()=>apply("register",{name:churchName,label,city,state,neighborhood,pastor:pastorName,address,consent:true},"Igreja cadastrada. Você é o administrador no LABGAME.",ownerConsent)}>Cadastrar igreja</button>
- </details>;
+ if(registering)return <ChurchJourney onClose={()=>setRegistering(false)} onChanged={()=>{setRevision(n=>n+1);onChange()}} onOpen={id=>{setRegistering(false);setFocusedGroup(id);setTab("groups")}}/>;
  const navigation=<label>Igreja e grupos de leitura
   <select value={tab} onChange={e=>{setTab(e.target.value);setFocusedGroup(undefined);setFilter("");setError("");setNotice("")}}>
    <option value="church">Minha igreja</option>
@@ -318,47 +291,10 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
     {queue.length>0&&<button className="cup-primary" type="button" onClick={()=>setTab("requests")}>Ver pedidos ({queue.length})</button>}
     {pastor&&<p>Peça ao membro que aceite receber uma função em Minha igreja. Confira o código pessoal com ele por um canal conhecido. Em Membros e funções, nomeie coordenadores e indique pastores à aprovação do administrador master. Em Grupos que administro, atribua os grupos e transfira a liderança para membros aprovados.</p>}
     {home.responsible?<p>Para trocar o administrador, fale com o <a href="https://wa.me/5544998186163" target="_blank" rel="noreferrer noopener">suporte LABGAME</a>.</p>:<button type="button" onClick={()=>apply("leave",{},"Você saiu da igreja.","Sair desta igreja? Os vínculos de grupos são separados.")}>Sair da igreja</button>}</>:
-    home.pending&&home.pending_registration?<><h2>{home.pending}</h2>
-     <p>Você já enviou os dados desta igreja. Confirme o cadastro para torná-la visível na busca e assumir a administração.</p>
-     <button type="button" className="cup-primary" onClick={()=>apply("register_pending",{consent:true},"Igreja cadastrada. Você é o administrador no LABGAME.",ownerConsent)}>Concluir cadastro da igreja</button>
-     {registration}
-     <button type="button" onClick={()=>apply("cancel",{},"Cadastro pendente cancelado.")}>Cancelar cadastro pendente</button>
-    </>:
-    home.pending?<><p>Aguardando aprovação de {home.pending}.</p><p>Informe o protocolo <strong>{home.protocol}</strong> ao gestor ou à administração do LABGAME por um canal conhecido.</p><button type="button" onClick={()=>apply("cancel",{},"Pedido cancelado.")}>Cancelar solicitação</button></>:
-    <>
-     <p>Encontre a sua igreja pelo nome ou pela cidade. A gestão da igreja aprova seu ingresso.</p>
-     <label>Nome de apresentação<input maxLength={60} value={label} onChange={e=>setLabel(e.target.value)}/></label>
-     <label>Nome da igreja ou cidade<input maxLength={100} value={search} placeholder="Ex. CIA Maringá" onChange={e=>{setSearch(e.target.value);setResults(undefined)}}/></label>
-     <button type="button" className="cup-primary" disabled={search.trim().length<2} onClick={()=>void run(async()=>setResults(await cup<ChurchResult[]>("church_find",{name:search})))}>Localizar igreja</button>
-     {results&&<>
-      {label.trim().length<2&&<p>Preencha seu nome para solicitar o vínculo.</p>}
-      <Pages items={results} empty="Nenhuma igreja encontrada. Tente parte do nome." render={c=><><strong>{c.name}</strong><small>{[c.city,c.state,c.neighborhood,c.pastor&&"Pr. "+c.pastor].filter(Boolean).join(" · ")}</small>
-       <button type="button" disabled={label.trim().length<2} onClick={()=>request(c.id)}>Solicitar ingresso</button></>}/>
-     </>}
-     {home.direct_registration&&registration}
-    </>)}
-   {tab==="create"&&home.reading_groups_enabled&&<>
-    <h2>Criar grupo de leitura</h2>
-    <fieldset><legend>Tipo de grupo</legend>
-     <label><input type="radio" name="reading-group-type" checked={!linked} onChange={()=>setLinked(false)}/>Grupo independente</label>
-     <p>Para amigos, família ou um ministério, como o Connect. Você pode criar vários.</p>
-     <label><input type="radio" name="reading-group-type" checked={linked} onChange={()=>setLinked(true)}/>Grupo da igreja</label>
-     <p>{home.church?"O grupo ficará vinculado a "+home.church+".":"Entre em uma igreja verificada para criar um grupo vinculado."} Cada pessoa pode participar de um grupo vinculado à igreja.</p>
-    </fieldset>
-    {linked&&!home.church&&<button type="button" onClick={()=>setTab("church")}>Abrir Minha igreja</button>}
-    <label>Nome do grupo<input value={names} onChange={event=>setNames(event.target.value)} maxLength={100} placeholder={linked?"O Caminho":"Connect"}/></label>
-    <details><summary>Hierarquia do grupo (opcional)</summary><GroupHierarchyFields value={hierarchy} onChange={setHierarchy}/></details>
-    <button className="cup-primary" type="button" disabled={names.trim().length<2||(linked&&!home.church)}
-     onClick={()=>apply("create_reading_group",{name:names,linked,hierarchy},"Grupo criado. Abra o Painel do Líder para acompanhar seus leitores.")}>Criar grupo</button>
-   </>}
-   {tab==="create"&&!home.reading_groups_enabled&&!canCreate&&<p>O cadastro de grupos estará disponível após a atualização da comunidade.</p>}
-   {tab==="create"&&!home.reading_groups_enabled&&canCreate&&<>
-    <label>{pastor?"Nomes dos grupos, um por linha (até 250)":"Nome do grupo"}
-     <textarea rows={pastor?5:2} maxLength={pastor?25250:100} value={names} onChange={e=>setNames(e.target.value)} placeholder="GC O Caminho"/>
-    </label>
-    <p>{pastor?"Criados em sua igreja. Depois transfira a liderança em Grupos que administro.":"Seu grupo será vinculado à sua igreja. Depois, compartilhe o convite pelo WhatsApp ou Telegram."}</p>
-    <button className="cup-primary" type="button" disabled={!names.trim()} onClick={()=>apply("create",{names:names.split(/\r?\n/).map(n=>n.trim()).filter(Boolean)},"Cadastro concluído.")}>Criar {pastor?"grupos":"grupo"}</button>
-   </>}
+    <><button type="button" className="cup-primary" onClick={()=>setRegistering(true)}>Vincular igreja ou congregação</button>
+    {home.pending&&<button onClick={()=>apply("cancel",{},"Pedido cancelado.")}>Cancelar pedido anterior</button>}</>)}
+   {tab==="create"&&<CreateReadingGroup church={home.church} onLink={()=>setRegistering(true)} onBack={()=>setTab("groups")}
+    onCreated={()=>{setRevision(n=>n+1);onChange()}} onOpen={id=>{setFocusedGroup(id);setTab("groups")}}/>}
    {(tab==="groups"||tab==="members")&&<label>Buscar por nome<input type="search" value={filter} onChange={e=>{setFocusedGroup(undefined);setFilter(e.target.value)}}/></label>}
    {tab==="groups"&&<>
     {focusedGroup&&<button type="button" onClick={()=>setFocusedGroup(undefined)}>Ver todos os grupos que administro</button>}

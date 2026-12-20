@@ -1,3 +1,4 @@
+import {DiscoverySettings,PeopleSearch} from "./GroupDiscovery";
 import {useEffect,useRef,useState,type FormEvent} from "react";
 import {BadgeCheck,BarChart3,ChevronLeft,Download,Settings,Share2,TrendingUp,Users} from "lucide-react";
 import {readingCommunity,type GroupRosterPerson,type WorkspaceGroup} from "../features/reading-community";
@@ -230,6 +231,7 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
    {area==="participants"&&<>
     <section className="leader-section">
      <GroupInviteActions group={group.id} name={report.name} primaryOnly/>
+     <PeopleSearch group={group.id}/>
      <GroupRequests group={group.id} onChange={onChanged}/>
     </section>
     <GroupReaders group={group.id} revision={revision} actions={reader=>{
@@ -247,6 +249,7 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
    </>}
    {area==="settings"&&<section className="leader-section">
     <h2>Configurações</h2>
+    <DiscoverySettings group={group.id} church={group.kind==="church"}/>
     <form onSubmit={rename}>
      <label>Nome do grupo <input value={name} required minLength={2} maxLength={100} onChange={e=>setName(e.target.value)}/></label>
      <button type="submit" disabled={busy||name.trim().length<2||name.trim()===report.name}>Salvar nome</button>
