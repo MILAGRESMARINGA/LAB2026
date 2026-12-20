@@ -41,7 +41,7 @@ describe("alertas de leitura dos grupos",()=>{
   const {handler,claim,send,confirm}=fixture();
   expect(await (await handler(request("signed-user"))).json()).toEqual({sent:1});
   expect(claim).toHaveBeenCalledWith(alert,"reader-a");
-  expect(send.mock.calls).toEqual([[good,config]]);
+  expect(send.mock.calls).toEqual([[good,config,undefined]]);
   expect(confirm.mock.calls).toEqual([[alert,"reader-a"]]);
  });
  it("deixa o aviso interno como alternativa se nenhum push for aceito",async()=>{

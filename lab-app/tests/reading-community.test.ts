@@ -91,7 +91,7 @@ it("mostra cada grupo uma vez e libera convites, pedidos e configurações só d
    name:"GC um",official:false,member_count:3,hierarchy:{},participants:[],members:[],
    trend:[],day:0,week:0,month:0,previous_week:0,previous_month:0,active:0,inactive:3,consistency:0,
   };
-  if(action==="group_roster")return [];
+  if(["group_roster","discover_inbox","requests"].includes(action))return [];
   return {church:"Minha Igreja",groups:[
    {id:"lead",name:"GC um",kind:"church",role:"Colíder",can_invite:true,is_member:true,member_count:3,formed:true,week:49},
    {id:"member",name:"Família",kind:"family",role:"Participante",can_invite:false,is_member:true,member_count:3,formed:true,week:null},
@@ -104,7 +104,7 @@ it("mostra cada grupo uma vez e libera convites, pedidos e configurações só d
  expect(rpc).toHaveBeenCalledWith("group_report",{group:"lead"});
  await click("Participantes");
  expect(element.textContent).toContain("Convidar pelo WhatsApp");
- expect(element.textContent).toContain("Pedidos para entrar");
+ expect(element.textContent).toContain("Pedidos pendentes");
  await act(async()=>element.querySelector<HTMLButtonElement>('button[aria-label="Configurações"]')?.click());
  expect(element.textContent).toContain("Hierarquia opcional");
  expect(element.textContent).not.toContain("Excluir grupo");
@@ -155,7 +155,7 @@ it("lista grupos da igreja e independentes no ranking e abre o independente",asy
 it("mostra leitura, pontuação e saída discreta para participante, sem gestão",async()=>{
  const reader={id:"member",name:"Família",kind:"family",role:"Participante",can_invite:false,
   is_member:true,member_count:3,formed:true,week:null};
- rpc.mockImplementation(async action=>action==="group_roster"?
+ rpc.mockImplementation(async action=>action==="discover_inbox"?[]:action==="group_roster"?
   [{id:"reader",name:"Lia Costa",role:"Participante",read_today:true,days:3,mine:true,lives:2,xp:120}]:
   {church:null,groups:[reader]});
  await act(async()=>root.render(createElement(ReadingGroups,workspaceProps)));

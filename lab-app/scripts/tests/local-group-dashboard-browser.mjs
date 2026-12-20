@@ -53,12 +53,19 @@ try{
     let freshGroup;
     let whatsappUrl;
     let dismissed=false;
+    let answered=false;
+    let locationData;
     let edgeCalled=false;
     await page.route("https://wa.me/**",route=>{whatsappUrl=route.request().url();return route.abort()});
     await page.route("**/functions/v1/group-reading-push",route=>{
      edgeCalled=true;
      assert.equal(route.request().postDataJSON()?.alert,alertId);
      return route.fulfill({json:{sent:0},headers:{"access-control-allow-origin":"*"}});
+    });
+    await page.route("**/functions/v1/church-registry",route=>{
+     const {kind}=route.request().postDataJSON();
+     const address={cep:"87010000",street:"Rua das Flores",district:"Centro",number:"12",city:"Maringá",state:"PR"};
+     return route.fulfill({json:kind==="cnpj"?{...address,trade:"Igreja Esperança",legal:"Associação Esperança",branches:[]}:address});
     });
     page.on("pageerror",error=>runtimeErrors.push(error.message));
     await page.route("**/rest/v1/rpc/lab_reading_community",async route=>{
@@ -69,7 +76,16 @@ try{
      calls.push([action,params]);
      let data;
      if(action==="groups_list")data={church:"Igreja da Teste",groups:freshGroup?[group,freshGroup]:[group]};
-     if(action==="group_wizard_create"){
+     if(action==="discover_inbox")data=manages||answered?[]:[{id:"inbox-ticket",group:"Grupo de Rosa",sender:"Rosa Silva"}];
+     if(action==="discover_respond"){assert.equal(params.invite,"inbox-ticket");answered=true;data=true}
+     if(action==="registry_link"){locationData=params;data={church:"Igreja Esperança"}}
+     if(action==="discover_local_groups"||action==="search")data=[{id:"public-group",name:"GC Esperança",kind:"church",church:"Igreja Esperança",leader:"Rosa Silva",status:null}];
+     if(action==="request")data={state:"pending"};
+     if(action==="discover_people")data=[{id:"new-reader",name:"Ana Lima",alias:"Aninha"}];
+     if(action==="discover_invite_person"){assert.equal(params.reader,"new-reader");data={id:alertId}}
+
+     if(action==="discover_settings")data={code:"ABCDEF",visible:false};
+     if(action==="registry_create_church_group"){
       freshGroup={...group,id:newGroupId,name:params.name,kind:params.kind,member_count:1,formed:false,official:false,role:"Líder",can_invite:true,week:0};
       data={id:newGroupId};
      }
@@ -96,6 +112,41 @@ try{
     await checkWidth(page);
     await shot(page,device,`lista-${role}`);
     if(manages)await expect(list.getByText("77,1% de leitura na semana")).toBeVisible();
+    if(!manages){
+     await expect(page.getByRole("heading",{name:"Convites recebidos"})).toBeVisible();
+     await page.getByRole("button",{name:device==="Pixel 7"?"Aceitar":"Recusar",exact:true}).tap();
+     await expect(page.getByRole("heading",{name:"Convites recebidos"})).toHaveCount(0);
+     await page.getByRole("button",{name:"Encontrar grupo"}).tap();
+     for(const term of ["A3B2C1","Esperança"]){
+      await page.getByLabel("Nome do grupo, igreja, congregação ou código").fill(term);
+      await page.getByRole("button",{name:"Buscar",exact:true}).tap();
+      await page.getByRole("button",{name:"Solicitar entrada"}).tap();
+      await expect(page.getByText("Aguardando aprovação")).toBeVisible();
+     }
+     for(const branch of [false,true]){
+      await page.getByRole("button",{name:"Igreja ou congregação"}).tap();
+      await page.getByLabel("CNPJ").fill("17136313000174");
+      await page.getByRole("button",{name:"Consultar CNPJ"}).tap();
+      await expect(page.getByText("Associação Esperança")).toBeVisible();
+      await page.getByRole("button",{name:"Sim",exact:true}).tap();
+      if(branch){
+       await page.getByRole("button",{name:"Não, frequento outro local"}).tap();
+       await page.getByLabel("CEP").fill("87010000");
+       await expect(page.getByText(/Rua das Flores/)).toBeVisible();
+       await page.getByLabel("Número").fill("42");
+       await page.getByLabel("Apelido da congregação").fill("Zona Oito");
+       await page.getByRole("button",{name:"Vincular congregação"}).tap();
+      }else await page.getByRole("button",{name:"Sim, frequento aqui"}).tap();
+      await expect(page.getByText("Etapa 3 de 3")).toBeVisible();
+      assert.equal(locationData.key,"17136313000174");
+      assert.equal(branch?locationData.nickname:locationData.branch,branch?"Zona Oito":null);
+      await page.getByRole("button",{name:"Entrar em um grupo existente"}).tap();
+      await expect(page.getByText("GC Esperança",{exact:true})).toBeVisible();
+      await checkWidth(page);
+      await shot(page,device,branch?"congregacao":"sede");
+      await page.getByRole("button",{name:"Concluir",exact:true}).tap();
+     }
+    }
     await list.getByRole("button",{name:report.name,exact:true}).tap();
 
     if(!manages){
@@ -123,14 +174,16 @@ try{
      await expect(wizard.getByText("Etapa 2 de 3")).toBeVisible();
      await expect(wizard.getByLabel("Igreja",{exact:true})).toHaveValue("Igreja da Teste");
      await expect(wizard.getByText("Hierarquia",{exact:false})).toHaveCount(0);
+     await wizard.getByLabel("Líder",{exact:true}).fill("Rosa Silva");
+     await wizard.getByLabel("Pastor",{exact:true}).fill("Pastor Costa");
      await wizard.getByLabel("Nome do grupo").fill("GC da Esperança");
      await wizard.getByRole("button",{name:"Concluir e criar grupo"}).tap();
      await expect(wizard.getByText("Etapa 3 de 3")).toBeVisible();
      await expect(wizard.getByRole("progressbar")).toHaveAttribute("aria-valuenow","3");
      await expect(wizard.getByRole("heading",{name:"Grupo criado!"})).toBeVisible();
-     const creation=calls.find(([action])=>action==="group_wizard_create")?.[1];
+     const creation=calls.find(([action])=>action==="registry_create_church_group")?.[1];
      assert.ok(creation?.request);
-     assert.deepEqual(creation,{kind:"church",name:"GC da Esperança",linked:true,church_name:"Igreja da Teste",request:creation.request});
+     assert.deepEqual(creation,{kind:"church",name:"GC da Esperança",linked:true,leader:"Rosa Silva",pastor:"Pastor Costa",request:creation.request});
      await expect(wizard.getByRole("button",{name:"Ir para o grupo"})).toBeVisible();
      await shot(page,device,"criar-concluido");
      await wizard.getByRole("button",{name:"Convidar pelo WhatsApp"}).tap();
@@ -140,6 +193,12 @@ try{
      assert.ok(message.includes(inviteToken));
     }else{
      const panel=page.getByRole("region",{name:"Painel do Líder",exact:true});
+     await panel.locator("summary",{hasText:"Buscar e convidar pessoa"}).tap();
+     await panel.getByLabel("Nome, apelido ou celular").fill("Aninha");
+     await panel.getByRole("button",{name:"Buscar pessoa"}).tap();
+     await expect(panel.getByText("Ana Lima",{exact:true})).toBeVisible();
+     await panel.getByRole("button",{name:"Convidar",exact:true}).tap();
+     await expect(panel.getByText("Convite enviado.")).toBeVisible();
      const nav=panel.getByRole("group",{name:"Áreas do grupo"});
      await expect(nav.getByRole("button")).toHaveCount(2);
      await expect(panel.getByRole("button",{name:"Configurações"})).toBeVisible();
@@ -155,9 +214,9 @@ try{
      await nav.getByRole("button",{name:"Participantes",exact:true}).tap();
      await expect(panel.getByRole("button",{name:"Convidar pelo WhatsApp"})).toBeVisible();
      await expect(panel.getByRole("button",{name:"Gerar imagem para WhatsApp"})).toHaveCount(0);
-     await panel.getByRole("button",{name:"Pedidos para entrar"}).tap();
+     await panel.getByRole("button",{name:/Pedidos pendentes/}).tap();
      await expect(panel.getByText("Davi Costa",{exact:true})).toBeVisible();
-     await expect(panel.getByRole("button",{name:"Aceitar pedido"})).toBeVisible();
+     await expect(panel.getByRole("button",{name:"Aprovar pedido"})).toBeVisible();
      await expect(panel.getByRole("button",{name:"Recusar pedido"})).toBeVisible();
      await panel.locator('summary[aria-label="Ações de Lia Souza"]').tap();
      await expect(panel.getByRole("button",{name:"Remover do grupo"})).toBeVisible();

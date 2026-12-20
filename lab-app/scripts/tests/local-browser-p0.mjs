@@ -60,11 +60,13 @@ async function checkMobileDock(page,selected){
  assert.ok(current&&states.every(item=>item.active||item.background!==current.background),
   "Touch or hover on a neighbor should never show a second active tab");
 }
+const seenChurchIntro=new Set();
 async function enter(page,address){
  await page.goto("http://127.0.0.1:5173/?tab=profile",{waitUntil:"domcontentloaded"});
  await page.getByLabel("CPF ou e-mail",{exact:true}).fill(address);
  await page.getByLabel("Senha",{exact:true}).fill(password);
  await page.getByRole("button",{name:"Entrar no LABGAME"}).click();
+ if(!seenChurchIntro.has(address)){await page.getByRole("heading",{name:"Você frequenta ou é membro de uma igreja?"}).waitFor();await page.getByRole("button",{name:"Não",exact:true}).click();seenChurchIntro.add(address)}
  await page.getByText(address,{exact:true}).waitFor();
 }
 async function checkPublicRanking(page){

@@ -44,7 +44,7 @@ begin
  insert into auth.users(id) values(a),(b);
  insert into lab_cup.players(user_id,alias,country,joined_at)
  values (a,'Prêmio A','BR',now()-interval '120 days'),(b,'Prêmio B','BR',now()-interval '120 days');
- insert into lab_cup.churches(id,name,verified) values(ch,'Prêmios '||ch::text,true);
+ insert into lab_cup.churches(cnpj,id,name,verified) values('10000000000001',ch,'Prêmios '||ch::text,true);
  insert into lab_cup.memberships(user_id,church_id,role) values(a,ch,'pastor'),(b,ch,'leader');
  perform set_config('request.jwt.claim.sub',a::text,true);
  insert into public.lab_game_runs(user_id,started_on,status,completed_days,finished_on)
@@ -94,7 +94,13 @@ begin
  end;
  if not denied then raise exception 'Elevação indevida'; end if;
  perform set_config('request.jwt.claim.sub',v_admin::text,true);
- perform lab_cup.church('church_review',jsonb_build_object('target',req_id,'approve',true));
+ begin
+  perform lab_cup.church('church_review',jsonb_build_object('target',req_id,'approve',true));
+  raise exception 'A gestão cadastrou igreja sem CNPJ';
+ exception when not_null_violation then null; end;
+ insert into lab_cup.churches(cnpj,name,city,state,neighborhood,verified) values('10000000000022','Teste hierarquia LAB','Maringá','PR','Centro',true) returning id into ch;
+ insert into lab_cup.memberships(user_id,church_id,role,label) values(a,ch,'pastor','Gestor');
+ delete from lab_cup.church_requests where id=req_id;
  select church_id into strict ch from lab_cup.memberships where user_id=a and role='pastor';
  perform set_config('request.jwt.claim.sub',b::text,true);
  perform lab_cup.church('church_request',jsonb_build_object('target',ch,'label','Coordenador','role','pastor'));
@@ -112,7 +118,7 @@ begin
  perform lab_cup.church('church_available','{"available":true}');
  perform set_config('request.jwt.claim.sub',a::text,true);
  perform lab_cup.church('church_role',jsonb_build_object('target',coord,'role','coordinator'));
- perform lab_cup.church('church_create','{"names":["Caminho Teste","Esperança Teste"]}');
+ perform lab_cup.church('church_create','{"hierarchy":{"leader":"Rosa Silva","president":"Pastor Teste"},"names":["Caminho Teste","Esperança Teste"]}');
  select id into strict group_a from public.reading_groups where owner_id=a and name='Caminho Teste';
  select id into strict group_b from public.reading_groups where owner_id=a and name='Esperança Teste';
  perform lab_cup.church('church_coord',jsonb_build_object('target',coord,'group',group_a));
@@ -141,7 +147,7 @@ begin
  if not denied then raise exception 'Link cancelado ainda aceito'; end if;
  denied:=false;
  begin
-  perform lab_cup.church('church_create','{"names":["Independente Teste"]}');
+  perform lab_cup.church('church_create','{"hierarchy":{"leader":"Rosa Silva","president":"Pastor Teste"},"names":["Independente Teste"]}');
  exception when raise_exception then denied:=true; end;
  if not denied then raise exception 'Usuário sem aprovação criou GC'; end if;
  perform set_config('request.jwt.claim.sub',a::text,true);
@@ -236,7 +242,7 @@ begin
  insert into auth.users(id) values(pastor),(coordinator),(reader_id),(reader_two);
  insert into lab_cup.players(user_id,alias,country)
  select u,'Painel '||left(u::text,8),'BR' from unnest(array[pastor,coordinator,reader_id,reader_two]) u;
- insert into lab_cup.churches(id,name,verified) values(ch_id,'Painel '||ch_id::text,true);
+ insert into lab_cup.churches(cnpj,id,name,verified) values('10000000000002',ch_id,'Painel '||ch_id::text,true);
  insert into lab_cup.memberships(user_id,church_id,role)
  values (pastor,ch_id,'pastor'),(coordinator,ch_id,'coordinator'),(reader_id,ch_id,'member');
  insert into public.reading_groups(id,name,owner_id,competition_opt_in)
@@ -389,7 +395,7 @@ begin
  end if;
 
  -- Only approved representatives may challenge an equally scored church.
- insert into lab_cup.churches(id,name,verified) values(church_a,'Igreja Duelo A '||church_a,true),(church_b,'Igreja Duelo B '||church_b,true);
+ insert into lab_cup.churches(cnpj,id,name,verified) values('10000000000003',church_a,'Igreja Duelo A '||church_a,true),('10000000000004',church_b,'Igreja Duelo B '||church_b,true);
  insert into lab_cup.memberships(user_id,church_id,role)
  values (a,church_a,'pastor'),(c,church_a,'member'),(d,church_a,'member'),
         (b,church_b,'pastor'),(e,church_b,'member'),(f,church_b,'member');
@@ -443,7 +449,7 @@ begin
  insert into public.reading_group_members(group_id,user_id,role,joined_at)
  values(g,a,'leader',tm),(g,b,'member',tm),(g,c,'member',tm)
  on conflict(group_id,user_id) do update set joined_at=excluded.joined_at;
- insert into lab_cup.churches(id,name,verified) values (church,'Pontos '||church::text,true);
+ insert into lab_cup.churches(cnpj,id,name,verified) values ('10000000000005',church,'Pontos '||church::text,true);
  insert into lab_cup.memberships(user_id,church_id,role,joined_at)
  values (a,church,'pastor',tm),(b,church,'member',tm),(c,church,'member',tm);
  insert into public.lab_game_runs(user_id,started_on,status,completed_days,finished_on)
@@ -498,12 +504,12 @@ declare
  reader_ids uuid[]; payload jsonb; denied boolean:=false;
 begin
  insert into auth.users(id) values(manager_id);
- insert into lab_cup.churches(id,name,verified) values(church_key,'Igreja teste de escala',true);
+ insert into lab_cup.churches(cnpj,id,name,verified) values('10000000000006',church_key,'Igreja teste de escala',true);
  insert into lab_cup.memberships(user_id,church_id,role) values(manager_id,church_key,'pastor');
  perform set_config('request.jwt.claim.sub',manager_id::text,true);
- select jsonb_build_object('names',jsonb_agg('Grupo '||lpad(i::text,3,'0'))) into payload from generate_series(1,250) i;
+ select jsonb_build_object('hierarchy','{"leader":"Rosa Silva","president":"Pastor Teste"}'::jsonb,'names',jsonb_agg('Grupo '||lpad(i::text,3,'0'))) into payload from generate_series(1,250) i;
  begin
-  perform public.lab_cup('church_create',jsonb_build_object('names',(payload->'names')||'["Grupo 251"]'::jsonb));
+  perform public.lab_cup('church_create',payload||jsonb_build_object('names',(payload->'names')||'["Grupo 251"]'::jsonb));
  exception when raise_exception then denied:=true;
  end;
  if not denied then raise exception 'Batch limit missing'; end if;
@@ -635,10 +641,8 @@ declare
  independent_group uuid; other_group uuid; invite uuid; result jsonb;
 begin
  insert into auth.users(id) values(pastor_id),(member_id),(guest_id);
- insert into lab_cup.churches(name,city,state,neighborhood,pastor,verified)
-  values('Centro de Leitura','Maringá','PR','Centro','Pastor Teste',true) returning id into church_id;
- insert into lab_cup.churches(name,city,state,neighborhood,pastor,verified)
-  values('Igreja vizinha','Maringá','PR','Centro','Pastor Exemplo',true) returning id into second_id;
+ insert into lab_cup.churches(cnpj,name,city,state,neighborhood,pastor,verified) values('10000000000007','Centro de Leitura','Maringá','PR','Centro','Pastor Teste',true) returning id into church_id;
+ insert into lab_cup.churches(cnpj,name,city,state,neighborhood,pastor,verified) values('10000000000008','Igreja vizinha','Maringá','PR','Centro','Pastor Exemplo',true) returning id into second_id;
  insert into lab_cup.memberships(user_id,church_id,label,role,available) values
   (pastor_id,church_id,'Pastor Teste','pastor',false),(member_id,church_id,'Membro Teste','member',true);
  select handle into leader_handle from lab_cup.memberships where user_id=member_id;
@@ -648,13 +652,13 @@ begin
  other_group:=(public.lab_cup('church_create_reading_group','{"name":"Amigos Teste","linked":false}')->>'id')::uuid;
  if (select count(*) from public.reading_group_members where user_id=guest_id)<>2 then raise exception 'Grupos independentes múltiplos'; end if;
  begin
-  perform public.lab_cup('church_create_reading_group','{"name":"Grupo sem autorização","linked":true}');
+  perform public.lab_cup('church_create_reading_group','{"name":"Grupo sem autorização","linked":true,"hierarchy":{"leader":"Líder Teste","president":"Pastor Teste"}}');
   raise exception 'Criação de grupo de igreja sem função';
  exception when raise_exception then
   if sqlerrm<>'Entre em uma igreja verificada para criar um grupo vinculado.' then raise; end if;
  end;
  perform set_config('request.jwt.claim.sub',pastor_id::text,true);
- primary_group:=(public.lab_cup('church_create_reading_group','{"name":"O Caminho Teste","linked":true}')->>'id')::uuid;
+ primary_group:=(public.lab_cup('church_create_reading_group','{"name":"O Caminho Teste","linked":true,"hierarchy":{"leader":"Líder Teste","president":"Pastor Teste"}}')->>'id')::uuid;
  insert into public.reading_groups(name,owner_id) values('Outro grupo da igreja',pastor_id) returning id into second_group;
  insert into lab_cup.teams(group_id,church_id) values(second_group,church_id);
  invite:=(public.lab_cup('church_invite',jsonb_build_object('group',primary_group))->>'token')::uuid;
@@ -698,13 +702,18 @@ begin
  perform public.lab_cup('church_request',input-'consent');
  result:=public.lab_cup('church_home','{}');
  if result->>'pending_registration' is distinct from 'true' then raise exception 'O cadastro antigo não foi reconhecido'; end if;
- result:=public.lab_cup('church_register_pending','{"consent":true}');
- church_key:=(result->>'id')::uuid;
+ begin
+  perform public.lab_cup('church_register_pending','{"consent":true}');
+  raise exception 'Cadastro sem CNPJ aceito';
+ exception when raise_exception then if sqlerrm<>'Abra Grupos e vincule a igreja pelo CNPJ.' then raise; end if; end;
+ insert into lab_cup.churches(cnpj,name,city,state,neighborhood,verified) values('10000000000020','CIA Maringá teste','Maringá','PR','Centro',true) returning id into church_key;
+ insert into lab_cup.memberships(user_id,church_id,role) values(creator,church_key,'pastor');
+ insert into lab_cup.church_administrators(church_id,administrator) values(church_key,creator);
  if jsonb_array_length(public.lab_cup('church_find','{"name":"cia maringa teste"}'))<>1
    or public.lab_cup('church_home','{}')->>'responsible' is distinct from 'true' then
    raise exception 'Cadastro e administração deveriam ser imediatos';
  end if;
- group_result:=public.lab_cup('church_create_reading_group','{"name":"Caminho do Teste","linked":true}');
+ group_result:=public.lab_cup('church_create_reading_group','{"name":"Caminho do Teste","linked":true,"hierarchy":{"leader":"Líder Teste","president":"Pastor Teste"}}');
  if (select owner_id from public.reading_groups where id=(group_result->>'id')::uuid) is distinct from creator then
    raise exception 'O criador deveria administrar o grupo';
  end if;
@@ -719,12 +728,8 @@ begin
    perform public.lab_cup('church_register',input || '{"name":"CIA MARINGA TESTE","pastor":"Outro Pastor"}');
    raise exception 'O cadastro duplicado foi aceito';
  exception when raise_exception then
-   if sqlerrm<>'Já existe uma igreja com esse nome no mesmo bairro e cidade. Localize o cadastro ou fale com o suporte.' then raise; end if;
+   if sqlerrm<>'Abra Grupos e vincule a igreja pelo CNPJ.' then raise; end if;
  end;
- perform public.lab_cup('church_register',input || '{"name":"Igreja independente do Teste"}');
- if public.lab_cup('church_home','{}')->>'responsible' is distinct from 'true' then
-   raise exception 'Cadastro direto sem administrador';
- end if;
  insert into lab_cup.memberships(church_id,user_id,label,role,available) values(church_key,successor,'Sucessor Teste','member',true)
   returning left(handle::text,12) into member_handle;
  insert into lab_cup.memberships(church_id,user_id,label,role) values(church_key,helper,'Outro Leitor','member');
@@ -754,8 +759,8 @@ declare
 begin
  insert into auth.users(id,raw_app_meta_data) values(pastor_id,'{}'),(owner_id,'{}'),(guest_id,'{}');
  perform set_config('request.jwt.claim.sub',pastor_id::text,true);
- response:=public.lab_cup('church_register','{"name":"Centro Internacional de Avivamento","label":"Gestor","city":"Maringá","state":"PR","neighborhood":"Centro","pastor":"Pastor Teste","consent":true}');
- church_id:=(response->>'id')::uuid;
+ insert into lab_cup.churches(cnpj,name,city,state,neighborhood,verified) values('10000000000021','Centro Internacional de Avivamento','Maringá','PR','Centro',true) returning id into church_id;
+ insert into lab_cup.memberships(user_id,church_id,role) values(pastor_id,church_id,'pastor');
  insert into lab_cup.memberships(user_id,church_id,role,label) values(owner_id,church_id,'member','Líder do Caminho');
  response:=public.lab_cup('church_find','{"name":"CIA Maringa"}');
  if response->0->>'id' is distinct from church_id::text then raise exception 'Busca por sigla falhou: %',response; end if;

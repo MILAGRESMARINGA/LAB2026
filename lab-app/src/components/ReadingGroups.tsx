@@ -1,3 +1,5 @@
+import {ChurchJourney} from "./ChurchJourney";
+import {PersonalInvites} from "./GroupDiscovery";
 import {useEffect,useRef,useState} from "react";
 import {BookOpen,Church,ChevronLeft,ChevronRight,LogOut,Mail,Plus,Search,Trophy,Users} from "lucide-react";
 import {currentCupInvite,finishCupInvite} from "../features/cup";
@@ -228,16 +230,18 @@ export function ReadingRankings({onGroups}:{onGroups:()=>void}){
  </div>;
 }
 
-export function ReadingGroups({revision,joined,onChanged,onRead,onLeave}:{
- revision:number;joined:boolean;onChanged:()=>void;onRead:()=>void;onLeave:(id:string)=>Promise<void>;
+export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingGroup,onOpened}:{
+ openingGroup?:string;onOpened?:()=>void;revision:number;joined:boolean;onChanged:()=>void;onRead:()=>void;onLeave:(id:string)=>Promise<void>;
 }){
  const [home,setHome]=useState<GroupsHome>();
  const [error,setError]=useState("");
  const [busy,setBusy]=useState(false);
  const [retry,reload]=useState(0);
+ const [churchFlow,setChurchFlow]=useState(false);
  const [search,showSearch]=useState(false);
  const [creating,showCreation]=useState(false);
  const [selected,setSelected]=useState<string>();
+ useEffect(()=>{if(openingGroup){setSelected(openingGroup);onOpened?.()}},[openingGroup,onOpened]);
  const group=home?.groups.find(item=>item.id===selected);
  const back=()=>{setSelected(undefined);setError("");window.scrollTo(0,0)};
  const openGroup=(id:string)=>{showCreation(false);setSelected(id);window.scrollTo(0,0)};
@@ -257,7 +261,8 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave}:{
   finally{setBusy(false)}
  }
 
- if(creating&&home)return <CreateReadingGroup church={home.church} onCreated={onChanged} onOpen={openGroup} onBack={()=>showCreation(false)}/>;
+ if(churchFlow)return <ChurchJourney onChanged={onChanged} onClose={()=>{setChurchFlow(false);showCreation(false)}} onOpen={id=>{setChurchFlow(false);openGroup(id)}}/>;
+ if(creating&&home)return <CreateReadingGroup onLink={()=>setChurchFlow(true)} church={home.church} onCreated={onChanged} onOpen={openGroup} onBack={()=>showCreation(false)}/>;
  if(selected&&!group&&!error)return <p className="groups-workspace" role="status">Abrindo grupo…</p>;
  if(group?.can_invite)return <GroupLeaderDashboard key={group.id} group={group} revision={revision} onBack={back} onChanged={onChanged}/>;
  if(group)return <section className="cup reading-community groups-workspace">
@@ -284,6 +289,8 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave}:{
   <button type="button" className="community-back" aria-expanded={search} onClick={()=>showSearch(show=>!show)}>
    <Search size={18} aria-hidden="true"/>Encontrar grupo
   </button>
+  <button className="community-back" onClick={()=>setChurchFlow(true)}><Church size={18}/>Igreja ou congregação</button>
+  <PersonalInvites onChanged={onChanged}/>
   {search&&<FindGroup key={revision}/>}
   {error&&<p role="alert">{error} <button type="button" onClick={()=>{setError("");reload(n=>n+1)}}>Tentar novamente</button></p>}
   {!home&&!error&&<p role="status">Carregando seus grupos…</p>}
@@ -322,13 +329,13 @@ function FindGroup(){
   if(busy)return;
   setBusy(true);setError("");
   try{
-   const {state}=await readingCommunity<{state:GroupResult["status"]}>("request",{group:group.id});
+   const {state}=await readingCommunity<{state:GroupResult["status"]}>("request",{group:group.id,code:query.name});
    setResults(previous=>previous?.map(item=>item.id===group.id?{...item,status:state}:item));
   }catch(e){setError(describe(e))}finally{setBusy(false)}
  }
  return <section className="community-card" aria-label="Buscar grupos">
   <form className="cup-stack" onSubmit={e=>{e.preventDefault();setQuery({name:name.trim(),page:0})}}>
-   <label>Nome do grupo, igreja ou cidade<input value={name} onChange={e=>setName(e.target.value)} maxLength={100} autoComplete="off"/></label>
+   <label>Nome do grupo, igreja, congregação ou código<input value={name} onChange={e=>setName(e.target.value)} maxLength={100} autoComplete="off"/></label>
    <button type="submit" disabled={name.trim().length<2||busy}>Buscar</button>
   </form>
   {error&&<p role="alert">{error}</p>}
@@ -336,9 +343,9 @@ function FindGroup(){
   {results?.length===0&&<p>Nenhum grupo encontrado. Tente outro nome.</p>}
   {!!results?.length&&<p>Seu nome será mostrado à liderança.</p>}
   {results?.slice(0,pageSize).map(group=><div className="community-search-result" key={group.id}>
-   <strong>{group.name}</strong><p>{[group.church??"Grupo independente",group.city,group.state].filter(Boolean).join(" · ")}</p>
-   {group.status?<p role="status">{{member:"Você já participa",pending:"Pedido enviado",declined:"Pedido recusado"}[group.status]}</p>:
-    <button type="button" disabled={busy} onClick={()=>void request(group)}>Pedir para entrar</button>}
+   <strong>{group.name}</strong><p>{[groupKindLabel(group.kind),group.church,group.leader].filter(Boolean).join(" · ")}</p>
+   {group.status?<p role="status">{{member:"Você já participa",pending:"Aguardando aprovação",declined:"Pedido recusado"}[group.status]}</p>:
+    <button type="button" disabled={busy} onClick={()=>void request(group)}>Solicitar entrada</button>}
   </div>)}
   {results&&(query.page>0||results.length>pageSize)&&<nav className="community-actions" aria-label="Páginas da busca">
    <button type="button" disabled={!query.page||busy} onClick={()=>setQuery({...query,page:query.page-1})}>Anterior</button>
