@@ -24,3 +24,11 @@ Execute `npm run verify:all` em `lab-app`. Rode `scripts/tests/group-leader-dash
 Com o Vite em execução, `node scripts/tests/local-group-dashboard-browser.mjs` cobre participante, líder e colíder no Galaxy S9+ e no Pixel 7 emulados. A validação inclui a criação, o compartilhamento via WhatsApp, a cópia do link e a exportação PNG.
 
 Aplique a migração de grupos antes de publicar o frontend.
+
+## Tela dedicada e lembretes
+
+A criação usa as três etapas do acesso. No tipo Igreja, a pessoa pode selecionar a própria igreja verificada ou informar um nome. O nome informado identifica o grupo e o vínculo institucional continua exigindo participação verificada. A ficha de participantes mostra nome, XP, vidas e leitura do dia apenas a integrantes e à liderança do grupo.
+
+O botão de WhatsApp prepara uma mensagem pessoal para um participante com celular cadastrado. O botão **Alerta pelo App** registra um aviso por dia por destinatário no fuso de Brasília, inclusive quando a pessoa está em mais de um grupo. Quando o dispositivo tem push ativo, o aviso pode aparecer com as configurações de som e vibração do sistema. Sem push, o aviso aparece ao abrir o LABGAME.
+
+A opção **Ativar push neste aparelho** fica na ficha do grupo e requer permissão do navegador. A inscrição vale para a sessão que a ativou. A entrega usa a função `group-reading-push` e o registro `labgame_group_push_vapid` do Vault, com as chaves VAPID em JSON no formato `publicKey` e `privateKey`. A chave privada é usada apenas no serviço de entrega.

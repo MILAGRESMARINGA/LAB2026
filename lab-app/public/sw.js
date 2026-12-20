@@ -55,3 +55,26 @@ self.addEventListener("fetch",event=>{
   })());
  }
 });
+
+self.addEventListener("push",event=>{
+ let data;
+ try{data=event.data?.json()}catch{return}
+ if(data?.kind!=="group-reading")return;
+ event.waitUntil(self.registration.showNotification("Hora da leitura · LABGAME",{
+  body:"Seu grupo lembrou de você. Que tal fazer a leitura de hoje?",
+  icon:"/icons/labgame.svg",tag:"group-reading",renotify:true,silent:false,
+  data:{kind:"group-reading"},
+ }));
+});
+
+self.addEventListener("notificationclick",event=>{
+ if(event.notification.data?.kind!=="group-reading")return;
+ event.notification.close();
+ event.waitUntil((async()=>{
+  const target=new URL("/?tab=journey",self.location.origin).href;
+  const clients=await self.clients.matchAll({type:"window",includeUncontrolled:true});
+  const current=clients.find(client=>new URL(client.url).origin===self.location.origin);
+  if(current){await current.navigate(target);return current.focus()}
+  return self.clients.openWindow(target);
+ })());
+});

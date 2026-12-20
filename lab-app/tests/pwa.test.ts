@@ -30,3 +30,27 @@ describe("LABGAME instalado como app",()=>{
   expect(icon).toContain("Bíblia e chama");
  });
 });
+
+it("exibe o push do grupo e abre a Jornada na mesma origem",async()=>{
+ const {runInNewContext}=await import("node:vm");
+ const handlers:Record<string,(event:Record<string,unknown>)=>void>={};
+ const {vi}=await import("vitest");
+ const notify=vi.fn(async()=>undefined);
+ const openWindow=vi.fn(async()=>undefined);
+ const close=vi.fn();
+ const host="https://labgame-biblia.vercel.app";
+ runInNewContext(read("../public/sw.js"),{URL,self:{
+  location:{origin:host},
+  registration:{showNotification:notify},
+  clients:{matchAll:async()=>[],openWindow},
+  addEventListener:(name:string,handler:(event:Record<string,unknown>)=>void)=>{handlers[name]=handler},
+ }});
+ const pending:Promise<unknown>[]=[];
+ const waitUntil=(promise:Promise<unknown>)=>pending.push(promise);
+ handlers.push({data:{json:()=>({kind:"group-reading"})},waitUntil});
+ handlers.notificationclick({notification:{data:{kind:"group-reading"},close},waitUntil});
+ await Promise.all(pending);
+ expect(notify).toHaveBeenCalledWith("Hora da leitura · LABGAME",expect.objectContaining({silent:false}));
+ expect(close).toHaveBeenCalledOnce();
+ expect(openWindow).toHaveBeenCalledWith(host+"/?tab=journey");
+});

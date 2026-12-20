@@ -1,10 +1,11 @@
 import {useEffect,useRef,useState,type FormEvent} from "react";
 import {BadgeCheck,BarChart3,ChevronLeft,Download,Settings,Share2,TrendingUp,Users} from "lucide-react";
-import {readingCommunity,type WorkspaceGroup} from "../features/reading-community";
+import {readingCommunity,type GroupRosterPerson,type WorkspaceGroup} from "../features/reading-community";
 import {
  filledGroupHierarchy,groupDate,groupHierarchyFields,groupStatus,groupTrend,percentage,renderGroupShareCard,
- type GroupDashboard,type GroupHierarchy,type GroupIdentity as GroupIdentityInfo,type GroupReaderActivity,type GroupTrendPeriod,
+ type GroupDashboard,type GroupHierarchy,type GroupIdentity as GroupIdentityInfo,type GroupTrendPeriod,
 } from "../features/group-dashboard";
+import {GroupPushControl,GroupReaders,ReaderReminder} from "./GroupReaders";
 import {GroupRequests} from "./GroupRequests";
 import {GroupInviteActions} from "./GroupInviteActions";
 import "./group-leader-dashboard.css";
@@ -112,16 +113,14 @@ function ShareGroupCard({report,period}:{report:GroupDashboard;period:GroupTrend
  </section>;
 }
 
-const readerPageSize=12;
 type Area="dashboard"|"participants"|"settings";
 
 export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
  group:WorkspaceGroup;revision:number;onBack:()=>void;onChanged:()=>void;
 }){
- const [area,setArea]=useState<Area>("dashboard");
+ const [area,setArea]=useState<Area>("participants");
  const [report,setReport]=useState<GroupDashboard>();
  const [period,setPeriod]=useState<GroupTrendPeriod>("week");
- const [page,setPage]=useState(0);
  const [name,setName]=useState(group.name);
  const [hierarchy,setHierarchy]=useState<GroupHierarchy>({});
  const [recipient,setRecipient]=useState("");
@@ -158,12 +157,12 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
   finally{pending.current=false;setBusy(false)}
  }
 
- function remove(reader:GroupReaderActivity){
+ function remove(reader:GroupRosterPerson){
   if(!window.confirm(`Remover ${reader.name} do grupo? A leitura e o XP pessoais serão preservados.`))return;
   void update("remove_group_reader",{reader:reader.id},"Participante removido.");
  }
 
- function setColeader(reader:GroupReaderActivity){
+ function setColeader(reader:GroupRosterPerson){
   const demote=reader.role==="Colíder";
   void update("set_group_coleader",{reader:demote?null:reader.id},demote?"Co-liderança retirada.":"Colíder definido.");
  }
@@ -190,18 +189,19 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
  }
 
  const leader=group.role==="Líder";
- const safePage=Math.min(page,Math.max(0,Math.ceil((report?.members.length??0)/readerPageSize)-1));
  return <section className="cup reading-community leader-dashboard groups-workspace" aria-label="Painel do Líder">
-  <button type="button" className="community-back" onClick={onBack}><ChevronLeft aria-hidden="true"/>Voltar aos grupos</button>
+  <div className="group-detail-top">
+   <button type="button" className="community-back" onClick={onBack}><ChevronLeft aria-hidden="true"/>Voltar aos grupos</button>
+   <button type="button" className="group-icon-button" aria-pressed={area==="settings"} aria-label="Configurações" title="Configurações"
+    onClick={()=>select("settings")}><Settings aria-hidden="true"/></button>
+  </div>
   <header className="group-detail-header">
    <h1 ref={heading} tabIndex={-1}>{report?.name??group.name}</h1>
    <GroupStatus official={report?.official??Boolean(group.official)} formed={(report?.member_count??group.member_count)>=3}/>
   </header>
   <div className="group-area-nav" role="group" aria-label="Áreas do grupo">
-   <button type="button" aria-pressed={area==="dashboard"} onClick={()=>select("dashboard")}><BarChart3 aria-hidden="true"/>Dashboard</button>
    <button type="button" aria-pressed={area==="participants"} onClick={()=>select("participants")}><Users aria-hidden="true"/>Participantes</button>
-   <button type="button" aria-pressed={area==="settings"} aria-label="Configurações" title="Configurações"
-    onClick={()=>select("settings")}><Settings aria-hidden="true"/></button>
+   <button type="button" aria-pressed={area==="dashboard"} onClick={()=>select("dashboard")}><BarChart3 aria-hidden="true"/>Dashboard</button>
   </div>
   {error&&<p role="alert">{error}</p>}{notice&&<p role="status">{notice}</p>}
   {!report?error?<button type="button" onClick={()=>{setError("");reload(n=>n+1)}}>Tentar novamente</button>:<p role="status">Carregando grupo…</p>:<>
@@ -233,28 +233,21 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
      <GroupInviteActions group={group.id} name={report.name}/>
      <GroupRequests group={group.id} onChange={onChanged}/>
     </section>
-    <section className="leader-section">
-     <h2>Participantes ({report.member_count})</h2>
-     <ul className="leader-roster">
-      {report.members.slice(safePage*readerPageSize,(safePage+1)*readerPageSize).map(reader=><li key={reader.id}>
-       <strong>{reader.name}</strong>
-       <small>{reader.role} · {reader.days?`${reader.days}/7 dias lidos`:"Sem leitura em 7 dias"}</small>
-       {reader.role!=="Líder"&&(leader||reader.role==="Participante")&&<details>
-        <summary>Ações de {reader.name}</summary>
-        <div className="community-actions">
-         {leader&&<button type="button" disabled={busy} onClick={()=>setColeader(reader)}>
-          {reader.role==="Colíder"?"Retirar co-liderança":"Definir como colíder"}
-         </button>}
-         <button type="button" disabled={busy} onClick={()=>remove(reader)}>Remover do grupo</button>
-        </div>
-       </details>}
-      </li>)}
-     </ul>
-     {report.members.length>readerPageSize&&<nav className="community-actions" aria-label="Páginas de participantes">
-      <button type="button" disabled={!safePage} onClick={()=>setPage(safePage-1)}>Anterior</button>
-      <button type="button" disabled={(safePage+1)*readerPageSize>=report.members.length} onClick={()=>setPage(safePage+1)}>Próxima</button>
-     </nav>}
-    </section>
+    <GroupReaders group={group.id} revision={revision} actions={reader=>{
+     const mayManage=reader.role!=="Líder"&&(leader||reader.role==="Participante");
+     if(reader.mine||(!mayManage&&reader.read_today))return null;
+     return <details>
+      <summary>Ações de {reader.name}</summary>
+      <div className="community-actions">
+       {!reader.read_today&&<ReaderReminder group={group.id} reader={reader}/>}
+       {mayManage&&leader&&<button type="button" disabled={busy} onClick={()=>setColeader(reader)}>
+        {reader.role==="Colíder"?"Retirar co-liderança":"Definir como colíder"}
+       </button>}
+       {mayManage&&<button type="button" disabled={busy} onClick={()=>remove(reader)}>Remover do grupo</button>}
+      </div>
+     </details>;
+    }}/>
+    <GroupPushControl/>
    </>}
    {area==="settings"&&<section className="leader-section">
     <h2>Configurações</h2>

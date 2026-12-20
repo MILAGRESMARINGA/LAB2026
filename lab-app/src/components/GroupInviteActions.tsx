@@ -3,7 +3,7 @@ import {useRef,useState} from "react";
 import {readingCommunity} from "../features/reading-community";
 import {readingGroupInviteLinks} from "../features/reading-group-invite";
 
-export function GroupInviteActions({group,name,manage=false}:{group:string;name:string;manage?:boolean}){
+export function GroupInviteActions({group,name,manage=false,primaryOnly=false}:{group:string;name:string;manage?:boolean;primaryOnly?:boolean}){
  const [busy,setBusy]=useState(false);
  const [feedback,setFeedback]=useState<{text:string;error?:boolean}>();
  const [fallback,setFallback]=useState<string>();
@@ -35,12 +35,12 @@ export function GroupInviteActions({group,name,manage=false}:{group:string;name:
  }
 
  return <div className="group-invite-actions">
-  {!manage&&<button type="button" className="cup-primary" disabled={busy} onClick={()=>void act("share")}>
+  {!manage&&<button type="button" className={primaryOnly?"access-primary":"cup-primary"} disabled={busy} onClick={()=>void act("share")}>
    <MessageCircle size={19} aria-hidden="true"/> Convidar pelo WhatsApp
   </button>}
-  <button type="button" disabled={busy} onClick={()=>void act("copy")}>
+  {!primaryOnly&&<button type="button" disabled={busy} onClick={()=>void act("copy")}>
    <Link2 size={18} aria-hidden="true"/> Copiar link do convite
-  </button>
+  </button>}
   {manage&&<button type="button" disabled={busy} onClick={()=>void act("revoke")}>Cancelar link atual</button>}
   {feedback&&<p role={feedback.error?"alert":"status"}>{feedback.text}</p>}
   {fallback&&<input readOnly value={fallback} aria-label="Link do convite" onFocus={e=>e.target.select()}/>}
