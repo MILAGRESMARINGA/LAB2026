@@ -278,9 +278,9 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave}:{
    <button type="button" onClick={()=>showRanking(true)}>Ver classificação do grupo</button>
   </div>
   {error&&<p role="alert">{error}</p>}
-  <button type="button" className="community-back group-leave" disabled={busy} onClick={()=>void leave()}>
+  {group.role!=="Líder"&&<button type="button" className="community-back group-leave" disabled={busy} onClick={()=>void leave()}>
    <LogOut size={17} aria-hidden="true"/>Sair do grupo
-  </button>
+  </button>}
  </section>;
  return <section className="cup reading-community groups-workspace" aria-label="Grupos">
   <header className="group-list-header">
