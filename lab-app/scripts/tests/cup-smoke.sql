@@ -651,7 +651,7 @@ begin
   perform public.lab_cup('church_create_reading_group','{"name":"Grupo sem autorização","linked":true}');
   raise exception 'Criação de grupo de igreja sem função';
  exception when raise_exception then
-  if sqlerrm<>'Peça à gestão da igreja para aprovar sua liderança antes de criar um grupo vinculado.' then raise; end if;
+  if sqlerrm<>'Entre em uma igreja verificada para criar um grupo vinculado.' then raise; end if;
  end;
  perform set_config('request.jwt.claim.sub',pastor_id::text,true);
  primary_group:=(public.lab_cup('church_create_reading_group','{"name":"O Caminho Teste","linked":true}')->>'id')::uuid;

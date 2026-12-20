@@ -1,0 +1,50 @@
+.leader-dashboard,.leader-section,.leader-share,.leader-share-result,.leader-hierarchy-fields{
+ display:grid;
+ gap:12px;
+ min-width:0;
+ overflow-wrap:anywhere;
+}
+.leader-section{
+ padding:clamp(12px,4vw,22px);
+ background:var(--surface);
+ border:1px solid var(--edge);
+ border-radius:18px;
+}
+.leader-section h2,.leader-section p{margin:0}
+.leader-section h2{display:flex;align-items:center;gap:8px}
+.leader-section :is(button,summary){min-height:44px}
+.leader-section summary{cursor:pointer}
+.leader-section form{display:grid;gap:12px}
+.leader-status{
+ display:inline-flex;align-items:center;gap:6px;width:fit-content;max-width:100%;
+ padding:6px 10px;border-radius:10px;border:1px solid var(--edge);font-weight:700;
+}
+.leader-status[data-official=true]{color:#18351f;background:#c8ea9e;border-color:#c8ea9e}
+.leader-hierarchy,.leader-metrics{display:grid;gap:8px;margin:0}
+.leader-hierarchy{grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr))}
+.leader-hierarchy dt,.leader-metrics dt{color:var(--subtle);font-size:.87rem}
+.leader-hierarchy dd,.leader-metrics dd{margin:0;font-weight:700}
+.leader-hierarchy-fields{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));margin-block:8px}
+.leader-hierarchy-fields label{display:grid;gap:5px;min-width:0}
+.leader-hierarchy-fields input{width:100%;min-width:0;box-sizing:border-box;font-size:16px}
+.leader-participants ul{margin-block:8px}
+.leader-metrics{grid-template-columns:repeat(auto-fit,minmax(min(100%,110px),1fr))}
+.leader-metrics div,.leader-roster li{background:var(--panel);padding:10px;border-radius:12px;border:1px solid var(--edge)}
+.leader-metrics dd{font-size:clamp(1.12rem,4vw,1.6rem)}
+.leader-chart{margin:0;min-width:0}
+.leader-chart ol{
+ display:flex;align-items:stretch;gap:3px;height:148px;margin:0;padding:0;
+ border-bottom:1px solid var(--edge);list-style:none;
+ background:repeating-linear-gradient(to top,transparent,transparent calc(25% - 1px),var(--edge) calc(25% - 1px),var(--edge) 25%);
+}
+.leader-chart li{display:flex;align-items:flex-end;flex:1;min-width:0}
+.leader-chart li span{display:block;min-height:2px;width:100%;background:var(--accent);border-radius:4px 4px 0 0}
+.leader-chart figcaption{display:flex;justify-content:space-between;padding-top:4px;color:var(--subtle)}
+.leader-roster{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.leader-roster li{display:grid;gap:5px}
+.leader-roster small{color:var(--subtle)}
+.leader-share img{max-width:min(100%,360px);border-radius:14px;border:1px solid var(--edge)}
+.leader-download{
+ display:inline-flex;min-height:44px;align-items:center;justify-content:center;gap:6px;
+ border:1px solid var(--edge);padding-inline:12px;border-radius:10px;color:var(--accent);
+}

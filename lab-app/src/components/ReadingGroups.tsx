@@ -2,7 +2,8 @@ import {useEffect,useRef,useState} from "react";
 import {BookOpen,Church,ChevronLeft,ChevronRight,Mail,Search,ShieldCheck,Trophy,Users} from "lucide-react";
 import {currentCupInvite,finishCupInvite} from "../features/cup";
 import {readingCommunity,type ChurchStandings,type CommunityGroup,type GroupPoints,type GroupRequest,type GroupResult,type GroupStandings,type PendingGroupInvite} from "../features/reading-community";
-import {LeadershipOverviewPanel,LeadershipPerformancePanel,ReaderPerformancePanel} from "./ReadingPerformance";
+import {LeadershipOverviewPanel,ReaderPerformancePanel} from "./ReadingPerformance";
+import {GroupIdentity,GroupLeaderDashboard,GroupStatus} from "./GroupLeaderDashboard";
 import {RankingPosition} from "./RankingPosition";
 import "./cup.css";
 import "./reading-community.css";
@@ -188,7 +189,7 @@ function useCommunityGroups(revision:number){
  const [retry,reload]=useState(0);
  useEffect(()=>{
   let live=true;
-  setGroups(undefined);setError("");
+  setError("");
   void readingCommunity<CommunityGroup[]>("my_groups").then(items=>{if(live)setGroups(items)})
    .catch(e=>{if(live)setError(describe(e))});
   return()=>{live=false};
@@ -229,10 +230,13 @@ export function ReadingGroups({revision,joined,onCreate,onChurch,onManage,onLeav
  const [selected,setSelected]=useState<GroupSelection>();
  const [tracking,setTracking]=useState<string>();
  const [overview,setOverview]=useState(false);
- const leading=groups?.filter(group=>group.can_manage)??[];
- const otherGroups=groups?.filter(group=>group.is_member&&!group.can_manage)??[];
+ const isLeader=(group:CommunityGroup)=>group.can_invite&&(group.role==="Líder"||group.role==="Colíder");
+ const leading=groups?.filter(isLeader)??[];
+ const otherGroups=groups?.filter(group=>(group.is_member||group.can_manage)&&!isLeader(group))??[];
  const leave=async(id:string)=>{await onLeave(id);reload()};
- if(tracking&&leading.some(g=>g.id===tracking))return <LeadershipPerformancePanel groups={leading} initialGroup={tracking} onBack={()=>setTracking(undefined)}/>;
+ const tracked=leading.find(group=>group.id===tracking);
+ if(tracked)return <GroupLeaderDashboard key={tracked.id} group={tracked} revision={revision}
+  onBack={()=>{setTracking(undefined);reload()}} onManage={()=>onManage(tracked.id)}/>;
  if(overview&&leading.length)return <LeadershipOverviewPanel onGroup={setTracking} onBack={()=>setOverview(false)}/>;
  if(selected)return <PrivateGroupRanking group={selected} initialPeriod="month" onBack={()=>setSelected(undefined)}/>;
  return <div className="cup reading-community">
@@ -245,7 +249,7 @@ export function ReadingGroups({revision,joined,onCreate,onChurch,onManage,onLeav
   </div>
   {search&&<FindGroup key={revision}/>}
   {leading.length>0&&<section className="community-leadership" aria-label="Painel de liderança">
-   <h2><ShieldCheck aria-hidden="true"/> Painel de liderança</h2>
+   <h2><ShieldCheck aria-hidden="true"/> Painel do Líder</h2>
    <button type="button" onClick={()=>setOverview(true)}>Ver desempenho dos meus grupos</button>
    {leading.map(group=><MyGroup key={group.id} group={group} onManage={onManage} onLeave={leave} onRanking={()=>setSelected(group)} onTrack={()=>setTracking(group.id)}/>)}
   </section>}
@@ -271,11 +275,13 @@ function MyGroup({group,onManage,onLeave,onRanking,onTrack}:{group:CommunityGrou
   return()=>{live=false};
  },[open,group.id]);
  return <article className="community-card" data-leader={leader}>
-  <header>{leader?<ShieldCheck aria-hidden="true"/>:<Users aria-hidden="true"/>}<div><h3>{group.name}</h3><p>{group.church??"Grupo independente"}</p></div>
+  <header>{leader?<ShieldCheck aria-hidden="true"/>:<Users aria-hidden="true"/>}<div><h3>{group.name}</h3><p>{group.church?"Grupo da igreja":"Grupo independente"}</p></div>
    {leader&&<strong className="community-role">{group.role}</strong>}</header>
+  {group.official!==undefined&&<GroupStatus official={group.official}/>}
+  <GroupIdentity group={{hierarchy:group.hierarchy??{},participants:group.participants??[]}}/>
   <div className="community-actions">
    {leader&&<button className="cup-primary" type="button" onClick={()=>onManage(group.id)}>{group.can_invite?"Convidar e ver pedidos":"Gerenciar grupo"}</button>}
-   {onTrack&&<button type="button" onClick={onTrack}>Acompanhar leitores</button>}
+   {onTrack&&<button type="button" onClick={onTrack}>Abrir Painel do Líder</button>}
    {group.is_member&&<><button type="button" onClick={onRanking}><Trophy aria-hidden="true"/>Ver classificação do grupo</button>
    <button type="button" aria-expanded={open} onClick={()=>setOpen(v=>!v)}><BookOpen aria-hidden="true"/>Minha leitura no grupo</button></>}
   </div>
@@ -335,7 +341,7 @@ function FindGroup(){
  </section>;
 }
 
-export function GroupRequests({group}:{group:string}){
+export function GroupRequests({group,onChange}:{group:string;onChange?:()=>void}){
  const [open,setOpen]=useState(false);
  const [requests,setRequests]=useState<GroupRequest[]>();
  const [retry,reload]=useState(0);
@@ -356,6 +362,7 @@ export function GroupRequests({group}:{group:string}){
   try{
    await readingCommunity("review",{group,reader,approve});
    reload(n=>n+1);setNotice(approve?"Pedido aceito. O leitor entrou no grupo.":"Pedido recusado.");
+   onChange?.();
   }catch(e){setError(describe(e))}finally{setBusy(false)}
  }
  return <div className="cup-stack">
