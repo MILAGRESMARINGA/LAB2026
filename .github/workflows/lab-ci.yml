@@ -282,7 +282,7 @@ jobs:
           if [ "$ready" -ne 1 ]; then echo "Local frontend or CPF function did not start"; exit 1; fi
           node scripts/tests/local-browser-p0.mjs
           node scripts/tests/local-video-browser.mjs
-          node scripts/tests/local-group-dashboard-browser.mjs
+          LAB_GROUP_SCREENSHOTS_DIR=/tmp/labgame-ux node scripts/tests/local-group-dashboard-browser.mjs
       - name: Preserve UX screenshots from fake accounts
         if: always()
         uses: actions/upload-artifact@v4

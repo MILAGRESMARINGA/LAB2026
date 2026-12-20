@@ -132,7 +132,7 @@ async function checkRanking(page,groupName){
 
  await selectTab(page,"Ranking");
  await group.click();
- await list.getByText("Semeador",{exact:true}).waitFor();
+ await expect(list.locator("li[data-mine=true]").getByRole("button",{name:/^Ver desempenho de /})).toBeVisible();
  await expect(list.getByRole("listitem")).toHaveCount(1);
  await expect(pager).toHaveCount(0);
  await expect(month).toHaveAttribute("aria-pressed","true");
@@ -326,7 +326,7 @@ try{
  await page.setViewportSize({width:390,height:844});
  await accountTab(page);
  const savedPreferences=noticeSection(page);
- if(!await savedPreferences.getAttribute("open").then(value=>value!==null))await savedPreferences.locator("summary").click();
+ if(await savedPreferences.getAttribute("open")===null)await savedPreferences.locator("summary").click();
  await expect(savedPreferences.getByRole("checkbox",{name:/Quero receber notificações/})).toBeChecked();
  await page.screenshot({path:"/tmp/labgame-ux/profile-mobile.png",fullPage:true});
  const mobileBounds=await logout.boundingBox();
@@ -340,7 +340,7 @@ try{
  await enter(page,secondEmail);
  assert.equal(await page.getByText(email,{exact:true}).count(),0);
  await second.getByRole("button",{name:/Ativar modo Dia$/}).click();
- for(const [tab,selector] of [["Estudos",".study-library-guide"],["Bíblia",".bible-library"],["Grupos",".reading-community"],["Perfil",".profile-page"],["Jornada",".vt-week"]]){
+ for(const [tab,selector] of [["Estudos",".daily-studies-panel"],["Bíblia",".bible-library"],["Grupos",".reading-community"],["Perfil",".profile-page"],["Jornada",".vt-week"]]){
   await selectTab(second,tab);
   await second.locator(selector).first().waitFor({timeout:5500});
   await checkTheme(second,tab,true,[selector]);
@@ -348,10 +348,10 @@ try{
    const nav=second.getByRole("navigation",{name:"Menu LABGAME"});
    assert.equal(await nav.locator(".lab-icon-face").count(),6);
    assert.equal(await nav.getByRole("button",{name:"Estudos",exact:true}).getAttribute("aria-current"),"page");
-   const guide=second.getByRole("button",{name:/Como ler a Bíblia/});
-   assert.notEqual(await guide.evaluate(el=>getComputedStyle(el).boxShadow),"none");
-   await guide.click();
-   await second.getByRole("dialog",{name:"Como ler a Bíblia"}).waitFor();
+   await second.getByRole("heading",{name:"Pão Diário",exact:true}).waitFor();
+   await second.getByRole("button",{name:"Temas bíblicos",exact:true}).click();
+   await second.getByRole("button",{name:/^A criação e a Palavra/}).click();
+   await second.getByRole("dialog",{name:"A criação e a Palavra",exact:true}).waitFor();
    await second.getByRole("button",{name:"Fechar estudo"}).click();
   }
  }
