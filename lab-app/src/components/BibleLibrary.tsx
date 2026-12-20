@@ -1,6 +1,7 @@
+import "./bible-library-flow.css";
 import {useEffect,useMemo,useState} from "react";
 import {ArrowLeft,ArrowRight,Bookmark,BookOpen,ChevronRight,Search,Video} from "lucide-react";
-import {getBibleProjectVideoForChapter,type BibleProjectResource} from "../domain/bibleproject";
+import {BIBLEPROJECT_VIDEO_LINKS,getBibleProjectVideoForChapter,type BibleProjectResource} from "../domain/bibleproject";
 import type {Chapter} from "../domain/canon";
 import {listBibleFavorites,saveBibleFavorite} from "../features/bible-favorites";
 import {searchBibleVerses,type BibleSearchHit} from "../features/bible";
@@ -29,15 +30,10 @@ export function BibleLibrary({signedIn,onVideo}:Props){
  },[signedIn,attempt]);
 
  return <section className="game-panel bible-library">
-  <div className="bible-library-heading">
-   <span className="eyebrow">BÍBLIA · JORNADA</span>
-   <h1>Leia a <em>Palavra.</em></h1>
-   <p className="muted">Consulte os capítulos da etapa ativa e os que você já confirmou.</p>
-  </div>
   {!signedIn?<a href="/leitura">Entrar para continuar</a>:error?
    <><p role="alert">{error}</p><button type="button" className="secondary-cta" onClick={()=>{setError("");setAttempt(value=>value+1)}}>Tentar novamente</button></>:
    !chapters?<p role="status">Consultando os capítulos liberados…</p>:
-   !chapters.length?<p>Ative a leitura pela <a href="/">Jornada</a> para abrir os capítulos da etapa.</p>:
+   !chapters.length?<><p>Ative a leitura pela <a href="/?tab=journey">Jornada</a> para abrir os capítulos da etapa.</p><Panoramas onVideo={onVideo}/></>:
    <ReleasedLibrary chapters={chapters} onVideo={onVideo}/>}
  </section>;
 }
@@ -47,6 +43,8 @@ function ReleasedLibrary({chapters,onVideo}:{chapters:Chapter[];onVideo:Props["o
  const [favorites,setFavorites]=useState<string[]>([]);
  const [busy,setBusy]=useState(false);
  const [message,setMessage]=useState("");
+ const [videos,setVideos]=useState(false);
+ const [searchOpen,setSearchOpen]=useState(false);
  const [query,setQuery]=useState("");
  const [results,setResults]=useState<BibleSearchHit[]|null>(null);
  const [searching,setSearching]=useState(false);
@@ -65,7 +63,7 @@ function ReleasedLibrary({chapters,onVideo}:{chapters:Chapter[];onVideo:Props["o
  },[]);
  function open(id:string,highlight:number|null=null){
   if(!scope.has(id))return;
-  setSelected(id);setVerse(highlight);setMessage("");
+  window.scrollTo(0,0);setSearchOpen(false);setSelected(id);setVerse(highlight);setMessage("");
  }
  async function search(){
   setSearching(true);setResults(null);
@@ -84,17 +82,16 @@ function ReleasedLibrary({chapters,onVideo}:{chapters:Chapter[];onVideo:Props["o
  }
  return <>
   <div className="bible-selector">
-   <div className="bible-selector-top"><label htmlFor="bible-book-select">Livro</label><label htmlFor="bible-chapter-select">Capítulo</label></div>
-   <div className="bible-selector-controls">
-    <select id="bible-book-select" value={current.book} onChange={event=>{
+    <select aria-label="Livro" id="bible-book-select" value={current.book} onChange={event=>{
      const first=chapters.find(chapter=>chapter.book===event.target.value);if(first)open(first.id);
     }}>{books.map(book=><option key={book}>{book}</option>)}</select>
-    <select id="bible-chapter-select" value={current.id} onChange={event=>open(event.target.value)}>
+    <select aria-label="Capítulo" id="bible-chapter-select" value={current.id} onChange={event=>open(event.target.value)}>
      {bookChapters.map(chapter=><option key={chapter.id} value={chapter.id}>{chapter.chapter}</option>)}
     </select>
-   </div>
+   <button aria-label="Buscar nos capítulos" aria-expanded={searchOpen} onClick={()=>setSearchOpen(!searchOpen)}><Search size={18}/></button>
+   <button aria-label="Ajustes de leitura" onClick={()=>document.querySelector<HTMLDialogElement>(".bible-library dialog.reader-options")?.showModal()}>Aa</button>
   </div>
-  <form className="bible-verse-search" onSubmit={event=>{event.preventDefault();void search()}}>
+  {searchOpen&&<form className="bible-verse-search" onSubmit={event=>{event.preventDefault();void search()}}>
    <label htmlFor="bible-verse-query"><Search size={18}/> Pesquisar nos capítulos liberados</label>
    <div className="bible-verse-search-controls">
     <input id="bible-verse-query" type="search" required minLength={2} maxLength={100} value={query}
@@ -107,24 +104,34 @@ function ReleasedLibrary({chapters,onVideo}:{chapters:Chapter[];onVideo:Props["o
      <strong>{hit.book_name} {hit.chapter_number}:{hit.verse_number}</strong><span>{hit.verse_text}</span><ChevronRight size={17}/>
     </button>)}
    </div>}
-  </form>
+  </form>}
+  <div className="bible-library-reader"><BibleReader key={current.id} chapterId={current.id} highlightVerse={verse} libraryActions={<>
+   <button type="button" className="bible-save-button" disabled={busy} onClick={()=>void toggleFavorite()} aria-pressed={isFavorite}>
+    <Bookmark size={19}/>{isFavorite?"Salvo nos favoritos":"Salvar capítulo"}
+   </button>
+   <button type="button" className="bible-save-button" aria-expanded={videos} onClick={()=>setVideos(!videos)}><Video size={19}/> Panorama</button>
+   {videos&&<Panoramas current={panorama} onVideo={onVideo}/>}
+   </>}/></div>
   <div className="bible-library-actions">
    <button className="secondary-cta" type="button" disabled={index===0} onClick={()=>open(chapters[index-1].id)}><ArrowLeft size={16}/> Anterior</button>
    <strong>{current.book} {current.chapter}</strong>
    <button className="secondary-cta" type="button" disabled={index===chapters.length-1} onClick={()=>open(chapters[index+1].id)}>Próximo <ArrowRight size={16}/></button>
   </div>
-  <div className="bible-library-reader"><BibleReader key={current.id} chapterId={current.id} onVideo={onVideo} highlightVerse={verse}/></div>
-  <div className="bible-library-actions bible-library-actions-bottom">
-   <button type="button" className="bible-save-button" disabled={busy} onClick={()=>void toggleFavorite()} aria-pressed={isFavorite}>
-    <Bookmark size={19}/>{isFavorite?"Salvo nos favoritos":"Salvar capítulo"}
-   </button>
-   {panorama&&<button type="button" className="bible-save-button" onClick={()=>onVideo(panorama,current.book)}><Video size={19}/> Ver panorama</button>}
-  </div>
   {message&&<p role="status" className="feedback-message">{message}</p>}
-  <div className="bible-favorites"><h2><Bookmark size={21}/> Meus capítulos salvos</h2>
+  <details className="bible-favorites"><summary><Bookmark size={21}/> Meus capítulos salvos</summary>
    <div className="bible-favorite-items">{chapters.filter(chapter=>favorites.includes(chapter.id)).map(chapter=>
     <button type="button" key={chapter.id} onClick={()=>open(chapter.id)}>{chapter.book} {chapter.chapter}</button>)}</div>
-  </div>
-  <div className="bible-study-note"><BookOpen size={18}/><span>Para registrar sua leitura, use a aba <strong>Jornada</strong>.</span></div>
+  </details>
+  <div className="bible-study-note"><BookOpen size={18}/><span>Para registrar sua leitura, use a aba <a href="/?tab=journey">Jornada</a>.</span></div>
  </>;
+}
+
+function Panoramas({current,onVideo}:{current?:BibleProjectResource;onVideo:Props["onVideo"]}){
+ const catalog=useMemo(()=>Array.from(new Map(Object.entries(BIBLEPROJECT_VIDEO_LINKS)
+  .flatMap(([book,items])=>items.map(resource=>[resource.url,{book,resource}] as const))).values()),[]);
+ const [url,setUrl]=useState(current?.url??catalog[0]?.resource.url);
+ const selected=catalog.find(item=>item.resource.url===url);
+ return <div className="panorama-picker"><label>Escolher panorama<select value={url} onChange={event=>setUrl(event.target.value)}>
+  {catalog.map(({resource})=><option key={resource.url} value={resource.url}>{resource.title}</option>)}</select></label>
+  <button disabled={!selected} onClick={()=>selected&&onVideo(selected.resource,selected.book)}>Assistir ao panorama</button></div>;
 }

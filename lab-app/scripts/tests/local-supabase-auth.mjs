@@ -19,7 +19,7 @@ assert.ok(url?.startsWith("http://127.0.0.1:")||url?.startsWith("http://localhos
 assert.ok(anon&&service,"Supabase local keys unavailable");
 if(process.env.GITHUB_ACTIONS==="true"){
  const test=spawnSync("docker",["exec","-i","supabase_db_labgame-free-ci","psql","-U","postgres","-d","postgres","-v","ON_ERROR_STOP=1"],{
-  input:["cup-smoke.sql","league-progress-smoke.sql","reading-community-smoke.sql","cpf-registration-smoke.sql","email-change-smoke.sql"].map(file=>readFileSync(new URL("./"+file,import.meta.url),"utf8")).join("\n"),encoding:"utf8"
+  input:["video-account-limits.sql","cup-smoke.sql","league-progress-smoke.sql","reading-community-smoke.sql","cpf-registration-smoke.sql","email-change-smoke.sql"].map(file=>readFileSync(new URL("./"+file,import.meta.url),"utf8")).join("\n"),encoding:"utf8"
  });
  console.log(test.stdout);
   if(test.status!==0)throw Error(test.stderr||"Falha nos testes de banco");

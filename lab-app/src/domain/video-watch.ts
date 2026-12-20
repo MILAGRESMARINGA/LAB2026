@@ -1,6 +1,6 @@
 /** Server is authoritative. These values only render its receipt. */
 export type VideoWatchState={
- session_id:string;ready:boolean;duration_seconds:number;covered_seconds:number;
+ daily_limit?:boolean;session_id:string;ready:boolean;duration_seconds:number;covered_seconds:number;
  next_position:number;playback_complete:boolean;already_awarded:boolean;
  questions?:{id:number;prompt:string;options:string[]}[];
  feedback?:string[];passed?:boolean;awarded?:boolean;total_xp?:number;
