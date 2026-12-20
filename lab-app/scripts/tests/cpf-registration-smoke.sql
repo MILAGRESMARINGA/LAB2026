@@ -66,10 +66,15 @@ BEGIN
   RAISE EXCEPTION 'A confirmed email alone must not bypass the CPF requirement';
  EXCEPTION WHEN check_violation THEN NULL;
  END;
- -- Create a legacy row as if it had existed before the migration.
- ALTER TABLE auth.users DISABLE TRIGGER lab_cpf_finish_signup;
- INSERT INTO auth.users(id,email,email_confirmed_at) VALUES(v_existing,'cpf-legacy@example.test',now());
- ALTER TABLE auth.users ENABLE TRIGGER lab_cpf_finish_signup;
+ -- Use the normal Auth insert, then model an older account without a CPF
+ -- link by removing only this fixture's signup data inside the rollback.
+ v_claim:=public.lab_cpf_prepare_signup(v_existing_cpf,'cpf-legacy@example.test',v_existing_phone);
+ INSERT INTO auth.users(id,email,email_confirmed_at,raw_user_meta_data)
+ VALUES(v_existing,'cpf-legacy@example.test',now(),jsonb_build_object('lab_cpf_signup_token',v_claim));
+ DELETE FROM lab_cpf_private.identities WHERE user_id=v_existing;
+ IF NOT FOUND THEN RAISE EXCEPTION 'Expected a CPF identity from fixture signup'; END IF;
+ DELETE FROM public.lab_member_profiles WHERE user_id=v_existing;
+ UPDATE auth.users SET raw_user_meta_data=raw_user_meta_data-'lab_cpf_signup_token' WHERE id=v_existing;
  IF public.lab_access_link_user(v_existing,v_cpf,v_existing_phone) THEN RAISE EXCEPTION 'Linking must not transfer a CPF'; END IF;
  IF public.lab_access_link_user(v_existing,v_existing_cpf,v_phone) THEN RAISE EXCEPTION 'Linking must not transfer a phone alias'; END IF;
  IF NOT public.lab_access_link_user(v_existing,v_existing_cpf,v_existing_phone) THEN RAISE EXCEPTION 'Existing account must accept its CPF'; END IF;
