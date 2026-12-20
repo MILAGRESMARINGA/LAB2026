@@ -17,9 +17,10 @@ export type GroupDashboard = GroupIdentity & {
  day:number;week:number;month:number;previous_week:number;previous_month:number;
  member_count:number;active:number;inactive:number;consistency:number;
  members:GroupReaderActivity[];trend:{date:string;percent:number}[];
+ achievements?:{medals:number;galardoes:number;talents:number;xp:number};
 };
 
-export const groupStatus = (official:boolean) => official ? "Grupo de Leitura Oficial" : "Em formação";
+export const groupStatus = (official:boolean,formed=false) => official ? "Grupo de Leitura Oficial" : formed ? "Grupo ativo" : "Em formação";
 export const percentage = (value:number) => value.toLocaleString("pt-BR",{maximumFractionDigits:1})+"%";
 export const groupDate = (value:string) => value.slice(8,10)+"/"+value.slice(5,7);
 
@@ -82,7 +83,7 @@ export async function renderGroupShareCard(report:GroupDashboard,period:GroupTre
   write(groupStatus(true),margin+18,y+10,"bold 29px system-ui","#132c22",490);
   y+=80;
  }else{
-  write(groupStatus(false),margin,y,"bold 30px system-ui","#b9d8cb");
+  write(groupStatus(false,report.member_count>=3),margin,y,"bold 30px system-ui","#b9d8cb");
   y+=78;
  }
  for(const {label,lines} of hierarchy){

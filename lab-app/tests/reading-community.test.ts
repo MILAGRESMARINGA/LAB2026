@@ -8,6 +8,7 @@ import {ChurchRanking,ReadingGroups,ReadingInvite,ReadingRankings} from "../src/
 
 vi.mock("../src/features/reading-community",()=>({readingCommunity:vi.fn()}));
 const rpc=vi.mocked(readingCommunity);
+const workspaceProps={revision:0,joined:false,onChanged:vi.fn(),onRead:vi.fn(),onLeave:async()=>{}};
 const token="1678b876-4b08-49d0-9490-48a125bcf472";
 let root:ReturnType<typeof createRoot>;
 let element:HTMLDivElement;
@@ -20,6 +21,7 @@ const click=async(label:string)=>{
 
 beforeEach(()=>{
  Object.assign(globalThis,{IS_REACT_ACT_ENVIRONMENT:true});
+ vi.spyOn(window,"scrollTo").mockImplementation(()=>{});
  rpc.mockReset();
  history.replaceState(null,"","/");
  sessionStorage.clear();
@@ -29,6 +31,7 @@ beforeEach(()=>{
 });
 afterEach(async()=>{
  await act(async()=>root.unmount());
+ vi.restoreAllMocks();
  element.remove();
 });
 
@@ -82,18 +85,28 @@ it("mostra apenas o placar dos grupos da igreja",async()=>{
  expect(rpc).toHaveBeenCalledWith("board",{period:"week",page:0});
 });
 
-it("oferece convites e pedidos ao colíder e mantém o leitor sem esse comando",async()=>{
- rpc.mockResolvedValue([
-  {id:"lead",name:"GC um",church:"Minha Igreja",role:"Colíder",can_invite:true,can_manage:true,is_member:true},
-  {id:"member",name:"Família",church:null,role:"Participante",can_invite:false,can_manage:false,is_member:true},
- ]);
- const onManage=vi.fn();
- await act(async()=>root.render(createElement(ReadingGroups,{revision:0,joined:false,onCreate:vi.fn(),
-  onChurch:vi.fn(),onLeave:async()=>{},onManage})));
- expect(element.querySelector('[data-leader="true"]')?.textContent).toContain("Colíder");
- expect(element.querySelector('[data-leader="false"]')?.textContent).not.toContain("Convidar");
- await click("Convidar e ver pedidos");
- expect(onManage).toHaveBeenCalledWith("lead");
+it("mostra cada grupo uma vez e libera convites, pedidos e configurações só dentro do grupo liderado",async()=>{
+ rpc.mockImplementation(async action=>{
+  if(action==="group_report")return {
+   name:"GC um",official:false,member_count:3,hierarchy:{},participants:[],members:[],
+   trend:[],day:0,week:0,month:0,previous_week:0,previous_month:0,active:0,inactive:3,consistency:0,
+  };
+  return {church:"Minha Igreja",groups:[
+   {id:"lead",name:"GC um",kind:"church",role:"Colíder",can_invite:true,is_member:true,member_count:3,formed:true},
+   {id:"member",name:"Família",kind:"family",role:"Participante",can_invite:false,is_member:true,member_count:3,formed:true,my_points:0,my_place:null},
+  ]};
+ });
+ await act(async()=>root.render(createElement(ReadingGroups,workspaceProps)));
+ expect(element.querySelectorAll('ul[aria-label="Meus grupos"]>li')).toHaveLength(2);
+ expect(element.textContent).not.toContain("Convidar");
+ await act(async()=>element.querySelector<HTMLButtonElement>('button[aria-label="GC um"]')?.click());
+ expect(rpc).toHaveBeenCalledWith("group_report",{group:"lead"});
+ await click("Participantes");
+ expect(element.textContent).toContain("Convidar pelo WhatsApp");
+ expect(element.textContent).toContain("Pedidos para entrar");
+ await act(async()=>element.querySelector<HTMLButtonElement>('button[aria-label="Configurações"]')?.click());
+ expect(element.textContent).toContain("Hierarquia opcional");
+ expect(element.textContent).not.toContain("Excluir grupo");
 });
 
 it("abre apenas a própria equipe e mantém o período ao voltar",async()=>{
@@ -138,21 +151,19 @@ it("lista grupos da igreja e independentes no ranking e abre o independente",asy
  expect(element.textContent).toContain("GC O Caminho");
 });
 
-it("oculta o painel para leitor comum e separa gestão de acesso ao placar",async()=>{
- const props={revision:0,joined:false,onCreate:vi.fn(),onChurch:vi.fn(),onLeave:async()=>{},onManage:vi.fn()};
- const reader={id:"member",name:"Família",church:null,role:"Participante",can_invite:false,can_manage:false,is_member:true};
- rpc.mockResolvedValueOnce([reader]);
- await act(async()=>root.render(createElement(ReadingGroups,props)));
- expect(element.textContent).not.toContain("Painel de liderança");
- rpc.mockResolvedValueOnce([reader,{id:"manager",name:"GC sob gestão",church:"Igreja local",role:"Gestão",can_invite:false,can_manage:true,is_member:false}]);
- await act(async()=>root.render(createElement(ReadingGroups,{...props,revision:1})));
- const panel=element.querySelector('[aria-label="Painel de liderança"]');
- expect(panel).toBeNull();
- const managed=[...element.querySelectorAll("article")].find(row=>row.textContent?.includes("GC sob gestão"));
- expect(managed?.textContent).not.toContain("Ver classificação do grupo");
- expect(managed?.textContent).not.toContain("Abrir Painel do Líder");
- await click("Gerenciar grupo");
- expect(props.onManage).toHaveBeenCalledWith("manager");
+it("mostra leitura, pontuação e saída discreta para participante, sem gestão",async()=>{
+ const reader={id:"member",name:"Família",kind:"family",role:"Participante",can_invite:false,
+  is_member:true,member_count:3,formed:true,my_points:120,my_place:2};
+ rpc.mockResolvedValue({church:null,groups:[reader]});
+ await act(async()=>root.render(createElement(ReadingGroups,workspaceProps)));
+ expect(element.textContent).toContain("120 pontos");
+ await act(async()=>element.querySelector<HTMLButtonElement>('button[aria-label="Família"]')?.click());
+ expect(element.textContent).toContain("2º lugar");
+ expect(element.textContent).toContain("Sair do grupo");
+ expect(element.textContent).not.toContain("Configurações");
+ expect(element.textContent).not.toContain("Convidar");
+ await click("Ir para a leitura");
+ expect(workspaceProps.onRead).toHaveBeenCalledOnce();
 });
 
 it("abre o desempenho de um leitor e mantém o período ao voltar ao grupo",async()=>{

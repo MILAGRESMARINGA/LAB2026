@@ -199,6 +199,8 @@ jobs:
         run: cat scripts/tests/strong-reader-rls-smoke.sql | docker exec -i supabase_db_labgame-free-ci psql -U postgres -d postgres -v ON_ERROR_STOP=1
       - name: Verify group leadership, official status and membership isolation
         run: cat scripts/tests/group-leader-dashboard-smoke.sql | docker exec -i supabase_db_labgame-free-ci psql -U postgres -d postgres -v ON_ERROR_STOP=1
+      - name: Verify simplified group creation, permissions and deletion
+        run: cat scripts/tests/simplified-groups-smoke.sql | docker exec -i supabase_db_labgame-free-ci psql -U postgres -d postgres -v ON_ERROR_STOP=1
       - name: Exercise two real local Auth sessions and RLS
         env:
           LAB_SUPABASE_LOCAL_ENV_FILE: /tmp/labgame-supabase-ci.env

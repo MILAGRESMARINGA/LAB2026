@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import {readFile} from "node:fs/promises";
+import {mkdir,readFile} from "node:fs/promises";
 import {chromium,devices,expect} from "playwright/test";
 
 const browser=await chromium.launch({
@@ -9,71 +9,171 @@ const browser=await chromium.launch({
 });
 const appUrl=process.env.LAB_BROWSER_BASE_URL||"http://127.0.0.1:5173";
 const groupId="10000000-0000-4000-8000-000000000001";
+const newGroupId="10000000-0000-4000-8000-000000000002";
+const inviteToken="10000000-0000-4000-8000-000000000003";
 const names=["Rosa Silva","André Santos","Lia Souza","Mateus Vieira","Helena Martins"];
 const report={
  name:"O Caminho de Leitura",official:true,hierarchy:{president:"Gerson Silva",advisor:"Ana Costa"},
  participants:names.slice(2),member_count:5,active:5,inactive:0,consistency:5.4,
  day:80,week:77.1,month:72,previous_week:60,previous_month:65,
+ achievements:{medals:2,galardoes:1,talents:28,xp:12500},
  trend:Array.from({length:30},(_,i)=>({date:new Date(Date.UTC(2026,9,1+i)).toISOString().slice(0,10),percent:i%2===0?60:80})),
  members:names.map((name,i)=>({id:`reader-${i}`,name,role:i===0?"Líder":i===1?"Colíder":"Participante",
   days:4+i%3,last_reading:"2026-10-30",read_today:i!==4})),
 };
+const screenshots=process.env.LAB_GROUP_SCREENSHOTS_DIR;
+if(screenshots)await mkdir(screenshots,{recursive:true});
+const checkWidth=async page=>assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+const shot=async(page,device,scene)=>{
+ if(screenshots)await page.screenshot({path:`${screenshots}/${device.replace(/[^A-Za-z0-9]/g,"")}-${scene}.png`,fullPage:true});
+};
 
 try{
- for(const [device,role] of [["Galaxy S9+","Líder"],["Pixel 7","Colíder"]]){
-  const context=await browser.newContext({...devices[device],acceptDownloads:true});
-  try{
-   await context.addInitScript(()=>{
-    Object.defineProperty(navigator,"canShare",{configurable:true,value:({files})=>files?.[0]?.type==="image/png"});
-    Object.defineProperty(navigator,"share",{configurable:true,value:async({files})=>{
-     document.documentElement.dataset.sharedImage=files[0].type;
-    }});
-   });
-   const page=await context.newPage();
-   const runtimeErrors=[];
-   page.on("pageerror",error=>runtimeErrors.push(error.message));
-   await page.route("**/rest/v1/rpc/lab_reading_community",async route=>{
-    if(route.request().method()==="OPTIONS")return route.fulfill({status:204,headers:{
-     "access-control-allow-origin":"*","access-control-allow-headers":"*","access-control-allow-methods":"POST, OPTIONS",
-    }});
-    const body=route.request().postDataJSON();
-    const data=body.p_action==="my_groups"?[
-     {id:groupId,name:report.name,church:null,role,can_invite:true,can_manage:true,is_member:true,
-      official:report.official,hierarchy:report.hierarchy,participants:report.participants},
-    ]:body.p_action==="dashboard"&&body.p_data.group===groupId?report:null;
-    assert.ok(data,`RPC inesperada: ${body.p_action}`);
-    await route.fulfill({json:data,headers:{"access-control-allow-origin":"*"}});
-   });
-   await page.goto(`${appUrl}/scripts/tests/group-dashboard-browser.html`);
-   assert.ok(await page.evaluate(()=>/Android/.test(navigator.userAgent)&&navigator.maxTouchPoints>0));
-   await page.getByRole("button",{name:"Abrir Painel do Líder"}).tap();
-   const panel=page.getByRole("region",{name:"Painel do Líder",exact:true});
-   await expect(panel.getByText("Grupo de Leitura Oficial")).toBeVisible();
-   await expect(panel.getByText("Gerson Silva")).toBeVisible();
-   await expect(panel.locator("header").getByText("Coordenador de Grupos")).toHaveCount(0);
-   await expect(panel.getByRole("button",{name:"Definir como colíder"})).toHaveCount(role==="Líder"?3:0);
-   await panel.getByRole("button",{name:"30 dias",exact:true}).tap();
-   await expect(panel.getByRole("list",{name:"Percentual de leitura por dia nos últimos 30 dias"}).getByRole("listitem")).toHaveCount(30);
-   await panel.getByRole("button",{name:"Gerar imagem para WhatsApp"}).tap();
-   const image=panel.getByRole("img",{name:/Card de O Caminho/});
-   await expect(image).toBeVisible();
-   await expect.poll(()=>image.evaluate(el=>el.naturalWidth)).toBe(1080);
-   await panel.getByRole("button",{name:"Compartilhar imagem"}).tap();
-   await expect(page.locator("html")).toHaveAttribute("data-shared-image","image/png");
-   const downloadPromise=page.waitForEvent("download");
-   await panel.getByRole("link",{name:"Baixar imagem"}).tap();
-   const download=await downloadPromise;
-   assert.equal(download.suggestedFilename(),"labgame-grupo-de-leitura.png");
-   const png=await readFile(await download.path());
-   assert.equal(png.subarray(0,8).toString("hex"),"89504e470d0a1a0a");
-   assert.equal(png.readUInt32BE(16),1080);
-   assert.ok(png.readUInt32BE(20)>1080);
-   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
-   assert.deepEqual(runtimeErrors,[]);
-   if(process.env.LAB_GROUP_SCREENSHOTS_DIR){
-    await page.screenshot({path:`${process.env.LAB_GROUP_SCREENSHOTS_DIR}/${device.replace(/[^A-Za-z0-9]/g,"")}.png`,fullPage:true});
-   }
-   console.log(`PASS ${device}: ${role}, gráficos, campos opcionais, PNG e compartilhamento`);
-  }finally{await context.close();}
+ for(const device of ["Galaxy S9+","Pixel 7"]){
+  for(const role of ["Participante","Líder","Colíder"]){
+   const context=await browser.newContext({...devices[device],acceptDownloads:true});
+   try{
+    await context.addInitScript(()=>{
+     Object.defineProperty(Navigator.prototype,"clipboard",{configurable:true,get:()=>({writeText:async url=>{
+      document.documentElement.dataset.copiedInvite=url;
+     }})});
+     Object.defineProperty(navigator,"canShare",{configurable:true,value:({files})=>files?.[0]?.type==="image/png"});
+     Object.defineProperty(navigator,"share",{configurable:true,value:async({files})=>{
+      document.documentElement.dataset.sharedImage=files[0].type;
+     }});
+    });
+    const page=await context.newPage();
+    const runtimeErrors=[];
+    const calls=[];
+    const manages=role!=="Participante";
+    const group={id:groupId,name:report.name,church:null,role,can_invite:manages,can_manage:manages,
+     is_member:true,kind:"independent",formed:true,member_count:5,my_points:240,my_place:2,
+     official:report.official,hierarchy:report.hierarchy,participants:report.participants};
+    let freshGroup;
+    let whatsappUrl;
+    await page.route("https://wa.me/**",route=>{whatsappUrl=route.request().url();return route.abort()});
+    page.on("pageerror",error=>runtimeErrors.push(error.message));
+    await page.route("**/rest/v1/rpc/lab_reading_community",async route=>{
+     if(route.request().method()==="OPTIONS")return route.fulfill({status:204,headers:{
+      "access-control-allow-origin":"*","access-control-allow-headers":"*","access-control-allow-methods":"POST, OPTIONS",
+     }});
+     const {p_action:action,p_data:params}=route.request().postDataJSON();
+     calls.push([action,params]);
+     let data;
+     if(action==="groups_home")data={church:"Igreja da Teste",groups:freshGroup?[group,freshGroup]:[group]};
+     if(action==="group_create"){
+      freshGroup={...group,id:newGroupId,name:params.name,kind:params.kind,member_count:1,formed:false,official:false};
+      data={id:newGroupId};
+     }
+     if(action==="group_report"&&params.group===groupId)data=report;
+     if(action==="requests"&&params.group===groupId)data=[{reader:"pending-reader",name:"Davi Costa"}];
+     if(action==="review"&&params.group===groupId)data={ok:true};
+     if(action==="group_share_link")data={token:inviteToken,expires:"2099-12-31T22:00:00Z"};
+     assert.ok(data,`RPC inesperada: ${action}`);
+     await route.fulfill({json:data,headers:{"access-control-allow-origin":"*"}});
+    });
+    await page.goto(`${appUrl}/scripts/tests/group-dashboard-browser.html`);
+    assert.ok(await page.evaluate(()=>/Android/.test(navigator.userAgent)&&navigator.maxTouchPoints>0));
+    const list=page.getByRole("list",{name:"Meus grupos",exact:true});
+    await expect(list.getByRole("listitem")).toHaveCount(1);
+    await expect(page.getByText("Fechar gerenciamento")).toHaveCount(0);
+    await expect(page.getByText("Minha igreja",{exact:true})).toHaveCount(0);
+    await checkWidth(page);
+    await shot(page,device,`lista-${role}`);
+    await list.getByRole("button",{name:report.name,exact:true}).tap();
+
+    if(!manages){
+     await expect(page.getByText("240 pontos",{exact:true})).toBeVisible();
+     await expect(page.getByText("2º lugar · neste mês",{exact:true})).toBeVisible();
+     await expect(page.getByRole("button",{name:"Ir para a leitura"})).toBeVisible();
+     await expect(page.getByRole("button",{name:"Sair do grupo"})).toBeVisible();
+     await expect(page.getByRole("button",{name:/Configurações|Participantes|WhatsApp|Excluir grupo/})).toHaveCount(0);
+     assert.ok(!calls.some(([action])=>action==="group_report"));
+     await checkWidth(page);
+     await shot(page,device,"detalhe-participante");
+     await page.getByRole("button",{name:"Voltar aos grupos"}).tap();
+     await page.getByRole("button",{name:"Criar grupo",exact:true}).tap();
+     const wizard=page.getByRole("dialog");
+     await expect(wizard.getByText("Passo 1 de 3")).toBeVisible();
+     await expect(wizard.getByRole("button",{name:/^Família/})).toBeVisible();
+     await expect(wizard.getByRole("button",{name:/^Independente/})).toBeVisible();
+     await shot(page,device,"criar-tipos");
+     await wizard.getByRole("button",{name:/^Igreja/}).tap();
+     await expect(wizard.getByText("Passo 2 de 3")).toBeVisible();
+     const linkChurch=wizard.getByRole("checkbox",{name:"Vincular à Igreja da Teste"});
+     await expect(linkChurch).toBeVisible();
+     await expect(wizard.getByText("Hierarquia",{exact:false})).toHaveCount(0);
+     await linkChurch.check();
+     await wizard.getByLabel("Nome do grupo").fill("GC da Esperança");
+     await wizard.getByRole("button",{name:"Concluir e criar grupo"}).tap();
+     await expect(wizard.getByText("Passo 3 de 3")).toBeVisible();
+     await expect(wizard.getByRole("heading",{name:"Grupo criado!"})).toBeVisible();
+     assert.deepEqual(calls.find(([action])=>action==="group_create")?.[1],
+      {kind:"church",name:"GC da Esperança",linked:true,request:calls.find(([action])=>action==="group_create")?.[1].request});
+     await wizard.getByRole("button",{name:"Copiar link do convite"}).tap();
+     await expect(wizard.getByRole("status")).toHaveText("Link copiado!");
+     await expect(page.locator("html")).toHaveAttribute("data-copied-invite",new RegExp(inviteToken));
+     await shot(page,device,"criar-concluido");
+     await wizard.getByRole("button",{name:"Convidar pelo WhatsApp"}).tap();
+     await expect.poll(()=>whatsappUrl).toContain("https://wa.me/?text=");
+     const message=new URL(whatsappUrl).searchParams.get("text");
+     assert.match(message,/GC da Esperança/);
+     assert.ok(message.includes(inviteToken));
+    }else{
+     const panel=page.getByRole("region",{name:"Painel do Líder",exact:true});
+     const nav=panel.getByRole("group",{name:"Áreas do grupo"});
+     await expect(nav.getByRole("button")).toHaveCount(3);
+     await expect(panel.getByText("Grupo de Leitura Oficial")).toBeVisible();
+     await expect(panel.getByText("Medalhas",{exact:true})).toBeVisible();
+     await expect(panel.getByText("Galardão",{exact:true})).toBeVisible();
+     await expect(panel.getByText("Talentos",{exact:true})).toBeVisible();
+     await expect(panel.getByText("XP",{exact:true})).toBeVisible();
+     await panel.getByText("Hierarquia do grupo",{exact:true}).tap();
+     await expect(panel.getByText("Gerson Silva")).toBeVisible();
+     await expect(panel.getByText("Coordenador de Grupos")).toHaveCount(0);
+     await nav.getByRole("button",{name:"Participantes",exact:true}).tap();
+     await expect(panel.getByRole("button",{name:"Convidar pelo WhatsApp"})).toBeVisible();
+     await expect(panel.getByRole("button",{name:"Gerar imagem para WhatsApp"})).toHaveCount(0);
+     await panel.getByRole("button",{name:"Pedidos para entrar"}).tap();
+     await expect(panel.getByText("Davi Costa",{exact:true})).toBeVisible();
+     await expect(panel.getByRole("button",{name:"Aceitar pedido"})).toBeVisible();
+     await expect(panel.getByRole("button",{name:"Recusar pedido"})).toBeVisible();
+     await panel.getByText("Ações de Lia Souza",{exact:true}).tap();
+     await expect(panel.getByRole("button",{name:"Remover do grupo"})).toBeVisible();
+     await expect(panel.getByRole("button",{name:"Definir como colíder"})).toHaveCount(role==="Líder"?1:0);
+     await expect(panel.getByRole("button",{name:"Excluir grupo"})).toHaveCount(0);
+     await checkWidth(page);
+     await shot(page,device,`participantes-${role}`);
+     await nav.getByRole("button",{name:"Configurações"}).tap();
+     await expect(panel.getByLabel("Nome do grupo")).toBeVisible();
+     await expect(panel.getByText("Links de convite",{exact:true})).toBeVisible();
+     await expect(panel.getByText("Transferir liderança",{exact:true})).toHaveCount(role==="Líder"?1:0);
+     await expect(panel.getByRole("button",{name:"Excluir grupo"})).toHaveCount(role==="Líder"?1:0);
+     await checkWidth(page);
+     await shot(page,device,`configuracoes-${role}`);
+     await nav.getByRole("button",{name:"Dashboard",exact:true}).tap();
+     await panel.getByRole("button",{name:"30 dias",exact:true}).tap();
+     await expect(panel.getByRole("list",{name:"Percentual de leitura por dia nos últimos 30 dias"}).getByRole("listitem")).toHaveCount(30);
+     await panel.getByRole("button",{name:"Gerar imagem para WhatsApp"}).tap();
+     const image=panel.getByRole("img",{name:/Card de O Caminho/});
+     await expect(image).toBeVisible();
+     await expect.poll(()=>image.evaluate(el=>el.naturalWidth)).toBe(1080);
+     await panel.getByRole("button",{name:"Compartilhar imagem"}).tap();
+     await expect(page.locator("html")).toHaveAttribute("data-shared-image","image/png");
+     const downloadPromise=page.waitForEvent("download");
+     await panel.getByRole("link",{name:"Baixar imagem"}).tap();
+     const download=await downloadPromise;
+     assert.equal(download.suggestedFilename(),"labgame-grupo-de-leitura.png");
+     const png=await readFile(await download.path());
+     assert.equal(png.subarray(0,8).toString("hex"),"89504e470d0a1a0a");
+     assert.equal(png.readUInt32BE(16),1080);
+     assert.ok(png.readUInt32BE(20)>1080);
+     await checkWidth(page);
+     await shot(page,device,`dashboard-${role}`);
+    }
+    assert.deepEqual(runtimeErrors,[]);
+    console.log(`PASS ${device}: ${role}, layout, navegação e comandos do papel`);
+   }finally{await context.close()}
+  }
  }
-}finally{await browser.close();}
+}finally{await browser.close()}

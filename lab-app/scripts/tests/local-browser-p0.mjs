@@ -92,32 +92,21 @@ async function checkPublicRanking(page){
 
 async function createReadingGroup(page,name){
  await selectTab(page,"Grupos");
- const management=page.locator("#reading-group-management");
  await page.getByRole("button",{name:"Criar grupo",exact:true}).click();
- await management.getByRole("radio",{name:"Grupo da igreja",exact:true}).check();
- await management.getByRole("button",{name:"Abrir Minha igreja",exact:true}).click();
- await management.getByText("Cadastrar uma igreja",{exact:true}).click();
- await management.getByLabel("Seu nome de apresentação",{exact:true}).fill("Semeador");
- await management.getByLabel("Nome oficial da igreja",{exact:true}).fill("Igreja do Teste Mobile");
- await management.getByLabel("Cidade",{exact:true}).fill("Maringá");
- await management.getByLabel("Bairro",{exact:true}).fill("Centro");
- await management.getByLabel("Pastor responsável",{exact:true}).fill("Pastor Teste");
- page.once("dialog",dialog=>dialog.accept());
- await management.getByRole("button",{name:"Cadastrar igreja",exact:true}).click();
- await management.getByText(/Administrador da igreja/).first().waitFor();
- await page.screenshot({path:"/tmp/labgame-ux/church-registration.png"});
- await management.getByRole("button",{name:"Fechar gerenciamento",exact:true}).click();
- await page.getByRole("button",{name:"Criar grupo",exact:true}).click();
- await management.getByRole("radio",{name:"Grupo independente",exact:true}).check();
- await management.getByLabel("Nome do grupo",{exact:true}).fill(name);
- await management.getByRole("button",{name:"Criar grupo",exact:true}).click();
- const group=page.getByRole("article").filter({has:page.getByRole("heading",{name,exact:true})});
+ const wizard=page.getByRole("dialog");
+ await wizard.getByRole("button",{name:/^Independente/}).click();
+ await wizard.getByLabel("Nome do grupo",{exact:true}).fill(name);
+ await wizard.getByRole("button",{name:"Concluir e criar grupo",exact:true}).click();
+ await wizard.getByRole("heading",{name:"Grupo criado!",exact:true}).waitFor();
+ await wizard.getByRole("button",{name:"Convidar pelo WhatsApp",exact:true}).waitFor();
+ await wizard.getByRole("button",{name:"Voltar aos grupos",exact:true}).click();
+ const group=page.getByRole("button",{name,exact:true});
  await group.getByText("Em formação",{exact:true}).waitFor();
- await group.getByRole("button",{name:"Abrir Painel do Líder",exact:true}).click();
+ await group.click();
  const dashboard=page.getByRole("region",{name:"Painel do Líder",exact:true});
  await dashboard.getByRole("button",{name:"Gerar imagem para WhatsApp",exact:true}).waitFor();
  await page.screenshot({path:"/tmp/labgame-ux/leader-dashboard.png"});
- console.log("PASS: Church registration, group creation and leader dashboard against the disposable Supabase");
+ console.log("PASS: Three-step group creation and leader dashboard against the disposable Supabase");
 }
 
 async function checkRanking(page,groupName){
