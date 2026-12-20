@@ -1,0 +1,7 @@
+.game-panel.bible-library {padding:clamp(12px,4vw,28px);border:0;background:transparent}
+.bible-library .bible-selector {display:grid;grid-template-columns:minmax(0,1fr) minmax(3rem,auto) 44px 44px;gap:4px;align-items:center;padding:0;border:0;background:transparent}
+.bible-library .bible-selector select,.bible-library .bible-selector button {min-width:0;width:100%;min-height:44px;color:var(--ink);background:var(--surface);border:1px solid var(--edge);border-radius:10px}
+.bible-library .bible-library-reader,.bible-library .bible-reader {border:0;background:transparent;padding:0;overflow:visible}
+.bible-library .bible-reader .bible-verse-scroll {height:auto;max-height:none;overflow:visible;padding:1.25rem clamp(8px,3vw,24px);overscroll-behavior:auto}
+.bible-library .reader-study-tools {display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:1rem 0}
+.bible-library .reader-options {color:var(--ink);background:var(--surface)}

@@ -131,7 +131,7 @@ export function BibleProjectPlayer({resource,book,signedIn,onClose,onBonus,onRec
    }
    if(action==="quiz"){
     setFeedback(state.feedback??[]);
-    if(state.already_awarded){
+    if(state.already_awarded&&state.session_id){
      if(state.total_xp!=null)onBonus(Number(state.total_xp));
      setMessage("");showReceipt(new Date().toLocaleString("pt-BR",{timeZone:"America/Sao_Paulo"}));
     }
@@ -251,11 +251,11 @@ export function BibleProjectPlayer({resource,book,signedIn,onClose,onBonus,onRec
      if(player.currentTime>state.next_position+0.15){player.currentTime=Math.max(0,state.next_position-0.1);return}
      void send("tick");
     }}
-    onRateChange={()=>{if(playerRef.current&&playerRef.current.playbackRate!==1){playerRef.current.pause();void send("pause");setMessage("Para conquistar XP, retorne à velocidade normal (1×).")}}}
+    onRateChange={()=>{if(sessionRef.current?.ready&&!sessionRef.current.already_awarded&&playerRef.current&&playerRef.current.playbackRate!==1){playerRef.current.pause();void send("pause");setMessage("Para conquistar XP, retorne à velocidade normal (1×).")}}}
     onEnded={()=>{void send("ended")}} onError={()=>setMessage("Não foi possível reproduzir o panorama. Tente novamente; nenhum XP foi concedido.")}/></Suspense>:<div role="alert"><Video size={25}/><p>Vídeo indisponível neste momento.</p></div>}</div>
    <div className="video-controls">{source.exact&&<button type="button" className="secondary-cta" onClick={fullscreen}><Expand size={17}/> TELA CHEIA</button>}<a href={resource.url} target="_blank" rel="noopener noreferrer"><ExternalLink size={16}/> Fonte original</a></div>
    <p className="video-credit"><strong>BibleProject</strong> é o autor e proprietário deste conteúdo. Mais recursos em <a href="https://bibleproject.com" target="_blank" rel="noopener noreferrer">bibleproject.com</a>. O vídeo não substitui os capítulos da leitura anual.</p>
-   {!signedIn?<p className="video-status">Entre na sua conta para conquistar XP extra pelos vídeos.</p>:v2Enabled&&!runId?<p className="video-status">Ative sua Jornada V2 para conquistar XP pelos vídeos.</p>:session?.already_awarded?<div className="video-success"><CheckCircle2 size={20}/> +5 XP já registrados para este panorama.
+   {!signedIn?<p className="video-status">Entre na sua conta para conquistar XP extra pelos vídeos.</p>:v2Enabled&&!runId?<p className="video-status">Ative sua Jornada V2 para conquistar XP pelos vídeos.</p>:session?.daily_limit?<p role="status">Você já ganhou XP por um vídeo hoje. Pode assistir aos demais e voltar amanhã para pontuar.</p>:session?.already_awarded?<div className="video-success"><CheckCircle2 size={20}/> +5 XP já registrados para este panorama.
     {session.passed&&<button className="secondary-cta" type="button" onClick={()=>showReceipt(new Date().toLocaleString("pt-BR",{timeZone:"America/Sao_Paulo"}))}>Ver comprovante</button>}</div>:<div className="video-reward">
     {session?.ready?<><p>Duração: <strong>{formatVideoTime(session.duration_seconds)}</strong> · Tempo validado: <strong>{formatVideoTime(session.covered_seconds)}</strong> · Restante: <strong>{formatVideoTime(Math.max(0,session.duration_seconds-session.covered_seconds))}</strong></p>
     <progress aria-label="Progresso validado do panorama" max={session.duration_seconds} value={session.covered_seconds}/>
