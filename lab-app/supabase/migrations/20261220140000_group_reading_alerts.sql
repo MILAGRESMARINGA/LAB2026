@@ -52,8 +52,10 @@ returns jsonb language sql stable security invoker set search_path='' as $$
   select distinct on (r.id) r.id as reader_id,v.id as run_id
   from readers r join public.lab_v2_runs v on v.user_id=r.id
   order by r.id,v.started_at desc,v.id desc
+ ), today_readers as (
+  select user_id from lab_cup.reading_trail_totals(array(select id from readers),lab_cup.today()) where days>0
  )
- select coalesce(jsonb_agg(jsonb_build_object('id',r.id,'name',r.name,'role',r.role,'read_today',r.read_today,
+ select coalesce(jsonb_agg(jsonb_build_object('id',r.id,'name',r.name,'role',r.role,'read_today',r.read_today or tr.user_id is not null,
   'days',r.days,'mine',r.id=auth.uid(),'lives',3-coalesce(w.used_lives,0),
   'xp',coalesce(s.total_xp,0)
    +greatest(0,10*(select count(*) from public.lab_v2_chapter_checks x where x.run_id=v.run_id)
@@ -62,7 +64,7 @@ returns jsonb language sql stable security invoker set search_path='' as $$
    +(select coalesce(sum(x.awarded_xp),0) from public.lab_v2_video_rewards x where x.run_id=v.run_id)
    +(select coalesce(sum(x.bonus_xp),0) from public.lab_v2_cycle_awards x where x.run_id=v.run_id)
  ) order by case r.role when 'Líder' then 0 when 'Colíder' then 1 else 2 end,lower(r.name),r.id),'[]'::jsonb)
- from readers r left join latest v on v.reader_id=r.id
+ from readers r left join latest v on v.reader_id=r.id left join today_readers tr on tr.user_id=r.id
  left join public.lab_game_stats s on s.user_id=r.id
  left join public.lab_v2_monthly_lives w on w.user_id=r.id and w.month_start=lab_cup.start_day('month')
 $$;

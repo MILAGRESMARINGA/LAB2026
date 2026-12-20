@@ -35,7 +35,7 @@ export function GroupInviteActions({group,name,manage=false,primaryOnly=false}:{
  }
 
  return <div className="group-invite-actions">
-  {!manage&&<button type="button" className={primaryOnly?"access-primary":"cup-primary"} disabled={busy} onClick={()=>void act("share")}>
+  {!manage&&<button type="button" className={primaryOnly?"cup-primary access-primary":"cup-primary"} disabled={busy} onClick={()=>void act("share")}>
    <MessageCircle size={19} aria-hidden="true"/> Convidar pelo WhatsApp
   </button>}
   {!primaryOnly&&<button type="button" disabled={busy} onClick={()=>void act("copy")}>

@@ -124,6 +124,7 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
  const [name,setName]=useState(group.name);
  const [hierarchy,setHierarchy]=useState<GroupHierarchy>({});
  const [recipient,setRecipient]=useState("");
+ const [coleader,setColeaderChoice]=useState("");
  const [busy,setBusy]=useState(false);
  const [notice,setNotice]=useState("");
  const [error,setError]=useState("");
@@ -142,7 +143,10 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
 
  function select(next:Area){
   setArea(next);setNotice("");setError("");
-  if(next==="settings"){setName(report?.name??group.name);setHierarchy(report?.hierarchy??{});setRecipient("")}
+  if(next==="settings"){
+   setName(report?.name??group.name);setHierarchy(report?.hierarchy??{});setRecipient("");
+   setColeaderChoice(report?.members.find(reader=>reader.role==="Colíder")?.id??"");
+  }
  }
 
  async function update(action:string,data:Record<string,unknown>,feedback:string,close=false){
@@ -160,11 +164,6 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
  function remove(reader:GroupRosterPerson){
   if(!window.confirm(`Remover ${reader.name} do grupo? A leitura e o XP pessoais serão preservados.`))return;
   void update("remove_group_reader",{reader:reader.id},"Participante removido.");
- }
-
- function setColeader(reader:GroupRosterPerson){
-  const demote=reader.role==="Colíder";
-  void update("set_group_coleader",{reader:demote?null:reader.id},demote?"Co-liderança retirada.":"Colíder definido.");
  }
 
  function rename(event:FormEvent<HTMLFormElement>){
@@ -230,19 +229,16 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
    </>}
    {area==="participants"&&<>
     <section className="leader-section">
-     <GroupInviteActions group={group.id} name={report.name}/>
+     <GroupInviteActions group={group.id} name={report.name} primaryOnly/>
      <GroupRequests group={group.id} onChange={onChanged}/>
     </section>
     <GroupReaders group={group.id} revision={revision} actions={reader=>{
      const mayManage=reader.role!=="Líder"&&(leader||reader.role==="Participante");
      if(reader.mine||(!mayManage&&reader.read_today))return null;
      return <details>
-      <summary>Ações de {reader.name}</summary>
+      <summary className="group-reader-actions" aria-label={`Ações de ${reader.name}`}>Ações</summary>
       <div className="community-actions">
        {!reader.read_today&&<ReaderReminder group={group.id} reader={reader}/>}
-       {mayManage&&leader&&<button type="button" disabled={busy} onClick={()=>setColeader(reader)}>
-        {reader.role==="Colíder"?"Retirar co-liderança":"Definir como colíder"}
-       </button>}
        {mayManage&&<button type="button" disabled={busy} onClick={()=>remove(reader)}>Remover do grupo</button>}
       </div>
      </details>;
@@ -265,6 +261,13 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
      <GroupInviteActions group={group.id} name={report.name} manage/>
     </details>
     {leader&&<>
+     <details><summary>Co-liderança</summary>
+      <label>Colíder <select value={coleader} onChange={e=>setColeaderChoice(e.target.value)}>
+       <option value="">Sem colíder</option>
+       {report.members.filter(reader=>reader.role!=="Líder").map(reader=><option key={reader.id} value={reader.id}>{reader.name}</option>)}
+      </select></label>
+      <button type="button" disabled={busy} onClick={()=>void update("set_group_coleader",{reader:coleader||null},"Co-liderança atualizada.")}>Salvar colíder</button>
+     </details>
      <details><summary>Transferir liderança</summary>
       <label>Novo líder <select value={recipient} onChange={e=>setRecipient(e.target.value)}>
        <option value="">Selecione um participante</option>

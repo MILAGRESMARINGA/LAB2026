@@ -97,6 +97,7 @@
 .group-detail-top .group-icon-button[aria-pressed=true] {background:var(--action);color:var(--action-ink)}
 .group-reader-line {display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 8px}
 .group-reader-status[data-read=true] {color:var(--accent)}
+.groups-workspace .leader-roster .group-reader-actions {width:fit-content;padding:8px 12px;margin:4px 0;font-size:.85rem}
 .group-push-control {display:grid;gap:3px}
 .group-reading-notice {
  display:flex;align-items:flex-start;gap:10px;margin:0 auto 12px;padding:12px;

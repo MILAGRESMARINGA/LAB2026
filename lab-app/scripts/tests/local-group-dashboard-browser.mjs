@@ -159,7 +159,7 @@ try{
      await expect(panel.getByText("Davi Costa",{exact:true})).toBeVisible();
      await expect(panel.getByRole("button",{name:"Aceitar pedido"})).toBeVisible();
      await expect(panel.getByRole("button",{name:"Recusar pedido"})).toBeVisible();
-     await panel.getByText("Ações de Lia Souza",{exact:true}).tap();
+     await panel.locator('summary[aria-label="Ações de Lia Souza"]').tap();
      await expect(panel.getByRole("button",{name:"Remover do grupo"})).toBeVisible();
      await expect(panel.getByText("1.300 XP · 2 vidas",{exact:true})).toBeVisible();
      await expect(panel.getByRole("button",{name:"Alerta pelo WhatsApp"})).toBeVisible();
@@ -167,7 +167,7 @@ try{
      await expect(panel.getByText("Alerta enviado pelo app.",{exact:true})).toBeVisible();
      await expect(panel.getByRole("button",{name:"Alerta pelo App"})).toBeDisabled();
      assert.ok(edgeCalled);
-     await expect(panel.getByRole("button",{name:"Definir como colíder"})).toHaveCount(role==="Líder"?1:0);
+     await expect(panel.getByText("Co-liderança",{exact:true})).toHaveCount(0);
      await expect(panel.getByRole("button",{name:"Excluir grupo"})).toHaveCount(0);
      await checkWidth(page);
      await shot(page,device,`participantes-${role}`);
@@ -175,6 +175,7 @@ try{
      await expect(panel.getByLabel("Nome do grupo")).toBeVisible();
      await expect(panel.getByText("Links de convite",{exact:true})).toBeVisible();
      await expect(panel.getByText("Transferir liderança",{exact:true})).toHaveCount(role==="Líder"?1:0);
+     await expect(panel.getByText("Co-liderança",{exact:true})).toHaveCount(role==="Líder"?1:0);
      await expect(panel.getByRole("button",{name:"Excluir grupo"})).toHaveCount(role==="Líder"?1:0);
      await checkWidth(page);
      await shot(page,device,`configuracoes-${role}`);
@@ -198,7 +199,7 @@ try{
      await checkWidth(page);
      await shot(page,device,`dashboard-${role}`);
      await nav.getByRole("button",{name:"Participantes",exact:true}).tap();
-     await panel.getByText("Ações de Lia Souza",{exact:true}).tap();
+     await panel.locator('summary[aria-label="Ações de Lia Souza"]').tap();
      await panel.getByRole("button",{name:"Alerta pelo WhatsApp"}).tap();
      await expect.poll(()=>whatsappUrl).toContain("https://wa.me/5544999999999?text=");
      assert.match(new URL(whatsappUrl).searchParams.get("text"),/Olá, Lia!.*leitura de hoje/);
