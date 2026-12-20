@@ -1,3 +1,4 @@
+import "./rankings-mobile.css";
 import {GlobalRanking} from "./GlobalRanking";
 import {ChurchJourney} from "./ChurchJourney";
 import {PersonalInvites} from "./GroupDiscovery";
@@ -210,9 +211,9 @@ export function ReadingRankings({onGroups}:{onGroups:()=>void}){
  const {groups,error,reload}=useCommunityGroups(0);
  if(selected)return <PrivateGroupRanking group={selected} initialPeriod="month" onBack={()=>setSelected(undefined)}/>;
  const memberships=groups?.filter(group=>group.is_member);
- return <div className="cup reading-community">
+ return <div className="cup reading-community rankings-mobile">
   {view!=="church"&&<h1><Trophy aria-hidden="true"/> Ranking</h1>}
-  <div className="community-actions" role="group" aria-label="Placar que você quer ver">
+  <div className="community-actions ranking-sections" role="group" aria-label="Placar que você quer ver">
    <button type="button" aria-pressed={view==="groups"} onClick={()=>setView("groups")}>Meus grupos</button>
    <button type="button" aria-pressed={view==="church"} onClick={()=>setView("church")}>Minha igreja</button>
    <button type="button" aria-pressed={view==="world"} onClick={()=>setView("world")}>Global</button>
