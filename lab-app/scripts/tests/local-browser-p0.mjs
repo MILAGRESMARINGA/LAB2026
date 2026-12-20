@@ -122,6 +122,24 @@ async function checkRanking(page,groupName){
  const previous=pager.getByRole("button",{name:"Anterior",exact:true});
 
  await selectTab(page,"Ranking");
+ await rank.getByRole("button",{name:"Global",exact:true}).click();
+ const global=rank.getByRole("region",{name:"Classificação global"});
+ await global.getByRole("button",{name:"Participar do ranking global"}).click();
+ const alias="Leitor "+Date.now().toString(36);
+ await rank.getByLabel("Apelido público único").fill(alias);
+ await rank.getByRole("checkbox").check();
+ await rank.getByRole("button",{name:"Confirmar inscrição"}).click();
+ await expect(global.getByLabel("Sua posição global")).toContainText(alias);
+ await global.getByLabel("Temporada").selectOption("week");
+ await expect(global.getByLabel("Sua posição global")).toContainText(alias);
+ for(const [device,width,height] of [["galaxy-s9",360,740],["pixel-7",412,915]]){
+  await page.setViewportSize({width,height});
+  await expect(global.getByRole("heading",{name:"Top 100"})).toBeVisible();
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),"Global fits "+device);
+  await page.screenshot({path:"/tmp/labgame-ux/global-"+device+".png"});
+ }
+ await page.setViewportSize({width:390,height:844});
+ await rank.getByRole("button",{name:"Meus grupos",exact:true}).click();
  await group.click();
  await expect(list.locator("li[data-mine=true]").getByRole("button",{name:/^Ver desempenho de /})).toBeVisible();
  await expect(list.getByRole("listitem")).toHaveCount(1);

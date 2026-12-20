@@ -1,3 +1,4 @@
+import {GlobalRanking} from "./GlobalRanking";
 import {ChurchJourney} from "./ChurchJourney";
 import {PersonalInvites} from "./GroupDiscovery";
 import {useEffect,useRef,useState} from "react";
@@ -204,18 +205,19 @@ function useCommunityGroups(revision:number){
 }
 
 export function ReadingRankings({onGroups}:{onGroups:()=>void}){
- const [view,setView]=useState<"groups"|"church">("groups");
+ const [view,setView]=useState<"groups"|"church"|"world">("groups");
  const [selected,setSelected]=useState<GroupSelection>();
  const {groups,error,reload}=useCommunityGroups(0);
  if(selected)return <PrivateGroupRanking group={selected} initialPeriod="month" onBack={()=>setSelected(undefined)}/>;
  const memberships=groups?.filter(group=>group.is_member);
  return <div className="cup reading-community">
-  {view==="groups"&&<h1><Trophy aria-hidden="true"/> Ranking</h1>}
+  {view!=="church"&&<h1><Trophy aria-hidden="true"/> Ranking</h1>}
   <div className="community-actions" role="group" aria-label="Placar que você quer ver">
    <button type="button" aria-pressed={view==="groups"} onClick={()=>setView("groups")}>Meus grupos</button>
    <button type="button" aria-pressed={view==="church"} onClick={()=>setView("church")}>Minha igreja</button>
+   <button type="button" aria-pressed={view==="world"} onClick={()=>setView("world")}>Global</button>
   </div>
-  {view==="church"?<ChurchRanking onGroups={onGroups}/>:<>
+  {view==="world"?<GlobalRanking/>:view==="church"?<ChurchRanking onGroups={onGroups}/>:<>
    {error?<><p role="alert">{error}</p><button type="button" onClick={reload}>Tentar de novo</button></>
     :!memberships?<p role="status">Carregando seus grupos…</p>
     :memberships.length===0?<><p>Quando você entrar em um grupo de leitura, a classificação aparece aqui.</p>
