@@ -1,0 +1,22 @@
+.ranking-panel:has(.rankings-mobile) {padding:clamp(14px,4vw,28px);border:0;background:transparent}
+.rankings-mobile {gap:20px;min-width:0}
+.rankings-mobile .ranking-sections {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.rankings-mobile .ranking-sections button {min-height:48px;padding:10px 4px;margin:0;font-size:clamp(12px,3.4vw,15px);line-height:1.3;min-width:0;background:var(--surface);color:var(--ink);border:1px solid var(--edge);border-radius:12px}
+.rankings-mobile .ranking-sections button[aria-pressed="true"] {background:var(--accent);color:#173329;border-color:var(--accent)}
+html[data-theme="day"] .rankings-mobile .ranking-sections button[aria-pressed="true"] {color:#fff}
+.rankings-mobile .community-group-picker {gap:10px}
+.rankings-mobile .community-group-picker button {padding:14px;min-height:72px;border:1px solid var(--edge);background:var(--surface);color:var(--ink);border-radius:14px;box-sizing:border-box}
+.rankings-mobile .cup-stack {gap:16px;min-width:0}
+.rankings-mobile .cup-stack h2 {margin:0;font-size:clamp(20px,5vw,26px)}
+.rankings-mobile .cup-filters {display:grid;grid-template-columns:1fr;margin:0}
+.rankings-mobile .cup-filters select {width:100%;min-height:48px;padding:10px 12px;box-sizing:border-box;border-radius:12px;background:var(--surface);color:var(--ink);border:1px solid var(--edge)}
+.rankings-mobile .community-standing li {padding:14px 10px;gap:8px}
+.rankings-mobile .community-standing b {font-size:14px;overflow-wrap:anywhere;max-width:6.5rem}
+.rankings-mobile .community-standing strong {font-size:16px;line-height:1.45}
+.rankings-mobile .ranking-position {padding:16px;gap:12px}
+.rankings-mobile nav.community-actions {display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px}
+.rankings-mobile nav.community-actions button {min-height:48px;padding:10px 4px;min-width:0}
+.rankings-mobile .community-actions:not(.ranking-sections):not(nav) {gap:8px}
+.rankings-mobile .community-actions:not(.ranking-sections):not(nav) button {flex:1;min-height:48px}
+.rankings-mobile .community-church {margin:0;line-height:1.5}
+.rankings-mobile .reading-community {padding:0;gap:16px}
