@@ -93,17 +93,17 @@ async function checkPublicRanking(page){
 async function createReadingGroup(page,name){
  await selectTab(page,"Grupos");
  await page.getByRole("button",{name:"Criar grupo",exact:true}).click();
- const wizard=page.getByRole("dialog");
+ const wizard=page.locator(".group-create-page");
  await wizard.getByRole("button",{name:/^Independente/}).click();
  await wizard.getByLabel("Nome do grupo",{exact:true}).fill(name);
  await wizard.getByRole("button",{name:"Concluir e criar grupo",exact:true}).click();
  await wizard.getByRole("heading",{name:"Grupo criado!",exact:true}).waitFor();
  await wizard.getByRole("button",{name:"Convidar pelo WhatsApp",exact:true}).waitFor();
- await wizard.getByRole("button",{name:"Voltar aos grupos",exact:true}).click();
- const group=page.getByRole("button",{name,exact:true});
- await group.getByText("Em formação",{exact:true}).waitFor();
- await group.click();
+ await wizard.getByRole("progressbar").getAttribute("aria-valuenow").then(value=>assert.equal(value,"3"));
+ await wizard.getByRole("button",{name:"Ir para o grupo",exact:true}).click();
  const dashboard=page.getByRole("region",{name:"Painel do Líder",exact:true});
+ await dashboard.getByText("Em formação",{exact:true}).waitFor();
+ await dashboard.getByRole("button",{name:"Dashboard",exact:true}).click();
  await dashboard.getByRole("button",{name:"Gerar imagem para WhatsApp",exact:true}).waitFor();
  await page.screenshot({path:"/tmp/labgame-ux/leader-dashboard.png"});
  console.log("PASS: Three-step group creation and leader dashboard against the disposable Supabase");

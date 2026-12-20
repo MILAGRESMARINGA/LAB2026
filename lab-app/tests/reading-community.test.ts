@@ -91,9 +91,10 @@ it("mostra cada grupo uma vez e libera convites, pedidos e configurações só d
    name:"GC um",official:false,member_count:3,hierarchy:{},participants:[],members:[],
    trend:[],day:0,week:0,month:0,previous_week:0,previous_month:0,active:0,inactive:3,consistency:0,
   };
+  if(action==="group_roster")return [];
   return {church:"Minha Igreja",groups:[
-   {id:"lead",name:"GC um",kind:"church",role:"Colíder",can_invite:true,is_member:true,member_count:3,formed:true},
-   {id:"member",name:"Família",kind:"family",role:"Participante",can_invite:false,is_member:true,member_count:3,formed:true,my_points:0,my_place:null},
+   {id:"lead",name:"GC um",kind:"church",role:"Colíder",can_invite:true,is_member:true,member_count:3,formed:true,week:49},
+   {id:"member",name:"Família",kind:"family",role:"Participante",can_invite:false,is_member:true,member_count:3,formed:true,week:null},
   ]};
  });
  await act(async()=>root.render(createElement(ReadingGroups,workspaceProps)));
@@ -125,7 +126,7 @@ it("abre apenas a própria equipe e mantém o período ao voltar",async()=>{
  await click("GC O CaminhoVer classificação do grupo");
  expect(rpc).toHaveBeenCalledWith("performance_group_board",{group:"caminho",period:"week",page:0});
  expect(element.textContent).toContain("Leitor líder");
- expect(element.textContent).toContain("120 pontos");
+ expect(element.textContent).not.toContain("120 XP");
  await click("Voltar");
  expect(element.querySelector('button[aria-pressed="true"]')?.textContent).toBe("Esta semana");
  expect(element.textContent).not.toContain("Leitor líder");
@@ -153,12 +154,16 @@ it("lista grupos da igreja e independentes no ranking e abre o independente",asy
 
 it("mostra leitura, pontuação e saída discreta para participante, sem gestão",async()=>{
  const reader={id:"member",name:"Família",kind:"family",role:"Participante",can_invite:false,
-  is_member:true,member_count:3,formed:true,my_points:120,my_place:2};
- rpc.mockResolvedValue({church:null,groups:[reader]});
+  is_member:true,member_count:3,formed:true,week:null};
+ rpc.mockImplementation(async action=>action==="group_roster"?
+  [{id:"reader",name:"Lia Costa",role:"Participante",read_today:true,days:3,mine:true,lives:2,xp:120}]:
+  {church:null,groups:[reader]});
  await act(async()=>root.render(createElement(ReadingGroups,workspaceProps)));
- expect(element.textContent).toContain("120 pontos");
+ expect(element.textContent).not.toContain("120 XP");
  await act(async()=>element.querySelector<HTMLButtonElement>('button[aria-label="Família"]')?.click());
- expect(element.textContent).toContain("2º lugar");
+ expect(element.textContent).toContain("Lia Costa");
+ expect(element.textContent).toContain("120 XP · 2 vidas");
+ expect(element.textContent).toContain("Leu hoje");
  expect(element.textContent).toContain("Sair do grupo");
  expect(element.textContent).not.toContain("Configurações");
  expect(element.textContent).not.toContain("Convidar");

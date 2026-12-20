@@ -10,6 +10,7 @@ const browser=await chromium.launch({
 const appUrl=process.env.LAB_BROWSER_BASE_URL||"http://127.0.0.1:5173";
 const groupId="10000000-0000-4000-8000-000000000001";
 const newGroupId="10000000-0000-4000-8000-000000000002";
+const alertId="10000000-0000-4000-8000-000000000004";
 const inviteToken="10000000-0000-4000-8000-000000000003";
 const names=["Rosa Silva","André Santos","Lia Souza","Mateus Vieira","Helena Martins"];
 const report={
@@ -19,7 +20,7 @@ const report={
  achievements:{medals:2,galardoes:1,talents:28,xp:12500},
  trend:Array.from({length:30},(_,i)=>({date:new Date(Date.UTC(2026,9,1+i)).toISOString().slice(0,10),percent:i%2===0?60:80})),
  members:names.map((name,i)=>({id:`reader-${i}`,name,role:i===0?"Líder":i===1?"Colíder":"Participante",
-  days:4+i%3,last_reading:"2026-10-30",read_today:i!==4})),
+  days:4+i%3,last_reading:"2026-10-30",read_today:i!==2,xp:1200+i*50,lives:i===2?2:3})),
 };
 const screenshots=process.env.LAB_GROUP_SCREENSHOTS_DIR;
 if(screenshots)await mkdir(screenshots,{recursive:true});
@@ -47,11 +48,18 @@ try{
     const calls=[];
     const manages=role!=="Participante";
     const group={id:groupId,name:report.name,church:null,role,can_invite:manages,can_manage:manages,
-     is_member:true,kind:"independent",formed:true,member_count:5,my_points:240,my_place:2,
+     is_member:true,kind:"independent",formed:true,member_count:5,week:77.1,
      official:report.official,hierarchy:report.hierarchy,participants:report.participants};
     let freshGroup;
     let whatsappUrl;
+    let dismissed=false;
+    let edgeCalled=false;
     await page.route("https://wa.me/**",route=>{whatsappUrl=route.request().url();return route.abort()});
+    await page.route("**/functions/v1/group-reading-push",route=>{
+     edgeCalled=true;
+     assert.equal(route.request().postDataJSON()?.alert,alertId);
+     return route.fulfill({json:{sent:0},headers:{"access-control-allow-origin":"*"}});
+    });
     page.on("pageerror",error=>runtimeErrors.push(error.message));
     await page.route("**/rest/v1/rpc/lab_reading_community",async route=>{
      if(route.request().method()==="OPTIONS")return route.fulfill({status:204,headers:{
@@ -60,12 +68,19 @@ try{
      const {p_action:action,p_data:params}=route.request().postDataJSON();
      calls.push([action,params]);
      let data;
-     if(action==="groups_home")data={church:"Igreja da Teste",groups:freshGroup?[group,freshGroup]:[group]};
-     if(action==="group_create"){
-      freshGroup={...group,id:newGroupId,name:params.name,kind:params.kind,member_count:1,formed:false,official:false};
+     if(action==="groups_list")data={church:"Igreja da Teste",groups:freshGroup?[group,freshGroup]:[group]};
+     if(action==="group_wizard_create"){
+      freshGroup={...group,id:newGroupId,name:params.name,kind:params.kind,member_count:1,formed:false,official:false,role:"Líder",can_invite:true,week:0};
       data={id:newGroupId};
      }
      if(action==="group_report"&&params.group===groupId)data=report;
+     if(action==="group_report"&&params.group===newGroupId)data={...report,name:freshGroup.name,official:false,member_count:1};
+     if(action==="group_roster")data=report.members.map((item,index)=>({...item,mine:index===(manages?0:4)}));
+     if(action==="group_push_status")data={enabled:false};
+     if(action==="group_alert_inbox")data=dismissed||manages?[]:[{id:alertId,group:report.name}];
+     if(action==="group_alert_dismiss"){dismissed=true;data={ok:true}}
+     if(action==="group_alert_send"&&params.reader==="reader-2")data={id:alertId,sent:true};
+     if(action==="group_whatsapp"&&params.reader==="reader-2")data={phone:"5544999999999"};
      if(action==="requests"&&params.group===groupId)data=[{reader:"pending-reader",name:"Davi Costa"}];
      if(action==="review"&&params.group===groupId)data={ok:true};
      if(action==="group_share_link")data={token:inviteToken,expires:"2099-12-31T22:00:00Z"};
@@ -80,39 +95,43 @@ try{
     await expect(page.getByText("Minha igreja",{exact:true})).toHaveCount(0);
     await checkWidth(page);
     await shot(page,device,`lista-${role}`);
+    if(manages)await expect(list.getByText("77,1% de leitura na semana")).toBeVisible();
     await list.getByRole("button",{name:report.name,exact:true}).tap();
 
     if(!manages){
-     await expect(page.getByText("240 pontos",{exact:true})).toBeVisible();
-     await expect(page.getByText("2º lugar · neste mês",{exact:true})).toBeVisible();
+     await expect(page.getByRole("region",{name:"Lista de participantes"}).getByText("Lia Souza",{exact:true})).toBeVisible();
+     await expect(page.getByText("1.300 XP · 2 vidas",{exact:true})).toBeVisible();
+     await expect(page.getByText("Ainda não leu",{exact:true})).toBeVisible();
+     await expect(page.getByText("Lembrete de O Caminho de Leitura")).toBeVisible();
+     await page.getByRole("button",{name:"Dispensar lembrete do grupo"}).tap();
+     await expect(page.getByText("Lembrete de O Caminho de Leitura")).toHaveCount(0);
      await expect(page.getByRole("button",{name:"Ir para a leitura"})).toBeVisible();
      await expect(page.getByRole("button",{name:"Sair do grupo"})).toBeVisible();
-     await expect(page.getByRole("button",{name:/Configurações|Participantes|WhatsApp|Excluir grupo/})).toHaveCount(0);
+     await expect(page.getByRole("button",{name:/Configurações|WhatsApp|Excluir grupo|Ações de/})).toHaveCount(0);
      assert.ok(!calls.some(([action])=>action==="group_report"));
      await checkWidth(page);
      await shot(page,device,"detalhe-participante");
      await page.getByRole("button",{name:"Voltar aos grupos"}).tap();
      await page.getByRole("button",{name:"Criar grupo",exact:true}).tap();
-     const wizard=page.getByRole("dialog");
-     await expect(wizard.getByText("Passo 1 de 3")).toBeVisible();
+     const wizard=page.locator(".group-create-page");
+     await expect(page.getByRole("dialog")).toHaveCount(0);
+     await expect(wizard.getByText("Etapa 1 de 3")).toBeVisible();
      await expect(wizard.getByRole("button",{name:/^Família/})).toBeVisible();
      await expect(wizard.getByRole("button",{name:/^Independente/})).toBeVisible();
      await shot(page,device,"criar-tipos");
      await wizard.getByRole("button",{name:/^Igreja/}).tap();
-     await expect(wizard.getByText("Passo 2 de 3")).toBeVisible();
-     const linkChurch=wizard.getByRole("checkbox",{name:"Vincular à Igreja da Teste"});
-     await expect(linkChurch).toBeVisible();
+     await expect(wizard.getByText("Etapa 2 de 3")).toBeVisible();
+     await expect(wizard.getByLabel("Igreja",{exact:true})).toHaveValue("Igreja da Teste");
      await expect(wizard.getByText("Hierarquia",{exact:false})).toHaveCount(0);
-     await linkChurch.check();
      await wizard.getByLabel("Nome do grupo").fill("GC da Esperança");
      await wizard.getByRole("button",{name:"Concluir e criar grupo"}).tap();
-     await expect(wizard.getByText("Passo 3 de 3")).toBeVisible();
+     await expect(wizard.getByText("Etapa 3 de 3")).toBeVisible();
+     await expect(wizard.getByRole("progressbar")).toHaveAttribute("aria-valuenow","3");
      await expect(wizard.getByRole("heading",{name:"Grupo criado!"})).toBeVisible();
-     assert.deepEqual(calls.find(([action])=>action==="group_create")?.[1],
-      {kind:"church",name:"GC da Esperança",linked:true,request:calls.find(([action])=>action==="group_create")?.[1].request});
-     await wizard.getByRole("button",{name:"Copiar link do convite"}).tap();
-     await expect(wizard.getByRole("status")).toHaveText("Link copiado!");
-     await expect(page.locator("html")).toHaveAttribute("data-copied-invite",new RegExp(inviteToken));
+     const creation=calls.find(([action])=>action==="group_wizard_create")?.[1];
+     assert.ok(creation?.request);
+     assert.deepEqual(creation,{kind:"church",name:"GC da Esperança",linked:true,church_name:"Igreja da Teste",request:creation.request});
+     await expect(wizard.getByRole("button",{name:"Ir para o grupo"})).toBeVisible();
      await shot(page,device,"criar-concluido");
      await wizard.getByRole("button",{name:"Convidar pelo WhatsApp"}).tap();
      await expect.poll(()=>whatsappUrl).toContain("https://wa.me/?text=");
@@ -122,7 +141,9 @@ try{
     }else{
      const panel=page.getByRole("region",{name:"Painel do Líder",exact:true});
      const nav=panel.getByRole("group",{name:"Áreas do grupo"});
-     await expect(nav.getByRole("button")).toHaveCount(3);
+     await expect(nav.getByRole("button")).toHaveCount(2);
+     await expect(panel.getByRole("button",{name:"Configurações"})).toBeVisible();
+     await nav.getByRole("button",{name:"Dashboard",exact:true}).tap();
      await expect(panel.getByText("Grupo de Leitura Oficial")).toBeVisible();
      await expect(panel.getByText("Medalhas",{exact:true})).toBeVisible();
      await expect(panel.getByText("Galardão",{exact:true})).toBeVisible();
@@ -138,16 +159,23 @@ try{
      await expect(panel.getByText("Davi Costa",{exact:true})).toBeVisible();
      await expect(panel.getByRole("button",{name:"Aceitar pedido"})).toBeVisible();
      await expect(panel.getByRole("button",{name:"Recusar pedido"})).toBeVisible();
-     await panel.getByText("Ações de Lia Souza",{exact:true}).tap();
+     await panel.locator('summary[aria-label="Ações de Lia Souza"]').tap();
      await expect(panel.getByRole("button",{name:"Remover do grupo"})).toBeVisible();
-     await expect(panel.getByRole("button",{name:"Definir como colíder"})).toHaveCount(role==="Líder"?1:0);
+     await expect(panel.getByText("1.300 XP · 2 vidas",{exact:true})).toBeVisible();
+     await expect(panel.getByRole("button",{name:"Alerta pelo WhatsApp"})).toBeVisible();
+     await panel.getByRole("button",{name:"Alerta pelo App"}).tap();
+     await expect(panel.getByText("Alerta enviado pelo app.",{exact:true})).toBeVisible();
+     await expect(panel.getByRole("button",{name:"Alerta pelo App"})).toBeDisabled();
+     assert.ok(edgeCalled);
+     await expect(panel.getByText("Co-liderança",{exact:true})).toHaveCount(0);
      await expect(panel.getByRole("button",{name:"Excluir grupo"})).toHaveCount(0);
      await checkWidth(page);
      await shot(page,device,`participantes-${role}`);
-     await nav.getByRole("button",{name:"Configurações"}).tap();
+     await panel.getByRole("button",{name:"Configurações"}).tap();
      await expect(panel.getByLabel("Nome do grupo")).toBeVisible();
      await expect(panel.getByText("Links de convite",{exact:true})).toBeVisible();
      await expect(panel.getByText("Transferir liderança",{exact:true})).toHaveCount(role==="Líder"?1:0);
+     await expect(panel.getByText("Co-liderança",{exact:true})).toHaveCount(role==="Líder"?1:0);
      await expect(panel.getByRole("button",{name:"Excluir grupo"})).toHaveCount(role==="Líder"?1:0);
      await checkWidth(page);
      await shot(page,device,`configuracoes-${role}`);
@@ -170,6 +198,11 @@ try{
      assert.ok(png.readUInt32BE(20)>1080);
      await checkWidth(page);
      await shot(page,device,`dashboard-${role}`);
+     await nav.getByRole("button",{name:"Participantes",exact:true}).tap();
+     await panel.locator('summary[aria-label="Ações de Lia Souza"]').tap();
+     await panel.getByRole("button",{name:"Alerta pelo WhatsApp"}).tap();
+     await expect.poll(()=>whatsappUrl).toContain("https://wa.me/5544999999999?text=");
+     assert.match(new URL(whatsappUrl).searchParams.get("text"),/Olá, Lia!.*leitura de hoje/);
     }
     assert.deepEqual(runtimeErrors,[]);
     console.log(`PASS ${device}: ${role}, layout, navegação e comandos do papel`);

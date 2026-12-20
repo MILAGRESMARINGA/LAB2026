@@ -4,6 +4,8 @@ import {currentCupInvite,finishCupInvite} from "../features/cup";
 import {readingCommunity,type ChurchStandings,type CommunityGroup,type GroupsHome,type GroupResult,type GroupStandings,type PendingGroupInvite,type WorkspaceGroup} from "../features/reading-community";
 import {ReaderPerformancePanel} from "./ReadingPerformance";
 import {GroupLeaderDashboard,GroupStatus} from "./GroupLeaderDashboard";
+import {GroupPushControl,GroupReaders} from "./GroupReaders";
+import {percentage} from "../features/group-dashboard";
 import {CreateReadingGroup,groupKindLabel} from "./CreateReadingGroup";
 import {RankingPosition} from "./RankingPosition";
 import "./cup.css";
@@ -226,14 +228,6 @@ export function ReadingRankings({onGroups}:{onGroups:()=>void}){
  </div>;
 }
 
-function GroupMonthSummary({group}:{group:WorkspaceGroup}){
- if(group.my_points===null)return null;
- return <span className="group-month-summary">
-  <strong>{format(group.my_points)} pontos</strong>
-  <span>{group.my_place===null?"Sem posição exibida":`${format(group.my_place)}º lugar`} · neste mês</span>
- </span>;
-}
-
 export function ReadingGroups({revision,joined,onChanged,onRead,onLeave}:{
  revision:number;joined:boolean;onChanged:()=>void;onRead:()=>void;onLeave:(id:string)=>Promise<void>;
 }){
@@ -244,26 +238,27 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave}:{
  const [search,showSearch]=useState(false);
  const [creating,showCreation]=useState(false);
  const [selected,setSelected]=useState<string>();
- const [ranking,showRanking]=useState(false);
  const group=home?.groups.find(item=>item.id===selected);
- const back=()=>{setSelected(undefined);showRanking(false);setError("");window.scrollTo(0,0)};
+ const back=()=>{setSelected(undefined);setError("");window.scrollTo(0,0)};
+ const openGroup=(id:string)=>{showCreation(false);setSelected(id);window.scrollTo(0,0)};
 
  useEffect(()=>{
   let live=true;
-  void readingCommunity<GroupsHome>("groups_home").then(data=>{if(live)setHome(data)})
+  void readingCommunity<GroupsHome>("groups_list").then(data=>{if(live)setHome(data)})
    .catch(e=>{if(live)setError(describe(e))});
   return()=>{live=false};
  },[revision,retry]);
 
  async function leave(){
-  if(!group||busy||!window.confirm(`Sair de ${group.name}? Sua leitura e seu XP serão preservados.`))return;
+  if(!group||busy||!window.confirm(`Sair de ${group.name}? Suas leituras, vidas e XP serão preservados.`))return;
   setBusy(true);setError("");
   try{await onLeave(group.id);back();onChanged()}
   catch(e){setError(describe(e))}
   finally{setBusy(false)}
  }
 
- if(group&&ranking)return <PrivateGroupRanking group={group} initialPeriod="month" onBack={()=>showRanking(false)}/>;
+ if(creating&&home)return <CreateReadingGroup church={home.church} onCreated={onChanged} onOpen={openGroup} onBack={()=>showCreation(false)}/>;
+ if(selected&&!group&&!error)return <p className="groups-workspace" role="status">Abrindo grupo…</p>;
  if(group?.can_invite)return <GroupLeaderDashboard key={group.id} group={group} revision={revision} onBack={back} onChanged={onChanged}/>;
  if(group)return <section className="cup reading-community groups-workspace">
   <button type="button" className="community-back" onClick={back}><ChevronLeft aria-hidden="true"/>Voltar aos grupos</button>
@@ -272,11 +267,9 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave}:{
    {group.church&&<p>{group.church}</p>}
    <GroupStatus official={Boolean(group.official)} formed={group.formed}/>
   </header>
-  <div className="group-member-card">
-   <GroupMonthSummary group={group}/>
-   <button type="button" className="cup-primary" onClick={onRead}><BookOpen aria-hidden="true"/>Ir para a leitura</button>
-   <button type="button" onClick={()=>showRanking(true)}>Ver classificação do grupo</button>
-  </div>
+  <button type="button" className="cup-primary" onClick={onRead}><BookOpen aria-hidden="true"/>Ir para a leitura</button>
+  <GroupReaders key={group.id} group={group.id} revision={revision}/>
+  <GroupPushControl/>
   {error&&<p role="alert">{error}</p>}
   {group.role!=="Líder"&&<button type="button" className="community-back group-leave" disabled={busy} onClick={()=>void leave()}>
    <LogOut size={17} aria-hidden="true"/>Sair do grupo
@@ -297,19 +290,17 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave}:{
   {home?.groups.length===0&&<p className="group-empty">Você ainda não participa de um grupo.</p>}
   {!!home?.groups.length&&<ul className="group-workspace-list" aria-label="Meus grupos">
    {home.groups.map(item=><li key={item.id}>
-    <button type="button" className="group-list-card" aria-label={item.name} onClick={()=>{setSelected(item.id);window.scrollTo(0,0)}}>
+    <button type="button" className="group-list-card" aria-label={item.name} onClick={()=>openGroup(item.id)}>
      <span className="group-card-mark"><Users size={20} aria-hidden="true"/></span>
      <span className="group-card-body">
       <strong>{item.name}</strong>
       <small>{groupKindLabel(item.kind)} · {item.member_count} {item.member_count===1?"pessoa":"pessoas"}{item.can_invite?` · ${item.role}`:""}</small>
-      <GroupStatus official={Boolean(item.official)} formed={item.formed}/>
-      {!item.can_invite&&<GroupMonthSummary group={item}/>}
+      {item.can_invite&&item.week!==null&&<small className="group-week-score">{percentage(item.week)} de leitura na semana</small>}
      </span>
      <ChevronRight size={18} aria-hidden="true"/>
     </button>
    </li>)}
   </ul>}
-  {creating&&home&&<CreateReadingGroup church={home.church} onCreated={onChanged} onClose={()=>showCreation(false)}/>}
  </section>;
 }
 
