@@ -263,15 +263,23 @@ jobs:
           set +a
           export VITE_SUPABASE_URL="$API_URL"
           export VITE_SUPABASE_ANON_KEY="${ANON_KEY:-$PUBLISHABLE_KEY}"
+          export SUPABASE_URL="$API_URL"
+          export SUPABASE_ANON_KEY="$VITE_SUPABASE_ANON_KEY"
+          export SUPABASE_SERVICE_ROLE_KEY="${SERVICE_ROLE_KEY:-$SECRET_KEY}"
+          export LAB_CPF_ALLOW_LOCALHOST=true
+          deno run -A supabase/functions/labgame-cpf-access/index.ts > /tmp/lab-local-cpf-edge.log 2>&1 &
+          cpf_edge_pid=$!
+          trap 'kill "$cpf_edge_pid" 2>/dev/null || true' EXIT
           nohup npm run dev -- --host 127.0.0.1 --port 5173 --strictPort > /tmp/lab-local-vite.log 2>&1 &
           echo $! > /tmp/lab-local-vite.pid
           ready=0
           for i in $(seq 1 40); do
             code=$(curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:5173/ || true)
-            if [ "$code" = 200 ]; then ready=1; break; fi
+            edge_code=$(curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:8000/ || true)
+            if [ "$code" = 200 ] && [ "$edge_code" = 405 ] && kill -0 "$cpf_edge_pid" 2>/dev/null; then ready=1; break; fi
             sleep 1
           done
-          if [ "$ready" -ne 1 ]; then echo "Free local Vite server did not start"; exit 1; fi
+          if [ "$ready" -ne 1 ]; then echo "Local frontend or CPF function did not start"; exit 1; fi
           node scripts/tests/local-browser-p0.mjs
           node scripts/tests/local-video-browser.mjs
           node scripts/tests/local-group-dashboard-browser.mjs

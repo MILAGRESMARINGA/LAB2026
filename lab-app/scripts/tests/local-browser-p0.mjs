@@ -6,7 +6,7 @@ import {checkTheme} from "./check-theme.mjs";
  */
 import assert from "node:assert/strict";
 import {readFileSync,mkdirSync} from "node:fs";
-import {chromium} from "playwright";
+import {chromium,expect} from "playwright/test";
 import {createClient} from "@supabase/supabase-js";
 const env=Object.fromEntries(readFileSync("/tmp/labgame-supabase-ci.env","utf8")
  .split(/\r?\n/).filter(x=>/^[A-Z_]+=/.test(x.trim())).map(s=>{
@@ -19,6 +19,24 @@ const email=`lab-browser-${Date.now()}-${process.pid}@example.test`;
 const password="Browser-P0-LABGAME-strong-2026!";
 let userId,secondId,browser;
 const secondEmail=email.replace("browser-","browser-b-");
+const accountTab=page=>page.getByRole("tab",{name:"Conta",exact:true}).click();
+const noticeSection=page=>page.locator("details.ps-section").filter({
+ has:page.locator("summary",{hasText:/^Notificações$/}),
+});
+const localCpfAccess=new URL("/functions/v1/labgame-cpf-access",env.API_URL).href;
+
+async function newPage(viewport){
+ const page=await browser.newPage({viewport});
+ page.setDefaultTimeout(20000);
+ // Kong runs without edge-runtime in CI. Forward only this local endpoint to the real function.
+ await page.route(localCpfAccess,async route=>{
+  const request=route.request();
+  const headers={...request.headers(),"cf-connecting-ip":"192.0.2.10"};
+  const response=await route.fetch({url:"http://127.0.0.1:8000/",headers});
+  await route.fulfill({response});
+ });
+ return page;
+}
 const selectTab=(page,name)=>page.getByRole("navigation",{name:"Menu LABGAME"}).getByRole("button",{name,exact:true}).click();
 async function checkMobileDock(page,selected){
  const dock=page.getByRole("navigation",{name:"Menu LABGAME"});
@@ -44,37 +62,21 @@ async function checkMobileDock(page,selected){
 }
 async function enter(page,address){
  await page.goto("http://127.0.0.1:5173/?tab=profile",{waitUntil:"domcontentloaded"});
- await page.getByLabel("CPF, celular ou e-mail",{exact:true}).fill(address);
+ await page.getByLabel("CPF ou e-mail",{exact:true}).fill(address);
  await page.getByLabel("Senha",{exact:true}).fill(password);
  await page.getByRole("button",{name:"Entrar no LABGAME"}).click();
  await page.getByText(address,{exact:true}).waitFor();
 }
-// Exercise the private lists with synthetic rows only, after the real auth checks.
-async function cupSmoke(page){
- await selectTab(page,"Ranking");
- const rank=page.getByRole("region",{name:"Ranking",exact:true});
- const click=name=>rank.getByRole("button",{name,exact:true}).click();
- const photo=async name=>{
-  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),"Cup fits phone");
-  await page.screenshot({path:"/tmp/labgame-ux/cup-"+name+".png"});
- };
- await click("Participar do ranking");
- await rank.getByLabel("Apelido público").fill("Semeador");
- await rank.getByLabel("Estado (opcional)").waitFor({state:"detached"});
- await rank.getByRole("checkbox").check();
- await click("Confirmar inscrição");
- await rank.getByRole("list",{name:"Resultados"}).getByText("Semeador").waitFor();
- await photo("world");
- await click("Mais opções");
- await click("Ver ranking de exemplo");
- const demo=rank.getByRole("region",{name:"Demonstração do ranking",exact:true});
+async function checkPublicRanking(page){
+ const demo=page.getByRole("region",{name:"Demonstração do ranking",exact:true});
  await demo.getByText("Dados simulados",{exact:true}).waitFor();
  await demo.getByText("1 de 10",{exact:true}).waitFor();
+ assert.equal(await page.getByRole("navigation",{name:"Menu LABGAME"}).count(),0);
  assert.deepEqual(await demo.getByLabel("Onde disputar").locator("option").allTextContents(),
   ["Individual","Copa das igrejas","Liga dos GCs","Leitores da igreja","Leitores do grupo"]);
- await rank.getByRole("list",{name:"Resultados simulados"}).getByRole("button").first().click();
- await rank.getByRole("dialog").getByText("Perfil fictício",{exact:true}).waitFor();
- await rank.getByRole("dialog").getByRole("button",{name:"Fechar",exact:true}).click();
+ await demo.getByRole("list",{name:"Resultados simulados"}).getByRole("button").first().click();
+ await demo.getByRole("dialog").getByText("Perfil fictício",{exact:true}).waitFor();
+ await demo.getByRole("dialog").getByRole("button",{name:"Fechar",exact:true}).click();
  await demo.getByLabel("Onde disputar").selectOption("churches");
  await demo.getByText("90 equipes",{exact:true}).waitFor();
  await demo.getByLabel("Onde disputar").selectOption("groups");
@@ -83,152 +85,106 @@ async function cupSmoke(page){
  await demo.getByText("10 equipes",{exact:true}).waitFor();
  await demo.getByRole("list",{name:"Resultados simulados"}).getByRole("button").first().click();
  await demo.getByText("15 leitores",{exact:true}).waitFor();
- await click("Voltar ao placar oficial");
- await rank.getByRole("list",{name:"Resultados"}).getByText("Semeador").waitFor();
- const rankingTabs=rank.getByRole("group",{name:"Modalidade"});
- assert.deepEqual(await rankingTabs.getByRole("button").allTextContents(),["Individual","Liga dos GCs","Copa das igrejas","Minha jornada"]);
- await rank.getByRole("complementary",{name:"Sua colocação",exact:true}).getByText("1º lugar",{exact:true}).waitFor();
- const boardUrl=/\/rest\/v1\/rpc\/lab_cup(?:\?.*)?$/;
- await page.route(boardUrl,route=>{
-  const request=route.request().postDataJSON();
-  if(request?.p_action!=="board"||request.p_data.scope!=="world")return route.fallback();
-  const {page:pageNumber,size}=request.p_data;
-  assert.equal(size,10);
-  const entries=Array.from({length:size},(_,i)=>{
-   const place=pageNumber*size+i+1;
-   return {name:"Leitor de teste "+place,place,score:10000-place,days:10,members:0,rate:null,mine:false};
-  });
-  return route.fulfill({json:{entries,total:150,start:"2026-12-01",page:pageNumber,mine:{name:"Semeador",place:127,page:12,score:123}}});
- });
- await click("Atualizar classificação");
- await rank.getByRole("complementary",{name:"Sua colocação",exact:true}).getByText("127º lugar",{exact:true}).waitFor();
- const officialPages=rank.getByRole("navigation",{name:"Páginas de resultados",exact:true});
- for(let i=0;i<9;i++){
-  await officialPages.getByRole("button",{name:"Próxima"}).click();
-  await officialPages.getByText(`${i+2} de 10`,{exact:true}).waitFor();
- }
- await rank.getByRole("list",{name:"Resultados",exact:true}).getByText("Leitor de teste 100",{exact:true}).waitFor();
- assert.ok(await officialPages.getByRole("button",{name:"Próxima"}).isDisabled());
- assert.ok(await rank.getByRole("complementary",{name:"Sua colocação",exact:true}).getByText("127º lugar",{exact:true}).isVisible());
- await page.unroute(boardUrl);
- await click("Minha jornada");
- await click("Minha igreja");
- await rank.getByRole("button",{name:"Encontrar minha igreja",exact:true}).waitFor();
- if(await rank.getByLabel("Classificação",{exact:true}).count())throw Error("O ranking inicial exibiu filtros geográficos");
- await click("Mais opções");
- await click("Igrejas, grupos e convites");
- await rank.getByText("Localizar igreja").waitFor();
- await photo("church");
- await click("Voltar");
- await click("Perguntas e duelos");
- await rank.getByText("Responder às 5 perguntas do dia").waitFor();
- await photo("duels");
- await click("Voltar");
- await click("Ranking");
- await click("Minha jornada");
- await rank.getByRole("region",{name:"Meus grupos"}).waitFor();
- await rank.getByText("Minha leitura e conquistas",{exact:true}).click();
- await rank.getByText("Sequência atual").waitFor();
- await photo("personal");
- await click("Minhas conquistas");
- await rank.locator(".prize-select").waitFor();
- await photo("prizes");
- await selectTab(page,"Grupos");
- await page.getByRole("button",{name:"Criar grupo",exact:true}).first().click();
- await page.getByRole("radio",{name:"Grupo independente",exact:true}).waitFor();
- await page.getByRole("radio",{name:"Grupo da igreja",exact:true}).check();
- await page.getByRole("button",{name:"Abrir Minha igreja",exact:true}).click();
- await page.getByText("Cadastrar uma igreja",{exact:true}).click();
- await page.getByLabel("Seu nome de apresentação",{exact:true}).fill("Semeador");
- await page.getByLabel("Nome oficial da igreja",{exact:true}).fill("Igreja do Teste Mobile");
- await page.getByLabel("Cidade",{exact:true}).fill("Maringá");
- await page.getByLabel("Bairro",{exact:true}).fill("Centro");
- await page.getByLabel("Pastor responsável",{exact:true}).fill("Pastor Teste");
- page.once("dialog",dialog=>dialog.accept());
- await page.getByRole("button",{name:"Cadastrar igreja",exact:true}).click();
- await page.getByText(/Administrador da igreja/).first().waitFor();
- await selectTab(page,"Perfil");
- console.log("PASS: signed-in monthly board, registration, church, duels, progress, awards");
+ await page.getByRole("link",{name:"Voltar ao ranking oficial"}).click();
+ await page.getByText("Entre para abrir o ranking oficial.",{exact:true}).waitFor();
+ await page.getByRole("heading",{name:"Entre na sua conta"}).waitFor();
 }
-async function checkRanking(page){
- const data=json=>({status:200,json});
- const group={id:"abaf8c9d-40b0-4728-a400-df4a75b2960c",name:"Grupo Exemplo",competition_opt_in:true};
- const readers=Array.from({length:11},(_,i)=>({
-  participant:["Luísa Alves","Daniel Lima","Maria Santos","Pedro Dias"][i]||"Leitor "+(i+1),
-  best_days:7,completed_days:18-i,total_xp:320-i*10
- }));
- const groups="**/rest/v1/reading_groups?*";
- const scores=/\/rest\/v1\/rpc\/lab_(?:game_group|v2_group)_ranking(?:\?.*)?$/;
- const cupHome=/\/rest\/v1\/rpc\/lab_cup(?:\?.*)?$/;
- await page.route(cupHome,async route=>{
-  if(route.request().postDataJSON()?.p_action!=="home")return route.fallback();
-  const response=await route.fetch();
-  if(!response.ok())return route.fulfill({response});
-  const home=await response.json();
-  await route.fulfill({response,json:{...home,groups:[{id:group.id,name:group.name}]}});
- });
- await page.route(groups,r=>r.fulfill(data([group])));
- await page.route(scores,r=>r.fulfill(data(readers)));
- await selectTab(page,"Ranking");
+
+async function createReadingGroup(page,name){
+ await selectTab(page,"Grupos");
+ const management=page.locator("#reading-group-management");
+ await page.getByRole("button",{name:"Criar grupo",exact:true}).click();
+ await management.getByRole("radio",{name:"Grupo da igreja",exact:true}).check();
+ await management.getByRole("button",{name:"Abrir Minha igreja",exact:true}).click();
+ await management.getByText("Cadastrar uma igreja",{exact:true}).click();
+ await management.getByLabel("Seu nome de apresentação",{exact:true}).fill("Semeador");
+ await management.getByLabel("Nome oficial da igreja",{exact:true}).fill("Igreja do Teste Mobile");
+ await management.getByLabel("Cidade",{exact:true}).fill("Maringá");
+ await management.getByLabel("Bairro",{exact:true}).fill("Centro");
+ await management.getByLabel("Pastor responsável",{exact:true}).fill("Pastor Teste");
+ page.once("dialog",dialog=>dialog.accept());
+ await management.getByRole("button",{name:"Cadastrar igreja",exact:true}).click();
+ await management.getByText(/Administrador da igreja/).first().waitFor();
+ await page.screenshot({path:"/tmp/labgame-ux/church-registration.png"});
+ await management.getByRole("button",{name:"Fechar gerenciamento",exact:true}).click();
+ await page.getByRole("button",{name:"Criar grupo",exact:true}).click();
+ await management.getByRole("radio",{name:"Grupo independente",exact:true}).check();
+ await management.getByLabel("Nome do grupo",{exact:true}).fill(name);
+ await management.getByRole("button",{name:"Criar grupo",exact:true}).click();
+ const group=page.getByRole("article").filter({has:page.getByRole("heading",{name,exact:true})});
+ await group.getByText("Em formação",{exact:true}).waitFor();
+ await group.getByRole("button",{name:"Abrir Painel do Líder",exact:true}).click();
+ const dashboard=page.getByRole("region",{name:"Painel do Líder",exact:true});
+ await dashboard.getByRole("button",{name:"Gerar imagem para WhatsApp",exact:true}).waitFor();
+ await page.screenshot({path:"/tmp/labgame-ux/leader-dashboard.png"});
+ console.log("PASS: Church registration, group creation and leader dashboard against the disposable Supabase");
+}
+
+async function checkRanking(page,groupName){
  const rank=page.getByRole("region",{name:"Ranking",exact:true});
- const classic=async()=>{
-  await rank.getByRole("button",{name:"Mais opções"}).click();
-  await rank.getByRole("button",{name:/Ranking de leitura do grupo/}).click();
- };
- await classic();
- const next=rank.getByRole("button",{name:"Próxima"});
- await next.waitFor();
- const width=async()=>assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),"Ranking fits screen width");
- const visible=async()=>{
-  const box=await next.boundingBox();
-  const dock=await page.getByRole("navigation",{name:"Menu LABGAME"}).boundingBox();
-  assert.ok(box&&dock&&box.y+box.height<=dock.y,"Ranking controls above mobile dock");
-  await width();
- };
- const shot=async name=>page.screenshot({path:"/tmp/labgame-ux/ranking-"+name+".png"});
- await visible();
- await shot("night");
- const size=await rank.getByRole("listitem").count();
- assert.ok(size>1&&size<readers.length);
- await next.click();
- await rank.getByText("#"+(size+1),{exact:true}).waitFor();
- await page.getByRole("button",{name:"Ativar modo Dia"}).click();
- await page.getByRole("button",{name:"Ativar modo Noite"}).waitFor();
- await rank.getByText("#"+(size+1),{exact:true}).waitFor();
- await rank.getByRole("button",{name:"Anterior"}).click();
- await shot("day");
- const bible=page.getByRole("navigation",{name:"Menu LABGAME"}).getByRole("button",{name:"Bíblia",exact:true});
- await bible.hover();
- await checkMobileDock(page,"Ranking");
- // Wait for React to apply the new page size before measuring the pager.
- await page.setViewportSize({width:360,height:740});
- await rank.getByText("Mostrando 1 a 3").waitFor();
- await shot("compact");
- await visible();
- await page.setViewportSize({width:320,height:640});
- await rank.getByText("Mostrando 1 a 2").waitFor();
- await shot("small");
- await visible();
- await checkMobileDock(page,"Ranking");
- await page.setViewportSize({width:1380,height:900});
- await rank.getByText("Mostrando 1 a 5").waitFor();
- await width();
- await shot("desktop");
- await page.setViewportSize({width:390,height:844});
- await page.unroute(scores);
- await page.route(scores,r=>r.fulfill(data(readers.slice(0,1))));
- await page.reload({waitUntil:"domcontentloaded"});
- await page.getByRole("button",{name:"Ativar modo Noite"}).waitFor();
+ const list=rank.getByRole("list",{name:"Classificação dos integrantes"});
+ const group=rank.getByRole("list",{name:"Meus grupos de leitura"}).getByRole("button",{name:new RegExp(groupName)});
+ const month=rank.getByRole("button",{name:"Este mês",exact:true});
+ const week=rank.getByRole("button",{name:"Esta semana",exact:true});
+ const pager=rank.getByRole("navigation",{name:"Páginas da classificação"});
+ const next=pager.getByRole("button",{name:"Próxima",exact:true});
+ const previous=pager.getByRole("button",{name:"Anterior",exact:true});
+
  await selectTab(page,"Ranking");
- await classic();
- await rank.getByText("Luísa Alves").waitFor();
- assert.equal(await next.count(),0);
- await shot("one");
- await page.getByRole("button",{name:"Ativar modo Noite"}).click();
- await page.unroute(scores);
- await page.unroute(groups);
- await page.unroute(cupHome);
- console.log("PASS: Ranking pagination, day and night, 320px layout and saved preference");
+ await group.click();
+ await list.getByText("Semeador",{exact:true}).waitFor();
+ await expect(list.getByRole("listitem")).toHaveCount(1);
+ await expect(pager).toHaveCount(0);
+ await expect(month).toHaveAttribute("aria-pressed","true");
+
+ // Use synthetic board rows only to exercise pagination and contrast beyond the real fixture.
+ const entries=Array.from({length:13},(_,index)=>({
+  reader:String(index),name:"Leitor de teste "+(index+1),mine:index===0,leader:index===0,
+  points:500-index,days:10,place:index+1,can_view:false,
+ }));
+ const rpc=new URL("/rest/v1/rpc/lab_reading_community",env.API_URL).href;
+ await page.route(rpc,route=>{
+  const request=route.request().postDataJSON();
+  if(request?.p_action!=="performance_group_board")return route.fallback();
+  const {page:pageNumber,period}=request.p_data;
+  assert.ok(["week","month"].includes(period));
+  return route.fulfill({json:{
+   name:groupName,total:entries.length,can_hide:false,hidden:false,
+   entries:entries.slice(pageNumber*12,(pageNumber+1)*12),
+  }});
+ });
+ await week.click();
+ await expect(week).toHaveAttribute("aria-pressed","true");
+ await expect(list.getByRole("listitem")).toHaveCount(12);
+ await expect(pager.getByText("1 de 2",{exact:true})).toBeVisible();
+ await expect(previous).toBeDisabled();
+ await next.click();
+ await expect(pager.getByText("2 de 2",{exact:true})).toBeVisible();
+ await expect(list.getByText("13º",{exact:true})).toBeVisible();
+ await expect(next).toBeDisabled();
+ await page.getByRole("button",{name:/Ativar modo Dia$/}).click();
+ await page.getByRole("button",{name:/Ativar modo Noite$/}).waitFor();
+ await expect(list.getByText("13º",{exact:true})).toBeVisible();
+ await previous.click();
+ await expect(list.getByRole("listitem")).toHaveCount(12);
+
+ for(const [name,width,height] of [["mobile",390,844],["compact",360,740],["small",320,640],["desktop",1380,900]]){
+  await page.setViewportSize({width,height});
+  await pager.scrollIntoViewIfNeeded();
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),"Ranking fits screen width");
+  if(name!=="desktop")await checkMobileDock(page,"Ranking");
+  await page.screenshot({path:"/tmp/labgame-ux/ranking-"+name+".png"});
+ }
+
+ await page.setViewportSize({width:390,height:844});
+ await page.unroute(rpc);
+ await page.reload({waitUntil:"domcontentloaded"});
+ await page.getByRole("button",{name:/Ativar modo Noite$/}).waitFor();
+ await selectTab(page,"Ranking");
+ await group.click();
+ await expect(list.getByRole("listitem")).toHaveCount(1);
+ await expect(pager).toHaveCount(0);
+ console.log("PASS: Private ranking, pagination, theme persistence and 320px layout");
 }
 async function checkAtlas(page,screen){
  await page.evaluate(()=>localStorage.setItem("labgame.journey.layout.v1","atlas"));
@@ -302,8 +258,7 @@ try{
  const {data,error}=await createLocalAccount(admin,{email,password});
  assert.ifError(error);userId=data.user?.id;assert.ok(userId);
  browser=await chromium.launch({headless:true,executablePath:process.env.LAB_BROWSER_EXECUTABLE_PATH||undefined,args:["--no-sandbox"]});
- const page=await browser.newPage({viewport:{width:1380,height:900}});
- page.setDefaultTimeout(20000);
+ const page=await newPage({width:1380,height:900});
  await page.setViewportSize({width:320,height:640});
  for(const tab of ["journey","ranking","studies","bible","groups","profile","help","support"]){
   await page.goto("http://127.0.0.1:5173/?tab="+tab,{waitUntil:"domcontentloaded"});
@@ -311,11 +266,7 @@ try{
   assert.equal(await page.getByRole("navigation",{name:"Menu LABGAME"}).count(),0);
  }
  await page.goto("http://127.0.0.1:5173/?tab=ranking&simulacao=1",{waitUntil:"domcontentloaded"});
- await page.getByText("Dados simulados",{exact:true}).waitFor();
- assert.equal(await page.getByRole("navigation",{name:"Menu LABGAME"}).count(),0);
- await page.getByRole("link",{name:"Voltar ao ranking oficial"}).click();
- await page.getByText("Entre para abrir o ranking oficial.",{exact:true}).waitFor();
- await page.getByRole("button",{name:"Voltar ao acesso"}).click();
+ await checkPublicRanking(page);
  await checkTheme(page,"acesso",false,[".access-page",".access-field input"]);
  const day=page.getByRole("button",{name:/Ativar modo Dia$/});
  assert.equal((await day.innerText()).trim(),"Noite");
@@ -331,27 +282,32 @@ try{
  await page.getByRole("button",{name:"Já tenho conta. Entrar"}).click();
  await page.getByRole("button",{name:"Esqueci minha senha"}).click();
  await page.getByRole("heading",{name:"Recuperar senha"}).waitFor();
- await page.getByRole("button",{name:"Voltar ao acesso"}).click();
+ await page.getByRole("button",{name:"Já tenho conta. Entrar"}).click();
  await page.setViewportSize({width:1380,height:900});
  await enter(page,email);
- const logout=page.getByRole("button",{name:/SAIR DA CONTA/});
+ await accountTab(page);
+ const logout=page.getByRole("button",{name:"Sair da conta",exact:true});
  await logout.waitFor({state:"visible"});
  const bounds=await logout.boundingBox();
  assert.ok(bounds&&bounds.width>200&&bounds.height>=40,
   "Logout must be a prominent, touch-friendly button");
- await page.getByText("Seu perfil, suas escolhas").waitFor();
- const preferences=page.locator("details.ps-section").filter({
-  has:page.locator("summary", {hasText:"Notificações"})
- });
+ const security=page.locator(".account-security");
+ await security.getByRole("heading",{name:"Segurança da conta",exact:true}).waitFor();
+ const changeEmail=security.getByRole("button",{name:"Alterar e-mail",exact:true});
+ await changeEmail.click();
+ await security.getByLabel("Novo e-mail",{exact:true}).waitFor();
+ await changeEmail.click();
+ const preferences=noticeSection(page);
  await preferences.locator("summary").click();
  const enabled=preferences.getByRole("checkbox",{name:/Quero receber notificações/});
  await enabled.check();
  await preferences.getByRole("checkbox",{name:"Pop-up"}).first().check();
- await preferences.getByRole("button",{name:"SALVAR NOTIFICAÇÕES"}).click();
- await page.getByText(/Preferências de notificações salvas/).waitFor();
+ await preferences.getByRole("button",{name:"Salvar notificações",exact:true}).click();
+ await page.getByText("Preferências salvas.",{exact:true}).waitFor();
 
  // Cancelling an irreversible action must never erase progress.
- await page.getByRole("button",{name:"ZERAR JORNADA",exact:true}).click();
+ await page.locator("summary",{hasText:/^Privacidade e controle de dados$/}).click();
+ await page.getByRole("button",{name:"Zerar jornada",exact:true}).click();
  await page.getByRole("alertdialog").waitFor();
  await page.getByRole("alertdialog").getByRole("button",{name:"CANCELAR",exact:true}).click();
  assert.equal(await page.getByRole("alertdialog").count(),0);
@@ -360,9 +316,7 @@ try{
  await page.screenshot({path:"/tmp/labgame-ux/profile-desktop.png",fullPage:true});
  const other=await createLocalAccount(admin,{email:secondEmail,password});
  assert.ifError(other.error);secondId=other.data.user?.id;assert.ok(secondId&&secondId!==userId);
- const second=await browser.newPage({viewport:{width:390,height:844}});
- second.setDefaultTimeout(20000);
- await second.goto("http://127.0.0.1:5173/",{waitUntil:"domcontentloaded"});
+ const second=await newPage({width:390,height:844});
  await enter(second,secondEmail);
  await checkAtlas(page,"desktop");
  await checkAtlas(second,"mobile");
@@ -370,6 +324,10 @@ try{
  await page.getByText(email,{exact:true}).waitFor();
  assert.equal(await second.getByText(email,{exact:true}).count(),0);
  await page.setViewportSize({width:390,height:844});
+ await accountTab(page);
+ const savedPreferences=noticeSection(page);
+ if(!await savedPreferences.getAttribute("open").then(value=>value!==null))await savedPreferences.locator("summary").click();
+ await expect(savedPreferences.getByRole("checkbox",{name:/Quero receber notificações/})).toBeChecked();
  await page.screenshot({path:"/tmp/labgame-ux/profile-mobile.png",fullPage:true});
  const mobileBounds=await logout.boundingBox();
  assert.ok(mobileBounds&&mobileBounds.width>=280&&mobileBounds.height>=40,
@@ -381,8 +339,8 @@ try{
  await second.getByText(secondEmail,{exact:true}).waitFor();
  await enter(page,secondEmail);
  assert.equal(await page.getByText(email,{exact:true}).count(),0);
- await second.getByRole("button",{name:"Ativar modo Dia"}).click();
- for(const [tab,selector] of [["Estudos",".study-library-guide"],["Bíblia",".bible-library"],["Grupos",".group-forms, .gc-league, .game-panel"],["Perfil",".ps-section"],["Jornada",".vt-week"]]){
+ await second.getByRole("button",{name:/Ativar modo Dia$/}).click();
+ for(const [tab,selector] of [["Estudos",".study-library-guide"],["Bíblia",".bible-library"],["Grupos",".reading-community"],["Perfil",".profile-page"],["Jornada",".vt-week"]]){
   await selectTab(second,tab);
   await second.locator(selector).first().waitFor({timeout:5500});
   await checkTheme(second,tab,true,[selector]);
@@ -398,16 +356,19 @@ try{
   }
  }
  await selectTab(second,"Perfil");
- const profileActions=second.getByRole("group",{name:"Ajuda e atendimento"});
+ await accountTab(second);
+ const profileActions=second.getByRole("region",{name:"Atendimento",exact:true});
  await profileActions.getByRole("button",{name:/^Ajuda/}).click();
  await second.locator(".help-search input").waitFor();
  await checkTheme(second,"Ajuda",true,[".help-search input"]);
- await second.getByRole("button",{name:"Perfil",exact:true}).first().click();
+ await selectTab(second,"Perfil");
+ await accountTab(second);
  await profileActions.getByRole("button",{name:/^Suporte/}).click();
  await second.getByRole("heading",{name:"Suporte",exact:true}).first().waitFor();
- await second.getByRole("button",{name:"Ativar modo Noite"}).click();
- await cupSmoke(second);
- await checkRanking(second);
+ await second.getByRole("button",{name:/Ativar modo Noite$/}).click();
+ const groupName="Grupo do Teste Mobile";
+ await createReadingGroup(second,groupName);
+ await checkRanking(second,groupName);
  console.log("PASS: Independent accounts, desktop and mobile atlas, logout isolation and in-place account switch");
  console.log("PASS: Real browser login, visible logout, consent persistence, reset cancellation and mobile layout");
 }finally{
