@@ -1,6 +1,8 @@
 import {supabase} from "../lib/supabase";
+import type {GroupHierarchy} from "./group-dashboard";
 
-export type CommunityGroup={id:string;name:string;church:string|null;role:"Líder"|"Colíder"|"Gestão"|"Participante";can_invite:boolean;can_manage:boolean;is_member:boolean};
+export type CommunityGroup={id:string;name:string;church:string|null;role:"Líder"|"Colíder"|"Gestão"|"Participante";can_invite:boolean;can_manage:boolean;is_member:boolean;
+ official?:boolean;hierarchy?:GroupHierarchy;participants?:string[]};
 export type GroupResult={id:string;name:string;church:string|null;city:string|null;state:string|null;status:"member"|"pending"|"declined"|null};
 export type GroupRequest={reader:string;name:string};
 export type GroupPoints={points:number;days:number};
@@ -13,8 +15,6 @@ export type ReaderPerformance={name:string;group:string|null;mine:boolean;score:
  studies:number;videos:number;duels:number;wins:number;losses:number;best:number;lives:number|null;
  bibles:number;galardoes:number;legacy_awards_missing?:boolean;achievements:number;awards:string[]};
 export type LeadershipOverview={id:string;name:string;members:number;readers:number};
-export type LeadershipReport={name:string;member_count:number;active:number;support:number;inactive:number;failed:number;
- departures:number;exhausted:number;private_total:number;entries:{reader:string;name:string;days:number;points:number;status:"inactive"|"support"|"active"}[]};
 export type PendingGroupInvite={name?:string;church?:string|null;joined?:boolean;dismissed?:boolean};
 
 export async function readingCommunity<T>(action:string,data:Record<string,unknown>={}):Promise<T>{

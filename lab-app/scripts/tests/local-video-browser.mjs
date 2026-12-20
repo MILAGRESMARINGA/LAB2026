@@ -117,11 +117,17 @@ try{
   const verses=page.locator('.bible-verse-scroll');
   await verses.waitFor({timeout:5000});
   const box=await verses.boundingBox();
-  assert.ok(box.height>height*.55&&box.width>=width-24,JSON.stringify(box));
+  const viewport=await page.locator('.game-content').boundingBox();
+  assert.deepEqual(viewport,{x:0,y:0,width,height},"Reading takes the whole mobile viewport");
+  assert.ok(box&&box.height>=144&&box.width>=width-24&&box.y+box.height<=height,JSON.stringify(box));
   assert.ok(await page.locator('.game-header').isHidden()&&await page.locator('.game-main-navigation').isHidden());
   assert.equal(await page.locator('.journey-panorama-offer').count(),0);
   await verses.evaluate(e=>e.scrollTop=e.scrollHeight);
-  await page.getByRole("button",{name:"CONCLUÍ A LEITURA"}).waitFor({timeout:3000});
+  const confirm=page.getByRole("button",{name:"CONCLUÍ A LEITURA"});
+  await confirm.scrollIntoViewIfNeeded({timeout:3000});
+  const action=await confirm.boundingBox();
+  assert.ok(action&&action.y>=0&&action.y+action.height<=height&&await confirm.isEnabled(),
+   "Reading confirmation remains accessible after scrolling on compact screens");
  }
  awarded=false;
  await page.reload();

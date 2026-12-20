@@ -147,9 +147,10 @@ it("oculta o painel para leitor comum e separa gestão de acesso ao placar",asyn
  rpc.mockResolvedValueOnce([reader,{id:"manager",name:"GC sob gestão",church:"Igreja local",role:"Gestão",can_invite:false,can_manage:true,is_member:false}]);
  await act(async()=>root.render(createElement(ReadingGroups,{...props,revision:1})));
  const panel=element.querySelector('[aria-label="Painel de liderança"]');
- expect(panel?.textContent).toContain("GC sob gestão");
- expect(panel?.textContent).not.toContain("Ver classificação do grupo");
- expect(panel?.textContent).not.toContain("Família");
+ expect(panel).toBeNull();
+ const managed=[...element.querySelectorAll("article")].find(row=>row.textContent?.includes("GC sob gestão"));
+ expect(managed?.textContent).not.toContain("Ver classificação do grupo");
+ expect(managed?.textContent).not.toContain("Abrir Painel do Líder");
  await click("Gerenciar grupo");
  expect(props.onManage).toHaveBeenCalledWith("manager");
 });
