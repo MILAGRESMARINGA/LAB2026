@@ -22,7 +22,6 @@ import {BibleReader} from "./components/BibleReader";
 import {BibleLibrary} from "./components/BibleLibrary";
 import {ReaderPerformancePanel} from "./components/ReadingPerformance";
 import {ReadingRankings,ReadingGroups,ReadingInvite} from "./components/ReadingGroups";
-import {CupChurch} from "./components/CupChurch";
 import {InstallApp,NetworkStatus} from "./components/InstallApp";
 import {BibleProjectPlayer} from "./components/BibleProjectPlayer";
 import type {BibleProjectResource} from "./domain/bibleproject";
@@ -75,14 +74,8 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
  const [showPerformance,setShowPerformance]=useState(false);
  const [profileName,setProfileName]=useState(""),[optIn,setOptIn]=useState(false);
  const [displayName,setDisplayName]=useState("Leitor LAB");
- const [cupManagement,setCupManagement]=useState<{tab:"create"|"church"|"groups";group?:string}|null>(null);
- const openCommunity=(tab:"create"|"church"|"groups"|null,group?:string)=>setCupManagement(tab?{tab,group}:null);
  const [communityRevision,refreshCommunity]=useState(0);
  const [joinedGroup,setJoinedGroup]=useState(false);
- const showManagement=(tab:"create"|"church"|"groups",group?:string)=>{
-  openCommunity(tab,group);
-  requestAnimationFrame(()=>document.getElementById("reading-group-management")?.scrollIntoView({block:"start"}));
- };
  const [studyDay,setStudyDay]=useState<number|null>(null);
  const [studyProgressStatus,setStudyProgressStatus]=useState<"loading"|"ready"|"error">("loading");
  const [showStages,setShowStages]=useState(28);
@@ -173,7 +166,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
   }finally{setBusy(false)}
  };
 
- const goTab=(next:Tab)=>{setShowPerformance(false);setStudyDay(null);openCommunity(null);setMessage("");setLessonOpen(false);setLastConfirmed(null);setTab(next);window.scrollTo(0,0);if(next==="journey"&&user&&!v2Enabled)void refreshGame()};
+ const goTab=(next:Tab)=>{setShowPerformance(false);setStudyDay(null);setMessage("");setLessonOpen(false);setLastConfirmed(null);setTab(next);window.scrollTo(0,0);if(next==="journey"&&user&&!v2Enabled)void refreshGame()};
  const studyPlanLength=v2Game?.plan_length??365;
  const studyPlan=useMemo(()=>v2Enabled?createNextGamePlan(studyPlanLength).stages:plan,[v2Enabled,studyPlanLength]);
  const openDailyStudy=(day:number)=>{goTab("studies");setStudyDay(day)};
@@ -231,15 +224,8 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
     {simulation?<PublicRanking/>:<ReadingRankings key={communityRevision} onGroups={()=>goTab("groups")}/>}
    </section>}
    {tab==="groups"&&<section className="game-panel">
-    <ReadingGroups revision={communityRevision} joined={joinedGroup} onCreate={()=>showManagement("create")}
-     onChurch={()=>showManagement("church")} onManage={id=>showManagement("groups",id)} onLeave={leaveGroup}/>
-    <div id="reading-group-management">
-     {cupManagement&&<div className="cup community-card">
-      <button type="button" onClick={()=>openCommunity(null)}>Fechar gerenciamento</button>
-      <CupChurch key={cupManagement.tab+":"+cupManagement.group} initialTab={cupManagement.tab}
-       initialGroup={cupManagement.group} onChange={()=>refreshCommunity(n=>n+1)}/>
-     </div>}
-    </div>
+    <ReadingGroups revision={communityRevision} joined={joinedGroup} onChanged={()=>refreshCommunity(n=>n+1)}
+     onRead={()=>goTab("journey")} onLeave={leaveGroup}/>
    </section>}
    {tab==="profile"&&showPerformance&&<section className="game-panel"><ReaderPerformancePanel onBack={()=>setShowPerformance(false)}/></section>}
    {tab==="profile"&&!showPerformance&&<ProfilePage

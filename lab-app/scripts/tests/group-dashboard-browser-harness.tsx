@@ -9,8 +9,7 @@ createRoot(document.getElementById("root")!).render(
  <div className="game-app">
   <main className="game-content">
    <section className="game-panel">
-    <ReadingGroups revision={0} joined={false} onCreate={()=>{}} onChurch={()=>{}}
-     onManage={()=>{}} onLeave={async()=>{}}/>
+    <ReadingGroups revision={0} joined={false} onChanged={()=>{}} onRead={()=>{}} onLeave={async()=>{}}/>
    </section>
   </main>
  </div>,

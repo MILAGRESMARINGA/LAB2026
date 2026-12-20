@@ -1,10 +1,12 @@
 import {useEffect,useRef,useState,type FormEvent} from "react";
-import {BadgeCheck,ChevronLeft,Download,Share2,ShieldCheck,TrendingUp} from "lucide-react";
-import {readingCommunity,type CommunityGroup} from "../features/reading-community";
+import {BadgeCheck,BarChart3,ChevronLeft,Download,Settings,Share2,TrendingUp,Users} from "lucide-react";
+import {readingCommunity,type WorkspaceGroup} from "../features/reading-community";
 import {
  filledGroupHierarchy,groupDate,groupHierarchyFields,groupStatus,groupTrend,percentage,renderGroupShareCard,
  type GroupDashboard,type GroupHierarchy,type GroupIdentity as GroupIdentityInfo,type GroupReaderActivity,type GroupTrendPeriod,
 } from "../features/group-dashboard";
+import {GroupRequests} from "./GroupRequests";
+import {GroupInviteActions} from "./GroupInviteActions";
 import "./group-leader-dashboard.css";
 
 const describe=(error:unknown)=>error instanceof Error?error.message:"Tente novamente.";
@@ -17,9 +19,9 @@ export function GroupHierarchyFields({value,onChange}:{value:GroupHierarchy;onCh
  </div>;
 }
 
-export function GroupStatus({official}:{official:boolean}){
+export function GroupStatus({official,formed=false}:{official:boolean;formed?:boolean}){
  return <span className="leader-status" data-official={official}>
-  {official&&<BadgeCheck size={18} aria-hidden="true"/>}{groupStatus(official)}
+  {official&&<BadgeCheck size={18} aria-hidden="true"/>}{groupStatus(official,formed)}
  </span>;
 }
 
@@ -111,106 +113,175 @@ function ShareGroupCard({report,period}:{report:GroupDashboard;period:GroupTrend
 }
 
 const readerPageSize=12;
-export function GroupLeaderDashboard({group,revision,onBack,onManage}:{
- group:CommunityGroup;revision:number;onBack:()=>void;onManage:()=>void;
+type Area="dashboard"|"participants"|"settings";
+
+export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
+ group:WorkspaceGroup;revision:number;onBack:()=>void;onChanged:()=>void;
 }){
+ const [area,setArea]=useState<Area>("dashboard");
  const [report,setReport]=useState<GroupDashboard>();
- const [hierarchy,setHierarchy]=useState<GroupHierarchy>({});
  const [period,setPeriod]=useState<GroupTrendPeriod>("week");
  const [page,setPage]=useState(0);
+ const [name,setName]=useState(group.name);
+ const [hierarchy,setHierarchy]=useState<GroupHierarchy>({});
+ const [recipient,setRecipient]=useState("");
  const [busy,setBusy]=useState(false);
  const [notice,setNotice]=useState("");
  const [error,setError]=useState("");
- const [refresh,reload]=useState(0);
+ const [revisionLocal,reload]=useState(0);
  const pending=useRef(false);
  const heading=useRef<HTMLHeadingElement>(null);
 
  useEffect(()=>{heading.current?.focus()},[]);
  useEffect(()=>{
   let live=true;
-  setError("");
-  void readingCommunity<GroupDashboard>("dashboard",{group:group.id}).then(next=>{
-   if(live){setReport(next);setHierarchy(next.hierarchy)}
+  void readingCommunity<GroupDashboard>("group_report",{group:group.id}).then(data=>{
+   if(live)setReport(data);
   }).catch(e=>{if(live){setReport(undefined);setError(describe(e))}});
   return ()=>{live=false};
- },[group.id,revision,refresh]);
+ },[group.id,revision,revisionLocal]);
 
- async function update(action:string,data:Record<string,unknown>,feedback:string){
+ function select(next:Area){
+  setArea(next);setNotice("");setError("");
+  if(next==="settings"){setName(report?.name??group.name);setHierarchy(report?.hierarchy??{});setRecipient("")}
+ }
+
+ async function update(action:string,data:Record<string,unknown>,feedback:string,close=false){
   if(pending.current)return;
   pending.current=true;setBusy(true);setError("");setNotice("");
   try{
    await readingCommunity(action,{group:group.id,...data});
-   const next=await readingCommunity<GroupDashboard>("dashboard",{group:group.id});
-   setReport(next);setHierarchy(next.hierarchy);setNotice(feedback);
+   onChanged();
+   if(close){onBack();return}
+   setNotice(feedback);
   }catch(e){setError(describe(e))}
   finally{pending.current=false;setBusy(false)}
  }
- function save(event:FormEvent<HTMLFormElement>){
+
+ function remove(reader:GroupReaderActivity){
+  if(!window.confirm(`Remover ${reader.name} do grupo? A leitura e o XP pessoais serão preservados.`))return;
+  void update("remove_group_reader",{reader:reader.id},"Participante removido.");
+ }
+
+ function setColeader(reader:GroupReaderActivity){
+  const demote=reader.role==="Colíder";
+  void update("set_group_coleader",{reader:demote?null:reader.id},demote?"Co-liderança retirada.":"Colíder definido.");
+ }
+
+ function rename(event:FormEvent<HTMLFormElement>){
+  event.preventDefault();
+  void update("group_rename",{name},"Nome atualizado.");
+ }
+
+ function saveHierarchy(event:FormEvent<HTMLFormElement>){
   event.preventDefault();
   void update("save_group_hierarchy",{hierarchy},"Hierarquia atualizada.");
  }
- function remove(reader:GroupReaderActivity){
-  if(!window.confirm(`Remover ${reader.name} deste grupo? O histórico pessoal e o XP serão preservados.`))return;
-  void update("remove_group_reader",{reader:reader.id},"Participante removido do grupo.");
+
+ function transfer(){
+  const next=report?.members.find(reader=>reader.id===recipient);
+  if(next&&window.confirm(`Transferir a liderança para ${next.name}? Você continuará como participante.`))
+   void update("group_transfer",{reader:recipient},"",true);
  }
- function setColeader(reader:GroupReaderActivity){
-  const demote=reader.role==="Colíder";
-  if(!window.confirm(demote?`Retirar a co-liderança de ${reader.name}?`:`Definir ${reader.name} como colíder deste grupo?`))return;
-  void update("set_group_coleader",{reader:demote?null:reader.id},demote?"Co-liderança retirada.":"Colíder definido.");
+
+ function deleteGroup(){
+  if(window.confirm(`Excluir ${report?.name??group.name}? O grupo sairá da lista de todos. A leitura e o XP de cada pessoa serão preservados.`))
+   void update("group_delete",{},"",true);
  }
 
  const leader=group.role==="Líder";
  const safePage=Math.min(page,Math.max(0,Math.ceil((report?.members.length??0)/readerPageSize)-1));
- return <section className="cup reading-community leader-dashboard" aria-label="Painel do Líder">
+ return <section className="cup reading-community leader-dashboard groups-workspace" aria-label="Painel do Líder">
   <button type="button" className="community-back" onClick={onBack}><ChevronLeft aria-hidden="true"/>Voltar aos grupos</button>
-  <h1 ref={heading} tabIndex={-1}><ShieldCheck aria-hidden="true"/> Painel do Líder</h1>
+  <header className="group-detail-header">
+   <h1 ref={heading} tabIndex={-1}>{report?.name??group.name}</h1>
+   <GroupStatus official={report?.official??Boolean(group.official)} formed={(report?.member_count??group.member_count)>=3}/>
+  </header>
+  <div className="group-area-nav" role="group" aria-label="Áreas do grupo">
+   <button type="button" aria-pressed={area==="dashboard"} onClick={()=>select("dashboard")}><BarChart3 aria-hidden="true"/>Dashboard</button>
+   <button type="button" aria-pressed={area==="participants"} onClick={()=>select("participants")}><Users aria-hidden="true"/>Participantes</button>
+   <button type="button" aria-pressed={area==="settings"} aria-label="Configurações" title="Configurações"
+    onClick={()=>select("settings")}><Settings aria-hidden="true"/></button>
+  </div>
   {error&&<p role="alert">{error}</p>}{notice&&<p role="status">{notice}</p>}
-  {!report?error?<button type="button" onClick={()=>reload(n=>n+1)}>Tentar novamente</button>:<p role="status">Carregando painel…</p>:<>
-   <header className="leader-section">
-    <h2>{report.name}</h2><GroupStatus official={report.official}/>
-    {!report.official&&<p>O selo exige um líder, um colíder e três participantes com leitura concluída nos últimos 7 dias.</p>}
-    <GroupIdentity group={report}/>
-    <button type="button" onClick={onManage}>Convidar e ver pedidos</button>
-   </header>
-   <section className="leader-section">
-    <h2>Leitura do grupo</h2>
-    <dl className="leader-metrics">
-     {([["Hoje",percentage(report.day)],["Últimos 7 dias",percentage(report.week)],["Últimos 30 dias",percentage(report.month)],
-       ["Leitores ativos",report.active],["Leitores inativos",report.inactive],
-       ["Constância média",`${report.consistency.toLocaleString("pt-BR")} / 7 dias`]] as const).map(([label,value])=>
-      <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
-    </dl>
-    <p>Leitor ativo tem ao menos um dia de leitura concluído nos últimos 7 dias desde que entrou no grupo.</p>
-   </section>
-   <GroupTrend report={report} period={period} onChange={setPeriod}/>
-   <section className="leader-section">
-    <h2>Acompanhamento dos participantes</h2>
-    <ul className="leader-roster">
-     {report.members.slice(safePage*readerPageSize,(safePage+1)*readerPageSize).map(reader=><li key={reader.id}>
-      <strong>{reader.name}</strong><span>{reader.role} · {reader.days?"Ativo":"Inativo"}</span>
-      <small>{reader.days} de 7 dias · {reader.read_today?"Leu hoje":"Sem leitura hoje"}
-       {reader.last_reading&&` · Última leitura em ${groupDate(reader.last_reading)}`}</small>
-      {reader.role!=="Líder"&&(leader||reader.role==="Participante")&&<div className="community-actions">
-       {leader&&<button type="button" disabled={busy} onClick={()=>setColeader(reader)}>
-        {reader.role==="Colíder"?"Retirar co-liderança":"Definir como colíder"}
-       </button>}
-       <button type="button" disabled={busy} onClick={()=>remove(reader)}>Remover do grupo</button>
-      </div>}
-     </li>)}
-    </ul>
-    {report.members.length>readerPageSize&&<nav className="community-actions" aria-label="Páginas de participantes">
-     <button type="button" disabled={!safePage} onClick={()=>setPage(safePage-1)}>Anterior</button>
-     <button type="button" disabled={(safePage+1)*readerPageSize>=report.members.length} onClick={()=>setPage(safePage+1)}>Próxima</button>
-    </nav>}
-   </section>
-   <details className="leader-section">
-    <summary>Configurar hierarquia</summary>
-    <form onSubmit={save}>
-     <GroupHierarchyFields value={hierarchy} onChange={setHierarchy}/>
-     <button type="submit" disabled={busy}>Salvar hierarquia</button>
+  {!report?error?<button type="button" onClick={()=>{setError("");reload(n=>n+1)}}>Tentar novamente</button>:<p role="status">Carregando grupo…</p>:<>
+   {area==="dashboard"&&<>
+    <section className="leader-section">
+     <h2>Leitura do grupo</h2>
+     <dl className="leader-metrics">
+      {([["Hoje",percentage(report.day)],["7 dias",percentage(report.week)],["30 dias",percentage(report.month)],
+        ["Leitores ativos",report.active],["Inativos",report.inactive],["Constância média",`${report.consistency.toLocaleString("pt-BR")} / 7 dias`]] as const).map(([label,value])=>
+       <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
+     </dl>
+    </section>
+    <GroupTrend report={report} period={period} onChange={setPeriod}/>
+    {report.achievements&&<section className="leader-section">
+     <h2>Conquistas dos integrantes</h2>
+     <dl className="leader-metrics">
+      {([["Medalhas",report.achievements.medals],["Galardão",report.achievements.galardoes],
+        ["Talentos",report.achievements.talents],["XP",report.achievements.xp]] as const).map(([label,value])=>
+       <div key={label}><dt>{label}</dt><dd>{value.toLocaleString("pt-BR")}</dd></div>)}
+     </dl>
+    </section>}
+    <ShareGroupCard key={period} report={report} period={period}/>
+    {!!filledGroupHierarchy(report.hierarchy).length&&<details className="leader-section">
+     <summary>Hierarquia do grupo</summary><GroupIdentity group={report}/>
+    </details>}
+   </>}
+   {area==="participants"&&<>
+    <section className="leader-section">
+     <GroupInviteActions group={group.id} name={report.name}/>
+     <GroupRequests group={group.id} onChange={onChanged}/>
+    </section>
+    <section className="leader-section">
+     <h2>Participantes ({report.member_count})</h2>
+     <ul className="leader-roster">
+      {report.members.slice(safePage*readerPageSize,(safePage+1)*readerPageSize).map(reader=><li key={reader.id}>
+       <strong>{reader.name}</strong>
+       <small>{reader.role} · {reader.days?`${reader.days}/7 dias lidos`:"Sem leitura em 7 dias"}</small>
+       {reader.role!=="Líder"&&(leader||reader.role==="Participante")&&<details>
+        <summary>Ações de {reader.name}</summary>
+        <div className="community-actions">
+         {leader&&<button type="button" disabled={busy} onClick={()=>setColeader(reader)}>
+          {reader.role==="Colíder"?"Retirar co-liderança":"Definir como colíder"}
+         </button>}
+         <button type="button" disabled={busy} onClick={()=>remove(reader)}>Remover do grupo</button>
+        </div>
+       </details>}
+      </li>)}
+     </ul>
+     {report.members.length>readerPageSize&&<nav className="community-actions" aria-label="Páginas de participantes">
+      <button type="button" disabled={!safePage} onClick={()=>setPage(safePage-1)}>Anterior</button>
+      <button type="button" disabled={(safePage+1)*readerPageSize>=report.members.length} onClick={()=>setPage(safePage+1)}>Próxima</button>
+     </nav>}
+    </section>
+   </>}
+   {area==="settings"&&<section className="leader-section">
+    <h2>Configurações</h2>
+    <form onSubmit={rename}>
+     <label>Nome do grupo <input value={name} required minLength={2} maxLength={100} onChange={e=>setName(e.target.value)}/></label>
+     <button type="submit" disabled={busy||name.trim().length<2||name.trim()===report.name}>Salvar nome</button>
     </form>
-   </details>
-   <ShareGroupCard key={period} report={report} period={period}/>
+    <details><summary>Hierarquia opcional</summary>
+     <form onSubmit={saveHierarchy}>
+      <GroupHierarchyFields value={hierarchy} onChange={setHierarchy}/>
+      <button type="submit" disabled={busy}>Salvar hierarquia</button>
+     </form>
+    </details>
+    <details><summary>Links de convite</summary>
+     <GroupInviteActions group={group.id} name={report.name} manage/>
+    </details>
+    {leader&&<>
+     <details><summary>Transferir liderança</summary>
+      <label>Novo líder <select value={recipient} onChange={e=>setRecipient(e.target.value)}>
+       <option value="">Selecione um participante</option>
+       {report.members.filter(reader=>reader.role!=="Líder").map(reader=><option key={reader.id} value={reader.id}>{reader.name}</option>)}
+      </select></label>
+      <button type="button" disabled={busy||!recipient} onClick={transfer}>Confirmar transferência</button>
+     </details>
+     <button type="button" className="group-danger" disabled={busy} onClick={deleteGroup}>Excluir grupo</button>
+    </>}
+   </section>}
   </>}
  </section>;
 }
