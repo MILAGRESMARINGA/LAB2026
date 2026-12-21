@@ -12,3 +12,12 @@
 .annual-calendar-days li{display:grid;grid-template-columns:minmax(0,9rem) minmax(0,1fr);gap:.65rem;border-top:1px solid var(--cal-line);padding:.75rem 0;line-height:1.45}
 .annual-calendar-days time{font-weight:700}
 @media(max-width:480px){.annual-calendar-days li{grid-template-columns:minmax(0,1fr);gap:.25rem}}
+.annual-calendar-filters{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.annual-calendar input{min-height:44px;padding:.4rem .65rem;color:var(--cal-ink);background:var(--cal-card);border:1px solid var(--cal-line);border-radius:.5rem;font:inherit;color-scheme:dark;max-width:100%}
+.annual-calendar[data-theme=day] input{color-scheme:light}
+.annual-calendar-days small{display:block}
+.annual-context{margin-top:.5rem;padding:.5rem .65rem;border:1px solid var(--cal-line);border-radius:.5rem}
+.annual-context summary{cursor:pointer;color:var(--cal-link);font-weight:700;padding:.25rem 0}
+.annual-context p{margin:.45rem 0 .15rem}
+.annual-context-visual{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0}
+.annual-context-visual span{border:1px solid var(--cal-line);border-radius:.5rem;padding:.25rem .55rem}
