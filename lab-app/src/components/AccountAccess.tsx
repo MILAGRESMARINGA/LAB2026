@@ -14,6 +14,7 @@ type Screen="login"|"signupCpf"|"signupEmail"|"signupCode"|"signupDetails"|"cpfE
  "recoveryCpf"|"recoveryCode"|"emailHint"|"emailHintResult";
 type Props={
  initialMode?:AccessMode;
+ adminLogin?:boolean;
  destination?:string;
  themeControl?:ReactNode;
  onBack?:()=>void;
@@ -34,8 +35,8 @@ const copy:Record<Screen,{title:string;detail?:string;submit?:string}>={
  emailHintResult:{title:"Seu e-mail cadastrado"},
 };
 
-export function AccountAccess({initialMode="login",destination,themeControl,onBack}:Props){
- const [screen,setScreen]=useState<Screen>(initialScreens[initialMode]);
+export function AccountAccess({initialMode="login",adminLogin=false,destination,themeControl,onBack}:Props){
+ const [screen,setScreen]=useState<Screen>(initialScreens[adminLogin&&initialMode==="signup"?"login":initialMode]);
  const [identifier,setIdentifier]=useState("");
  const [cpf,setCpf]=useState("");
  const [phone,setPhone]=useState("");
@@ -202,7 +203,7 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
   <section className="access-content" aria-labelledby={prefix+"title"}>
    <div className="access-heading">
     {screen!=="login"&&<span className="access-icon" aria-hidden="true"><Icon size={28}/></span>}
-    <h1 id={prefix+"title"} ref={heading} tabIndex={-1}>{title}</h1>
+    <h1 id={prefix+"title"} ref={heading} tabIndex={-1}>{adminLogin&&screen==="login"?"Acesso administrativo":title}</h1>
     {description&&<p>{description}</p>}
    </div>
    {resultScreen?<div className="access-actions access-result-actions">
@@ -274,12 +275,14 @@ export function AccountAccess({initialMode="login",destination,themeControl,onBa
     </div>
    </form>}
    {recovery&&<LostEmailRequest initialCpf={cpf}/>}
+   {screen==="signupCpf"&&<p className="access-text">Antes de enviar seu CPF, confira o <a href="/privacidade" target="_blank" rel="noreferrer">aviso de privacidade</a>.</p>}
    {screen==="login"&&<>
-    <div className="access-first-visit">
+    {!adminLogin&&<div className="access-first-visit">
      <button type="button" className="access-secondary" disabled={busy} onClick={()=>open("signupCpf")}>Primeiro acesso</button>
-    </div>
+    </div>}
     <a className="access-text" href="/leitura">Leitura bíblica</a>
    </>}
+   <nav className="access-public-links" aria-label="Informações do LABGAME"><a href="/instalar">Instalar</a><a href="/privacidade">Privacidade</a><a href="/creditos">Créditos</a></nav>
   </section>
  </main>;
 }

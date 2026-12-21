@@ -261,7 +261,7 @@ export function ProfileSettings({accountEmail,identity,onSignOut,onEmailChanged,
    <h2>Atendimento</h2>
    <div className="profile-service-menu">
     <button type="button" onClick={onHelp}><HelpCircle size={22} aria-hidden="true"/><span><strong>Ajuda</strong><small>Como jogar e regras da jornada</small></span><ChevronRight size={19} aria-hidden="true"/></button>
-    <button type="button" onClick={onSupport}><MessageCircle size={22} aria-hidden="true"/><span><strong>Suporte</strong><small>Envie sua pergunta e acompanhe a conversa</small></span><ChevronRight size={19} aria-hidden="true"/></button>
+    <button type="button" onClick={onSupport}><MessageCircle size={22} aria-hidden="true"/><span><strong>Suporte</strong><small>Atendimento por e-mail</small></span><ChevronRight size={19} aria-hidden="true"/></button>
    </div>
   </section>
   <ProfileDisclosure title="Privacidade e controle de dados" icon={<ShieldAlert size={19} aria-hidden="true"/>}>

@@ -11,7 +11,8 @@ import {PanoramaScope} from "./components/panorama-scope";
 import {videoKeyFromUrl} from "./domain/bibleproject-embeds";
 import {MainNavigation,type NavigationTab} from "./components/MainNavigation";
 import {HelpCenter} from "./components/HelpCenter";
-import {SupportChat} from "./components/SupportChat";
+import {AdminDashboardLink} from "./components/AdminDashboard";
+import {SupportEmail} from "./components/SupportEmail";
 import {useCallback,useEffect,useMemo,useState,type ReactNode} from "react";
 import {ArrowLeft,ArrowRight,Award,BookOpen,CalendarDays,CheckCircle2,Compass,Flame,BookMarked,LogIn,Play,Target,Trophy,Crown,Users,UserRound,Video} from "lucide-react";
 import {createGamePlan,GAME_DAYS,verifyGamePlan} from "./domain/game-plan";
@@ -226,7 +227,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
     </div>
     {tab==="help"?<HelpCenter mode={v2Enabled?"v2":"legacy"} onNavigate={goTab} onUpgrade={user&&v2FeatureEnabled&&!v2Enabled?()=>{setVariantDecision({userId:user.id,mode:"v2"});goTab("journey")}:undefined}/>:<section className="game-panel" aria-labelledby="profile-support-title">
      <h1 id="profile-support-title">Suporte</h1>
-     <SupportChat userId={user.id}/>
+     <SupportEmail/>
     </section>}
    </>}
    {tab==="bible"&&<BibleLibrary key={user?.id??"public"} signedIn={Boolean(user)} onVideo={openVideo}/>}
@@ -279,6 +280,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
      :v2Enabled?<p className="muted">{v2Game?.completed_bibles_historical??0} leitura(s) integral(is) da Bíblia no histórico.</p>
      :<p className="muted">Carregando a trilha…</p>}
     account={<>
+     <AdminDashboardLink/>
      <ProfileSettings accountEmail={user.email} onEmailChanged={email=>setUser({...user,email})}
       identity={<form className="profile-form" onSubmit={e=>{e.preventDefault();void saveProfile()}}>
        <h2>Identidade no GC</h2>
@@ -309,7 +311,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
     if(v2Enabled){if(v2Game)void syncJourneyV2(v2Game.run_id).then(next=>setV2Game(next)).catch(e=>setMessage(describeError(e)))}
     else {setGame(prev=>prev?{...prev,total_xp:total}:prev);void refreshScorecard()}
    }}/>}
-  <footer className="game-footer">LABGAME · {CANON.length} livros · {totalChapters.toLocaleString("pt-BR")} capítulos · {validPlan?"Plano íntegro":"Erro no plano"} · <a href="/leitura">Leitura bíblica</a> · <a href="/calendario">Calendário 2027</a> · <a href="/sobre">Sobre</a></footer>
+  <footer className="game-footer">LABGAME · {CANON.length} livros · {totalChapters.toLocaleString("pt-BR")} capítulos · {validPlan?"Plano íntegro":"Erro no plano"} · <a href="/leitura">Leitura bíblica</a> · <a href="/calendario">Calendário 2027</a> · <a href="/instalar">Instalar</a> · <a href="/privacidade">Privacidade</a> · <a href="/creditos">Créditos</a></footer>
  </div>;
 }
 

@@ -2,7 +2,8 @@ import "./rankings-mobile.css";
 import {GlobalRanking} from "./GlobalRanking";
 import {ChurchJourney} from "./ChurchJourney";
 import {PersonalInvites} from "./GroupDiscovery";
-import {useEffect,useRef,useState} from "react";
+import {lazy,Suspense,useEffect,useRef,useState} from "react";
+import {historicalCohortUiEnabled} from "../features/historical-cohort-preview";
 import {BookOpen,Church,ChevronLeft,ChevronRight,LogOut,Mail,Plus,Search,Trophy,Users} from "lucide-react";
 import {currentCupInvite,finishCupInvite} from "../features/cup";
 import {readingCommunity,type ChurchStandings,type CommunityGroup,type GroupsHome,type GroupResult,type GroupStandings,type PendingGroupInvite,type WorkspaceGroup} from "../features/reading-community";
@@ -16,6 +17,7 @@ import "./cup.css";
 import "./reading-community.css";
 import "./groups-workspace.css";
 
+const HistoricalCohortPreview=lazy(()=>import("./HistoricalCohortPreview"));
 const describe=(error:unknown)=>error instanceof Error?error.message:"Tente novamente.";
 const format=(n:number)=>n.toLocaleString("pt-BR");
 const pageSize=12;
@@ -244,9 +246,10 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingG
  const [search,showSearch]=useState(false);
  const [creating,showCreation]=useState(false);
  const [selected,setSelected]=useState<string>();
- useEffect(()=>{if(openingGroup){setSelected(openingGroup);onOpened?.()}},[openingGroup,onOpened]);
+ const [showTurmas,setShowTurmas]=useState(false);
+ useEffect(()=>{if(openingGroup){setShowTurmas(false);setSelected(openingGroup);onOpened?.()}},[openingGroup,onOpened]);
  const group=home?.groups.find(item=>item.id===selected);
- const back=()=>{setSelected(undefined);setError("");window.scrollTo(0,0)};
+ const back=()=>{setShowTurmas(false);setSelected(undefined);setError("");window.scrollTo(0,0)};
  const openGroup=(id:string)=>{showCreation(false);setSelected(id);window.scrollTo(0,0)};
 
  useEffect(()=>{
@@ -267,7 +270,9 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingG
  if(churchFlow)return <ChurchJourney onChanged={onChanged} onClose={()=>{setChurchFlow(false);showCreation(false)}} onOpen={id=>{setChurchFlow(false);openGroup(id)}}/>;
  if(creating&&home)return <CreateReadingGroup onLink={()=>setChurchFlow(true)} church={home.church} onCreated={onChanged} onOpen={openGroup} onBack={()=>showCreation(false)}/>;
  if(selected&&!group&&!error)return <p className="groups-workspace" role="status">Abrindo grupo…</p>;
- if(group?.can_invite)return <GroupLeaderDashboard key={group.id} group={group} revision={revision} onBack={back} onChanged={onChanged}/>;
+ if(historicalCohortUiEnabled&&showTurmas&&group)return <Suspense fallback={<p role="status">Abrindo turmas…</p>}><HistoricalCohortPreview key={group.id} gcId={group.id} gcName={group.name} canCreate={group.can_invite} onBack={()=>setShowTurmas(false)}/></Suspense>;
+ const previewButton=historicalCohortUiEnabled?<button type="button" className="community-back" onClick={()=>setShowTurmas(true)}>Turmas de leitura (homologação)</button>:null;
+ if(group?.can_invite)return <>{previewButton}<GroupLeaderDashboard key={group.id} group={group} revision={revision} onBack={back} onChanged={onChanged}/></>;
  if(group)return <section className="cup reading-community groups-workspace">
   <button type="button" className="community-back" onClick={back}><ChevronLeft aria-hidden="true"/>Voltar aos grupos</button>
   <header className="group-detail-header">
@@ -276,6 +281,7 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingG
    <GroupStatus official={Boolean(group.official)} formed={group.formed}/>
   </header>
   <button type="button" className="cup-primary" onClick={onRead}><BookOpen aria-hidden="true"/>Ir para a leitura</button>
+  {previewButton}
   <GroupReaders key={group.id} group={group.id} revision={revision}/>
   <GroupPushControl/>
   {error&&<p role="alert">{error}</p>}

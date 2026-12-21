@@ -101,6 +101,7 @@ export function JourneyHome({preview,timedRules,timing,onStudyUnlocked,...props}
    <p>Escolha a tela que abre neste aparelho. Seu progresso continua o mesmo.</p>
    {([["trail","Trilha","A leitura de hoje e as etapas da semana."],["simple","Simplificado","Só a leitura de hoje, com letras maiores."]] as const).map(([id,title,description])=>
     <button type="button" key={id} aria-pressed={!atlas&&mode===id} onClick={()=>setPreference(id)}><strong>{title}</strong><span>{description}</span></button>)}
+   <a className="secondary-cta" href="/calendario"><BookOpen aria-hidden="true"/>Consultar a Jornada Histórica 2027</a>
    <button type="button" onClick={guide}>{voice?<><Square/>Parar orientação</>:<><Volume2/>Ouvir orientação</>}</button>
    {error&&<p role="status">{error}</p>}
    <button type="button" onClick={()=>{stopVoice();setOptions(false)}}>Fechar</button>

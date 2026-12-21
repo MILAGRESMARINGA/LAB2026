@@ -1,0 +1,27 @@
+# LABGAME | preparação do lançamento de 1º de janeiro de 2027
+
+## Site e suporte
+
+- Rotas de revisão: `/instalar` (PWA; sem APK avulso), `/privacidade` (minuta explícita) e `/creditos`. Links no acesso e no app; referência antes do CPF. Android/Chrome e iPhone/Safari têm instruções próprias. Teste de instalação, app aberto pelo ícone e autenticação em aparelhos reais é um gate separado.
+- O suporte na interface é somente por e-mail. Configure `VITE_LABGAME_SUPPORT_EMAIL` com uma caixa institucional ativa e monitorada; teste o recebimento e a resposta. Não presuma que um remetente de e-mail transacional, um endereço pessoal ou um domínio sem MX é uma caixa de suporte. Não foi alterado o telefone de cadastro/recuperação nem o WhatsApp de convites do próprio usuário. A revisão não apaga conversas antigas.
+- Subdomínio proposto: `lab.institutoavivamento.com.br`. Em 21/12/2026, [Registro.br via RDAP](https://rdap.registro.br/domain/institutoavivamento.com.br) informou status ativo com data de expiração já passada (14/12/2026). Confirmar renovação no painel; não publicar RG/CPF nem compartilhar credenciais. O subdomínio não tinha registro de endpoint; não há HTTPS atestado. Após confirmar controle, ligar ao projeto, usar o [CNAME indicado pela Vercel](https://vercel.com/docs/domains/set-up-custom-domain), aguardar o certificado e verificar o host exato. Preservar a zona raiz e registros de e-mail; não migrar nameservers. Retorno temporário: `https://labgame-biblia.vercel.app/`. Na troca, validar redirecionamentos permitidos de Auth, convites, links compartilhados, origem do PWA e ícone de instalação.
+
+## Administrador e perfis
+
+- Manter a conta já identificada e confirmada do titular, única com a permissão administrativa. Não criar uma segunda conta admin nem publicar o e-mail de login ou usar o admin para mandar convites sem autorização.
+- Líder é função vinculada ao GC, elegível para criar/gerir turmas neste grupo; não recebe administração do sistema. Leitor padrão lê sozinho e pode optar por participar de uma comunidade. Não criar contas de líderes ou leitores para esta preparação.
+- Antes de liberar operações críticas no app, ativar MFA para o admin e verificar enforcement de autenticação forte/recente no servidor. Login na plataforma de hospedagem e papel de admin do aplicativo são coisas diferentes.
+
+## Reset integral dos dados de teste autorizado
+
+- Escopo confirmado: seis contas não administrativas de teste, igrejas/GCs de teste ativos e arquivados, vínculos, partidas, leituras, vidas, pontuação e rankings de teste. Zerar também o progresso de teste do administrador, sem excluir sua conta ou retirar sua capacidade de administração. Não remover texto bíblico, estudos, catálogos, calendários, licenças, funções, configurações, fornecedores, credenciais, contas de infraestrutura ou domínios. Manter cadastro público conforme a estratégia de lançamento; não usar a exclusão como substituto de um controle de aceite de novos cadastros.
+- Fixar a lista de IDs a partir do inventário restrito antes da janela: seis candidatos, uma conta retida, nenhuma entrada nova. Não selecionar "todo mundo menos um" sem limite de quantidade e rechecagem. Tratar registros operacionais que não tenham classificação inequívoca como preservados até revisão.
+- Antes da exclusão, exigir ponto de recuperação comprovado para Auth, configuração e esquemas do jogo/privados. O projeto está no plano gratuito; o backup automático não foi comprovado e o teste de CI apenas de `public` não basta. Não baixar PII para artefatos compartilhados. Se o caminho de backup envolver despesas ou mover dados a outro projeto, pedir autorização específica.
+- Reexecutar o procedimento com dados sintéticos em ambiente separado e testar rollback e invariantes. Nunca usar `TRUNCATE CASCADE` irrestrito. Só executar no ambiente correto, via mecanismo revisto, com janelas de operação e acesso de usuários tratadas.
+- Confirmar o resultado após a operação: a conta titular autentica e abre a administração, nenhum jogador antigo, igreja/GC/jogo de teste ou saldo de teste restante, zero prêmio anterior, e estudos/textos/configurações intactos. Revogar sessões excluídas e conferir efeitos sobre tokens existentes. Não declarar apagamento sem recontagem. Não publicar versão nova antes da homologação.
+ 
+## Privacidade, licenças e liberação
+
+- Confirmar controlador legal e canal de privacidade demonstravelmente acessível. Definir finalidades e bases legais do CPF/e-mail/telefone, a opcionalidade do vínculo religioso, medidas para menores, privacidade por padrão, fornecedores/transferências internacionais, retenção e caminho para acesso/correção/exclusão. Consulte a [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm) e valide a versão final antes de convidar usuários. Aviso no site e HTTPS não bastam para atestar conformidade.
+- Dar o crédito à [Biblica® Open Nova Bíblia Viva](https://open.bible/bibles/biblica-open-nova-b%C3%ADblia-viva-2007) e indicar a licença [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) e o formato adaptado para leitura. Outros textos, estudos, mapas, vídeos, música, arte e marcas devem ser conferidos separadamente; não presumir cobertura pela licença ONBV.
+- Suíte e build não substituem homologação do cronograma autenticado, salas, vidas, XP acumulado, ranking, suporte, cadastro e exclusão. Não publicar antecipadamente só por causa da data de lançamento planejada.

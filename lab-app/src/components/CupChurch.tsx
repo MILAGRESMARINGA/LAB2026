@@ -1,3 +1,4 @@
+import {SupportEmailLink} from "./SupportEmail";
 import {CreateReadingGroup} from "./CreateReadingGroup";
 import {ChurchJourney} from "./ChurchJourney";
 import {useEffect,useRef,useState} from "react";
@@ -290,7 +291,7 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
     </details>
     {queue.length>0&&<button className="cup-primary" type="button" onClick={()=>setTab("requests")}>Ver pedidos ({queue.length})</button>}
     {pastor&&<p>Peça ao membro que aceite receber uma função em Minha igreja. Confira o código pessoal com ele por um canal conhecido. Em Membros e funções, nomeie coordenadores e indique pastores à aprovação do administrador master. Em Grupos que administro, atribua os grupos e transfira a liderança para membros aprovados.</p>}
-    {home.responsible?<p>Para trocar o administrador, fale com o <a href="https://wa.me/5544998186163" target="_blank" rel="noreferrer noopener">suporte LABGAME</a>.</p>:<button type="button" onClick={()=>apply("leave",{},"Você saiu da igreja.","Sair desta igreja? Os vínculos de grupos são separados.")}>Sair da igreja</button>}</>:
+    {home.responsible?<p>Troca de administrador: <SupportEmailLink/></p>:<button type="button" onClick={()=>apply("leave",{},"Você saiu da igreja.","Sair desta igreja? Os vínculos de grupos são separados.")}>Sair da igreja</button>}</>:
     <><button type="button" className="cup-primary" onClick={()=>setRegistering(true)}>Vincular igreja ou congregação</button>
     {home.pending&&<button onClick={()=>apply("cancel",{},"Pedido cancelado.")}>Cancelar pedido anterior</button>}</>)}
    {tab==="create"&&<CreateReadingGroup church={home.church} onLink={()=>setRegistering(true)} onBack={()=>setTab("groups")}
@@ -307,6 +308,6 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
    {tab==="members"&&<Pages key={"m"+filter} items={members.filter(m=>matches(m.label))} render={memberCard} empty="Nenhum outro membro encontrado."/>}
    {tab==="requests"&&<Pages items={queue} render={requestCard} empty="Nenhum pedido pendente."/>}
   </fieldset>
-  <p className="cg-support">Alterações de perfil, igreja ou grupo: <a href="https://wa.me/5544998186163" target="_blank" rel="noreferrer noopener">suporte LABGAME · (44) 99818-6163</a>.</p>
+  <p className="cg-support">Alterações de perfil, igreja ou grupo: <SupportEmailLink/></p>
  </section>;
 }
