@@ -14,6 +14,7 @@ import "./components/access-page.css";
 const SignedInApp=lazy(()=>import("./SignedInApp"));
 const PublicRanking=lazy(()=>import("./components/PublicRanking").then(module=>({default:module.PublicRanking})));
 const OpenBibleAbout=lazy(()=>import("./components/OpenBibleReader").then(module=>({default:module.OpenBibleAbout})));
+const CohortLab=lazy(()=>import("./components/CohortLab"));
 const AnnualReadingCalendar=lazy(()=>import("./components/AnnualReadingCalendar"));
 type Tab="today"|NavigationTab;
 
@@ -23,6 +24,7 @@ function Loading(){
 
 export default function App(){
  const path=typeof window==="undefined"?"/":window.location.pathname.replace(/\/$/,"");
+ if(path==="/laboratorio/jornada")return <Suspense fallback={<p role="status">Carregando o laboratório…</p>}><CohortLab/></Suspense>;
  if(path==="/calendario")return <Suspense fallback={<p role="status">Carregando calendário…</p>}><AnnualReadingCalendar/></Suspense>;
  if(path==="/sobre")return <Suspense fallback={<Loading/>}><OpenBibleAbout/></Suspense>;
  const authRoute=authRouteFromPath(path||"/");
