@@ -31,3 +31,14 @@
 .study-library-panel .study-reading-dialog>header .eyebrow {display:none}
 .study-library-panel .study-reading-dialog>header {grid-template-columns:minmax(0,1fr) 76px}
 .study-library-panel .study-reading-body>.study-detail>.eyebrow,.study-library-panel .study-reading-body>.study-detail>h2 {display:none}
+
+.formation-lesson-text{max-width:68ch;margin-inline:auto}
+.formation-lesson-text h3{font-size:1.15em;line-height:1.35;margin-block:1.6em .55em}
+.formation-lesson-text blockquote{margin:1.15em 0;padding:.7em 1em;border-inline-start:4px solid currentColor;background:var(--pill);border-radius:0 10px 10px 0}
+.formation-lesson-text li+li{margin-top:.55em}
+.formation-lesson-text a{text-decoration:underline;text-underline-offset:.15em;color:inherit}
+.formation-lesson-position{font-size:.88em;margin-top:0}
+.formation-lesson-nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.5em}
+.formation-lesson-nav button{min-height:44px;flex:1 1 145px}
+.study-library-panel .study-reading-dialog:has(.formation-lesson-text) .study-reading-body{padding:clamp(16px,5vw,28px);padding-bottom:max(28px,env(safe-area-inset-bottom))}
+.study-library-panel .study-reading-dialog:has(.formation-lesson-text)>header{padding-top:max(16px,env(safe-area-inset-top))}
