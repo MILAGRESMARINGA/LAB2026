@@ -1,0 +1,1325 @@
+{
+  "book_id": 19,
+  "chapter_number": 119,
+  "study": {
+    "literary_context": {
+      "author": "O Salmo 119 não nomeia o autor. A voz do texto é a de um servo que conhece o valor da instrução do Senhor e ora como alguém ainda em formação.",
+      "audience": "O poema convida o povo que canta e ora com o Saltério a reaprender o caminho da fidelidade, especialmente quando enfrenta incompreensão, cansaço ou oposição.",
+      "genre": "Salmo acróstico, com instrução sapiencial, oração e testemunho.",
+      "setting": "As vinte e duas estrofes seguem as letras hebraicas, oito versos por estrofe. Hostilidade, peregrinação e aflição compõem o cenário poético, mas não fixam uma data histórica."
+    },
+    "exegesis": {
+      "structure": "Leia as vinte e duas estrofes em sequência. Muitos temas retornam em arranjos novos: aprender, recordar, agir, sofrer, esperar, louvar. Observe as mudanças de ênfase, sem impor uma narrativa linear a cada repetição.",
+      "terms": [
+        {
+          "term": "Torá",
+          "explanation": "Instrução recebida do Senhor. O termo não se reduz a uma lista penal, nem autoriza ignorar os mandamentos concretos pela ênfase no ensino."
+        },
+        {
+          "term": "Preceitos e juízos",
+          "explanation": "Palavras que nomeiam aspectos da orientação justa de Deus. Os usos se sobrepõem; o paralelismo poético desaconselha taxonomias rígidas."
+        },
+        {
+          "term": "Amor leal",
+          "explanation": "A bondade fiel a que o servo apela para ser ensinado, reanimado e livrado. Sustenta a vida em vez de servir como salário por obediência."
+        }
+      ]
+    },
+    "theology": "A instrução é valiosa porque vem de um Deus justo, fiel e compassivo. Aprender muda o caminho e forma o discernimento, mas o orante continua dependente de quem ensina, guarda e procura.",
+    "connections": [
+      {
+        "book_id": 6,
+        "chapter": 1,
+        "start": 7,
+        "end": 8,
+        "explanation": "Josué recebe a incumbência de meditar e agir como líder de Israel. A ligação está na prática contínua da instrução, sem transferir automaticamente ao leitor cada promessa da missão de Josué."
+      },
+      {
+        "book_id": 19,
+        "chapter": 1,
+        "start": 1,
+        "end": 3,
+        "explanation": "À entrada do Saltério, prazer e meditação orientam os dois caminhos. Salmo 119 dramatiza em oração o que é permanecer nessa prática quando chegam sofrimento e espera."
+      },
+      {
+        "book_id": 40,
+        "chapter": 7,
+        "start": 24,
+        "end": 27,
+        "explanation": "No fechamento do Sermão do Monte, Jesus descreve ouvir e praticar suas palavras como construir sobre rocha. A aproximação é sapiencial; os contextos e interlocutores permanecem distintos."
+      },
+      {
+        "book_id": 42,
+        "chapter": 15,
+        "start": 4,
+        "end": 7,
+        "explanation": "A parábola da ovelha perdida liga busca e reencontro à alegria pelo arrependimento. A imagem põe em diálogo com o pedido final do salmo, sem afirmar que o poema seja uma previsão direta da parábola."
+      }
+    ],
+    "historical_sources": [
+      {
+        "source_id": "ivp-at",
+        "insight": "Referência de contexto do Antigo Testamento para distinguir as convenções dos poemas de uma reconstrução biográfica não declarada no Salmo 119; a organização acróstica é observável no texto hebraico."
+      }
+    ],
+    "reflection": "Qual instrução conhecida ainda precisa descer da lembrança até uma escolha observável? O poema permite nomear um conflito real sem fingir que já o superamos.",
+    "tension": "O servo ama a instrução, mas sofre, demora a encontrar alívio e termina pedindo que Deus o procure. Fidelidade e vulnerabilidade não são opostas no retrato do salmo.",
+    "learning": "A palavra ilumina o passo, não entrega controle sobre o caminho. A pessoa formada por ela aprende a agir, pedir socorro e voltar quando se perde.",
+    "applications": [
+      "Na leitura de hoje, marque uma linha de lamento e outra de confiança; ore com as duas sem transformar a dor numa fórmula.",
+      "Escolha uma decisão concreta e compare seus motivos com o pedido de Salmos 119:33–37. Registre um próximo passo que possa cumprir hoje.",
+      "Leia a última estrofe em voz alta. Peça ajuda real a Deus e, se necessário, a uma pessoa de confiança para voltar ao caminho que conhece."
+    ],
+    "prayer": "Senhor justo e fiel, abre nossos olhos para tua orientação, firma nossos passos no que aprendemos e procura-nos quando estivermos perdidos. Dá-nos alegria honesta e perseverança na aflição. Amém.",
+    "exposition": {
+      "version": "chapter-guide-1.1.0",
+      "chapter_id": "19:119",
+      "edition": "ONBV",
+      "thesis": "A instrução do Senhor dá vida e direção ao servo que ora, obedece e espera, mesmo quando precisa que Deus o procure de novo.",
+      "summary": "A sequência de vinte e duas letras organiza cento e setenta e seis versos, sem converter a oração em lista mecânica. A abertura descreve a vida fiel e logo revela a necessidade de ajuda; as estrofes recorrem a imagens de caminho, herança, alimento, abrigo e luz. Quando ameaças e aflições intensificam a espera, o orante não abandona sua confiança, mas também não finge que a dor terminou. O final reúne clamor, discernimento e louvor, e confessa a condição de ovelha perdida. A alegria da instrução amadurece sem eliminar essa última dependência.",
+      "reading_method": "Leia o texto inteiro como um capítulo, fazendo pausas entre estrofes em vez de tentar memorizar todos os detalhes de uma vez. Marque as repetições de pedidos e de imagens, notando como o contexto altera o foco. Compare o pó do verso 25 com o horizonte firme do verso 89 e a lâmpada do verso 105 com a ovelha do verso 176.",
+      "movements": [
+        {
+          "title": "Álef: Os caminhos íntegros",
+          "start": 1,
+          "end": 8,
+          "explanation": "As bem-aventuranças descrevem uma direção de vida. O servo passa da descrição ideal à súplica para que seus próprios caminhos sejam firmados."
+        },
+        {
+          "title": "Bet: Palavra guardada",
+          "start": 9,
+          "end": 16,
+          "explanation": "A pergunta pela pureza do caminho é respondida com memória, meditação e prazer. O coração e os lábios participam da mesma formação."
+        },
+        {
+          "title": "Guímel: O estrangeiro e seus conselheiros",
+          "start": 17,
+          "end": 24,
+          "explanation": "Quem se sente estrangeiro pede entendimento; sob pressão de poderosos, os testemunhos ocupam o lugar de conselheiros."
+        },
+        {
+          "title": "Dálet: Do pó ao caminho",
+          "start": 25,
+          "end": 32,
+          "explanation": "O abatimento torna a oração urgente. A palavra reanima e a firmeza recebida permite correr no caminho, não apenas admirá-lo."
+        },
+        {
+          "title": "Hê: Ensinar e inclinar",
+          "start": 33,
+          "end": 40,
+          "explanation": "O servo pede ensino, direção e mudança de desejo. O coração se volta aos testemunhos em vez da cobiça, e os olhos se afastam da vaidade."
+        },
+        {
+          "title": "Vav: Da graça ao testemunho",
+          "start": 41,
+          "end": 48,
+          "explanation": "O livramento esperado sustenta coragem pública. Guardar a instrução amplia o espaço para andar e falar diante de autoridade."
+        },
+        {
+          "title": "Záin: Memória na peregrinação",
+          "start": 49,
+          "end": 56,
+          "explanation": "A esperança nas promessas e a memória dos juízos oferecem consolo no desgaste. A instrução torna-se canto e lembrança noturna."
+        },
+        {
+          "title": "Het: A porção do servo",
+          "start": 57,
+          "end": 64,
+          "explanation": "Deus é a porção do orante. Examinar os caminhos leva a corrigir os passos e a escolher a companhia dos que o reverenciam."
+        },
+        {
+          "title": "Tet: Aprender na aflição",
+          "start": 65,
+          "end": 72,
+          "explanation": "O servo reconhece a bondade divina e interpreta seu próprio sofrimento como ocasião de aprendizado, sem celebrar o sofrimento em si."
+        },
+        {
+          "title": "Yod: Criado para aprender",
+          "start": 73,
+          "end": 80,
+          "explanation": "Aquele que formou o orante pode dar discernimento. O servo pede compaixão, reencontro com os fiéis e integridade interior."
+        },
+        {
+          "title": "Kaf: Quando o consolo demora",
+          "start": 81,
+          "end": 88,
+          "explanation": "A exaustão da espera faz aparecer as perguntas mais agudas. A esperança persiste sem apagar o risco de perseguição e o desejo de alívio."
+        },
+        {
+          "title": "Lâmed: Fidelidade estabelecida",
+          "start": 89,
+          "end": 96,
+          "explanation": "A palavra permanece e a criação presta serviço ao Criador. Sua constância dá horizonte à aflição e ao perigo concreto do orante."
+        },
+        {
+          "title": "Mem: O gosto do discernimento",
+          "start": 97,
+          "end": 104,
+          "explanation": "Meditação e prática produzem discernimento que não se reduz a idade ou autoridade. A doçura da palavra se reconhece na recusa do engano."
+        },
+        {
+          "title": "Nun: Luz para o próximo passo",
+          "start": 105,
+          "end": 112,
+          "explanation": "A lâmpada orienta o percurso sem dispensar decisões. O servo leva a Deus aflições e perigos e continua a tratar a instrução como herança."
+        },
+        {
+          "title": "Sâmeque: Abrigo sob juízo",
+          "start": 113,
+          "end": 120,
+          "explanation": "Deus é escudo para o servo, cuja esperança continua dependente de sustento. Seu juízo inspira tremor e leva a recusar caminhos enganosos."
+        },
+        {
+          "title": "Áin: Defende o teu servo",
+          "start": 121,
+          "end": 128,
+          "explanation": "O orante apela por proteção contra opressão; o valor dos mandamentos excede o ouro justamente onde são desrespeitados."
+        },
+        {
+          "title": "Pê: Luz para quem aprende",
+          "start": 129,
+          "end": 136,
+          "explanation": "A palavra dá luz aos simples. O servo pede firmeza e liberdade para obedecer, e chora quando vê a instrução desprezada."
+        },
+        {
+          "title": "Tsádi: Juízos justos",
+          "start": 137,
+          "end": 144,
+          "explanation": "A fidelidade dos testemunhos corresponde ao caráter de Deus, em contraste com o desprezo público e a angústia pessoal."
+        },
+        {
+          "title": "Qof: Clamor antes da aurora",
+          "start": 145,
+          "end": 152,
+          "explanation": "O orante pede socorro pela manhã e medita à noite; a proximidade de Deus pesa mais que a aproximação dos adversários."
+        },
+        {
+          "title": "Rês: Defende a minha causa",
+          "start": 153,
+          "end": 160,
+          "explanation": "A linguagem de defesa e resgate torna concreta a súplica. A compaixão e a verdade da palavra sustentam esperança em meio à perseguição."
+        },
+        {
+          "title": "Shin: Paz sem triunfalismo",
+          "start": 161,
+          "end": 168,
+          "explanation": "Perseguido sem motivo, o servo canta, guarda e espera. A paz de amar a lei convive com a necessidade de livramento."
+        },
+        {
+          "title": "Tav: Procura o teu servo",
+          "start": 169,
+          "end": 176,
+          "explanation": "O poema retorna a clamor, ensino e louvor. Fecha com a confissão da ovelha perdida, mostrando que amar a instrução não dispensa ser procurado."
+        }
+      ],
+      "observations": [
+        {
+          "verse": 18,
+          "insight": "Pedir olhos abertos revela que possuir o texto e perceber sua profundidade são coisas distintas."
+        },
+        {
+          "verse": 71,
+          "insight": "A interpretação que o servo dá ao próprio sofrimento não fornece diagnóstico para o sofrimento de outras pessoas."
+        },
+        {
+          "verse": 89,
+          "insight": "O contraste entre o cansaço anterior e a palavra firmada no céu dá à estrofe um ponto de apoio que não depende da situação do orante."
+        },
+        {
+          "verse": 105,
+          "insight": "A lâmpada serve aos pés: a imagem aproxima iluminação e decisão em vez de prometer domínio do futuro."
+        },
+        {
+          "verse": 176,
+          "insight": "O pedido para ser procurado corrige uma leitura triunfalista do prazer e da fidelidade descritos nas estrofes anteriores."
+        }
+      ],
+      "biblical_theology": "A instrução une aliança, memória e prática. Josué 1:7–8 e Salmo 1 apresentam a meditação como atenção que desemboca em ação. No Novo Testamento, Mateus 7:24–27 faz de ouvir e praticar as palavras de Jesus a imagem de uma casa que resiste à tempestade. A busca pela ovelha em Lucas 15:4–7 oferece um diálogo canônico com Salmo 119:176: a iniciativa do pastor torna visível a dependência confessada no salmo. Cada texto conserva seu contexto: nem toda imagem partilhada é citação ou previsão.",
+      "doctrines": [
+        {
+          "title": "Revelação e discernimento",
+          "verse": 18,
+          "teaching": "A palavra é recebida e examinada, mas o servo pede que Deus lhe permita perceber seu valor e sua direção.",
+          "limit": "A súplica não promete interpretações privadas imunes ao exame do contexto."
+        },
+        {
+          "title": "Perseverança na aflição",
+          "verse": 92,
+          "teaching": "A instrução pode sustentar quem sofre sem retirar imediatamente a causa do sofrimento. Essa distinção dá lugar ao lamento fiel.",
+          "limit": "O caso pessoal do salmista não autoriza culpar o sofrimento de outros por falta de fé."
+        },
+        {
+          "title": "Graça e resposta humana",
+          "verse": 176,
+          "teaching": "O servo recorda os mandamentos e ainda assim precisa ser procurado. A fidelidade em curso não substitui a iniciativa misericordiosa de Deus.",
+          "limit": "O verso não decide sozinho todas as questões doutrinárias sobre perseverança e salvação."
+        }
+      ],
+      "interpretive_care": "A arquitetura acróstica pertence antes de tudo ao texto hebraico; não se deve esperar que a tradução reproduza suas letras. As palavras de instrução se sobrepõem sem perder nuances. Não atribua a doença ou perseguição de alguém a pecado oculto com base na interpretação que o salmista faz da própria aflição. O poema valoriza a obediência sem ensinar prosperidade automática ou superioridade moral de quem sofre menos.",
+      "questions": [
+        "Como as súplicas dos versos 8, 18 e 176 modificam a maneira de ler as bem-aventuranças dos versos 1–2?",
+        "Que diferença faz ler o verso 71 como testemunho particular em vez de explicação para toda aflição?",
+        "Que decisão a metáfora da lâmpada ajuda a tomar hoje, sem pretender enxergar todo o caminho?"
+      ],
+      "exercise": "Compare os versos 25, 49–50, 105 e 176. Em quatro linhas, registre uma necessidade, o que o verso afirma sobre a palavra de Deus e uma resposta concreta. Termine retomando o pedido da ovelha perdida sem fingir que a dificuldade já terminou.",
+      "comments": [
+        {
+          "verse": 1,
+          "observation": "A felicidade abre o poema associada a um caminho íntegro.",
+          "interpretation": "A integridade descreve a orientação de toda a vida pela instrução do Senhor.",
+          "limit": "Não se trata de currículo de perfeição sem falhas."
+        },
+        {
+          "verse": 2,
+          "observation": "Guardar os testemunhos acompanha a busca de todo coração.",
+          "interpretation": "A obediência desejada envolve procurar a Deus pessoalmente, não acumular informação religiosa.",
+          "limit": "O coração não substitui a conduta mencionada."
+        },
+        {
+          "verse": 3,
+          "observation": "A recusa do mal aparece ao lado de andar nos caminhos divinos.",
+          "interpretation": "A justiça no poema tem direção positiva: não basta evitar o erro sem aprender como se deve caminhar.",
+          "limit": "A descrição não torna o orante imune a quedas."
+        },
+        {
+          "verse": 4,
+          "observation": "O mandamento de guardar os preceitos vem do próprio Senhor.",
+          "interpretation": "O rigor da atenção corresponde à origem da instrução, que não depende do gosto do leitor.",
+          "limit": "Zelo não autoriza acrescentar regras ao texto."
+        },
+        {
+          "verse": 5,
+          "observation": "O orante deseja que os seus próprios caminhos sejam firmados.",
+          "interpretation": "O movimento da descrição para o desejo reconhece a distância entre admirar e praticar a instrução.",
+          "limit": "Não atribuir a firmeza apenas à força de vontade."
+        },
+        {
+          "verse": 6,
+          "observation": "A ausência de vergonha está ligada a considerar todos os mandamentos.",
+          "interpretation": "Enfrentar a verdade sem selecionar apenas suas partes convenientes é apresentado como um caminho para a integridade.",
+          "limit": "O verso não promete livramento de toda humilhação social."
+        },
+        {
+          "verse": 7,
+          "observation": "Aprender os juízos de Deus conduz ao louvor sincero.",
+          "interpretation": "A instrução desperta gratidão quando revela a justeza do juízo divino ao coração do aluno.",
+          "limit": "Não opor estudo cuidadoso a adoração sincera."
+        },
+        {
+          "verse": 8,
+          "observation": "O compromisso com os decretos termina numa súplica.",
+          "interpretation": "O desejo de obedecer é acompanhado do pedido de presença, mostrando que o compromisso não elimina a dependência.",
+          "limit": "A súplica não indica que Deus de fato o abandonou."
+        },
+        {
+          "verse": 9,
+          "observation": "A pergunta sobre a juventude recebe uma resposta prática.",
+          "interpretation": "A pureza do caminho se cultiva pela vigilância orientada pela palavra, não pela idade ou reputação.",
+          "limit": "Não restringir a orientação apenas a jovens."
+        },
+        {
+          "verse": 10,
+          "observation": "Buscar com todo o coração não impede pedir direção.",
+          "interpretation": "A intensidade da procura não torna a pessoa independente da ajuda divina para não se desviar.",
+          "limit": "Evitar equiparar sinceridade a acerto automático."
+        },
+        {
+          "verse": 11,
+          "observation": "A palavra guardada no coração se relaciona a resistir ao pecado.",
+          "interpretation": "A interiorização muda a lembrança disponível no momento da decisão moral; guardar é mais que recitar.",
+          "limit": "Não presumir que memorização sozinha impeça qualquer pecado."
+        },
+        {
+          "verse": 12,
+          "observation": "O louvor precede o pedido de aprender os decretos.",
+          "interpretation": "A bênção dirigida ao Senhor fundamenta uma postura de aprendiz diante daquele a quem o orante louva.",
+          "limit": "O verso não dispensa meios humanos de instrução."
+        },
+        {
+          "verse": 13,
+          "observation": "O que procede de Deus passa aos lábios do orante.",
+          "interpretation": "A declaração oral dá forma comunitária ao que recebeu, sem trocar a voz divina pela do mensageiro.",
+          "limit": "O texto não recomenda se exibir por conhecer a Bíblia."
+        },
+        {
+          "verse": 14,
+          "observation": "A alegria na instrução é comparada à riqueza.",
+          "interpretation": "A comparação altera a medida de valor: a orientação divina merece a atenção dada aos recursos desejáveis.",
+          "limit": "Não transformar a comparação em promessa de enriquecimento."
+        },
+        {
+          "verse": 15,
+          "observation": "Meditar nos preceitos acompanha observar os caminhos.",
+          "interpretation": "A reflexão tem direção prática: considerar como a orientação recebida aparece nas escolhas da vida.",
+          "limit": "Meditar aqui não é esvaziar a mente."
+        },
+        {
+          "verse": 16,
+          "observation": "Prazer e lembrança aparecem juntos no fim da estrofe.",
+          "interpretation": "O valor afetivo da instrução sustenta a disposição de conservá-la presente no cotidiano.",
+          "limit": "Alegria não exige euforia constante."
+        },
+        {
+          "verse": 17,
+          "observation": "Vida e obediência aparecem na oração de um servo.",
+          "interpretation": "O benefício pedido tem por finalidade viver para guardar a palavra, não apenas prolongar a existência.",
+          "limit": "O pedido não compra proteção com obediência."
+        },
+        {
+          "verse": 18,
+          "observation": "O servo pede olhos abertos para ver maravilhas na instrução.",
+          "interpretation": "A capacidade de perceber o valor da palavra é recebida como graça, não presumida de quem possui o texto.",
+          "limit": "Não procurar códigos secretos ou significados arbitrários."
+        },
+        {
+          "verse": 19,
+          "observation": "O orante se descreve como estrangeiro sobre a terra.",
+          "interpretation": "A vulnerabilidade do viajante aumenta a necessidade de orientação revelada, em vez de escolha sem rumo.",
+          "limit": "A imagem não prova um exílio histórico específico."
+        },
+        {
+          "verse": 20,
+          "observation": "O desejo pelos juízos persiste em todo tempo.",
+          "interpretation": "O poema retrata a orientação divina como necessidade duradoura, inclusive quando respostas não chegam depressa.",
+          "limit": "A intensidade não é medida exigida de toda emoção religiosa."
+        },
+        {
+          "verse": 21,
+          "observation": "Os insolentes são associados ao desvio da instrução.",
+          "interpretation": "A soberba no contexto aparece como independência dos limites de Deus, e por isso encontra censura.",
+          "limit": "Não declarar amaldiçoado quem simplesmente faz perguntas."
+        },
+        {
+          "verse": 22,
+          "observation": "A desonra é levada a Deus em vez de devolvida aos outros.",
+          "interpretation": "O orante apela à fidelidade que procura viver enquanto pede livramento do desprezo.",
+          "limit": "Não concluir que todo desprezo confirma inocência."
+        },
+        {
+          "verse": 23,
+          "observation": "Os poderosos falam contra o servo, que medita.",
+          "interpretation": "A palavra ocupa a atenção do orante em meio à pressão, em vez de permitir que acusações definam tudo.",
+          "limit": "Não excluir ações legítimas de defesa e proteção."
+        },
+        {
+          "verse": 24,
+          "observation": "Os testemunhos são tratados como conselheiros.",
+          "interpretation": "A imagem atribui à instrução uma voz que compete com as pressões sociais da estrofe.",
+          "limit": "Isso não manda rejeitar toda orientação de outras pessoas."
+        },
+        {
+          "verse": 25,
+          "observation": "A alma abatida é descrita como apegada ao pó.",
+          "interpretation": "O servo pede renovação da vida segundo a promessa, conectando desânimo e esperança sem esconder a crise.",
+          "limit": "Não reduzir a imagem a diagnóstico médico."
+        },
+        {
+          "verse": 26,
+          "observation": "O orante recorda que expôs seus caminhos e foi respondido.",
+          "interpretation": "A resposta anterior de Deus sustenta um novo pedido de formação, em vez de encerrar a conversa.",
+          "limit": "Não presumir que toda resposta tenha forma audível."
+        },
+        {
+          "verse": 27,
+          "observation": "Compreender o caminho dos preceitos antecede a meditação.",
+          "interpretation": "O entendimento pedido permite refletir nas obras de Deus sem separar sua ação de sua orientação.",
+          "limit": "Não prometer compreensão imediata de toda dificuldade."
+        },
+        {
+          "verse": 28,
+          "observation": "A tristeza corrói as forças do orante.",
+          "interpretation": "A palavra é invocada como fundamento de fortalecimento enquanto a aflição ainda está presente.",
+          "limit": "O lamento não é sinal automático de fé insuficiente."
+        },
+        {
+          "verse": 29,
+          "observation": "A mentira é um caminho a ser afastado, e a lei um favor.",
+          "interpretation": "O pedido reconhece que sair do engano requer substituí-lo por instrução verdadeira recebida como graça.",
+          "limit": "Não reduzir a mentira a erro verbal involuntário."
+        },
+        {
+          "verse": 30,
+          "observation": "O orante escolhe a fidelidade e põe os juízos diante de si.",
+          "interpretation": "A escolha tem uma prática correspondente: manter a medida divina disponível antes de decidir.",
+          "limit": "O esforço não dispensa o pedido por auxílio."
+        },
+        {
+          "verse": 31,
+          "observation": "Apegando-se aos testemunhos, ele pede não sofrer vergonha.",
+          "interpretation": "A fidelidade não elimina a vulnerabilidade pública; o servo a leva a Deus em oração.",
+          "limit": "Não usar vergonha social como teste infalível de justiça."
+        },
+        {
+          "verse": 32,
+          "observation": "O verbo correr intensifica a imagem do caminho.",
+          "interpretation": "A ampliação do coração por Deus torna possível uma obediência livre e enérgica, não meramente forçada.",
+          "limit": "Pressa não é o princípio espiritual recomendado."
+        },
+        {
+          "verse": 33,
+          "observation": "O pedido é aprender um caminho e guardá-lo até o fim.",
+          "interpretation": "A finalidade de aprender é perseverar; o orante pede direção para a trajetória inteira.",
+          "limit": "O verso não fixa uma data para a obtenção de maturidade."
+        },
+        {
+          "verse": 34,
+          "observation": "Compreensão é buscada para guardar de todo o coração.",
+          "interpretation": "Entender e praticar não competem: discernimento recebido sustenta a observância sincera.",
+          "limit": "Não presumir que toda ignorância seja desobediência deliberada."
+        },
+        {
+          "verse": 35,
+          "observation": "O orante pede ser conduzido por um caminho em que tem prazer.",
+          "interpretation": "O prazer já presente não dispensa direção; a oração une desejo formado e ajuda contínua.",
+          "limit": "Não reduzir toda obediência a sensação agradável."
+        },
+        {
+          "verse": 36,
+          "observation": "A inclinação interior é disputada pela cobiça.",
+          "interpretation": "O pedido procura mudar a direção do desejo, não apenas corrigir comportamentos visíveis.",
+          "limit": "Não tratar toda aquisição ou trabalho como cobiça."
+        },
+        {
+          "verse": 37,
+          "observation": "Os olhos podem se prender ao que é vão.",
+          "interpretation": "A súplica liga a atenção concreta à vitalidade do caminho que Deus propõe ao servo.",
+          "limit": "A vaidade não deve ser definida por lista inventada pelo intérprete."
+        },
+        {
+          "verse": 38,
+          "observation": "O servo pede que Deus confirme sua promessa.",
+          "interpretation": "A confirmação desejada apoia reverência e fidelidade em vez de reivindicar poder sobre quem prometeu.",
+          "limit": "O verso não contém a íntegra de uma promessa específica."
+        },
+        {
+          "verse": 39,
+          "observation": "A censura temida é contrastada com a bondade dos juízos.",
+          "interpretation": "O critério divino oferece orientação para lidar com o medo de ser julgado pelo olhar de outros.",
+          "limit": "Não apagar o peso real da humilhação."
+        },
+        {
+          "verse": 40,
+          "observation": "A saudade dos preceitos termina no pedido por vida.",
+          "interpretation": "A justiça de Deus é vista como apoio para renovar a pessoa, não ameaça que torna a oração impossível.",
+          "limit": "A palavra vida não é aqui garantia de longevidade."
+        },
+        {
+          "verse": 41,
+          "observation": "O primeiro pedido reúne amor leal e livramento prometido.",
+          "interpretation": "A salvação é buscada com fundamento na fidelidade de Deus, não no prestígio de quem suplica.",
+          "limit": "Não presumir que o verso diga quando virá o livramento."
+        },
+        {
+          "verse": 42,
+          "observation": "A confiança fornece resposta à zombaria.",
+          "interpretation": "O orante espera poder responder a partir da palavra em que confia, não por imitação do escárnio.",
+          "limit": "Não transformar a cena em licença para agressão verbal."
+        },
+        {
+          "verse": 43,
+          "observation": "A boca precisa conservar a palavra verdadeira.",
+          "interpretation": "O pedido liga testemunho público e esperança no juízo divino; falar honestamente requer sustento.",
+          "limit": "Não confundir verdade com autorização para falar sem discernimento."
+        },
+        {
+          "verse": 44,
+          "observation": "Guardar a instrução é projetado para o futuro.",
+          "interpretation": "A oração não busca apenas superar a crise presente; a fidelidade almejada é persistente.",
+          "limit": "A linguagem prolongada exprime intenção, não impecabilidade."
+        },
+        {
+          "verse": 45,
+          "observation": "Buscar os preceitos se associa a caminhar livremente.",
+          "interpretation": "A liberdade descrita é espaço para viver sob orientação confiável, não ausência de qualquer limite.",
+          "limit": "Não identificar liberdade com imunidade perante autoridades."
+        },
+        {
+          "verse": 46,
+          "observation": "O testemunho se estende à presença de reis.",
+          "interpretation": "A palavra sustenta coragem diante da alta hierarquia, sem depender da aprovação dos poderosos.",
+          "limit": "O verso não identifica os reis nem exige exposição imprudente."
+        },
+        {
+          "verse": 47,
+          "observation": "O prazer nos mandamentos é qualificado pelo amor.",
+          "interpretation": "A vontade de obedecer inclui apego a uma instrução reconhecida como digna de afeição.",
+          "limit": "Não exigir que toda tarefa religiosa seja emocionalmente fácil."
+        },
+        {
+          "verse": 48,
+          "observation": "Mãos levantadas e meditação combinam gesto e atenção.",
+          "interpretation": "A disposição corporal expressa desejo pela instrução; a reflexão dá conteúdo ao gesto.",
+          "limit": "Não transformar o gesto em requisito litúrgico universal."
+        },
+        {
+          "verse": 49,
+          "observation": "A esperança do servo nasce da palavra dirigida a ele.",
+          "interpretation": "Pedir que Deus se lembre é apelar à fidelidade de sua promessa no tempo da aflição.",
+          "limit": "Não supor falha da memória divina."
+        },
+        {
+          "verse": 50,
+          "observation": "A promessa consola durante a aflição, não só depois dela.",
+          "interpretation": "O alívio interior vem da palavra que reanima quando o contexto exterior permanece difícil.",
+          "limit": "A existência de aflição não contradiz o testemunho de consolo."
+        },
+        {
+          "verse": 51,
+          "observation": "A zombaria dos soberbos continua, mas o caminho não muda.",
+          "interpretation": "A oposição social põe à prova a constância do orante sem se tornar razão para desvio.",
+          "limit": "Não condenar toda crítica como soberba."
+        },
+        {
+          "verse": 52,
+          "observation": "Lembrar juízos antigos produz consolo no presente.",
+          "interpretation": "O histórico da atuação justa de Deus orienta a leitura da crise sem negar a angústia.",
+          "limit": "O verso não legitima analogia histórica automática."
+        },
+        {
+          "verse": 53,
+          "observation": "A rejeição da instrução desperta forte indignação.",
+          "interpretation": "O poema não confunde fidelidade com indiferença ao mal visto, mas dirige a reação à oração.",
+          "limit": "A indignação não autoriza vingança pessoal."
+        },
+        {
+          "verse": 54,
+          "observation": "Os decretos são matéria de canto em terras de peregrinação.",
+          "interpretation": "A instrução ganha forma de memória cantada em situação que não oferece estabilidade por si.",
+          "limit": "Não fixar uma localidade biográfica pelo termo peregrinação."
+        },
+        {
+          "verse": 55,
+          "observation": "Na noite, o nome do Senhor volta à memória.",
+          "interpretation": "A atenção noturna liga a pessoa de Deus à prática diária da instrução, longe da audiência pública.",
+          "limit": "Não estabelecer obrigação geral de vigília."
+        },
+        {
+          "verse": 56,
+          "observation": "O orante associa seu modo de vida à guarda dos preceitos.",
+          "interpretation": "O fechamento olha para práticas que deram forma à identidade descrita na estrofe.",
+          "limit": "Não tratar esse testemunho como fórmula impessoal de merecimento."
+        },
+        {
+          "verse": 57,
+          "observation": "O Senhor é a porção escolhida pelo orante.",
+          "interpretation": "A imagem de herança põe o vínculo com Deus no centro da promessa de guardar sua palavra.",
+          "limit": "Não presumir que o salmista declare renúncia formal a toda propriedade."
+        },
+        {
+          "verse": 58,
+          "observation": "O pedido por favor é feito de todo o coração.",
+          "interpretation": "A insistência do servo apela à palavra dada, não a uma pretensão de controlar a resposta.",
+          "limit": "Não converter a oração em barganha."
+        },
+        {
+          "verse": 59,
+          "observation": "O orante examina seus caminhos e gira os próprios passos.",
+          "interpretation": "A reflexão leva a uma mudança de direção verificável, não apenas a uma impressão religiosa.",
+          "limit": "O retrato não fornece um calendário de mudanças."
+        },
+        {
+          "verse": 60,
+          "observation": "A decisão de guardar é descrita sem demora.",
+          "interpretation": "A urgência pertence à resposta do servo depois de perceber a direção necessária.",
+          "limit": "Não confundir urgência moral com precipitação em toda decisão."
+        },
+        {
+          "verse": 61,
+          "observation": "Circundado por ímpios, o orante não esquece a instrução.",
+          "interpretation": "A pressão externa não precisa tirar da memória a norma que guia a resposta do servo.",
+          "limit": "A cena não promete escapar sem perdas."
+        },
+        {
+          "verse": 62,
+          "observation": "A gratidão interrompe a noite por causa dos justos juízos.",
+          "interpretation": "O reconhecimento de Deus não fica restrito aos horários públicos ou confortáveis.",
+          "limit": "Não instituir um horário devocional obrigatório."
+        },
+        {
+          "verse": 63,
+          "observation": "O servo identifica seus companheiros pela reverência a Deus.",
+          "interpretation": "A amizade é orientada por uma disposição compartilhada de guardar preceitos, não por status.",
+          "limit": "O verso não manda romper toda relação fora desse círculo."
+        },
+        {
+          "verse": 64,
+          "observation": "O amor leal na terra fundamenta novo pedido de instrução.",
+          "interpretation": "A atenção à bondade ampla de Deus não encerra o aprendizado; dá motivo para buscá-lo.",
+          "limit": "Não converter a bondade em promessa de ausência de sofrimento."
+        },
+        {
+          "verse": 65,
+          "observation": "O orante reconhece bondade recebida segundo a palavra.",
+          "interpretation": "A memória de favor alimenta confiança para pedir formação quando ela ainda está em processo.",
+          "limit": "O verso não enumera os benefícios específicos."
+        },
+        {
+          "verse": 66,
+          "observation": "O servo pede discernimento e conhecimento.",
+          "interpretation": "Crer nos mandamentos não torna desnecessário aprender bom juízo para aplicá-los na vida.",
+          "limit": "Não opor confiança a investigação cuidadosa."
+        },
+        {
+          "verse": 67,
+          "observation": "Antes da aflição, o orante admite que se desviava.",
+          "interpretation": "Ele interpreta a própria experiência como uma ocasião em que aprendeu a guardar a palavra.",
+          "limit": "Não explicar o sofrimento de outras pessoas por culpas presumidas."
+        },
+        {
+          "verse": 68,
+          "observation": "Ser bom e fazer o bem são afirmados de Deus.",
+          "interpretation": "Caráter e ação fundamentam o pedido para que o Senhor continue ensinando seus decretos.",
+          "limit": "Não chamar toda ação humana de boa só por ocorrer."
+        },
+        {
+          "verse": 69,
+          "observation": "Uma falsidade alheia é contrastada com a fidelidade interior.",
+          "interpretation": "À calúnia o servo contrapõe a guarda sincera dos preceitos, sem aceitar a identidade imposta pelos arrogantes.",
+          "limit": "Não negar a possibilidade de desmentir uma acusação."
+        },
+        {
+          "verse": 70,
+          "observation": "O coração endurecido contrasta com o prazer na instrução.",
+          "interpretation": "O retrato diferencia insensibilidade da atenção afetiva e moral que o orante deseja preservar.",
+          "limit": "A imagem não descreve condição clínica do coração."
+        },
+        {
+          "verse": 71,
+          "observation": "O servo vê na aflição uma ocasião de aprendizado.",
+          "interpretation": "Ele reinterpreta um sofrimento seu à luz do que aprendeu; a dor não é celebrada por si mesma.",
+          "limit": "Não prescrever sofrimento como condição universal de ensino."
+        },
+        {
+          "verse": 72,
+          "observation": "A instrução divina é preferida a grande riqueza.",
+          "interpretation": "A comparação é um juízo de valor sobre a palavra, no fecho de uma estrofe sobre bondade e formação.",
+          "limit": "Não transformar pobreza involuntária em virtude automática."
+        },
+        {
+          "verse": 73,
+          "observation": "Quem deu forma ao servo pode dar-lhe discernimento.",
+          "interpretation": "A criação pessoal fundamenta a súplica por compreensão capaz de orientar a conduta.",
+          "limit": "Não converter a poesia em tratado sobre mecanismos biológicos."
+        },
+        {
+          "verse": 74,
+          "observation": "Os reverentes se alegram ao ver sua esperança.",
+          "interpretation": "A confiança perseverante tem efeito testemunhal na comunidade que compartilha temor do Senhor.",
+          "limit": "Não exigir aprovação pública como prova da fé."
+        },
+        {
+          "verse": 75,
+          "observation": "O servo confessa justiça e fidelidade em sua própria aflição.",
+          "interpretation": "A oração interpreta um caso pessoal de disciplina sem dissolver sua dor ou desistir de pedir alívio.",
+          "limit": "Não universalizar a interpretação de toda tragédia."
+        },
+        {
+          "verse": 76,
+          "observation": "O servo pede consolo mediante o amor leal.",
+          "interpretation": "A palavra dada a ele sustenta o pedido por cuidado, mesmo depois de reconhecer correção.",
+          "limit": "Não transformar fidelidade divina em frieza punitiva."
+        },
+        {
+          "verse": 77,
+          "observation": "A compaixão é pedida como fonte de vida.",
+          "interpretation": "O prazer na instrução não torna a misericórdia dispensável; a oração depende dela.",
+          "limit": "Não fazer do prazer uma prestação que compra vida."
+        },
+        {
+          "verse": 78,
+          "observation": "O orante pede que a fraude dos arrogantes seja desmascarada.",
+          "interpretation": "Ele separa a injustiça sofrida de sua própria decisão de meditar nos preceitos.",
+          "limit": "O pedido de juízo não delega vingança ao leitor."
+        },
+        {
+          "verse": 79,
+          "observation": "O orante deseja reencontro com os que temem a Deus.",
+          "interpretation": "A amizade na aliança é buscada em meio a uma estrofe de hostilidade e espera.",
+          "limit": "Não afirmar que todos os amigos o abandonaram."
+        },
+        {
+          "verse": 80,
+          "observation": "O servo pede inteireza de coração para não se envergonhar.",
+          "interpretation": "A integridade é buscada interiormente, não como simples aparência perante acusadores.",
+          "limit": "Não confundir integridade com vida sem falhas."
+        },
+        {
+          "verse": 81,
+          "observation": "O anseio por livramento chega à exaustão.",
+          "interpretation": "A esperança na palavra permanece quando o orante já não tem forças para sentir segurança.",
+          "limit": "Exaustão não é prova de incredulidade."
+        },
+        {
+          "verse": 82,
+          "observation": "Os olhos cansados esperam pela promessa.",
+          "interpretation": "A pergunta por consolo dá voz à demora em vez de simular uma resposta pronta.",
+          "limit": "O verso não estabelece prazo de resposta."
+        },
+        {
+          "verse": 83,
+          "observation": "A imagem do odre na fumaça exprime desgaste.",
+          "interpretation": "Mesmo ressecado pela aflição, o orante preserva a lembrança dos decretos.",
+          "limit": "O detalhe do odre não é especificação litúrgica."
+        },
+        {
+          "verse": 84,
+          "observation": "O servo pergunta quanto tempo resta e quando virá juízo.",
+          "interpretation": "A brevidade de sua vida torna urgente pedir justiça contra a perseguição.",
+          "limit": "Não converter a pergunta em tabela profética."
+        },
+        {
+          "verse": 85,
+          "observation": "Os arrogantes cavam armadilhas contrárias à instrução.",
+          "interpretation": "A imagem descreve ameaça planejada que contrasta com o modo de agir ensinado por Deus.",
+          "limit": "Não usar a metáfora para acusar sem evidência."
+        },
+        {
+          "verse": 86,
+          "observation": "A fidelidade dos mandamentos contrasta com a perseguição falsa.",
+          "interpretation": "Quem confia na palavra pede socorro concreto sem aceitar a narrativa de seus inimigos.",
+          "limit": "Não confundir ajuda divina com recusa de ajuda humana."
+        },
+        {
+          "verse": 87,
+          "observation": "Quase destruído, o servo não abre mão dos preceitos.",
+          "interpretation": "O verbo quase conserva a gravidade do risco e o testemunho de persistência sob ele.",
+          "limit": "Não romantizar a situação de violência."
+        },
+        {
+          "verse": 88,
+          "observation": "O amor leal é invocado para restaurar a vida.",
+          "interpretation": "A sobrevivência que o servo pede tem finalidade: continuar dando atenção ao testemunho de Deus.",
+          "limit": "Não fazer da obediência uma garantia contra a morte."
+        },
+        {
+          "verse": 89,
+          "observation": "A palavra permanece firmada no céu para sempre.",
+          "interpretation": "O poema contrapõe a estabilidade da promessa ao desgaste pessoal apresentado na estrofe anterior.",
+          "limit": "A imagem não é uma explicação cosmológica."
+        },
+        {
+          "verse": 90,
+          "observation": "A fidelidade alcança gerações, e a terra fica estabelecida.",
+          "interpretation": "A duração da criação funciona como sinal poético da constância do Criador entre gerações.",
+          "limit": "Não fazer da estabilidade negação das mudanças na criação."
+        },
+        {
+          "verse": 91,
+          "observation": "A ordem criada persiste chamada ao serviço de Deus.",
+          "interpretation": "A estabilidade do mundo não está fora da autoridade divina; o poema descreve tudo como seu servo.",
+          "limit": "A figura não equipara leis físicas a cada mandamento moral."
+        },
+        {
+          "verse": 92,
+          "observation": "Sem seu prazer na instrução, o orante pereceria na aflição.",
+          "interpretation": "A palavra não retirou todos os perigos, mas foi sustento decisivo dentro de sua experiência.",
+          "limit": "Não culpar quem sucumbe a uma aflição."
+        },
+        {
+          "verse": 93,
+          "observation": "O servo promete lembrar os preceitos que o reanimaram.",
+          "interpretation": "A lembrança responde ao benefício recebido e compromete a atenção futura.",
+          "limit": "Não ler permanência como ausência de qualquer esquecimento."
+        },
+        {
+          "verse": 94,
+          "observation": "Ser de Deus fundamenta um pedido de salvação.",
+          "interpretation": "O pertencimento encoraja a súplica e se expressa na procura pelos preceitos.",
+          "limit": "O pedido não torna a pessoa dona do modo de resposta."
+        },
+        {
+          "verse": 95,
+          "observation": "Os perseguidores aguardam, mas o servo considera os testemunhos.",
+          "interpretation": "A atenção deliberada à instrução permanece em meio a uma ameaça que o verso não esconde.",
+          "limit": "Não sugerir que a pessoa ignore riscos concretos."
+        },
+        {
+          "verse": 96,
+          "observation": "Limites humanos contrastam com a amplitude do mandamento.",
+          "interpretation": "A visão do limite da perfeição percebida faz sobressair a riqueza da instrução, que não se esgota facilmente.",
+          "limit": "Não alegar que toda interpretação tenha o mesmo valor."
+        },
+        {
+          "verse": 97,
+          "observation": "O amor à instrução se traduz em meditação habitual.",
+          "interpretation": "O objeto amável ocupa o pensamento cotidiano; o verso une desejo e prática prolongada.",
+          "limit": "Não converter o costume em contagem de horas."
+        },
+        {
+          "verse": 98,
+          "observation": "O mandamento dá ao servo sabedoria diante de inimigos.",
+          "interpretation": "A presença contínua da instrução oferece critérios de avaliação que a astúcia adversária não substitui.",
+          "limit": "Não prometer superioridade em toda habilidade."
+        },
+        {
+          "verse": 99,
+          "observation": "O entendimento é comparado ao dos mestres.",
+          "interpretation": "O contraste destaca meditação ativa, não mera posição de aluno ou autoridade institucional.",
+          "limit": "Não usar a comparação para desprezar ou dispensar professores."
+        },
+        {
+          "verse": 100,
+          "observation": "O orante compara seu discernimento ao dos mais velhos.",
+          "interpretation": "A idade por si não garante o entendimento que aqui é ligado à prática dos preceitos.",
+          "limit": "O texto não revoga o respeito aos mais velhos."
+        },
+        {
+          "verse": 101,
+          "observation": "Conter os pés é parte de guardar a palavra.",
+          "interpretation": "Evitar deliberadamente um caminho mau cria espaço para a fidelidade que o verso procura.",
+          "limit": "Não tratar toda dificuldade como caminho mau."
+        },
+        {
+          "verse": 102,
+          "observation": "O servo atribui a perseverança ao ensino de Deus.",
+          "interpretation": "A obediência é sustentada pelo reconhecimento de quem ensina, não pela soberba de ter descoberto sozinho.",
+          "limit": "Isso não elimina os meios comunitários de aprendizagem."
+        },
+        {
+          "verse": 103,
+          "observation": "A doçura da palavra é comparada ao sabor do mel.",
+          "interpretation": "A comparação representa prazer experimentado, não mero assentimento externo à orientação.",
+          "limit": "Não exigir doçura emocional de todo trecho em toda leitura."
+        },
+        {
+          "verse": 104,
+          "observation": "O discernimento aprendido produz recusa do caminho falso.",
+          "interpretation": "O orante identifica aquilo que não quer seguir porque recebeu uma medida positiva para discernir.",
+          "limit": "O alvo é o caminho falso, não hostilidade a pessoas."
+        },
+        {
+          "verse": 105,
+          "observation": "A lâmpada ilumina os pés e o caminho.",
+          "interpretation": "A luz representa orientação para o movimento concreto; a palavra ajuda a decidir por onde seguir.",
+          "limit": "Não exigir que toda a trajetória futura se torne visível."
+        },
+        {
+          "verse": 106,
+          "observation": "Um compromisso pronunciado corresponde aos justos juízos.",
+          "interpretation": "O juramento exprime seriedade e continuidade do propósito assumido pelo orante.",
+          "limit": "O verso não institui obrigação universal de jurar."
+        },
+        {
+          "verse": 107,
+          "observation": "O peso da aflição é levado à promessa de vida.",
+          "interpretation": "O pedido de renovação pode coexistir com compromisso sincero de obediência.",
+          "limit": "Ser fiel não protege de toda aflição."
+        },
+        {
+          "verse": 108,
+          "observation": "O servo oferece voluntariamente palavras e pede ensino.",
+          "interpretation": "O louvor que se oferece a Deus não concorre com a disposição de aprender dele.",
+          "limit": "Não identificar qualquer frase espontânea com revelação."
+        },
+        {
+          "verse": 109,
+          "observation": "Carregar a vida nas mãos figura perigo constante.",
+          "interpretation": "A exposição ao risco não cancela a lembrança da instrução que orienta decisões do servo.",
+          "limit": "O verso não elogia buscar perigo."
+        },
+        {
+          "verse": 110,
+          "observation": "O laço colocado pelos maus não produz desvio.",
+          "interpretation": "Fidelidade aqui aparece como resistência à pressão de uma armadilha, não como ausência de embates.",
+          "limit": "Não atribuir dolo a todos os adversários."
+        },
+        {
+          "verse": 111,
+          "observation": "Os testemunhos são tratados como herança e alegria.",
+          "interpretation": "A imagem de posse duradoura aponta para o valor da instrução transmitida e amada.",
+          "limit": "Não fazer do testemunho título de propriedade material."
+        },
+        {
+          "verse": 112,
+          "observation": "A inclinação interior é voltada ao fazer perseverante.",
+          "interpretation": "O coração orientado se evidencia em prática que procura chegar até o fim.",
+          "limit": "Não medir a obediência apenas por intenções."
+        },
+        {
+          "verse": 113,
+          "observation": "Quem vacila no compromisso contrasta com o amor à lei.",
+          "interpretation": "O contraste denuncia duplicidade moral, não a honestidade de quem procura compreender uma dúvida.",
+          "limit": "Não condenar toda pergunta ou hesitação intelectual."
+        },
+        {
+          "verse": 114,
+          "observation": "O Senhor é abrigo e escudo do servo.",
+          "interpretation": "As imagens de proteção são explicitadas pela esperança depositada na palavra de Deus.",
+          "limit": "Não entender proteção como imunidade garantida."
+        },
+        {
+          "verse": 115,
+          "observation": "O orante recusa a influência dos que praticam o mal.",
+          "interpretation": "A separação pedida protege a possibilidade de observar os mandamentos, não o orgulho do servo.",
+          "limit": "Não converter limite prudente em hostilidade indiscriminada."
+        },
+        {
+          "verse": 116,
+          "observation": "O servo pede sustento para que a esperança não seja envergonhada.",
+          "interpretation": "O fundamento para continuar vivo e esperançoso é a palavra recebida, não a própria reputação.",
+          "limit": "Não presumir um resultado material imediato."
+        },
+        {
+          "verse": 117,
+          "observation": "Segurança e atenção aos decretos aparecem associadas.",
+          "interpretation": "O servo espera ser sustentado para manter a prática mesmo depois do alívio.",
+          "limit": "Não tratar segurança como prêmio automático de desempenho."
+        },
+        {
+          "verse": 118,
+          "observation": "O poema afirma juízo contra o desvio enganoso.",
+          "interpretation": "A falsidade é tratada como incapaz de sustentar um caminho diante do juízo de Deus.",
+          "limit": "A decisão final não é competência do leitor."
+        },
+        {
+          "verse": 119,
+          "observation": "A figura da escória anuncia rejeição do mal.",
+          "interpretation": "Diante do juízo, o amor pelos testemunhos se torna resposta à justa distinção que Deus faz.",
+          "limit": "A metáfora não autoriza desumanizar adversários."
+        },
+        {
+          "verse": 120,
+          "observation": "O temor do juízo é descrito no próprio corpo.",
+          "interpretation": "A reverência tem peso real para o servo, inclusive quando ele ama a instrução divina.",
+          "limit": "Não propor ansiedade crônica como ideal espiritual."
+        },
+        {
+          "verse": 121,
+          "observation": "O servo apela ao proceder justo e pede proteção.",
+          "interpretation": "A queixa distingue injustiça sofrida de afirmação de mérito absoluto diante de Deus.",
+          "limit": "A oração não prova que nenhuma acusação histórica existiu."
+        },
+        {
+          "verse": 122,
+          "observation": "O orante pede que Deus intervenha em seu favor.",
+          "interpretation": "A linguagem de garantia reconhece a insuficiência de defesa do servo diante de quem o oprime.",
+          "limit": "Não especificar contrato financeiro por causa da imagem."
+        },
+        {
+          "verse": 123,
+          "observation": "Os olhos se cansam à espera de livramento justo.",
+          "interpretation": "A demora pesa no corpo, mas a justiça da promessa continua horizonte do pedido.",
+          "limit": "Não prescrever passividade a vítimas de opressão."
+        },
+        {
+          "verse": 124,
+          "observation": "O servo quer ser tratado segundo o amor leal.",
+          "interpretation": "A formação pedida está dentro de uma relação de misericórdia, não limitada à aplicação mecânica de regras.",
+          "limit": "Não opor amor leal ao ensino dos decretos."
+        },
+        {
+          "verse": 125,
+          "observation": "A identidade de servo fundamenta o pedido de entendimento.",
+          "interpretation": "A submissão do orante inclui compreender testemunhos e não somente executá-los externamente.",
+          "limit": "O verso não legitima servidão imposta por seres humanos."
+        },
+        {
+          "verse": 126,
+          "observation": "A violação da instrução é apresentada como motivo de súplica.",
+          "interpretation": "O pedido para Deus agir denuncia a injustiça sem atribuir ao orante o poder de fixar a hora do juízo.",
+          "limit": "Não fazer da percepção humana autorização para violência."
+        },
+        {
+          "verse": 127,
+          "observation": "Os mandamentos valem mais que ouro refinado.",
+          "interpretation": "A comparação afirma estima pela instrução em contexto no qual outros a desrespeitam.",
+          "limit": "Não vender obediência como mecanismo de lucro."
+        },
+        {
+          "verse": 128,
+          "observation": "Os preceitos reconhecidos como retos orientam recusa da falsidade.",
+          "interpretation": "O amor pela orientação divina esclarece quais caminhos o servo decide rejeitar.",
+          "limit": "Não inferir desprezo a pessoas por discordância."
+        },
+        {
+          "verse": 129,
+          "observation": "O caráter admirável dos testemunhos motiva sua guarda.",
+          "interpretation": "A obediência aparece como resposta à percepção de valor, não uma obrigação sem sentido.",
+          "limit": "O espanto não dispensa atenção ao contexto."
+        },
+        {
+          "verse": 130,
+          "observation": "A abertura da palavra concede luz aos simples.",
+          "interpretation": "O entendimento é acessível a quem aprende, sem exigir distinção social ou cultivo da própria imagem.",
+          "limit": "A simplicidade não é elogio à negligência intelectual."
+        },
+        {
+          "verse": 131,
+          "observation": "A aspiração pelos mandamentos é figurada pelo fôlego.",
+          "interpretation": "O corpo expressa um desejo intenso por orientação, semelhante à necessidade de respirar.",
+          "limit": "Não impor uma experiência física em oração."
+        },
+        {
+          "verse": 132,
+          "observation": "O favor é pedido conforme o trato de Deus com quem o ama.",
+          "interpretation": "O servo apela a um caráter conhecido e a uma prática de misericórdia, não a um privilégio privado.",
+          "limit": "O amor humano não compra o olhar divino."
+        },
+        {
+          "verse": 133,
+          "observation": "Firmar passos e não ser dominado pelo mal são pedidos unidos.",
+          "interpretation": "A direção positiva da palavra é a alternativa buscada ao senhorio da iniquidade.",
+          "limit": "A metáfora não faz de toda tentação um domínio já consumado."
+        },
+        {
+          "verse": 134,
+          "observation": "O livramento da opressão abriria espaço para a guarda.",
+          "interpretation": "O servo pede liberdade concreta para praticar os preceitos sem a pressão que o ameaça.",
+          "limit": "Não dizer que pessoas oprimidas sejam incapazes de toda fidelidade."
+        },
+        {
+          "verse": 135,
+          "observation": "O brilho do rosto traduz pedido de favor e ensino.",
+          "interpretation": "A proximidade pessoal com Deus dá sentido ao aprendizado procurado pelo servo.",
+          "limit": "A imagem não exige visão facial literal."
+        },
+        {
+          "verse": 136,
+          "observation": "As lágrimas respondem ao abandono da instrução.",
+          "interpretation": "A dor pela desobediência ocupa o lugar de satisfação vingativa diante da falha alheia.",
+          "limit": "Não transformar a lágrima em controle dos outros."
+        },
+        {
+          "verse": 137,
+          "observation": "A justiça do Senhor é reconhecida nos seus juízos.",
+          "interpretation": "O poema relaciona a retidão do julgamento ao caráter de quem julga.",
+          "limit": "Não presumir que todo juízo humano represente o divino."
+        },
+        {
+          "verse": 138,
+          "observation": "Testemunhos são estabelecidos com justiça e fidelidade.",
+          "interpretation": "A confiabilidade da orientação repousa em Deus, não no prestígio do mensageiro.",
+          "limit": "Não aplicar essa qualidade a toda opinião religiosa."
+        },
+        {
+          "verse": 139,
+          "observation": "O zelo do servo responde ao esquecimento adversário.",
+          "interpretation": "O contraste expõe o peso que a palavra tem para ele quando outros a negligenciam.",
+          "limit": "O zelo não autoriza violência ou imposição."
+        },
+        {
+          "verse": 140,
+          "observation": "A palavra provada é objeto de amor do servo.",
+          "interpretation": "A imagem de pureza exprime confiança na firmeza do que recebeu, não ausência de exame.",
+          "limit": "Não transformar prova poética em método laboratorial."
+        },
+        {
+          "verse": 141,
+          "observation": "Pequenez e desprezo não eliminam a memória dos preceitos.",
+          "interpretation": "A falta de prestígio social torna mais visível a diferença entre quem avalia o servo e quem o orienta.",
+          "limit": "Ausência de status não é prova automática de justiça."
+        },
+        {
+          "verse": 142,
+          "observation": "Justiça duradoura se associa à verdade da instrução.",
+          "interpretation": "O presente incerto é avaliado diante de uma medida divina que o poema não considera descartável.",
+          "limit": "Não confundir convicção com licença para má interpretação."
+        },
+        {
+          "verse": 143,
+          "observation": "Angústia encontra o servo, mas não extingue seu prazer.",
+          "interpretation": "O verso admite a coexistência de dores reais e alegria na instrução divina.",
+          "limit": "Não exigir que a alegria apague o sofrimento."
+        },
+        {
+          "verse": 144,
+          "observation": "Testemunhos permanentes sustentam pedido de compreensão e vida.",
+          "interpretation": "O servo liga entendimento ao florescimento de sua existência, não à mera informação.",
+          "limit": "O verso não oferece fórmula para viver indefinidamente."
+        },
+        {
+          "verse": 145,
+          "observation": "O clamor inteiro pede resposta e visa à obediência.",
+          "interpretation": "A resposta esperada fortalecerá o compromisso, em vez de transformar oração em cobrança por mérito.",
+          "limit": "Não presumir que o pedido possa controlar Deus."
+        },
+        {
+          "verse": 146,
+          "observation": "O clamor por salvação acompanha o propósito de guardar.",
+          "interpretation": "O livramento é buscado com finalidade moral; o servo deseja viver como ouvinte de Deus.",
+          "limit": "Não fazer desse propósito uma condição para socorrer aflitos."
+        },
+        {
+          "verse": 147,
+          "observation": "O orante se adianta à aurora com súplica e esperança.",
+          "interpretation": "A antecipação retrata persistência em meio à urgência, não excelência medida pelo horário.",
+          "limit": "Não instituir uma hora de oração compulsória."
+        },
+        {
+          "verse": 148,
+          "observation": "Os olhos permanecem atentos antes das vigílias da noite.",
+          "interpretation": "A palavra ocupa o pensamento tanto durante a espera noturna quanto no clamor matutino.",
+          "limit": "Não elogiar privação de sono como sinal de fé."
+        },
+        {
+          "verse": 149,
+          "observation": "O amor leal fundamenta o pedido para que a voz seja ouvida.",
+          "interpretation": "O juízo justo é invocado como fundamento de renovação, sem opor justiça e cuidado.",
+          "limit": "Não reduzir ouvir a obter exatamente o que se pediu."
+        },
+        {
+          "verse": 150,
+          "observation": "Quem segue maquinações está perto, mas longe da lei.",
+          "interpretation": "A proximidade física dos perseguidores contrasta com a distância moral que o salmista identifica.",
+          "limit": "Não confundir divergência legítima com perseguição."
+        },
+        {
+          "verse": 151,
+          "observation": "A proximidade do Senhor responde à ameaça próxima.",
+          "interpretation": "O orante nomeia uma presença mais decisiva do que a dos adversários e lembra a verdade dos mandamentos.",
+          "limit": "A presença não significa afastamento imediato dos adversários."
+        },
+        {
+          "verse": 152,
+          "observation": "Os testemunhos conhecidos desde antes têm base permanente.",
+          "interpretation": "A memória longa do servo reforça sua confiança em algo que precede a crise atual.",
+          "limit": "Não identificar a origem exata de todos os textos por este verso."
+        },
+        {
+          "verse": 153,
+          "observation": "A aflição é apresentada ao Senhor junto ao pedido de livramento.",
+          "interpretation": "O orante oferece sua atenção constante à instrução como parte de um relacionamento em que pede justiça.",
+          "limit": "O livramento não é remuneração obrigatória pela memória."
+        },
+        {
+          "verse": 154,
+          "observation": "A defesa da causa é associada a resgatar e reanimar.",
+          "interpretation": "A imagem jurídica abre espaço para apelar a Deus quando o servo não pode defender-se plenamente.",
+          "limit": "Não transformar toda divergência em processo literal."
+        },
+        {
+          "verse": 155,
+          "observation": "O afastamento da salvação corresponde à recusa de procurar.",
+          "interpretation": "A distância denunciada é moral: os perversos não desejam a direção dos decretos.",
+          "limit": "Não afirmar impossibilidade de arrependimento a quem mudou de caminho."
+        },
+        {
+          "verse": 156,
+          "observation": "A abundância da compaixão motiva pedido de vida.",
+          "interpretation": "O juízo divino pode reanimar quem pede misericórdia, em vez de ser visto apenas como punição.",
+          "limit": "Não impor ao verso um esquema retributivo imediato."
+        },
+        {
+          "verse": 157,
+          "observation": "Muitos perseguidores não provocam afastamento dos testemunhos.",
+          "interpretation": "O contraste não minimiza a multidão hostil; mostra uma fidelidade que persiste apesar do número.",
+          "limit": "Não fazer da quantidade de oposição prova de acerto."
+        },
+        {
+          "verse": 158,
+          "observation": "O servo se entristece com pessoas que agem com deslealdade.",
+          "interpretation": "A reação moral repousa no fato de elas não guardarem a palavra, não apenas na ofensa pessoal.",
+          "limit": "Evitar usar tristeza como motivo para vingança."
+        },
+        {
+          "verse": 159,
+          "observation": "Amar os preceitos é confessado enquanto se pede renovação.",
+          "interpretation": "O servo não apresenta seu amor como autossuficiente; a vida pedida vem do amor leal de Deus.",
+          "limit": "O apreço não compra uma resposta."
+        },
+        {
+          "verse": 160,
+          "observation": "A verdade abrange a palavra e a duração de seus juízos.",
+          "interpretation": "O fechamento da estrofe destaca a confiabilidade da orientação divina em um todo, além de uma promessa isolada.",
+          "limit": "Não eliminar a diversidade de funções dos textos bíblicos."
+        },
+        {
+          "verse": 161,
+          "observation": "A perseguição dos poderosos contrasta com reverência pela palavra.",
+          "interpretation": "O que mais pesa no coração do servo não é a hierarquia dos perseguidores, mas a autoridade divina.",
+          "limit": "Não recomendar desprezo a toda autoridade humana."
+        },
+        {
+          "verse": 162,
+          "observation": "O orante compara sua alegria à de quem encontra grande ganho.",
+          "interpretation": "O achado figura surpresa e valor: a promessa permanece motivo de alegria mesmo sob perseguição.",
+          "limit": "A comparação não incentiva saque ou violência."
+        },
+        {
+          "verse": 163,
+          "observation": "A recusa da falsidade aparece ao lado do amor pela lei.",
+          "interpretation": "A aversão ética se entende à luz daquilo que sustenta e forma positivamente o servo.",
+          "limit": "Não trocar rejeição da mentira por ódio a pessoas."
+        },
+        {
+          "verse": 164,
+          "observation": "O louvor sete vezes expressa atenção repetida no dia.",
+          "interpretation": "A referência concentra na regularidade a gratidão pelos juízos justos, sem focar a contabilidade do ritual.",
+          "limit": "Não apresentar o número como quota obrigatória."
+        },
+        {
+          "verse": 165,
+          "observation": "A paz dos que amam a lei é estabilidade no caminho.",
+          "interpretation": "O orante fala de orientação firme, coerente com outras estrofes em que a mesma pessoa sofre opressão.",
+          "limit": "Não prometer que nunca haverá aflição ou tropeço literal."
+        },
+        {
+          "verse": 166,
+          "observation": "A espera pelo livramento convive com guardar mandamentos.",
+          "interpretation": "A esperança não suspende a prática; ambas ocupam o presente antes de qualquer socorro visível.",
+          "limit": "Não confundir confiança com exigir pagamento por obras."
+        },
+        {
+          "verse": 167,
+          "observation": "Guardar com a alma acompanha amor intenso pelos testemunhos.",
+          "interpretation": "A fidelidade do servo envolve a pessoa inteira, não só cumprimento mínimo e externo.",
+          "limit": "O grau de emoção não é medida de integridade alheia."
+        },
+        {
+          "verse": 168,
+          "observation": "A guarda dos preceitos é vivida perante Deus.",
+          "interpretation": "O conhecimento divino dos caminhos oferece horizonte para uma obediência que não depende de espectadores.",
+          "limit": "Não tratar o olhar divino apenas como ameaça."
+        },
+        {
+          "verse": 169,
+          "observation": "O clamor é apresentado com pedido de discernimento.",
+          "interpretation": "O servo chega ao final do poema como aprendiz, pedindo inteligência orientada pela palavra.",
+          "limit": "Não supor que experiência longa dispense ensino."
+        },
+        {
+          "verse": 170,
+          "observation": "A súplica é apresentada com pedido de resgate.",
+          "interpretation": "O pedido paralelo ao anterior distingue entender o caminho e receber livramento em uma crise concreta.",
+          "limit": "Não reduzir o resgate a informação intelectual."
+        },
+        {
+          "verse": 171,
+          "observation": "Os lábios louvam porque Deus instrui.",
+          "interpretation": "A resposta da aprendizagem é gratidão expressa, não apenas acúmulo de proposições.",
+          "limit": "Não exigir que todo louvor tenha forma pública."
+        },
+        {
+          "verse": 172,
+          "observation": "A língua canta a palavra justa de Deus.",
+          "interpretation": "O conteúdo do canto é dado pela retidão dos mandamentos, em continuidade com a instrução recebida.",
+          "limit": "Não reduzir o canto a mero ornamento do texto."
+        },
+        {
+          "verse": 173,
+          "observation": "O servo pede a mão de Deus após escolher seus preceitos.",
+          "interpretation": "A decisão humana não substitui a ajuda divina; a oração reúne ação e dependência.",
+          "limit": "Não usar a escolha dos preceitos para exigir um milagre."
+        },
+        {
+          "verse": 174,
+          "observation": "O desejo de salvação convive com prazer na instrução.",
+          "interpretation": "O orante ama a lei sem tomar seu prazer como equivalente a ter recebido todo o livramento.",
+          "limit": "Não supor que espera e contentamento se excluem."
+        },
+        {
+          "verse": 175,
+          "observation": "A vida pedida tem por finalidade louvar, com auxílio dos juízos.",
+          "interpretation": "O servo interpreta a sobrevivência como ocasião de adoração e necessidade de direção justa.",
+          "limit": "Não tratar sofrimento como incapacidade de louvar."
+        },
+        {
+          "verse": 176,
+          "observation": "A ovelha perdida encerra o canto sem apagar a lembrança.",
+          "interpretation": "O mesmo servo que ama a instrução reconhece que se perdeu e depende de que Deus o procure.",
+          "limit": "Não ocultar a vulnerabilidade final para preservar uma imagem de perfeição."
+        }
+      ]
+    }
+  }
+}

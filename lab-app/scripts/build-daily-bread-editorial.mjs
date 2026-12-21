@@ -8,6 +8,9 @@ for (const [bookId, filename] of [[1, "genesis-1-exposition.json"], [19, "psalm-
   if (!original) throw Error(`Missing editorial record for ${bookId}:1`);
   original.study = { ...original.study, ...supplement };
 }
+const psalm119 = JSON.parse(readFileSync(new URL("./sql/seeds/psalm-119-study.json", import.meta.url), "utf8"));
+if(psalm119.book_id!==19||psalm119.chapter_number!==119||records.some(row=>row.book_id===19&&row.chapter_number===119))throw Error("Conflicting Psalm 119 seed");
+records.push(psalm119);
 if (!records.length || !records.every(row => Number.isInteger(row.book_id) && row.book_id >= 1 && row.book_id <= 66 &&
   Number.isInteger(row.chapter_number) && row.chapter_number >= 1 && row.chapter_number <= 150 && validDailyBread(row.study, `${row.book_id}:${row.chapter_number}`))) {
   throw Error("Invalid editorial daily bread");

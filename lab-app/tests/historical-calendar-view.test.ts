@@ -14,6 +14,8 @@ it("exibe o roteiro, simula outra data e preserva o modo de leitura", async()=>{
   expect(host.querySelector("h1")?.textContent).toBe("Jornada Histórica 2027");
   expect(host.querySelector("li")?.textContent).toContain("Gênesis 1 · Salmos 1 · João 1");
   expect(host.textContent).toContain("Somente consulta");
+  expect(host.querySelectorAll(".historical-guide")).toHaveLength(31);
+  expect(host.querySelector(".historical-guide")?.textContent).toContain("Por que ler juntos?");
   const month=host.querySelector("select")!;
   const changeMonth=async(value:string)=>act(()=>{
    month.value=value;
@@ -23,6 +25,7 @@ it("exibe o roteiro, simula outra data e preserva o modo de leitura", async()=>{
   const psalmDay=host.querySelector('time[datetime="2027-04-29"]')?.closest("li");
   expect(psalmDay?.querySelector("small")?.textContent).toContain("Dia 119");
   expect(psalmDay?.querySelector("span")?.textContent).toBe("Salmos 119");
+  expect(psalmDay?.querySelector(".historical-guide")?.textContent).toContain("Por que ler sozinho?");
   await changeMonth("2027-12");
   expect(host.querySelector('time[datetime="2027-12-31"]')?.closest("li")?.textContent).toContain("Apocalipse 22");
   expect(host.textContent).toContain("Ester entre Esdras 6 e 7");

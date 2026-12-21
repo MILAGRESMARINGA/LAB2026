@@ -136,3 +136,15 @@ test("Day 1 editorial studies cover the actual ONBV verses of Genesis 1, Psalm 1
   assert.deepEqual(source.exposition.comments.map(comment=>comment.verse),expected);
  }
 });
+
+test("Day 119 editorial study covers all 22 stanzas and 176 actual ONBV verses",()=>{
+ const record=JSON.parse(readFileSync(new URL("../sql/seeds/psalm-119-study.json",import.meta.url),"utf8"));
+ const blocks=JSON.parse(readFileSync(new URL("../../public/bible/onbv/PSA.json",import.meta.url),"utf8"))[118];
+ const expected=[...new Set(blocks.flatMap(block=>block.parts.flatMap(part=>part.verse?[part.verse]:[])))];
+ assert.equal(record.book_id,19);
+ assert.equal(record.chapter_number,119);
+ assert.equal(validDailyBread(record.study,"19:119"),true);
+ assert.equal(validChapterExposition(record.study.exposition,"19:119",expected),true);
+ assert.equal(record.study.exposition.movements.length,22);
+ assert.equal(expected.length,176);
+});

@@ -2,7 +2,7 @@ import {BookOpen, Lightbulb} from "lucide-react";
 import {contextsForStage,historicalChapters,historicalPlan} from "../domain/historical-plan";
 import "./historical-day-guide.css";
 
-export type HistoricalGuideCard={context:string;connection:string};
+import {historicalCardForDay} from "../domain/historical-daily-cards";
 
 const milestoneMap:Record<string,string>={"11:12":"reinos","42:24":"jesus-atos","12:17":"reinos","12:19":"reinos","12:25":"exilio","23:40":"exilio","15:5":"persia","17:1":"persia"};
 
@@ -22,10 +22,11 @@ const questions:Record<string,string>={
  "66:22":"Quais imagens em Apocalipse 22 conversam com o jardim de Gênesis? O que mudou entre o início e a nova criação?"
 };
 
-export function HistoricalDayGuide({day,card}:{day:number;card?:HistoricalGuideCard}){
+export function HistoricalDayGuide({day}:{day:number}){
  const stage=Number.isInteger(day)?historicalPlan[day-1]:undefined;
  if(!stage)return null;
  const contexts=contextsForStage(stage);
+ const card=historicalCardForDay(stage.day);
  if(!card&&!contexts.length)return null;
  const references=historicalChapters(stage).map(c=>c.book+" "+c.chapter).join(" · ");
  return <details className="historical-guide">
@@ -33,8 +34,9 @@ export function HistoricalDayGuide({day,card}:{day:number;card?:HistoricalGuideC
   <div className="historical-guide-content">
    <p className="historical-guide-reference">{references}</p>
    {card&&<>
+    <p className="historical-guide-reference"><strong>{card.section}</strong></p>
     <p className="historical-guide-label">Onde estamos?</p><p>{card.context}</p>
-    <p className="historical-guide-label">{stage.day===119?"Por que ler sozinho?":"Por que ler juntos?"}</p><p>{card.connection}</p>
+    <p className="historical-guide-label">{card.relation==="single"?"Por que ler sozinho?":"Por que ler juntos?"}</p><p>{card.connection}</p>
    </>}
    {contexts.map(context=><div key={context.chapterId}>
     <p className="historical-guide-label">{card?"Marco da história":"Onde estamos?"}</p>
