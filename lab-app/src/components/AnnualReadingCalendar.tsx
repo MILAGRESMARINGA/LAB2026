@@ -1,5 +1,7 @@
 import {useState} from "react";
-import {contextsForStage,DEFAULT_HISTORICAL_START,historicalChapters,historicalPlan,historicalReadingDate} from "../domain/historical-plan";
+import {DEFAULT_HISTORICAL_START,historicalChapters,historicalPlan,historicalReadingDate} from "../domain/historical-plan";
+import {historicalReadingMaps,HistoricalReadingMaps} from "./HistoricalReadingMaps";
+import {HistoricalDayGuide} from "./HistoricalDayGuide";
 import {useAppearance} from "./Appearance";
 import "./annual-reading-calendar.css";
 
@@ -11,6 +13,7 @@ export default function AnnualReadingCalendar(){
  const [start,setStart]=useState(DEFAULT_HISTORICAL_START);
  const [month,setMonth]=useState(DEFAULT_HISTORICAL_START.slice(0,7));
  const appearance=useAppearance();
+ const initialMap=typeof window==="undefined"?undefined:historicalReadingMaps.find(item=>"#mapa-"+item.id===window.location.hash)?.id;
  const first=historicalReadingDate(start,1);
  const last=historicalReadingDate(start,historicalPlan.length);
  const dated=first&&last?historicalPlan.map(stage=>({stage,date:historicalReadingDate(start,stage.day)!})):[];
@@ -22,6 +25,7 @@ export default function AnnualReadingCalendar(){
    <h1 id="annual-calendar-title">Jornada Histórica 2027</h1>
    <p>365 etapas, 66 livros e 1.189 capítulos. Acompanhe o calendário de janeiro ou simule a trilha a partir da data de início do seu grupo.</p>
    <p><strong>Somente consulta.</strong> Simular outra data não inicia uma jornada, não registra leituras e não altera XP ou vidas.</p>
+   <a href="#mapas-da-jornada">Ver os mapas ilustrados</a>
    <div className="annual-calendar-filters">
     <label>Data de início <input type="date" min="2027-01-01" max="2099-12-31" value={start} onChange={event=>{
      setStart(event.target.value);
@@ -37,16 +41,11 @@ export default function AnnualReadingCalendar(){
      <div><time dateTime={date.toISOString().slice(0,10)}>{dayFormat.format(date)}</time><small> · Dia {stage.day}</small></div>
      <div>
       <span>{historicalChapters(stage).map(c=>c.book+" "+c.chapter).join(" · ")}</span>
-      {contextsForStage(stage).map(context=><details key={context.chapterId} className="annual-context">
-       <summary>{context.label}</summary>
-       {"visual" in context&&context.visual&&<div className="annual-context-visual" aria-label="Guia visual">
-        {context.visual.map(label=><span key={label}>{label}</span>)}
-       </div>}
-       <p>{context.body}</p>
-      </details>)}
+      <HistoricalDayGuide day={stage.day}/>
      </div>
     </li>)}
    </ol>}
   </section>
+  <div id="mapas-da-jornada" className="annual-maps"><HistoricalReadingMaps initialMap={initialMap} anchorLinks/></div>
  </main>;
 }

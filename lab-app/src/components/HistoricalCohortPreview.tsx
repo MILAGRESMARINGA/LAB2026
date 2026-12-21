@@ -1,9 +1,10 @@
 import {useEffect,useState} from "react";
 import {CHAPTERS} from "../domain/canon";
-import {historicalPlan,contextsForStage} from "../domain/historical-plan";
+import {historicalPlan} from "../domain/historical-plan";
 import {cohortRpc,type AuthCohort,type CohortReply} from "../features/historical-cohort-preview";
-import {OPEN_BIBLE_TITLE,readOpenBibleVerses} from "../features/open-bible";
-import edition from "../data/onbv.json";
+import {HistoricalDayGuide} from "./HistoricalDayGuide";
+import {BibleReader} from "./BibleReader";
+import {getBibleProjectVideoForChapter} from "../domain/bibleproject";
 
 const messages:Record<string,string>={
  reader_disabled:"As operações estão desativadas neste banco.",
@@ -14,6 +15,8 @@ const messages:Record<string,string>={
  stage_locked:"A próxima etapa ainda não foi liberada.",
  stage_wait:"A etapa seguinte ainda não foi liberada.",
  enrollment_terminal:"Esta tentativa já encerrou.",
+ chapter_out_of_order:"A leitura mudou. Atualize a etapa para ver o próximo capítulo.",
+ open_chapter_first:"Reabra o capítulo antes de confirmar sua leitura.",
  enrollment_required:"Entre na turma para começar.",
  feature_disabled:"As operações estão desativadas neste banco.",
 };
@@ -24,7 +27,7 @@ export default function HistoricalCohortPreview({gcId,gcName,canCreate,onBack}:{
  const [items,setItems]=useState<AuthCohort[]>();
  const [selection,select]=useState<string>();
  const [snapshot,setSnapshot]=useState<CohortReply>();
- const [reading,setReading]=useState<{id:string;stage:number;verses:Awaited<ReturnType<typeof readOpenBibleVerses>>;eligible?:string|null}>();
+ const [reading,setReading]=useState<{id:string;stage:number;eligible?:string|null}>();
  const [name,setName]=useState("");
  const [busy,setBusy]=useState(false);
  const [error,setError]=useState("");
@@ -33,6 +36,9 @@ export default function HistoricalCohortPreview({gcId,gcName,canCreate,onBack}:{
  const active=items?.find(item=>item.id===selection);
  const chapter=CHAPTERS.find(reference=>reference.id===snapshot?.next_chapter_id);
  const stage=snapshot?.enrollment?.stage_number;
+ const stagePlan=stage?historicalPlan[stage-1]:undefined;
+ const readingChapter=reading?CHAPTERS.find(reference=>reference.id===reading.id):undefined;
+ const panorama=readingChapter?getBibleProjectVideoForChapter(readingChapter.book,readingChapter.chapter):null;
  useEffect(()=>{
   let alive=true;
   void cohortRpc<AuthCohort[]>("list",{p_gc_id:gcId}).then(rows=>{if(alive)setItems(rows)})
@@ -66,9 +72,7 @@ export default function HistoricalCohortPreview({gcId,gcName,canCreate,onBack}:{
   if(!selection||!chapter||!stage)return;
   const result=await cohortRpc<CohortReply>("begin_chapter",{p_cohort_id:selection,p_stage:stage,p_chapter_id:chapter.id});
   if(result.code!=="reading_open"){setError(messages[result.code]??"O servidor não liberou este capítulo.");setRevision(value=>value+1);return}
-  const verses=await readOpenBibleVerses(Number(chapter.id.split(":")[0])-1,chapter.chapter);
-  if(!verses.length)throw Error("Capítulo indisponível.");
-  setReading({id:chapter.id,stage,verses,eligible:result.eligible_at});
+  setReading({id:chapter.id,stage,eligible:result.eligible_at});
  }
  async function confirm(){
   if(!selection||!reading)return;
@@ -78,7 +82,7 @@ export default function HistoricalCohortPreview({gcId,gcName,canCreate,onBack}:{
    setStatus(result.earned_cohort_xp?"Etapa confirmada: +"+result.earned_cohort_xp+" XP no registro desta turma.":"Capítulo confirmado.");
   }else{
    setError(messages[result.code]??"O servidor não confirmou este capítulo.");
-   if(result.code==="enrollment_terminal"){setReading(undefined);setRevision(value=>value+1)}
+   if(["enrollment_terminal","chapter_out_of_order","stage_locked","open_chapter_first","reader_disabled"].includes(result.code)){setReading(undefined);setRevision(value=>value+1)}
   }
  }
  return <section className="cup reading-community groups-workspace" aria-label="Turmas em homologação">
@@ -89,7 +93,8 @@ export default function HistoricalCohortPreview({gcId,gcName,canCreate,onBack}:{
   {status&&<p role="status">{status}</p>}
   {!selection?<>
    {canCreate&&<form className="cup-stack" onSubmit={event=>{event.preventDefault();void perform(async()=>{
-    await cohortRpc("create",{p_gc_id:gcId,p_title:name.trim()});
+    const result=await cohortRpc<CohortReply>("create",{p_gc_id:gcId,p_title:name.trim()});
+    if(result.code==="reader_disabled"||result.code==="feature_disabled"){setError(messages[result.code]);return}
     setName("");setRevision(value=>value+1);
    })}}>
     <label>Nome da turma<input value={name} onChange={event=>setName(event.target.value)} minLength={2} maxLength={100} required/></label>
@@ -106,16 +111,18 @@ export default function HistoricalCohortPreview({gcId,gcName,canCreate,onBack}:{
   </>:<>
    {snapshot?.enrollment&&<p>Dia {snapshot.enrollment.stage_number} · {snapshot.enrollment.completed_stages}/365 etapas · {snapshot.enrollment.cohort_xp} XP na turma · {labels[snapshot.enrollment.participation]}</p>}
    {typeof snapshot?.remaining_lives==="number"&&<p>{snapshot.remaining_lives}/3 vidas no mês aplicável ({snapshot.life_month?.slice(0,7)}).</p>}
-   {snapshot&&snapshot.code!=="ready"&&<p>{messages[snapshot.code]??"Confira a situação da sua tentativa."} {snapshot.eligible_at?date(snapshot.eligible_at):""}</p>}
+   {snapshot?.enrollment?.participation==="completed"?<p role="status">Bíblia concluída! Seu resultado ficou registrado nesta turma.</p>:
+    snapshot&&snapshot.code!=="ready"&&<p>{messages[snapshot.code]??"Confira a situação da sua tentativa."} {snapshot.eligible_at?date(snapshot.eligible_at):""}</p>}
    <button type="button" disabled={busy} onClick={()=>setRevision(value=>value+1)}>Atualizar etapa</button>
-   {stage&&historicalPlan[stage-1]&&contextsForStage(historicalPlan[stage-1]).map(context=><details key={context.chapterId}><summary>{context.label}</summary><p>{context.body}</p></details>)}
+   {stagePlan&&<HistoricalDayGuide day={stagePlan.day}/>}
    {chapter&&snapshot?.code==="ready"&&!reading&&<button type="button" className="cup-primary" disabled={busy} onClick={()=>void perform(open)}>Abrir {chapter.book} {chapter.chapter}</button>}
-   {reading&&<article className="community-card" aria-label="Capítulo em leitura">
-    <h2>{CHAPTERS.find(item=>item.id===reading.id)?.book} {reading.id.split(":")[1]}</h2>
-    <p>{OPEN_BIBLE_TITLE} · <a href={edition.licenseUrl}>Licença</a> · <a href="/sobre">Créditos</a></p>
-    {reading.verses.map((verse,index)=><p key={verse.number+"-"+index}><sup>{verse.number}</sup> {verse.text}</p>)}
+   {reading&&readingChapter&&<article className="community-card" aria-label="Capítulo em leitura">
+    <h2>{readingChapter.book} {readingChapter.chapter}</h2>
+    {panorama&&<p><a href={panorama.url} target="_blank" rel="noreferrer">Panorama · {panorama.title}</a> · Opcional, sem XP na homologação.</p>}
     {reading.eligible&&<p>Confirmação validada pelo servidor a partir de {date(reading.eligible)}.</p>}
-    <button type="button" className="cup-primary" disabled={busy} onClick={()=>void perform(confirm)}>Confirmar capítulo</button>
+    <BibleReader key={reading.id} chapterId={reading.id} journeyMode busy={busy}
+     flameDays={Math.max(0,snapshot?.enrollment?.completed_stages??0)}
+     onConfirm={()=>void perform(confirm)}/>
     <button type="button" disabled={busy} onClick={()=>setReading(undefined)}>Fechar capítulo</button>
    </article>}
   </>}

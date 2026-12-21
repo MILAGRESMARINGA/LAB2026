@@ -4,15 +4,23 @@ import {createRoot} from "react-dom/client";
 import {expect,it,vi} from "vitest";
 import HistoricalCohortPreview from "../src/components/HistoricalCohortPreview";
 import {cohortRpc} from "../src/features/historical-cohort-preview";
+import {loadDailyBread} from "../src/features/daily-bread";
 
 vi.mock("../src/features/historical-cohort-preview",()=>({cohortRpc:vi.fn()}));
-vi.mock("../src/features/open-bible",()=>({
- OPEN_BIBLE_TITLE:"Edição de teste",
- readOpenBibleVerses:vi.fn(async()=>[{number:1,text:"Texto do capítulo de teste"}])
-}));
+vi.mock("../src/lib/supabase",()=>({supabase:null}));
+vi.mock("../src/features/open-bible",async(importOriginal)=>{
+ const original=await importOriginal<typeof import("../src/features/open-bible")>();
+ return {...original,readOpenBibleVerses:vi.fn(async()=>[{number:1,text:"Texto do capítulo de teste"}])};
+});
+vi.mock("../src/features/daily-bread",()=>({loadDailyBread:vi.fn(async()=>({kind:"provider-unavailable"}))}));
 
 it("na interface autenticada, obedece ao capítulo e aos resultados do servidor",async()=>{
  vi.stubGlobal("IS_REACT_ACT_ENVIRONMENT",true);
+ const proto=HTMLDialogElement.prototype;
+ const show=Object.getOwnPropertyDescriptor(proto,"showModal");
+ const close=Object.getOwnPropertyDescriptor(proto,"close");
+ Object.defineProperty(proto,"showModal",{configurable:true,value:function(this:HTMLDialogElement){this.open=true;}});
+ Object.defineProperty(proto,"close",{configurable:true,value:function(this:HTMLDialogElement){this.open=false;}});
  const setup={stage_number:1,completed_stages:0,cohort_xp:0,participation:"active"};
  let enrollment:typeof setup|null=null;
  let chapter="1:1";
@@ -45,14 +53,27 @@ it("na interface autenticada, obedece ao capítulo e aos resultados do servidor"
   await click("Entrar no Dia 1 com 0 XP na turma");
   await click("Abrir Gênesis 1");
   expect(host.textContent).toContain("Texto do capítulo de teste");
-  await click("Confirmar capítulo");
+  const link=host.querySelector<HTMLAnchorElement>('a[href="https://bibleproject.com/pt-br/videos/genesis-1-11/"]');
+  expect(link?.textContent).toContain("Panorama · Gênesis 1–11");
+  expect(host.textContent).not.toContain("CONCLUÍ A LEITURA");
+  expect(confirmed).toBe(0);
+  await click("Estudo do capítulo");
+  expect(vi.mocked(loadDailyBread)).toHaveBeenCalledWith("1:1",expect.any(AbortSignal));
+  expect(host.textContent).toContain("Pão Diário · Gênesis 1");
+  await click("Voltar à leitura");
+  const passage=host.querySelector("#bible-chapter-text");
+  expect(passage).not.toBeNull();
+  await act(async()=>passage!.dispatchEvent(new Event("scroll",{bubbles:true})));
+  await click("CONCLUÍ A LEITURA");
   expect(host.querySelector('[role="alert"]')?.textContent).toContain("tempo mínimo");
-  await click("Confirmar capítulo");
+  await click("CONCLUÍ A LEITURA");
   expect(host.textContent).toContain("Abrir Salmos 1");
   expect(host.textContent).not.toContain("Texto do capítulo de teste");
  }finally{
   await act(async()=>root.unmount());
   host.remove();
+  if(show)Object.defineProperty(proto,"showModal",show);else Reflect.deleteProperty(proto,"showModal");
+  if(close)Object.defineProperty(proto,"close",close);else Reflect.deleteProperty(proto,"close");
   vi.unstubAllGlobals();
  }
 });
