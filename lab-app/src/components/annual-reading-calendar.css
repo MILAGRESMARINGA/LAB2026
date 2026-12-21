@@ -1,0 +1,14 @@
+.annual-calendar{--cal-bg:#13242d;--cal-card:#1b3039;--cal-ink:#f1f7f4;--cal-link:#a4f4dc;--cal-line:#49636a;min-height:100dvh;background:var(--cal-bg);color:var(--cal-ink);padding:clamp(1rem,4vw,2rem)}
+.annual-calendar[data-theme=day]{--cal-bg:#edf5f2;--cal-card:#fff;--cal-ink:#182e32;--cal-link:#005347;--cal-line:#77918b}
+.annual-calendar header,.annual-calendar section{max-width:44rem;margin-inline:auto}
+.annual-calendar header{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1rem}
+.annual-calendar header a{color:var(--cal-link)}
+.annual-calendar section{padding:clamp(1rem,4vw,1.75rem);border:1px solid var(--cal-line);border-radius:1rem;background:var(--cal-card)}
+.annual-calendar h1{margin:0;font-size:clamp(1.45rem,5vw,2.1rem)}
+.annual-calendar p{line-height:1.55;margin:1rem 0}
+.annual-calendar label{display:flex;align-items:center;flex-wrap:wrap;gap:.65rem;font-weight:700}
+.annual-calendar select{min-height:44px;padding:.4rem .65rem;color:var(--cal-ink);background:var(--cal-card);border:1px solid var(--cal-line);border-radius:.5rem;font:inherit;max-width:100%}
+.annual-calendar-days{list-style:none;padding:0;margin:1rem 0 0}
+.annual-calendar-days li{display:grid;grid-template-columns:minmax(0,9rem) minmax(0,1fr);gap:.65rem;border-top:1px solid var(--cal-line);padding:.75rem 0;line-height:1.45}
+.annual-calendar-days time{font-weight:700}
+@media(max-width:480px){.annual-calendar-days li{grid-template-columns:minmax(0,1fr);gap:.25rem}}
