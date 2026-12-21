@@ -121,3 +121,18 @@ test("blocks a future chapter before accessing even a cached study",async()=>{
  assert.equal(denied.status,403);
  assert.deepEqual(calls,[]);
 });
+
+test("Day 1 editorial studies cover the actual ONBV verses of Genesis 1, Psalm 1 and John 1",()=>{
+ const seeds=JSON.parse(readFileSync(new URL("../sql/seeds/daily-bread-editorial.json",import.meta.url),"utf8"));
+ for(const [book,id,file] of [
+  ["GEN","1:1","genesis-1-exposition.json"],["PSA","19:1","psalm-1-exposition.json"],["JHN","43:1","john-1-exposition.json"],
+ ]){
+  const [blocks]=JSON.parse(readFileSync(new URL(`../../public/bible/onbv/${book}.json`,import.meta.url),"utf8"));
+  const expected=[...new Set(blocks.flatMap(block=>block.parts.flatMap(part=>part.verse?[part.verse]:[])))];
+  const record=seeds.find(row=>`${row.book_id}:${row.chapter_number}`===id);
+  const source=JSON.parse(readFileSync(new URL(`../sql/seeds/${file}`,import.meta.url),"utf8"));
+  assert.equal(validDailyBread({...record.study,...source},id),true);
+  assert.equal(validChapterExposition(source.exposition,id,expected),true);
+  assert.deepEqual(source.exposition.comments.map(comment=>comment.verse),expected);
+ }
+});

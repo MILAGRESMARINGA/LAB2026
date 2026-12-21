@@ -289,3 +289,99 @@ test("disposable Postgres confirms 1,189 ordered chapters over all 365 staged da
   await db.close();
  }
 });
+
+const studySql=readFileSync(new URL("../../supabase/migrations/20261221193422_historical_reader_study_release.sql",import.meta.url),"utf8");
+const legacyStudySql=readFileSync(new URL("../../supabase/migrations/20261218000400_restrict_reader_to_journey.sql",import.meta.url),"utf8");
+const originalReleaseFunctions=legacyStudySql.split('DROP POLICY "Read complete daily bread"')[0];
+
+test("study adapter changes only release lookup and keeps the existing identity and service boundaries",()=>{
+ const replaced=studySql.slice(studySql.indexOf("CREATE OR REPLACE FUNCTION public.lab_released_chapters_for"),studySql.lastIndexOf("commit;")).trim();
+ const original=originalReleaseFunctions.slice(originalReleaseFunctions.indexOf("CREATE FUNCTION public.lab_released_chapters_for"),originalReleaseFunctions.indexOf("CREATE FUNCTION public.lab_reader_chapters()")).trim();
+ assert.equal(replaced.replace("CREATE OR REPLACE FUNCTION","CREATE FUNCTION").replace("\n UNION\n SELECT p.chapter_id FROM lab_cup.historical_reader_study_chapters(p_user) p;",";"),original);
+ assert.match(studySql,/revoke all on function lab_cup\.historical_reader_study_chapters\(uuid\) from public,anon,authenticated,service_role;/);
+ assert.doesNotMatch(studySql,/update lab_cup\.reading_cohort_reader_release/);
+});
+
+test("historical Pão Diário uses own server-opened or confirmed chapters alongside unchanged V1 access", {
+ skip:!pglite&&"Set LAB_COHORT_PGLITE_MODULE to installed @electric-sql/pglite dist/index.js"
+},async()=>{
+ const {PGlite}=await import(pglite);
+ const db=new PGlite();
+ try{
+  await db.exec(baseSchema);
+  await db.exec(`
+   create role service_role;
+   create table public.lab_bible_verses(edition text,chapter_id text,verse_text text);
+   create table public.lab_game_runs(id uuid,user_id uuid,status text,started_on date,completed_days int);
+   create table public.lab_game_chapter_checks(run_id uuid,chapter_id text);
+   create table public.lab_game_plan_chapters(version int,day_number int,chapter_id text);
+   create table public.lab_v2_runs(id uuid,user_id uuid,status text,plan_length int);
+   create table public.lab_v2_stages(run_id uuid,day_number int,activated_at timestamptz,completed_at timestamptz,transitioned_at timestamptz);
+   create table public.lab_v2_chapter_checks(run_id uuid,chapter_id text);
+   create table public.lab_v2_plan_chapters(plan_length int,day_number int,chapter_id text);
+   create table public.chapter_daily_bread(chapter_id text primary key,study jsonb);
+   alter table public.chapter_daily_bread enable row level security;
+   grant select on public.chapter_daily_bread to authenticated;
+  `);
+  await db.exec(actualMinDuration);
+  await db.exec(sql);
+  await db.exec(readerSql);
+  await db.exec(originalReleaseFunctions);
+  // Match the existing cache policy, which delegates to the authenticated wrapper.
+  await db.exec(`create policy "Read released daily bread" on public.chapter_daily_bread for select to authenticated
+   using (study is not null and chapter_id in (select chapter_id from public.lab_reader_chapters()));`);
+  await db.exec(studySql);
+  const [genesis,psalm]=plan[0];
+  const legacyConfirmed="66:22";
+  const legacyRun="00000000-0000-4000-8000-000000000030";
+  await db.query("insert into public.lab_bible_verses select 'ALM1911',id,'Texto bíblico de teste' from unnest($1::text[]) as id",[[genesis,psalm]]);
+  await db.query("insert into public.chapter_daily_bread select id,'{}'::jsonb from unnest($1::text[]) as id",[[genesis,psalm,legacyConfirmed]]);
+  for(const actor of [actors.leader,actors.late,actors.outsider])await db.query("insert into auth.users(id) values($1)",[actor]);
+  await db.query("insert into public.reading_groups values($1,null)",[gc]);
+  await db.query("insert into public.reading_group_members values($1,$2,'leader'),($1,$3,'member')",[gc,actors.leader,actors.late]);
+  await db.query("insert into public.lab_game_runs values($1,$2,'completed',current_date,365)",[legacyRun,actors.late]);
+  await db.query("insert into public.lab_game_chapter_checks values($1,$2)",[legacyRun,legacyConfirmed]);
+  async function asReader(actor,query,params=[],role="authenticated"){
+   await db.exec("set role "+role);
+   await db.query("select set_config('request.jwt.claim.sub',$1,false)",[actors[actor]??""]);
+   try{return (await db.query(query,params)).rows;}
+   finally{await db.exec("reset role");}
+  }
+  const cache="select chapter_id from public.chapter_daily_bread order by chapter_id";
+  const list=async(actor)=> (await asReader(actor,cache)).map(r=>r.chapter_id);
+  assert.deepEqual(await list("late"),[legacyConfirmed]);
+  await db.exec("update lab_cup.reading_cohort_reader_release set enabled=true");
+  const cohort=(await asReader("leader","select public.lab_reading_cohort_create($1,$2) data",[gc,"Pão Diário"] ))[0].data;
+  await asReader("late","select public.lab_reading_cohort_join($1)",[cohort.id]);
+  assert.deepEqual(await list("late"),[legacyConfirmed]);
+  const open=(await asReader("late","select public.lab_reading_cohort_begin_chapter($1,1,$2) data",[cohort.id,genesis]))[0].data;
+  assert.equal(open.code,"reading_open");
+  assert.deepEqual(await list("late"),[genesis,legacyConfirmed]);
+  assert.deepEqual(await list("leader"),[]);
+  assert.deepEqual(await list("outsider"),[]);
+  assert.deepEqual((await asReader("leader","select chapter_id from public.lab_released_chapters_for($1) order by chapter_id",[actors.late],"service_role")).map(r=>r.chapter_id),[genesis,legacyConfirmed]);
+  await assert.rejects(asReader("leader","select chapter_id from public.lab_released_chapters_for($1)",[actors.late]),{code:"42501"});
+  await assert.rejects(asReader("leader","select chapter_id from lab_cup.historical_reader_study_chapters($1)",[actors.late]),{code:"42501"});
+
+  // Killing release immediately revokes the historical grant without affecting V1.
+  await db.exec("update lab_cup.reading_cohort_reader_release set enabled=false");
+  assert.deepEqual(await list("late"),[legacyConfirmed]);
+  await db.exec("update lab_cup.reading_cohort_reader_release set enabled=true");
+  await db.query("select set_config('request.jwt.claim.sub',$1,false)",[actors.late]);
+  const confirmed=(await db.query("select lab_cup.reading_cohort_chapter_step($1,1,$2,'confirm',$3) data",[cohort.id,genesis,open.eligible_at])).rows[0].data;
+  assert.equal(confirmed.code,"confirmed");
+  const nextAt=new Date(Date.parse(open.eligible_at)+1000).toISOString();
+  const next=(await db.query("select lab_cup.reading_cohort_chapter_step($1,1,$2,'begin',$3) data",[cohort.id,psalm,nextAt])).rows[0].data;
+  assert.equal(next.code,"reading_open");
+  // Another fixture surgery tests the current reading window without giving
+  // the public lookup or the player an override of the database clock.
+  await db.query("update lab_cup.reading_cohort_chapter_sessions set started_at=now()-interval '2 minutes',eligible_at=now()-interval '1 minute' where cohort_id=$1 and confirmed_at is null",[cohort.id]);
+  assert.deepEqual(await list("late"),[genesis,psalm,legacyConfirmed].sort());
+  await db.query("update lab_cup.reading_cohort_enrollments set enrolled_at=now()-interval '5 days',stage_activated_at=now()-interval '5 days' where cohort_id=$1",[cohort.id]);
+  assert.deepEqual(await list("late"),[genesis,legacyConfirmed]);
+  await db.query("delete from public.reading_group_members where group_id=$1 and user_id=$2",[gc,actors.late]);
+  assert.deepEqual(await list("late"),[genesis,legacyConfirmed]);
+ }finally{
+  await db.close();
+ }
+});

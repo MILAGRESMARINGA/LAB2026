@@ -1,8 +1,9 @@
+import {HistoricalDayGuide} from "./HistoricalDayGuide";
 import {useEffect,useState} from "react";
 import {ArrowLeft,BookOpen,CalendarDays,CheckCircle2,Clock3,FlaskConical,Heart,PlayCircle,Trophy,Users} from "lucide-react";
 import {useAppearance} from "./Appearance";
 import {activeLabCohort,advanceLab,confirmLabChapter,createLabGroup,DAY,HOUR,joinLabGroup,labGroups,labReaders,seedCohortLab,startLabSolo,type ReaderId} from "../domain/cohort-lab";
-import {contextsForStage,historicalPlan,historicalChapters} from "../domain/historical-plan";
+import {historicalPlan,historicalChapters} from "../domain/historical-plan";
 import {readingCohortSummary,readingMemberProgress} from "../domain/reading-cohorts";
 import {getBibleProjectVideoForChapter} from "../domain/bibleproject";
 import {OPEN_BIBLE_TITLE,readOpenBibleVerses} from "../features/open-bible";
@@ -125,8 +126,7 @@ export default function CohortLab(){
     <ul className="lab-chapters">{historicalChapters(stage).map(item=><li key={item.id}>
      {member?.confirmedChapterIds.includes(item.id)&&<CheckCircle2 size={16} aria-label="Confirmado"/>} {item.book} {item.chapter}
     </li>)}</ul>
-    {contextsForStage(stage).map(context=><details className="lab-context" key={context.chapterId}><summary>{context.label}</summary>
-     {"visual" in context&&context.visual&&<ol>{context.visual.map(item=><li key={item}>{item}</li>)}</ol>}<p>{context.body}</p></details>)}
+    <HistoricalDayGuide day={stage.day}/>
     {progress.waiting?<p className="lab-reminder"><Clock3 size={17}/> Abre em {fmt.format(progress.unlockAt)}. Não é possível antecipar.</p>:<>
      <p className="lab-reminder"><Clock3 size={17}/> {progress.phase==="rescue"&&progress.rescueUntil!==null?"Resgate até "+fmt.format(progress.rescueUntil):progress.phase==="grace"?"Na carência até "+fmt.format(progress.graceAt):"Prazo normal até "+fmt.format(progress.normalAt)}.</p>
      {progress.incidentPeriod&&progress.phase==="rescue"&&<p>O resgate dessa etapa usa o saldo de {progress.incidentPeriod}, mesmo que o mês tenha virado.</p>}

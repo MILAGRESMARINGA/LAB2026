@@ -1,0 +1,442 @@
+{
+  "exposition": {
+    "version": "chapter-guide-1.1.0",
+    "chapter_id": "43:1",
+    "edition": "ONBV",
+    "thesis": "A Palavra eterna se faz carne em Jesus Cristo, torna o Pai conhecido e chama as pessoas, por meio de testemunhas, a recebê-lo e segui-lo.",
+    "summary": "João 1 começa com a Palavra que já existe no princípio, que participa da criação e em quem a vida ilumina a humanidade. Distingue a luz do testemunho de João Batista e afirma que receber Jesus, em vez de rejeitá-lo, é acolher uma filiação concedida por Deus. A Palavra assume a condição humana e revela o Pai. A partir do interrogatório de João, os títulos e ações de Jesus se tornam concretos: ele é o Cordeiro de Deus, aquele que batiza com o Espírito e o Mestre que chama, acolhe e conhece seus discípulos. A promessa final aponta para algo maior que o primeiro sinal: no Filho do Homem, céu e terra se encontram.",
+    "reading_method": "Distinga o prólogo, com sua voz narrativa e afirmações sobre Jesus, dos encontros que seguem. Marque os deslocamentos entre testemunhar, ouvir, receber, seguir e ver. Compare Gênesis 1:1–5 com João 1:1–5 e Gênesis 28:10–17 com João 1:51. Em ambas as conexões o texto anterior conserva seu contexto.",
+    "movements": [
+      {
+        "title": "A Palavra, a criação e a luz",
+        "start": 1,
+        "end": 5,
+        "explanation": "A Palavra está com Deus e é Deus. Toda a criação vem a existir por meio dela. A vida que nela existe se manifesta como luz para a humanidade, e a escuridão não extingue seu brilho."
+      },
+      {
+        "title": "Testemunho, acolhimento e filiação",
+        "start": 6,
+        "end": 13,
+        "explanation": "João é enviado a testemunhar, mas não é a luz. A chegada da Palavra revela a possibilidade da rejeição e a promessa da filiação aos que a recebem. Essa vida procede da vontade de Deus, não da linhagem."
+      },
+      {
+        "title": "Presença encarnada e revelação",
+        "start": 14,
+        "end": 18,
+        "explanation": "As imagens de presença, glória, graça e verdade recuperam a memória do Deus que habitou junto de Israel. A plenitude do Filho não torna a Lei um erro: ele revela o Pai de modo singular."
+      },
+      {
+        "title": "João Batista prepara o caminho",
+        "start": 19,
+        "end": 28,
+        "explanation": "A delegação de Jerusalém pergunta pela identidade e autoridade de João. Ele recusa as identificações oferecidas, recorre a Isaías 40 e assume a função de voz preparatória."
+      },
+      {
+        "title": "O Cordeiro e o Espírito",
+        "start": 29,
+        "end": 34,
+        "explanation": "João identifica Jesus como o Cordeiro que tira o pecado do mundo. O sinal visto e a interpretação recebida convergem: Jesus é aquele que batiza com o Espírito Santo."
+      },
+      {
+        "title": "Venham ver e permaneçam",
+        "start": 35,
+        "end": 42,
+        "explanation": "Dois discípulos de João começam a seguir Jesus e passam tempo com ele. André procura o irmão e o leva a Jesus, que o chama Cefas. Ouvir o testemunho conduz a um encontro que outros podem compartilhar."
+      },
+      {
+        "title": "Filipe, Natanael e um céu aberto",
+        "start": 43,
+        "end": 51,
+        "explanation": "Jesus chama Filipe, que por sua vez convida Natanael. O Filho do Homem remete à visão de Gênesis 28 para indicar um encontro entre céu e terra que não se reduz a um lugar."
+      }
+    ],
+    "observations": [
+      {
+        "verse": 1,
+        "insight": "A Palavra estava com Deus e era Deus: João mantém em conjunto relação e divindade, antes de narrar a criação por meio dela."
+      },
+      {
+        "verse": 12,
+        "insight": "Receber Jesus e crer em seu nome descrevem a resposta à luz; o direito de se tornar filho de Deus é concedido, não conquistado."
+      },
+      {
+        "verse": 14,
+        "insight": "A glória é vista na presença humana do Filho, não apesar de sua humanidade."
+      },
+      {
+        "verse": 33,
+        "insight": "O sinal do Espírito que permanece sobre Jesus é interpretado por aquele que enviou João. Jesus é identificado como o doador do Espírito."
+      },
+      {
+        "verse": 51,
+        "insight": "A promessa no plural amplia o episódio de Natanael e retoma as imagens da visão de Jacó."
+      }
+    ],
+    "biblical_theology": "O começo remete à criação e à luz de Gênesis 1; o final remete a Betel em Gênesis 28. Entre os dois, o tema da presença de Deus junto de Israel, o anúncio de Isaías e a esperança messiânica ajudam a situar o testemunho sobre Jesus. João propõe continuidade sem simples repetição: a Palavra se torna humana; o Filho dá a conhecer o Pai; o acesso figurado na visão de Jacó é associado ao Filho do Homem. Salmo 1, na leitura do primeiro dia, aproxima-se pelo convite formativo a escutar a instrução, não como previsão direta do prólogo nem por contemporaneidade.",
+    "doctrines": [
+      {
+        "title": "Preexistência e encarnação",
+        "verse": 14,
+        "teaching": "Os versos 1–3 descrevem a Palavra antes das coisas feitas; o verso 14 afirma sua humanidade real. É o mesmo sujeito que medeia a criação e vem habitar entre nós.",
+        "limit": "A explicação técnica da relação entre as duas naturezas exige diálogo com outras passagens e com a história doutrinária."
+      },
+      {
+        "title": "Graça e filiação",
+        "verse": 12,
+        "teaching": "O direito de ser feito filho de Deus é dom oferecido em Jesus. Os versos 12–13 põem lado a lado a resposta da fé e a origem divina dessa condição.",
+        "limit": "A passagem não apoia filiação por mérito e não resolve sozinha a ordem de todos os momentos da salvação."
+      },
+      {
+        "title": "Jesus e o Espírito",
+        "verse": 33,
+        "teaching": "O Espírito permanece sobre Jesus, e Jesus é identificado como aquele que batiza com o Espírito. Ele é apresentado como doador, não apenas como exemplo.",
+        "limit": "A narrativa não define cronologia uniforme para as experiências de todos os cristãos."
+      }
+    ],
+    "interpretive_care": "Não transforme a linguagem da rejeição em generalização sobre o povo judeu: Jesus e seus primeiros discípulos pertencem à história de Israel. Não separe Jesus da Lei e dos profetas. Mantenha abertas as possíveis ressonâncias do título Cordeiro e não transforme em fatos as associações imaginadas acerca da figueira.",
+    "questions": [
+      "O que muda na leitura dos primeiros versos quando você distingue a Palavra, as coisas criadas e o testemunho de João?",
+      "Como os versos 12–13 descrevem juntos a resposta de fé e a iniciativa divina sem confundir as duas?",
+      "Em que sentido o convite de Filipe a Natanael modela uma resposta cristã às perguntas honestas?"
+    ],
+    "exercise": "Leia os versos 19–34 e 35–51; anote o nome de quem fala de Jesus, como o descreve e a resposta que acontece. Compare o quadro com o prólogo e distinga o que já está explícito neste capítulo do que ainda será desenvolvido pelo Evangelho.",
+    "comments": [
+      {
+        "verse": 1,
+        "observation": "O prólogo distingue a Palavra de Deus e afirma sua divindade.",
+        "interpretation": "João não apresenta a Palavra como parte da criação. Ela já é no princípio, está com Deus e participa plenamente da identidade divina.",
+        "limit": "O versículo não formula sozinho todo o vocabulário trinitário posterior."
+      },
+      {
+        "verse": 2,
+        "observation": "A relação com Deus é repetida antes da descrição da criação.",
+        "interpretation": "A repetição impede que a distinção entre a Palavra e Deus seja entendida como algo que só surgiu depois da criação.",
+        "limit": "O texto não descreve uma sucessão de momentos antes do mundo."
+      },
+      {
+        "verse": 3,
+        "observation": "João exclui expressamente qualquer exceção à mediação da Palavra na criação.",
+        "interpretation": "Tudo o que veio a existir depende dessa mediação; a Palavra não integra a série das coisas feitas.",
+        "limit": "O texto trata da dependência da criação, não do mecanismo natural pelo qual ela se desenvolve."
+      },
+      {
+        "verse": 4,
+        "observation": "Vida e luz aparecem ligadas, com alcance para a humanidade.",
+        "interpretation": "O que a Palavra comunica não é apenas informação: nela está a vida que ilumina a condição humana e torna possível o reconhecimento de Deus.",
+        "limit": "A metáfora de luz não identifica uma propriedade física nem reduz vida a existência biológica."
+      },
+      {
+        "verse": 5,
+        "observation": "A luz continua brilhando no cenário de escuridão.",
+        "interpretation": "A oposição já prepara a resistência à revelação. A ONBV ressalta que a escuridão não pode apagar a luz.",
+        "limit": "O grego permite discutir também a ideia de não apreender; não se deve fazer uma doutrina depender da ambiguidade."
+      },
+      {
+        "verse": 6,
+        "observation": "João aparece como homem enviado, em contraste com a Palavra preexistente.",
+        "interpretation": "O testemunho tem uma iniciativa divina, mas seu mensageiro permanece humano; a narrativa não lhe atribui origem ou estatuto divino.",
+        "limit": "Este é João Batista no enredo, não uma identificação direta do autor do Evangelho."
+      },
+      {
+        "verse": 7,
+        "observation": "O testemunho tem a fé dos ouvintes como finalidade.",
+        "interpretation": "A credibilidade do mensageiro serve à resposta à luz. A fé se dirige àquele sobre quem ele testemunha, não à autoridade do pregador.",
+        "limit": "A finalidade do testemunho não significa que todos os ouvintes efetivamente creiam."
+      },
+      {
+        "verse": 8,
+        "observation": "O narrador nega que João seja a luz.",
+        "interpretation": "A distinção corrige toda confusão entre mediação humana e a presença divina à qual o testemunho aponta.",
+        "limit": "A negação não diminui a importância do trabalho de João."
+      },
+      {
+        "verse": 9,
+        "observation": "A luz verdadeira entra no mundo e a descrição tem alcance universal.",
+        "interpretation": "A revelação não é privilégio de um círculo fechado. Os versos seguintes mostram que ser alcançado por essa luz não elimina a possibilidade de rejeição.",
+        "limit": "O alcance da imagem não equivale à afirmação de que todos já receberam a filiação de Deus."
+      },
+      {
+        "verse": 10,
+        "observation": "O mundo feito pela Palavra não reconhece sua presença.",
+        "interpretation": "O versículo reúne criação, presença e não reconhecimento para expor a contradição de uma humanidade que não identifica sua própria fonte de vida.",
+        "limit": "Mundo não tem necessariamente o mesmo sentido em cada ocorrência do Evangelho."
+      },
+      {
+        "verse": 11,
+        "observation": "A rejeição se torna mais próxima: a Palavra vem para o que é seu.",
+        "interpretation": "A chegada ocorre no contexto da própria história da aliança. Alguns que deveriam reconhecer a visita não a acolhem.",
+        "limit": "Não é condenação étnica dos judeus; Jesus, João e os primeiros discípulos pertencem ao povo judeu."
+      },
+      {
+        "verse": 12,
+        "observation": "Receber e crer são colocados em paralelo, com promessa de filiação.",
+        "interpretation": "Crer é acolher a pessoa revelada, não apenas concordar com uma ideia. A condição de filhos é concedida pela Palavra aos que a recebem.",
+        "limit": "A fé não compra esse direito, e o versículo não o limita a uma origem étnica."
+      },
+      {
+        "verse": 13,
+        "observation": "A origem da filiação é atribuída à vontade de Deus.",
+        "interpretation": "As negações retiram da linhagem e da iniciativa humana o poder de produzir o novo nascimento, sem apagar o recebimento descrito no verso anterior.",
+        "limit": "O versículo isolado não decide todos os debates sobre a ordem entre fé e regeneração."
+      },
+      {
+        "verse": 14,
+        "observation": "A Palavra se torna carne e habita entre as pessoas.",
+        "interpretation": "A presença divina assume genuína humanidade. A imagem de habitar, unida à glória, evoca a presença de Deus junto de Israel, agora vista no Filho.",
+        "limit": "Não é aparência de humanidade nem abandono da divindade; a alusão ao tabernáculo não é identidade literal."
+      },
+      {
+        "verse": 15,
+        "observation": "João contrasta a chegada posterior com a prioridade de Jesus.",
+        "interpretation": "A precedência de Jesus não se mede pela ordem em que os dois aparecem em público; o prólogo oferece a chave da preexistência.",
+        "limit": "O relato não depende de reconstituir as idades ou datas de nascimento."
+      },
+      {
+        "verse": 16,
+        "observation": "A confissão passa para a primeira pessoa do plural.",
+        "interpretation": "O texto retrata a comunidade como receptora da plenitude de Cristo. A expressão dádiva sobre dádiva salienta a abundância, não uma recompensa conquistada.",
+        "limit": "A expressão também admite a nuance de uma graça em lugar de outra; o versículo não promete prosperidade material."
+      },
+      {
+        "verse": 17,
+        "observation": "Moisés e Jesus são nomeados como mediadores em momentos distintos.",
+        "interpretation": "A Lei é apresentada como dada, não como um engano. Graça e verdade encontram sua expressão plena na pessoa e na obra de Jesus.",
+        "limit": "O contraste não autoriza dizer que o Antigo Testamento desconhecia a graça."
+      },
+      {
+        "verse": 18,
+        "observation": "O Filho que vive em relação íntima com o Pai o torna conhecido.",
+        "interpretation": "A revelação de Deus não é uma conquista visual humana. O Filho tem autoridade singular para tornar conhecido o Pai precisamente por sua relação com ele.",
+        "limit": "Há variantes antigas na expressão do Unigênito; a afirmação comum é sua posição singular na revelação."
+      },
+      {
+        "verse": 19,
+        "observation": "A narrativa introduz uma delegação de Jerusalém para interrogar João.",
+        "interpretation": "O testemunho entra no espaço público e precisa ser entendido em relação às expectativas religiosas de seu tempo, não apenas como experiência privada.",
+        "limit": "A cena não diz que todos os judeus ou todas as autoridades reagiram de modo idêntico."
+      },
+      {
+        "verse": 20,
+        "observation": "João começa com uma confissão negativa e sem ambiguidade.",
+        "interpretation": "Ao negar ser o Cristo, João delimita seu papel antes de descrever sua missão. O Messias é aquele a quem sua atividade prepara caminho.",
+        "limit": "Não é uma recusa de todo papel profético, como mostram os versos seguintes."
+      },
+      {
+        "verse": 21,
+        "observation": "Elias e o Profeta aparecem como identidades sugeridas pela delegação.",
+        "interpretation": "As perguntas lembram expectativas associadas a Malaquias e Deuteronômio. João não aceita os títulos como resposta literal à pergunta sobre quem ele é.",
+        "limit": "Sua negativa não contradiz a função semelhante à de Elias descrita em Lucas 1:17."
+      },
+      {
+        "verse": 22,
+        "observation": "Os enviados insistem numa resposta que possam levar de volta.",
+        "interpretation": "O interrogatório revela a diferença entre a necessidade de classificar o mensageiro e o interesse de João em indicar a missão recebida.",
+        "limit": "Não é necessário atribuir más intenções a cada pessoa da delegação."
+      },
+      {
+        "verse": 23,
+        "observation": "João se descreve como voz que prepara o caminho, com Isaías 40.",
+        "interpretation": "A imagem de Isaías, que anuncia consolo e a vinda do Senhor, interpreta a missão preparatória de João sem fazê-lo o centro da promessa.",
+        "limit": "A aplicação à missão de João não apaga o horizonte original de consolo a Israel."
+      },
+      {
+        "verse": 24,
+        "observation": "O texto identifica a ligação dos enviados com fariseus.",
+        "interpretation": "A nota situa a investigação em uma rede concreta de autoridades e tradições, preparando a pergunta sobre o ato de batizar.",
+        "limit": "O versículo não resume o farisaísmo nem transforma seus membros em personagem coletivo."
+      },
+      {
+        "verse": 25,
+        "observation": "A pergunta passa de identidade para autorização do batismo.",
+        "interpretation": "Para os enviados, a prática pública de João precisa ser explicada em relação às expectativas que acabaram de enumerar. A resposta vai apontar para outro agente.",
+        "limit": "O versículo não estabelece um sistema completo de ritos de purificação."
+      },
+      {
+        "verse": 26,
+        "observation": "João distingue sua água daquele que está presente e não foi reconhecido.",
+        "interpretation": "O contraste entre um rito visível e a pessoa ignorada retoma o tema do reconhecimento. Preparação externa não substitui acolhimento de Jesus.",
+        "limit": "O papel da água aqui não define, por si, todo o ensino cristão sobre batismo."
+      },
+      {
+        "verse": 27,
+        "observation": "Desatar sandálias é a imagem usada para dizer a distância entre João e Jesus.",
+        "interpretation": "O gesto de serviço humilde explicita a superioridade daquele que João anuncia. Sua autoridade profética não é tratada como equivalente à de Cristo.",
+        "limit": "A imagem não ordena autodepreciação; visa situar o mensageiro diante daquele que vem."
+      },
+      {
+        "verse": 28,
+        "observation": "O narrador localiza a atividade de João além do Jordão.",
+        "interpretation": "O detalhe geográfico dá concretude ao testemunho público e funciona como transição para a sequência de encontros nos dias seguintes.",
+        "limit": "A localização moderna exata da aldeia é discutida; não se deve confundi-la sem mais com a Betânia de Lázaro."
+      },
+      {
+        "verse": 29,
+        "observation": "João identifica Jesus como Cordeiro de Deus que tira o pecado do mundo.",
+        "interpretation": "A imagem associa Jesus à remoção real do pecado, com possíveis ressonâncias pascais, sacrificiais e do servo de Isaías. O alcance ultrapassa um grupo local.",
+        "limit": "O texto não especifica aqui uma única figura veterotestamentária nem uma teoria completa da expiação."
+      },
+      {
+        "verse": 30,
+        "observation": "O testemunho reaplica a expressão sobre alguém vindo depois e estando antes.",
+        "interpretation": "A identificação do Cordeiro não abandona a afirmação sobre a prioridade de Jesus. O homem que caminha à vista de João é a pessoa anunciada pelo prólogo.",
+        "limit": "Vir depois na cena não significa começar a existir depois de João."
+      },
+      {
+        "verse": 31,
+        "observation": "João explica sua atividade como meio de manifestação a Israel.",
+        "interpretation": "O não conhecer diz respeito ao reconhecimento da missão de Jesus. O batismo de João tem papel preparatório dentro da história de Israel.",
+        "limit": "O relato não resolve se os dois já se conheciam pessoalmente."
+      },
+      {
+        "verse": 32,
+        "observation": "O Espírito desce de modo comparável a uma pomba e permanece sobre Jesus.",
+        "interpretation": "A permanência, mais que o detalhe visual, é sinal de reconhecimento para a testemunha. João apresenta o acontecimento pelo ângulo do que viu.",
+        "limit": "O Espírito não é definido como ave nem o relato narra o início da existência do Filho."
+      },
+      {
+        "verse": 33,
+        "observation": "O sinal distingue o batismo com água e o batismo com o Espírito Santo.",
+        "interpretation": "O próprio Deus interpreta o sinal dado ao mensageiro. Jesus não apenas recebe a manifestação do Espírito; é identificado como aquele que o concede.",
+        "limit": "O verso não prescreve uma sequência uniforme de experiências para todos os cristãos."
+      },
+      {
+        "verse": 34,
+        "observation": "João vincula o que viu à confissão pública sobre Jesus.",
+        "interpretation": "O testemunho combina observação e interpretação recebida. O título Filho de Deus aproxima a cena da revelação filial que fecha o prólogo.",
+        "limit": "Há variantes textuais antigas no título; nenhuma torna João a autoridade final sobre a identidade de Jesus."
+      },
+      {
+        "verse": 35,
+        "observation": "João aparece com dois discípulos no dia seguinte.",
+        "interpretation": "A transição desloca o foco do reconhecimento de Jesus para a resposta de pessoas que aprenderam a ouvir a testemunha.",
+        "limit": "O narrador não identifica aqui os dois discípulos pelo nome."
+      },
+      {
+        "verse": 36,
+        "observation": "A proclamação do Cordeiro é repetida diante dos discípulos.",
+        "interpretation": "O título que antes apresentou a missão de Jesus agora provoca movimento. João não retém para si os ouvintes que seu testemunho encaminha.",
+        "limit": "A repetição não acrescenta novos detalhes sobre a morte de Jesus neste ponto da narrativa."
+      },
+      {
+        "verse": 37,
+        "observation": "Os ouvintes deixam de ser apenas espectadores e seguem Jesus.",
+        "interpretation": "A resposta ao testemunho toma forma concreta: os discípulos se deslocam em direção àquele sobre quem ouviram falar.",
+        "limit": "Seguir aqui inclui um gesto narrativo inicial; não pressupõe compreensão doutrinária completa."
+      },
+      {
+        "verse": 38,
+        "observation": "Jesus inicia a conversa com uma pergunta sobre o que os dois buscam.",
+        "interpretation": "A pergunta traz o desejo dos discípulos à superfície, e chamá-lo de Mestre sinaliza disposição a aprender. A relação começa por encontro, não por prova de desempenho.",
+        "limit": "O uso de Rabi descreve a percepção inicial dos discípulos, não esgota a identidade de Jesus."
+      },
+      {
+        "verse": 39,
+        "observation": "Jesus convida os dois a ver e eles permanecem com ele naquele dia.",
+        "interpretation": "O convite liga observação, convivência e aprendizado. O detalhe da hora dá concretude à memória do encontro sem desviar seu propósito.",
+        "limit": "A hora depende da convenção de contagem pressuposta pelo relato e não vira norma devocional."
+      },
+      {
+        "verse": 40,
+        "observation": "André é identificado como um dos que ouviram e seguiram.",
+        "interpretation": "A apresentação liga o testemunho recebido à ação que André fará em favor de Simão. O discipulado ganha nomes e relações concretas.",
+        "limit": "O texto não identifica o outro discípulo, embora existam hipóteses tradicionais."
+      },
+      {
+        "verse": 41,
+        "observation": "André procura Simão e anuncia que encontrou o Messias.",
+        "interpretation": "O termo Cristo traduz Messias; o narrador aproxima leitores diferentes da mesma esperança. A primeira comunicação se dá dentro de uma relação familiar.",
+        "limit": "A fala de André não contém ainda tudo o que o Evangelho mostrará sobre a missão messiânica."
+      },
+      {
+        "verse": 42,
+        "observation": "Jesus recebe Simão, identifica-o e anuncia o nome Cefas.",
+        "interpretation": "A mudança de nome introduz uma identidade que não depende de André atribuí-la. O gesto antecipa um papel a ser desenvolvido na narrativa bíblica.",
+        "limit": "O verso isolado não decide todos os debates eclesiológicos posteriores sobre Pedro."
+      },
+      {
+        "verse": 43,
+        "observation": "Jesus toma a iniciativa de encontrar e chamar Filipe.",
+        "interpretation": "O chamado direto completa o quadro em que outros chegam mediante testemunhas. Há caminhos humanos diversos, mas a relação decisiva é com Jesus.",
+        "limit": "O versículo não exige que todo discípulo receba um chamado com a mesma forma narrativa."
+      },
+      {
+        "verse": 44,
+        "observation": "Filipe, André e Pedro são relacionados a Betsaida.",
+        "interpretation": "A fé começa a circular por redes geográficas e pessoais identificáveis, sem perder o caráter do encontro que transforma cada leitor.",
+        "limit": "A informação não implica que todos viveram sempre no mesmo lugar."
+      },
+      {
+        "verse": 45,
+        "observation": "Filipe relaciona Jesus a Moisés e aos profetas.",
+        "interpretation": "O testemunho interpreta Jesus dentro da história das Escrituras de Israel, embora ainda o nomeie pelo modo como era reconhecido socialmente.",
+        "limit": "Filho de José, nesta fala, não esgota o que o prólogo afirma sobre a origem e identidade do Filho."
+      },
+      {
+        "verse": 46,
+        "observation": "Natanael manifesta uma objeção sobre Nazaré; Filipe oferece encontro.",
+        "interpretation": "O convite vem e vê ecoa a forma de Jesus acolher os discípulos, sem fazer do preconceito geográfico a palavra final.",
+        "limit": "O texto não diz por que Natanael tinha essa opinião nem proíbe examinar evidências."
+      },
+      {
+        "verse": 47,
+        "observation": "Jesus caracteriza Natanael por sinceridade antes que ele responda.",
+        "interpretation": "O contraste entre verdadeiro israelita e ausência de engano pode preparar o eco de Jacó no fim, sem exigir que o leitor já reconheça a referência.",
+        "limit": "A apreciação não afirma que Natanael era moralmente impecável."
+      },
+      {
+        "verse": 48,
+        "observation": "O conhecimento de Jesus ultrapassa o que Filipe poderia testemunhar.",
+        "interpretation": "A menção da figueira funciona como sinal pessoal para Natanael e abre a resposta de fé narrada a seguir.",
+        "limit": "O narrador não revela o que Natanael fazia ali; associações devocionais não devem virar fatos."
+      },
+      {
+        "verse": 49,
+        "observation": "Natanael combina Filho de Deus e Rei de Israel na confissão.",
+        "interpretation": "Os títulos põem Jesus na expectativa régia de Israel e aprofundam a percepção do Mestre que o conheceu. A narrativa continuará a ampliar essa confissão.",
+        "limit": "Não se deve presumir que Natanael já entendia plenamente a encarnação ou a cruz."
+      },
+      {
+        "verse": 50,
+        "observation": "Jesus desloca o foco do sinal particular para algo maior.",
+        "interpretation": "O reconhecimento inicial não é rejeitado; torna-se ponto de partida para aprender quem é Jesus além da evidência que despertou a fé.",
+        "limit": "O texto não promete sinais espetaculares particulares a cada discípulo."
+      },
+      {
+        "verse": 51,
+        "observation": "Céu aberto e anjos sobre o Filho do Homem evocam Gênesis 28.",
+        "interpretation": "O plural amplia a promessa. Jesus ocupa o lugar do encontro entre céu e terra, enquanto a imagem de Betel recorda a presença de Deus com Jacó.",
+        "limit": "João não está localizando uma escada física nem repetindo a experiência de Jacó sem transformação."
+      }
+    ]
+  },
+  "connections": [
+    {
+      "book_id": 1,
+      "chapter": 1,
+      "start": 1,
+      "end": 5,
+      "explanation": "A abertura de Gênesis reúne princípio, criação e luz. João retoma esse campo de imagens para apresentar a Palavra em relação a toda a criação."
+    },
+    {
+      "book_id": 23,
+      "chapter": 40,
+      "start": 1,
+      "end": 5,
+      "explanation": "João 1:23 cita a voz de Isaías 40:3. No profeta, o chamado faz parte de um anúncio de consolo; João Batista o aplica à preparação para a vinda do Senhor."
+    },
+    {
+      "book_id": 1,
+      "chapter": 28,
+      "start": 10,
+      "end": 17,
+      "explanation": "A visão de Jacó associa céu aberto, mensageiros divinos e a presença de Deus. João 1:51 reaproveita a imagem ao concentrar esse encontro no Filho do Homem."
+    },
+    {
+      "book_id": 58,
+      "chapter": 1,
+      "start": 1,
+      "end": 3,
+      "explanation": "Hebreus apresenta o Filho como expressão da revelação de Deus e mediador da criação, um paralelo temático ao começo de João."
+    }
+  ]
+}

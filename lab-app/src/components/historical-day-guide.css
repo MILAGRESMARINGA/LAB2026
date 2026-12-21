@@ -1,0 +1,11 @@
+.historical-guide{margin-block:.6rem .85rem;border:1px solid currentColor;border-radius:.75rem;min-width:0}
+.historical-guide>summary{display:flex;align-items:center;gap:.5rem;cursor:pointer;min-height:44px;padding:.55rem .7rem;text-align:left;font-weight:700}
+.historical-guide>summary::after{content:"+";margin-inline-start:auto}
+.historical-guide[open]>summary::after{content:"−"}
+.historical-guide>summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.historical-guide>summary svg,.historical-guide-label svg{flex:none}
+.historical-guide-content{padding:.05rem .75rem .7rem;overflow-wrap:anywhere;line-height:1.6}
+.historical-guide-content p{margin:.35rem 0 .65rem}
+.historical-guide-label{display:flex;align-items:center;gap:.4rem;font-weight:700}
+.historical-guide-reference,.historical-guide-note{font-size:.9rem}
+.historical-guide-visual{border-inline-start:3px solid currentColor;padding-inline-start:.65rem}

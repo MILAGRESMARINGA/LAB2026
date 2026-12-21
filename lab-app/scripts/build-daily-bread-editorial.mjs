@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { validDailyBread } from "../supabase/functions/study-generate/daily-bread-schema.mjs";
 
 const records = JSON.parse(readFileSync(new URL("./sql/seeds/daily-bread-editorial.json", import.meta.url), "utf8"));
-for (const [bookId, filename] of [[1, "genesis-1-exposition.json"], [19, "psalm-1-exposition.json"]]) {
+for (const [bookId, filename] of [[1, "genesis-1-exposition.json"], [19, "psalm-1-exposition.json"], [43, "john-1-exposition.json"]]) {
   const supplement = JSON.parse(readFileSync(new URL(`./sql/seeds/${filename}`, import.meta.url), "utf8"));
   const original = records.find(row => row.book_id === bookId && row.chapter_number === 1);
   if (!original) throw Error(`Missing editorial record for ${bookId}:1`);

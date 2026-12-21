@@ -1,7 +1,9 @@
 import {useState} from "react";
 import {BookOpen,GraduationCap,HeartHandshake,Layers} from "lucide-react";
+import {CHRISTIAN_LIFE_LESSONS} from "../domain/christian-life-lessons";
 import {CHRISTIAN_FORMATION} from "../domain/christian-formation";
 import {DISCIPLESHIP_LESSONS} from "../domain/discipleship-lessons";
+import {SYSTEMATIC_THEOLOGY_LESSONS} from "../domain/systematic-theology-lessons";
 import {StudyReadingScreen} from "./StudyReadingScreen";
 import {FormationLessonText} from "./FormationLessonText";
 
@@ -11,7 +13,9 @@ export function FormationLibrary(){
  const selected=CHRISTIAN_FORMATION.find(t=>t.id===trackId)??CHRISTIAN_FORMATION[0];
  const index=selected.lessons.findIndex(l=>l.id===lessonId);
  const lesson=selected.lessons[index];
- const markdown=lesson&&selected.id==="discipulado"?DISCIPLESHIP_LESSONS[lesson.id]:undefined;
+ const texts={discipulado:DISCIPLESHIP_LESSONS,teologia:SYSTEMATIC_THEOLOGY_LESSONS,vida:CHRISTIAN_LIFE_LESSONS}[selected.id];
+ const markdown=lesson?texts?.[lesson.id]:undefined;
+ const complete=selected.lessons.every(item=>Boolean(texts?.[item.id]));
  const icons={discipulado:HeartHandshake,teologia:GraduationCap,vida:Layers} as const;
  return <section className="lab-formation" aria-label="Formação cristã contínua">
   <div className="lab-formation-intro"><span className="eyebrow">APRENDER · PRATICAR · CONTINUAR</span>
@@ -41,6 +45,6 @@ export function FormationLibrary(){
     onNext={index<selected.lessons.length-1?()=>setLessonId(selected.lessons[index+1].id):undefined}/>
     :<><p>{lesson.summary}</p><div className="lab-formation-refs">{lesson.references.map(ref=><span key={ref}><BookOpen size={12} aria-hidden="true"/>{ref}</span>)}</div><p>Leia as referências, observe o contexto e reflita sobre como aplicar o ensino à sua vida.</p></>}
   </StudyReadingScreen>}
-  {selected.id!=="discipulado"&&<p className="lab-formation-footnote">Roteiro inicial de estudo, não uma exegese concluída. Cada lição aprofundada será publicada após revisão teológica e pastoral; nenhum dom espiritual é concedido por pontos ou etapas.</p>}
+  {!complete&&<p className="lab-formation-footnote">Roteiro inicial de estudo, não uma exegese concluída. Cada lição aprofundada será publicada após revisão teológica e pastoral; nenhum dom espiritual é concedido por pontos ou etapas.</p>}
  </section>;
 }
