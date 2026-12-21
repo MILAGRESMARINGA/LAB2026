@@ -236,7 +236,7 @@ function IllustratedMap({map}:{map:ReadingMap}) {
 }
 
 /** Read-only atlas: native disclosure works by keyboard, touch and without timers or network calls. */
-export function HistoricalReadingMaps({initialMap}:{initialMap?:ReadingMapId}={}) {
+export function HistoricalReadingMaps({initialMap}:{initialMap?:ReadingMapId}) {
   const heading=useId();
   return (
     <section aria-labelledby={heading} style={{minWidth:0,overflowWrap:"anywhere"}}>
