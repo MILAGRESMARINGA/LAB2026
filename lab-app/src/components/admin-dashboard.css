@@ -1,0 +1,2 @@
+@import "./launch-website.css";
+.lab-system-admin .launch-panel{max-width:760px}.lab-system-admin h1{font-size:clamp(1.8rem,6vw,2.8rem);line-height:1.1}.lab-system-admin h2{font-size:1.2rem}.lab-admin-counts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr));gap:12px;padding:0;margin:18px 0}.lab-admin-counts div{padding:10px;border:1px solid var(--launch-line);border-radius:10px}.lab-admin-counts dt{font-size:.9rem;color:var(--launch-muted)}.lab-admin-counts dd{font-size:1.38rem;font-weight:750;margin:3px 0 0;font-variant-numeric:tabular-nums}

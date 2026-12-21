@@ -32,6 +32,6 @@ export function accessAfterVerification(){
   tab=sessionStorage.getItem(destinationKey)||"";
  }catch{/* The link may have opened in another browser. */}
  const query=new URLSearchParams({auth:"confirmed"});
- if(/^(journey|ranking|studies|bible|groups|profile|help|support)$/.test(tab))query.set("tab",tab);
+ if(/^(journey|ranking|studies|bible|groups|profile|help|support|admin)$/.test(tab))query.set("tab",tab);
  return "/?"+query;
 }

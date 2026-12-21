@@ -159,3 +159,4 @@ html[data-theme="day"] .access-page {
   .access-heading p { margin-bottom: 12px; }
   .access-actions { padding-top: 10px; }
 }
+.access-public-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;padding:12px 0;line-height:1.5}
