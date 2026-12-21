@@ -21,6 +21,30 @@ try{
    await page.getByRole("button",{name:"Fechar estudo"}).click();
    await page.getByRole("button",{name:"Formação cristã",exact:true}).click();
    await expect(page.getByRole("region",{name:"Formação cristã contínua"})).toBeVisible();
+   const titles=["Conhecer Jesus e a nova vida","Salvação pela graça e pela fé","Aprender a ler a Bíblia","Oração e comunhão com Deus","Batismo e vida em comunidade","Seguir e servir"];
+   if(name==="Galaxy S9+"||name==="Pixel 7"){
+    await expect(page.getByText("Roteiro inicial de estudo",{exact:false})).toHaveCount(0);
+    await page.getByRole("button",{name:titles[0]+" · Abrir estudo",exact:true}).click();
+    for(const [i,title] of titles.entries()){
+     const reading=page.getByRole("dialog",{name:title,exact:true});
+     await expect(reading).toBeVisible();
+     await expect(reading.locator("article h3")).toHaveCount(6);
+     await expect(reading.locator("blockquote").first()).toBeAttached();
+     const first=reading.locator("article h3").first();
+     await expect(first).toBeInViewport();
+     const last=reading.locator("article section").last().locator("li").last();
+     await last.scrollIntoViewIfNeeded();
+     await expect(last).toBeInViewport();
+     if(!await reading.evaluate(el=>el.scrollWidth<=el.clientWidth+1))throw Error(name+" encontro "+(i+1)+" transborda");
+     if(i<titles.length-1)await reading.getByRole("button",{name:"Próximo estudo"}).click();
+     else await expect(reading.getByRole("button",{name:"Próximo estudo"})).toHaveCount(0);
+    }
+    await page.getByRole("button",{name:"Estudo anterior"}).click();
+    await expect(page.getByRole("dialog",{name:titles[4],exact:true})).toBeVisible();
+    await page.getByRole("button",{name:"Fechar estudo"}).click();
+    await page.getByRole("button",{name:/Teologia Sistemática/}).click();
+    await expect(page.getByText("Roteiro inicial de estudo",{exact:false})).toBeVisible();
+   }
    await page.getByRole("button",{name:"Tipologia e panoramas",exact:true}).click();
    await page.locator("#bibleproject-book").selectOption("João");
    await expect(page.locator(".book-video-item")).toHaveCount(2);

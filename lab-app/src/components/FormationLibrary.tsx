@@ -1,12 +1,17 @@
 import {useState} from "react";
 import {BookOpen,GraduationCap,HeartHandshake,Layers} from "lucide-react";
 import {CHRISTIAN_FORMATION} from "../domain/christian-formation";
+import {DISCIPLESHIP_LESSONS} from "../domain/discipleship-lessons";
 import {StudyReadingScreen} from "./StudyReadingScreen";
+import {FormationLessonText} from "./FormationLessonText";
 
 export function FormationLibrary(){
  const [trackId,setTrackId]=useState<string>(CHRISTIAN_FORMATION[0].id);
  const [lessonId,setLessonId]=useState<string|null>(null);
  const selected=CHRISTIAN_FORMATION.find(t=>t.id===trackId)??CHRISTIAN_FORMATION[0];
+ const index=selected.lessons.findIndex(l=>l.id===lessonId);
+ const lesson=selected.lessons[index];
+ const markdown=lesson&&selected.id==="discipulado"?DISCIPLESHIP_LESSONS[lesson.id]:undefined;
  const icons={discipulado:HeartHandshake,teologia:GraduationCap,vida:Layers} as const;
  return <section className="lab-formation" aria-label="Formação cristã contínua">
   <div className="lab-formation-intro"><span className="eyebrow">APRENDER · PRATICAR · CONTINUAR</span>
@@ -16,8 +21,8 @@ export function FormationLibrary(){
   <div className="lab-formation-tracks" role="group" aria-label="Escolha a trilha de formação">
    {CHRISTIAN_FORMATION.map(track=>{
     const Icon=icons[track.id];
-    return <button type="button" key={track.id} aria-pressed={track.id===selected.id} className={track.id===selected.id?"active":""} onClick={()=>setTrackId(track.id)}>
-      <Icon size={23} aria-hidden="true"/><strong>{track.title}</strong><small>{track.lessons.length} encontros</small>
+    return <button type="button" key={track.id} aria-pressed={track.id===selected.id} className={track.id===selected.id?"active":""} onClick={()=>{setTrackId(track.id);setLessonId(null)}}>
+     <Icon size={23} aria-hidden="true"/><strong>{track.title}</strong><small>{track.lessons.length} encontros</small>
     </button>;
    })}
   </div>
@@ -25,13 +30,17 @@ export function FormationLibrary(){
    <span className="eyebrow">{selected.audience}</span>
    <h3>{selected.title}</h3>
    <p>{selected.intro}</p>
-   <ol>{selected.lessons.map((lesson,index)=><li key={lesson.id}>
-    <span className="lab-formation-number" aria-hidden="true">{String(index+1).padStart(2,"0")}</span>
-    <div><button className="secondary-cta" type="button" onClick={()=>setLessonId(lesson.id)}>{lesson.title} · Abrir estudo</button><StudyReadingScreen title={lesson.title} open={lessonId===lesson.id} onClose={()=>setLessonId(null)}><p>{lesson.summary}</p>
-     <div className="lab-formation-refs">{lesson.references.map(ref=><span key={ref}><BookOpen size={12} aria-hidden="true"/>{ref}</span>)}</div><p>Leia as referências, observe o contexto e reflita sobre como aplicar o ensino à sua vida.</p></StudyReadingScreen>
-    </div>
+   <ol>{selected.lessons.map((item,i)=><li key={item.id}>
+    <span className="lab-formation-number" aria-hidden="true">{String(i+1).padStart(2,"0")}</span>
+    <button className="secondary-cta" type="button" onClick={()=>setLessonId(item.id)}>{item.title} · Abrir estudo</button>
    </li>)}</ol>
   </div>
-  <p className="lab-formation-footnote">Roteiro inicial de estudo, não uma exegese concluída. Cada lição aprofundada será publicada após revisão teológica e pastoral; nenhum dom espiritual é concedido por pontos ou etapas.</p>
+  {lesson&&<StudyReadingScreen title={lesson.title} open onClose={()=>setLessonId(null)}>
+   {markdown?<FormationLessonText markdown={markdown} position={index+1} total={selected.lessons.length}
+    onPrevious={index>0?()=>setLessonId(selected.lessons[index-1].id):undefined}
+    onNext={index<selected.lessons.length-1?()=>setLessonId(selected.lessons[index+1].id):undefined}/>
+    :<><p>{lesson.summary}</p><div className="lab-formation-refs">{lesson.references.map(ref=><span key={ref}><BookOpen size={12} aria-hidden="true"/>{ref}</span>)}</div><p>Leia as referências, observe o contexto e reflita sobre como aplicar o ensino à sua vida.</p></>}
+  </StudyReadingScreen>}
+  {selected.id!=="discipulado"&&<p className="lab-formation-footnote">Roteiro inicial de estudo, não uma exegese concluída. Cada lição aprofundada será publicada após revisão teológica e pastoral; nenhum dom espiritual é concedido por pontos ou etapas.</p>}
  </section>;
 }

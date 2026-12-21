@@ -1,4 +1,4 @@
-/** LABGAME Christian formation curriculum: short outlines, not reviewed full exegesis. */
+/** LABGAME Christian formation curriculum: published discipleship lessons and outlines for subsequent tracks. */
 export type FormationLesson={id:string;title:string;summary:string;references:readonly string[]};
 export type FormationTrack={
  id:"discipulado"|"teologia"|"vida";
