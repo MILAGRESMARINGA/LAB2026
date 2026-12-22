@@ -26,14 +26,14 @@ Encontros completos incluídos nesta versão da biblioteca:
 
 ## 3. Vida e Caráter Cristão
 
-Textos de trabalho existentes. Faltam conferência editorial, integração, teste e publicação:
+Encontros completos incluídos nesta versão da biblioteca:
 
-- [ ] A Palavra como bússola
-- [ ] O Sermão do Monte
-- [ ] Fruto do Espírito
-- [ ] Família, comunhão e perdão
-- [ ] Trabalho, talentos e serviço
-- [ ] Fé que se manifesta em ações
+- [x] A Palavra como bússola
+- [x] O Sermão do Monte
+- [x] Fruto do Espírito
+- [x] Família, comunhão e perdão
+- [x] Trabalho, talentos e serviço
+- [x] Fé que se manifesta em ações
 
 ## 4. Ampliação das fontes e da biblioteca bíblica
 

@@ -1,6 +1,7 @@
 import {useLayoutEffect,useRef,useState} from "react";
 import {BookOpen,GraduationCap,HeartHandshake,Layers} from "lucide-react";
 import {CHRISTIAN_FORMATION} from "../domain/christian-formation";
+import {CHRISTIAN_LIFE_LESSONS} from "../domain/christian-life-lessons";
 import {SYSTEMATIC_THEOLOGY_LESSONS} from "../domain/systematic-theology-lessons";
 import {DISCIPLESHIP_LESSONS} from "../domain/discipleship-lessons";
 import {StudyReadingScreen} from "./StudyReadingScreen";
@@ -17,7 +18,7 @@ export function FormationLibrary({completedDays=0}:{completedDays?:number}){
  const selected=CHRISTIAN_FORMATION.find(t=>t.id===trackId)??CHRISTIAN_FORMATION[0];
  const index=selected.lessons.findIndex(l=>l.id===lessonId);
  const lesson=selected.lessons[index];
- const texts=selected.id==="discipulado"?DISCIPLESHIP_LESSONS:selected.id==="teologia"?SYSTEMATIC_THEOLOGY_LESSONS:undefined;
+ const texts={discipulado:DISCIPLESHIP_LESSONS,teologia:SYSTEMATIC_THEOLOGY_LESSONS,vida:CHRISTIAN_LIFE_LESSONS}[selected.id];
  const markdown=lesson?texts?.[lesson.id]:undefined;
  const icons={discipulado:HeartHandshake,teologia:GraduationCap,vida:Layers} as const;
  return <section className="lab-formation" aria-label="Formação cristã contínua">
