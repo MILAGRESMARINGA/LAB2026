@@ -41,7 +41,7 @@ export function FormationLibrary({completedDays=0}:{completedDays?:number}){
    </li>)}</ol>
   </div>
   {lesson&&<StudyReadingScreen title={lesson.title} open onClose={()=>setLessonId(null)}>
-   {markdown?<FormationLessonText markdown={markdown} position={index+1} total={selected.lessons.length}
+   {markdown?<FormationLessonText markdown={markdown} lessonId={lesson.id} position={index+1} total={selected.lessons.length}
     onPrevious={index>0?()=>setLessonId(selected.lessons[index-1].id):undefined}
     onNext={index<selected.lessons.length-1?()=>setLessonId(selected.lessons[index+1].id):undefined}/>
     :<><p>{lesson.summary}</p><div className="lab-formation-refs">{lesson.references.map(ref=><span key={ref}><BookOpen size={12} aria-hidden="true"/>{ref}</span>)}</div><p>Leia as referências, observe o contexto e reflita sobre como aplicar o ensino à sua vida.</p></>}

@@ -42,3 +42,7 @@
 .formation-lesson-nav button{min-height:44px;flex:1 1 145px}
 .study-library-panel .study-reading-dialog:has(.formation-lesson-text) .study-reading-body{padding:clamp(16px,5vw,28px);padding-bottom:max(28px,env(safe-area-inset-bottom))}
 .study-library-panel .study-reading-dialog:has(.formation-lesson-text)>header{padding-top:max(16px,env(safe-area-inset-top))}
+
+.formation-source-notes { border: 1px solid var(--edge); border-radius: 12px; padding: .25rem 1rem; margin-block: 1.4rem; }
+.formation-source-notes summary { cursor: pointer; min-height: 44px; padding-block: .65rem; font-weight: 750; color: var(--ink); }
+.formation-source-notes ul { padding-inline-start: 1.2rem; }

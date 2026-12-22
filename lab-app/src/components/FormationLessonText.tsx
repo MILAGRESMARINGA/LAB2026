@@ -1,4 +1,5 @@
 import {useLayoutEffect,useRef,type ReactNode} from "react";
+import {FormationSourceNotes} from "./FormationSourceNotes";
 import {lessonSections} from "../domain/discipleship-lessons";
 
 // The curriculum uses a small editorial subset: plain text, links with HTTPS,
@@ -20,7 +21,7 @@ function block(text:string){
  if(lines.every(line=>/^-\s/.test(line)))return <ul>{lines.map((line,i)=><li key={i}>{inline(line.replace(/^-\s+/,""))}</li>)}</ul>;
  return <p>{inline(lines.join(" "))}</p>;
 }
-export function FormationLessonText({markdown,position,total,onPrevious,onNext}:{markdown:string;position:number;total:number;onPrevious?:()=>void;onNext?:()=>void}){
+export function FormationLessonText({markdown,lessonId,position,total,onPrevious,onNext}:{markdown:string;lessonId?:string;position:number;total:number;onPrevious?:()=>void;onNext?:()=>void}){
  const root=useRef<HTMLElement>(null);
  useLayoutEffect(()=>{
   const dialog=root.current?.closest("dialog");
@@ -33,6 +34,7 @@ export function FormationLessonText({markdown,position,total,onPrevious,onNext}:
   {lessonSections(markdown).map(section=><section key={section.heading}>
    <h3>{section.heading}</h3>{section.blocks.map((value,i)=><div key={i}>{block(value)}</div>)}
   </section>)}
+  {lessonId&&<FormationSourceNotes lessonId={lessonId}/>}
   <nav className="formation-lesson-nav" aria-label="Navegação entre encontros">
    {onPrevious&&<button type="button" className="secondary-cta" onClick={onPrevious}>Estudo anterior</button>}
    {onNext&&<button type="button" className="primary-cta" onClick={onNext}>Próximo estudo</button>}
