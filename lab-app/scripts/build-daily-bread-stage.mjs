@@ -28,7 +28,7 @@ if(JSON.stringify(ids)!==JSON.stringify(expected)||!records.every(({study,book_i
 const data=JSON.stringify(records);
 if(data.includes("$editorial_data$")||data.includes("$editorial_stage$"))throw Error("Delimitador SQL inválido.");
 
-// One atomic publishing statement. Never overwrites editorial or generated content.
+// One atomic statement. Only completes an editorial base identical to the versioned source, or inserts a new row.
 process.stdout.write(`DO $editorial_stage$
 DECLARE
  payload jsonb := $editorial_data$${data}$editorial_data$::jsonb;
@@ -46,10 +46,15 @@ BEGIN
           AND v.chapter_id=c.book_id::text||':'||c.chapter::text AND v.verse_number BETWEEN c.start AND c."end")
         <> c."end"-c.start+1
  ) THEN RAISE EXCEPTION 'Capítulos ou referências fora da ONBV: lote não publicado'; END IF;
- INSERT INTO public.chapter_daily_bread(book_id,chapter_number,study,source_kind,schema_version,generated_at)
+ INSERT INTO public.chapter_daily_bread AS current_study(book_id,chapter_number,study,source_kind,schema_version,generated_at)
  SELECT u.book_id,u.chapter_number,u.study,'editorial',${DAILY_BREAD_VERSION},now()
  FROM jsonb_to_recordset(payload) AS u(book_id int,chapter_number int,study jsonb)
- ON CONFLICT (book_id,chapter_number) DO NOTHING;
+ ON CONFLICT (book_id,chapter_number) DO UPDATE
+ SET study=jsonb_set(current_study.study,'{exposition}',excluded.study->'exposition'), generated_at=now()
+ WHERE current_study.source_kind='editorial' AND current_study.schema_version=excluded.schema_version
+   AND current_study.lease_token IS NULL AND current_study.study IS NOT NULL
+   AND NOT (current_study.study ? 'exposition')
+   AND current_study.study = (excluded.study - 'exposition');
  IF EXISTS (
   SELECT 1 FROM jsonb_to_recordset(payload) AS u(book_id int,chapter_number int,study jsonb)
   LEFT JOIN public.chapter_daily_bread b USING (book_id,chapter_number)

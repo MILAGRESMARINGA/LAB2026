@@ -144,3 +144,19 @@ test("o lote editorial do Dia 2 coincide com a Jornada e não contém novos cap�
   assert.equal(validChapterExposition(study.exposition,ids[i],verses),true);
  });
 });
+
+test("o lote editorial do Dia 3 preserva Gênesis e cobre as três leituras históricas",()=>{
+ const rows=JSON.parse(readFileSync(new URL("../sql/seeds/daily-bread-stage-003.json",import.meta.url),"utf8"));
+ const catalog=JSON.parse(readFileSync(new URL("../sql/seeds/daily-bread-editorial.json",import.meta.url),"utf8"));
+ const plan=JSON.parse(readFileSync(new URL("../../src/domain/historical-plan-2027.json",import.meta.url),"utf8"));
+ const ids=rows.map(row=>`${row.book_id}:${row.chapter_number}`);
+ assert.deepEqual(ids,plan[2].flat());
+ assert.deepEqual(ids,["1:3","19:3","43:3"]);
+ const {exposition:genesis, ...base}=rows[0].study;
+ assert.deepEqual(base,catalog.find(row=>row.book_id===1&&row.chapter_number===3).study);
+ rows.forEach(({study},i)=>{
+  const verses=Array.from({length:[24,8,36][i]},(_,n)=>n+1);
+  assert.equal(validDailyBread(study,ids[i]),true);
+  assert.equal(validChapterExposition(study.exposition,ids[i],verses),true);
+ });
+});

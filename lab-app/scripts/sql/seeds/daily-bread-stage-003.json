@@ -1,0 +1,878 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 3,
+    "study": {
+      "literary_context": {
+        "author": "A tradição associa o Pentateuco a Moisés; Gênesis 3 não identifica o autor de sua redação.",
+        "audience": "O relato integra a memória bíblica de Israel sobre a condição humana, a responsabilidade por suas escolhas e a relação com Deus.",
+        "genre": "Narrativa do jardim",
+        "setting": "Leia este capítulo à luz de Gênesis 2. A proibição já tinha sido dada dentro de um jardim marcado por provisão, tarefa e relações."
+      },
+      "exegesis": {
+        "structure": "A narrativa parte da conversa com a serpente, passa pela decisão do casal e suas consequências imediatas, chega às perguntas de Deus e termina com a saída do jardim.",
+        "terms": [
+          {
+            "term": "esconder-se",
+            "explanation": "O gesto manifesta medo e distância após a escolha que contrariou a orientação recebida."
+          },
+          {
+            "term": "a mulher que me deste",
+            "explanation": "A resposta do homem desloca a responsabilidade, envolvendo a mulher e o próprio Deus em vez de confessar diretamente seu ato."
+          }
+        ]
+      },
+      "theology": "O pecado fere a relação com Deus, com o próximo e com o mundo habitado. Deus procura e confronta o casal; o gesto de vesti-los mostra cuidado em meio às consequências.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 2,
+          "start": 15,
+          "end": 17,
+          "explanation": "A instrução original permite observar como a conversa com a serpente desloca o sentido do limite recebido."
+        },
+        {
+          "book_id": 45,
+          "chapter": 5,
+          "start": 12,
+          "end": 17,
+          "explanation": "Paulo relaciona pecado e morte a Adão e contrapõe a essa história o alcance da graça em Jesus Cristo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "O cenário de jardim e a expulsão ajudam a observar os temas de provisão e perda de acesso. O próprio texto distingue a condição anterior da vida de trabalho e dor fora do jardim."
+        }
+      ],
+      "reflection": "Deus faz perguntas que trazem à luz o que o casal tenta encobrir. Quando o medo sugere silêncio ou transferência de culpa, responder com verdade pode ser o primeiro passo de arrependimento.",
+      "tension": "Diante da falha, podemos defender a própria imagem culpando outra pessoa ou reconhecer a parte que realmente nos cabe.",
+      "learning": "A graça nos chama a responder com responsabilidade e a confiar que encarar a verdade pode abrir caminho para reparação.",
+      "applications": [
+        "Ore nomeando uma decisão concreta pela qual você precisa assumir responsabilidade.",
+        "Se for seguro e apropriado, converse com a pessoa afetada e proponha uma reparação específica."
+      ],
+      "prayer": "Deus, traz à luz aquilo que escondo por medo. Dá-me humildade para reconhecer minhas escolhas e coragem para responder ao teu chamado com verdade e arrependimento.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:3",
+        "edition": "ONBV",
+        "thesis": "Ao trocar a confiança na palavra de Deus por autonomia, a humanidade encontra medo, conflito e morte; o Senhor confronta o pecado sem abandonar o cuidado de suas criaturas.",
+        "summary": "A fala da serpente altera o enquadramento da ordem, até contradizer a advertência de morte e vender a desobediência como elevação. Ambos comem, mas a primeira consequência narrada é exposição, medo e esconderijo. Deus chama, pergunta e confronta as respostas defensivas. Seu julgamento alcança a serpente, os vínculos humanos e o solo, sem excluir a continuidade da vida nem a provisão das vestes. A expulsão encerra o acesso imediato à árvore da vida e deixa em aberto a pergunta pela restauração.",
+        "reading_method": "Releia Gênesis 2:15–25 e compare as vozes de Deus, da serpente e do casal. Acompanhe as repetições de comer, conhecer, esconder e terra, observando onde promessa e resultado tomam caminhos diferentes. Distinga o que o próprio capítulo afirma daquilo que o Novo Testamento desenvolve ao reler Adão.",
+        "movements": [
+          {
+            "title": "A palavra distorcida e a escolha",
+            "start": 1,
+            "end": 6,
+            "explanation": "Do exagero inicial à negação da morte, a fala da serpente desloca o foco da provisão para a suspeita. O ato de comer envolve os dois humanos."
+          },
+          {
+            "title": "Medo, esconderijo e confronto",
+            "start": 7,
+            "end": 13,
+            "explanation": "A promessa da abertura dos olhos produz uma reação inesperada: cobrir-se e fugir. Deus chama os humanos e conduz a conversa da vergonha até o ato."
+          },
+          {
+            "title": "Juízo, conflito e retorno ao pó",
+            "start": 14,
+            "end": 19,
+            "explanation": "A sentença descreve a humilhação da serpente e a ruptura de relações e do trabalho, até o retorno ao pó. Descrição de desordem não é autorização para reproduzi-la."
+          },
+          {
+            "title": "Cuidado e perda do acesso",
+            "start": 20,
+            "end": 24,
+            "explanation": "Gerações e vestes sinalizam continuidade e cuidado, mas não revogam o juízo. Fora do jardim, os humanos continuam a cultivar sem acesso à árvore da vida."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A pergunta da serpente transforma uma permissão ampla em uma suspeita de proibição geral."
+          },
+          {
+            "verse": 7,
+            "insight": "A reação dos dois à abertura dos olhos contrasta diretamente com a ausência de vergonha em Gênesis 2:25."
+          },
+          {
+            "verse": 12,
+            "insight": "A admissão do ato vem cercada de explicações que transferem a responsabilidade para a mulher e para o próprio Deus."
+          },
+          {
+            "verse": 21,
+            "insight": "As vestes dadas por Deus não impedem a expulsão, mas impedem ler o juízo como indiferença à vulnerabilidade humana."
+          },
+          {
+            "verse": 24,
+            "insight": "O caminho para a árvore da vida fica guardado; o texto não acaba com a recuperação humana do acesso."
+          }
+        ],
+        "biblical_theology": "A insubordinação narrada atinge o vínculo com Deus, a confiança entre os humanos e a forma de habitar a terra. Romanos 5:12–17 relê Adão em relação a Cristo: a transgressão e a morte não são a última palavra, pois Deus oferece em Cristo a graça que os seres humanos não fabricam. Essa releitura distingue o enredo de Gênesis da formulação de Paulo sem separá-los.",
+        "doctrines": [
+          {
+            "title": "Pecado e responsabilidade",
+            "verse": 6,
+            "teaching": "O erro não é mera curiosidade abstrata, mas a escolha de agir contra a ordem de Deus em um lugar que já oferecia provisão. O enredo atribui responsabilidade aos dois humanos.",
+            "limit": "O texto não aborda sozinho todas as teorias sobre a transmissão do pecado nem culpa um sexo em bloco."
+          },
+          {
+            "title": "Confronto que chama à verdade",
+            "verse": 9,
+            "teaching": "O Senhor toma a iniciativa de chamar quem se esconde. Suas perguntas expõem o ato e chamam os humanos à resposta; a busca não equivale a declarar irrelevante o que aconteceu.",
+            "limit": "A ação narrativa não demonstra ignorância divina nem define uma técnica de interrogatório pastoral."
+          },
+          {
+            "title": "Juízo e cuidado",
+            "verse": 21,
+            "teaching": "Deus veste os humanos depois de pronunciar consequências reais. Sua atenção à fragilidade deles não apaga o juízo e impede confundir justiça com abandono indiferente.",
+            "limit": "O verso não descreve um sacrifício ou uma expiação por meio das vestes, embora leituras posteriores façam aproximações."
+          }
+        ],
+        "interpretive_care": "Não use a narrativa para alegar culpa coletiva das mulheres, validar domínio conjugal violento ou transformar o sofrimento de alguém em prova de culpa individual. Separe a sentença original à serpente da releitura cristológica posterior e não dê ao fruto um nome que o texto não fornece.",
+        "questions": [
+          "Como a pergunta de Gênesis 3:1 muda a forma de ouvir a permissão e a proibição de Gênesis 2:16–17?",
+          "Nas respostas dos vv. 10–13, o que é admitido, o que se tenta esconder e como Deus recoloca a responsabilidade em foco?",
+          "Como as vestes de v. 21 e o bloqueio do caminho em vv. 22–24 impedem tratar graça e juízo como alternativas simplistas?"
+        ],
+        "exercise": "Em duas colunas, registre o que a serpente promete nos vv. 4–5 e o que efetivamente se vê nos vv. 7–13. Marque um acordo parcial e uma divergência importante. Depois, escreva uma frase de oração que admita um erro sem transferir sua responsabilidade.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A serpente é introduzida como criatura astuta e reformula a ordem numa pergunta que põe toda a provisão sob suspeita.",
+            "interpretation": "A primeira intervenção insinua que o Senhor é restritivo antes de negar frontalmente sua palavra. Comparar com Gênesis 2:16–17 deixa visível a diferença entre a permissão ampla e a pergunta carregada.",
+            "limit": "O narrador ainda não explica a origem da serpente maligna nem identifica todas as suas características em termos da teologia posterior."
+          },
+          {
+            "verse": 2,
+            "observation": "A mulher responde primeiro reafirmando que o casal tem acesso aos frutos do jardim.",
+            "interpretation": "A resposta preserva algo decisivo que a pergunta havia obscurecido: Deus não proibiu tudo. O diálogo ainda reconhece uma vida sustentada pela generosidade recebida.",
+            "limit": "O verso não torna a mulher imune ao engano, mas também não a apresenta como alguém que desconhece completamente a ordem."
+          },
+          {
+            "verse": 3,
+            "observation": "A resposta especifica a exceção e inclui a menção a tocar no fruto junto da advertência de morte.",
+            "interpretation": "O leitor ouve a ordem agora pela voz de quem conversa no jardim. A diferença em relação a Gênesis 2 ensina a distinguir o que o narrador atribui a Deus do modo como o mandamento é repetido.",
+            "limit": "O texto não informa de onde veio a menção ao toque nem autoriza declarar que essa diferença, sozinha, causou a queda."
+          },
+          {
+            "verse": 4,
+            "observation": "A serpente deixa de perguntar e contradiz diretamente a advertência ligada à desobediência.",
+            "interpretation": "O movimento da dúvida à negação desloca o centro da escolha: ouvir o aviso de Deus ou confiar na promessa de que o ato não terá seu custo anunciado.",
+            "limit": "A demora da morte física não torna confiável a negação; o restante da narrativa trata a ruptura e o retorno ao pó como efeitos graves."
+          },
+          {
+            "verse": 5,
+            "observation": "A serpente promete a abertura dos olhos e atribui a Deus um motivo oculto para ter imposto o limite.",
+            "interpretation": "A serpente apresenta a desobediência como caminho de ascendência e converte o cuidado divino em suspeita de privação. O texto explora como a tentação distorce relações antes de mudar condutas.",
+            "limit": "O relato não condena discernimento moral, aprendizado ou busca sábia de entendimento como se fossem equivalentes à desobediência."
+          },
+          {
+            "verse": 6,
+            "observation": "A ação é narrada em sequência: avaliação do fruto, desejo de entendimento, tomar, comer, oferecer e comer novamente.",
+            "interpretation": "A decisão torna-se concreta na série de verbos e envolve tanto a mulher quanto o homem. A aparência promissora do ato não revoga a palavra pela qual ambos são chamados a responder.",
+            "limit": "O verso não informa a espécie do fruto nem sustenta responsabilização coletiva das mulheres ou absolvição do homem."
+          },
+          {
+            "verse": 7,
+            "observation": "Os olhos dos dois de fato se abrem; a primeira reação narrada é perceber a nudez e improvisar cobertura.",
+            "interpretation": "O narrador responde com ironia à promessa de elevação. O conhecimento recém-adquirido aparece acompanhado de vulnerabilidade sentida e de uma tentativa de autoproteção.",
+            "limit": "A cena não torna o corpo mau nem faz de toda experiência de vergonha uma evidência de culpa pessoal."
+          },
+          {
+            "verse": 8,
+            "observation": "O casal ouve a aproximação do Senhor e usa as árvores do jardim como esconderijo.",
+            "interpretation": "O ambiente que antes acolhia a vida agora fornece abrigo para a fuga. O verso dá forma narrativa à perda de confiança antes que o casal formule suas defesas.",
+            "limit": "A cena não exige imaginar a presença de Deus como limitada aos espaços onde os seres humanos conseguem percebê-lo."
+          },
+          {
+            "verse": 9,
+            "observation": "Deus dirige ao homem uma pergunta de localização, e o diálogo parte de quem se escondia.",
+            "interpretation": "A iniciativa é divina: Deus chama a pessoa que se afastou. A pergunta abre espaço de resposta e inicia um confronto que não se reduz a observação à distância.",
+            "limit": "Não é preciso supor que Deus esteja desinformado sobre o paradeiro do homem para levar a pergunta a sério."
+          },
+          {
+            "verse": 10,
+            "observation": "O homem relaciona medo e nudez para explicar sua fuga, sem mencionar ainda o fruto.",
+            "interpretation": "O narrador permite ouvir uma verdade parcial: o medo é real, mas sua descrição deixa de fora o ato que ajuda a compreendê-lo. A fala prepara a pergunta mais direta do verso seguinte.",
+            "limit": "A presença de medo em outras situações não é, por si só, indicativo de que a pessoa que o sente tenha cometido pecado."
+          },
+          {
+            "verse": 11,
+            "observation": "Deus pergunta pela origem da nova percepção da nudez e, em seguida, põe em foco o fruto vedado.",
+            "interpretation": "A investigação passa do sintoma ao ato. O confronto não começa por censurar o corpo, mas por recolocar a palavra anteriormente dada diante de quem agiu contra ela.",
+            "limit": "A pergunta narrativa não é uma regra para interrogar pessoas vulneráveis nem dispensa acolhimento em situações de abuso."
+          },
+          {
+            "verse": 12,
+            "observation": "Ao admitir que comeu, o homem inclui em sua explicação a mulher e o Deus que lhe deu companhia.",
+            "interpretation": "O relato expõe a combinação de admissão e defesa. Em contraste com o reconhecimento alegre de Gênesis 2:23, a companheira torna-se peça do argumento de autoproteção.",
+            "limit": "O ato de receber o fruto de outra pessoa não retira a responsabilidade de quem comeu nem torna legítima a culpabilização dela."
+          },
+          {
+            "verse": 13,
+            "observation": "A mulher diz que a serpente a enganou e reconhece seu próprio ato de comer.",
+            "interpretation": "Engano e responsabilidade não aparecem como alternativas excludentes. A narrativa pode levar a sério a ação enganadora de outro sem apagar o ato que a pessoa reconhece.",
+            "limit": "O verso não autoriza negar o peso da manipulação em outros casos nem presumir graus idênticos de responsabilidade fora desta cena."
+          },
+          {
+            "verse": 14,
+            "observation": "A palavra à serpente descreve sua humilhação mediante imagens de rastejar e comer pó.",
+            "interpretation": "A criatura que prometeu elevação recebe, em contraste, uma sentença de rebaixamento. As imagens do seu destino intensificam a diferença entre a fala sedutora e seu desfecho.",
+            "limit": "A imagem literária não é uma descrição clínica da alimentação da espécie nem substitui o argumento narrativo sobre juízo."
+          },
+          {
+            "verse": 15,
+            "observation": "A sentença anuncia hostilidade entre a serpente e a mulher e entre suas descendências; ferimentos atingem cabeça e calcanhar.",
+            "interpretation": "A oposição não fica encerrada no jardim. Na leitura cristã do cânon, o conflito pode ser relido à luz da vitória de Cristo sobre o mal, sem apagar o primeiro sentido na sentença à serpente.",
+            "limit": "O verso não nomeia Jesus diretamente nem oferece isoladamente toda a doutrina da encarnação ou da expiação."
+          },
+          {
+            "verse": 16,
+            "observation": "Dor ligada à maternidade e conflito no vínculo conjugal entram na descrição das consequências.",
+            "interpretation": "A cena contrasta o encontro e a ausência de vergonha de Gênesis 2 com a relação agora marcada por sofrimento e domínio. O narrador expõe a desordem, não um ideal de reciprocidade.",
+            "limit": "Não é mandamento para dominar mulheres, não justifica abuso e não permite atribuir sofrimento obstétrico à culpa individual."
+          },
+          {
+            "verse": 17,
+            "observation": "A palavra ao homem liga a desobediência ao solo amaldiçoado e à dificuldade de obter sustento.",
+            "interpretation": "A relação com a terra continua, mas a mesma vocação encontra agora um campo de resistência. Deus nomeia o ato do homem apesar da tentativa anterior de transferir a responsabilidade.",
+            "limit": "O trabalho já existia antes do pecado; não se pode identificar toda ocupação, nem todo fracasso no trabalho, com punição individual."
+          },
+          {
+            "verse": 18,
+            "observation": "Espinhos, ervas daninhas e alimento do campo concretizam a dificuldade anunciada ao lavrador.",
+            "interpretation": "Os detalhes mostram a mudança na experiência do solo: ele ainda pode sustentar a vida, mas o sustento não virá sem enfrentar o que resiste ao cultivo.",
+            "limit": "O texto não se propõe a explicar a origem biológica de todas as plantas espinhosas nem confunde agricultura com pecado."
+          },
+          {
+            "verse": 19,
+            "observation": "Suor e retorno à terra são postos no mesmo horizonte, retomando o pó da criação de Gênesis 2.",
+            "interpretation": "O sustento cotidiano é situado entre duas marcas da condição humana: a origem terrena e a mortalidade. A advertência anterior ganha uma consequência que acompanha toda a vida.",
+            "limit": "O verso não diz que a morte física ocorreu no instante da desobediência nem resume toda a esperança bíblica além dela."
+          },
+          {
+            "verse": 20,
+            "observation": "O homem dá à mulher o nome Eva, e a explicação narrativa aponta para sua relação com a vida das gerações.",
+            "interpretation": "Depois da sentença de retorno ao pó, a menção à continuidade humana impede que o leitor trate a morte como a única palavra deste bloco, sem anular a gravidade da sentença.",
+            "limit": "O gesto de nomear não permite concluir por si só que o homem podia possuir a mulher nem prova toda a disposição interior de quem o faz."
+          },
+          {
+            "verse": 21,
+            "observation": "Deus faz vestes de pele e veste o casal, em contraste com a cobertura improvisada antes.",
+            "interpretation": "A mesma narrativa que anuncia juízo inclui um ato divino de cuidado com a vulnerabilidade humana. Provisão não significa que as consequências desapareceram.",
+            "limit": "O texto não narra um sacrifício, um rito de expiação ou o modo de obter as peles; essas ideias não devem ser apresentadas como explícitas."
+          },
+          {
+            "verse": 22,
+            "observation": "Deus fala do conhecimento adquirido e põe em questão o acesso à árvore que garantiria vida sem fim.",
+            "interpretation": "O conhecimento não equivale à posse irrestrita da vida. A palavra divina delimita o que o casal não pode apropriar-se após a ruptura, preparando a saída narrada.",
+            "limit": "Este verso não ensina que seres humanos se tornaram deuses nem identifica sozinho os interlocutores da expressão um de nós."
+          },
+          {
+            "verse": 23,
+            "observation": "A expulsão transfere o cultivo do jardim para a terra de onde o homem foi formado.",
+            "interpretation": "A vocação não é inteiramente retirada, mas a condição de seu exercício muda. O motivo do solo une o início da formação humana à vida agora vivida fora do jardim.",
+            "limit": "A saída não apaga a dignidade humana nem permite atribuir cada adversidade posterior a um ato isolado de desobediência pessoal."
+          },
+          {
+            "verse": 24,
+            "observation": "Querubins e a espada flamejante guardam o caminho de acesso à árvore da vida.",
+            "interpretation": "O capítulo termina com o acesso fechado, não com a destruição da árvore. A imagem conserva a questão da vida e de seu acesso para o desenvolvimento posterior do cânon.",
+            "limit": "Gênesis não fornece instrução para contornar o bloqueio; imagens posteriores da árvore da vida não são uma descrição cartográfica do Éden."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 3,
+    "study": {
+      "literary_context": {
+        "author": "O cabeçalho atribui o salmo a Davi e o associa à fuga de Absalão. Essa nota é o ponto de partida para a leitura, sem determinar quando cada linha tomou sua forma literária.",
+        "audience": "Uma voz individual se dirige ao Senhor diante de ameaças. O último verso inclui todo o povo, permitindo que a comunidade reconheça nessa oração uma linguagem para as suas aflições.",
+        "genre": "Lamento individual com confissão de confiança, petição e bênção comunitária.",
+        "setting": "A fuga narrada em 2 Samuel 15 envolve uma crise de família, governo e segurança. O salmo não narra a conspiração em detalhe: concentra-se no perigo, na relação com Deus e na esperança de livramento."
+      },
+      "exegesis": {
+        "structure": "O salmo nomeia a multidão e a acusação de abandono (vv. 1–2), contrapõe a elas proteção e oração ouvida (vv. 3–4), descreve sono e confiança em meio ao cerco (vv. 5–6), pede intervenção e conclui com a bênção ao povo (vv. 7–8).",
+        "terms": [
+          {
+            "term": "Escudo",
+            "explanation": "Imagem de defesa que muda o foco da quantidade de adversários para a proteção do Senhor, sem negar a realidade do perigo."
+          },
+          {
+            "term": "Cabeça erguida",
+            "explanation": "Gesto de quem recebe dignidade e ânimo de Deus, contraposto à humilhação sugerida pelos inimigos. No v. 3 aparece ao lado de escudo e glória."
+          },
+          {
+            "term": "Santo lugar",
+            "explanation": "Local de referência para a resposta do Senhor na linguagem de culto do salmo. O orante pode estar em fuga sem deixar de ser ouvido."
+          },
+          {
+            "term": "Salvação",
+            "explanation": "O pedido tem primeiro o sentido de livramento do perigo que o salmo acaba de expor. A conclusão amplia o olhar do indivíduo para o povo."
+          }
+        ]
+      },
+      "theology": "O cuidado do Senhor sustenta o orante antes que os adversários desapareçam. O salmo mantém juntos o direito de lamentar, a confiança para descansar e o pedido por justiça. A última afirmação devolve a Deus a iniciativa da salvação e converte a experiência pessoal em oração pelo povo.",
+      "connections": [
+        {
+          "book_id": 10,
+          "chapter": 15,
+          "start": 13,
+          "end": 16,
+          "explanation": "O relato da conspiração e da saída de Davi de Jerusalém dá contexto ao cabeçalho do salmo e à sensação de que a oposição se multiplicou."
+        },
+        {
+          "book_id": 10,
+          "chapter": 15,
+          "start": 23,
+          "end": 26,
+          "explanation": "Ao mandar a arca voltar, Davi se submete ao que o Senhor decidir. A confiança não consiste em carregar à força um sinal de que o resultado lhe pertence."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "Paulo distingue enfrentar o mal de executar vingança pessoal. O paralelo ajuda a dirigir a Deus o clamor por justiça sem converter a oração em retaliação."
+        },
+        {
+          "book_id": 60,
+          "chapter": 5,
+          "start": 6,
+          "end": 10,
+          "explanation": "A carta reúne cuidado divino, vigilância e perseverança no sofrimento. Como no salmo, confiar não obriga a fingir que o perigo já passou."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura bibliográfica complementar para situar costumes e imagens no mundo antigo. Para a crise de Absalão, a conexão primária deste estudo é a narrativa de 2 Samuel, não uma reconstrução externa da noite de Davi."
+        }
+      ],
+      "reflection": "Quando outras pessoas interpretam o sofrimento como prova de que Deus nos descartou, é possível levar ao Senhor tanto a situação quanto o peso dessa interpretação. O salmo não exige ânimo constante: oferece palavras para atravessar a noite sem precisar explicar tudo.",
+      "tension": "O cerco continua, mas o orante dorme e pede socorro. A tensão ajuda a distinguir confiança de garantia de controle: a oração pode conviver com prudência, limites e a busca de ajuda segura.",
+      "learning": "O salmista não reproduz aos inimigos uma ameaça de vingança pessoal: entrega o clamor ao Senhor. Ler isso com Romanos 12 ajuda a pedir a interrupção do mal sem cultivar represálias.",
+      "applications": [
+        "Escreva uma frase que descreva sua dificuldade sem interpretá-la como abandono de Deus. Depois acrescente uma petição breve e concreta.",
+        "Se há perigo real, combine com uma pessoa de confiança um passo de proteção. Ore pelo auxílio de Deus sem adiar medidas responsáveis.",
+        "Ore por alguém que também esteja vivendo insegurança. Faça, quando possível, um gesto concreto de cuidado sem exigir que essa pessoa esconda sua angústia."
+      ],
+      "prayer": "Senhor, eu te apresento as ameaças que vejo e as palavras que me fazem duvidar do teu cuidado. Sustenta-me nesta noite e mostra-me a ajuda prudente que devo buscar. Impede o mal, livra-nos da vingança e estende tua bênção a quem precisa de proteção.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:3",
+        "edition": "ONBV",
+        "thesis": "O Senhor sustenta quem clama em meio ao perigo; confiar nele permite descansar sem negar a ameaça e pedir justiça sem assumir a vingança.",
+        "summary": "O salmo se abre com o crescimento da oposição e a afirmação de que o Senhor não virá socorrer o orante. A voz de Davi contesta essa leitura chamando o Senhor de escudo, fonte de honra e aquele que levanta sua cabeça. A oração ouvida dá sentido ao repouso e ao despertar, embora o cerco permaneça. O pedido por livramento volta em termos fortes, e o último verso reúne o reconhecimento de que a salvação compete ao Senhor com uma bênção pelo povo inteiro.",
+        "reading_method": "Leia o cabeçalho em conexão com 2 Samuel 15 e observe como cada estrofe muda o foco: quantos se levantam, quem escuta, quem sustenta e a quem pertence a salvação. Depois compare v. 2 com v. 8 e note que a palavra dos adversários não é a palavra final do poema.",
+        "movements": [
+          {
+            "title": "O perigo e a acusação",
+            "start": 1,
+            "end": 2,
+            "explanation": "O orante nomeia a multidão e sua interpretação da crise: o sofrimento seria sinal de que o Senhor o abandonou."
+          },
+          {
+            "title": "O Senhor ouve e protege",
+            "start": 3,
+            "end": 4,
+            "explanation": "A imagem do escudo e o gesto de levantar a cabeça respondem à acusação. O clamor é ouvido mesmo em situação de afastamento."
+          },
+          {
+            "title": "Descanso no meio do cerco",
+            "start": 5,
+            "end": 6,
+            "explanation": "Deitar, dormir e despertar são sinais concretos do sustento de Deus. O cerco não desapareceu, mas não determina sozinho a resposta do orante."
+          },
+          {
+            "title": "O pedido que termina em bênção",
+            "start": 7,
+            "end": 8,
+            "explanation": "Davi entrega o pedido de intervenção ao Senhor e alarga a oração para a salvação e a bênção do povo."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "O orante relata o que outros dizem sobre Deus, sem endossar o veredito de que foi abandonado."
+          },
+          {
+            "verse": 3,
+            "insight": "O contraste introduzido pela percepção do Senhor muda o centro da cena sem reduzir a gravidade da ameaça."
+          },
+          {
+            "verse": 5,
+            "insight": "O despertar é apresentado como experiência de cuidado. O verso não diz que todas as causas da angústia foram resolvidas durante o sono."
+          },
+          {
+            "verse": 8,
+            "insight": "O final contrasta com a afirmação do v. 2 e leva o foco da sobrevivência do indivíduo à possibilidade de bênção comunitária."
+          }
+        ],
+        "biblical_theology": "O relato de 2 Samuel 15 situa a ameaça do cabeçalho. Davi recusa usar a arca como garantia de volta, o que dá relevo à distinção entre confiar e controlar. Em 1 Pedro 5, lançar a ansiedade sobre Deus não exclui vigilância nem solidariedade com quem sofre. Romanos 12 ajuda a aplicar o clamor por juízo: os discípulos não negam o mal, mas deixam a vingança com Deus e não retribuem o mal com o mal.",
+        "doctrines": [
+          {
+            "title": "Providência e confiança",
+            "verse": 5,
+            "teaching": "O salmo apresenta o descanso e a continuidade da vida como sinais de que Deus sustenta o orante, mesmo quando a ameaça se mantém à vista.",
+            "limit": "Dormir bem não mede a fé de alguém, nem perder o sono prova que Deus abandonou essa pessoa."
+          },
+          {
+            "title": "Oração e justiça",
+            "verse": 7,
+            "teaching": "O orante leva a Deus um pedido de intervenção contra quem o ameaça. Essa oração pode nomear a gravidade da injustiça sem assumir o papel de juiz executor.",
+            "limit": "A imagem de ferir os dentes não é instrução prática para a comunidade cristã punir adversários."
+          },
+          {
+            "title": "Livramento e solidariedade",
+            "verse": 8,
+            "teaching": "A conclusão atribui ao Senhor o livramento que o orante pediu e transforma a súplica individual em bênção para seu povo.",
+            "limit": "O uso de salvação aqui tem sentido imediato de livramento. Não esgota o ensino bíblico sobre a redenção."
+          }
+        ],
+        "interpretive_care": "Diferencie a acusação dos inimigos, o testemunho do salmista e a conclusão do poema. As imagens fortes do v. 7 expressam desarme e juízo na oração, não um roteiro de agressão. O texto não promete imunidade nem transforma ansiedade ou trauma em culpa espiritual. Em situação de risco, confiar e procurar proteção podem andar juntos.",
+        "questions": [
+          "Que espécie de ameaça os adversários acrescentam ao perigo quando dizem que Deus não o socorrerá?",
+          "Por que é importante que o salmista ainda esteja cercado depois de descrever uma noite de descanso?",
+          "Como a última bênção muda a maneira de ouvir a súplica de Davi por socorro e justiça?"
+        ],
+        "exercise": "Sublinhe primeiro as falas sobre a ameaça e depois as afirmações sobre Deus. Circule o pedido do v. 7 e a confissão do v. 8. Escreva sua própria oração em três frases: descreva o perigo, peça ajuda e interceda por alguém além de você.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O salmo se abre falando ao Senhor e destacando a multiplicação dos adversários.",
+            "interpretation": "A repetição da ideia de muitos comunica desproporção e vulnerabilidade. O primeiro movimento do orante não é explicar a revolta, mas trazer a situação ao Senhor.",
+            "limit": "A descrição poética não é um censo nem prova que todo Israel apoiava a conspiração."
+          },
+          {
+            "verse": 2,
+            "observation": "A multidão não ameaça só a vida do orante: também fala sobre a suposta indisposição de Deus para socorrê-lo.",
+            "interpretation": "O verso revela a dimensão espiritual da pressão. Interpretar o sofrimento como abandono tenta roubar ao salmista a possibilidade de orar; a resposta começa imediatamente no v. 3.",
+            "limit": "A opinião dos adversários não é a voz do narrador nem um juízo pronunciado pelo Senhor."
+          },
+          {
+            "verse": 3,
+            "observation": "O Senhor é descrito como escudo, glória e aquele que levanta a cabeça do orante.",
+            "interpretation": "Proteção e dignidade aparecem juntas. A voz que havia sido julgada sem esperança encontra em Deus um ponto de apoio que não depende do veredito da multidão.",
+            "limit": "O verso não promete honrarias públicas nem elimina a necessidade de proteção prática."
+          },
+          {
+            "verse": 4,
+            "observation": "O salmista lembra que clamou em voz alta e recebeu resposta do santo lugar do Senhor.",
+            "interpretation": "O relato do clamor ouvido corrige a acusação de abandono sem transformar o lugar santo em objeto de controle. A distância da fuga não faz a oração perder seu destinatário.",
+            "limit": "O poema não explica em que momento ou por qual meio concreto a resposta foi percebida."
+          },
+          {
+            "verse": 5,
+            "observation": "Deitar, dormir e despertar são ações ordinárias atribuídas ao sustento do Senhor.",
+            "interpretation": "No meio da crise, a simples continuidade da vida se torna significativa. O verso desloca o olhar da capacidade de controlar a noite para a gratidão por ter sido sustentado nela.",
+            "limit": "O relato de uma noite não impõe o sono tranquilo como requisito ou indicador obrigatório da fé."
+          },
+          {
+            "verse": 6,
+            "observation": "O orante afirma confiança enquanto ainda se descreve rodeado por uma multidão ameaçadora.",
+            "interpretation": "A presença do cerco depois do descanso mostra que a fé não depende aqui do desaparecimento prévio de todo perigo. O salmista mede a situação pelo cuidado do Senhor, não apenas pelo número dos inimigos.",
+            "limit": "A linguagem de confiança não obriga quem teme a esconder sentimentos ou dispensar ajuda."
+          },
+          {
+            "verse": 7,
+            "observation": "Davi pede que o Senhor intervenha e descreve a derrota da ameaça com imagens do rosto e dos dentes.",
+            "interpretation": "Ao dirigir o pedido a Deus, o orante entrega a ele a decisão de deter o mal. A imagem forte torna audível a urgência da súplica; ela não substitui a bênção final.",
+            "limit": "O apelo é linguagem de oração por juízo; não autoriza que o leitor agrida quem lhe causa sofrimento."
+          },
+          {
+            "verse": 8,
+            "observation": "A conclusão liga o livramento ao Senhor e enuncia uma bênção que alcança o povo.",
+            "interpretation": "O último verso contradiz a acusação de abandono do começo. Ele também impede que a oração fique presa à disputa pessoal: da sobrevivência do orante o poema passa ao bem da comunidade.",
+            "limit": "O verso não promete que toda crise se resolverá prontamente, nem identifica vitória particular com favoritismo divino."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 43,
+    "chapter_number": 3,
+    "study": {
+      "literary_context": {
+        "author": "O quarto Evangelho é tradicionalmente associado a João. O narrador deste capítulo não se identifica pelo nome e distingue Jesus, Nicodemos e João Batista.",
+        "audience": "Leitores chamados a reconhecer em Jesus o Filho de Deus e a receber nele a vida, conforme a finalidade declarada em João 20:30–31.",
+        "genre": "Evangelho: diálogo, discurso de revelação e narrativa de testemunho.",
+        "setting": "O encontro noturno com Nicodemos segue os sinais vistos em Jerusalém e a observação de que Jesus conhece as pessoas. A narrativa depois passa à Judeia e a Enom, quando Jesus e João ainda têm atividades públicas simultâneas, antes da prisão do Batista."
+      },
+      "exegesis": {
+        "structure": "Os versículos 1–10 tratam do nascimento do alto. Os versículos 11–21 ligam o testemunho do Filho à sua entrega e ao contraste entre luz e trevas. Em 22–30, João rejeita a competição com Jesus; em 31–36, a palavra vinda do céu exige resposta.",
+        "terms": [
+          {
+            "term": "Do alto ou de novo (anōthen)",
+            "explanation": "A palavra grega admite os dois sentidos. Nicodemos reage como se Jesus falasse de nascer outra vez; a explicação pelo Espírito põe em foco a origem do alto."
+          },
+          {
+            "term": "Vento e Espírito (pneûma)",
+            "explanation": "A possibilidade de significar vento ou espírito sustenta o jogo de linguagem do versículo 8, sem reduzir o Espírito a um fenômeno do tempo."
+          },
+          {
+            "term": "Água e Espírito",
+            "explanation": "A imagem pode ser lida à luz da promessa de purificação e renovação de Ezequiel 36:25–27. Sua relação com o batismo é interpretada de formas diferentes."
+          },
+          {
+            "term": "Ser levantado",
+            "explanation": "O Filho é associado à serpente erguida no deserto. João 12:32–33 esclarece que levantar Jesus remete à sua morte, sem separar a cruz da glória que o Evangelho revela nela."
+          }
+        ]
+      },
+      "theology": "O amor salvador começa em Deus e se manifesta no dom do Filho. A vida nova começa pela ação do Espírito e é recebida pela fé no Filho levantado. A luz não oferece abrigo para a mentira: traz à vista o mal que se esconde e o bem que Deus realiza.",
+      "connections": [
+        {
+          "book_id": 26,
+          "chapter": 36,
+          "start": 24,
+          "end": 28,
+          "explanation": "A promessa de reunir Israel, purificá-lo, dar coração novo e pôr nele o Espírito ajuda a ler a ligação entre lavagem e renovação em João 3."
+        },
+        {
+          "book_id": 4,
+          "chapter": 21,
+          "start": 4,
+          "end": 9,
+          "explanation": "É o episódio evocado em João 3:14. Uma vida ameaçada recebe socorro de Deus diante do sinal erguido; Jesus retoma essa imagem referindo-a a si mesmo."
+        },
+        {
+          "book_id": 43,
+          "chapter": 12,
+          "start": 27,
+          "end": 33,
+          "explanation": "Aqui o narrador explica que o levantamento de Jesus indica o modo de sua morte, esclarecendo uma dimensão da linguagem de João 3:14."
+        },
+        {
+          "book_id": 56,
+          "chapter": 3,
+          "start": 4,
+          "end": 7,
+          "explanation": "Tito também aproxima lavagem e renovação do Espírito, atribuindo a salvação à misericórdia de Deus, não ao mérito humano."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Indicação bibliográfica para aprofundar o ambiente judaico dos debates sobre purificação e as imagens sociais de casamento no Novo Testamento. As explicações desta lição se apoiam no próprio relato e nos textos bíblicos associados."
+        }
+      ],
+      "reflection": "Nicodemos começa sabendo algo verdadeiro sobre Jesus, mas ainda precisa ouvir o que não poderia concluir a partir dos sinais. João Batista, por sua vez, sabe que não é aquele que anuncia e se alegra quando as pessoas passam a escutá-lo menos. As duas cenas perguntam onde o leitor se apoia: na própria posição ou no Filho que recebe por fé.",
+      "tension": "Podemos preferir uma religião que confirme o que já sabemos, preserve o que buscamos esconder e garanta reconhecimento ao nosso grupo. O capítulo aponta para a vida que vem do alto e para a alegria de ceder o centro a Jesus.",
+      "learning": "A renovação pelo Espírito não depende da notoriedade nem da técnica. A confiança no Filho aparece na disposição de aprender, trazer escolhas à luz e reconhecer com alegria o bem que Deus faz além do nosso próprio círculo.",
+      "applications": [
+        "Releia João 3:5–8 e Ezequiel 36:25–27. Liste o que cada trecho atribui a Deus antes de anotar o que uma pessoa pode praticar como resposta.",
+        "Escolha uma decisão em que você ri ou se cala para esconder algo injusto. Pense em uma pessoa segura com quem possa falar e numa correção proporcional que seja possível fazer.",
+        "Reconheça uma boa contribuição feita por alguém fora do seu grupo, sem trazer a conversa de volta para o mérito de quem ensinou ou organizou."
+      ],
+      "prayer": "Pai, obrigado porque teu amor não espera que a gente mereça o Filho. Dá-nos vida pelo teu Espírito e fé que aprende a vir para a luz. Ensina-nos a ter a alegria de João quando Jesus recebe o reconhecimento que não precisamos guardar para nós. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "43:3",
+        "edition": "ONBV",
+        "thesis": "O Espírito dá a vida que vem do alto, o Filho levantado a oferece a quem crê, e o testemunho fiel se alegra em encaminhar pessoas a ele.",
+        "summary": "Nicodemos procura Jesus porque os sinais lhe parecem suficientes para reconhecer um mestre enviado por Deus. Jesus leva a conversa da avaliação dos sinais à necessidade do nascimento do alto, usando a água e o vento para falar da ação de Deus e do Espírito. A imagem da serpente levantada conduz ao Filho que Deus dá para a vida do mundo. O capítulo depois mostra os discípulos de João incomodados com a atenção que Jesus recebe. Para o Batista, ao contrário, isso é motivo de alegria. A conclusão volta à autoridade da palavra do Filho e põe diante do leitor a resposta de fé ou de recusa.",
+        "reading_method": "Compare o que Nicodemos pensa saber com o que Jesus revela. Marque o que o texto diz do Pai, do Filho e do Espírito. Na segunda metade, compare as palavras dos discípulos sobre a concorrência com as de João sobre seu lugar de amigo do noivo.",
+        "movements": [
+          {
+            "title": "O nascimento que vem do alto",
+            "start": 1,
+            "end": 10,
+            "explanation": "Um mestre em Israel reconhece os sinais de Jesus, mas se vê confrontado com uma necessidade anterior ao seu saber. Jesus usa água, Espírito e vento para descrever uma vida cuja origem está em Deus."
+          },
+          {
+            "title": "O Filho levantado, a vida e a luz",
+            "start": 11,
+            "end": 21,
+            "explanation": "Da pergunta sobre o conhecimento celeste, a fala passa à origem do Filho, à imagem da serpente levantada e à entrega movida pelo amor de Deus. A luz expõe respostas diferentes à vida oferecida."
+          },
+          {
+            "title": "O amigo do noivo e a alegria de João",
+            "start": 22,
+            "end": 30,
+            "explanation": "O encontro público de dois ministérios suscita preocupação entre os discípulos de João. O Batista interpreta o que acontece como realização da sua vocação e se alegra por Jesus receber atenção."
+          },
+          {
+            "title": "O testemunho que vem do céu",
+            "start": 31,
+            "end": 36,
+            "explanation": "O fechamento contrasta as origens e a autoridade das vozes, relaciona a palavra do enviado ao dom do Espírito e encerra com a diferença entre receber e rejeitar o Filho."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "O reconhecimento inicial baseado nos sinais não responde à necessidade de nascer do alto."
+          },
+          {
+            "verse": 14,
+            "insight": "A alusão ao deserto liga a palavra sobre a vida ao levantamento do Filho do Homem."
+          },
+          {
+            "verse": 17,
+            "insight": "A finalidade do envio do Filho é explicitada pela oposição entre salvar e condenar."
+          },
+          {
+            "verse": 29,
+            "insight": "O Batista não se apresenta como centro das bodas: sua alegria consiste em reconhecer a voz do noivo."
+          },
+          {
+            "verse": 36,
+            "insight": "A conclusão põe a vida eterna no presente de quem crê, sem reduzir a recusa a uma diferença de opinião."
+          }
+        ],
+        "biblical_theology": "Ezequiel 36 promete purificação, coração novo e Espírito ao povo de Israel. A conversa com Nicodemos retoma esse horizonte sem reduzir a promessa a um mecanismo religioso. A história de Números 21 oferece a moldura de morte e vida em que Jesus fala do Filho levantado. Mais adiante, João 12 explicita a cruz como sentido do levantamento; aqui, ela já se anuncia como lugar de vida para quem crê.",
+        "doctrines": [
+          {
+            "title": "Regeneração",
+            "verse": 5,
+            "teaching": "A participação no Reino pressupõe uma renovação atribuída a Deus e ao Espírito. Conhecimento religioso e origem familiar não produzem a vida do alto por si.",
+            "limit": "O capítulo não fixa sozinho como a linguagem da água se relaciona com todos os detalhes da prática batismal."
+          },
+          {
+            "title": "Amor e envio do Filho",
+            "verse": 17,
+            "teaching": "Deus age em favor do mundo ao enviar o Filho para salvar. O amor não é uma disposição abstrata: manifesta-se numa entrega que chama à fé.",
+            "limit": "A finalidade salvadora não apaga o contraste entre crer e rejeitar a luz."
+          },
+          {
+            "title": "Vida eterna recebida pela fé",
+            "verse": 36,
+            "teaching": "Aquele que crê no Filho tem vida eterna já na forma presente da promessa. O mesmo versículo adverte que a rejeição não é moralmente indiferente.",
+            "limit": "A vida presente não se confunde com garantia de saúde, êxito ou ausência de sofrimento."
+          }
+        ],
+        "interpretive_care": "Evite atribuir um motivo certo a Nicodemos por ter ido à noite. As traduções podem posicionar de modo diferente o fim das falas e interpretar o sujeito em 3:34 de formas distintas; nenhuma dessas decisões deve sustentar sozinha uma tese doutrinária. Leia as referências a Israel dentro de sua história, sem generalizar a atitude de interlocutores específicos a todo um povo.",
+        "questions": [
+          "O que muda quando lemos a pergunta de Nicodemos à luz da promessa de Ezequiel sobre água, coração novo e Espírito?",
+          "Como o amor de Deus, a entrega do Filho e o contraste entre luz e trevas se relacionam neste capítulo?",
+          "Que atitude dos discípulos de João revela uma lógica de competição e como o próprio João responde a ela?"
+        ],
+        "exercise": "Faça três colunas com as palavras nascer, crer e testemunhar. Escolha dois momentos do capítulo para cada coluna e anote quem age, que resposta aparece e o que o relato não permite concluir.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Nicodemos é identificado por nome e como autoridade religiosa entre os judeus; a nota da edição registra sua condição de fariseu.",
+            "interpretation": "Sua posição torna mais expressiva a conversa: mesmo alguém instruído nas Escrituras precisa ouvir o anúncio da vida que nasce do Espírito.",
+            "limit": "A filiação religiosa de Nicodemos não autoriza retratar todos os fariseus como iguais nem decidir de antemão o que ele fará."
+          },
+          {
+            "verse": 2,
+            "observation": "Nicodemos procura Jesus à noite, chama-o mestre e recorre aos sinais como indício de que Deus o enviou.",
+            "interpretation": "Ele reconhece algo verdadeiro, mas sua avaliação de Jesus ainda é menor do que o testemunho que ouvirá sobre o Filho vindo do céu.",
+            "limit": "O horário pode ter força literária ao lado do tema da luz, mas o narrador não explica qual foi o motivo de Nicodemos para ir à noite."
+          },
+          {
+            "verse": 3,
+            "observation": "Jesus responde falando de um nascimento necessário para ver o Reino de Deus, em vez de comentar a lista de sinais.",
+            "interpretation": "O Reino não se torna visível por competência religiosa. A ambiguidade de anōthen, novo nascimento e nascimento do alto, ajuda a ouvir a iniciativa divina.",
+            "limit": "O versículo não descreve uma técnica de conversão nem exige que todo convertido saiba identificar o instante exato do novo nascimento."
+          },
+          {
+            "verse": 4,
+            "observation": "Nicodemos entende o nascimento em sentido biológico e pergunta como um adulto poderia voltar ao ventre.",
+            "interpretation": "A reação evidencia a diferença entre repetir o início da vida física e receber uma vida cuja origem não é explicada pela biologia.",
+            "limit": "Não se pode saber se a pergunta expressava somente perplexidade ou também resistência; o narrador registra sua formulação, não seus motivos."
+          },
+          {
+            "verse": 5,
+            "observation": "Jesus relaciona entrar no Reino a nascer de água e Espírito.",
+            "interpretation": "A proximidade entre purificação pela água e renovação pelo Espírito em Ezequiel 36 ilumina a linguagem. A entrada no Reino depende da ação restauradora de Deus.",
+            "limit": "A expressão é lida de modos diferentes, inclusive em relação ao batismo; o versículo não resolve sozinho toda a discussão sobre sua eficácia."
+          },
+          {
+            "verse": 6,
+            "observation": "Jesus distingue a origem da vida nascida da carne da origem da vida nascida do Espírito.",
+            "interpretation": "A geração humana transmite vida humana, mas não consegue produzir por si a vida de Deus. É necessário distinguir criação e regeneração sem desprezar nenhuma delas.",
+            "limit": "Carne não equivale aqui a corpo mau; o próprio Evangelho afirma que o Verbo se fez carne em João 1:14."
+          },
+          {
+            "verse": 7,
+            "observation": "Jesus retoma a exigência do novo nascimento e diz a Nicodemos que ela não deve surpreendê-lo.",
+            "interpretation": "O dito, dirigido pessoalmente a um mestre em Israel, estende a necessidade do nascimento do alto além desse único interlocutor.",
+            "limit": "A universalidade da necessidade não dá autorização para medir ou classificar a intimidade espiritual de pessoas por sinais exteriores."
+          },
+          {
+            "verse": 8,
+            "observation": "O vento é percebido pelo som sem que seu trajeto esteja sob controle de quem o escuta; Jesus o aproxima do que nasce do Espírito.",
+            "interpretation": "O mesmo termo grego pode evocar vento e espírito. A imagem ajuda a reconhecer uma ação real sem confundir o reconhecimento de seus efeitos com o controle de sua origem.",
+            "limit": "Jesus não propõe uma teoria meteorológica nem ensina que o Espírito aja de maneira caótica ou desconectada de sua palavra."
+          },
+          {
+            "verse": 9,
+            "observation": "Nicodemos pergunta como a realidade anunciada pode acontecer.",
+            "interpretation": "A pergunta mantém diante do leitor a distância entre saber termos religiosos e compreender a promessa à luz da ação de Deus.",
+            "limit": "O capítulo não registra a resposta final de Nicodemos à conversa. Deixar a pergunta em aberto não permite decretar seu destino."
+          },
+          {
+            "verse": 10,
+            "observation": "Jesus confronta o mestre em Israel com o fato de ele não compreender o que está sendo dito.",
+            "interpretation": "Israel já tinha recebido promessas de purificação e Espírito. A pergunta mostra que Jesus não apresenta a renovação como assunto alheio à história bíblica anterior.",
+            "limit": "O texto não diz que Nicodemos desconhecia todas as passagens pertinentes, nem pretende ridicularizar o estudo das Escrituras."
+          },
+          {
+            "verse": 11,
+            "observation": "Jesus contrasta um testemunho apoiado no que se sabe e viu com a recusa de recebê-lo.",
+            "interpretation": "O problema não é simplesmente falta de dados. Diante de um testemunho que reivindica autoridade, o interlocutor é chamado a escutar e responder.",
+            "limit": "A distribuição dos plurais no discurso não identifica com certeza uma lista de testemunhas; não é preciso inventar quem está incluído."
+          },
+          {
+            "verse": 12,
+            "observation": "Jesus contrapõe a dificuldade de crer quando fala de realidades terrestres à dificuldade de crer a respeito das celestes.",
+            "interpretation": "Se a renovação descrita em linguagem próxima da experiência já encontra resistência, a revelação de sua origem em Deus exige mais do que curiosidade.",
+            "limit": "A passagem não oferece uma lista fechada das coisas do céu e da terra nem opõe conhecimento científico e fé cristã."
+          },
+          {
+            "verse": 13,
+            "observation": "Jesus contrapõe a subida ao céu à origem daquele que de lá veio, o Filho do Homem.",
+            "interpretation": "O ensino sobre o alto é autorizado pela origem do próprio Jesus: ele não depende de uma incursão humana ao céu para conhecer o Pai.",
+            "limit": "O ponto é sua autoridade reveladora única, e não uma descrição de todos os destinos humanos mencionados em outras passagens bíblicas."
+          },
+          {
+            "verse": 14,
+            "observation": "Jesus aproxima o levantamento da serpente por Moisés do levantamento necessário do Filho do Homem.",
+            "interpretation": "O episódio do deserto mostra vida concedida a pessoas ameaçadas de morte. A alusão orienta a leitura do levantamento de Jesus na cruz, esclarecido depois no Evangelho.",
+            "limit": "A aproximação opera pelo ato de levantar e pela oferta de vida, não por equivalência moral entre Jesus e tudo o que a serpente simboliza em outros textos."
+          },
+          {
+            "verse": 15,
+            "observation": "A finalidade do levantamento é que quem crê no Filho tenha vida eterna.",
+            "interpretation": "A resposta ao Filho não compra a vida; é o modo de recebê-la. A narrativa aproxima a oferta divina e a confiança pessoal sem separar o sinal de Jesus.",
+            "limit": "Vida eterna não se reduz a evitar dificuldades agora, e a fé não é uma fórmula verbal que garanta imunidade ao sofrimento."
+          },
+          {
+            "verse": 16,
+            "observation": "O texto relaciona o amor de Deus pelo mundo à entrega do Filho único e à promessa de vida a quem crê.",
+            "interpretation": "A entrega do Filho manifesta concretamente como Deus ama um mundo que não é descrito como merecedor. A fé responde ao dom, não desencadeia o amor divino.",
+            "limit": "O propósito salvador não promete que toda pessoa responderá como se não houvesse recusa; os versículos seguintes tratam dessa possibilidade."
+          },
+          {
+            "verse": 17,
+            "observation": "O envio do Filho é caracterizado pela finalidade de salvar o mundo, não de condená-lo.",
+            "interpretation": "A imagem central é a iniciativa de resgate. A gravidade do juízo nos versículos seguintes não transforma a missão do Filho em prazer de condenar.",
+            "limit": "Dizer que salvar é o propósito do envio não elimina o juízo nem afirma que a conduta humana é indiferente."
+          },
+          {
+            "verse": 18,
+            "observation": "A passagem distingue quem crê de quem recusa crer no Filho e descreve a segunda situação como já sujeita à condenação.",
+            "interpretation": "O juízo não é apenas uma realidade futura: a resposta ao Filho já revela onde a pessoa se coloca em relação à vida oferecida.",
+            "limit": "A afirmação não entrega ao leitor a função de emitir sentenças individuais nem resolve todos os casos imagináveis de acesso ao anúncio."
+          },
+          {
+            "verse": 19,
+            "observation": "A chegada da luz expõe o contraste com pessoas que preferem as trevas por causa de suas obras.",
+            "interpretation": "O juízo é descrito como exposição de uma preferência moral. A luz não cria as obras más: ao chegar, torna visível o que elas procuram preservar.",
+            "limit": "A descrição não significa que todo sofrimento decorre de atos ocultos de quem sofre, nem que seja segura toda exposição pública."
+          },
+          {
+            "verse": 20,
+            "observation": "Quem pratica o mal evita a luz para que suas ações não sejam chamadas à vista.",
+            "interpretation": "A recusa tem uma finalidade defensiva: permanecer escondido evita o confronto que poderia abrir caminho à mudança.",
+            "limit": "O versículo não manda revelar histórias íntimas a qualquer público; vulnerabilidade e verdade podem exigir apoio seguro."
+          },
+          {
+            "verse": 21,
+            "observation": "Quem pratica a verdade se aproxima da luz para que se reconheça a origem divina das suas obras.",
+            "interpretation": "O contraste é entre encobrir e deixar aparecer. A abertura à luz não faz das boas obras um troféu, pois o texto atribui a Deus o que se manifesta nelas.",
+            "limit": "O trecho não promete perfeição moral imediata nem diz que a pessoa na luz já não precisa confessar e reparar falhas."
+          },
+          {
+            "verse": 22,
+            "observation": "O relato deixa o diálogo e mostra Jesus e os discípulos passando um período na Judeia, associados à atividade de batizar.",
+            "interpretation": "A mudança de espaço torna pública a questão do testemunho e da resposta ao chamado. João 4:2 distinguirá a ação dos discípulos da ação pessoal de Jesus.",
+            "limit": "O resumo do ministério não exige contradizer a explicação posterior de que não era o próprio Jesus quem realizava os batismos."
+          },
+          {
+            "verse": 23,
+            "observation": "O Batista também atua em Enom, perto de Salim, num lugar com água suficiente.",
+            "interpretation": "Os dois ministérios aparecem em atividade no mesmo período. O detalhe sobre a água situa as circunstâncias concretas da obra de João.",
+            "limit": "A abundância de água esclarece a escolha do local no relato, mas não basta para fixar a localização moderna ou decidir sozinha o modo do batismo."
+          },
+          {
+            "verse": 24,
+            "observation": "O narrador situa o episódio antes de João ser preso.",
+            "interpretation": "O parêntese deixa explícita a sobreposição temporal das duas atividades, impedindo ler a perda de atenção como mero efeito de João já estar preso.",
+            "limit": "O versículo não fornece data exata nem descreve os responsáveis, as acusações ou o desfecho da prisão."
+          },
+          {
+            "verse": 25,
+            "observation": "Uma discussão sobre purificação envolve alguns discípulos de João e um interlocutor não nomeado.",
+            "interpretation": "A questão ritual forma a ocasião para surgir a inquietação sobre o alcance dos dois ministérios. O debate importa pela resposta que provoca, não pelo resultado ritual em si.",
+            "limit": "O narrador não registra os argumentos das partes; não se pode reconstruir uma controvérsia completa ou seu desfecho técnico."
+          },
+          {
+            "verse": 26,
+            "observation": "Os discípulos voltam a João, lembram seu testemunho anterior e se queixam de que as pessoas vão atrás de Jesus.",
+            "interpretation": "Eles conhecem a origem da relação entre João e Jesus, mas enxergam a atenção dada a Jesus como perda para o seu grupo. Isso põe à prova o propósito do testemunho.",
+            "limit": "A expressão abrangente sobre todos irem a Jesus traduz a preocupação dos discípulos, e não uma contagem das pessoas batizadas."
+          },
+          {
+            "verse": 27,
+            "observation": "João afirma que ninguém recebe coisa alguma se não lhe for concedida do céu.",
+            "interpretation": "A resposta desloca a competição pelo reconhecimento para a gratidão pelo que Deus confia. João pode reconhecer limites sem tratar a missão alheia como ameaça.",
+            "limit": "O princípio não torna divinamente aprovado todo poder que alguém alega ter recebido nem dispensa prestar contas do seu exercício."
+          },
+          {
+            "verse": 28,
+            "observation": "João chama seus próprios discípulos como testemunhas de que negou ser o Cristo e foi enviado adiante dele.",
+            "interpretation": "A crise não muda sua vocação. Ao lembrá-los da declaração anterior, João apresenta a centralidade de Jesus como realização, não fracasso, de sua missão.",
+            "limit": "Ser enviado adiante não dá a João o lugar do Messias, mas também não torna seu testemunho inútil ou sem valor."
+          },
+          {
+            "verse": 29,
+            "observation": "João aplica à situação a imagem do noivo e de seu amigo, que se alegra ao ouvi-lo.",
+            "interpretation": "A alegria do amigo não depende de receber a atenção reservada ao noivo. A figura dá linguagem à alegria de João quando Jesus ocupa o centro.",
+            "limit": "A parábola curta não pede que se atribua uma identidade independente a cada detalhe das bodas nem que se reconstrua um rito inteiro."
+          },
+          {
+            "verse": 30,
+            "observation": "João resume o movimento da cena pelo crescimento de Jesus e pela diminuição de sua própria visibilidade.",
+            "interpretation": "Ele aceita que sua tarefa de testemunha seja bem-sucedida exatamente quando a atenção passa dele a Jesus. A humildade aparece como alegria bem orientada.",
+            "limit": "A frase não ensina que uma pessoa deva apagar sua dignidade ou aceitar abuso; descreve a relação entre João e aquele a quem aponta."
+          },
+          {
+            "verse": 31,
+            "observation": "A fala contrasta quem é da terra com aquele que vem do alto e afirma a superioridade do que vem do céu.",
+            "interpretation": "A origem da voz de Jesus dá peso ao seu testemunho. Seu lugar acima de todos explica por que o Batista não precisa competir com ele.",
+            "limit": "A origem terrena não torna toda fala humana falsa; o contraste diz respeito à diferença entre testemunho recebido e revelação do Filho."
+          },
+          {
+            "verse": 32,
+            "observation": "Aquele que vem do céu testemunha o que viu e ouviu, mas encontra pouca recepção.",
+            "interpretation": "A confiabilidade da testemunha e a recepção de sua palavra não são a mesma coisa. A resistência dos ouvintes não invalida a revelação.",
+            "limit": "A baixa recepção não deve ser tomada como negação de todo acolhimento; a frase seguinte fala explicitamente de quem recebe o testemunho."
+          },
+          {
+            "verse": 33,
+            "observation": "Quem recebe o testemunho reconhece que Deus é verdadeiro.",
+            "interpretation": "A fé não fabrica a verdade de Deus: dá assentimento ao Deus que se faz conhecer pelo enviado. A resposta do ouvinte honra a origem da palavra.",
+            "limit": "Aceitar esse testemunho não implica aceitar sem discernimento toda afirmação posterior que diga falar em nome de Deus."
+          },
+          {
+            "verse": 34,
+            "observation": "O enviado fala as palavras de Deus, e a frase associa seu testemunho ao dom do Espírito sem medida.",
+            "interpretation": "O testemunho de Jesus corresponde à plenitude da atuação divina. A abundância do Espírito aqui sustenta a confiabilidade da missão do enviado.",
+            "limit": "O sujeito implícito de dar é entendido de modos diferentes nas traduções; a passagem não distribui fórmulas para medir o Espírito na experiência de cada pessoa."
+          },
+          {
+            "verse": 35,
+            "observation": "O amor do Pai pelo Filho é acompanhado da afirmação de que tudo foi entregue em suas mãos.",
+            "interpretation": "A autoridade do Filho é apresentada dentro de uma relação de amor, sem conflito entre o Pai que envia e Jesus que fala suas palavras.",
+            "limit": "A afirmação não faz do Filho um rival do Pai e não fornece, isoladamente, a terminologia completa das relações trinitárias."
+          },
+          {
+            "verse": 36,
+            "observation": "O capítulo termina contrapondo a vida de quem crê à permanência da ira sobre quem rejeita o Filho.",
+            "interpretation": "A forma presente da promessa situa a vida eterna já na relação com o Filho, e a recusa é tratada como uma resposta de consequências sérias.",
+            "limit": "Não se trata de licença para ameaçar pessoas nem de diagnóstico de cada revés como punição divina; o contraste diz respeito à resposta ao Filho."
+          }
+        ]
+      }
+    }
+  }
+]
