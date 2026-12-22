@@ -121,3 +121,13 @@ test("blocks a future chapter before accessing even a cached study",async()=>{
  assert.equal(denied.status,403);
  assert.deepEqual(calls,[]);
 });
+
+test("João 1 tem exposição válida com os 51 versículos na ordem da ONBV",()=>{
+ const seed=JSON.parse(readFileSync(new URL("../sql/seeds/john-1-exposition.json",import.meta.url),"utf8"));
+ const base=JSON.parse(readFileSync(new URL("../sql/seeds/daily-bread-editorial.json",import.meta.url),"utf8"))
+  .find(row=>row.book_id===43&&row.chapter_number===1).study;
+ const expected=Array.from({length:51},(_,i)=>i+1);
+ assert.equal(validDailyBread({...base,...seed},"43:1"),true);
+ assert.equal(validChapterExposition(seed.exposition,"43:1",expected),true);
+ assert.equal(validChapterExposition({...seed.exposition,comments:seed.exposition.comments.slice(1)},"43:1",expected),false);
+});

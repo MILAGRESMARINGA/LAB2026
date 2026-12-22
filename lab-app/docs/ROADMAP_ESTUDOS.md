@@ -39,7 +39,8 @@ Encontros completos incluídos nesta versão da biblioteca:
 
 - [ ] Expandir o catálogo por tema e edição, sem reproduzir obras comerciais.
 - [ ] Registrar separadamente fontes consultadas e indicações bibliográficas.
-- [ ] Priorizar o Pão Diário por capítulo e as ferramentas por versículo, sem confundi-los com os encontros de formação.
+- [x] Dia 1: exposições integrais de Gênesis 1, Salmo 1 e João 1 no Pão Diário do capítulo.
+- [ ] Próximos capítulos do Pão Diário, mantendo as ferramentas por versículo separadas dos encontros de formação.
 - [ ] Avaliar busca assistida apenas com conteúdo próprio ou material com direitos confirmados; revisão editorial continua obrigatória.
 
 Cada encontro completo tem contexto histórico-bíblico, exegese, diálogo com a tradição, aplicação, quatro perguntas para reflexão ou GC e indicações de leitura. Meta de 800–1.200 palavras. Evidência científica entra quando pertinente à pergunta, não para provar doutrina. As fontes de ficção ou de prática de liderança nunca são tratadas como evidência histórica.
