@@ -1,0 +1,1306 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 12,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco, tradicionalmente associado a Moisés. A narrativa do chamado de Abrão não identifica seu redator.",
+        "audience": "Nas Escrituras de Israel, a história apresenta a origem da vocação de Abrão, sua família e a promessa que alcança povos além de seus descendentes.",
+        "genre": "Narrativa patriarcal de chamado, peregrinação e crise",
+        "setting": "Depois da dispersão de Babel e da genealogia de Sem até a família de Terá, o itinerário passa de Harã a Canaã. A fome leva Abrão e Sarai temporariamente ao Egito."
+      },
+      "exegesis": {
+        "structure": "Os versos 1–3 trazem chamado e bênção; 4–9 narram a partida, a travessia de Canaã e os altares. A fome muda o rumo em 10–13, e a estratégia de Abrão compromete Sarai em 14–16. Nos versos 17–20, o Senhor intervém e o faraó confronta Abrão antes de mandá-los embora.",
+        "terms": [
+          {
+            "term": "Deixar e ir",
+            "explanation": "O mandamento enumera terra, parentes e casa paterna e dirige Abrão a um lugar que Deus mostrará. Pede confiança antes de oferecer todos os detalhes."
+          },
+          {
+            "term": "Nome",
+            "explanation": "Em Babel, a cidade busca fabricar seu próprio nome. Aqui Deus promete dar nome a Abrão e liga esse reconhecimento ao chamado de abençoar outros."
+          },
+          {
+            "term": "Bênção",
+            "explanation": "O bem prometido a Abrão deve alcançar outros povos. O capítulo diferencia receber da parte de Deus de usar a promessa para obter vantagem pessoal."
+          },
+          {
+            "term": "Altar",
+            "explanation": "Abrão marca o encontro com o Senhor e pratica culto enquanto ainda vive em tendas. A adoração responde à promessa; não é prova de que a família já tenha a posse anunciada."
+          }
+        ]
+      },
+      "theology": "Deus toma a iniciativa de chamar e abençoar em favor de muitos. Abrão responde em fé, mas a pressão da fome e do medo revela que o chamado não elimina a possibilidade de ferir o próximo. O Senhor age a favor de Sarai; isso preserva a promessa sem converter a estratégia de Abrão em exemplo moral.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 11,
+          "start": 4,
+          "end": 9,
+          "explanation": "A ambição de Babel e a dispersão antecedem a promessa de um nome concedido por Deus e de bênção para todos os povos."
+        },
+        {
+          "book_id": 1,
+          "chapter": 20,
+          "start": 9,
+          "end": 13,
+          "explanation": "Uma outra cena em que Sara é apresentada como irmã esclarece a recorrência da estratégia. As explicações dadas lá não anulam a crítica do faraó em Gênesis 12."
+        },
+        {
+          "book_id": 48,
+          "chapter": 3,
+          "start": 6,
+          "end": 9,
+          "explanation": "Paulo lê a promessa a Abraão no horizonte do evangelho alcançando as nações e associa a bênção à fé, não à afirmação de superioridade familiar."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 8,
+          "end": 10,
+          "explanation": "Hebreus destaca a partida que precede o conhecimento do destino e a moradia em tendas, em contraste com a esperança da cidade preparada por Deus."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada: consulte as notas a Gênesis 12 para aprofundar parentesco, migração em épocas de fome e proteção familiar no antigo Oriente Próximo. Contexto social explica pressões da cena, não absolve decisões que expõem Sarai."
+        }
+      ],
+      "reflection": "Há um contraste entre o passo de fé de Abrão para fora de Harã e sua tentativa de controlar a crise do Egito. A pergunta pastoral não é apenas se temos fé, mas se a nossa forma de buscar segurança transfere o risco para outra pessoa.",
+      "tension": "A promessa tem alcance amplo, mas chega a uma família frágil. O medo pode conviver com a fé; isso não faz de todo gesto movido pelo medo uma resposta fiel.",
+      "learning": "Ser chamado a abençoar inclui responder pelas escolhas que atingem o outro. A fidelidade de Deus não torna as decisões de seus servos imunes à correção.",
+      "applications": [
+        "Observe uma decisão que você pretende tomar para se proteger. Pergunte quem carregaria o custo dessa estratégia e procure uma opção que não coloque essa pessoa em risco.",
+        "Escolha uma dádiva que você já recebeu, como tempo, conhecimento ou apoio, e use-a esta semana em favor de alguém que não poderia retribuir.",
+        "Ao receber uma correção bem fundamentada, não use sua posição religiosa como defesa. Nomeie o dano e procure uma mudança concreta."
+      ],
+      "prayer": "Deus de Abraão, ajuda-me a receber tua graça sem tratá-la como privilégio fechado. Dá-me fé quando não conheço todo o caminho e coragem para não trocar a segurança de outra pessoa pelo meu conforto.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:12",
+        "edition": "ONBV",
+        "thesis": "Deus chama Abrão a caminhar em fé e tornar-se bênção; a crise no Egito mostra que a promessa permanece mesmo quando sua resposta humana precisa de correção.",
+        "summary": "O chamado divino retira Abrão de seu lugar conhecido e abre uma promessa de terra, descendência, nome e bênção para as nações. Ele parte com Sarai, Ló e sua casa, atravessa terra já habitada e ergue altares enquanto peregrina. A fome o leva ao Egito, onde tenta preservar a própria vida apresentando Sarai como irmã. Ela é levada ao palácio, e Abrão sai beneficiado pela concessão de bens, ao menos inicialmente. Deus intervém por causa dela, e é o faraó quem verbaliza a censura à omissão de Abrão. O capítulo não termina com o protagonista acima de crítica, mas com a família preservada e com um sério contraste entre bênção prometida e poder usado para proteger a si mesmo.",
+        "reading_method": "Faça uma lista dos verbos atribuídos ao Senhor nos versos 1–3. Depois compare a partida obediente de 4–9 com o motivo explicitado por Abrão em 11–13. Em 17–20, anote quem age, quem confronta e o que o narrador deixa sem resposta.",
+        "movements": [
+          {
+            "title": "Chamado para sair e abençoar",
+            "start": 1,
+            "end": 3,
+            "explanation": "Deus inicia uma caminhada sem fornecer coordenadas completas. As promessas unem o futuro de Abrão ao bem de outros povos."
+          },
+          {
+            "title": "Partida e culto na terra habitada",
+            "start": 4,
+            "end": 9,
+            "explanation": "Abrão obedece, viaja com a casa e ergue altares; o futuro anunciado não se confunde com posse imediata da terra."
+          },
+          {
+            "title": "Fome, medo e tentativa de controle",
+            "start": 10,
+            "end": 13,
+            "explanation": "A fome exige deslocamento; perto do Egito, Abrão formula uma estratégia em que a segurança dele depende da exposição de Sarai."
+          },
+          {
+            "title": "O custo para Sarai e a intervenção",
+            "start": 14,
+            "end": 20,
+            "explanation": "O que Abrão procura para si contrasta com o que acontece a Sarai. Deus intervém por causa dela, e o faraó explicita a gravidade da omissão."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "A promessa de um nome não termina na reputação de Abrão: o verso o chama a ser bênção."
+          },
+          {
+            "verse": 6,
+            "insight": "O narrador registra a presença cananeia antes da repetição da promessa."
+          },
+          {
+            "verse": 13,
+            "insight": "É Abrão, não Deus, quem enuncia a estratégia para preservar a própria vida."
+          },
+          {
+            "verse": 17,
+            "insight": "O texto explicita por causa de quem Deus intervém: Sarai."
+          },
+          {
+            "verse": 18,
+            "insight": "O faraó faz perguntas que o leitor não precisa suavizar para defender o patriarca."
+          }
+        ],
+        "biblical_theology": "O Deus que dispersa o empreendimento de autopromoção em Babel chama uma família para abençoar as famílias da terra. A ordem de partir inaugura uma vida em que a dádiva precede o cumprimento. Hebreus 11:8–10 destaca fé peregrina, enquanto Gálatas 3:6–9 lê a bênção às nações à luz do evangelho. Essa recepção não transforma a terra de Canaã em conquista particular disponível a qualquer leitor nem trata todas as condutas de Abrão como exemplares.",
+        "doctrines": [
+          {
+            "title": "A graça chama para além do próprio conforto",
+            "verse": 2,
+            "teaching": "Deus é o sujeito dos verbos que prometem abençoar e engrandecer. O destinatário não recebe um fim fechado em si: é chamado a tornar-se bênção.",
+            "limit": "O verso não promete fama, riqueza ou grande família a cada crente; fala de uma vocação específica com alcance para outros povos."
+          },
+          {
+            "title": "A fé convive com respostas falhas",
+            "verse": 13,
+            "teaching": "A saída de Harã expressa confiança, mas no Egito Abrão busca proteção com uma omissão que transfere risco. A narrativa distingue a promessa divina do método do patriarca.",
+            "limit": "A falha de Abrão não pode ser usada para exigir de vítimas uma exposição imprudente ao perigo nem para liberar mentiras de responsabilidade."
+          },
+          {
+            "title": "Deus vê quem fica exposto",
+            "verse": 17,
+            "teaching": "A intervenção é atribuída ao Senhor e tem Sarai como referência, embora ela não fale neste episódio. O relato se recusa a narrar somente o êxito econômico de Abrão.",
+            "limit": "Não trate calamidades modernas como sinais que autorizem acusar pessoas de um pecado específico."
+          }
+        ],
+        "interpretive_care": "Não apresente a passagem como receita de prosperidade, justificativa da escravidão nem aprovação do estratagema de Abrão. A expressão da ONBV sobre escravos não apaga a vulnerabilidade das pessoas da casa. Não invente reação ou consentimento de Sarai, nem suponha que Gênesis 12 descreve relações sexuais no palácio. A história não identifica o faraó; a localização da narrativa não fornece, por si, data absoluta.",
+        "questions": [
+          "O que muda quando lemos o nome prometido a Abrão junto de sua missão de abençoar os povos?",
+          "Quem carrega o custo da estratégia de 12:13, e como o verso 17 corrige nosso ponto de vista sobre a cena?",
+          "Como sustentar ao mesmo tempo a confiança de Abrão na partida e a necessidade de corrigir sua conduta no Egito?"
+        ],
+        "exercise": "Anote em duas colunas o que Deus promete nos versos 1–3 e o que Abrão procura para si em 11–16. Compare os beneficiários de cada ação e escreva uma alternativa responsável para uma decisão atual em que seu medo poderia impor risco a outra pessoa.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor chama Abrão a deixar terra, parentes e casa paterna.",
+            "interpretation": "A enumeração afunila da região ao núcleo familiar. Abrão deve abrir mão de formas concretas de segurança antes de conhecer todos os detalhes do destino.",
+            "limit": "Não transforme o chamado particular em regra para abandonar família ou responsabilidades."
+          },
+          {
+            "verse": 2,
+            "observation": "Deus promete formar uma nação, abençoar Abrão e engrandecer seu nome.",
+            "interpretation": "O renome, em contraste com Babel, vem como dom e é ligado ao benefício de muitos. A ênfase recai no que Deus fará e na direção que dará à dádiva.",
+            "limit": "Essa vocação singular não promete celebridade ou riqueza a todo fiel."
+          },
+          {
+            "verse": 3,
+            "observation": "A bênção passa de quem se relaciona com Abrão a todos os povos da terra.",
+            "interpretation": "A promessa desloca o foco do destino privado de uma família para a abertura universal. A proteção de Abrão serve a uma história que abrange outros, não à vingança particular.",
+            "limit": "A palavra não autoriza um leitor a ameaçar quem o critique nem declara todo ato de Abrão aprovado."
+          },
+          {
+            "verse": 4,
+            "observation": "Abrão parte de Harã aos 75 anos, e Ló o acompanha.",
+            "interpretation": "A narrativa responde ao imperativo do Senhor com uma ação observável. Idade e presença do sobrinho mostram que a travessia se insere em relações e tempos reais.",
+            "limit": "A idade de Abrão não estabelece condição para vocação em outras histórias."
+          },
+          {
+            "verse": 5,
+            "observation": "Sarai, Ló, a casa e os bens acompanham Abrão até Canaã.",
+            "interpretation": "A viagem tem consequências para pessoas que o narrador não registra como destinatárias da mesma fala direta. A ONBV menciona escravos, lembrando a fragilidade de vidas dentro de uma casa patriarcal.",
+            "limit": "Mencionar uma prática antiga não é endossá-la nem supor que todos puderam escolher livremente partir."
+          },
+          {
+            "verse": 6,
+            "observation": "Abrão chega perto de Siquém, numa terra onde viviam cananeus.",
+            "interpretation": "A presença dos moradores é enunciada antes da renovação da promessa. A terra não aparece como espaço vazio, e a chegada de Abrão ainda é peregrinação.",
+            "limit": "O verso não fornece sozinho critérios geopolíticos ou jurídicos para disputas atuais."
+          },
+          {
+            "verse": 7,
+            "observation": "O Senhor promete a terra aos descendentes, e Abrão ergue um altar.",
+            "interpretation": "A aparição é seguida de culto, não de ocupação imediata. A promessa abre um futuro que o patriarca recorda mesmo sem vê-lo completo.",
+            "limit": "Construir o altar não compra a dádiva nem transforma o lugar em propriedade automática."
+          },
+          {
+            "verse": 8,
+            "observation": "Entre Betel e Ai, Abrão acampa, ergue um altar e ora ao Senhor.",
+            "interpretation": "A tenda marca mobilidade; o altar e a oração mostram que a peregrinação inclui períodos de culto. A fé não fica apenas no primeiro momento da partida.",
+            "limit": "O verso não impõe altar físico em toda oração cristã."
+          },
+          {
+            "verse": 9,
+            "observation": "Abrão prossegue na direção do Neguebe.",
+            "interpretation": "O movimento mantém aberta a história em Canaã e prepara a deslocação pela fome. O itinerário da promessa não é descrito como instalação estável logo na chegada.",
+            "limit": "A breve nota não indica itinerário arqueológico completo."
+          },
+          {
+            "verse": 10,
+            "observation": "A fome severa leva Abrão a residir por algum tempo no Egito.",
+            "interpretation": "O perigo físico atinge a família no caminho prometido. A narrativa passa da travessia com altares a uma realidade em que o sustento precisa ser procurado.",
+            "limit": "A decisão de viajar não é explicitamente condenada nem ordenada por Deus neste verso."
+          },
+          {
+            "verse": 11,
+            "observation": "Ao aproximar-se, Abrão chama atenção para a beleza de Sarai.",
+            "interpretation": "A fala prepara a lógica do medo que ele exporá. Sarai começa a ser tratada por ele pelo efeito que prevê do olhar dos outros.",
+            "limit": "A aparência de Sarai não a torna responsável pelo que outros planejem ou façam."
+          },
+          {
+            "verse": 12,
+            "observation": "Abrão imagina que o matarão para ficar com sua mulher.",
+            "interpretation": "A ameaça aparece na fala de quem teme e calcula risco. O episódio não pressupõe que a previsão toda se cumpriria se ele dissesse a verdade.",
+            "limit": "Não atribua intenção homicida a todos os egípcios com base nessa fala."
+          },
+          {
+            "verse": 13,
+            "observation": "Abrão pede que Sarai se apresente como irmã para poupá-lo.",
+            "interpretation": "O propósito é explicitamente a própria segurança e o bom tratamento que espera receber. A estratégia retém a condição decisiva de Sarai ser sua mulher e retira dela proteção.",
+            "limit": "Uma explicação sobre parentesco em Gênesis 20 não elimina a função enganosa da omissão neste episódio."
+          },
+          {
+            "verse": 14,
+            "observation": "A aparência de Sarai é notada logo na chegada.",
+            "interpretation": "Esta parte da expectativa de Abrão se realiza, mas o narrador ainda não confirma a hipótese de homicídio. O foco narrativo se transfere para o que sucederá a Sarai.",
+            "limit": "O verso não diz que ela procurou essa atenção ou recebeu opção segura para recusá-la."
+          },
+          {
+            "verse": 15,
+            "observation": "Os homens da corte recomendam Sarai, e ela é levada ao palácio.",
+            "interpretation": "Sua trajetória é narrada na voz passiva, sinal de que outros decidem sua situação. O poder do faraó e dos oficiais pesa sobre uma mulher em terra estrangeira.",
+            "limit": "Não suponha consentimento nem detalhe contato sexual ou ausência dele sem afirmação do texto."
+          },
+          {
+            "verse": 16,
+            "observation": "O faraó dá animais e pessoas de serviço a Abrão por causa dela.",
+            "interpretation": "O ganho de Abrão concretiza a desigualdade da estratégia: a casa recebe bens enquanto Sarai perde liberdade de movimento. O narrador não chama os presentes de recompensa de Deus.",
+            "limit": "Não use a lista de bens como modelo de prosperidade nem a presença de servos como endosso da escravidão."
+          },
+          {
+            "verse": 17,
+            "observation": "O Senhor fere a casa do faraó com pragas por causa de Sarai.",
+            "interpretation": "A intervenção rompe o êxito aparente da estratégia e mantém Sarai no centro. A fidelidade divina à pessoa exposta não apaga a necessidade de confrontar Abrão.",
+            "limit": "O verso não explica a forma das pragas nem oferece critério para atribuir desastres atuais ao pecado de alguém."
+          },
+          {
+            "verse": 18,
+            "observation": "O faraó convoca Abrão e o interroga sobre a omissão do vínculo conjugal.",
+            "interpretation": "O estrangeiro faz a pergunta ética central da cena. Sua interpelação impede identificar automaticamente o patriarca com a voz moral correta em todos os momentos.",
+            "limit": "A censura não transforma o faraó em personagem acima de crítica nem resolve responsabilidades omitidas pelo relato."
+          },
+          {
+            "verse": 19,
+            "observation": "O faraó diz que recebeu Sarai como esposa e manda que ela saia com Abrão.",
+            "interpretation": "A fala remonta ao modo como a omissão orientou a ação do governante e desfaz o vínculo que ele presumiu constituir. O narrador não registra justificativa de Abrão em resposta.",
+            "limit": "A linguagem de tomada por esposa não permite reconstruir o que ocorreu no espaço privado."
+          },
+          {
+            "verse": 20,
+            "observation": "A família parte por ordem do faraó, acompanhada do que possuía.",
+            "interpretation": "A saída preserva a continuidade da promessa, mas não valida o plano que expôs Sarai. O relato fecha o episódio com movimento rumo à próxima etapa, não com defesa do protagonista.",
+            "limit": "Levar bens não equivale a receber certificado divino de inocência ou de mérito."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 1,
+    "chapter_number": 13,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco, tradicionalmente associado a Moisés. O capítulo não identifica seu redator.",
+        "audience": "Nas Escrituras de Israel, a história mostra como a família chamada a abençoar as nações lida com desavença, terra habitada e promessa antes de possuir o que lhe foi anunciado.",
+        "genre": "Narrativa patriarcal de retorno, negociação e renovação da promessa",
+        "setting": "Depois do episódio do Egito, Abrão retorna pelo Neguebe ao lugar de culto entre Betel e Ai. A demanda dos rebanhos leva à separação de Ló; Abrão segue para perto de Hebrom."
+      },
+      "exegesis": {
+        "structure": "Os versos 1–4 descrevem a volta ao altar; 5–7, a riqueza das duas casas e o conflito por sustento. Em 8–13, Abrão oferece a escolha e Ló toma a planície. Nos versos 14–18, Deus chama Abrão a olhar e percorrer a terra, e o patriarca muda o acampamento e constrói um altar.",
+        "terms": [
+          {
+            "term": "Parentes próximos",
+            "explanation": "Abrão apela ao vínculo familiar para impedir a escalada, inclusive entre os pastores que trabalham para as casas. Preservar o parentesco requer rearranjar a convivência."
+          },
+          {
+            "term": "Planície do Jordão",
+            "explanation": "Terra irrigada que atrai Ló. O narrador compara a paisagem com jardim e Egito, mas enquadra sua beleza pela referência ao futuro de Sodoma."
+          },
+          {
+            "term": "Olhar",
+            "explanation": "Ló observa para decidir o que tomará; depois, Deus manda Abrão olhar o que promete conceder. O contraste está na origem e no horizonte de cada decisão, não na condenação do uso dos olhos."
+          },
+          {
+            "term": "Pó da terra",
+            "explanation": "Imagem de uma descendência impossível de contar. A promessa responde ao horizonte futuro da família, não a uma planilha de população."
+          }
+        ]
+      },
+      "theology": "A promessa de Deus libera Abrão para não disputar a primeira escolha. Ela convive com a necessidade de negociar alimento, espaço e relações humanas; confiar não é negar a escassez. O Senhor reafirma sua palavra enquanto os altares e tendas continuam marcando a condição peregrina de Abrão.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 12,
+          "start": 6,
+          "end": 9,
+          "explanation": "O retorno ao altar entre Betel e Ai religa a crise atual à primeira peregrinação por terra já habitada."
+        },
+        {
+          "book_id": 1,
+          "chapter": 19,
+          "start": 27,
+          "end": 29,
+          "explanation": "A destruição da planície, anunciada de passagem em 13:10, reaparece na narrativa posterior, que distingue o livramento de Ló do destino das cidades."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 8,
+          "end": 10,
+          "explanation": "Hebreus distingue promessa e posse imediata, lembrando a vida de Abrão, Isaque e Jacó em tendas e sua esperança no que Deus prepara."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "Paulo exorta a buscar a paz no que depender de nós e a não retribuir mal por mal. Esse chamado esclarece a diferença entre recuar de uma disputa e tolerar agressão."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada: consulte as notas a Gênesis 13 sobre pastoreio, o valor da água e a geografia narrada. O pano de fundo histórico ajuda a entender a disputa sem transformar o texto em mapa exato."
+        }
+      ],
+      "reflection": "Abrão não resolve a briga pedindo que todos suportem o mesmo arranjo. Ele chama Ló para conversar, dá margem de escolha e aceita uma nova distância. Às vezes a paz precisa de espaço, não de insistência numa convivência que só multiplica o desgaste.",
+      "tension": "Uma paisagem vantajosa perante os olhos pode esconder perigos relacionais. Por outro lado, ceder a primeira escolha não é o mesmo que desistir de responsabilidade, de companhia ou de todo recurso.",
+      "learning": "O capítulo põe em diálogo duas formas de escolher: medir vantagens imediatas ou agir dentro de uma promessa que permite proteger vínculos e assumir limites.",
+      "applications": [
+        "Antes de discutir quem leva vantagem num conflito, identifique o recurso concreto que falta e as pessoas atingidas. Proponha uma mudança de arranjo em vez de julgar intenções.",
+        "Em um impasse familiar comum e seguro, ofereça duas alternativas claras que preservem o vínculo. Se houver violência ou exploração, priorize segurança e apoio adequado, não concessão privada.",
+        "Ao escolher trabalho, moradia ou comunidade, considere não só o ganho imediato, mas o efeito da decisão sobre pessoas, hábitos e compromissos de longo prazo."
+      ],
+      "prayer": "Senhor, ajuda-me a resolver conflitos sem transformar o próximo em adversário. Dá-me discernimento para enxergar além da vantagem imediata e firmeza para estabelecer limites que protejam a vida e a convivência.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:13",
+        "edition": "ONBV",
+        "thesis": "Diante de uma disputa real, Abrão protege o vínculo ao oferecer a primeira escolha a Ló; a promessa de Deus permanece maior que a vantagem que um lado pode tomar.",
+        "summary": "Abrão retorna do Egito com a família e reabre o caminho do culto entre Betel e Ai. A prosperidade das casas não elimina limites: a terra não sustenta juntas as duas estruturas, e a disputa chega aos pastores. Abrão propõe uma separação de áreas e oferece a Ló a primeira escolha. A planície escolhida é muito fértil, mas sua descrição já antecipa o juízo sobre Sodoma. Depois da separação, o Senhor manda Abrão olhar a terra em todas as direções e reafirma a promessa de descendência e terra. O capítulo termina em Hebrom com a tenda e o altar, não com uma cena de vitória competitiva sobre o sobrinho.",
+        "reading_method": "Marque o que a terra suporta nos versos 5–7 e o que muda no arranjo proposto em 8–9. Compare quem olha e para quê em 10 e 14; depois veja como os versos 4 e 18 emolduram a história com culto.",
+        "movements": [
+          {
+            "title": "De volta ao altar",
+            "start": 1,
+            "end": 4,
+            "explanation": "O itinerário reconecta a jornada após o Egito ao lugar onde Abrão cultuou o Senhor antes da fome."
+          },
+          {
+            "title": "Um conflito por espaço e sustento",
+            "start": 5,
+            "end": 7,
+            "explanation": "As casas enriquecem, mas entre elas e os demais habitantes há limites reais. Os trabalhadores manifestam a tensão dos recursos."
+          },
+          {
+            "title": "Duas casas, dois caminhos",
+            "start": 8,
+            "end": 13,
+            "explanation": "Abrão oferece uma forma de reduzir a disputa. Ló escolhe uma área fértil cuja descrição contém o aviso sobre Sodoma."
+          },
+          {
+            "title": "A promessa renovada e o altar",
+            "start": 14,
+            "end": 18,
+            "explanation": "Deus dirige o olhar e os passos de Abrão. A promessa de uma terra e de descendentes termina em peregrinação e adoração, não posse imediata."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "O culto de retorno remete a um altar construído antes do deslocamento ao Egito."
+          },
+          {
+            "verse": 7,
+            "insight": "O narrador lembra outros habitantes na mesma cena da disputa por recursos."
+          },
+          {
+            "verse": 9,
+            "insight": "Abrão oferece a escolha sem condicionar o acordo à própria preferência."
+          },
+          {
+            "verse": 10,
+            "insight": "A riqueza visual da planície é descrita antes da destruição que o narrador já conhece."
+          },
+          {
+            "verse": 14,
+            "insight": "Depois de Ló escolher com os olhos, o Senhor é quem manda Abrão olhar."
+          }
+        ],
+        "biblical_theology": "A promessa da terra ressurge depois de um conflito resolvido por separação de espaços, não por agressão. Hebreus 11:8–10 mantém lado a lado a promessa e a moradia em tendas, projetando a esperança dos peregrinos além do ganho já mensurável. Romanos 12:17–21 descreve a paz como responsabilidade naquilo que depende do crente, sem entregar a ele controle do comportamento alheio nem exigir que permaneça desprotegido.",
+        "doctrines": [
+          {
+            "title": "Paz requer decisões concretas",
+            "verse": 8,
+            "teaching": "Abrão fala diretamente e inclui os pastores no interesse da paz. O parentesco não substitui a mudança estrutural necessária para proteger a convivência.",
+            "limit": "O convite a fazer as pazes não leva a vítima a negociar sem proteção com um agressor. Autoridades e redes responsáveis de apoio continuam importantes."
+          },
+          {
+            "title": "A promessa não é prêmio por esperteza",
+            "verse": 15,
+            "teaching": "A palavra do Senhor vem depois de Abrão abrir mão de escolher primeiro. A terra é apresentada como dádiva divina, não como resultado de vencer Ló.",
+            "limit": "O verso se refere à promessa a Abrão e sua descendência; não é direito individual a terras ou certificado jurídico para uma disputa contemporânea."
+          },
+          {
+            "title": "Culto durante a peregrinação",
+            "verse": 18,
+            "teaching": "Abrão volta a erguer um altar no novo acampamento. Adorar não é só celebrar na chegada final; também expressa confiança quando a promessa ainda aponta adiante.",
+            "limit": "O verso não exige altares físicos aos cristãos nem reduz a fé a morar ou cultuar num lugar específico."
+          }
+        ],
+        "interpretive_care": "O narrador registra a escolha de Ló e a maldade de Sodoma, mas não descreve toda a intenção de Ló nem o condena simplesmente por buscar água e pastagem. Jardins, Egito e planície entram como comparações, não como mapas. Não determine os detalhes dos pecados de Sodoma a partir apenas de 13:13, nem use o episódio para hostilizar pessoas. A promessa da terra não substitui a interpretação histórica e jurídica de conflitos atuais.",
+        "questions": [
+          "O que a presença dos pastores, cananeus e ferezeus acrescenta à leitura de um conflito que poderia parecer somente entre parentes?",
+          "Qual diferença há entre o que Ló observa na planície e o que Deus pede que Abrão veja depois da separação?",
+          "O que os dois altares ensinam sobre cultivar a fé antes de resolver todos os problemas de convivência?"
+        ],
+        "exercise": "Desenhe uma linha com três pontos: altar de retorno, separação das casas e novo altar. Em seguida, descreva uma situação comum em que um limite claro, acordado sem ameaças, pode fazer mais pela paz do que manter o arranjo antigo.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Abrão sai do Egito com a família e os bens, rumo ao Neguebe; Ló segue com ele.",
+            "interpretation": "A continuidade da casa não elimina a memória da crise anterior. Ló ainda está no mesmo itinerário, preparando o contraste com a separação que virá.",
+            "limit": "A saída não prova reconciliação completa entre todos nem afirma que todo bem veio de uma decisão justa."
+          },
+          {
+            "verse": 2,
+            "observation": "Gado, prata e ouro indicam que Abrão se tornou muito rico.",
+            "interpretation": "A riqueza dará peso ao conflito seguinte, em vez de eliminar os problemas. O leitor não deve confundir abundância de bens com capacidade ilimitada do território.",
+            "limit": "O narrador não formula sinal universal de fé a partir do patrimônio de Abrão."
+          },
+          {
+            "verse": 3,
+            "observation": "O grupo retorna por etapas ao acampamento entre Betel e Ai.",
+            "interpretation": "O retorno retoma o caminho antes interrompido pela fome. O ritmo de jornada por etapas sublinha a vida sem instalação definitiva.",
+            "limit": "Não há distância ou duração suficiente para reconstruir todas as paradas."
+          },
+          {
+            "verse": 4,
+            "observation": "Abrão chega ao altar anterior e volta a cultuar o Senhor.",
+            "interpretation": "A narrativa passa da crise para uma prática retomada; não precisa inventar uma oração para mostrar o retorno ao culto. O mesmo lugar religa duas fases da jornada.",
+            "limit": "O verso não registra penitência pronunciada, nem o conteúdo do culto."
+          },
+          {
+            "verse": 5,
+            "observation": "Ló também dispõe de muitos animais e pessoas que trabalham para ele.",
+            "interpretation": "A abundância de Ló implica necessidades próprias de água, alimento e coordenação do trabalho. Sua casa já não aparece apenas como apêndice sem peso do tio.",
+            "limit": "Não se afirma que todos os bens de Ló tenham sido recebidos por doação de Abrão."
+          },
+          {
+            "verse": 6,
+            "observation": "Os bens são tantos que a região não sustenta juntas as duas casas.",
+            "interpretation": "O narrador identifica um limite material; a escassez local não é mero pretexto inventado pelos pastores. Antes de discutir culpa, é preciso entender por que o arranjo não funciona.",
+            "limit": "A falta é localizada na situação das duas casas, não uma afirmação de esterilidade de toda Canaã."
+          },
+          {
+            "verse": 7,
+            "observation": "Os pastores entram em disputa, e cananeus e ferezeus também habitam a região.",
+            "interpretation": "Outras comunidades estão presentes no cenário das escolhas da família. Lembrar quem mais vive ali impede narrar a terra como campo vazio de apenas dois proprietários.",
+            "limit": "Não se diz que esses outros povos tenham iniciado a desavença."
+          },
+          {
+            "verse": 8,
+            "observation": "Abrão pede fim da briga e lembra que ele e Ló são parentes.",
+            "interpretation": "O apelo protege trabalhadores e parentes, pois a discórdia de um nível ameaça chegar ao outro. Abrão toma a iniciativa de falar antes de ampliar a disputa.",
+            "limit": "Preservar o vínculo não significa manter proximidade a qualquer custo nem desprezar proteção legal."
+          },
+          {
+            "verse": 9,
+            "observation": "Abrão oferece a Ló a primeira escolha e aceita a direção restante.",
+            "interpretation": "A proposta troca imposição por um limite concreto entre os rebanhos. As direções alternativas abrem negociação em vez de afirmar superioridade pela força.",
+            "limit": "A fala não divide juridicamente toda a terra entre os dois nem cria regra de que a pessoa mais vulnerável deva ceder."
+          },
+          {
+            "verse": 10,
+            "observation": "Ló percebe a planície irrigada, comparável a jardim e Egito, antes da ruína das cidades.",
+            "interpretation": "A abundância visível é real, mas o conhecimento do narrador introduz uma advertência que o protagonista não verbaliza. A descrição ajuda a separar a fertilidade da segurança moral da escolha.",
+            "limit": "O verso não estabelece que a beleza ou a fertilidade sejam más nem data a destruição de Sodoma."
+          },
+          {
+            "verse": 11,
+            "observation": "Ló escolhe a planície e se desloca a leste, concluindo a separação.",
+            "interpretation": "O acordo evita que duas casas disputem o mesmo espaço. A direção de Ló é consequência da escolha narrada e cria um novo horizonte para cada jornada.",
+            "limit": "O verso não diz que os dois familiares se tornaram inimigos ou romperam definitivamente o vínculo."
+          },
+          {
+            "verse": 12,
+            "observation": "Abrão permanece em Canaã, enquanto Ló acampa na planície e se aproxima de Sodoma.",
+            "interpretation": "A escolha de território também muda as vizinhanças de Ló. O texto prepara episódios que mostrarão o que viver tão perto da cidade implica.",
+            "limit": "O verso ainda fala de proximidade; não o force a descrever neste instante a mesma moradia de Gênesis 19."
+          },
+          {
+            "verse": 13,
+            "observation": "A maldade dos homens de Sodoma é nomeada diante do Senhor.",
+            "interpretation": "O narrador contrapõe reputação moral e atratividade geográfica em versos próximos. Assim, a terra bem irrigada não resolve por si o problema do lugar em que alguém passa a viver.",
+            "limit": "O diagnóstico breve não enumera os pecados da cidade nem licencia intolerância contra pessoas atuais."
+          },
+          {
+            "verse": 14,
+            "observation": "Depois da separação, Deus manda Abrão olhar para todas as direções.",
+            "interpretation": "O gesto ecoa o olhar de Ló, mas agora o horizonte vem da palavra divina. A narrativa passa de uma escolha em meio à disputa à lembrança de uma promessa.",
+            "limit": "A ordem não torna toda visão pessoal ou todo desejo territorial uma voz de Deus."
+          },
+          {
+            "verse": 15,
+            "observation": "Deus promete a terra a Abrão e seus descendentes “para sempre”, na formulação da ONBV.",
+            "interpretation": "O futuro da família não se reduz à porção que Ló não escolheu. A decisão de paz não anula a continuidade da promessa pronunciada pelo Senhor.",
+            "limit": "A afirmação deve ser lida no arco bíblico e histórico; não é uma decisão cadastral moderna."
+          },
+          {
+            "verse": 16,
+            "observation": "A descendência anunciada é comparada ao pó da terra, impossível de contar.",
+            "interpretation": "A comparação responde ao horizonte de uma família ainda pequena. A vastidão está na dádiva anunciada, não nas posses presentes nem no número de pastores.",
+            "limit": "O pó funciona como imagem de abundância, não fórmula para cálculo demográfico."
+          },
+          {
+            "verse": 17,
+            "observation": "Deus pede que Abrão percorra a extensão da terra prometida.",
+            "interpretation": "Andar torna a esperança uma experiência corporal de quem visita e habita provisoriamente. O movimento depende da palavra anterior e não substitui o futuro prometido.",
+            "limit": "Percorrer uma região não é o mesmo que adquirir posse por travessia ou apropriação."
+          },
+          {
+            "verse": 18,
+            "observation": "Abrão acampa perto de Hebrom, junto a Manre, e constrói um altar.",
+            "interpretation": "O fecho combina mudança de lugar e continuidade do culto. A família segue peregrina, e a promessa não precisa virar vitória imediata para que Abrão adore.",
+            "limit": "O verso não situa todas as coordenadas do assentamento nem obriga a culto naquele lugar."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 8,
+    "study": {
+      "literary_context": {
+        "author": "O cabeçalho atribui o salmo a Davi e o destina ao mestre de música. A ONBV apresenta a indicação 'Os lagares'; o termo hebraico de origem incerta pode ser um nome musical, e o título não permite reconstruir o modo de execução. Nesta edição, o cabeçalho não tem número próprio e precede o v. 1.",
+        "audience": "A voz dirige-se ao Senhor e o chama de 'nosso', convidando a comunidade a partilhar do espanto. Ao olhar o céu, ela pergunta pelo lugar da humanidade, não apenas pelo valor de uma pessoa isolada ou de um povo.",
+        "genre": "Hino de louvor ao Criador, emoldurado por um refrão e articulado por uma pergunta sobre a humanidade.",
+        "setting": "A contemplação da lua e das estrelas, e depois a enumeração dos animais domésticos, selvagens e marinhos, dão forma concreta à poesia. Não se identifica data nem episódio. A atividade humana é vista do ponto de vista de Israel, que atribui ao Senhor, não aos astros, a criação e o governo da terra."
+      },
+      "exegesis": {
+        "structure": "O louvor abre no v. 1, passa pela força que Deus manifesta por meio dos pequenos no v. 2 e contempla o céu nos vv. 3–4. Nos vv. 5–8, a atenção divina toma a forma de honra e responsabilidade dadas à humanidade. O v. 9 repete o refrão e devolve toda a reflexão à glória do Criador.",
+        "terms": [
+          {
+            "term": "Nome",
+            "explanation": "Nos vv. 1 e 9, o nome designa o Senhor tal como é conhecido em seu caráter e em suas obras. Sua majestade não se encerra num lugar sagrado nem depende de a comunidade ser numerosa."
+          },
+          {
+            "term": "Filho do homem",
+            "explanation": "No v. 4, é paralelo a 'homem' e designa um ser humano mortal no contexto imediato. Hebreus desenvolve a relação do poema com Jesus sem obrigar a entender a expressão como título exclusivo em sua primeira ocorrência no salmo."
+          },
+          {
+            "term": "Pouco menor do que Deus",
+            "explanation": "A ONBV traduz assim o v. 5. O termo hebraico pode evocar Deus ou seres celestiais; a antiga tradução grega lê 'anjos', forma retomada em Hebreus 2. Em todo caso, honra concedida não elimina a distinção entre Criador e criatura."
+          },
+          {
+            "term": "Domínio",
+            "explanation": "No v. 6, o Senhor é quem confia à humanidade a autoridade sobre as obras de suas mãos. Trata-se de responsabilidade recebida e exercida sob seu governo, não de propriedade independente ou autorização para crueldade."
+          }
+        ]
+      },
+      "theology": "A glória pertence ao Criador; a dignidade da humanidade é glória recebida. A pequenez diante do cosmos não torna a pessoa descartável, assim como a honra recebida não a torna divina. Deus usa os pequenos para derrotar a pretensão dos adversários e chama a humanidade, agraciada mas limitada, a responder pela forma como exerce o poder.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 1,
+          "start": 26,
+          "end": 31,
+          "explanation": "Homem e mulher recebem juntos a imagem de Deus e a responsabilidade sobre as demais criaturas. O horizonte de Gênesis ajuda a entender o singular poético do Salmo 8 como referência à humanidade e o domínio como vocação, não privilégio de uma classe."
+        },
+        {
+          "book_id": 40,
+          "chapter": 21,
+          "start": 14,
+          "end": 16,
+          "explanation": "Mateus apresenta Jesus acolhendo a aclamação das crianças no templo e respondendo aos críticos com o Salmo 8. Na formulação grega retomada por Mateus, o acento cai no louvor preparado por Deus; a ONBV do salmo realça o poder manifestado através dos pequenos. A cena não autoriza explorar crianças em nome de uma causa."
+        },
+        {
+          "book_id": 58,
+          "chapter": 2,
+          "start": 5,
+          "end": 9,
+          "explanation": "Hebreus cita a forma grega de Sl 8:4–6, reconhece que ainda não vemos todas as coisas sujeitas e volta os olhos para Jesus, que provou a morte e foi coroado de glória. A vocação humana recebe nele uma realização que não depende de fingirmos que o mundo já está plenamente restaurado."
+        },
+        {
+          "book_id": 46,
+          "chapter": 15,
+          "start": 24,
+          "end": 28,
+          "explanation": "No argumento sobre a ressurreição, Paulo usa a imagem de pôr tudo debaixo dos pés em relação ao reinado de Cristo e à derrota da morte. A submissão final não significa divinizar o ser humano por sua capacidade de administrar a natureza."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Indicação para estudar imagens de realeza, dignidade humana e criação no antigo Oriente Próximo. Aqui, as fontes diretas para a leitura do salmo e de sua recepção cristã são Gênesis 1, Mateus 21, Hebreus 2 e 1 Coríntios 15."
+        }
+      ],
+      "reflection": "O salmista olha para algo tão vasto que a pergunta sobre o valor de uma pessoa se impõe. Sua resposta não é que a humanidade controla tudo, mas que Deus se lembra dela e lhe confia algo. Isso muda tanto a maneira como tratamos uma pessoa pouco notada quanto o modo como usamos uma autoridade que não nasceu de nós.",
+      "tension": "A pessoa é pequena diante do cosmos e, sem deixar de ser pequena, é coroada. Deus manifesta poder através de crianças e entrega responsabilidade a criaturas que dependem dele. Hebreus mantém essa tensão aberta: o mundo não está plenamente submetido diante dos nossos olhos, e o Filho coroado conheceu a morte.",
+      "learning": "Observe quem é o sujeito dos verbos principais: Deus cria, visita, coroa, dá autoridade e silencia adversários. A humanidade recebe e responde. Essa diferença entre origem e tarefa mantém unidos reverência, dignidade e cuidado.",
+      "applications": [
+        "Leia o salmo ao ar livre ou olhando por uma janela. Nomeie algo criado que não obedece aos seus desejos e agradeça por ele. Use esse momento para lembrar o que sua autoridade não controla.",
+        "Escolha um ponto em que o poder lhe foi confiado, em casa, no trabalho ou na igreja. Pergunte a quem é afetado o que sua decisão não está considerando; ouça sem converter essa pessoa em símbolo de sua própria virtude.",
+        "Adote um gesto verificável de cuidado com os seres e recursos ao seu redor, como diminuir desperdício de água, cuidar adequadamente de um animal ou reparar um dano ambiental pelo qual você é responsável."
+      ],
+      "prayer": "Senhor nosso, teu nome é maior que aquilo que vejo e que tudo o que consigo controlar. Obrigado por te lembrares de pessoas tão pequenas e por lhes dares dignidade. Ensina-me a ouvir quem tem pouca voz e a usar com responsabilidade o poder que recebo. Que Jesus forme em mim uma autoridade que serve.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:8",
+        "edition": "ONBV",
+        "thesis": "A majestade do Senhor não diminui a criatura humana: ele lhe dá atenção, dignidade e responsabilidade, de modo que seu valor e seu poder sejam sempre recebidos.",
+        "summary": "O refrão fala do Senhor cuja majestade abrange toda a terra. Antes de mencionar o domínio humano, o poeta mostra Deus agindo através de crianças incapazes de rivalizar com os fortes. Diante de um céu vasto, ele pergunta por que os mortais merecem atenção; não responde com uma lista de feitos, mas com o cuidado e a honra que Deus lhes concede. A responsabilidade abrange animais próximos e mundos vivos menos familiares. A última frase não louva o governante humano: torna a louvar o Senhor que confiou a tarefa.",
+        "reading_method": "Leia os vv. 1 e 9 juntos, depois marque os sujeitos e verbos dos vv. 2–6. Compare o que o salmista acha surpreendente no v. 4 com o que Deus faz no v. 5. Leia Gênesis 1:26–31 e Hebreus 2:5–9 em sequência, anotando o que cada texto acrescenta à vocação humana.",
+        "movements": [
+          {
+            "title": "Majestade e força dada aos pequenos",
+            "start": 1,
+            "end": 2,
+            "explanation": "O refrão abre o mundo inteiro para a glória de Deus. O primeiro exemplo de seu poder vem de crianças e recém-nascidos, não de gente que impressiona os poderosos."
+          },
+          {
+            "title": "Um céu amplo, uma criatura lembrada",
+            "start": 3,
+            "end": 4,
+            "explanation": "Lua e estrelas são obras do Senhor; a escala da criação leva à pergunta pela humanidade mortal que o mesmo Deus visita e da qual se lembra."
+          },
+          {
+            "title": "Coroa recebida e tarefa confiada",
+            "start": 5,
+            "end": 8,
+            "explanation": "Deus dá honra e responsabilidade à humanidade. O alcance da lista de animais amplia a tarefa, sem deslocar a fonte do governo nem confundir a pessoa humana com Deus."
+          },
+          {
+            "title": "O louvor volta ao Criador",
+            "start": 9,
+            "end": 9,
+            "explanation": "O refrão encerra a moldura e impede que a honra humana ocupe o lugar da majestade divina. A vocação confiada volta a ser razão para louvar o Senhor."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "As crianças e os recém-nascidos aparecem antes do domínio humano. O contraste impede medir a participação na obra de Deus pela capacidade de impressionar os fortes."
+          },
+          {
+            "verse": 4,
+            "insight": "As duas perguntas, sobre o ser humano e o filho do homem, não apresentam personagens distintos. O paralelismo reforça o espanto de que um mortal receba a atenção de Deus."
+          },
+          {
+            "verse": 5,
+            "insight": "A coroa vem de fora da humanidade; o verso não narra autopromoção. Há diferenciação entre quem dá a honra e quem a recebe."
+          },
+          {
+            "verse": 8,
+            "insight": "O poema chega a aves, peixes e criaturas do mar, distantes da economia de rebanhos do v. 7. O horizonte confiado é maior do que o que o orante consegue ver ou manejar."
+          }
+        ],
+        "biblical_theology": "Gênesis 1 explicita que mulheres e homens compartilham dignidade e tarefa; o Salmo 8 canta essa vocação. Mateus 21 retoma o testemunho dos pequenos ao narrar a aclamação de Jesus. Hebreus 2 mantém juntas a condição humana, a ausência de submissão plena no presente e a glória de Jesus depois de provar a morte. Em 1 Coríntios 15, a derrota da morte faz parte do reinado de Cristo. O cumprimento cristológico preserva a esperança humana sem transformar domínio em ambição por controle total.",
+        "doctrines": [
+          {
+            "title": "Dignidade humana recebida",
+            "verse": 5,
+            "teaching": "A dignidade vem do cuidado e da honra que Deus concede. Nenhuma produtividade, força, maturidade ou posição social cria o valor humano que o salmo recebe como dom.",
+            "limit": "O verso não ensina que a humanidade participe da essência de Deus ou que a tradução adotada resolva sozinha a questão do hebraico."
+          },
+          {
+            "title": "Autoridade que presta contas",
+            "verse": 6,
+            "teaching": "O domínio pertence à tarefa que Deus confia sobre as obras que continuam sendo dele. À luz de Gênesis 1, a autoridade humana deve ser exercida com cuidado e limites, não com desprezo pelas criaturas.",
+            "limit": "O salmo não legitima violência contra pessoas nem dá instruções técnicas sobre manejo da criação."
+          },
+          {
+            "title": "A vocação humana vista em Jesus",
+            "verse": 5,
+            "teaching": "Hebreus 2 retoma os versos sobre pequenez e coroação para apontar a Jesus, que conheceu a morte e está coroado. A esperança futura não depende de atribuir aos humanos atuais um controle que o próprio texto diz ainda não vermos.",
+            "limit": "Não reduza o salmo à leitura cristológica como se a pergunta histórica pela dignidade humana não estivesse presente."
+          }
+        ],
+        "interpretive_care": "Mantenha distintos o termo hebraico do v. 5, a formulação escolhida pela ONBV e a forma grega citada em Hebreus. No v. 2, Mateus recorre à tradição textual grega ao falar em louvor. O v. 4 não individualiza o 'filho do homem' no contexto do salmo; o Novo Testamento aplica o poema a Jesus com novo alcance. A afirmação de domínio não autoriza explorar pessoas vulneráveis ou tratar a natureza como descartável.",
+        "questions": [
+          "Por que o salmo mostra a força de Deus através dos pequenos antes de descrever a autoridade confiada à humanidade?",
+          "O que muda no exercício do poder quando a coroa do v. 5 e a responsabilidade do v. 6 são vistas como dons, não conquistas?",
+          "Como Hebreus 2:8–9 ajuda a evitar tanto o desespero diante da desordem atual quanto a ilusão de que já controlamos tudo?"
+        ],
+        "exercise": "Faça três anotações: algo grande que não governa; alguém pequeno aos olhos dos outros que merece ser ouvido; um aspecto do mundo pelo qual você realmente pode cuidar. Transforme a terceira anotação numa ação concreta e comece e termine a oração com o refrão do salmo.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A nota de execução antecede um louvor dirigido ao Senhor 'nosso', cuja majestade alcança a terra e cuja glória supera os céus.",
+            "interpretation": "O pronome aproxima a comunidade daquele cuja glória não cabe nela. O verso dá a escala do que virá: falar da criatura humana não deslocará para ela o centro do louvor.",
+            "limit": "A indicação musical não permite identificar um acontecimento ou reconstruir a melodia exata."
+          },
+          {
+            "verse": 2,
+            "observation": "Crianças e recém-nascidos são postos de um lado, e adversários movidos pela vingança, de outro.",
+            "interpretation": "A vitória atribuída a Deus não nasce da superioridade física de seus instrumentos. Em Mateus 21, a aclamação infantil expõe a incapacidade dos críticos de reconhecer o que está diante deles.",
+            "limit": "O texto não transforma toda fala infantil em oráculo nem torna legítimo usar crianças como instrumento de disputa."
+          },
+          {
+            "verse": 3,
+            "observation": "A voz em primeira pessoa olha a lua e as estrelas e atribui o céu às mãos do Senhor.",
+            "interpretation": "O cuidado não é uma ideia abstrata: a observação do mundo conduz o poeta a pensar em seu autor. A linguagem das mãos apresenta proximidade e agência sem engrandecer os astros como divindades.",
+            "limit": "Não use a metáfora das mãos como anatomia divina ou cronologia científica da origem dos astros."
+          },
+          {
+            "verse": 4,
+            "observation": "A contemplação desemboca em duas perguntas paralelas sobre a atenção divina ao ser humano.",
+            "interpretation": "A escala do universo não estabelece a escala do cuidado de Deus. O espanto nasce de que o Senhor voluntariamente se recorda de criaturas mortais, e não de que elas provem merecer atenção.",
+            "limit": "No contexto imediato, 'filho do homem' é paralelo de ser humano; a recepção em Hebreus acrescenta uma leitura cristológica, sem apagar esse sentido."
+          },
+          {
+            "verse": 5,
+            "observation": "Quem parecia insignificante é descrito como pouco menor do que Deus na ONBV e coroado de glória e honra.",
+            "interpretation": "A coroa põe a humanidade em posição singular, mas sempre como beneficiária de uma decisão divina. A diferença entre 'Deus' na ONBV e 'anjos' na forma grega de Hebreus não altera quem concede a dignidade.",
+            "limit": "A alta dignidade não equivale a igualdade com o Criador nem deve ser provada com uma única solução para o vocábulo hebraico."
+          },
+          {
+            "verse": 6,
+            "observation": "O Senhor dá domínio sobre sua criação; o poder humano aparece como algo delegado.",
+            "interpretation": "A precedência do doador limita a autoridade de quem recebe. A vocação não é apenas extrair benefício, mas responder a Deus pelo uso do poder sobre um mundo que lhe pertence.",
+            "limit": "O domínio do texto não é licença para consumo sem limites ou para submeter outras pessoas como se fossem bens."
+          },
+          {
+            "verse": 7,
+            "observation": "O catálogo passa do gado e das ovelhas aos animais do campo e da floresta.",
+            "interpretation": "A responsabilidade não se restringe ao que um pastor pode contar ou cercar. A passagem do familiar ao selvagem expande o horizonte de uma vocação que a humanidade não pode reduzir às suas posses.",
+            "limit": "Não se deve ler a lista como afirmação de que toda espécie pode ou deve ser domesticada."
+          },
+          {
+            "verse": 8,
+            "observation": "A menção a aves, peixes e habitantes dos mares amplia o inventário de seres vivos.",
+            "interpretation": "O poema inclui criaturas fora do campo de observação e controle imediatos de um leitor antigo. A amplitude desperta contenção: a autoridade recebida não torna o mundo inteiro conhecido ou dispensável.",
+            "limit": "A lista não oferece classificação biológica nem afirma que o ser humano controla cada criatura de fato."
+          },
+          {
+            "verse": 9,
+            "observation": "A frase final repete a aclamação ao Senhor, compartilhada pela comunidade desde o início.",
+            "interpretation": "A repetição corrige o ponto onde o leitor poderia parar: coroa e domínio não são a última palavra, mas motivos para admirar a generosidade de quem confia a tarefa. O louvor recoloca os dons em relação ao doador.",
+            "limit": "O refrão não rebaixa a pessoa humana a ponto de negar a dignidade afirmada nos versos centrais."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 43,
+    "chapter_number": 8,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído a João e vincula seu testemunho ao discípulo amado. A história de 8:1–11 tem evidência de transmissão distinta e não recebe autor próprio no texto.",
+        "audience": "O Evangelho convida seus leitores a discernir quem Jesus é e a receber vida pela fé nele (João 20:30–31).",
+        "genre": "Na forma da ONBV: narrativa de acusação interrompida, seguida de diálogos de controvérsia e revelação no templo.",
+        "setting": "Em Jerusalém, entre o monte das Oliveiras, o templo e a região da caixa de ofertas. A disputa cresce da credibilidade do ensino para a liberdade, a filiação e a identidade de Jesus."
+      },
+      "exegesis": {
+        "structure": "A mulher acusada é ouvida sem ser condenada e é chamada a mudar (1–11); a declaração sobre a luz suscita disputa sobre testemunho (12–20); a partida e a elevação revelam a origem de Jesus (21–30); a liberdade do Filho põe à prova as reivindicações de filiação (31–47); a relação com Abraão culmina na declaração Eu Sou (48–59).",
+        "terms": [
+          {
+            "term": "Luz do mundo",
+            "explanation": "A promessa de luz se dirige a quem segue Jesus. Liga sua pessoa à vida e ao discernimento, não apenas ao recebimento de informações."
+          },
+          {
+            "term": "Permanecer",
+            "explanation": "Continuar na palavra de Jesus é o retrato do discípulo. Permanência não compra o favor de Deus; é a duração da confiança que recebe e responde à verdade."
+          },
+          {
+            "term": "Verdade e liberdade",
+            "explanation": "A verdade de Jesus desmascara o domínio do pecado. O Filho oferece libertação real, que não se confunde com autonomia para fazer qualquer coisa nem com vantagem de origem."
+          },
+          {
+            "term": "Eu Sou",
+            "explanation": "No verso 58, o contraste entre o nascimento de Abraão e a existência de Jesus antes dele aponta à preexistência do Filho e pode ser lido à luz da autodeclaração do Deus de Israel."
+          }
+        ]
+      },
+      "theology": "A luz de Jesus não expõe pessoas para criar espetáculo: revela o pecado, chama a abandoná-lo e dá vida a quem permanece em sua palavra. A autoridade do Filho está em unidade com o Pai que o envia; ele não é apenas um mestre anterior a Abraão. Na leitura pentecostal arminiana, receber a liberdade é responder à graça do Filho, não conquistar vantagem por origem ou mérito. O chamado a permanecer tem consequências reais, mas a vida continua sendo dádiva. O conflito acusa mentira e violência em interlocutores específicos; não autoriza hostilidade ao povo judeu.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 20,
+          "start": 10,
+          "end": 10,
+          "explanation": "A Lei responsabiliza tanto o homem quanto a mulher pelo adultério. A comparação torna visível a aplicação seletiva dos acusadores, que expõem apenas a mulher em João 8:3–5."
+        },
+        {
+          "book_id": 5,
+          "chapter": 17,
+          "start": 2,
+          "end": 7,
+          "explanation": "Num caso com investigação e pena severa, a Lei exige testemunhas e lhes dá a responsabilidade de agir primeiro. Isso ilumina a palavra de Jesus aos acusadores, sem transformar as duas situações em casos jurídicos idênticos."
+        },
+        {
+          "book_id": 2,
+          "chapter": 3,
+          "start": 13,
+          "end": 15,
+          "explanation": "Deus se dá a conhecer a Moisés e declara seu nome. O contexto ilumina de modo canônico o peso de Eu Sou em João 8:58, sem impor equivalência verbal exata entre cada formulação."
+        },
+        {
+          "book_id": 43,
+          "chapter": 1,
+          "start": 1,
+          "end": 5,
+          "explanation": "O prólogo relaciona a existência anterior da Palavra, a vida e a luz. A conexão ajuda a ler o que o capítulo afirma sobre Jesus antes de Abraão e luz para quem o segue."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura de apoio indicada para investigar práticas antigas de testemunho e o ambiente do templo. A análise da Lei utiliza os próprios textos bíblicos; a referência bibliográfica não é apresentada como comprovação da origem do relato de 8:1–11."
+        }
+      ],
+      "reflection": "Há uma diferença entre deixar a palavra de Jesus corrigir nosso modo de viver e usar palavras corretas para expor alguém em público. A mulher é colocada à vista de todos, mas Jesus lhe dirige a palavra sem repetir a humilhação. Mais adiante, ele mostra que uma herança respeitada não livra ninguém da escravidão do pecado. A verdade é maior do que estar do lado vencedor numa discussão.",
+      "tension": "O capítulo une misericórdia com mudança real, liberdade com permanência, e honra aos antepassados com a necessidade de ouvir hoje. Perder um desses lados produz permissividade ou condenação sem justiça, orgulho de pertencimento ou liberdade sem responsabilidade.",
+      "learning": "Quem segue a luz não precisa proteger a própria imagem à custa de outra pessoa. O Filho é quem liberta: acolher a sua palavra, examinar-se com sinceridade e agir com justiça são respostas concretas à graça, não moedas para comprá-la.",
+      "applications": [
+        "Antes de partilhar um relato que exponha alguém, pare e verifique se compartilhá-lo protege pessoas ou só aumenta a vergonha. Prefira uma via responsável e privada que não esconda danos reais.",
+        "Releia João 8:31–36 e escolha um hábito que contradiz a verdade que você já aprendeu. Escreva um passo de reparação ou mudança que você possa praticar nesta semana.",
+        "Em grupo, compare as perguntas de Jesus em 8:10 e 8:46. Pratiquem formular uma pergunta que ouça a pessoa antes de rotulá-la, sem deixar de apurar condutas concretas."
+      ],
+      "prayer": "Pai, guia-nos pela luz do teu Filho. Livra-nos de usar a verdade para humilhar ou de usar a misericórdia para negar danos. Dá-nos disposição para permanecer na palavra de Jesus, confessar nossos pecados e caminhar na liberdade que ele dá. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "43:8",
+        "edition": "ONBV",
+        "thesis": "Jesus é a luz que oferece vida e liberdade a quem permanece em sua palavra; a misericórdia não esconde o pecado, e a verdade não justifica usar a Lei para humilhar.",
+        "summary": "Na ONBV, uma mulher é exposta no templo para que seus acusadores possam obter uma palavra contra Jesus. Os acusadores saem, ela pode responder, e Jesus reúne misericórdia e mudança. A discussão seguinte começa com a declaração de luz do mundo, passa pela credibilidade das testemunhas e pela relação entre Jesus e o Pai, e chega à liberdade do domínio do pecado. A disputa com pessoas que reivindicam Abraão termina quando Jesus afirma que já existia antes do nascimento do patriarca, e opositores respondem com pedras.",
+        "reading_method": "Leia 1–11 como a narrativa transmitida na ONBV, observando quem fala, acusa e finalmente é ouvido. Em 12–59, marque as referências a luz, Pai, palavra e liberdade. Compare 31–36 e 51–58, distinguindo a liberdade do pecado, a vida eterna e a identidade de Jesus.",
+        "movements": [
+          {
+            "title": "Acusação, escuta e misericórdia",
+            "start": 1,
+            "end": 11,
+            "explanation": "A mulher é exposta numa armadilha contra Jesus. Ele devolve a responsabilidade aos acusadores, conversa diretamente com ela e chama à mudança sem prolongar a condenação."
+          },
+          {
+            "title": "A luz e suas testemunhas",
+            "start": 12,
+            "end": 20,
+            "explanation": "A declaração de Jesus conduz ao debate sobre testemunho. Sua autoridade não descansa em autopromoção; ele atua e fala em unidade com o Pai."
+          },
+          {
+            "title": "Origem e destino do Filho",
+            "start": 21,
+            "end": 30,
+            "explanation": "O mal-entendido sobre a partida evidencia a dificuldade dos interlocutores. Jesus liga sua elevação ao reconhecimento de quem ele é e de quem recebe sua palavra."
+          },
+          {
+            "title": "A liberdade que o Filho dá",
+            "start": 31,
+            "end": 38,
+            "explanation": "Permanecer na palavra conduz à verdade e à liberdade. Jesus distingue a autoridade do Filho do orgulho de uma condição social ou de uma ascendência reivindicada."
+          },
+          {
+            "title": "Filiação reconhecida pela conduta",
+            "start": 39,
+            "end": 47,
+            "explanation": "A reivindicação de Abraão e de Deus é confrontada por tentativa de matar e por resistência à verdade. A paternidade em disputa não é uma categoria étnica."
+          },
+          {
+            "title": "Antes de Abraão",
+            "start": 48,
+            "end": 59,
+            "explanation": "O insulto dá lugar à pergunta se Jesus é maior do que Abraão. Sua declaração de preexistência aprofunda o sentido da luz e da liberdade, e a reação termina em nova ameaça."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 6,
+            "insight": "O narrador conta a intenção dos acusadores, mas escolhe não dizer o que Jesus escreveu."
+          },
+          {
+            "verse": 11,
+            "insight": "A não condenação e o chamado a não pecar mais aparecem na mesma palavra dirigida à mulher."
+          },
+          {
+            "verse": 31,
+            "insight": "Discípulo verdadeiro é descrito pela permanência na palavra, não por um título conquistado."
+          },
+          {
+            "verse": 37,
+            "insight": "Jesus reconhece a descendência de Abraão antes de criticar o desejo de matá-lo: a acusação não é genealógica."
+          },
+          {
+            "verse": 58,
+            "insight": "O verbo do nascimento atribuído a Abraão contrasta com a autodeclaração de Jesus."
+          }
+        ],
+        "biblical_theology": "A Lei de Moisés aparece como referência de justiça e testemunho, não como antagonista que se possa ridicularizar. Abraão é lembrado pela alegria diante da promessa, enquanto Jesus reivindica sua identidade anterior ao patriarca. O prólogo de João oferece a moldura de vida e luz. O Filho enviado revela o Pai, ilumina a conduta, chama à fé e liberta do pecado em vez de exaltar heranças como mérito.",
+        "doctrines": [
+          {
+            "title": "Graça que convoca à mudança",
+            "verse": 11,
+            "teaching": "Na narrativa recebida na ONBV, Jesus recusa condenar a mulher e a chama a não continuar no pecado. A misericórdia acolhe a pessoa e leva o mal a sério.",
+            "limit": "O relato não elimina a apuração de danos nem deve ser o único fundamento da doutrina, dada sua transmissão textual."
+          },
+          {
+            "title": "Liberdade recebida do Filho",
+            "verse": 36,
+            "teaching": "A verdade produz liberdade porque é acolhida na palavra de Jesus, e é o Filho quem liberta. O discipulado que permanece não transforma o dom em salário por desempenho.",
+            "limit": "Essa liberdade não promete ausência de lutas nem deve ser confundida com rejeição do cuidado comunitário ou profissional."
+          },
+          {
+            "title": "Preexistência e identidade de Jesus",
+            "verse": 58,
+            "teaching": "Antes de Abraão vir à existência, Jesus já é. A leitura cristã clássica entende a palavra em conjunto com o prólogo e com a relação do Filho com o Pai.",
+            "limit": "Não fundar toda a doutrina numa fórmula isolada nem usar a afirmação para apagar a pessoa do Pai."
+          }
+        ],
+        "interpretive_care": "João 7:53–8:11 falta em vários testemunhos gregos antigos e aparece em posições diferentes em parte da tradição. Este estudo comenta a forma da ONBV sem sugerir que todos os manuscritos trazem a narrativa no mesmo lugar. Nenhuma doutrina depende dela isoladamente. As acusações dos versos 37–49 são locais e morais; não as projete sobre judeus, samaritanos ou povos atuais.",
+        "questions": [
+          "Como e por que Jesus separa, nos versos 3–11, responsabilidade pelo pecado e humilhação pública da pessoa?",
+          "O que muda entre dizer que se conhece a verdade e permanecer na palavra que liberta, conforme 31–36?",
+          "Qual é a diferença entre reivindicar Abraão como antepassado e tomar sua alegria diante da promessa como exemplo, à luz de 37–40 e 56–58?"
+        ],
+        "exercise": "Divida uma página em três colunas: afirmação sobre Jesus, reação dos ouvintes e resposta que a leitura pede de mim. Use 8:12, 8:31–36 e 8:56–58. Depois escreva uma frase que distinga ouvir com justiça de expor ou condenar pela aparência.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus se retira para o monte das Oliveiras.",
+            "interpretation": "O verso faz a ponte entre a dispersão da cena anterior e o retorno ao templo na manhã seguinte. O relato não começa no momento da acusação: primeiro mostra o movimento de Jesus pela cidade.",
+            "limit": "O narrador não conta o que Jesus fez durante a permanência no monte."
+          },
+          {
+            "verse": 2,
+            "observation": "De manhã cedo, Jesus volta ao templo, se assenta e ensina as pessoas reunidas.",
+            "interpretation": "A reunião se forma para ouvir Jesus. A mulher que será colocada no centro não chega para pedir uma exposição pública; sua presença interrompe um ensino que já ocorria.",
+            "limit": "A postura de Jesus é parte do relato, não uma regra para a posição do corpo ao ensinar."
+          },
+          {
+            "verse": 3,
+            "observation": "Mestres da Lei e fariseus trazem uma mulher acusada de adultério e a colocam diante da multidão.",
+            "interpretation": "Ela entra na narrativa sob exposição pública e outros falam em seu lugar. A desigualdade da cena fica mais perceptível porque o homem envolvido não aparece.",
+            "limit": "O relato não informa por que o homem não foi trazido nem torna toda a tradição farisaica responsável por essa ação."
+          },
+          {
+            "verse": 4,
+            "observation": "Os acusadores afirmam que a mulher foi surpreendida no ato.",
+            "interpretation": "A alegação é apresentada como segura por quem acusa. O leitor, porém, só recebe o relato dos acusadores, sem possibilidade de saber como ocorreu a apuração.",
+            "limit": "Não acrescente detalhes sobre a vida, identidade ou motivação da mulher."
+          },
+          {
+            "verse": 5,
+            "observation": "Os acusadores invocam Moisés e exigem a posição de Jesus sobre o apedrejamento.",
+            "interpretation": "A pergunta é construída como alternativa estreita, antes de examinar a aplicação justa da Lei. Textos sobre adultério responsabilizam ambas as partes, e há distinções entre situações legais.",
+            "limit": "Não diga que Jesus aboliu toda justiça, nem que a pena específica fosse formulada da mesma maneira para todos os casos."
+          },
+          {
+            "verse": 6,
+            "observation": "O narrador revela a intenção de acusar Jesus; ele se inclina e escreve no chão.",
+            "interpretation": "A atuação dos acusadores contra Jesus explica por que a mulher foi tratada como parte de uma prova pública. O silêncio de Jesus impede que eles determinem imediatamente os termos da resposta.",
+            "limit": "Nada no texto identifica as palavras que Jesus escreveu."
+          },
+          {
+            "verse": 7,
+            "observation": "Jesus desafia quem está sem pecado a ser o primeiro a lançar a pedra.",
+            "interpretation": "A resposta recoloca a responsabilidade nas pessoas que sustentam a acusação e lembra o peso da iniciativa das testemunhas em Deuteronômio 17. Ninguém pode usar a Lei para condenar sem considerar a própria conduta naquele ato.",
+            "limit": "Não se deduz que só pessoas impecáveis possam exercer qualquer justiça ou proteger quem sofreu abuso."
+          },
+          {
+            "verse": 8,
+            "observation": "Jesus volta a se inclinar e a escrever.",
+            "interpretation": "O segundo gesto dá espaço à resposta dos ouvintes sem ampliar a exposição da mulher. A ação também impede que uma teoria sobre o conteúdo da escrita se torne necessária para entender o desfecho.",
+            "limit": "Não há base textual para dizer que Jesus anotou pecados, nomes ou um versículo."
+          },
+          {
+            "verse": 9,
+            "observation": "Os acusadores saem um a um, começando pelos mais velhos.",
+            "interpretation": "O abandono da acusação coletiva aparece como várias decisões individuais. Quem estava no centro diante de uma ameaça fica em condição de finalmente ouvir e falar por si.",
+            "limit": "O narrador não explica por que os mais velhos saíram primeiro nem afirma que os demais aprenderam a mesma lição."
+          },
+          {
+            "verse": 10,
+            "observation": "Jesus dirige a palavra à mulher e pergunta onde estão os acusadores.",
+            "interpretation": "A mudança é decisiva: ele fala com ela, em vez de apenas falar sobre ela. A pergunta identifica o efeito da retirada na situação de acusação.",
+            "limit": "O verso não informa o estado emocional da mulher ou tudo o que foi dito fora da cena."
+          },
+          {
+            "verse": 11,
+            "observation": "A mulher responde, e Jesus não a condena, mas a chama a abandonar o pecado.",
+            "interpretation": "A misericórdia não depende de prolongar a humilhação, e o chamado a mudar não é apagado por ela. A ordem de seguir adiante une acolhimento e responsabilidade.",
+            "limit": "A fala não promete impunidade para danos nem autoriza pressão para silenciar ou perdoar quem causa abuso."
+          },
+          {
+            "verse": 12,
+            "observation": "Jesus se apresenta como a luz do mundo e promete luz da vida a quem o segue.",
+            "interpretation": "A luz personifica a orientação e a vida encontradas em Jesus. Não é só informação para quem observa; a promessa acompanha o ato de seguir.",
+            "limit": "A imagem não cria promessa de que todo problema ou dúvida desapareça no presente."
+          },
+          {
+            "verse": 13,
+            "observation": "Os fariseus contestam o valor de um testemunho proferido em favor próprio.",
+            "interpretation": "A objeção desloca o foco da afirmação sobre a luz para sua credibilidade. É uma questão que o Evangelho já tratou pela reunião de testemunhas em João 5.",
+            "limit": "O narrador não endossa automaticamente a conclusão de que o testemunho de Jesus seja falso."
+          },
+          {
+            "verse": 14,
+            "observation": "Jesus afirma que seu testemunho é verdadeiro porque conhece sua origem e seu destino.",
+            "interpretation": "A verdade não depende da familiaridade dos ouvintes com seu lugar de criação. O argumento retorna à questão de onde ele vem e para onde vai, que organizou João 7.",
+            "limit": "Esta reivindicação de conhecimento singular não é autorização para qualquer pessoa validar suas próprias afirmações."
+          },
+          {
+            "verse": 15,
+            "observation": "Jesus contrapõe o julgamento segundo critérios superficiais à sua atuação.",
+            "interpretation": "O discurso critica um juízo apoiado em aparências, que não reconhece sua missão. A recusa de julgar desta maneira deve ser lida junto da hipótese de julgamento justo no verso seguinte.",
+            "limit": "Não use esta frase para negar a autoridade de julgar que João 5 atribui ao Filho."
+          },
+          {
+            "verse": 16,
+            "observation": "Jesus explica que, se julga, seu juízo é verdadeiro porque não atua sem o Pai.",
+            "interpretation": "A justiça de sua ação está vinculada ao Pai que o enviou, não à pressão ou ao prestígio dos interlocutores. Assim, diferença de método leva à própria relação entre Pai e Filho.",
+            "limit": "Não há aqui rivalidade entre o Pai e o Filho, nem necessidade de imaginar dois tribunais concorrentes."
+          },
+          {
+            "verse": 17,
+            "observation": "Jesus menciona a regra legal sobre o testemunho de duas pessoas.",
+            "interpretation": "Ele toma um critério que seus interlocutores reconhecem e passa a declarar testemunhas em sua causa. O argumento remete à Lei sem tratá-la como inimiga.",
+            "limit": "A regra pertence à apuração de fatos; não transforma duas afirmações combinadas em certeza sem apuração."
+          },
+          {
+            "verse": 18,
+            "observation": "Jesus nomeia a si mesmo e ao Pai que o enviou como testemunhas.",
+            "interpretation": "O motivo da dupla testemunha é a missão compartilhada, não uma confirmação conveniente entre equivalentes humanos. O testemunho do Pai não pode ser separado da pessoa enviada.",
+            "limit": "A analogia não diz que o Pai deve comparecer como uma testemunha física do modo esperado pelos oponentes."
+          },
+          {
+            "verse": 19,
+            "observation": "Perguntam onde está seu Pai, e Jesus vincula conhecer o Pai a conhecê-lo.",
+            "interpretation": "A resposta não oferece uma localização. O enviado revela quem o enviou, e a falha em reconhecer Jesus impede que os ouvintes compreendam de quem ele fala.",
+            "limit": "O verso não permite concluir que a história de Israel desconhecia por completo o Deus que a chamou."
+          },
+          {
+            "verse": 20,
+            "observation": "O ensino ocorre perto da caixa de ofertas e não resulta em prisão porque a hora não chegou.",
+            "interpretation": "O detalhe do local destaca a publicidade do ensino. A liberdade momentânea não depende só da falta de poder dos opositores, porque o narrador volta à hora da missão.",
+            "limit": "Não há aqui garantia geral de que todo mestre que fale em público ficará a salvo de perseguição."
+          },
+          {
+            "verse": 21,
+            "observation": "Jesus anuncia sua partida e adverte sobre procurá-lo sem ser capaz de ir aonde ele vai.",
+            "interpretation": "O aviso não é um problema de rotas: o pecado e a relação com aquele que o envia determinam a gravidade da distância. A busca imaginada não equivale a acolher Jesus agora.",
+            "limit": "A frase deve ser lida com o convite à fé no verso 24, não como proibição de buscar o Senhor."
+          },
+          {
+            "verse": 22,
+            "observation": "Alguns ouvintes explicam a fala de partida mediante uma especulação que o narrador não confirma.",
+            "interpretation": "O mal-entendido desloca uma palavra sobre o destino de Jesus junto do Pai para uma conjectura terrena. João mostra a distância entre o que é dito e a interpretação que ainda não chegou ao seu sentido.",
+            "limit": "A especulação é fala de interlocutores, não ensinamento de Jesus."
+          },
+          {
+            "verse": 23,
+            "observation": "Jesus distingue a origem de cima do horizonte que seus interlocutores têm neste mundo.",
+            "interpretation": "A linguagem vertical marca origem e missão, não altitude geográfica. O Filho entra na história humana vindo de Deus sem receber deste mundo sua autoridade.",
+            "limit": "A distinção não deprecia o corpo nem afirma que o mundo criado seja intrinsecamente mau."
+          },
+          {
+            "verse": 24,
+            "observation": "Jesus vincula morrer nos próprios pecados à recusa de crer em quem ele é.",
+            "interpretation": "Fé não é um acréscimo ao debate sobre identidade; é a resposta que a identidade de Jesus requer. A advertência prepara a revelação da expressão Eu Sou no contexto da elevação.",
+            "limit": "Não transforme a fórmula em senha verbal independente da confiança na pessoa de Jesus."
+          },
+          {
+            "verse": 25,
+            "observation": "Os interlocutores insistem em saber quem Jesus é, e a ONBV o apresenta remetendo ao que já vinha dizendo.",
+            "interpretation": "A resposta aponta para continuidade entre o que Jesus ensina e quem afirma ser. O leitor não precisa procurar uma identidade secreta que o discurso anterior tenha escondido deliberadamente.",
+            "limit": "A construção grega é difícil e tem traduções diferentes; a exposição acompanha a formulação da ONBV."
+          },
+          {
+            "verse": 26,
+            "observation": "Jesus põe o conteúdo de sua palavra sob a verdade daquele que o enviou.",
+            "interpretation": "O versículo passa da capacidade de acusar ao propósito de falar o que recebeu. A autoridade de Jesus se manifesta em fidelidade ao Pai, não em multiplicar censuras para exibir poder.",
+            "limit": "A fala não cancela a seriedade das advertências que acabaram de ser feitas."
+          },
+          {
+            "verse": 27,
+            "observation": "O narrador observa que os interlocutores não entenderam que ele falava do Pai.",
+            "interpretation": "A informação protege o leitor de confundir a fala de Jesus com as conjecturas de quem o ouve. O problema é reconhecer a relação essencial para entender sua missão.",
+            "limit": "O verso não permite diagnosticar a capacidade ou intenção pessoal de todos os presentes."
+          },
+          {
+            "verse": 28,
+            "observation": "Jesus relaciona ser levantado como Filho do Homem ao reconhecimento de sua identidade e de sua palavra recebida.",
+            "interpretation": "A crucificação não será só tentativa de silenciar Jesus; em João, o levantamento também revela quem ele é. O texto liga a revelação à fidelidade de sua fala ao Pai.",
+            "limit": "Não se promete que todos os agentes da crucificação venham pessoalmente a crer."
+          },
+          {
+            "verse": 29,
+            "observation": "Jesus diz que o Pai permanece com ele e que sua ação o agrada.",
+            "interpretation": "A missão enviada é acompanhada, não cumprida por alguém abandonado no ensino. A linguagem filial destaca consonância em vez de competição pela autoridade.",
+            "limit": "O verso não é promessa de que pessoas obedientes nunca experimentarão sofrimento ou sensação de abandono."
+          },
+          {
+            "verse": 30,
+            "observation": "O narrador registra que muitos creram enquanto Jesus falava.",
+            "interpretation": "As palavras recebidas produzem resposta real no relato. O discurso seguinte mostra que o começo da fé e a permanência na palavra precisam ser relacionados.",
+            "limit": "O verso não permite saber a história posterior de cada pessoa que creu."
+          },
+          {
+            "verse": 31,
+            "observation": "Jesus chama os que creram a permanecer na sua palavra como discípulos verdadeiros.",
+            "interpretation": "A fé que começa ao ouvir a palavra é chamada a habitar nela. Discípulo não é só quem adota um rótulo num momento, mas quem aprende a continuar com Jesus.",
+            "limit": "Permanecer não é comprar o favor de Deus por horas de estudo ou por pontuação."
+          },
+          {
+            "verse": 32,
+            "observation": "Jesus promete conhecimento da verdade e liberdade no contexto de permanecer em sua palavra.",
+            "interpretation": "A liberdade anunciada não parte de qualquer informação útil; cresce na relação com o Filho e sua palavra. O verso 36 explicitará quem liberta.",
+            "limit": "Não use o versículo isolado como slogan de autonomia absoluta ou promessa de emancipação política imediata."
+          },
+          {
+            "verse": 33,
+            "observation": "O diálogo invoca descendência de Abraão como objeção à ideia de precisar ser libertado.",
+            "interpretation": "A resposta revela orgulho de pertencimento e uma leitura diferente da palavra liberdade. Jesus não nega a genealogia no verso 37; desloca a discussão para a escravidão ao pecado.",
+            "limit": "Não atribua a fala sobre nunca ter sido escravo a todos os judeus nem leia como relato integral da história de Israel."
+          },
+          {
+            "verse": 34,
+            "observation": "Jesus define a escravidão em relação a praticar o pecado.",
+            "interpretation": "A palavra desloca a discussão do status social para um poder que prende mesmo quem reivindica origem honrosa. É precisamente desse domínio que o Filho oferece liberdade.",
+            "limit": "A gravidade do pecado não deve servir para tratar todo sofrimento, trauma ou vício como culpa simples."
+          },
+          {
+            "verse": 35,
+            "observation": "Jesus contrapõe a condição instável do escravo à posição duradoura do filho na família.",
+            "interpretation": "Na imagem, a diferença de pertencimento explica por que confiar em status reivindicado não basta. O próximo verso identifica a autoridade libertadora do Filho.",
+            "limit": "Usar a imagem histórica da escravidão não é legitimar a instituição ou retirar dignidade de pessoas escravizadas."
+          },
+          {
+            "verse": 36,
+            "observation": "A liberdade verdadeira vem da ação do Filho.",
+            "interpretation": "A frase dá conteúdo pessoal à promessa do verso 32. Libertar-se não é mérito de uma genealogia nem fazer o que se quer sem prestar contas; é receber liberdade de quem tem autoridade na casa.",
+            "limit": "A liberdade prometida não significa independência de Deus ou ausência automática de luta contra o pecado."
+          },
+          {
+            "verse": 37,
+            "observation": "Jesus reconhece a descendência abraâmica e confronta quem planeja matá-lo.",
+            "interpretation": "A genealogia é reconhecida antes da acusação. A contradição aparece em honrar Abraão de boca e não dar lugar à palavra verdadeira na própria conduta.",
+            "limit": "Não generalize a intenção de matar a todos os que haviam crido, nem à descendência de Abraão como povo."
+          },
+          {
+            "verse": 38,
+            "observation": "Jesus opõe o que viu junto de seu Pai à conduta que os ouvintes recebem de outro pai.",
+            "interpretation": "A linguagem de paternidade prepara um argumento sobre semelhança revelada pela ação, não uma disputa sobre biologia. A identidade de Jesus permanece ligada ao que recebe do Pai.",
+            "limit": "O contraste não autoriza deduzir a identidade espiritual de alguém por etnia ou ascendência."
+          },
+          {
+            "verse": 39,
+            "observation": "Os interlocutores reivindicam Abraão como pai, e Jesus contrasta essa reivindicação com as obras de Abraão.",
+            "interpretation": "O vínculo que o discurso examina agora é a coerência entre confessar uma herança e seguir o exemplo do antepassado. Honrar Abraão não é o problema denunciado.",
+            "limit": "A grafia Abrão neste ponto da ONBV não introduz outro personagem ou duas linhagens distintas."
+          },
+          {
+            "verse": 40,
+            "observation": "Jesus confronta o propósito de matá-lo por dizer a verdade que ouviu de Deus.",
+            "interpretation": "O contraste com Abraão não é abstrato: reage-se à verdade praticando justamente o que o ancestral não faria ali. A conduta expõe a fragilidade da alegação de imitá-lo.",
+            "limit": "A descrição se dirige ao conflito presente e não acusa toda a tradição abraâmica de hostilidade."
+          },
+          {
+            "verse": 41,
+            "observation": "A discussão passa da reivindicação de Abraão à afirmação de ter Deus como Pai.",
+            "interpretation": "A resposta mostra a séria dimensão religiosa do confronto. Jesus testará se declarar paternidade divina é coerente com a maneira de acolher aquele que vem de Deus.",
+            "limit": "O texto não explica com certeza a alusão à ilegitimidade; não construa uma acusação biográfica a partir dela."
+          },
+          {
+            "verse": 42,
+            "observation": "Jesus diz que amar o Filho enviado seria coerente com chamar Deus de Pai.",
+            "interpretation": "A relação com Deus e a relação com Jesus não podem ser dissociadas no argumento do capítulo. Quem vem em nome do Pai não veio para reivindicar autoridade separada dele.",
+            "limit": "A frase não dá aos discípulos licença para exigir a mesma resposta para si mesmos."
+          },
+          {
+            "verse": 43,
+            "observation": "Jesus pergunta pela incompreensão e a relaciona à incapacidade de acolher sua palavra.",
+            "interpretation": "O problema ultrapassa idioma e erudição. A resistência repetida prepara a crítica à disposição de agir segundo a mentira e a violência.",
+            "limit": "A ONBV não detalha neste verso quem impede ou de que modo; não imponha uma teoria completa de predestinação."
+          },
+          {
+            "verse": 44,
+            "observation": "Jesus associa mentira e homicídio à figura do Diabo e confronta os desejos de seus opositores.",
+            "interpretation": "A filiação é linguagem de semelhança moral: participar da mentira e desejar a morte de quem diz a verdade se opõe ao Pai. A acusação procura expor a conduta narrada, não nomear uma etnia.",
+            "limit": "É indevido e antissemita aplicar ao povo judeu, em qualquer época, a acusação feita neste conflito."
+          },
+          {
+            "verse": 45,
+            "observation": "Jesus mostra o paradoxo de que falar a verdade não produz crença entre aqueles opositores.",
+            "interpretation": "A recusa não é efeito automático de informação insuficiente; a verdade pode ser rejeitada porque põe a descoberto o que se quer defender. O discurso volta à responsabilidade de ouvir.",
+            "limit": "Nem toda discordância atual pode ser reduzida a amor pela mentira."
+          },
+          {
+            "verse": 46,
+            "observation": "Jesus pergunta quem pode provar nele pecado e por que não o ouvem se fala a verdade.",
+            "interpretation": "A questão convida a demonstrar a acusação em vez de multiplicá-la. Aproxima a integridade de quem fala da responsabilidade de examinar sua palavra.",
+            "limit": "Não é uma estratégia para mestres atuais se declararem imunes à crítica."
+          },
+          {
+            "verse": 47,
+            "observation": "Ouvir as palavras de Deus é apresentado como coerente com pertencer a Deus.",
+            "interpretation": "A capacidade de escutar se manifesta no modo de acolher a palavra que Jesus traz. O discurso não deixa o pertencimento reduzido à autoridade do grupo que o reivindica.",
+            "limit": "O verso não concede aos leitores conhecimento infalível de quem pertence ou não a Deus."
+          },
+          {
+            "verse": 48,
+            "observation": "Os interlocutores passam a chamar Jesus de samaritano e a acusá-lo de estar dominado por demônio.",
+            "interpretation": "A procedência e a acusação espiritual entram como formas de desqualificação, não como respostas à questão da verdade. João 4 já mostrou samaritanos acolhendo a palavra de Jesus.",
+            "limit": "Não use o insulto dos interlocutores como juízo bíblico sobre samaritanos ou outro povo."
+          },
+          {
+            "verse": 49,
+            "observation": "Jesus nega a acusação de estar dominado por um demônio e afirma que honra o Pai.",
+            "interpretation": "Ele não responde reproduzindo o desprezo pelos samaritanos. O contraste está entre sua intenção de honrar o Pai e a tentativa dos opositores de desonrá-lo.",
+            "limit": "A resposta não constitui um manual de diagnóstico sobre condições espirituais."
+          },
+          {
+            "verse": 50,
+            "observation": "Jesus não busca sua própria glória e confia o juízo àquele que a busca para ele.",
+            "interpretation": "A questão da glória retorna ao Pai e não ao esforço de vencer a discussão. Em vez de reivindicar status pela força, Jesus aponta para a justiça de Deus.",
+            "limit": "Não se promete que seguidores receberão honra pública por toda resposta fiel."
+          },
+          {
+            "verse": 51,
+            "observation": "Jesus promete que quem guarda sua palavra não será derrotado pela morte em sentido último.",
+            "interpretation": "A frase relê a vida eterna de João 5 e 6. Guardar é responder com perseverança à palavra do Filho; a promessa é maior que a preservação biológica.",
+            "limit": "Não promete que discípulos deixem de morrer fisicamente."
+          },
+          {
+            "verse": 52,
+            "observation": "Os interlocutores invocam a morte de Abraão e dos profetas para contestar a promessa.",
+            "interpretation": "Eles tomam a fala como negação da mortalidade observável. Seu argumento mostra por contraste por que a palavra de Jesus deve ser lida no horizonte de vida e ressurreição.",
+            "limit": "A morte dos profetas não é negada nem tratada como sinal de falta de fé."
+          },
+          {
+            "verse": 53,
+            "observation": "Os interlocutores perguntam se Jesus pretende ser maior do que Abraão e os profetas.",
+            "interpretation": "A discussão sobre a morte finalmente torna explícita a pergunta pela identidade. O leitor perceberá que Jesus não responde apenas numa escala de idade ou reputação.",
+            "limit": "Perguntar é legítimo; na cena a pergunta é marcada pela acusação já feita, não por curiosidade neutra."
+          },
+          {
+            "verse": 54,
+            "observation": "Jesus distingue glorificar-se a si mesmo de receber glória do Pai.",
+            "interpretation": "O conteúdo da reivindicação depende de quem o glorifica, e Jesus identifica esse Pai com aquele que os interlocutores chamam Deus. O discurso conserva o vínculo com a história em disputa.",
+            "limit": "A frase não autoriza mestres religiosos a tratar todo elogio recebido como aprovação de Deus."
+          },
+          {
+            "verse": 55,
+            "observation": "Jesus afirma que conhece o Pai e guarda sua palavra.",
+            "interpretation": "Negar esse conhecimento para evitar conflito seria mentir. Em Jesus, conhecimento do Pai e fidelidade à sua palavra não se separam.",
+            "limit": "O verso polemiza com reivindicações concretas de seus interlocutores, não conclui que Israel jamais conheceu a Deus."
+          },
+          {
+            "verse": 56,
+            "observation": "Jesus diz que Abraão se alegrou ao ver o dia de sua vinda.",
+            "interpretation": "Abraão é convocado agora como testemunha da esperança, não como concorrente. A alegria da promessa contrasta com a oposição de pessoas que reivindicam sua herança.",
+            "limit": "O texto não identifica com precisão um único episódio de Gênesis em que Abraão teria visto esse dia."
+          },
+          {
+            "verse": 57,
+            "observation": "Os opositores comparam a idade aparente de Jesus à época de Abraão.",
+            "interpretation": "A pergunta trata o dito como se Jesus precisasse ter vivido uma vida humana de extensão impossível para falar de Abraão. Sua resposta vai deslocar o assunto da idade para a preexistência.",
+            "limit": "O número não dá a idade biográfica exata de Jesus."
+          },
+          {
+            "verse": 58,
+            "observation": "Jesus contrapõe o nascimento de Abraão a sua própria declaração Eu Sou.",
+            "interpretation": "A diferença entre Abraão vir à existência e Jesus afirmar sua existência anterior dá peso à identidade do Filho. A formulação ressoa com textos sobre a autodeclaração do Deus de Israel, sem ser mera transcrição de uma única frase.",
+            "limit": "Não reduza a afirmação a Jesus ser apenas mais velho que Abraão nem apague a distinção entre o Filho e o Pai."
+          },
+          {
+            "verse": 59,
+            "observation": "Os opositores pegam pedras, e Jesus deixa o templo sem ser alcançado.",
+            "interpretation": "A decisão de tratar uma palavra controversa com violência desmente a pretensão de julgar justamente. O capítulo acaba com a saída de Jesus, não com uma réplica que força consenso.",
+            "limit": "O relato não autoriza imitar a violência nem responsabilizar por ela todo o público do templo."
+          }
+        ]
+      }
+    }
+  }
+]
