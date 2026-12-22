@@ -9,12 +9,12 @@ type Source = {
 };
 export const FORMATION_SOURCES = {
  "efesios-2": {
-  title: "Carta aos Efésios", locator: "2:1–10", url: "https://bible.usccb.org/bible/ephesians/2",
+  title: "Carta aos Efésios", locator: "2:1–10", url: "https://www.ebible.org/poronbv/EPH02.htm",
   kind: "Texto bíblico",
   use: "Observe a ordem do argumento: Deus dá vida, a salvação é recebida pela fé e as boas obras aparecem como propósito da nova vida."
  },
  "romanos-3": {
-  title: "Carta aos Romanos", locator: "3:21–28", url: "https://bible.usccb.org/bible/romans/3",
+  title: "Carta aos Romanos", locator: "3:21–28", url: "https://www.ebible.org/poronbv/ROM03.htm",
   kind: "Texto bíblico",
   use: "Leia o argumento sobre a justificação gratuita em Cristo e por que ele exclui a vanglória."
  },

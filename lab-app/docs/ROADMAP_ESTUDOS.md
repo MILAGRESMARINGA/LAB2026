@@ -1,0 +1,45 @@
+# Roadmap de estudos do LABGAME
+
+Acompanhamento editorial, separado do cronograma de leitura e das regras do jogo. Cada encontro passa por **texto → conferência bíblica e bibliográfica → teste em tela de leitura → publicação**. Conteúdo escrito mas não publicado não conta como entregue. Camadas de 30/90 dias são marcos de leitura, não requisitos novos para a biblioteca de formação.
+
+## 1. Primeiros passos na fé (discipulado)
+
+- [x] Conhecer Jesus e a nova vida
+- [x] Salvação pela graça e pela fé — piloto de fontes, com textos bíblicos em português
+- [x] Aprender a ler a Bíblia
+- [x] Oração e comunhão com Deus
+- [x] Batismo e vida em comunidade
+- [x] Seguir e servir
+
+## 2. Teologia Sistemática
+
+Encontros completos incluídos nesta versão da biblioteca:
+
+- [x] Bibliologia — As Escrituras
+- [x] Teologia própria — Deus
+- [x] Cristologia — Jesus Cristo
+- [x] Pneumatologia — Espírito Santo
+- [x] Humanidade, pecado e graça
+- [x] Soteriologia — Salvação
+- [x] Eclesiologia — A Igreja
+- [x] Escatologia — Esperança cristã
+
+## 3. Vida e Caráter Cristão
+
+Textos de trabalho existentes. Faltam conferência editorial, integração, teste e publicação:
+
+- [ ] A Palavra como bússola
+- [ ] O Sermão do Monte
+- [ ] Fruto do Espírito
+- [ ] Família, comunhão e perdão
+- [ ] Trabalho, talentos e serviço
+- [ ] Fé que se manifesta em ações
+
+## 4. Ampliação das fontes e da biblioteca bíblica
+
+- [ ] Expandir o catálogo por tema e edição, sem reproduzir obras comerciais.
+- [ ] Registrar separadamente fontes consultadas e indicações bibliográficas.
+- [ ] Priorizar o Pão Diário por capítulo e as ferramentas por versículo, sem confundi-los com os encontros de formação.
+- [ ] Avaliar busca assistida apenas com conteúdo próprio ou material com direitos confirmados; revisão editorial continua obrigatória.
+
+Cada encontro completo tem contexto histórico-bíblico, exegese, diálogo com a tradição, aplicação, quatro perguntas para reflexão ou GC e indicações de leitura. Meta de 800–1.200 palavras. Evidência científica entra quando pertinente à pergunta, não para provar doutrina. As fontes de ficção ou de prática de liderança nunca são tratadas como evidência histórica.

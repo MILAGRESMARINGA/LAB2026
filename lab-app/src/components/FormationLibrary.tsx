@@ -1,6 +1,7 @@
 import {useLayoutEffect,useRef,useState} from "react";
 import {BookOpen,GraduationCap,HeartHandshake,Layers} from "lucide-react";
 import {CHRISTIAN_FORMATION} from "../domain/christian-formation";
+import {SYSTEMATIC_THEOLOGY_LESSONS} from "../domain/systematic-theology-lessons";
 import {DISCIPLESHIP_LESSONS} from "../domain/discipleship-lessons";
 import {StudyReadingScreen} from "./StudyReadingScreen";
 import {FormationLessonText} from "./FormationLessonText";
@@ -16,7 +17,8 @@ export function FormationLibrary({completedDays=0}:{completedDays?:number}){
  const selected=CHRISTIAN_FORMATION.find(t=>t.id===trackId)??CHRISTIAN_FORMATION[0];
  const index=selected.lessons.findIndex(l=>l.id===lessonId);
  const lesson=selected.lessons[index];
- const markdown=lesson&&selected.id==="discipulado"?DISCIPLESHIP_LESSONS[lesson.id]:undefined;
+ const texts=selected.id==="discipulado"?DISCIPLESHIP_LESSONS:selected.id==="teologia"?SYSTEMATIC_THEOLOGY_LESSONS:undefined;
+ const markdown=lesson?texts?.[lesson.id]:undefined;
  const icons={discipulado:HeartHandshake,teologia:GraduationCap,vida:Layers} as const;
  return <section className="lab-formation" aria-label="Formação cristã contínua">
   <div className="lab-formation-intro"><span className="eyebrow">APRENDER · PRATICAR · CONTINUAR</span>
@@ -37,7 +39,7 @@ export function FormationLibrary({completedDays=0}:{completedDays?:number}){
    <p>{selected.intro}</p>
    <ol>{selected.lessons.map((item,i)=><li key={item.id}>
     <span className="lab-formation-number" aria-hidden="true">{String(i+1).padStart(2,"0")}</span>
-    <button className="secondary-cta" type="button" onClick={()=>setLessonId(item.id)}>{item.title} · Abrir estudo</button>
+    <button className="secondary-cta" type="button" onClick={()=>setLessonId(item.id)}>{item.title} · {texts?.[item.id]?"Abrir estudo":"Ver roteiro"}</button>
    </li>)}</ol>
   </div>
   {lesson&&<StudyReadingScreen title={lesson.title} open onClose={()=>setLessonId(null)}>
@@ -46,7 +48,7 @@ export function FormationLibrary({completedDays=0}:{completedDays?:number}){
     onNext={index<selected.lessons.length-1?()=>setLessonId(selected.lessons[index+1].id):undefined}/>
     :<><p>{lesson.summary}</p><div className="lab-formation-refs">{lesson.references.map(ref=><span key={ref}><BookOpen size={12} aria-hidden="true"/>{ref}</span>)}</div><p>Leia as referências, observe o contexto e reflita sobre como aplicar o ensino à sua vida.</p></>}
   </StudyReadingScreen>}
-  {selected.id!=="discipulado"&&<p className="lab-formation-footnote">Roteiro inicial de estudo, não uma exegese concluída. Cada lição aprofundada será publicada após revisão teológica e pastoral; nenhum dom espiritual é concedido por pontos ou etapas.</p>}
+  {!texts&&<p className="lab-formation-footnote">Os roteiros desta trilha apresentam os temas e as leituras de cada encontro. Os estudos completos ainda não foram publicados.</p>}
   <details><summary>Meu caminho de estudos</summary><StudyLayerRoadmap completedDays={completedDays} selectedLayer={activeStudyLayer(completedDays)}
     onOpenDiscipleship={()=>{setTrackId("discipulado");setLessonId(null);setJump(n=>n+1)}}/></details>
  </section>;
