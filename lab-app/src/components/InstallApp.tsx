@@ -47,7 +47,7 @@ export function InstallApp(){
   </div>
    <p>Adicione o LABGAME à tela inicial para abrir sem precisar procurar o endereço no navegador.</p>
    {prompt?<button className="primary-cta" onClick={()=>void install()}><Download size={20}/> INSTALAR LABGAME</button>:
-    <p className="install-directions"><strong>Android (Chrome):</strong> abra o menu ⋮ e escolha <em>Instalar aplicativo</em> ou <em>Adicionar à tela inicial</em>. <strong>iPhone (Safari):</strong> toque em Compartilhar e escolha <em>Adicionar à Tela de Início</em>.</p>}
+    <p className="install-directions"><strong>Android (Chrome):</strong> abra o menu ⋮ e escolha <em>Instalar aplicativo</em> ou <em>Adicionar à tela inicial</em>. <strong>iPhone (Safari):</strong> toque em Compartilhar e escolha <em>Adicionar à Tela de Início</em>. Se aparecer <em>Abrir como App da Web</em>, deixe a opção ativada.</p>}
   {offline&&<p className="install-offline"><WifiOff size={17}/> Sem conexão. A interface pode abrir offline depois de instalada, mas texto bíblico, autenticação e registros de XP precisam de internet.</p>}
  </section>;
 }
