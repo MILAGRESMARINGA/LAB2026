@@ -160,3 +160,19 @@ test("o lote editorial do Dia 3 preserva Gênesis e cobre as três leituras hist
   assert.equal(validChapterExposition(study.exposition,ids[i],verses),true);
  });
 });
+
+test("o Dia 4 traz os 120 comentários da ONBV sem reescrever Gênesis 5",()=>{
+ const rows=JSON.parse(readFileSync(new URL("../sql/seeds/daily-bread-stage-004.json",import.meta.url),"utf8"));
+ const catalog=JSON.parse(readFileSync(new URL("../sql/seeds/daily-bread-editorial.json",import.meta.url),"utf8"));
+ const plan=JSON.parse(readFileSync(new URL("../../src/domain/historical-plan-2027.json",import.meta.url),"utf8"));
+ const ids=rows.map(row=>`${row.book_id}:${row.chapter_number}`);
+ assert.deepEqual(ids,plan[3].flat());
+ assert.deepEqual(ids,["1:4","1:5","19:4","43:4"]);
+ const {exposition:genealogy, ...base}=rows[1].study;
+ assert.deepEqual(base,catalog.find(row=>row.book_id===1&&row.chapter_number===5).study);
+ rows.forEach(({study},i)=>{
+  const verses=Array.from({length:[26,32,8,54][i]},(_,n)=>n+1);
+  assert.equal(validDailyBread(study,ids[i]),true);
+  assert.equal(validChapterExposition(study.exposition,ids[i],verses),true);
+ });
+});

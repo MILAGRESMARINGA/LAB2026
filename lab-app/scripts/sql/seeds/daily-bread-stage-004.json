@@ -1,0 +1,1388 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 4,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis pertence ao Pentateuco, associado tradicionalmente a Moisés. O capítulo não identifica seu redator.",
+        "audience": "Recebido nas Escrituras de Israel, o relato convida seus leitores a examinar culto, responsabilidade pelos próximos e justiça diante da violência.",
+        "genre": "Narrativa de origem com genealogia e poema",
+        "setting": "O passo seguinte ao jardim é a vida das primeiras gerações fora do Éden. Agricultura, pastoreio e construção compõem o cenário narrado; o capítulo não dá datas absolutas para seus personagens ou ofícios."
+      },
+      "exegesis": {
+        "structure": "Os nascimentos de Caim e Sete emolduram o relato. Entre eles, o conflito das ofertas se torna violência entre irmãos; depois, a genealogia de Caim culmina no poema de vingança de Lameque.",
+        "terms": [
+          {
+            "term": "irmão",
+            "explanation": "A repetição do parentesco mantém à vista o vínculo que Caim tenta negar quando Deus lhe pergunta por Abel."
+          },
+          {
+            "term": "pecado à espera",
+            "explanation": "A imagem mostra o pecado como ameaça prestes a agir. A advertência vem antes da decisão e chama Caim a responder ao Senhor sem ceder ao mal."
+          },
+          {
+            "term": "sinal de Caim",
+            "explanation": "A narrativa explica a finalidade protetiva do sinal, não sua forma: impedir que quem o encontre o mate."
+          },
+          {
+            "term": "invocar o nome do Senhor",
+            "explanation": "A expressão final indica voltar-se ao Senhor reconhecendo-o e chamando por ele; o relato não especifica uma liturgia."
+          }
+        ]
+      },
+      "theology": "Deus chama Caim à responsabilidade antes e depois do homicídio. O Senhor ouve o clamor de Abel, julga o ato e contém a vingança. O capítulo distingue justiça de retaliação sem pedir que se ignore o dano sofrido.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 3,
+          "start": 8,
+          "end": 13,
+          "explanation": "A pergunta pelo humano que se esconde no jardim precede a pergunta pelo irmão ausente; em ambas as cenas, Deus expõe uma responsabilidade que os personagens procuram deslocar ou negar."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 4,
+          "end": 4,
+          "explanation": "Hebreus realça a fé de Abel ao explicar sua oferta; Gênesis não apresenta um manual de sacrifícios para demonstrar a diferença entre os irmãos."
+        },
+        {
+          "book_id": 58,
+          "chapter": 12,
+          "start": 22,
+          "end": 24,
+          "explanation": "Hebreus distingue o sangue de Abel e o de Jesus, mediador da nova aliança. O contraste anuncia o perdão oferecido por Cristo sem negar o clamor por justiça da vítima."
+        },
+        {
+          "book_id": 62,
+          "chapter": 3,
+          "start": 11,
+          "end": 16,
+          "explanation": "João contrapõe o rumo de Caim ao mandamento de amar e ao exemplo de Jesus, que entrega a própria vida em favor de outros."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Indicação para aprofundar o contexto do antigo Oriente Próximo: consulte o comentário junto a Gênesis 4, distinguindo o que ocupações, ofertas e genealogias faziam no mundo antigo daquilo que o capítulo afirma sobre esses personagens."
+        }
+      ],
+      "reflection": "O Senhor pergunta por Abel quando Caim preferiria encerrar o assunto. Seguir a direção contrária à de Caim começa por reconhecer como nossa reação pode atingir alguém e dar atenção às pessoas que uma situação injusta tende a silenciar.",
+      "tension": "Diante de uma contrariedade, é possível tratar o outro como obstáculo ou assumir a responsabilidade pelo que fazemos com a própria ira.",
+      "learning": "Na cena, o Senhor leva a sério tanto a responsabilidade de quem agride quanto a vida de quem pode sofrer nova violência. A justiça exige ouvir a vítima e não repetir a agressão.",
+      "applications": [
+        "Em um conflito comum e seguro, faça uma pausa antes de responder. Identifique por escrito o fato, sua reação e uma resposta que não agrida.",
+        "Se você causou dano, reconheça seu ato sem culpar a pessoa afetada. Quando for seguro e apropriado, ofereça uma reparação específica, sem exigir reconciliação.",
+        "Em caso de ameaça ou violência, priorize distância segura e apoio adequado. Não use este estudo para pressionar alguém a confrontar seu agressor."
+      ],
+      "prayer": "Senhor, ajuda-me a reconhecer a ira antes que eu transforme minha reação em dano. Dá-me honestidade para assumir o que fiz, cuidado para ouvir quem foi ferido e coragem para buscar justiça sem vingança.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:4",
+        "edition": "ONBV",
+        "thesis": "Fora do Éden, a ruptura alcança os irmãos: Deus adverte Caim, ouve o clamor de Abel, impõe consequências e limita a vingança.",
+        "summary": "Gênesis 4 acompanha a família fora do jardim. Caim e Abel trazem ofertas; diante da diferença na acolhida, o Senhor interpela Caim sobre sua ira e o adverte antes da violência. Caim mata Abel e tenta negar responsabilidade. O sangue que clama da terra dá voz à vítima, enquanto a sentença desestabiliza o trabalho e a moradia do agressor. O sinal de Caim impede nova morte sem revogar o juízo. Depois, a genealogia registra trabalho, invenção e a bravata de Lameque. O retorno a Eva, Sete e Enos encerra o capítulo com memória da perda e a invocação do nome do Senhor.",
+        "reading_method": "Compare as perguntas divinas em Gênesis 3:9–13 e 4:6–10. Marque as ocorrências de irmão, terra e morte e leia em voz alta, separadamente, a resposta de Deus no verso 15 e o poema de Lameque nos versos 23–24. Observe o que o narrador diz, o que cada personagem diz e o que o texto não explica.",
+        "movements": [
+          {
+            "title": "Dois irmãos trazem suas ofertas",
+            "start": 1,
+            "end": 5,
+            "explanation": "No mundo fora do Éden, Eva agradece pelo nascimento, os irmãos assumem trabalhos diferentes e ambos trazem ofertas. A resposta de Deus, narrada sem uma explicação ritual completa, põe em foco Caim e sua reação."
+          },
+          {
+            "title": "A advertência, a morte e a pergunta",
+            "start": 6,
+            "end": 10,
+            "explanation": "Deus interpela Caim antes do ataque. O homicídio não encerra a questão: depois da recusa de responsabilidade, Deus faz ouvir o clamor de Abel, que já não pode falar por si."
+          },
+          {
+            "title": "Consequência e limite da vingança",
+            "start": 11,
+            "end": 16,
+            "explanation": "O solo e a moradia tornam-se instáveis para Caim. Sua proteção contra a retaliação não revoga a sentença, mas estabelece que o assassinato não autoriza outra pessoa a matá-lo."
+          },
+          {
+            "title": "Trabalho, invenção e violência",
+            "start": 17,
+            "end": 24,
+            "explanation": "A linhagem de Caim constrói e desenvolve modos de vida, instrumentos e técnicas. No mesmo quadro, Lameque transforma a medida de proteção de Caim em bravata sobre sua própria vingança."
+          },
+          {
+            "title": "Uma nova descendência e a invocação",
+            "start": 25,
+            "end": 26,
+            "explanation": "Eva reconhece o nascimento de Sete como dádiva divina sem apagar a morte de Abel. Com Enos, o narrador registra a invocação do nome do Senhor."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "Eva atribui a Deus o auxílio pelo nascimento logo depois da expulsão do jardim."
+          },
+          {
+            "verse": 4,
+            "insight": "O narrador fala de Abel junto de sua oferta, não apenas de um objeto aceito."
+          },
+          {
+            "verse": 9,
+            "insight": "A pergunta divina retoma a forma interrogativa do jardim, mas agora o ausente é o irmão."
+          },
+          {
+            "verse": 15,
+            "insight": "A sentença de Caim permanece; o sinal tem a função específica de impedir outro homicídio."
+          },
+          {
+            "verse": 24,
+            "insight": "Lameque multiplica, para si, o número que Deus tinha pronunciado ao proteger Caim."
+          }
+        ],
+        "biblical_theology": "A primeira violência entre irmãos narrada em Gênesis expõe a gravidade do pecado fora do Éden. Hebreus 11:4 destaca a fé de Abel; Hebreus 12:22–24 põe o sangue da vítima em contraste com o sangue de Jesus, que medeia a nova aliança. Em 1 João 3:11–16, o caminho de Caim se opõe ao de Cristo: um tira a vida do irmão e o outro entrega a própria vida em amor. São releituras cristãs que iluminam o capítulo sem preencher todas as suas lacunas históricas.",
+        "doctrines": [
+          {
+            "title": "O pecado pode ser enfrentado",
+            "verse": 7,
+            "teaching": "O Senhor adverte Caim antes do ato e o responsabiliza pela resposta. Aqui, o pecado é retratado como ameaça real, mas a violência que virá não é anunciada como inevitável.",
+            "limit": "O verso não formula, por si só, uma teoria da capacidade humana ou de sua relação com a graça; não equipara sentir ira a cometer homicídio."
+          },
+          {
+            "title": "Deus ouve a vítima",
+            "verse": 10,
+            "teaching": "Do chão, o sangue de Abel clama ao Senhor. A vítima silenciada pela violência não fica sem testemunho diante de Deus, embora a cena não relate reversão do dano.",
+            "limit": "O clamor não legitima vingança particular nem promete proteção contra todo dano imediato."
+          },
+          {
+            "title": "Justiça e contenção da retaliação",
+            "verse": 15,
+            "teaching": "Deus mantém as consequências para Caim e protege sua vida contra outra agressão. O mesmo Juiz que ouve Abel impede que a resposta à violência seja uma licença para repeti-la.",
+            "limit": "A proteção não é absolvição, e o relato não ensina a retirar medidas protetivas ou responsabilização civil em casos de violência."
+          }
+        ],
+        "interpretive_care": "Gênesis não informa como se percebeu a aceitação das ofertas, a aparência do sinal ou a identidade da esposa de Caim. Não transforme essas lacunas em afirmações históricas. O catálogo de ofícios não é uma cronologia de invenções. Na aplicação, contenção da vingança não substitui proteção de quem sofreu violência, investigação ou responsabilização.",
+        "questions": [
+          "O que muda quando se lê a advertência a Caim antes do homicídio, e não apenas a sentença depois dele?",
+          "Como a pergunta sobre Abel e o clamor do seu sangue mudam o foco de uma história que poderia ser lida só pelo ponto de vista de Caim?",
+          "Que diferença há entre o que Deus faz por Caim e o uso que Lameque faz da mesma linguagem de vingança?"
+        ],
+        "exercise": "Faça duas colunas: no verso 15, anote quem fala, por quem e para impedir o quê; nos versos 23–24, anote quem fala, em que contexto e o que pretende afirmar. Escreva depois uma medida de proteção, uma medida de responsabilização e um exemplo de retaliação, distinguindo as três.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Eva dá à luz Caim e reconhece o auxílio do Senhor em sua chegada.",
+            "interpretation": "No primeiro nascimento narrado após a expulsão, a vida continua como dádiva. O reconhecimento de Eva mostra que o relato não fala de uma humanidade já fora de todo cuidado do Senhor.",
+            "limit": "A gratidão pelo nascimento não é promessa de que Caim agirá bem nem garantia de um resultado semelhante para toda família."
+          },
+          {
+            "verse": 2,
+            "observation": "Abel é apresentado como irmão de Caim; o texto distingue pastoreio e agricultura.",
+            "interpretation": "A menção do parentesco antecipa a questão central do relato. Os trabalhos explicam por que cada um traz um tipo de oferta, sem apresentar as ocupações como virtude e vício.",
+            "limit": "O texto não diz que o trabalho agrícola é espiritualmente inferior ao pastoreio."
+          },
+          {
+            "verse": 3,
+            "observation": "Na chegada da colheita, Caim traz ao Senhor uma oferta do que a terra produziu.",
+            "interpretation": "Caim entra na história do culto oferecendo o fruto de seu trabalho. Seu gesto externo, porém, não encerra o relato; o narrador ainda vai examinar como ele responde a Deus.",
+            "limit": "Não se diz que Caim escolheu sobras ou produtos estragados, nem que a terra não podia fornecer uma oferta legítima."
+          },
+          {
+            "verse": 4,
+            "observation": "Abel traz as primeiras crias; o Senhor se agrada de Abel e de sua oferta.",
+            "interpretation": "A descrição especifica as primeiras crias no caso de Abel. O Senhor recebe a pessoa junto com sua dádiva; Hebreus 11:4 relê o gesto de Abel pelo prisma da fé.",
+            "limit": "O verso não apresenta uma regra universal de que somente ofertas com sangue são aceitáveis."
+          },
+          {
+            "verse": 5,
+            "observation": "O Senhor não se agrada de Caim nem de sua oferta; a ira de Caim aparece no rosto.",
+            "interpretation": "A simetria com Abel logo se rompe na reação de Caim. O leitor é levado a observar o que ele fará diante da contrariedade, em vez de supor que já conhece todos os motivos da rejeição.",
+            "limit": "O verso não revela como o agrado divino foi percebido nem oferece uma lista completa de causas."
+          },
+          {
+            "verse": 6,
+            "observation": "Deus pergunta por que Caim está furioso e por que seu rosto mostra ódio.",
+            "interpretation": "Antes da agressão, o Senhor não trata a ira como assunto inacessível: pergunta por ela. A pausa narrativa abre espaço para Caim reconhecer a própria reação antes de agir.",
+            "limit": "Uma pergunta de Deus nesta cena não é obrigação de confrontar sozinho alguém que ofereça risco."
+          },
+          {
+            "verse": 7,
+            "observation": "A fala associa aceitação ao bem e apresenta o pecado como ameaça que espera Caim.",
+            "interpretation": "A imagem do pecado à espreita retrata uma força que procura dominá-lo, mas a advertência situa Caim diante de uma resposta concreta. Ele não é retratado como destinado a matar.",
+            "limit": "O verso não decide sozinho a relação sistemática entre graça e vontade humana; não declara que todo sentimento difícil seja pecado."
+          },
+          {
+            "verse": 8,
+            "observation": "Na ONBV, Caim chama Abel para o campo e ali ataca e mata seu irmão.",
+            "interpretation": "A passagem da fala ao ataque evidencia a responsabilidade de Caim. O campo, que era espaço do seu trabalho, torna-se o lugar onde a violência rompe definitivamente a convivência.",
+            "limit": "A narrativa não atribui culpa a Abel por ir ao campo nem informa qual arma foi usada."
+          },
+          {
+            "verse": 9,
+            "observation": "Deus pergunta por Abel; Caim nega saber e questiona se responde pelo irmão.",
+            "interpretation": "A primeira pergunta procura o irmão, não uma explicação abstrata sobre o mal. Caim tenta se desvincular de Abel pelo discurso depois de romper o vínculo por sua ação.",
+            "limit": "Cuidar do próximo não significa controlar suas decisões nem aceitar responsabilidade por toda escolha alheia."
+          },
+          {
+            "verse": 10,
+            "observation": "O Senhor indaga o que Caim fez e menciona o sangue do irmão que clama da terra.",
+            "interpretation": "Abel não pode depor, mas seu sangue figura como testemunha diante de Deus. A cena nega a possibilidade de esconder a violência simplesmente porque sua vítima foi silenciada.",
+            "limit": "O clamor figurado não concede às pessoas autorização para se vingarem em nome da vítima."
+          },
+          {
+            "verse": 11,
+            "observation": "A palavra divina liga a maldição de Caim à terra manchada pelo sangue de Abel.",
+            "interpretation": "Ao contrário de Gênesis 3, onde a terra é amaldiçoada por causa do humano, aqui a sentença recai sobre o lavrador em sua relação com a terra marcada pelo sangue que derramou.",
+            "limit": "Não se pode usar a sentença particular para atribuir problemas de outras terras ou povos à culpa de seus habitantes."
+          },
+          {
+            "verse": 12,
+            "observation": "O cultivo não dará a Caim o fruto esperado, e ele será um fugitivo errante.",
+            "interpretation": "Aquele que antes obtinha sustento e identidade da agricultura recebe uma sentença nas áreas em que buscava estabilidade: produção e lugar de moradia. O ato tem efeitos que continuam após o campo.",
+            "limit": "O texto não ensina que quem vive migrando ou trabalha sem colheita esteja sob a sentença de Caim."
+          },
+          {
+            "verse": 13,
+            "observation": "Caim declara ao Senhor que o castigo é pesado demais.",
+            "interpretation": "Na formulação da ONBV, a reação dá voz à dificuldade de suportar a pena. O que Caim diz aqui e no verso seguinte enfatiza suas próprias perdas e seu medo de morrer.",
+            "limit": "Não se deve afirmar, só por essa frase, que houve arrependimento pleno, nem fechar a questão de seu estado interior."
+          },
+          {
+            "verse": 14,
+            "observation": "Caim associa a expulsão a perder a terra cultivada e teme ser morto por quem o encontre.",
+            "interpretation": "A ameaça de morrer aparece agora na fala de quem matou. A narrativa leva a sério o medo de retaliação e prepara uma resposta que freia o ciclo sem tornar a morte de Abel menos grave.",
+            "limit": "Nada aqui identifica as possíveis outras pessoas nem permite calcular a população daquele momento."
+          },
+          {
+            "verse": 15,
+            "observation": "Deus promete responder à morte de Caim com castigo sete vezes maior e lhe dá um sinal de proteção.",
+            "interpretation": "O sinal tem finalidade declarada: impedir que Caim seja morto. Ao conter a vingança, Deus preserva uma vida sem apagar a responsabilidade de quem tirou outra.",
+            "limit": "O texto não descreve a aparência do sinal e não sustenta nenhuma teoria racial, marca hereditária ou privilégio para a violência."
+          },
+          {
+            "verse": 16,
+            "observation": "Caim se afasta da presença do Senhor e se estabelece em Node, a leste do Éden.",
+            "interpretation": "O deslocamento prolonga o movimento para fora do jardim. Na cena, a distância espacial dá forma à ruptura relacional que Caim antecipara ao falar em esconder-se da face de Deus.",
+            "limit": "Isso não localiza Node com precisão e não quer dizer que Deus deixou de conhecer ou governar aquele lugar."
+          },
+          {
+            "verse": 17,
+            "observation": "Nasce Enoque, filho de Caim, e o pai dá seu nome a uma cidade que constrói.",
+            "interpretation": "A construção dá lugar à memória familiar: o nome do filho fica ligado a uma cidade. A fixidez sugerida por uma cidade contrasta, na narrativa, com a sentença de errância anunciada a Caim.",
+            "limit": "O texto não identifica a esposa de Caim, não informa o prazo da construção nem descreve uma metrópole moderna."
+          },
+          {
+            "verse": 18,
+            "observation": "A genealogia nomeia as gerações que ligam Enoque a Lameque.",
+            "interpretation": "O encadeamento familiar acelera a narrativa até Lameque. Em vez de biografias de cada geração, recebemos uma ponte entre o primeiro homicídio narrado e o discurso de vingança que virá.",
+            "limit": "Essa sequência não fornece datas e não deve ser fundida com a genealogia do outro Enoque em Gênesis 5."
+          },
+          {
+            "verse": 19,
+            "observation": "O narrador apresenta Ada e Zilá como as duas mulheres de Lameque.",
+            "interpretation": "Os nomes são importantes porque as duas mulheres aparecem como mães na genealogia e como ouvintes do poema de Lameque. O narrador registra a situação, sem instruir o leitor a imitá-la.",
+            "limit": "A menção descritiva das duas mulheres não é mandamento nem aprovação explícita da poligamia."
+          },
+          {
+            "verse": 20,
+            "observation": "Jabal, filho de Ada, é ligado à vida em tendas e à criação de rebanhos.",
+            "interpretation": "O capítulo registra uma forma de organizar trabalho e moradia em meio à descendência de Caim. Viver em tendas aparece aqui ligado à atividade familiar, não como repetição automática da pena do antepassado.",
+            "limit": "Como Abel já cuidava de ovelhas, não se deve entender que Jabal foi o primeiro ser humano a cuidar de qualquer animal."
+          },
+          {
+            "verse": 21,
+            "observation": "Jubal, irmão de Jabal, é associado à prática de tocar harpa e flauta.",
+            "interpretation": "A genealogia reconhece habilidades musicais em uma família que também carrega uma história de violência. Essa justaposição impede tanto demonizar a música quanto tomar arte como prova automática de justiça.",
+            "limit": "O texto não oferece uma cronologia arqueológica dos instrumentos nem diz que toda música dessa família era para culto."
+          },
+          {
+            "verse": 22,
+            "observation": "A produção de ferramentas de bronze e ferro é associada a Tubalcaim; Naamá é mencionada como irmã.",
+            "interpretation": "O narrador distingue a atividade técnica de Tubalcaim da fala de Lameque que vem depois. Reconhece também Naamá pelo nome sem atribuir a ela o ofício do irmão.",
+            "limit": "O registro não data as eras dos metais nem afirma que as ferramentas mencionadas foram usadas no homicídio de Lameque."
+          },
+          {
+            "verse": 23,
+            "observation": "Lameque pede a atenção de Ada e Zilá e diz ter matado em resposta a um ferimento.",
+            "interpretation": "A fala de Lameque não é uma defesa pronunciada por Deus, mas um discurso próprio de violência em resposta a uma lesão. A diferença entre ferimento e morte põe em cena a desproporção.",
+            "limit": "O paralelismo entre homem e jovem não exige contar duas mortes distintas nem basta para reconstruir a cena."
+          },
+          {
+            "verse": 24,
+            "observation": "Lameque compara as sete vezes da proteção de Caim com suas próprias setenta e sete.",
+            "interpretation": "O que limitava uma nova morte na fala divina é transformado em bravata de vingança na boca de Lameque. A distinção entre as duas vozes é central para compreender a escalada.",
+            "limit": "O número não é uma pena estabelecida por Deus para o caso de Lameque nem uma regra quantitativa para aplicação hoje."
+          },
+          {
+            "verse": 25,
+            "observation": "Eva chama o novo filho de Sete e relaciona a dádiva divina à perda de Abel.",
+            "interpretation": "A mãe volta a reconhecer a ação de Deus, como no primeiro nascimento, agora sem omitir a perda nem quem a causou. Esperança e memória da injustiça cabem juntas em sua fala.",
+            "limit": "O nascimento de outro filho não apaga o sofrimento de perder Abel nem autoriza tratar filhos como substitutos intercambiáveis."
+          },
+          {
+            "verse": 26,
+            "observation": "Sete é pai de Enos, e a narrativa registra que então se começou a invocar o nome do Senhor.",
+            "interpretation": "Gênesis 4 termina com pessoas invocando o Senhor, em contraste com a vanglória de Lameque. O fecho abre outra direção para a vida humana fora do jardim: reconhecer Deus em vez de exaltar a própria força.",
+            "limit": "Como já houve ofertas antes, a frase não diz que ninguém tinha se voltado a Deus antes de Enos."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 1,
+    "chapter_number": 5,
+    "study": {
+      "prayer": "Senhor, ensina-nos a andar contigo na rotina, a servir as pessoas que virão depois de nós e a esperar em ti quando o trabalho se tornar pesado. Amém.",
+      "tension": "O trabalho e a morte impõem limites reais, e Lameque dá voz ao desejo de descanso. A esperança ainda precisa conviver com uma história familiar que continua a registrar perdas.",
+      "exegesis": {
+        "terms": [
+          {
+            "term": "Imagem e semelhança · vv. 1–3",
+            "explanation": "A sequência verbal aproxima a criação do ser humano por Deus e a descendência de Adão por meio de Sete, mantendo distintos os dois vínculos."
+          },
+          {
+            "term": "E morreu · vv. 5–31",
+            "explanation": "O refrão encerra a maioria das entradas, incluindo a de Matusalém, e transforma as idades em testemunho da finitude."
+          },
+          {
+            "term": "Andar com Deus · vv. 22, 24",
+            "explanation": "A expressão envolve a conduta continuada de Enoque. Na conclusão, o texto atribui a Deus a ação de levá-lo."
+          },
+          {
+            "term": "Descanso · v. 29",
+            "explanation": "Lameque expressa esperança de alívio para o trabalho penoso da terra. A fala remete à dificuldade anunciada após a desobediência no Éden."
+          }
+        ],
+        "structure": "Os versículos 1–2 retomam a criação. Em 3–20, a linha de Adão segue até Jarede pelo ritmo de nascimento, anos vividos e morte. Em 21–24, a comunhão de Enoque muda o desfecho esperado. Os versículos 25–27 restauram a fórmula com Matusalém. Em 28–32, a fala de Lameque e a menção dos três filhos de Noé abrem caminho para o dilúvio."
+      },
+      "learning": "A fidelidade pode ser vivida no tempo comum, na família e no trabalho, como a expressão andar com Deus sugere no caso de Enoque.",
+      "theology": "A mortalidade atravessa a lista, enquanto a bênção continua a alcançar novas gerações. Deus preserva a linhagem que conduz a Noé. A comunhão de Enoque e a esperança de Lameque destacam, em momentos distintos, como a vida das gerações permanece diante de Deus.",
+      "reflection": "O capítulo faz o leitor ouvir repetidamente o mesmo desfecho. No meio da sequência, a história de Enoque introduz a comunhão com Deus na rotina de uma geração. A memória que o texto seleciona permite perguntar que marcas permanecem de uma vida além dos anos que ela durou.",
+      "connections": [
+        {
+          "end": 19,
+          "start": 17,
+          "book_id": 1,
+          "chapter": 3,
+          "explanation": "O trabalho penoso e o retorno ao pó reaparecem na expectativa de Lameque e na repetição da morte."
+        },
+        {
+          "end": 10,
+          "start": 8,
+          "book_id": 1,
+          "chapter": 6,
+          "explanation": "A narrativa seguinte retoma Noé, sua caminhada com Deus e seus três filhos."
+        },
+        {
+          "end": 6,
+          "start": 5,
+          "book_id": 58,
+          "chapter": 11,
+          "explanation": "Hebreus retoma a história de Enoque para relacionar sua trajetória à fé que agrada a Deus."
+        }
+      ],
+      "applications": [
+        "Reserve dez minutos para registrar uma história de fé ou perseverança da sua família e compartilhá-la com alguém.",
+        "Escolha um momento fixo desta semana para orar e apresentar a Deus uma responsabilidade do seu trabalho."
+      ],
+      "literary_context": {
+        "genre": "Genealogia narrativa",
+        "author": "Gênesis faz parte do Pentateuco, tradicionalmente associado a Moisés. A genealogia não identifica seu redator.",
+        "setting": "O capítulo segue o nascimento de Sete no fim de Gênesis 4 e antecede a história do dilúvio. A leitura no contexto das listas ancestrais do antigo Oriente Próximo ajuda a reconhecer a função de registrar continuidade. Gênesis insere nessa forma temas como bênção, comunhão com Deus, morte e esperança.",
+        "audience": "Como parte das Escrituras de Israel, a passagem preserva a memória da humanidade anterior ao dilúvio e introduz a família de Noé."
+      },
+      "historical_sources": [
+        {
+          "insight": "Leitura complementar para situar o uso de genealogias e listas ancestrais no antigo Oriente Próximo. O contraste teológico deste estudo se baseia nas fórmulas e nas interrupções do próprio capítulo.",
+          "source_id": "ivp-at"
+        }
+      ],
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:5",
+        "edition": "ONBV",
+        "thesis": "Na história de Adão a Noé, a dignidade criada por Deus não é cancelada pela morte; o caminho de Enoque e a esperança pronunciada sobre Noé abrem espaço para confiar no Criador em meio à fadiga.",
+        "summary": "Gênesis 5 começa com criação, bênção e imagem; daí passa ao nascimento de Sete e acompanha as gerações. As idades são muitas e variadas, mas a maioria das notícias da lista fecha com a morte. O padrão é interrompido em Enoque: o narrador insiste que ele andava com Deus e atribui sua partida a Deus. Ao nomear Noé, Lameque deseja alívio do trabalho ligado à terra amaldiçoada. Os três filhos que fecham a lista preparam a história do dilúvio.",
+        "reading_method": "Leia o começo da lista junto com Gênesis 1:26–28 e marque o refrão de morte até Jarede. Compare o que muda no desfecho de Enoque e na fala de Lameque. Em seguida, confira Gênesis 6:8–13 e Hebreus 11:5–7, distinguindo continuidade narrativa e releitura posterior.",
+        "movements": [
+          {
+            "title": "Imagem, família e mortalidade",
+            "start": 1,
+            "end": 5,
+            "explanation": "A criação e a bênção enquadram a primeira notícia familiar, que termina com a morte de Adão."
+          },
+          {
+            "title": "Uma geração dá lugar à outra",
+            "start": 6,
+            "end": 20,
+            "explanation": "De Sete a Jarede, a forma repetida organiza as idades, os nascimentos de descendentes e a morte dos pais."
+          },
+          {
+            "title": "Enoque anda com Deus",
+            "start": 21,
+            "end": 24,
+            "explanation": "O registro familiar começa de modo comum, mas o refrão de morte dá lugar à notícia de que Deus levou Enoque."
+          },
+          {
+            "title": "Esperança no caminho até Noé",
+            "start": 25,
+            "end": 32,
+            "explanation": "A lista retoma a sequência de gerações e registra a expectativa de alívio de Lameque antes de nomear os três filhos de Noé."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "Homem e mulher recebem juntos a bênção e a denominação de humanos."
+          },
+          {
+            "verse": 5,
+            "insight": "O total de Adão é seguido pelo desfecho que a lista repetirá para a maioria dos personagens."
+          },
+          {
+            "verse": 22,
+            "insight": "Andar com Deus e ter filhos e filhas aparecem na mesma etapa da vida de Enoque."
+          },
+          {
+            "verse": 29,
+            "insight": "A fala de Lameque associa a esperança de alívio à fadiga da terra já narrada em Gênesis 3."
+          },
+          {
+            "verse": 32,
+            "insight": "A lista nomeia três filhos de Noé, abrindo espaço para o relato que começa no próximo capítulo."
+          }
+        ],
+        "biblical_theology": "A Bíblia acompanha a humanidade criada à imagem de Deus mesmo depois do jardim. Gênesis 5 expressa essa continuidade sem normalizar a morte como palavra final sobre a pessoa. Hebreus 11:5–7 retoma Enoque e Noé como testemunhas de fé. Na leitura cristã mais ampla, 1 Coríntios 15:20–23 contrapõe a morte associada a Adão à ressurreição garantida por Cristo; é Paulo quem explicita essa relação, não a genealogia tomada isoladamente.",
+        "doctrines": [
+          {
+            "title": "Dignidade da humanidade",
+            "verse": 2,
+            "teaching": "A imagem divina em Gênesis 5:1–2 é o ponto de partida para falar da humanidade criada e abençoada, não um prêmio pelos resultados de uma pessoa ou de sua linhagem.",
+            "limit": "O capítulo não identifica dignidade humana com capacidade, sexo ou longevidade."
+          },
+          {
+            "title": "Comunhão no curso da vida",
+            "verse": 22,
+            "teaching": "O narrador repete que Enoque andava com Deus e coloca essa prática dentro da história de sua própria casa. A fé não é apresentada como fuga da vida familiar.",
+            "limit": "O texto de Gênesis não promete a todos os fiéis o mesmo desfecho de Enoque."
+          },
+          {
+            "title": "Esperança em meio à fadiga",
+            "verse": 29,
+            "teaching": "A esperança de Lameque reconhece o peso do trabalho sem se resignar a ele. O que ocorrerá com Noé deve ser lido nos capítulos seguintes, sem tomar a fala do pai como resposta já realizada.",
+            "limit": "O texto não torna todo trabalho uma maldição nem declara que Noé encerrou a queda."
+          }
+        ],
+        "interpretive_care": "Não trate a genealogia como biografia completa de cada família, nem use as idades para ranquear espiritualidade. Há diferentes propostas sobre a função das idades e a cronologia antiga. A interpretação deste capítulo não depende de decretar uma idade da Terra, atribuir simbolismo certo aos números ou explicar mecanicamente como Deus levou Enoque.",
+        "questions": [
+          "Como Gênesis 5:1–3 prepara a leitura das idades e mortes que vêm depois? O que você perderia se a lista começasse diretamente em Sete?",
+          "Em que pontos Gênesis 5:21–24 repete o padrão e em que pontos se distingue dele? O que a repetição de andar com Deus põe em destaque?",
+          "Como o desejo de Lameque em Gênesis 5:29 responde à fadiga de Gênesis 3:17–19 e que expectativas ele deixa abertas para o relato de Noé?"
+        ],
+        "exercise": "Faça três colunas: o que a lista repete, o que muda com Enoque e o que se espera de Noé. Registre dois versos em cada coluna. Depois transforme uma observação sobre andar com Deus em um hábito concreto para esta semana.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A lista dos descendentes se abre recordando a criação do ser humano à semelhança de Deus.",
+            "interpretation": "Antes de dar idades e nomes, a genealogia identifica quem são os seres humanos diante do Criador. A dignidade precede o registro de realizações e atravessa a história marcada pela perda do jardim.",
+            "limit": "A semelhança não significa identidade de natureza com Deus."
+          },
+          {
+            "verse": 2,
+            "observation": "Homem e mulher são criados e abençoados por Deus, que os chama de humanos.",
+            "interpretation": "A bênção e a denominação comuns põem os dois dentro da mesma humanidade. Embora a lista nomeie principalmente pais e filhos, sua abertura impede que a memória familiar seja confundida com superioridade masculina.",
+            "limit": "O versículo não lista todos os papéis de homens e mulheres."
+          },
+          {
+            "verse": 3,
+            "observation": "Aos 130 anos, Adão tem Sete, descrito com a linguagem de imagem e semelhança.",
+            "interpretation": "O vocabulário dos versículos iniciais reaparece agora na relação entre pai e filho. A ligação destaca continuidade entre gerações sem confundir a relação Criador-criatura com a relação familiar.",
+            "limit": "A expressão não diz que os outros filhos perderam a imagem divina."
+          },
+          {
+            "verse": 4,
+            "observation": "Depois de Sete, Adão vive oitocentos anos e tem outros filhos e filhas.",
+            "interpretation": "O registro dá relevo a Sete, mas apresenta uma família maior do que a linha escolhida para conduzir o relato a Noé. O que não recebe nome não está ausente da história.",
+            "limit": "Não é possível contar todos os filhos de Adão por essa frase."
+          },
+          {
+            "verse": 5,
+            "observation": "A notícia da morte encerra os 930 anos de vida de Adão.",
+            "interpretation": "A súmula inaugural combina vida longa e desfecho incontornável. Lida após Gênesis 3, ela mostra que muitos anos não equivalem à recuperação do acesso à árvore da vida.",
+            "limit": "O versículo não especifica a causa física de sua morte."
+          },
+          {
+            "verse": 6,
+            "observation": "Sete tem Enos aos 105 anos, e o filho é nomeado na sucessão.",
+            "interpretation": "Enos, que encerra a breve notícia familiar de Gênesis 4:26, reaparece numa lista formal. A retomada conecta a memória das primeiras famílias ao caminho narrativo até Noé.",
+            "limit": "A idade do pai não indica que Enos foi seu único filho."
+          },
+          {
+            "verse": 7,
+            "observation": "A vida de Sete prossegue por 807 anos, com filhos e filhas.",
+            "interpretation": "Pela segunda vez, a fórmula distingue a linha que será acompanhada da família que a excede. A genealogia pode ser precisa no que pretende registrar sem pretender narrar tudo.",
+            "limit": "O verso não descreve a vida religiosa dos demais descendentes."
+          },
+          {
+            "verse": 8,
+            "observation": "Sete morre com 912 anos, e sua notícia segue o padrão de Adão.",
+            "interpretation": "O filho que mantém a linha genealógica não escapa ao desfecho do pai. O padrão ensina o leitor a escutar o peso da morte mesmo quando a vida passa a uma nova geração.",
+            "limit": "A morte por si só não é avaliação moral individual de Sete."
+          },
+          {
+            "verse": 9,
+            "observation": "Enos tem Cainã aos noventa anos e passa a narrativa a outra geração.",
+            "interpretation": "O interesse muda de Enos, conhecido de Gênesis 4:26, para um filho que não recebe episódio próprio. A continuidade da história não depende de cada pessoa possuir uma façanha narrada.",
+            "limit": "A semelhança sonora de Cainã e Caim não identifica os dois."
+          },
+          {
+            "verse": 10,
+            "observation": "Enos vive mais 815 anos e tem outros filhos e filhas.",
+            "interpretation": "A menção à descendência de Enos amplia a cena além do nome registrado. O capítulo preserva uma memória de continuidade humana, mesmo sem oferecer biografias dos membros da família.",
+            "limit": "O silêncio não permite nomear ou datar os demais nascimentos."
+          },
+          {
+            "verse": 11,
+            "observation": "A vida de Enos é resumida em 905 anos e termina com sua morte.",
+            "interpretation": "Depois de três entradas encerradas da mesma forma, o leitor reconhece o refrão que dá unidade à lista. Essa regularidade tornará audível a mudança na notícia sobre Enoque.",
+            "limit": "Não se deve inferir de seus anos o grau de sua confiança em Deus."
+          },
+          {
+            "verse": 12,
+            "observation": "Aos setenta anos, Cainã tem o filho registrado como Maalaleel.",
+            "interpretation": "O registro do nascimento funciona como elo entre famílias e não como episódio isolado. O narrador segue uma pessoa nomeada para preservar a ligação com as gerações que virão.",
+            "limit": "A pequena variação gráfica do nome no corpus não cria outra pessoa."
+          },
+          {
+            "verse": 13,
+            "observation": "Cainã vive mais 840 anos e também tem filhos e filhas.",
+            "interpretation": "A fórmula não reduz a vida do pai ao dia em que nasce o descendente nomeado. Deixa entrever um longo intervalo de convivência familiar que a genealogia não tenta descrever.",
+            "limit": "Não há dados no verso para reconstruir a rotina da família."
+          },
+          {
+            "verse": 14,
+            "observation": "A morte de Cainã encerra o total de 910 anos.",
+            "interpretation": "A soma de anos acompanha o mesmo fechamento atribuído a seus pais. O total diferencia as idades, mas a oração final aproxima experiências humanas de gerações distintas.",
+            "limit": "A duração de sua vida não é proposta como alvo para o leitor."
+          },
+          {
+            "verse": 15,
+            "observation": "Maalaleel tem Jarede quando está com 65 anos.",
+            "interpretation": "Esta ligação mostra que as idades ao nascimento variam, ainda que a forma literária permaneça estável. O capítulo não usa uma idade única como condição para ocupar lugar na genealogia.",
+            "limit": "Nada é relatado aqui sobre as circunstâncias do nascimento."
+          },
+          {
+            "verse": 16,
+            "observation": "Maalaleel vive 830 anos depois do nascimento de Jarede e tem outros filhos.",
+            "interpretation": "A linha segue por Jarede, mas a paternidade de Maalaleel é apresentada como parte de uma realidade familiar mais ampla. O registro seleciona o seu eixo sem apagar essa amplitude.",
+            "limit": "A expressão filhos e filhas não informa quantos eram."
+          },
+          {
+            "verse": 17,
+            "observation": "O narrador registra a morte de Maalaleel com 895 anos.",
+            "interpretation": "O total abaixo de novecentos não altera a estrutura usada para os que ultrapassaram essa marca. A diferença entre números não diminui o peso do desfecho compartilhado.",
+            "limit": "O verso não explica por que Maalaleel viveu menos do que Cainã."
+          },
+          {
+            "verse": 18,
+            "observation": "Jarede tem Enoque aos 162 anos, dentro da cadeia de Sete.",
+            "interpretation": "A entrada antecipa o personagem que interromperá o refrão de morte. Seu lugar na cadeia de Sete o distingue do Enoque incluído na linha de Caim em Gênesis 4:17.",
+            "limit": "O mesmo nome não basta para fundir personagens de listas diferentes."
+          },
+          {
+            "verse": 19,
+            "observation": "Depois de Enoque, Jarede vive mais oitocentos anos e tem outros descendentes.",
+            "interpretation": "O relato ainda mantém integralmente a forma conhecida quando descreve o pai de Enoque. A mudança que virá está ligada ao filho, e não a uma alteração geral da genealogia.",
+            "limit": "O capítulo não informa como Jarede educou Enoque."
+          },
+          {
+            "verse": 20,
+            "observation": "Jarede morre após 962 anos de vida.",
+            "interpretation": "O fechamento repete o refrão imediatamente antes da entrada de Enoque. O lugar do verso na lista ajuda a perceber que a diferença seguinte não é mero descuido de redação.",
+            "limit": "A idade não atesta superioridade espiritual sobre alguém que viveu menos."
+          },
+          {
+            "verse": 21,
+            "observation": "Enoque tem Matusalém aos 65 anos.",
+            "interpretation": "O começo comum desta entrada aumenta o contraste com o desfecho incomum. Enoque não é retirado da história familiar antes de o texto contar a formação de sua casa.",
+            "limit": "Este verso ainda não explica o que acontecerá a Enoque."
+          },
+          {
+            "verse": 22,
+            "observation": "Depois do nascimento de Matusalém, Enoque anda com Deus, tem filhos e filhas e vive mais trezentos anos.",
+            "interpretation": "A expressão andar com Deus aparece na mesma frase que a notícia de uma família que cresce. A comunhão é narrada dentro da vida cotidiana, em vez de exigir afastamento das responsabilidades humanas.",
+            "limit": "O texto não descreve uma técnica devocional de Enoque."
+          },
+          {
+            "verse": 23,
+            "observation": "A soma dos anos de Enoque chega a 365.",
+            "interpretation": "Também há um total para Enoque, só que mais breve que os totais dos vizinhos. O narrador reserva para o verso seguinte a explicação da particularidade de sua saída.",
+            "limit": "O texto não explica o total como símbolo de um calendário solar."
+          },
+          {
+            "verse": 24,
+            "observation": "No lugar da fórmula de morte, o narrador repete que Enoque andou com Deus e diz que Deus o levou.",
+            "interpretation": "O agente do desfecho é Deus, e o verso põe a comunhão em primeiro plano. Hebreus 11:5–6 relê essa passagem à luz da fé, ampliando uma notícia que Gênesis mantém breve.",
+            "limit": "O verso não descreve o modo nem o destino dessa partida."
+          },
+          {
+            "verse": 25,
+            "observation": "Matusalém tem Lameque aos 187 anos.",
+            "interpretation": "A sucessão familiar não é interrompida pelo desfecho excepcional do pai. A lista retorna ao seu curso comum e passa de Enoque à geração que antecede a de Noé.",
+            "limit": "O nome Lameque não identifica este homem com o de Gênesis 4."
+          },
+          {
+            "verse": 26,
+            "observation": "Após o nascimento de Lameque, Matusalém vive outros 782 anos e tem filhos e filhas.",
+            "interpretation": "Os anos restantes aparecem integrados à fórmula de fecundidade. O narrador não insere um evento extraordinário no intervalo, contrastando a brevidade documental com a longevidade narrada.",
+            "limit": "Não há base aqui para reconstruir acontecimentos desses anos."
+          },
+          {
+            "verse": 27,
+            "observation": "Matusalém morre aos 969 anos, a idade mais alta desta lista.",
+            "interpretation": "A maior longevidade do capítulo termina no mesmo refrão que a de Adão. O contraste com o breve registro de Enoque impede reduzir a mensagem da lista a uma competição por idade.",
+            "limit": "Gênesis não diz que Matusalém morreu no dilúvio."
+          },
+          {
+            "verse": 28,
+            "observation": "Lameque tem um filho aos 182 anos, mas o nome fica para o verso seguinte.",
+            "interpretation": "A breve demora entre nascimento e nome prepara a fala de Lameque. Pela primeira vez nesta lista, o leitor ouve o que um pai espera para a geração que acaba de nascer.",
+            "limit": "O nascimento não é, por si só, o cumprimento da expectativa."
+          },
+          {
+            "verse": 29,
+            "observation": "Lameque chama o filho de Noé e manifesta esperança de alívio no trabalho da terra amaldiçoada.",
+            "interpretation": "A fala retoma a fadiga do solo de Gênesis 3:17–19. A associação sonora entre o nome e o alívio conduz a atenção para Noé sem antecipar como toda a sua história se desenrolará.",
+            "limit": "A palavra de Lameque não diz que toda consequência da queda acabou."
+          },
+          {
+            "verse": 30,
+            "observation": "Lameque vive 595 anos depois do nascimento de Noé e tem mais filhos e filhas.",
+            "interpretation": "Após ouvir a esperança do pai, voltamos ao formato comum da lista. A expectativa por alívio não apaga as responsabilidades ordinárias que continuam na mesma família.",
+            "limit": "A passagem não identifica os irmãos de Noé por nome."
+          },
+          {
+            "verse": 31,
+            "observation": "A genealogia fecha a vida de Lameque aos 777 anos, com a notícia de sua morte.",
+            "interpretation": "A fala esperançosa do pai não o retira do refrão coletivo. O número pode chamar atenção, mas é o próximo verso, com a família de Noé, que move a narrativa adiante.",
+            "limit": "O texto não atribui interpretação numerológica aos 777 anos."
+          },
+          {
+            "verse": 32,
+            "observation": "Por volta dos quinhentos anos de Noé, o registro apresenta Sem, Cam e Jafé.",
+            "interpretation": "A lista passa de um filho nomeado por vez para três nomes, preparando a narrativa do dilúvio e os desdobramentos das famílias depois dele. O capítulo deixa Noé em cena, sem fechar sua vida.",
+            "limit": "O versículo não afirma que os três eram trigêmeos."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 4,
+    "study": {
+      "literary_context": {
+        "author": "O cabeçalho atribui o salmo a Davi e traz instruções ao mestre de música para execução com instrumentos de cordas. A ONBV apresenta essa nota antes dos oito versículos numerados.",
+        "audience": "O orante fala ao Senhor, interpela quem o desonra e volta a orar em nome de um 'nós'. A instrução musical permite ouvir uma súplica particular que pode ser cantada e assumida pela comunidade.",
+        "genre": "Súplica individual com admoestação aos adversários e confissão de confiança, concluída com a imagem do repouso.",
+        "setting": "O poema supõe desonra pública e angústia, mas, ao contrário do Salmo 3, não identifica o episódio. Trigo e vinho representam bens concretos em uma sociedade que dependia da colheita; sua abundância é uma medida reconhecível de prosperidade, não o critério final de alegria para o salmista."
+      },
+      "exegesis": {
+        "structure": "A voz começa em oração (v. 1), vira-se aos que desonram e seguem enganos (vv. 2–3), chama à pausa e à integridade no culto (vv. 4–5), então responde à pergunta pelo bem com uma petição coletiva, alegria pessoal e descanso (vv. 6–8).",
+        "terms": [
+          {
+            "term": "Considerado justo",
+            "explanation": "Na formulação da ONBV, o orante apela a Deus como quem conhece a justeza de sua causa. O apelo vem acompanhado de um pedido de misericórdia e não é declaração de impecabilidade."
+          },
+          {
+            "term": "Separar para viver ao seu lado",
+            "explanation": "No v. 3, a iniciativa é do Senhor e o resultado é relacional: pertencer a ele e poder clamar. A obediência descreve esse pertencimento; não é pagamento pelo direito de ser ouvido."
+          },
+          {
+            "term": "Sacrifícios agradáveis",
+            "explanation": "O v. 5 aproxima a oferta no culto da confiança no Senhor e da integridade interior. O salmista não opõe exterior e interior como rivais; exige que não se contradigam."
+          },
+          {
+            "term": "Luz do rosto",
+            "explanation": "Imagem de favor e atenção pessoal de Deus. A bênção de Números 6 emprega linguagem semelhante e ajuda a ouvir o pedido como mais do que uma busca de circunstâncias favoráveis."
+          }
+        ]
+      },
+      "theology": "O Deus que ouve a súplica também chama quem está em conflito a abandonar o engano e submeter a ira ao seu juízo. A alegria e a segurança do final vêm do favor do Senhor, fonte de bens que não se reduzem à produtividade da colheita ou à aprovação pública.",
+      "connections": [
+        {
+          "book_id": 4,
+          "chapter": 6,
+          "start": 22,
+          "end": 27,
+          "explanation": "Na bênção entregue a Arão e seus filhos, rosto luminoso, misericórdia e paz vêm do Senhor. O paralelo ilumina tanto a petição coletiva do v. 6 quanto o repouso confessado no v. 8."
+        },
+        {
+          "book_id": 9,
+          "chapter": 15,
+          "start": 22,
+          "end": 23,
+          "explanation": "Samuel repreende Saul por tratar o sacrifício como substituto da obediência. Essa narrativa ajuda a ler o v. 5: ritos de culto não compensam recusa deliberada em ouvir a Deus."
+        },
+        {
+          "book_id": 49,
+          "chapter": 4,
+          "start": 25,
+          "end": 32,
+          "explanation": "A carta aplica à vida comunitária a advertência de não pecar na ira, juntando verdade no falar, abandono do rancor e perdão. Isso esclarece o que pode seguir à pausa recomendada no v. 4."
+        },
+        {
+          "book_id": 50,
+          "chapter": 4,
+          "start": 4,
+          "end": 9,
+          "explanation": "Paulo reúne alegria no Senhor, oração sobre necessidades reais, prática do bem e paz em Cristo. A aproximação não iguala os gêneros, mas mostra como oração e paz coexistem com preocupações concretas."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Sugestão bibliográfica para aprofundar o mundo do culto e da vida agrícola no Antigo Testamento. O cabeçalho do salmo, Números 6 e 1 Samuel 15 são as fontes primárias efetivamente usadas neste estudo."
+        }
+      ],
+      "reflection": "Quando estamos sob pressão, é fácil tentar encerrar o dia com uma resposta que preserve nossa imagem. O salmista faz outra coisa: apresenta sua causa a Deus, dá espaço ao exame interior e não transforma aprovação pública em condição para descansar.",
+      "tension": "O poema não resolve o conflito diante do leitor. Seus adversários são confrontados, mas não ouvimos sua resposta; a noite chega e o salmista já encontra alegria e segurança. Essa confiança não torna a desonra inofensiva, mas impede que ela decida o sentido da última palavra.",
+      "learning": "Observe a mudança de destinatário: pedido ao Senhor, advertência aos que perseguem o engano e nova oração pelo bem de todos. A fé não escolhe entre examinar o próprio coração e denunciar o erro; permite fazer ambos sem alimentar represálias.",
+      "applications": [
+        "Antes de responder a algo que despertou ira, escreva o que foi dito e separe fato de interpretação. Escolha uma resposta verdadeira que não transforme o conflito em humilhação pública.",
+        "Identifique um gesto de reparação que deve acompanhar sua próxima oração: desfazer uma mentira, reconhecer um exagero ou pedir uma conversa segura. Se houver ameaça ou abuso, busque proteção em vez de forçar contato.",
+        "Antes de dormir, agradeça por uma provisão concreta e nomeie diante de Deus uma preocupação ainda não resolvida. Se o sono não vier, não converta a insônia em acusação contra sua fé."
+      ],
+      "prayer": "Senhor, ouve meu clamor e ajuda-me a não aumentar o mal quando estou ferido. Mostra o que preciso corrigir e dá-me coragem para agir com verdade. Que a luz do teu rosto alcance também quem sofre ao meu lado. Dá-nos tua paz enquanto esperamos pelo que ainda não conseguimos resolver.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:4",
+        "edition": "ONBV",
+        "thesis": "A paz do orante não depende do fim imediato do conflito nem do tamanho da colheita; nasce do favor do Senhor, que ouve a súplica e chama a uma resposta íntegra.",
+        "summary": "Da angústia do primeiro versículo ao descanso do último, o poema alterna oração e fala pública. A desonra é enfrentada com verdade; a ira, com exame e silêncio antes da ação; o culto, com confiança e inteireza do coração. À pergunta pelo bem, Davi não responde com o relato de uma colheita extraordinária. Pede a luz do rosto de Deus para todos e testemunha que a alegria recebida supera a satisfação de uma safra abundante.",
+        "reading_method": "Marque quem fala e para quem em cada parágrafo. Compare o pedido de alívio no primeiro verso com a segurança do último, e o 'nós' do v. 6 com o 'meu coração' do v. 7. Leia Números 6:24–26 e Efésios 4:25–32 depois do salmo e anote o que cada texto torna mais claro.",
+        "movements": [
+          {
+            "title": "O clamor e a desonra",
+            "start": 1,
+            "end": 2,
+            "explanation": "O orante pede que Deus faça justiça com misericórdia e então confronta quem troca a verdade por engano e desonra."
+          },
+          {
+            "title": "Escuta, exame e culto íntegro",
+            "start": 3,
+            "end": 5,
+            "explanation": "A certeza de que Deus ouve fundamenta um chamado a frear a reação pecaminosa, examinar o coração e oferecer culto coerente com a confiança."
+          },
+          {
+            "title": "Que bem vale pedir?",
+            "start": 6,
+            "end": 7,
+            "explanation": "À pergunta de muitos, o salmista responde com a petição pela presença favorável do Senhor e com o testemunho de uma alegria que supera a abundância."
+          },
+          {
+            "title": "Descanso dado por Deus",
+            "start": 8,
+            "end": 8,
+            "explanation": "A oração não termina descrevendo a derrota de ninguém. Termina no momento comum de deitar-se, onde o cuidado de Deus se torna pessoal."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A confiança de ter uma causa justa não elimina a súplica por misericórdia; as duas aparecem no mesmo fôlego."
+          },
+          {
+            "verse": 4,
+            "insight": "As ordens limitam a ação e pedem exame interior; o silêncio é um intervalo de discernimento, não uma licença para fermentar o rancor."
+          },
+          {
+            "verse": 6,
+            "insight": "A pergunta citada vem de muitos e o pedido usa o plural. A experiência pessoal não é tratada como um bem que se deva guardar só para si."
+          },
+          {
+            "verse": 8,
+            "insight": "O repouso final remete ao leito mencionado no v. 4: o mesmo lugar pode servir ao exame e, depois, ao descanso confiante."
+          }
+        ],
+        "biblical_theology": "A linguagem do rosto iluminado e da paz aproxima o Salmo 4 da bênção sacerdotal de Números 6. A disposição de confiar e levar um coração íntegro ao culto concorda com a ênfase de 1 Samuel 15 na obediência acima da manipulação religiosa. No Novo Testamento, Efésios 4 desenvolve o autocontrole no conflito em termos de verdade e perdão recebido em Cristo. Filipenses 4 confirma que a paz de Deus pode guardar a pessoa enquanto necessidades reais ainda são levadas à oração.",
+        "doctrines": [
+          {
+            "title": "Misericórdia e justiça",
+            "verse": 1,
+            "teaching": "O orante pode pedir que Deus reconheça o que é justo na sua causa e, no mesmo movimento, confessar que depende da misericórdia dele.",
+            "limit": "O verso não permite declarar-se inocente de todo pecado nem pressupor que Deus sempre valida nosso lado de uma disputa."
+          },
+          {
+            "title": "Integridade do culto",
+            "verse": 5,
+            "teaching": "A confiança orienta tanto a consciência quanto a oferta pública. A adoração tem coerência quando a prática confirma a dependência de Deus professada na oração.",
+            "limit": "O texto não ensina a merecer o favor divino pelo desempenho no culto nem afirma que o rito de Israel seja exigência dada à igreja."
+          },
+          {
+            "title": "Paz e segurança no Senhor",
+            "verse": 8,
+            "teaching": "O orante recebe o repouso como fruto do cuidado de Deus, fonte de segurança mais profunda que o controle de cada circunstância.",
+            "limit": "A afirmação não é promessa de imunidade física, sono constante ou dispensa de assistência médica e proteção quando necessárias."
+          }
+        ],
+        "interpretive_care": "Não identifique os adversários do Salmo 4 com os da fuga de Absalão só porque o Salmo 3 vem antes. Leia a advertência sobre a ira em ligação com a verdade do v. 2 e a confiança do v. 5. Aquietar-se não equivale a tolerar abuso nem a calar quem precisa denunciar o mal. Trigo e vinho são bens do mundo concreto; compará-los à alegria em Deus não obriga a desprezá-los.",
+        "questions": [
+          "O que muda quando o salmista pede misericórdia em vez de tratar a justeza de sua causa como garantia de que Deus lhe deve uma resposta?",
+          "Em que situação a pausa do v. 4 pode transformar uma reação impulsiva em uma ação verdadeira e responsável?",
+          "Como o pedido pela luz do rosto de Deus responde à pergunta do v. 6 sem negar nossas necessidades materiais?"
+        ],
+        "exercise": "Divida uma folha em três linhas: 'o que aconteceu', 'o que posso corrigir' e 'o que ainda entrego a Deus'. Preencha uma frase por linha e ore usando Números 6:24–26 por você e pelas pessoas atingidas, sem exigir que todos os conflitos sejam resolvidos naquela noite.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Davi se dirige a Deus, apela à justeza reconhecida por ele e repete o apelo para ser ouvido.",
+            "interpretation": "A repetição dá peso à urgência. O orante não precisa escolher entre afirmar que sofre desonra injusta e reconhecer que só pode pedir socorro como quem depende de misericórdia.",
+            "limit": "A justiça da causa evocada na oração não deve ser confundida com isenção de todo pecado."
+          },
+          {
+            "verse": 2,
+            "observation": "A pergunta 'até quando' retorna enquanto a fala passa de Deus para aqueles que seguem ilusões e mentiras.",
+            "interpretation": "O conflito tem a ver com honra, mas não se resume a sensibilidade ferida. A sequência expõe o que dá fôlego à desonra: insistir em versões enganosas em vez de examinar a verdade.",
+            "limit": "O verso não identifica pessoas, data ou acusações concretas; não autoriza inventar quem eram os inimigos."
+          },
+          {
+            "verse": 3,
+            "observation": "O Senhor separa o obediente para estar junto de si, e o orante liga a essa relação a certeza de ser ouvido.",
+            "interpretation": "O orante deixa de tomar a opinião dos adversários como a última palavra e confia na atenção do Senhor. Pertencer a Deus não depende da opinião dos adversários e dá ao orante liberdade para continuar pedindo ajuda.",
+            "limit": "Ser ouvido não significa receber exatamente o resultado pretendido nem medir a obediência pela rapidez de uma resposta."
+          },
+          {
+            "verse": 4,
+            "observation": "A ONBV fala de ira, de não pecar contra o Senhor e de examinar a consciência ao deitar.",
+            "interpretation": "O verso põe espaço entre o impulso e a ação. Aquietar-se permite que a pessoa pergunte o que é verdadeiro e reconheça quando a própria resposta ameaça reproduzir a injustiça que condena.",
+            "limit": "O texto não aprova alimentar indignação nem manda guardar silêncio diante de abuso; ele impede que a ira decida sozinha como agir. O hebraico também admite a nuance de tremer ou estar agitado; Efésios 4:26 faz eco à leitura da ira."
+          },
+          {
+            "verse": 5,
+            "observation": "A instrução para confiar no Senhor é acompanhada do chamado a limpar o coração e oferecer culto agradável.",
+            "interpretation": "O retorno ao culto não contorna o conflito: passa pelo exame do coração. Confiança e oferta formam uma resposta inteira, em vez de usar uma cerimônia para encobrir engano ou ressentimento.",
+            "limit": "A purificação do coração aqui não é uma técnica para comprar proteção ou livramento."
+          },
+          {
+            "verse": 6,
+            "observation": "O salmista cita uma pergunta coletiva pelo bem e pede que a luz do rosto divino brilhe sobre 'nós'.",
+            "interpretation": "O pedido não responde à incerteza com cálculos sobre o que virá. Ele reconhece que a fonte do bem é a atenção favorável do Senhor, invocada para uma comunidade em vez de procurada apenas em benefício próprio.",
+            "limit": "O verso não nos diz quem fez a pergunta nem exige que toda inquietação seja tratada como incredulidade."
+          },
+          {
+            "verse": 7,
+            "observation": "Davi compara a alegria dada por Deus com a satisfação de pessoas que multiplicam trigo e vinho.",
+            "interpretation": "Esses produtos são bens palpáveis, não alegorias necessárias. A comparação tem força porque a colheita é valiosa; ainda assim, ela não mede a profundidade da alegria que o Senhor põe no coração.",
+            "limit": "Não é condenação do trabalho, da colheita ou da celebração de uma provisão material legítima."
+          },
+          {
+            "verse": 8,
+            "observation": "O orante descreve deitar, ter paz e dormir porque atribui ao Senhor a sua segurança.",
+            "interpretation": "A imagem final mostra uma pessoa capaz de deixar de vigiar a própria reputação por uma noite. O poema não registra que todos os problemas desapareceram: o que muda é em quem ela se apoia para repousar.",
+            "limit": "Quem enfrenta insônia, medo ou insegurança não fracassou espiritualmente e não deve adiar ajuda necessária."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 43,
+    "chapter_number": 4,
+    "study": {
+      "literary_context": {
+        "author": "O quarto Evangelho é tradicionalmente associado a João. Neste capítulo o narrador não se identifica pelo nome; João nos versículos iniciais é João Batista.",
+        "audience": "Leitores convidados a reconhecer Jesus como o Cristo, Filho de Deus, e receber vida em seu nome, conforme João 20:30–31.",
+        "genre": "Evangelho: narrativa de viagem, diálogo de revelação, discurso sobre missão e relato de um sinal.",
+        "setting": "Jesus viaja da Judeia à Galileia por Samaria. O relato alterna um poço próximo de Sicar, a acolhida na cidade samaritana e um novo encontro em Caná, onde um pai pede socorro para o filho que ficou em Cafarnaum."
+      },
+      "exegesis": {
+        "structure": "A passagem pela Samaria introduz a conversa sobre água e identidade, que avança para a adoração do Pai e a revelação do Messias. A aproximação dos moradores emoldura o ensino sobre a colheita; por fim, a cura em Caná contrasta a busca de sinais com a confiança na palavra.",
+        "terms": [
+          {
+            "term": "Água viva",
+            "explanation": "A expressão pode sugerir água corrente ou fresca. A mulher inicialmente procura uma fonte concreta; Jesus descreve o dom como fonte para a vida eterna. João 7:37–39 liga água e Espírito de modo explícito."
+          },
+          {
+            "term": "Em espírito e em verdade",
+            "explanation": "Expressão dos versículos 23–24. Ela desloca a pergunta sobre o lugar decisivo da adoração e ressalta sua correspondência ao caráter de Deus e à revelação trazida por Jesus. A palavra espírito não precisa ser reduzida a emoção nem resolvida pelo uso de maiúscula numa tradução."
+          },
+          {
+            "term": "Colheita",
+            "explanation": "A figura agrária nomeia o fruto da obra recebida do Pai e permite distinguir tarefas que convergem: semear e colher. O povo que sai da cidade oferece a situação imediata para o ensino."
+          },
+          {
+            "term": "Sinal",
+            "explanation": "Em João, milagres chamados sinais apontam além do benefício imediato. A cura em Caná é identificada como sinal sem sugerir que toda fé deva aguardar comprovação espetacular."
+          }
+        ]
+      },
+      "theology": "Jesus assume a necessidade humana de descanso e água sem deixar de ser o doador da vida. A missão tem origem no Pai, atravessa fronteiras sem apagar a história de Israel e culmina em ouvintes que confessam Jesus como Salvador do mundo. Fé é resposta à sua palavra e pode começar antes de se ver o resultado.",
+      "connections": [
+        {
+          "book_id": 6,
+          "chapter": 24,
+          "start": 31,
+          "end": 32,
+          "explanation": "Josué associa José à propriedade adquirida por Jacó em Siquém. É pano de fundo para a memória mencionada no relato, não prova de que Sicar e Siquém tenham exatamente a mesma localização."
+        },
+        {
+          "book_id": 24,
+          "chapter": 2,
+          "start": 11,
+          "end": 13,
+          "explanation": "Jeremias contrasta o Senhor, fonte de água viva, com cisternas incapazes de guardar água. A imagem enriquece a leitura do dom em João 4 sem exigir que o evangelista esteja citando diretamente o profeta."
+        },
+        {
+          "book_id": 43,
+          "chapter": 2,
+          "start": 5,
+          "end": 11,
+          "explanation": "O próprio João 4 remete ao sinal das bodas de Caná. Os dois relatos convidam a reconhecer Jesus para além da provisão ou cura narrada."
+        },
+        {
+          "book_id": 43,
+          "chapter": 7,
+          "start": 37,
+          "end": 39,
+          "explanation": "Aqui o narrador explicitamente relaciona a água às palavras de Jesus sobre o Espírito, oferecendo uma conexão interna ao Evangelho."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura complementar para investigar as relações entre judeus e samaritanos e as práticas de acolhimento. O estudo se apoia sobretudo na distinção que a mulher faz em João 4:9 e nas referências bíblicas à posse de Jacó; o texto não exige reconstruir sua reputação social nem identificar com precisão o poço."
+        }
+      ],
+      "reflection": "A mulher não espera resolver toda pergunta para convidar os vizinhos a conhecer Jesus. O oficial, por sua vez, começa o caminho de volta sem ter visto a cura. Em ambos os casos, a palavra de Jesus abre espaço para uma resposta que o relato acompanha até amadurecer.",
+      "tension": "É mais fácil exigir respostas no terreno que controlamos, seja o lugar que legitima nosso grupo ou o sinal que nos dispensa de confiar. Jesus leva interlocutores diferentes a considerar quem fala e o que sua palavra pede deles.",
+      "learning": "A graça toma a iniciativa de procurar e oferecer vida. Por ela, podemos responder com fé, ouvir além dos limites habituais e testemunhar sem substituir a palavra de Jesus por nosso prestígio.",
+      "applications": [
+        "Antes de explicar uma diferença de fé, faça uma pergunta honesta e ouça a resposta sem presumir intenções.",
+        "Conte a alguém um modo concreto em que a palavra de Jesus o está ensinando. Não pressione a pessoa nem trate seu testemunho como prova que dispensa a escuta dela.",
+        "Ore por quem sofre e ofereça ajuda concreta. Confie em Jesus sem prometer em nome dele um desfecho que o relato não prometeu."
+      ],
+      "prayer": "Pai, por Jesus recebemos a vida que não podemos tirar por nossa força. Dá-nos, pelo teu Espírito, verdade para adorar, humildade para ouvir e coragem para testemunhar sem constranger. Sustenta as famílias que esperam por socorro e ensina-nos a caminhar apoiados na palavra de Cristo. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "43:4",
+        "edition": "ONBV",
+        "thesis": "O Filho enviado oferece vida que atravessa fronteiras, ensina a adorar o Pai em espírito e verdade e chama a confiar em sua palavra, da Samaria a Caná.",
+        "summary": "A viagem por Samaria coloca Jesus, cansado e com sede, diante de uma mulher que lhe pergunta por que atravessa a separação entre os dois povos. Ele oferece água viva, fala com verdade sobre sua vida e identifica-se como o Messias que ela espera. A mulher chama os vizinhos, os discípulos aprendem a reconhecer a colheita e os samaritanos confessam quem ouviram. Na Galileia, o pai que queria levar Jesus a Cafarnaum retorna apoiado em sua palavra; a notícia da cura é recebida no caminho.",
+        "reading_method": "Leia a passagem em seis movimentos. Compare as reações à água e à comida; anote quem fala e em quais momentos seu interlocutor ainda entende a expressão literalmente. Distinga o que a mulher aprende, o que já diz aos vizinhos e o que eles confessam após escutar. Depois, marque o que o pai sabe antes de partir e o que só descobre no caminho.",
+        "movements": [
+          {
+            "title": "A viagem e a água oferecida",
+            "start": 1,
+            "end": 15,
+            "explanation": "O cansaço e o pedido de Jesus iniciam a conversa. A disputa em torno da fonte e de Jacó abre caminho para o dom que conduz à vida eterna."
+          },
+          {
+            "title": "Verdade, adoração e revelação",
+            "start": 16,
+            "end": 26,
+            "explanation": "Jesus conhece a vida da mulher e responde à pergunta pelo lugar de adoração com o anúncio da hora e sua identificação como Messias."
+          },
+          {
+            "title": "Do poço para a aldeia",
+            "start": 27,
+            "end": 30,
+            "explanation": "O silêncio dos discípulos contrasta com o convite da mulher. Seu testemunho põe moradores a caminho."
+          },
+          {
+            "title": "O alimento da missão",
+            "start": 31,
+            "end": 38,
+            "explanation": "A preocupação com o alimento introduz a vontade do Pai e a colheita que os discípulos são chamados a reconhecer."
+          },
+          {
+            "title": "O Salvador ouvido na Samaria",
+            "start": 39,
+            "end": 42,
+            "explanation": "A fé de muitos começa com o testemunho da mulher; outros creem ao escutar Jesus, que permanece entre eles."
+          },
+          {
+            "title": "Voltar apoiado na palavra",
+            "start": 43,
+            "end": 54,
+            "explanation": "A recepção na Galileia e o pedido do oficial preparam uma fé que não espera a confirmação visível para começar a caminhar."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 6,
+            "insight": "Quem oferece água para a vida chega cansado e se senta. A tensão entre necessidade e dom não precisa ser resolvida apagando a humanidade de Jesus."
+          },
+          {
+            "verse": 22,
+            "insight": "A salvação que os samaritanos chamarão de mundial é localizada por Jesus na história de Israel."
+          },
+          {
+            "verse": 29,
+            "insight": "O testemunho inclui um convite e uma pergunta; não exige que o ouvinte tenha a mesma experiência da mulher."
+          },
+          {
+            "verse": 42,
+            "insight": "Os moradores agora distinguem o testemunho recebido de seu encontro com a palavra de Jesus e dizem o que reconhecem nele."
+          },
+          {
+            "verse": 50,
+            "insight": "O pai volta antes do encontro com os servos; a ordem do relato é decisiva para perceber a confiança."
+          }
+        ],
+        "biblical_theology": "A memória de Jacó e José situa o encontro dentro da história de Israel. A tradição profética apresenta o próprio Deus como fonte de água viva, e o quarto Evangelho conecta essa imagem à ação do Espírito. A confissão dos samaritanos não substitui as promessas de Israel por uma religião sem raízes: mostra o alcance do Salvador que vem dessa história. A cura em Caná põe em cena a resposta à sua palavra, não uma condição que obrigue Deus a produzir sinais sob demanda.",
+        "doctrines": [
+          {
+            "title": "A graça que toma a iniciativa",
+            "verse": 10,
+            "teaching": "Jesus começa a conversa e apresenta o dom antes que a mulher compreenda toda a sua extensão. No horizonte pentecostal arminiano, essa iniciativa nos ajuda a pensar a graça que precede e suscita resposta, sem confundi-la com mérito humano.",
+            "limit": "O versículo não resolve sozinho as diferenças entre tradições cristãs sobre o modo da ação da graça."
+          },
+          {
+            "title": "Adoração ao Pai",
+            "verse": 23,
+            "teaching": "O Pai procura adoradores e a chegada dessa hora está ligada à presença e à revelação de Jesus. A adoração é resposta a Deus; não começa na superioridade de um território.",
+            "limit": "O texto não proíbe comunidade, liturgia, quietude ou expressões corporais, nem legitima qualquer prática pela sua intensidade."
+          },
+          {
+            "title": "Fé e sinal",
+            "verse": 50,
+            "teaching": "A confiança do oficial torna-se visível na sua partida antes da confirmação do acontecimento. O sinal posterior confirma a palavra e encaminha a fé para aquele que a pronunciou.",
+            "limit": "Não se ensina que a cura de uma pessoa doente dependa da capacidade de sua família de produzir certeza."
+          }
+        ],
+        "interpretive_care": "Não atribua à mulher uma profissão, reputação ou história de culpa que o narrador não fornece. Reconheça a tensão entre os povos sem caricaturar judeus nem samaritanos. Diferencie a interpretação provável do Gerizim da referência não nomeada no verso. Não use a cura do filho para prometer desfechos ou culpar famílias que enfrentam doença.",
+        "questions": [
+          "Em que pontos o sentido de água, comida ou colheita se tornou maior que a primeira compreensão dos interlocutores?",
+          "Como João 4:22 e 4:42 nos ajudam a unir as raízes históricas da salvação e o alcance mundial da missão?",
+          "O que o oficial soube antes de partir, e o que só pôde reconhecer depois de conversar com os servos?"
+        ],
+        "exercise": "Trace duas linhas de acontecimentos: do pedido de água à confissão da aldeia, e do pedido do oficial à fé de sua casa. Marque em cada linha uma palavra de Jesus, uma resposta anterior à confirmação e o momento que aprofunda essa resposta. Escreva depois uma oração curta que não exija um sinal para começar a confiar.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A notícia que chega aos fariseus diz respeito ao crescimento do grupo de Jesus em comparação com o de João.",
+            "interpretation": "A comparação retoma a tensão do capítulo 3, mas agora importa como a notícia circula fora do círculo dos discípulos.",
+            "limit": "O narrador não informa uma decisão concreta dos fariseus naquele momento."
+          },
+          {
+            "verse": 2,
+            "observation": "O narrador distingue a atuação de Jesus da administração do batismo por seus discípulos.",
+            "interpretation": "O movimento se associa a Jesus mesmo quando seus seguidores realizam uma tarefa específica. A nota corrige uma possível leitura da notícia anterior.",
+            "limit": "Não se diz que Jesus tenha desaprovado o batismo nem se estabelece uma norma sobre quem pode batizar."
+          },
+          {
+            "verse": 3,
+            "observation": "Jesus deixa a Judeia e retorna em direção à Galileia.",
+            "interpretation": "A mudança de lugar faz a transição da notícia sobre os fariseus para os encontros na viagem.",
+            "limit": "O texto não descreve temor pessoal nem abandono definitivo da Judeia."
+          },
+          {
+            "verse": 4,
+            "observation": "A viagem passa por Samaria, passagem que o narrador apresenta como necessária.",
+            "interpretation": "O verbo pode ser lido no nível do itinerário. À luz do encontro que se segue, o leitor também pode perceber a importância dessa rota para a missão.",
+            "limit": "O verso não prova que não houvesse outras rotas nem explica sozinho a natureza da necessidade."
+          },
+          {
+            "verse": 5,
+            "observation": "Sicar é situada perto da propriedade associada a Jacó e José.",
+            "interpretation": "A referência liga o cenário à memória patriarcal antes de a mulher chamar Jacó de seu antepassado no versículo 12.",
+            "limit": "Não é preciso decidir a identificação arqueológica exata de Sicar para perceber a função da referência."
+          },
+          {
+            "verse": 6,
+            "observation": "Jesus se cansa, senta-se junto ao poço e o encontro é situado perto do meio-dia na ONBV.",
+            "interpretation": "O cansaço torna concreta a humanidade daquele que oferecerá água viva. O narrador prepara um contraste entre necessidade real e dom divino.",
+            "limit": "O horário não permite deduzir que a mulher estivesse sendo punida, evitasse vizinhas ou fosse rejeitada."
+          },
+          {
+            "verse": 7,
+            "observation": "A samaritana vem buscar água e Jesus lhe pede de beber.",
+            "interpretation": "A conversa começa quando Jesus se coloca na posição de quem precisa receber. O primeiro gesto é um pedido comum, não uma demonstração de força.",
+            "limit": "Não se deve apagar a necessidade física de Jesus chamando seu pedido de simples pretexto."
+          },
+          {
+            "verse": 8,
+            "observation": "A ausência dos discípulos é explicada pela ida à cidade comprar comida.",
+            "interpretation": "A narrativa dá espaço ao encontro e prepara o retorno dos discípulos, que trarão o tema da comida no versículo 31.",
+            "limit": "A compra mostra que existia contato comercial; a tensão comunitária não equivale a proibição de toda interação."
+          },
+          {
+            "verse": 9,
+            "observation": "A mulher nomeia a diferença entre um judeu e uma samaritana para perguntar por que ele lhe fala assim.",
+            "interpretation": "O pedido torna perceptível uma fronteira social já conhecida pelos interlocutores. Jesus inicia a conversa sem fingir que a divisão não exista.",
+            "limit": "A observação do narrador não torna hostil cada pessoa de ambos os povos."
+          },
+          {
+            "verse": 10,
+            "observation": "Jesus fala do dom de Deus, de sua própria identidade e do pedido que a mulher poderia fazer a ele.",
+            "interpretation": "A direção do pedido pode se inverter: o que pede água a ela tem um dom para oferecer. Conhecer quem fala é tão importante quanto saber o que é oferecido.",
+            "limit": "Jesus explica o sentido do dom aos poucos; o verso não é uma promessa de provisão material ilimitada."
+          },
+          {
+            "verse": 11,
+            "observation": "A mulher responde que ele não tem com que tirar água e que o poço é fundo.",
+            "interpretation": "Sua pergunta é coerente com as condições visíveis. O diálogo deixa aparecer a distância entre a primeira compreensão da expressão e o sentido que Jesus lhe dará.",
+            "limit": "Não transforme a pergunta prática em falta de inteligência. Os discípulos também interpretarão uma imagem materialmente."
+          },
+          {
+            "verse": 12,
+            "observation": "Ela compara a possibilidade oferecida por Jesus ao poço utilizado por Jacó, seus filhos e animais.",
+            "interpretation": "Jacó representa uma herança que já sustenta a vida. A pergunta põe em jogo se Jesus pode oferecer algo de outra ordem.",
+            "limit": "O relato não despreza Jacó nem desqualifica o valor de um poço para a comunidade."
+          },
+          {
+            "verse": 13,
+            "observation": "Jesus lembra que a sede volta depois de se beber daquela água.",
+            "interpretation": "Ele parte de uma experiência verificável para distinguir o benefício temporário do dom de que vai falar.",
+            "limit": "A distinção não torna o corpo, o trabalho ou a água comum menos dignos de cuidado."
+          },
+          {
+            "verse": 14,
+            "observation": "A água que Jesus dá se torna uma fonte na pessoa, orientada para a vida eterna.",
+            "interpretation": "A promessa descreve vida recebida e sustentada, não apenas um alívio momentâneo. João 7:37–39 oferece uma conexão explícita entre a imagem da água e o Espírito.",
+            "limit": "Não se promete ausência de desejo, luto, necessidade física ou luta espiritual."
+          },
+          {
+            "verse": 15,
+            "observation": "A mulher deseja a água para deixar de ter sede e não precisar voltar ao poço.",
+            "interpretation": "Sua resposta leva a sério o alívio que imaginou, mas ainda o situa dentro da rotina física. O pedido mostra abertura sem ser uma compreensão completa.",
+            "limit": "Não há sinal seguro de sarcasmo; tampouco se deve atribuir à mulher uma confissão plenamente formulada neste ponto."
+          },
+          {
+            "verse": 16,
+            "observation": "Jesus a convida a chamar o marido e voltar.",
+            "interpretation": "A transição desloca a conversa para a vida concreta da interlocutora, e a sequência mostra que Jesus conhece mais do que ela revelou.",
+            "limit": "O texto não prescreve uma técnica pastoral de expor a história pessoal antes de acolher alguém."
+          },
+          {
+            "verse": 17,
+            "observation": "Ela responde que não tem marido, e Jesus reconhece a verdade da resposta.",
+            "interpretation": "O reconhecimento vem antes do esclarecimento. Jesus dá peso ao que ela conseguiu dizer em vez de tratar a frase como mentira.",
+            "limit": "Não se conhece a razão pela qual ela oferece uma resposta tão breve."
+          },
+          {
+            "verse": 18,
+            "observation": "Jesus menciona cinco maridos anteriores e distingue a relação atual de um casamento.",
+            "interpretation": "O conhecimento de sua situação prepara o reconhecimento profético no verso seguinte e retorna no testemunho dela no versículo 29.",
+            "limit": "O texto não informa se ela foi viúva, repudiada, divorciada ou responsável pelas separações; não se pode chamá-la de prostituta."
+          },
+          {
+            "verse": 19,
+            "observation": "A mulher diz perceber que Jesus é profeta.",
+            "interpretation": "O reconhecimento é maior do que no começo, quando a identidade dele aparecia apenas como judeu. Ainda não é a declaração final do diálogo.",
+            "limit": "Reconhecer um profeta não equivale aqui a já ter compreendido toda a identidade de Jesus."
+          },
+          {
+            "verse": 20,
+            "observation": "Ela contrapõe o monte da adoração de seus antepassados a Jerusalém.",
+            "interpretation": "A pergunta traz à conversa uma divergência religiosa comunitária. O contexto samaritano torna provável a referência ao Gerizim, embora o verso não o nomeie.",
+            "limit": "Não há base para afirmar que o assunto seja apenas uma manobra para fugir da questão pessoal."
+          },
+          {
+            "verse": 21,
+            "observation": "Jesus anuncia uma hora em que nem o monte nem Jerusalém determinarão onde o Pai deve ser adorado.",
+            "interpretation": "A promessa muda o eixo da disputa: não é a vitória de um território sobre outro, mas o tempo em que a relação com o Pai será compreendida de outra forma.",
+            "limit": "Não se ensina que todo encontro comunitário ou lugar de culto seja inútil."
+          },
+          {
+            "verse": 22,
+            "observation": "Jesus distingue modos de conhecer o que se adora e situa a origem da salvação entre os judeus.",
+            "interpretation": "A abertura aos samaritanos não apaga a história de Israel da qual vem Jesus. A universalidade aparece a partir dessa história, não em oposição a ela.",
+            "limit": "O verso não legitima superioridade étnica nem permite falar do judaísmo de maneira depreciativa."
+          },
+          {
+            "verse": 23,
+            "observation": "Jesus diz que a hora é futura e, ao mesmo tempo, já chegou, porque o Pai procura adoradores em espírito e em verdade.",
+            "interpretation": "A nova forma de adorar começa com a iniciativa do Pai e se torna presente no ministério de Jesus.",
+            "limit": "O texto não reduz adoração a espontaneidade, nem usa a intensidade emocional como prova de que ela é verdadeira."
+          },
+          {
+            "verse": 24,
+            "observation": "O caráter de Deus como Espírito fundamenta a necessidade de adorar em espírito e em verdade.",
+            "interpretation": "A adoração deve corresponder a quem Deus é. No horizonte de João, a verdade não é mera sinceridade autodeclarada, mas se relaciona à revelação trazida por Jesus.",
+            "limit": "A frase não torna o corpo, a voz ou os gestos impróprios para a adoração."
+          },
+          {
+            "verse": 25,
+            "observation": "A mulher expressa expectativa de que o Messias esclarecerá as coisas.",
+            "interpretation": "Sua esperança dá ao diálogo uma nova direção: do lugar da adoração para a pessoa por meio de quem a questão será compreendida.",
+            "limit": "O verso testemunha a expectativa desta interlocutora; não descreve em detalhe uma doutrina messiânica uniforme entre samaritanos."
+          },
+          {
+            "verse": 26,
+            "observation": "Jesus se identifica com aquele que ela espera, precisamente como quem conversa com ela.",
+            "interpretation": "O dom e a pergunta pela identidade, abertos no versículo 10, convergem para uma revelação direta. A escuta do interlocutor passa a ser decisiva.",
+            "limit": "A fórmula não deve ser isolada do diálogo para sustentar sozinha toda afirmação sobre a identidade divina de Jesus."
+          },
+          {
+            "verse": 27,
+            "observation": "Os discípulos se surpreendem com a conversa, mas não fazem as perguntas que o narrador menciona.",
+            "interpretation": "O silêncio deles é narrativamente significativo: a mulher falou e perguntou onde os discípulos se contêm. A cena evidencia como os limites sociais são percebidos.",
+            "limit": "Não se atribui um motivo psicológico único a todos os discípulos."
+          },
+          {
+            "verse": 28,
+            "observation": "A mulher deixa o cântaro, vai à aldeia e começa a falar.",
+            "interpretation": "A ida ao poço agora produz um movimento na direção inversa. O objeto esquecido ou deixado sinaliza mudança de foco na narrativa.",
+            "limit": "Não se sabe se ela pensava voltar a buscar o cântaro; o gesto não prova abandono de toda antiga obrigação."
+          },
+          {
+            "verse": 29,
+            "observation": "Ela cita o conhecimento que Jesus mostrou e pergunta publicamente se ele pode ser o Cristo.",
+            "interpretation": "O testemunho convida à investigação em vez de exigir assentimento por autoridade própria. A pergunta abre caminho para que outros verifiquem seu relato.",
+            "limit": "A frase sobre tudo o que ela fez é a forma como ela apresenta a experiência, não uma lista de fatos narrados."
+          },
+          {
+            "verse": 30,
+            "observation": "O povo sai da cidade em direção a Jesus.",
+            "interpretation": "A mudança provocada pelo testemunho se torna visível num movimento coletivo. O verso prepara a imagem de colheita.",
+            "limit": "Sair ao encontro de Jesus ainda não é descrito aqui como fé de todos."
+          },
+          {
+            "verse": 31,
+            "observation": "Enquanto o povo se aproxima, os discípulos insistem para que Jesus coma.",
+            "interpretation": "A comida comprada nos leva de volta à nota do versículo 8 e permite que Jesus revele outro aspecto de sua missão.",
+            "limit": "A preocupação com alimento não é condenada em si; o problema narrativo é não perceber o que mais acontece ao redor."
+          },
+          {
+            "verse": 32,
+            "observation": "Jesus fala de uma comida que os discípulos não conhecem.",
+            "interpretation": "O diálogo repete o procedimento da água viva: uma necessidade ordinária abre espaço para ensinar algo não visível.",
+            "limit": "O verso ainda não precisa ser lido como afirmação de que comida física seja dispensável."
+          },
+          {
+            "verse": 33,
+            "observation": "Os discípulos perguntam entre si se alguém lhe trouxe alimento.",
+            "interpretation": "A interpretação deles permanece por enquanto no plano material, assim como ocorreu com a pergunta da mulher sobre o poço.",
+            "limit": "A pergunta não revela teimosia deliberada; o narrador a usa para preparar a explicação."
+          },
+          {
+            "verse": 34,
+            "observation": "Jesus identifica sua comida com fazer a vontade de quem o enviou e completar sua obra.",
+            "interpretation": "Aquilo que o sustenta na missão é sua fidelidade ao Pai. A fala desloca o interesse de quem trouxe comida para quem enviou Jesus.",
+            "limit": "A disposição de Jesus não autoriza desprezar descanso, saúde ou alimentação ao servir."
+          },
+          {
+            "verse": 35,
+            "observation": "Jesus contrapõe o tempo esperado para a colheita aos campos que já pede aos discípulos que vejam.",
+            "interpretation": "A diferença entre esperar e olhar revela que a missão está acontecendo agora. A aproximação do povo fornece o contexto narrativo imediato para essa imagem.",
+            "limit": "Não é possível determinar por esse dito sozinho a estação da viagem nem o que cada discípulo viu."
+          },
+          {
+            "verse": 36,
+            "observation": "Jesus fala da recompensa do ceifeiro, de fruto para a vida eterna e da alegria compartilhada com quem semeia.",
+            "interpretation": "A mesma expressão que orienta a fonte no versículo 14 orienta agora o fruto da missão. Trabalhos diferentes podem participar de uma alegria comum.",
+            "limit": "A imagem de salário não converte pessoas em números nem promete pagamento financeiro a quem testemunha."
+          },
+          {
+            "verse": 37,
+            "observation": "O ditado distingue quem semeia de quem colhe.",
+            "interpretation": "A tarefa do discípulo não começa na própria iniciativa e não termina no próprio reconhecimento. O fruto pode aparecer longe de quem iniciou o trabalho.",
+            "limit": "O texto não estabelece categorias fixas de pessoas que só semeiam ou só colhem."
+          },
+          {
+            "verse": 38,
+            "observation": "Jesus diz que enviou os discípulos a colher um trabalho que já estava em curso.",
+            "interpretation": "A missão é recebida como participação naquilo que outros fizeram. A narrativa convida a reconhecer trabalho anterior e não tomar para si todo o crédito.",
+            "limit": "Os outros não são identificados individualmente no verso; o contexto permite sugestões, não uma lista certa."
+          },
+          {
+            "verse": 39,
+            "observation": "Muitos samaritanos creem por causa da declaração da mulher sobre o que Jesus lhe disse.",
+            "interpretation": "O narrador chama a resposta de fé antes do contato prolongado na aldeia. A fala dela tem efeito real, não apenas preparatório no sentido de que ainda não houvesse fé alguma.",
+            "limit": "A importância de seu testemunho não transforma cada detalhe de sua biografia em requisito para testemunhar."
+          },
+          {
+            "verse": 40,
+            "observation": "Os samaritanos pedem que Jesus permaneça, e ele aceita o convite por dois dias.",
+            "interpretation": "O movimento não termina em audiência pública: a acolhida prolonga a escuta. Jesus cruza a divisão sem tratar os samaritanos como visitantes descartáveis.",
+            "limit": "O relato não especifica quais casas o hospedaram nem o conteúdo de cada conversa."
+          },
+          {
+            "verse": 41,
+            "observation": "Outros creem ao ouvir a palavra de Jesus.",
+            "interpretation": "A palavra do próprio Jesus amplia a resposta inaugurada pelo testemunho da mulher. O verso descreve novos ouvintes, sem contradizer a fé afirmada no versículo 39.",
+            "limit": "O narrador não dá números absolutos nem descreve a resposta de toda a aldeia."
+          },
+          {
+            "verse": 42,
+            "observation": "Os samaritanos dizem que ouviram por si e confessam Jesus como Salvador do mundo.",
+            "interpretation": "A mulher não é anulada: sua palavra os levou a Jesus, cuja palavra sustenta a confissão. O alcance do título é maior que as fronteiras em disputa na primeira cena.",
+            "limit": "A dimensão mundial da missão não torna automático o assentimento de cada pessoa."
+          },
+          {
+            "verse": 43,
+            "observation": "Depois de dois dias, Jesus segue para a Galileia.",
+            "interpretation": "O relato retoma o destino anunciado no versículo 3, mas Samaria já não aparece como simples intervalo entre duas regiões.",
+            "limit": "A partida não implica rejeição daqueles que o acolheram."
+          },
+          {
+            "verse": 44,
+            "observation": "O narrador recorda o dito sobre um profeta não receber honra na própria terra.",
+            "interpretation": "O dito convida a examinar o que conta como honra, especialmente diante da recepção motivada por sinais no verso seguinte.",
+            "limit": "A expressão própria terra é discutida neste contexto; não é necessário identificar sem ressalva qual região o narrador tem em vista."
+          },
+          {
+            "verse": 45,
+            "observation": "Os galileus recebem Jesus porque viram o que ele fez em Jerusalém durante a Páscoa.",
+            "interpretation": "O motivo declarado da recepção cria contraste com a escuta dos samaritanos e prepara a advertência sobre procurar sinais.",
+            "limit": "A recepção apoiada no que viram não significa que cada galileu fosse incapaz de fé verdadeira."
+          },
+          {
+            "verse": 46,
+            "observation": "Caná reaparece como lugar do primeiro sinal, e entra em cena um oficial cujo filho está doente em Cafarnaum.",
+            "interpretation": "A referência ao vinho liga os dois relatos de sinais. O foco do novo episódio é o contraste entre as duas cidades e a ação de Jesus sem deslocamento até o doente.",
+            "limit": "O narrador não informa o nome, a etnia ou a função exata do oficial."
+          },
+          {
+            "verse": 47,
+            "observation": "Ao saber da chegada de Jesus, o oficial procura-o e pede que vá curar o filho em perigo de morte.",
+            "interpretation": "O pedido encarna a urgência familiar e presume que Jesus deveria ir pessoalmente. Jesus responderá à necessidade sem aceitar essa condição.",
+            "limit": "A narrativa não oferece método para deduzir o diagnóstico ou a gravidade de casos atuais."
+          },
+          {
+            "verse": 48,
+            "observation": "Jesus responde com uma advertência sobre condicionar a fé a sinais e maravilhas.",
+            "interpretation": "A fala usa tratamento plural, atingindo um padrão mais amplo do que a aflição daquele pai. A questão é o que sustenta a confiança quando a prova ainda não chegou.",
+            "limit": "Jesus não proíbe pedir cura; a narrativa inclui o pedido e registra a cura."
+          },
+          {
+            "verse": 49,
+            "observation": "O oficial insiste que Jesus venha antes que o filho morra.",
+            "interpretation": "Seu pedido continua moldado tanto pela urgência quanto pela expectativa de presença física. O relato não transforma a fragilidade do pai em caricatura religiosa.",
+            "limit": "Não se diz que a aflição impeça o início de uma confiança real."
+          },
+          {
+            "verse": 50,
+            "observation": "Jesus manda o homem voltar, e ele parte crendo na palavra recebida.",
+            "interpretation": "Há uma mudança de resposta: o homem obedece sem ter visto a cura nem levado Jesus até a casa. A fé precede a confirmação que vem na estrada.",
+            "limit": "A ordem dada ao oficial é específica; não autoriza prometer o mesmo desfecho a toda família doente."
+          },
+          {
+            "verse": 51,
+            "observation": "Os servos encontram o pai no caminho e anunciam que o filho está vivo.",
+            "interpretation": "A confirmação é recebida por meio de outras testemunhas, antes de o pai chegar à casa.",
+            "limit": "O narrador ainda não registrou, neste ponto, a comparação entre o momento da melhora e a palavra de Jesus."
+          },
+          {
+            "verse": 52,
+            "observation": "O pai pergunta a hora e descobre quando a febre deixou o filho.",
+            "interpretation": "A pergunta não é uma recusa de crer; no enredo, permite relacionar uma palavra recebida e um acontecimento observado.",
+            "limit": "Não há necessidade de converter a hora narrada numa regra cronológica ou numa harmonização precisa com o horário do poço."
+          },
+          {
+            "verse": 53,
+            "observation": "O pai reconhece a coincidência da hora, e a fé se estende à sua família.",
+            "interpretation": "O relato distingue a confiança que o fez voltar e a fé aprofundada e compartilhada após a confirmação. O objeto da fé permanece Jesus.",
+            "limit": "Não se detalha como cada pessoa da casa recebeu a notícia nem se fornece uma sequência obrigatória de conversão familiar."
+          },
+          {
+            "verse": 54,
+            "observation": "O narrador identifica a cura como o segundo sinal ligado a Caná e ao retorno da Judeia para a Galileia.",
+            "interpretation": "O rótulo convida a reler o acontecimento como revelação de quem Jesus é e a lembrar o sinal das bodas.",
+            "limit": "A contagem não significa que Jesus só tenha realizado dois sinais nesse período; o próprio relato menciona outros em Jerusalém."
+          }
+        ]
+      }
+    }
+  }
+]
