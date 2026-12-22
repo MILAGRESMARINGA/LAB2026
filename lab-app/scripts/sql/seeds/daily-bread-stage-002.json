@@ -1,0 +1,867 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 2,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis pertence ao Pentateuco, tradicionalmente associado a Moisés. O narrador deste capítulo não se identifica, e a leitura de sua estrutura não depende de fixar uma data de composição.",
+        "audience": "Transmitida nas Escrituras de Israel, a narrativa apresenta toda a humanidade diante do Criador, antes do surgimento da família de Abraão e das instituições de Israel.",
+        "genre": "Narrativa das origens com molduras, diálogo divino e poesia breve",
+        "setting": "Gênesis 2:1–3 encerra a unidade iniciada no capítulo anterior. A partir de 2:4, o relato aproxima a câmera da terra, do jardim e dos vínculos humanos. O capítulo seguinte retomará a ordem sobre a árvore e contrastará a ausência de vergonha com a reação depois da desobediência."
+      },
+      "exegesis": {
+        "structure": "O descanso sela a criação (vv. 1–3); a nova unidade aproxima terra e humanidade (vv. 4–7); florescem jardim e rios (vv. 8–14); a vocação recebe uma orientação e um limite (vv. 15–17); o enredo culmina na companhia correspondente e na união sem vergonha (vv. 18–25).",
+        "terms": [
+          {
+            "term": "Shavat · cessar · vv. 2–3",
+            "explanation": "O verbo enfatiza deixar de fazer a obra em questão. O descanso do Criador não é explicado como reposição de energia, mas como conclusão que delimita e santifica o tempo."
+          },
+          {
+            "term": "Adam e adamah · ser humano e solo · v. 7",
+            "explanation": "A proximidade sonora aproxima a humanidade da terra da qual é formada. O fôlego dado por Deus e o pó não competem: o ser humano vive como criatura terrena dependente do Criador."
+          },
+          {
+            "term": "Avad e shamar · cultivar e guardar · v. 15",
+            "explanation": "Os verbos descrevem a tarefa no jardim. Cultivar e cuidar integram o trabalho humano ao lugar recebido, impedindo que o cuidado seja visto como assunto alheio à vocação."
+          },
+          {
+            "term": "Ezer kenegdo · auxílio correspondente · v. 18",
+            "explanation": "A expressão destaca alguém que corresponde ao humano, não um animal ou um utensílio. A função de auxiliar, por si só, nada diz sobre menor dignidade."
+          },
+          {
+            "term": "Uma só carne · v. 24",
+            "explanation": "A expressão hebraica, indicada em nota pela ONBV, descreve a unidade conjugal de duas pessoas que constituem novo vínculo de parentesco; não apaga sua distinção."
+          }
+        ]
+      },
+      "theology": "O Senhor Deus dá vida, um lugar para habitar, tarefa para exercer e uma palavra pela qual viver. A dignidade humana não nasce de independência: pertence a criaturas de pó chamadas a cuidar do que receberam. No fim, Deus responde ao que não é bom com companhia humana correspondente. A fidelidade do Criador se vê tanto na generosidade dos dons quanto na seriedade do limite que os acompanha.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 20,
+          "start": 8,
+          "end": 11,
+          "explanation": "Releitura legal. O mandamento do sábado relaciona o descanso de Israel ao sétimo dia da criação e estende o repouso aos demais membros da casa, aos trabalhadores, aos estrangeiros e aos animais."
+        },
+        {
+          "book_id": 40,
+          "chapter": 19,
+          "start": 3,
+          "end": 6,
+          "explanation": "Citação e aplicação. Jesus reúne Gênesis 1:27 e 2:24 na discussão sobre o divórcio. Ele apela ao vínculo que Deus estabelece, sem que a passagem de Gênesis ofereça isoladamente toda a orientação pastoral."
+        },
+        {
+          "book_id": 46,
+          "chapter": 15,
+          "start": 44,
+          "end": 49,
+          "explanation": "Releitura cristológica. Paulo retoma a vida recebida pelo primeiro Adão e a procedência terrena do ser humano ao contrastá-los com Cristo ressuscitado. O contraste serve ao argumento sobre a ressurreição, não ao desprezo do corpo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Indicação bibliográfica complementar: procure a seção sobre Gênesis 2 para ampliar o repertório de contexto antigo. Nenhuma reconstrução geográfica ou atribuição de página é pressuposta neste estudo."
+        }
+      ],
+      "reflection": "Antes de qualquer fracasso, já havia trabalho, descanso, alimento, mandamento e companhia. Quais desses bens costumamos tratar como se fossem rivais? O jardim convida a enxergar que responsabilidade e provisão pertencem à mesma história, e que receber ajuda não diminui nosso valor.",
+      "tension": "A palavra divina oferece amplo espaço de liberdade e coloca um limite sério. O leitor é levado a perguntar se viverá a abundância como dom confiado ou como licença para decidir sem prestar contas.",
+      "learning": "Responsabilidade não é mero peso a suportar, nem descanso é falta de compromisso. Ambos são apresentados antes da ruptura do capítulo 3. A dependência de Deus fundamenta o valor do cuidado e a coragem de aceitar limites.",
+      "applications": [
+        "Nomeie um bem recebido que precisa do seu cuidado e reserve nesta semana um horário concreto para servi-lo.",
+        "Planeje uma pausa real ao fim de uma tarefa, sem confundir o seu valor com a quantidade produzida.",
+        "Pergunte em oração que limite ou conselho legítimo você tem evitado e converse com uma pessoa confiável sobre uma resposta concreta."
+      ],
+      "prayer": "Senhor, obrigado pelos dons que nos confias e pelos vínculos que nos ensinam a amar. Dá-nos humildade para receber tua palavra, sabedoria para cuidar do que nos foi entregue e disposição para descansar sem medo. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:2",
+        "edition": "ONBV",
+        "thesis": "O Senhor Deus conclui sua obra e confia ao ser humano a vida, o cuidado da terra, a obediência e a companhia correspondente.",
+        "summary": "O capítulo encerra a criação com o descanso abençoado e apresenta sua dimensão humana de perto. Deus forma do solo um ser vivente, dá-lhe morada e trabalho e estabelece um limite dentro de grande abundância. A tarefa de nomear os animais expõe que eles não respondem à falta de relacionamento correspondente. Ao formar a mulher, Deus abre espaço para uma união em que parentesco, diferença e vulnerabilidade podem coexistir sem o medo que surge no relato seguinte.",
+        "reading_method": "Leia primeiro 2:1–3 como fechamento de Gênesis 1. Em 2:4–25, siga os verbos de Deus e pergunte, a cada movimento, o que já foi dado antes de o humano receber sua tarefa. Distinga o sentido da cena de sua aplicação canônica posterior em Êxodo e no Novo Testamento.",
+        "movements": [
+          {
+            "title": "Conclusão e sétimo dia",
+            "start": 1,
+            "end": 3,
+            "explanation": "A bênção do sétimo dia encerra a obra criadora e faz do descanso parte da composição, não um detalhe acrescentado depois da vocação humana."
+          },
+          {
+            "title": "Terra e fôlego de vida",
+            "start": 4,
+            "end": 7,
+            "explanation": "A transição desloca o olhar para o solo e o humano. O pó e o fôlego compõem juntos a descrição de uma criatura material que recebe vida de Deus."
+          },
+          {
+            "title": "Jardim e rios",
+            "start": 8,
+            "end": 14,
+            "explanation": "A beleza e o alimento do jardim precedem qualquer trabalho humano. As árvores e a geografia nomeada descrevem o lugar de vida e preparam o desenvolvimento do enredo."
+          },
+          {
+            "title": "Cultivo e palavra de limite",
+            "start": 15,
+            "end": 17,
+            "explanation": "O trabalho combina cultivo e guarda. A ordem divina começa com permissão ampla e termina com um limite que põe à prova a confiança do humano no Criador."
+          },
+          {
+            "title": "Companhia, união e vulnerabilidade",
+            "start": 18,
+            "end": 25,
+            "explanation": "O contraste com os animais torna visível a falta de companhia correspondente. A mulher é preparada pelo Senhor, e o narrador encerra com unidade conjugal e ausência de vergonha."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "O dia é abençoado e santificado porque está ligado à conclusão da obra, não porque alguma criatura o tenha escolhido."
+          },
+          {
+            "verse": 7,
+            "insight": "O verso põe lado a lado a ligação com a terra e a dependência pessoal de Deus para viver."
+          },
+          {
+            "verse": 15,
+            "insight": "Cuidar e cultivar aparecem juntos, antes de o capítulo seguinte descrever a ruptura."
+          },
+          {
+            "verse": 18,
+            "insight": "A narrativa avalia a necessidade de companhia antes de o humano pedir que ela seja suprida."
+          },
+          {
+            "verse": 25,
+            "insight": "A ausência de vergonha encerra a cena e prepara o contraste que será explicitado em Gênesis 3."
+          }
+        ],
+        "biblical_theology": "O bem da criação inclui limites, responsabilidade e vida partilhada. Êxodo liga a cessação de Deus a uma ordem comunitária de descanso. Jesus retoma a união do casal quando discute a seriedade do vínculo, e Paulo lê a humanidade terrena em contraste com Cristo ressuscitado. Essas releituras iluminam o capítulo sem abolir o sentido da narrativa em Gênesis.",
+        "doctrines": [
+          {
+            "title": "Vida recebida",
+            "verse": 7,
+            "teaching": "O humano recebe de Deus a vida que não pode fabricar por si. Sua origem terrena não é desonrosa: é precisamente a condição que o Criador assume para lhe fazer bem.",
+            "limit": "A passagem não esgota uma antropologia teológica nem identifica corpo com pecado."
+          },
+          {
+            "title": "Vocação responsável",
+            "verse": 15,
+            "teaching": "A tarefa humana é anterior à queda e combina trabalho produtivo com guarda do lugar posto sob sua responsabilidade. Cuidar de uma dádiva não é o mesmo que possuí-la sem limites.",
+            "limit": "A vocação não implica que todo trabalho seja justo ou que a dignidade dependa de rendimento."
+          },
+          {
+            "title": "Unidade conjugal",
+            "verse": 24,
+            "teaching": "A narrativa apresenta a formação de um vínculo conjugal real entre duas pessoas da mesma humanidade. Jesus recorre a esse texto para afirmar a seriedade da união.",
+            "limit": "O texto não autoriza coerção, não apaga a distinção das pessoas e não dispensa cuidado pastoral."
+          }
+        ],
+        "interpretive_care": "Não transforme a ordem literária em manual científico, os nomes dos rios em prova geográfica ou a companhia correspondente em justificativa de domínio. Leia a advertência sobre a árvore ao lado da permissão abundante e da continuação em Gênesis 3.",
+        "questions": [
+          "Por que a ordem de cultivar e guardar vem antes da ruptura de Gênesis 3, e o que isso muda na forma de pensar o trabalho?",
+          "Como muda nossa percepção do mandamento dos vv. 16–17 quando começamos ouvindo a permissão, e não a proibição?",
+          "O que a ausência de companhia correspondente entre os animais ensina sobre o tipo de vínculo que o relato apresenta nos vv. 22–25?"
+        ],
+        "exercise": "Anote quatro verbos do Senhor neste capítulo e os dons ou tarefas que cada um introduz. Escolha dois e compare como a graça da provisão e a responsabilidade humana se relacionam nas cenas.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O capítulo recapitula céus e terra e afirma que a obra foi concluída.",
+            "interpretation": "O verso retoma a abertura de Gênesis e funciona como fechamento do quadro mais amplo da criação, antes de focalizar a humanidade e seu lugar de vida.",
+            "limit": "Conclusão da obra criadora não significa que Deus tenha deixado de sustentar o mundo."
+          },
+          {
+            "verse": 2,
+            "observation": "O sétimo dia aparece ligado ao término da obra e à cessação do trabalho criador.",
+            "interpretation": "O descanso é o gesto de quem termina sua obra, não o esforço de alguém que esgotou suas forças. Dá ao relato um ponto de chegada diferente da produção contínua.",
+            "limit": "A narrativa não atribui cansaço a Deus nem especifica aqui os detalhes da observância sabática."
+          },
+          {
+            "verse": 3,
+            "observation": "Deus singulariza o sétimo dia mediante bênção e santificação.",
+            "interpretation": "O ato de separar um dia mostra que o tempo, e não apenas os objetos ou os lugares, pode ser ordenado em relação a Deus. Êxodo 20 retomará essa base.",
+            "limit": "Gênesis anuncia a santidade do dia; os termos do mandamento a Israel serão dados em outro contexto."
+          },
+          {
+            "verse": 4,
+            "observation": "A fórmula de origem faz a passagem do quadro de céus e terra para o relato da terra habitada.",
+            "interpretation": "O texto muda de escala narrativa. O leitor passa a observar de perto a relação entre o Senhor Deus, o solo e a humanidade, sem perder a unidade com o quadro anterior.",
+            "limit": "A mudança de foco não exige que o leitor transforme a passagem num esquema de cronologia científica."
+          },
+          {
+            "verse": 5,
+            "observation": "A falta de vegetação é apresentada com duas ausências: chuva e seres humanos para o cultivo.",
+            "interpretation": "A cena prepara o surgimento de água e do cultivador. Particularmente na ONBV, o leitor é conduzido da descrição de um terreno sem cultivo para o jardim recebido como tarefa.",
+            "limit": "O versículo não explica sozinho a relação entre toda a vegetação de Gênesis 1 e a cena agrícola de Gênesis 2."
+          },
+          {
+            "verse": 6,
+            "observation": "A ONBV descreve água subindo da terra e irrigando o solo ainda não cultivado.",
+            "interpretation": "A água funciona como elemento de preparação. O texto mostra a dependência do terreno de uma provisão que precede a força de trabalho humana.",
+            "limit": "A expressão hebraica é difícil; o verso não basta para reconstruir a meteorologia de toda a terra primitiva."
+          },
+          {
+            "verse": 7,
+            "observation": "O Senhor forma o corpo do pó e comunica o fôlego pelo qual o humano se torna vivente.",
+            "interpretation": "Materialidade e vida recebida pertencem à mesma cena. O humano não é autoexistente, mas essa dependência não o rebaixa: a vida é ação direta de Deus em seu favor.",
+            "limit": "Não se deve usar este único verso para decidir toda a discussão sobre as dimensões constitutivas da pessoa humana."
+          },
+          {
+            "verse": 8,
+            "observation": "O Senhor planta o jardim no Éden e nele coloca quem formou.",
+            "interpretation": "A morada aparece como dádiva anterior a qualquer mérito do cultivador. A iniciativa é divina, mas o lugar recebido se tornará espaço de responsabilidade.",
+            "limit": "A referência ao oriente não fornece por si só coordenadas para a localização arqueológica do jardim."
+          },
+          {
+            "verse": 9,
+            "observation": "O narrador aproxima beleza, alimento e as duas árvores destacadas dentro do jardim.",
+            "interpretation": "A abundância sensível do lugar é um bem, e as árvores preparam a escolha narrativa sem tornar o jardim um cenário de carência. A ordem virá dentro de um contexto de provisão.",
+            "limit": "Nenhuma espécie é identificada para o fruto proibido, e as duas árvores não têm a mesma função no enredo."
+          },
+          {
+            "verse": 10,
+            "observation": "Um rio ligado ao Éden irriga o jardim e se divide em quatro braços.",
+            "interpretation": "A descrição expande o horizonte do jardim para terras e rios. A irrigação lembra que o lugar de vida não se sustenta por mera vontade do cultivador.",
+            "limit": "O sentido narrativo não depende de converter o traçado dos rios em um mapa moderno com fronteiras precisas."
+          },
+          {
+            "verse": 11,
+            "observation": "O primeiro rio recebe nome e é relacionado à terra de Havilá e ao ouro.",
+            "interpretation": "O narrador descreve um mundo concreto recorrendo a nome, território e produto reconhecível. O jardim é colocado em relação com a terra descrita, não isolado em abstrações.",
+            "limit": "A menção do ouro é descritiva, não uma ordem para acumular riqueza nem prova da localização atual de Havilá."
+          },
+          {
+            "verse": 12,
+            "observation": "A descrição do ouro é acompanhada de outros materiais valorizados na região.",
+            "interpretation": "O detalhe prolonga o olhar sobre a variedade da terra. Os materiais interessam à passagem como traços do lugar, antes de qualquer uso econômico humano no relato.",
+            "limit": "As traduções dos nomes dos materiais variam; o verso não identifica todos com precisão mineralógica moderna."
+          },
+          {
+            "verse": 13,
+            "observation": "O segundo rio é chamado Giom e associado à terra identificada como Cuxe.",
+            "interpretation": "A sequência mantém o padrão de nomear um rio e situá-lo em relação a uma região, desenvolvendo a geografia apresentada ao leitor.",
+            "limit": "A nota da ONBV ajuda na leitura, mas não demonstra por si só o traçado exato do rio ou a extensão da Cuxe mencionada."
+          },
+          {
+            "verse": 14,
+            "observation": "Tigre e Eufrates encerram a enumeração dos quatro braços do rio.",
+            "interpretation": "Os nomes ligam o quadro narrado ao horizonte de lugares nomeados nas Escrituras. O verso fecha a descrição geográfica antes de o relato retornar à vocação humana.",
+            "limit": "Dois nomes reconhecíveis não resolvem as dificuldades de identificação de todos os rios ou de reconstrução do jardim."
+          },
+          {
+            "verse": 15,
+            "observation": "O humano é colocado no jardim para realizar as tarefas de cultivar e cuidar.",
+            "interpretation": "Trabalho e guarda precedem o pecado narrado no capítulo seguinte. O labor responsável já pertence à criação boa; o que a ruptura trará será a experiência do trabalho sob aflição.",
+            "limit": "O verso não legitima exploração de pessoas ou do solo em nome de produtividade, nem opõe cultivo a preservação."
+          },
+          {
+            "verse": 16,
+            "observation": "A fala divina começa concedendo generosamente acesso ao alimento das árvores.",
+            "interpretation": "A amplitude da permissão vem antes da proibição seguinte. Essa ordem narrativa impede que a relação com Deus seja descrita apenas a partir do que não é permitido.",
+            "limit": "A permissão não deve ser separada do verso seguinte ou transformada em autonomia sem responsabilidade."
+          },
+          {
+            "verse": 17,
+            "observation": "Uma árvore é excluída da permissão e a ordem é acompanhada de uma advertência de morte.",
+            "interpretation": "A palavra estabelece um limite decisivo para a criatura. O ser humano pode responder a Deus, mas não recebe licença para tomar sua própria escolha como palavra final.",
+            "limit": "O versículo não condena o estudo moral; a narrativa seguinte mostra como a desobediência abre caminho para a morte."
+          },
+          {
+            "verse": 18,
+            "observation": "O Senhor identifica a solidão como algo não bom e anuncia alguém que corresponda ao humano.",
+            "interpretation": "O problema nomeado por Deus é a ausência de companhia humana adequada. A resposta deverá guardar semelhança e distinção, não criar mera propriedade para o homem.",
+            "limit": "Auxílio não significa inferioridade; a cena não autoriza desvalorizar pessoas solteiras nem impor casamento a todos."
+          },
+          {
+            "verse": 19,
+            "observation": "O Senhor traz ao homem aves e animais formados da terra, e o humano lhes dá nomes.",
+            "interpretation": "A tarefa de nomear envolve atenção ao mundo vivo e prepara o contraste entre a presença dos animais e a falta de companhia humana correspondente.",
+            "limit": "O foco está na função da cena. Não é necessário fazer da forma como a sequência é traduzida uma cronologia exaustiva de toda a criação."
+          },
+          {
+            "verse": 20,
+            "observation": "A enumeração dos grupos nomeados termina constatando que não se encontrou a companhia correspondente.",
+            "interpretation": "A abundância de seres vivos não resolve a falta que Deus identificou. A narrativa distingue responsabilidade pelo mundo animal de reciprocidade propriamente humana.",
+            "limit": "O contraste não rebaixa os animais a objetos sem valor nem afirma que seus vínculos com humanos sejam irrelevantes."
+          },
+          {
+            "verse": 21,
+            "observation": "O homem dorme enquanto o Senhor retira uma parte de seu corpo e fecha o lugar.",
+            "interpretation": "O humano não é o autor da solução: recebe-a da ação de Deus enquanto está incapaz de agir. O detalhe prepara o reconhecimento de parentesco no verso 23.",
+            "limit": "A cena não é um manual cirúrgico nem ensina que os homens tenham um número diferente de costelas."
+          },
+          {
+            "verse": 22,
+            "observation": "O Senhor forma a mulher da parte retirada e a apresenta ao homem.",
+            "interpretation": "A formação é ação divina, e a apresentação prepara o encontro de pessoas que compartilham a mesma humanidade. A mulher entra no relato como a companhia correspondente anunciada no verso 18.",
+            "limit": "Não se deve deduzir da ordem narrativa menor dignidade, direito de posse ou autorização para domínio violento."
+          },
+          {
+            "verse": 23,
+            "observation": "O homem responde em linguagem poética, reconhecendo nela parentesco de carne e ossos.",
+            "interpretation": "A primeira fala humana nesta cena é uma celebração de reconhecimento. O jogo entre os termos traduzidos como homem e mulher reforça o elo narrativo, sem fazer da mulher uma cópia indistinta.",
+            "limit": "A fala não pode ser isolada como autorização para apagar a voz ou a vontade da mulher."
+          },
+          {
+            "verse": 24,
+            "observation": "O narrador passa do primeiro casal a uma declaração sobre deixar, unir-se e tornar-se uma só carne.",
+            "interpretation": "A união forma um vínculo novo de parentesco e fidelidade. Não é apenas proximidade física, mas uma unidade real que não dissolve a responsabilidade de cada pessoa.",
+            "limit": "Não se deve extrair desse verso isolado uma regra para exigir permanência em situação de violência ou para condenar pessoas solteiras."
+          },
+          {
+            "verse": 25,
+            "observation": "A nudez compartilhada aparece sem vergonha no encerramento do capítulo.",
+            "interpretation": "A última imagem apresenta vulnerabilidade sem medo na relação narrada. Gênesis 3 retomará a nudez, agora percebida em meio à ruptura e ao esconderijo.",
+            "limit": "O contraste não torna o corpo impuro, não impõe exposição e não anula a importância de consentimento e proteção."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 2,
+    "study": {
+      "literary_context": {
+        "author": "O Salmo 2 não traz nome no cabeçalho da ONBV. A oração de Atos 4:25 recebe suas palavras como ditas pelo Espírito Santo por meio de Davi.",
+        "audience": "O poema coloca os reis e governantes diante de uma advertência. Na abertura do Saltério, também oferece uma linguagem de confiança à comunidade que ora.",
+        "genre": "Salmo real com falas dramatizadas e uma conclusão sapiencial.",
+        "setting": "A entronização em Sião e o anúncio dirigido ao rei se compreendem no horizonte da monarquia de Israel. O poema não identifica uma coroação nem uma revolta específicas."
+      },
+      "exegesis": {
+        "structure": "O poema vai da reunião dos governantes (vv. 1–3) à resposta do Senhor (vv. 4–6), ao decreto recitado pelo rei (vv. 7–9) e ao apelo final aos governantes (vv. 10–12).",
+        "terms": [
+          {
+            "term": "Ungido",
+            "explanation": "Aquele que o Senhor separou para o ofício real no quadro do poema. O Novo Testamento retoma a linguagem do Ungido ao interpretar a oposição a Jesus em Atos 4."
+          },
+          {
+            "term": "Sião",
+            "explanation": "O monte santo no qual o Senhor estabelece seu rei. É o centro da cena literária do versículo 6, em contraste com a dispersão das nações no começo."
+          },
+          {
+            "term": "Filho",
+            "explanation": "Em 2:7, a declaração divina ao rei expressa uma relação régia de aliança. Hebreus aplica o texto a Jesus, distinguindo o Filho dos anjos."
+          },
+          {
+            "term": "Confiança",
+            "explanation": "A bem-aventurança final permite ler a submissão do salmo como acolhimento do refúgio divino, não só como temor diante do juízo."
+          }
+        ]
+      },
+      "theology": "O Senhor não perde seu governo quando governantes se organizam contra ele. O salmo contrapõe projetos que confundem o governo divino com correntes à possibilidade de encontrar alegria e refúgio nele. A leitura cristã reconhece Jesus como o Ungido a quem o Novo Testamento aplica essa linguagem.",
+      "connections": [
+        {
+          "book_id": 10,
+          "chapter": 7,
+          "start": 12,
+          "end": 16,
+          "explanation": "A promessa a Davi associa trono, permanência e relação de pai e filho. Esse vocabulário ilumina o decreto recitado pelo rei do salmo."
+        },
+        {
+          "book_id": 44,
+          "chapter": 4,
+          "start": 24,
+          "end": 31,
+          "explanation": "A igreja cita os dois primeiros versos diante das ameaças. Sua resposta é pedir coragem para testemunhar e confiar no Senhor, não tomar para si a vara do rei."
+        },
+        {
+          "book_id": 58,
+          "chapter": 1,
+          "start": 4,
+          "end": 6,
+          "explanation": "A carta cita a declaração de filiação do salmo ao distinguir Jesus dos anjos e a aproxima da promessa da casa de Davi."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Referência bibliográfica complementar para investigar a linguagem régia de Israel no ambiente do antigo Oriente Próximo. O estudo não atribui ao comentário uma data ou ocasião específica para este salmo."
+        }
+      ],
+      "reflection": "Quando nos sentimos cercados por vozes que parecem incontestáveis, o salmo muda a posição de onde observamos a situação: a reunião dos poderosos não ocupa o último lugar na história. O Salmo 2 termina não com uma ordem para vencer adversários, mas com a alegria de quem encontra abrigo no Senhor.",
+      "tension": "Os governantes chamam de escravidão aquilo que o salmo apresenta como governo legítimo. O convite final obriga o leitor a perguntar se procura liberdade ou apenas autonomia sem prestação de contas.",
+      "learning": "Esperança cristã não é apropriar-se do poder que o texto atribui ao rei. Atos 4 mostra uma resposta que podemos praticar: nomear as ameaças, orar em comunidade e pedir coragem para agir com fidelidade.",
+      "applications": [
+        "Nomeie uma situação em que a preocupação com quem controla o resultado tem ocupado mais espaço do que a oração. Leve-a a Deus sem negar o problema.",
+        "Leia Atos 4:24–31 e transforme o pedido de coragem da comunidade em uma oração por uma conversa difícil, mantendo o respeito por quem pensa diferente.",
+        "Examine uma responsabilidade que você exerce: pergunte a alguém de confiança se suas decisões comunicam justiça ou apenas defendem o próprio prestígio."
+      ],
+      "prayer": "Senhor, livra-me de buscar segurança na força e de usar teu nome para justificar meu orgulho. Ensina-me a servir com reverência e alegria. Dá-nos coragem para testemunhar de Jesus sem responder ao medo com intimidação. Que encontremos em ti refúgio e esperança.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:2",
+        "edition": "ONBV",
+        "thesis": "A revolta dos poderes humanos não desfaz o reinado do Senhor, que ao mesmo tempo confronta a rebelião e convida os povos a buscar nele refúgio.",
+        "summary": "O Salmo 2 se abre com uma pergunta sobre a razão de os governantes armarem uma revolta contra o Senhor e seu Ungido. Os conspiradores descrevem a submissão como prisão. O Senhor responde da posição de quem já reina e estabelece o rei em Sião. O rei então recita o decreto que enuncia sua filiação régia, a extensão das suas responsabilidades e a força para enfrentar a rebelião. Ao final, o poema muda do anúncio do juízo para um apelo: os governantes ainda podem ouvir, servir e reconhecer o Rei. A última palavra é uma bem-aventurança para quem confia.",
+        "reading_method": "Leia o salmo em quatro estrofes. Em cada uma, anote quem fala ou de quem se fala, o verbo dominante e a quem se dirige a fala. Em seguida compare a reação dos governantes do início com o convite dirigido a eles no final. Só depois leia Atos 4:24–31, observando como a comunidade cristã usa o texto sem apagar a cena régia original.",
+        "movements": [
+          {
+            "title": "A revolta dos governantes",
+            "start": 1,
+            "end": 3,
+            "explanation": "O narrador já qualifica os planos como vãos, mas deixa os próprios conspiradores explicarem como interpretam o governo do Senhor."
+          },
+          {
+            "title": "O Senhor responde de seu trono",
+            "start": 4,
+            "end": 6,
+            "explanation": "A perspectiva sobe da terra ao céu. O Senhor não depende da aceitação dos governantes; sua fala eficaz anuncia o estabelecimento do rei em Sião."
+          },
+          {
+            "title": "O decreto sobre o rei",
+            "start": 7,
+            "end": 9,
+            "explanation": "O rei conta o que ouviu do Senhor. Filiação régia, herança e autoridade aparecem como dádiva recebida, não como conquista autônoma."
+          },
+          {
+            "title": "Advertência e refúgio",
+            "start": 10,
+            "end": 12,
+            "explanation": "Os governantes voltam a ser interpelados. A advertência mantém aberta a possibilidade de servir ao Senhor; a bem-aventurança alcança todo aquele que confia."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "A imagem das correntes descreve o ponto de vista dos revoltosos, não a avaliação do narrador sobre o governo do Senhor."
+          },
+          {
+            "verse": 6,
+            "insight": "A ênfase em quem escolhe e instala o rei contrasta com a tentativa dos governantes de decidir o resultado por conta própria."
+          },
+          {
+            "verse": 7,
+            "insight": "O narrador cede a palavra ao rei, que por sua vez cita o decreto que recebeu. O anúncio real depende da palavra divina."
+          },
+          {
+            "verse": 12,
+            "insight": "A advertência não termina em si mesma: a bem-aventurança final abre a perspectiva do refúgio a quem confia no Senhor."
+          }
+        ],
+        "biblical_theology": "A relação pai e filho tem paralelo na promessa dinástica de 2 Samuel 7. Em Atos 4:24–31, a oposição ao Ungido é relida à luz do que aconteceu a Jesus, e a comunidade pede ousadia para falar. Hebreus 1 retoma a filiação do Salmo 2 e a promessa de 2 Samuel 7 para expor a dignidade singular do Filho. Essa trajetória permite distinguir a entronização real evocada no poema da forma pela qual o Novo Testamento apresenta a realeza de Jesus.",
+        "doctrines": [
+          {
+            "title": "Soberania de Deus",
+            "verse": 6,
+            "teaching": "O Senhor sustenta seu propósito apesar da resistência. Ele fala e estabelece seu rei, de modo que a cena não depende do reconhecimento dos governantes.",
+            "limit": "O salmo não transforma o triunfo de um governo atual em prova de aprovação divina."
+          },
+          {
+            "title": "Filiação e realeza",
+            "verse": 7,
+            "teaching": "O decreto chama o rei de filho no horizonte da aliança. Hebreus 1:5 cita o verso para distinguir Jesus dos anjos, em um contexto que já o apresenta como agente da criação.",
+            "limit": "O advérbio hoje não estabelece o início da existência do Filho eterno."
+          },
+          {
+            "title": "Juízo e confiança",
+            "verse": 12,
+            "teaching": "O mesmo Deus que confronta o mal oferece refúgio. A bem-aventurança descreve uma resposta de confiança, não a imunidade de quem se escora em poder humano.",
+            "limit": "O convite não dá à comunidade religiosa mandato para punir quem discorda."
+          }
+        ],
+        "interpretive_care": "O poema emprega imagens fortes da monarquia antiga. Leia a vara e os vasos no discurso sobre o rei, sem transferir seu uso à igreja, ao estado moderno ou a governantes que se autoproclamam ungidos. Em 2:12, as traduções variam na formulação do gesto final; o contexto imediato conduz ao reconhecimento reverente e termina com confiança. O poema não é um mapa de alianças políticas atuais.",
+        "questions": [
+          "Por que os governantes chamam de correntes o governo que o final do salmo descreve como lugar de refúgio?",
+          "O que muda quando o rei anuncia um decreto que recebeu, em vez de apresentar uma vitória que conquistou sozinho?",
+          "Como a oração de Atos 4 ajuda a distinguir coragem para testemunhar de coerção sobre os adversários?"
+        ],
+        "exercise": "Escreva quatro linhas, uma para cada estrofe, indicando quem fala e em que direção a cena avança. Depois compare os pedidos da comunidade em Atos 4:29–30 com o decreto do rei nos vv. 7–9 e formule uma oração que respeite essa distinção.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O poema começa com duas perguntas paralelas sobre nações e povos que planejam uma revolta.",
+            "interpretation": "A abertura não procura informação: já interpreta os projetos como incapazes de alcançar o fim pretendido. O leitor recebe um critério diferente do poder momentâneo exibido pelos revoltosos.",
+            "limit": "O texto não identifica quais nações se reuniram nem fixa o episódio em um ano conhecido."
+          },
+          {
+            "verse": 2,
+            "observation": "O segundo verso troca os coletivos do primeiro por reis e governantes e identifica os alvos de sua ação.",
+            "interpretation": "A conjuração tem dimensão política, mas é narrada como oposição ao Senhor e ao rei que ele legitima. A dupla referência é decisiva: o governo do Ungido não é apresentado como iniciativa autônoma.",
+            "limit": "Não se pode usar o verso para diagnosticar como rebelião contra Deus toda divergência com um governante."
+          },
+          {
+            "verse": 3,
+            "observation": "Os próprios governantes falam; na ONBV, descrevem a relação da qual querem sair com a imagem de correntes.",
+            "interpretation": "O diálogo expõe a percepção dos revoltosos. Eles interpretam qualquer sujeição como escravidão, e o apelo final desafiará justamente essa avaliação ao falar de serviço, alegria e confiança.",
+            "limit": "A fala atribuída aos revoltosos não nivela fidelidade a Deus e submissão a poderes abusivos."
+          },
+          {
+            "verse": 4,
+            "observation": "A cena passa da reunião terrestre ao trono celeste, de onde o Senhor reage com riso.",
+            "interpretation": "O riso dramatiza a desproporção entre a pretensão dos reis e sua capacidade real de frustrar o propósito de Deus. A posição celeste contrasta com a agitação da abertura.",
+            "limit": "A imagem poética não atribui a Deus prazer cruel diante do sofrimento humano."
+          },
+          {
+            "verse": 5,
+            "observation": "Depois do riso, o Senhor fala; a mudança de tom transforma segurança aparente em medo.",
+            "interpretation": "O poema apresenta a ira como resposta à obstinação dos governantes, não como instabilidade. A fala que causa temor prepara a declaração que o Senhor fará em seguida.",
+            "limit": "O verso não autoriza tratar uma crise pessoal como evidência automática da ira divina."
+          },
+          {
+            "verse": 6,
+            "observation": "O próprio Senhor declara sua ação: escolheu o rei e estabeleceu seu trono em Sião.",
+            "interpretation": "O centro da resposta não é uma descrição de manobras militares. O Senhor anuncia uma decisão que antecede o reconhecimento dos adversários: a autoridade do rei vem de quem o escolhe.",
+            "limit": "Sião pertence à linguagem histórica e teológica do poema; a frase não decide fronteiras ou conflitos contemporâneos."
+          },
+          {
+            "verse": 7,
+            "observation": "O rei passa a falar e recita a declaração divina sobre a relação entre ambos.",
+            "interpretation": "A filiação qualifica a posição do rei em relação a Deus. A promessa a Davi oferece um paralelo no qual pai e filho descrevem a aliança dinástica. Hebreus retoma a declaração para falar da singularidade de Jesus.",
+            "limit": "A linguagem régia não confunde um monarca humano com Deus nem estabelece uma data para a origem do Filho eterno."
+          },
+          {
+            "verse": 8,
+            "observation": "O decreto põe na boca do Senhor um convite para pedir e uma promessa de herança de alcance mundial.",
+            "interpretation": "O alcance da herança alarga o horizonte do poema. O rei não toma a extensão do seu domínio como direito que produz sozinho; a oferta procede do Senhor e depende da palavra dele.",
+            "limit": "A herança do rei não funciona como promessa individual de riqueza nem mandato para conquista territorial."
+          },
+          {
+            "verse": 9,
+            "observation": "A vara de ferro e os vasos de barro colocam firmeza e fragilidade lado a lado na descrição do governo.",
+            "interpretation": "As figuras tornam concreto o contraste entre a autoridade dada ao rei e a resistência dos rebeldes. O poder da vara vem no mesmo decreto que define sua herança, não de violência sem responsabilidade.",
+            "limit": "A imagem do juízo régio não legitima violência privada, nem a imposição da fé pela força."
+          },
+          {
+            "verse": 10,
+            "observation": "O poema volta a dirigir-se aos governantes e lhes oferece um chamado para ouvir antes do desfecho.",
+            "interpretation": "Os destinatários da advertência são os mesmos que, na abertura, planejavam revolta. Isso mostra que o anúncio de juízo não torna inútil o apelo: ainda há lugar para rever o próprio caminho.",
+            "limit": "A expressão sobre o tempo da escuta não fornece uma data para o juízo."
+          },
+          {
+            "verse": 11,
+            "observation": "Temor e alegria aparecem na mesma instrução de servir ao Senhor.",
+            "interpretation": "O paralelismo impede que temor seja entendido apenas como pânico ou alegria apenas como ausência de reverência. O serviço proposto une o reconhecimento da grandeza de Deus e a confiança nele.",
+            "limit": "Reverência não se mede pelo volume de emoções nem pela aparência do culto."
+          },
+          {
+            "verse": 12,
+            "observation": "A ONBV expressa reverência com um gesto diante do Filho; o verso termina chamando felizes os que confiam.",
+            "interpretation": "A advertência sobre a ira e a felicidade de confiar formam uma conclusão deliberadamente aberta à resposta. O poema começou mostrando agitadores e acaba oferecendo refúgio em vez de reduzir o futuro à revolta.",
+            "limit": "As traduções variam no gesto de 2:12. O uso do verso deve respeitar o conjunto e não prometer livramento imediato de toda aflição."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 43,
+    "chapter_number": 2,
+    "study": {
+      "literary_context": {
+        "author": "O quarto Evangelho é tradicionalmente associado a João. Neste capítulo o narrador não se identifica nominalmente, mas explica ao leitor o sentido de duas cenas.",
+        "audience": "O Evangelho convida leitores a crer em Jesus e ter vida em seu nome (João 20:30–31); não identifica neste capítulo uma única comunidade destinatária.",
+        "genre": "Evangelho: narrativa de sinal, ação profética e comentário retrospectivo.",
+        "setting": "O relato sucede ao chamado dos primeiros discípulos. Começa num casamento em Caná da Galileia, passa brevemente por Cafarnaum e muda para o templo de Jerusalém durante a Páscoa de Israel."
+      },
+      "exegesis": {
+        "structure": "João 2 começa com a falta suprida em Caná, muda para Jerusalém e apresenta a autoridade de Jesus em disputa. A explicação do santuário vem da perspectiva da ressurreição, e o capítulo termina examinando a fé produzida pelos sinais.",
+        "terms": [
+          {
+            "term": "Sinal (sēmeíon)",
+            "explanation": "Mais que acontecimento admirável: em Caná, o sinal aponta para a glória de Jesus e suscita fé nos discípulos (v. 11)."
+          },
+          {
+            "term": "Hora (hṓra)",
+            "explanation": "A hora ainda não chegou em Caná. Mais tarde, João 12:23–28 associa a chegada da hora à glorificação que passa pela entrega de Jesus."
+          },
+          {
+            "term": "Recinto e santuário",
+            "explanation": "O termo grego usado na cena do comércio distingue-se daquele da resposta sobre o santuário, que o narrador interpreta como o corpo de Jesus."
+          },
+          {
+            "term": "Crer e confiar",
+            "explanation": "O grego reaproveita o verbo pisteúō entre os versículos 23 e 24: muitos creem em Jesus, mas Jesus não se confia a eles. A tradução em palavras diferentes preserva os dois sentidos."
+          }
+        ]
+      },
+      "theology": "Jesus manifesta sua glória sem se deixar comandar pela expectativa humana. Como Filho, reivindica autoridade sobre a casa do Pai e aponta para sua própria ressurreição. A fé cristã não se esgota no fascínio por resultados: responde à pessoa que os sinais tornam conhecida.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 69,
+          "start": 7,
+          "end": 10,
+          "explanation": "A passagem associa o zelo pela casa de Deus à vergonha sofrida. João 2:17 retoma esse salmo para interpretar a ação de Jesus no templo."
+        },
+        {
+          "book_id": 23,
+          "chapter": 25,
+          "start": 6,
+          "end": 8,
+          "explanation": "O banquete profético com abundância e derrota da morte pode iluminar a festa de Caná como ressonância temática; João não cita essa passagem diretamente."
+        },
+        {
+          "book_id": 43,
+          "chapter": 12,
+          "start": 23,
+          "end": 28,
+          "explanation": "A chegada da hora aparece ligada à glória de Jesus e à figura do grão que morre para produzir fruto, esclarecendo a direção do motivo iniciado em Caná."
+        },
+        {
+          "book_id": 43,
+          "chapter": 20,
+          "start": 30,
+          "end": 31,
+          "explanation": "O Evangelho declara que selecionou sinais para conduzir à fé em Jesus e à vida em seu nome, o que ajuda a ler o propósito do primeiro sinal."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Indicação bibliográfica para aprofundar os costumes de casamento e purificação e o contexto do templo no mundo do Novo Testamento. As observações sobre o sentido das cenas neste estudo partem do próprio capítulo."
+        }
+      ],
+      "reflection": "Em Caná, aqueles que servem sabem algo que o responsável da festa ignora. Em Jerusalém, os discípulos precisam de tempo para compreender a palavra sobre o santuário. O capítulo oferece duas formas de escutar: prestar atenção ao que acontece longe do palco e voltar a uma palavra difícil quando novos acontecimentos iluminam seu sentido.",
+      "tension": "Podemos desejar que Jesus apenas resolva uma falta visível ou prove sua autoridade nos termos que escolhemos. O capítulo reconhece necessidades concretas, mas põe no centro a iniciativa e a identidade de Jesus.",
+      "learning": "Os sinais não competem com a Palavra; pedem que seja ouvida. Uma fé que cresce recorda o que Jesus disse, examina o sentido dos acontecimentos e aprende a confiar mesmo quando ainda não tem todas as respostas.",
+      "applications": [
+        "Em Caná, destaque quem sabe de onde veio o vinho e quem reconhece sua qualidade. Pergunte o que cada perspectiva acrescenta ao relato.",
+        "Em uma situação em que você espera uma resposta de Deus, nomeie o que pode fazer com responsabilidade sem transformar sua oração em exigência de uma prova.",
+        "Se estuda em grupo, releia os versículos 17, 21 e 22 e explique em suas palavras a diferença entre a lembrança do salmo e a compreensão da fala de Jesus depois da ressurreição."
+      ],
+      "prayer": "Jesus, ajuda-me a reconhecer tua glória sem exigir que te apresentes nos meus termos. Ensina-me a ouvir tua palavra nas necessidades comuns, a respeitar o que é dedicado ao Pai e a amadurecer na confiança em ti. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "43:2",
+        "edition": "ONBV",
+        "thesis": "O sinal de Caná manifesta a glória de Jesus; em Jerusalém ele aponta para sua ressurreição como o sinal decisivo de sua autoridade.",
+        "summary": "Em Caná, Jesus responde à falta de vinho sem submeter a sua missão ao pedido que recebe. Os empregados seguem sua palavra, o responsável pela festa confirma a qualidade do vinho e os discípulos reconhecem sua glória. Na Páscoa em Jerusalém, Jesus confronta o comércio no templo, chama o recinto de casa do Pai e responde a um pedido de credenciais com uma palavra sobre o santuário. O narrador explica que Jesus falava do próprio corpo. Depois da ressurreição, os discípulos lembram e compreendem sua palavra. A multidão se impressiona com outros sinais, mas Jesus conhece as pessoas além da reação visível.",
+        "reading_method": "Em Caná, reconstrua a sequência indicando o que sabem a mãe de Jesus, os empregados, o responsável pela festa e os discípulos. Em Jerusalém, destaque as falas de Jesus e de seus interlocutores, depois marque a explicação que só o narrador fornece. Compare as respostas aos sinais em 2:11 e 2:23–25.",
+        "movements": [
+          {
+            "title": "A necessidade aparece na festa",
+            "start": 1,
+            "end": 5,
+            "explanation": "A mesa ameaçada pela falta do vinho e o diálogo sobre a hora de Jesus colocam lado a lado uma necessidade humana e a liberdade de sua missão."
+          },
+          {
+            "title": "O primeiro sinal revela a glória",
+            "start": 6,
+            "end": 12,
+            "explanation": "Os empregados cumprem as instruções; o mestre de cerimônias atesta a qualidade do vinho sem conhecer sua origem. Só o narrador explicita o sinal e seu efeito nos discípulos."
+          },
+          {
+            "title": "A casa do Pai e a questão da autoridade",
+            "start": 13,
+            "end": 18,
+            "explanation": "Jesus confronta o comércio no recinto do templo durante a Páscoa. Os discípulos se lembram das Escrituras e os interlocutores pedem um sinal de autoridade."
+          },
+          {
+            "title": "O santuário interpretado pela ressurreição",
+            "start": 19,
+            "end": 22,
+            "explanation": "A fala de Jesus é entendida em termos de construção, mas o narrador identifica seu corpo como o santuário. Os discípulos fazem a conexão depois da ressurreição."
+          },
+          {
+            "title": "Sinais públicos e conhecimento das pessoas",
+            "start": 23,
+            "end": 25,
+            "explanation": "A resposta da multidão aos sinais não encerra a questão da confiança. A cena termina com o conhecimento que Jesus tem da natureza humana."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 6,
+            "insight": "Os recipientes são reconhecíveis por seu uso na purificação, e sua capacidade ressalta a quantidade oferecida no sinal."
+          },
+          {
+            "verse": 11,
+            "insight": "O narrador explica expressamente o propósito da cena de Caná: a glória se manifesta e os discípulos creem."
+          },
+          {
+            "verse": 16,
+            "insight": "A expressão casa do Pai dá à intervenção de Jesus uma motivação que vai além de protestar contra a presença de mercadorias."
+          },
+          {
+            "verse": 21,
+            "insight": "O corpo de Jesus é a referência dada pelo narrador para a palavra sobre o santuário."
+          },
+          {
+            "verse": 24,
+            "insight": "A resposta entusiasmada aos sinais não substitui o conhecimento que Jesus tem das pessoas."
+          }
+        ],
+        "biblical_theology": "A Páscoa coloca a ação de Jesus dentro da história da adoração de Israel, e o Salmo 69 oferece palavras para o zelo que expõe quem o pratica ao sofrimento. Em Caná, a abundância festiva pode lembrar as imagens proféticas de restauração, sem que todo detalhe se torne alegoria. Em Jerusalém, a explicação do santuário concentra o olhar na pessoa de Jesus e na ressurreição, pela qual os discípulos compreendem mais plenamente sua palavra.",
+        "doctrines": [
+          {
+            "title": "A glória do Filho",
+            "verse": 11,
+            "teaching": "O primeiro sinal torna visível algo da identidade de Jesus sem que ele busque prestígio diante de todos os convidados. A glória convida os discípulos a crer.",
+            "limit": "Um sinal narrado não é promessa de abundância material em toda situação."
+          },
+          {
+            "title": "Jesus e a presença do Pai",
+            "verse": 21,
+            "teaching": "Referir-se ao corpo de Jesus como santuário liga a presença de Deus à pessoa do Filho. A ressurreição é essencial para compreender essa afirmação.",
+            "limit": "A imagem não despreza o templo nem apaga sua função na história de Israel."
+          },
+          {
+            "title": "Fé e discernimento",
+            "verse": 24,
+            "teaching": "O Evangelho diferencia a reação de quem vê sinais do conhecimento que Jesus tem sobre a condição humana. Crer é mais que julgar a obra pelo espetáculo.",
+            "limit": "O texto não permite diagnosticar a experiência particular de cada pessoa da multidão."
+          }
+        ],
+        "interpretive_care": "Não transforme a quantidade de vinho em fórmula de prosperidade ou norma para consumo. Não projete o sentido moderno de ofensa sobre toda forma de tratamento antiga. A discordância no templo é localizada; não leia os interlocutores como representantes de todo judeu. Preserve a sequência entre a fala de Jesus e a explicação retrospectiva do narrador.",
+        "questions": [
+          "Como o contraste entre o que os empregados e o mestre de cerimônias sabem ajuda a ler o sinal?",
+          "Que diferença faz ler o relato do templo junto com a explicação do narrador no versículo 21?",
+          "O que os versículos 23–25 acrescentam à declaração de que os discípulos creram em Jesus no versículo 11?"
+        ],
+        "exercise": "Faça duas colunas: o que as pessoas entenderam no momento e o que o narrador explica. Preencha ambas para Caná e Jerusalém. Depois, escreva em uma frase o que os sinais ensinam sobre Jesus.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A narrativa abre com uma referência ao terceiro dia, um casamento em Caná e a presença da mãe de Jesus.",
+            "interpretation": "O primeiro sinal acontece numa celebração humana concreta. A glória anunciada no prólogo não se manifesta à margem da vida comum.",
+            "limit": "O marcador temporal organiza o relato, mas não autoriza identificar com certeza um código cronológico para a semana da criação ou para a ressurreição."
+          },
+          {
+            "verse": 2,
+            "observation": "Jesus e seus discípulos comparecem como convidados ao casamento.",
+            "interpretation": "A presença do grupo permite que os discípulos sejam testemunhas. Quem está prestes a agir não é o anfitrião responsável pela festa.",
+            "limit": "O convite não informa a identidade dos noivos nem o grau de parentesco deles com Jesus ou com sua mãe."
+          },
+          {
+            "verse": 3,
+            "observation": "Quando o vinho falta, a mãe de Jesus o informa da situação, sem descrever o que espera que ele faça.",
+            "interpretation": "Ela torna conhecida uma necessidade que ameaça a continuidade da hospitalidade. A narrativa deixa para Jesus a decisão sobre como responder.",
+            "limit": "O texto não diz por que acabou o vinho nem permite afirmar que a mãe já esperava especificamente uma transformação da água."
+          },
+          {
+            "verse": 4,
+            "observation": "Jesus responde à sua mãe em termos de distanciamento e diz que sua hora ainda não chegou.",
+            "interpretation": "A necessidade é real, mas a missão de Jesus não é governada por pressão familiar. O Evangelho depois relaciona a hora à morte e à glorificação de Jesus.",
+            "limit": "A maneira de responder não se traduz automaticamente em ofensa no sentido moderno; tampouco a cena autoriza tratar sua mãe com desprezo."
+          },
+          {
+            "verse": 5,
+            "observation": "A mãe de Jesus orienta os empregados a cumprir o que ele lhes disser.",
+            "interpretation": "Ela não disputa o controle do que acontecerá: transfere a atenção para a palavra de Jesus, sem especificar tarefas ou resultados.",
+            "limit": "O gesto não estabelece aqui uma regra de intercessão; observe seu papel narrativo de encaminhar os empregados a Jesus."
+          },
+          {
+            "verse": 6,
+            "observation": "Seis talhas de pedra, associadas à purificação, são descritas com sua capacidade individual.",
+            "interpretation": "O narrador não escolhe recipientes genéricos. Sua finalidade situa o sinal dentro da vida religiosa judaica, enquanto a capacidade prepara a percepção de abundância.",
+            "limit": "Não há explicação do número seis no texto. A indicação de volume é aproximada e não deve ser tratada como medida moderna exata."
+          },
+          {
+            "verse": 7,
+            "observation": "A primeira instrução de Jesus é encher as talhas de água, e os empregados a cumprem.",
+            "interpretation": "A água é identificada antes que qualquer resultado seja anunciado. O trabalho dos empregados torna observável o ponto de partida da mudança.",
+            "limit": "Encher as talhas não produz por si o vinho; o gesto não vira receita reproduzível para obter um milagre."
+          },
+          {
+            "verse": 8,
+            "observation": "Jesus manda tirar um pouco do conteúdo e levá-lo ao responsável pela festa; os empregados o fazem.",
+            "interpretation": "O conteúdo sai do espaço do serviço para ser avaliado por alguém que não acompanhou a preparação. O relato contrapõe a ação instruída e a futura surpresa.",
+            "limit": "O texto não informa o instante em que a mudança ocorreu nem descreve a reação interior dos empregados."
+          },
+          {
+            "verse": 9,
+            "observation": "O mestre de cerimônias prova o vinho sem saber sua procedência, ao contrário dos empregados, e chama o noivo.",
+            "interpretation": "O leitor tem acesso à origem do vinho por uma via que o responsável pela festa não conhece. Essa assimetria dá destaque às testemunhas discretas.",
+            "limit": "Saber de onde veio o conteúdo não significa que os empregados tenham compreendido a identidade de Jesus ou respondido com fé."
+          },
+          {
+            "verse": 10,
+            "observation": "O responsável pela festa contrasta a prática que conhece com a qualidade do vinho servido no fim.",
+            "interpretation": "Seu comentário atesta a qualidade inesperada do vinho. Ele atribui ao noivo uma decisão cujo verdadeiro agente o leitor já conhece.",
+            "limit": "A fala descreve o que o personagem considera usual; não é mandamento sobre consumo de álcool nem definição de todas as festas antigas."
+          },
+          {
+            "verse": 11,
+            "observation": "O narrador chama o acontecimento de primeiro sinal, liga-o à revelação da glória de Jesus e registra a fé dos discípulos.",
+            "interpretation": "A importância do vinho vai além de resolver a falta: o resultado mostra algo sobre Jesus e suscita confiança nele.",
+            "limit": "O texto não descreve a fé de todos os convidados nem implica que os discípulos já compreendiam tudo sobre a glória de Jesus."
+          },
+          {
+            "verse": 12,
+            "observation": "Jesus desce a Cafarnaum com sua mãe, seus irmãos e seus discípulos e permanece ali por pouco tempo.",
+            "interpretation": "O versículo encerra a visita a Caná e mantém juntos laços familiares e discipulado, antes da ida a Jerusalém.",
+            "limit": "A referência aos irmãos não pretende resolver as discussões históricas sobre o sentido desse parentesco."
+          },
+          {
+            "verse": 13,
+            "observation": "A proximidade da Páscoa motiva a ida de Jesus a Jerusalém.",
+            "interpretation": "A ida à cidade situa Jesus dentro do calendário religioso de Israel. O que ele fará no templo deve ser lido dentro dessa participação, não como ação de um estranho à tradição.",
+            "limit": "O versículo não data a viagem com precisão suficiente para harmonizar todos os itinerários narrados pelos Evangelhos."
+          },
+          {
+            "verse": 14,
+            "observation": "No recinto do templo, Jesus encontra venda de animais e mesas de câmbio.",
+            "interpretation": "Animais e moeda podiam servir às necessidades do culto. A cena delimita o alvo imediato: a presença dessas transações no espaço consagrado, que Jesus confrontará.",
+            "limit": "O texto não informa preços, lucros ou fraudes específicas. Evite atribuir a todos os vendedores uma prática não narrada."
+          },
+          {
+            "verse": 15,
+            "observation": "Jesus faz um chicote de cordas, promove a expulsão, espalha as moedas e derruba mesas.",
+            "interpretation": "A intervenção interrompe publicamente o funcionamento do comércio. Seus gestos preparam a declaração seguinte sobre o que é a casa de seu Pai.",
+            "limit": "A construção da frase não prova que Jesus tenha ferido pessoas. A narrativa também não oferece licença para violência religiosa."
+          },
+          {
+            "verse": 16,
+            "observation": "Aos vendedores de pombas, Jesus manda retirar os animais e chama o templo de casa de seu Pai.",
+            "interpretation": "A oposição entre casa do Pai e mercado expõe o motivo do gesto. Jesus não fala apenas da organização do recinto, mas de sua relação com o Deus ali adorado.",
+            "limit": "A passagem não condena toda atividade econômica nem descreve regras detalhadas para atividades financeiras de comunidades religiosas."
+          },
+          {
+            "verse": 17,
+            "observation": "Os discípulos associam o gesto à palavra das Escrituras sobre o zelo pela casa de Deus.",
+            "interpretation": "A lembrança do Salmo 69 dá sentido à ação de Jesus. A imagem do zelo que consome também convida a perguntar pelo custo desse compromisso.",
+            "limit": "O narrador cita um trecho; não é necessário atribuir automaticamente a Jesus todos os detalhes da vida do salmista."
+          },
+          {
+            "verse": 18,
+            "observation": "Os interlocutores pedem que Jesus apresente um sinal para provar sua autoridade de agir assim.",
+            "interpretation": "A pergunta transforma a intervenção numa disputa sobre quem pode agir em nome de Deus. A resposta de Jesus não dá a demonstração imediata que parece ser esperada.",
+            "limit": "A designação coletiva refere-se aos interlocutores da cena; não autoriza atribuir hostilidade a todo o povo judeu."
+          },
+          {
+            "verse": 19,
+            "observation": "Jesus responde falando da destruição e do levantamento do santuário em três dias.",
+            "interpretation": "A resposta desloca o sinal de uma autorização exibida no momento para um acontecimento que os discípulos só compreenderão depois.",
+            "limit": "Não se trata de uma ordem para atacar o templo de Jerusalém; o narrador explicará expressamente que a fala se refere ao corpo de Jesus."
+          },
+          {
+            "verse": 20,
+            "observation": "Os interlocutores calculam o tempo de construção do templo material e questionam a possibilidade de levantá-lo em três dias.",
+            "interpretation": "A diferença entre décadas de obras e poucos dias torna visível o desencontro de referências. A resposta deles é compreensível no plano literal em que ouviram a frase.",
+            "limit": "O número citado é a informação dos interlocutores sobre a obra do templo; não basta para reconstruir sozinho todo o calendário histórico."
+          },
+          {
+            "verse": 21,
+            "observation": "O narrador interrompe a cena para explicar que o santuário mencionado por Jesus era seu corpo.",
+            "interpretation": "A presença de Deus e o sinal decisivo de autoridade convergem na pessoa de Jesus, cujo corpo passará pela morte e será levantado.",
+            "limit": "A metáfora não diz que o corpo é apenas símbolo; também não torna dispensável a história de Israel que dá sentido à imagem do templo."
+          },
+          {
+            "verse": 22,
+            "observation": "Depois da ressurreição, os discípulos recordam a fala de Jesus e creem na Escritura e na palavra dele.",
+            "interpretation": "A ressurreição é o acontecimento a partir do qual a palavra antes difícil se torna compreensível; memória, Escritura e experiência não aparecem em oposição.",
+            "limit": "O narrador não nomeia aqui uma única passagem das Escrituras. A afirmação não autoriza impor uma referência exclusiva sem justificativa."
+          },
+          {
+            "verse": 23,
+            "observation": "Durante a Páscoa em Jerusalém, muitas pessoas creem no nome de Jesus ao verem os sinais.",
+            "interpretation": "Os sinais geram uma resposta real no relato, mas o próximo versículo impedirá tratá-la como descrição completa de confiança amadurecida.",
+            "limit": "Não se deve negar que o narrador fala de fé nem concluir, sem mais elementos, que a resposta de todas as pessoas era idêntica."
+          },
+          {
+            "verse": 24,
+            "observation": "Embora muitos creiam, Jesus não se confia a eles, pois os conhece.",
+            "interpretation": "O contraste faz o leitor distinguir o entusiasmo produzido por sinais de uma relação que possa ser julgada apenas pelas aparências. Jesus conhece mais que a multidão mostra.",
+            "limit": "Jesus não é apresentado como incapaz de amor ou afeição; a cautela diante deste grupo não é uma regra para suspeitar de todos."
+          },
+          {
+            "verse": 25,
+            "observation": "Jesus não precisa do testemunho de terceiros sobre a condição humana, porque conhece por si mesmo o que há nas pessoas.",
+            "interpretation": "O fechamento muda o foco dos que observam Jesus para Jesus, que conhece os observadores. Esse conhecimento prepara a leitura dos encontros que virão.",
+            "limit": "Reconhecer o conhecimento de Jesus não dá licença ao leitor para presumir que também conhece as motivações ocultas de outras pessoas."
+          }
+        ]
+      }
+    }
+  }
+]

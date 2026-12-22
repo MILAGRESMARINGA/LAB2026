@@ -131,3 +131,16 @@ test("João 1 tem exposição válida com os 51 versículos na ordem da ONBV",()
  assert.equal(validChapterExposition(seed.exposition,"43:1",expected),true);
  assert.equal(validChapterExposition({...seed.exposition,comments:seed.exposition.comments.slice(1)},"43:1",expected),false);
 });
+
+test("o lote editorial do Dia 2 coincide com a Jornada e não contém novos capítulos fora da etapa",()=>{
+ const records=JSON.parse(readFileSync(new URL("../sql/seeds/daily-bread-stage-002.json",import.meta.url),"utf8"));
+ const plan=JSON.parse(readFileSync(new URL("../../src/domain/historical-plan-2027.json",import.meta.url),"utf8"));
+ const ids=records.map(row=>`${row.book_id}:${row.chapter_number}`);
+ assert.deepEqual(ids,plan[1].flat());
+ assert.deepEqual(ids,["1:2","19:2","43:2"]);
+ records.forEach(({study},i)=>{
+  const verses=Array.from({length:[25,12,25][i]},(_,n)=>n+1);
+  assert.equal(validDailyBread(study,ids[i]),true);
+  assert.equal(validChapterExposition(study.exposition,ids[i],verses),true);
+ });
+});

@@ -40,7 +40,12 @@ Encontros completos incluídos nesta versão da biblioteca:
 - [ ] Expandir o catálogo por tema e edição, sem reproduzir obras comerciais.
 - [ ] Registrar separadamente fontes consultadas e indicações bibliográficas.
 - [x] Dia 1: exposições integrais de Gênesis 1, Salmo 1 e João 1 no Pão Diário do capítulo.
-- [ ] Próximos capítulos do Pão Diário, mantendo as ferramentas por versículo separadas dos encontros de formação.
+- [x] Dia 2: Gênesis 2, Salmo 2 e João 2, com exposição, aplicações e comentários de todos os versículos.
+- [ ] Dia 3: Gênesis 3, Salmo 3 e João 3. Conferir a cobertura do estudo existente antes de acrescentar conteúdo novo.
+- [ ] Dias 4 a 7: completar uma etapa por vez; validar referências, capítulos e disponibilidade.
+- [ ] Etapas seguintes: avançar pela ordem da Jornada Histórica, mantendo as ferramentas por versículo separadas dos encontros de formação.
 - [ ] Avaliar busca assistida apenas com conteúdo próprio ou material com direitos confirmados; revisão editorial continua obrigatória.
+
+O Pão Diário só é marcado como concluído quando todos os capítulos da etapa têm texto editorial validado e disponível no app, sem depender de geração ao abrir. No novo fluxo, a publicação verifica o capítulo e as referências contra a edição ONBV e cancela o lote se houver conflito com conteúdo existente.
 
 Cada encontro completo tem contexto histórico-bíblico, exegese, diálogo com a tradição, aplicação, quatro perguntas para reflexão ou GC e indicações de leitura. Meta de 800–1.200 palavras. Evidência científica entra quando pertinente à pergunta, não para provar doutrina. As fontes de ficção ou de prática de liderança nunca são tratadas como evidência histórica.
