@@ -1,0 +1,112 @@
+/* Desktop reader only: align the tools and passage, without changing mobile or
+   the scroll container used to unlock chapter confirmation. */
+@media (min-width: 1000px) and (pointer: fine) {
+  .game-app > .game-content:has(> .bible-library) {
+    max-inline-size: min(100%, 72rem);
+    min-inline-size: 0;
+    padding-inline: clamp(1rem, 3vw, 2rem);
+  }
+
+  .game-app .bible-library {
+    max-inline-size: 66rem;
+    min-inline-size: 0;
+    padding: 1rem 0 2rem;
+  }
+
+  .game-app .bible-library .bible-selector {
+    grid-template-columns: minmax(0, 1fr) minmax(5.25rem, auto) 44px 44px;
+    margin-block-end: .75rem;
+  }
+
+  .game-app .bible-library .reader-study-tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: .5rem;
+    margin-block: 0 .85rem;
+  }
+
+  .game-app .bible-library .reader-study-tools > :is(.reader-voice, button) {
+    flex: 1 1 max-content;
+    min-inline-size: 0;
+    max-inline-size: 100%;
+  }
+
+  .game-app .bible-library .reader-study-tools > button,
+  .game-app .bible-library .reader-study-tools > .reader-voice > button {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    padding-inline: .65rem;
+  }
+
+  .game-app .bible-library .reader-study-tools > .panorama-picker {
+    flex: 1 0 100%;
+    max-inline-size: 100%;
+  }
+
+  .game-app .bible-library .bible-reader .bible-verse-scroll {
+    max-block-size: none;
+    block-size: auto;
+    overflow: visible;
+    padding: 1.4rem max(1.15rem, calc((100% - 65ch) / 2));
+    border: 1px solid var(--edge);
+    border-radius: 16px;
+  }
+
+  .game-app .bible-library .bible-reader .bible-verse-scroll:has(.bible-comparison-row) {
+    padding-inline: clamp(.85rem, 2vw, 1.55rem);
+  }
+
+  .game-app .bible-library .bible-verse-scroll h2 {
+    color: var(--bible-reading-ink, var(--ink));
+    text-align: start;
+    font-size: clamp(1.6rem, 2.4vw, 2rem);
+    margin-block: 0 1rem;
+  }
+
+  .game-app.is-journey-screen .game-content:has(.journey-reader) {
+    padding: clamp(.55rem, 1.6vh, 1rem) clamp(1rem, 3vw, 2.25rem);
+  }
+
+  .game-app.is-journey-screen .game-content :is(.journey-viewport, .lesson-screen):has(.journey-reader) {
+    inline-size: min(100%, 57rem);
+    max-inline-size: none;
+    margin-inline: auto;
+  }
+
+  .game-app .journey-reader .bible-reader-header.journey-chapter-heading {
+    padding-block: .25rem;
+  }
+
+  .game-app .journey-reader .bible-reader-header.journey-chapter-heading h2 {
+    margin-inline-start: 0;
+    font-size: clamp(1.45rem, 2.4vw, 1.85rem);
+  }
+
+  .game-app .journey-reader .reader-study-tools {
+    grid-template-columns: repeat(auto-fit, minmax(min(8rem, 100%), 1fr));
+    gap: .4rem;
+    padding-block-end: .5rem;
+  }
+
+  .game-app .game-content .bible-reader.journey-reader .bible-verse-scroll {
+    flex: 1 0 min(10rem, 32dvh);
+    min-inline-size: 0;
+    padding: 1rem max(1rem, calc((100% - 65ch) / 2));
+    border-radius: 14px;
+    scrollbar-gutter: stable;
+  }
+
+  .game-app .game-content .bible-reader.journey-reader .bible-verse-scroll:has(.bible-comparison-row) {
+    padding-inline: clamp(.75rem, 1.7vw, 1.2rem);
+  }
+
+  .game-app .bible-reader .bible-comparison-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .game-app .bible-reader .bible-comparison-row > *,
+  .game-app .bible-reader .reader-verse-line > .bible-verse {
+    min-inline-size: 0;
+  }
+}
