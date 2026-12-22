@@ -260,7 +260,7 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingG
  },[revision,retry]);
 
  async function leave(){
-  if(!group||busy||!window.confirm(`Sair de ${group.name}? Suas leituras, vidas e XP serão preservados.`))return;
+  if(!group||busy||!window.confirm(`Sair de ${group.name}? Suas leituras, vidas e XP serão preservados.${historicalCohortUiEnabled?" Se você estiver em uma turma deste grupo, sua participação nela termina e não pode ser retomada.":""}`))return;
   setBusy(true);setError("");
   try{await onLeave(group.id);back();onChanged()}
   catch(e){setError(describe(e))}

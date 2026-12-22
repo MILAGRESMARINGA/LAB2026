@@ -21,7 +21,7 @@ const messages:Record<string,string>={
  feature_disabled:"As operações estão desativadas neste banco.",
 };
 const date=(value:string)=>new Date(value).toLocaleString("pt-BR",{timeZone:"America/Sao_Paulo"});
-const labels={active:"Em leitura",completed:"Leitura concluída",eliminated:"Eliminado",left_gc:"Saiu do GC"} as const;
+const labels={active:"Em leitura",completed:"Leitura concluída",eliminated:"Eliminado",left_gc:"Saiu do GC",left_cohort:"Saiu da turma"} as const;
 
 export default function HistoricalCohortPreview({gcId,gcName,canCreate,onBack}:{gcId:string;gcName:string;canCreate:boolean;onBack:()=>void}){
  const [items,setItems]=useState<AuthCohort[]>();
@@ -67,6 +67,19 @@ export default function HistoricalCohortPreview({gcId,gcName,canCreate,onBack}:{
   }
   if(result.code==="enrolled"||result.code==="already_enrolled"){change(id);setRevision(value=>value+1)}
   else setError(messages[result.code]??"Não foi possível entrar nesta turma.");
+ }
+ async function leave(){
+  if(!selection||!window.confirm("Sair desta turma? Você continua no GC e mantém seu XP e histórico, mas não pode voltar para esta mesma turma."))return;
+  const result=await cohortRpc<CohortReply>("leave",{p_cohort_id:selection});
+  if(result.code==="left_cohort"){
+   setReading(undefined);
+   setSnapshot({...result,code:"enrollment_terminal"});
+   setStatus("Você saiu da turma e continua no GC. Seu XP e histórico foram preservados.");
+   setRevision(value=>value+1);
+  }else{
+   setError(messages[result.code]??"Não foi possível sair da turma.");
+   setRevision(value=>value+1);
+  }
  }
  async function open(){
   if(!selection||!chapter||!stage)return;
@@ -114,6 +127,8 @@ export default function HistoricalCohortPreview({gcId,gcName,canCreate,onBack}:{
    {snapshot?.enrollment?.participation==="completed"?<p role="status">Bíblia concluída! Seu resultado ficou registrado nesta turma.</p>:
     snapshot&&snapshot.code!=="ready"&&<p>{messages[snapshot.code]??"Confira a situação da sua tentativa."} {snapshot.eligible_at?date(snapshot.eligible_at):""}</p>}
    <button type="button" disabled={busy} onClick={()=>setRevision(value=>value+1)}>Atualizar etapa</button>
+   {snapshot?.enrollment?.participation==="active"&&<button type="button" className="community-back"
+    disabled={busy} onClick={()=>void perform(leave)}>Sair da turma</button>}
    {stagePlan&&<HistoricalDayGuide day={stagePlan.day}/>}
    {chapter&&snapshot?.code==="ready"&&!reading&&<button type="button" className="cup-primary" disabled={busy} onClick={()=>void perform(open)}>Abrir {chapter.book} {chapter.chapter}</button>}
    {reading&&readingChapter&&<article className="community-card" aria-label="Capítulo em leitura">
