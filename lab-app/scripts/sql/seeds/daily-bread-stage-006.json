@@ -1,0 +1,1468 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 8,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco, tradicionalmente ligado a Moisés. A passagem não identifica seu autor ou redator.",
+        "audience": "Como parte das Escrituras de Israel, a cena oferece linguagem para reconhecer o cuidado de Deus em tempos prolongados de espera e para agradecer pela continuidade da vida.",
+        "genre": "Narrativa de restauração após o dilúvio, com marcos de tempo e fala divina",
+        "setting": "Depois de as águas prevalecerem sobre a terra, Noé ainda está na embarcação. A narrativa acompanha a passagem entre sobrevivência, retorno ao chão seco e retomada da vida."
+      },
+      "exegesis": {
+        "structure": "Nos versos 1–5, o relato passa da inundação à descida das águas. Nos versos 6–14, Noé observa o ambiente em passos sucessivos. A ordem de sair vem nos versos 15–19. Em 20–22, Noé oferece um sacrifício e o Senhor anuncia estabilidade à terra.",
+        "terms": [
+          {
+            "term": "Deus atentou",
+            "explanation": "A expressão, traduzida em outras versões como lembrou-se, sinaliza que Deus age em favor dos que preservou. Não sugere distração ou esquecimento anterior."
+          },
+          {
+            "term": "Montanhas de Ararate",
+            "explanation": "A narrativa indica uma região montanhosa. Ela não identifica o cume preciso onde a arca repousou."
+          },
+          {
+            "term": "Altar",
+            "explanation": "Noé ergue um lugar de culto e oferece parte dos animais preservados. A ação vem depois do livramento e não o compra."
+          },
+          {
+            "term": "Enquanto durar a terra",
+            "explanation": "A promessa se refere à continuidade dos ritmos da terra. Sua própria formulação impede transformá-la em garantia de clima perfeito ou colheita particular."
+          }
+        ]
+      },
+      "theology": "A restauração é iniciativa de Deus e não pressupõe que o dilúvio tenha curado o coração humano. O Senhor preserva o lugar onde a vida pode se reorganizar, enquanto Noé observa, aguarda sua ordem e responde com culto. Essa paciência divina não reduz a seriedade do pecado nem elimina a necessidade de transformação.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 1,
+          "start": 6,
+          "end": 10,
+          "explanation": "As águas e o chão seco são distinguidos na criação. Em Gênesis 8, a volta da terra habitável ecoa literariamente aquela ordenação."
+        },
+        {
+          "book_id": 1,
+          "chapter": 9,
+          "start": 8,
+          "end": 15,
+          "explanation": "A promessa de 8:21–22 ganha contornos de aliança, com descendentes, animais e sinal nas nuvens."
+        },
+        {
+          "book_id": 23,
+          "chapter": 54,
+          "start": 7,
+          "end": 10,
+          "explanation": "Isaías evoca a promessa ligada às águas de Noé para dizer que a misericórdia e a aliança de paz de Deus não abandonarão seu povo."
+        },
+        {
+          "book_id": 44,
+          "chapter": 14,
+          "start": 15,
+          "end": 17,
+          "explanation": "Ao falar em Listra, Paulo e Barnabé apontam chuvas e colheitas como testemunho da bondade do Criador, sem prometer uma safra igual a todos."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada: consulte as notas a Gênesis 8 e compare a soltura de aves com motivos literários dos relatos antigos de dilúvio. Semelhança de cena não resolve por si a relação histórica entre os textos."
+        }
+      ],
+      "reflection": "A folha no bico da pomba é um sinal real, mas Noé não a confunde com permissão para sair. Aprender a esperar inclui reconhecer progresso sem exigir que todo o problema já tenha passado.",
+      "tension": "Quem esperou muito quer sair assim que vê o primeiro sinal favorável. O texto acolhe o alívio e mantém a diferença entre melhora observada, terreno seguro e ação no tempo apropriado.",
+      "learning": "Restauração tem etapas: Deus age, Noé observa e, no momento da saída, responde. A gratidão pode nomear o avanço real sem fingir que o sofrimento nunca existiu.",
+      "applications": [
+        "Diante de uma decisão aguardada, escreva um sinal de melhora e, em separado, a condição concreta que tornará seguro dar o próximo passo.",
+        "Ofereça ajuda a quem ainda está reconstruindo a rotina depois de uma crise. Pequenas tarefas sustentadas valem mais que declarar encerrado o sofrimento de outra pessoa.",
+        "Em oração, agradeça por um cuidado ordinário e nomeie com honestidade o que ainda não está resolvido."
+      ],
+      "prayer": "Deus, dá-me olhos atentos aos sinais de restauração e paciência para não apressar o que ainda requer cuidado. Ensina-me a agradecer pelo que já recebemos e a servir quem precisa de tempo para recomeçar.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:8",
+        "edition": "ONBV",
+        "thesis": "Deus volta sua atenção para os que preservou, faz a terra reaparecer e se compromete a sustentar a vida mesmo diante da persistência do mal humano.",
+        "summary": "O ponto de virada não é descoberto primeiro por Noé: Deus age para que as águas baixem, enquanto Noé ainda está dentro da arca. O texto marca o repouso da embarcação e o aparecimento dos cumes, e depois narra experiências diferentes com corvo e pomba. A folha de oliveira permite perceber a diminuição das águas, não o fim imediato de toda espera. O chão seca por etapas, e Deus enfim orienta que a família e os animais saiam; a ordem de multiplicar-se devolve à criação um futuro. Noé cultua, e o Senhor responde com um compromisso que não depende de uma humanidade já transformada.",
+        "reading_method": "Circule as indicações de tempo e compare o que cada personagem sabe pelos atos ou sinais narrados. Leia 8:1 em contraste com 7:24, 8:10–14 em contraste com 8:15–17 e observe a diferença de função entre a folha, o chão seco e o mandamento de sair.",
+        "movements": [
+          {
+            "title": "As águas começam a ceder",
+            "start": 1,
+            "end": 5,
+            "explanation": "Deus age, fecham-se as fontes das águas, a arca encontra repouso e, mais adiante, aparecem cumes."
+          },
+          {
+            "title": "Noé observa e espera",
+            "start": 6,
+            "end": 12,
+            "explanation": "O corvo e a pomba não cumprem a mesma função narrativa. As saídas da pomba formam uma série que revela pouco a pouco as mudanças."
+          },
+          {
+            "title": "Do solo à ordem de saída",
+            "start": 13,
+            "end": 17,
+            "explanation": "A primeira constatação visual não apaga a espera até a terra estar completamente seca. Depois Deus manda sair e renovar a terra."
+          },
+          {
+            "title": "Saída, culto e promessa",
+            "start": 18,
+            "end": 22,
+            "explanation": "A resposta reúne pessoas e animais, culto e palavra divina. O texto termina com a continuidade da terra, não com uma declaração de perfeição humana."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A atenção de Deus inclui os animais, e não somente Noé."
+          },
+          {
+            "verse": 9,
+            "insight": "A pomba volta sem lugar de pouso, e Noé a recebe com a mão."
+          },
+          {
+            "verse": 11,
+            "insight": "A folha permite inferir redução das águas, não autoriza saída imediata."
+          },
+          {
+            "verse": 17,
+            "insight": "O motivo de libertar os animais é que se espalhem e se multipliquem."
+          },
+          {
+            "verse": 21,
+            "insight": "O compromisso de Deus é anunciado apesar da permanência da inclinação ao mal."
+          }
+        ],
+        "biblical_theology": "A aparição do solo após as águas e o chamado para multiplicar-se retomam, em nova situação, a linguagem da criação. A promessa de manter os ritmos da terra não elimina a ferida humana. Em Isaías 54:7–10, as águas de Noé tornam-se referência para a firmeza da compaixão divina ao povo. Atos 14:15–17 reconhece chuva e alimento como testemunho da bondade de Deus também fora das fronteiras de Israel.",
+        "doctrines": [
+          {
+            "title": "O cuidado de Deus não depende do que vemos",
+            "verse": 1,
+            "teaching": "A ação divina em favor da arca precede a observação de Noé; o contraste é com a última cena do capítulo anterior, em que as águas ainda dominavam.",
+            "limit": "O verso não indica que ausência de mudança visível na nossa vida seja evidência de falta de fé, nem promete recomeços idênticos."
+          },
+          {
+            "title": "Obediência com atenção à realidade",
+            "verse": 16,
+            "teaching": "O protagonista observa as condições do mundo, mas a ordem de sair vem de Deus. Sua atenção aos sinais não é inimiga da fé.",
+            "limit": "O relato não exige esperar um sinal sobrenatural para toda decisão nem autoriza desprezar informação sobre segurança."
+          },
+          {
+            "title": "Provisão sem perfeição humana",
+            "verse": 21,
+            "teaching": "Deus sustenta o lugar em que a humanidade viverá, embora o problema do coração permaneça. O texto permite distinguir preservação da criação de cura completa do pecado.",
+            "limit": "A preservação não significa aprovação da maldade, imunidade a desastres ou redenção universal automática."
+          }
+        ],
+        "interpretive_care": "Não confunda a região de Ararate com identificação arqueológica de um ponto exato. Não transforme corvo e pomba em personagens morais opostos sem apoio da passagem; o narrador destaca suas funções e resultados. As marcas de tempo dão ritmo ao relato, não prometem uma fórmula para medir toda espera. A promessa de 8:22 não apaga a responsabilidade humana de cuidar da terra.",
+        "questions": [
+          "O que o narrador atribui a Deus antes que Noé encontre qualquer sinal empírico da mudança?",
+          "Como a espera entre a folha de oliveira e a ordem de sair muda sua leitura da esperança?",
+          "Por que o reconhecimento de que a inclinação humana ao mal permanece é importante para entender a promessa do Senhor?"
+        ],
+        "exercise": "Faça uma linha do tempo apenas com os marcos explícitos dos versos 1–17. Ao lado de cada marco escreva Deus age, Noé observa ou Deus manda. Releia o resultado e escolha uma decisão atual em que você precise distinguir progresso e conclusão.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Deus se volta para Noé e os animais e faz soprar um vento.",
+            "interpretation": "A descida das águas começa como resposta do Criador e inclui cuidado por criaturas não humanas. O verso dá novo rumo ao quadro de espera do capítulo anterior.",
+            "limit": "Atentar não significa que Deus havia deixado de saber quem estava na arca."
+          },
+          {
+            "verse": 2,
+            "observation": "As fontes do abismo e as comportas do céu se fecham, e a chuva cessa.",
+            "interpretation": "O verso inverte duas das imagens usadas para a chegada do dilúvio. Parar a entrada de água é distinto de tornar a terra seca de imediato.",
+            "limit": "As imagens não fornecem um esquema meteorológico ou geológico detalhado."
+          },
+          {
+            "verse": 3,
+            "observation": "A água baixa em processo gradual, com referência a cento e cinquenta dias.",
+            "interpretation": "O registro temporal mostra uma restauração que se desenvolve em etapas. O leitor vê uma direção nova antes de saber quando os ocupantes poderão sair.",
+            "limit": "A menção retoma a duração narrada; não some automaticamente todos os períodos como intervalos sem sobreposição."
+          },
+          {
+            "verse": 4,
+            "observation": "A embarcação toca as montanhas de Ararate numa data determinada.",
+            "interpretation": "O repouso significa que a arca já não está simplesmente à deriva. Também cria um contraste entre a possibilidade de parar e a possibilidade, ainda futura, de habitar o chão.",
+            "limit": "A referência não identifica um cume preciso nem constitui prova de achados arqueológicos."
+          },
+          {
+            "verse": 5,
+            "observation": "Os cumes aparecem enquanto as águas continuam a baixar.",
+            "interpretation": "Pontos altos visíveis tornam perceptível uma mudança, mas não esgotam a descrição. O fundo dos vales e os caminhos de saída ainda não aparecem no campo de ação da família.",
+            "limit": "Ver cumes não equivale a ter toda a região seca ou segura."
+          },
+          {
+            "verse": 6,
+            "observation": "Noé espera mais quarenta dias e abre a janela da embarcação.",
+            "interpretation": "A abertura inaugura uma nova forma de observar o exterior. A resposta humana ao processo não é apressar a terra, mas examinar em que condições ela está.",
+            "limit": "O segundo período de quarenta dias não é apresentado como nova chuva de quarenta dias."
+          },
+          {
+            "verse": 7,
+            "observation": "Noé solta um corvo, cujo voo continua de um lado para o outro.",
+            "interpretation": "O verso registra movimento sem dar a Noé uma conclusão explícita sobre o solo. A ausência dessa conclusão torna pertinente a investigação seguinte.",
+            "limit": "O narrador não condena o corvo nem identifica seu destino final."
+          },
+          {
+            "verse": 8,
+            "observation": "Noé usa uma pomba para verificar se havia porção seca.",
+            "interpretation": "Aqui o narrador informa diretamente o propósito da soltura. Noé não está apenas esperando que passe o tempo: procura evidência das condições da terra.",
+            "limit": "O texto não torna o uso dessa ave uma técnica divina para discernir decisões hoje."
+          },
+          {
+            "verse": 9,
+            "observation": "A pomba não acha onde pousar e Noé a recolhe com a mão.",
+            "interpretation": "O teste informa que a ave ainda não encontra repouso; o gesto de Noé preserva a vida que ele enviara para fora. A espera não é abandono do cuidado.",
+            "limit": "O relato não atribui fracasso moral à ave nem censura Noé por recebê-la."
+          },
+          {
+            "verse": 10,
+            "observation": "Noé aguarda sete dias antes de outra tentativa com a pomba.",
+            "interpretation": "O intervalo permite observar mudança em vez de repetir o gesto imediatamente. A narrativa dá espaço à espera entre uma constatação e a seguinte.",
+            "limit": "Sete dias não são um prazo universal para que todo problema comece a melhorar."
+          },
+          {
+            "verse": 11,
+            "observation": "A pomba volta com uma folha nova de oliveira, e Noé conclui que a água diminuiu.",
+            "interpretation": "A novidade da folha serve de indício observável; o relato ainda não transforma esse sinal em autorização de saída. O leitor pode celebrar melhora sem declarar toda a crise vencida.",
+            "limit": "O conhecido símbolo posterior da paz não é enunciado pelo narrador neste verso."
+          },
+          {
+            "verse": 12,
+            "observation": "Depois de mais sete dias, a pomba é solta e não retorna.",
+            "interpretation": "A série avançou da ausência de pouso ao retorno com folha e, enfim, à ausência de retorno. O relato sugere condições alteradas e continua a datar a recuperação.",
+            "limit": "O verso não diz onde a pomba pousou nem descreve o evento como abandono de Noé."
+          },
+          {
+            "verse": 13,
+            "observation": "Noé levanta a cobertura e vê que as águas tinham descido.",
+            "interpretation": "A observação direta substitui o teste indireto por meio das aves, mas ainda haverá outro marcador antes de sair. O narrador diferencia verificações sucessivas.",
+            "limit": "Não transforme a data relativa de Noé em ano absoluto de um calendário atual."
+          },
+          {
+            "verse": 14,
+            "observation": "Outra referência temporal acompanha a terra completamente seca.",
+            "interpretation": "O segundo registro de secagem dá peso ao tempo entre constatar alívio e ter condições plenas de saída. A espera narrada não é pormenor descartável.",
+            "limit": "O texto não descreve a recuperação de todos os solos, caminhos ou cultivos naquele instante."
+          },
+          {
+            "verse": 15,
+            "observation": "O narrador anuncia uma nova fala de Deus dirigida a Noé.",
+            "interpretation": "A frase desloca o foco das inferências sobre terra e aves para uma ordem explícita. O protagonista não precisa inventar um sentido espiritual para cada observação.",
+            "limit": "O verso introduz a fala; não lhe atribua conteúdo além do que os versos 16–17 apresentam."
+          },
+          {
+            "verse": 16,
+            "observation": "Deus ordena que Noé saia com toda a família.",
+            "interpretation": "A mesma comunidade que entrou recebe autorização para retomar a vida fora. O recomeço não é um projeto privado de Noé.",
+            "limit": "A unidade familiar nesta cena não legitima decisões que excluam a voz de pessoas vulneráveis."
+          },
+          {
+            "verse": 17,
+            "observation": "Os animais devem sair, espalhar-se, reproduzir-se e multiplicar-se.",
+            "interpretation": "A preservação não tem por finalidade perpetuar a vida dentro da arca. Deus devolve espaço às criaturas e o vocabulário da multiplicação faz eco à criação.",
+            "limit": "Isto não autoriza tratar fauna como recurso ilimitado à disposição humana."
+          },
+          {
+            "verse": 18,
+            "observation": "Noé, os filhos, a esposa e as noras saem da arca.",
+            "interpretation": "O relato espelha a ordem de entrada e confirma que a família atravessou o período de perigo. A saída concretiza a palavra que acabou de ouvir.",
+            "limit": "O texto não descreve sentimentos individuais nem garante que todo recomeço seja simples."
+          },
+          {
+            "verse": 19,
+            "observation": "Aves e animais deixam a embarcação agrupados conforme os seus tipos.",
+            "interpretation": "A enumeração dá espessura à restauração: não é apenas a história de uma família, mas de criaturas retomando seu lugar na terra.",
+            "limit": "Não projete no agrupamento categorias científicas modernas nem deduza a rota de cada animal."
+          },
+          {
+            "verse": 20,
+            "observation": "Noé constrói um altar e oferece animais e aves aceitáveis.",
+            "interpretation": "O primeiro ato individual narrado após a saída é culto, não autoproclamação. A distinção ritual anterior ganha aqui uma função concreta.",
+            "limit": "O sacrifício ocorre depois do livramento e não prova que Noé comprou o favor de Deus."
+          },
+          {
+            "verse": 21,
+            "observation": "O Senhor acolhe o sacrifício e promete não repetir a destruição, apesar do coração inclinado ao mal.",
+            "interpretation": "O problema humano sobrevive ao dilúvio. A segurança da promessa repousa no compromisso do Senhor, não numa mudança que a calamidade por si tenha produzido.",
+            "limit": "A promessa não nega a realidade do pecado nem elimina toda possibilidade de consequências e juízo."
+          },
+          {
+            "verse": 22,
+            "observation": "A palavra divina nomeia ritmos de plantio, colheita, estações e dia e noite.",
+            "interpretation": "A vida comum, que parece pouco extraordinária, é o futuro que a promessa protege. Cultivar depende de uma estabilidade que ninguém pode fabricar sozinho.",
+            "limit": "A continuidade geral da criação não garante temperatura constante, ausência de calamidade ou sucesso de toda colheita."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 1,
+    "chapter_number": 9,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco, tradicionalmente associado a Moisés. O capítulo não identifica seu narrador ou redator.",
+        "audience": "Nas Escrituras de Israel, a palavra a Noé e seus filhos põe a vida de todos os povos sob a atenção de Deus, antes que o relato passe à história de Abraão.",
+        "genre": "Narrativa primeva que reúne bênção, mandamentos, aliança e história de família",
+        "setting": "Depois de a família e os animais saírem da arca, o mundo repovoado precisa aprender a conviver com a dádiva da vida e com a violência que não desapareceu."
+      },
+      "exegesis": {
+        "structure": "Nos versos 1–7, a bênção de multiplicação emoldura permissões e limites. Em 8–17, Deus estabelece a aliança e dá o arco como sinal. Em 18–24, a narrativa acompanha a família de Noé até um incidente em sua tenda. Em 25–29, a fala de Noé e o registro de sua morte encerram o capítulo.",
+        "terms": [
+          {
+            "term": "Sangue e vida",
+            "explanation": "A proibição de comer o sangue liga o alimento recebido ao reconhecimento da vida. Nos versos 5–6, a expressão derramar sangue passa a tratar de matar um ser humano."
+          },
+          {
+            "term": "Imagem de Deus",
+            "explanation": "A dignidade conferida pelo Criador, retomada de Gênesis 1:26–27, permanece motivo para defender a vida após a queda e o dilúvio."
+          },
+          {
+            "term": "Sinal da aliança",
+            "explanation": "O arco nas nuvens torna visível o compromisso de Deus de não repetir uma destruição como o dilúvio. A aliança inclui descendentes e seres vivos."
+          },
+          {
+            "term": "Canaã",
+            "explanation": "A fala de Noé nomeia Canaã, não Cam como alvo da maldição, e não menciona cor da pele. O texto não autoriza escravidão, racismo nem hierarquização de povos."
+          }
+        ]
+      },
+      "theology": "Deus reafirma a dignidade humana e confia recursos sem entregar licença irrestrita sobre a vida. A aliança de preservação tem alcance para além de Noé e sua casa. A narrativa final mostra que uma família preservada ainda precisa lidar com vergonha, escolhas e conflitos; não permite deslocar para um povo a culpa pela condição humana.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 1,
+          "start": 26,
+          "end": 31,
+          "explanation": "A bênção de multiplicação e a imagem de Deus retomam a criação. O medo dos animais e a necessidade de conter o homicídio mostram que a relação com o mundo não volta simplesmente ao Éden."
+        },
+        {
+          "book_id": 1,
+          "chapter": 8,
+          "start": 20,
+          "end": 22,
+          "explanation": "O compromisso de manter a terra habitável prepara a declaração mais extensa da aliança e de seu sinal."
+        },
+        {
+          "book_id": 59,
+          "chapter": 3,
+          "start": 7,
+          "end": 10,
+          "explanation": "Tiago invoca a semelhança de Deus para confrontar a contradição de abençoá-lo e amaldiçoar pessoas. A dignidade permanece mesmo onde a convivência se tornou difícil."
+        },
+        {
+          "book_id": 44,
+          "chapter": 17,
+          "start": 24,
+          "end": 28,
+          "explanation": "Paulo apresenta Deus como Criador e doador da vida e fala da origem comum dos povos. Essa leitura confronta o uso do episódio de Canaã para organizar seres humanos em uma escala de valor."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Indicação de leitura: consulte as notas a Gênesis 9 para situar a aliança e o tema da honra familiar no antigo Oriente Próximo. Usos racistas posteriores do episódio não devem ser projetados como intenção do texto."
+        }
+      ],
+      "reflection": "O Senhor põe um limite diante de quem poderia se achar dono da vida; na tenda, dois irmãos protegem a dignidade de quem está vulnerável. Em ambos os casos, ter poder para fazer algo não equivale a ter direito de fazê-lo.",
+      "tension": "A família sai da arca, mas a fragilidade retorna. O reconhecimento da vergonha não exige nem exposição cruel nem encobrimento do mal.",
+      "learning": "Imagem de Deus, proteção da vida e memória da aliança não podem ser usados para legitimar opressão. Honrar alguém em uma situação de vergonha não impede buscar segurança e verdade quando houve abuso.",
+      "applications": [
+        "Se souber de um constrangimento alheio, não repasse por curiosidade. Se houver risco ou abuso, compartilhe o necessário com quem tem condições de proteger e responsabilizar.",
+        "Observe um hábito de consumo e escolha uma forma real de reduzir desperdício ou agradecer pelo trabalho e pela vida que sustentam sua refeição.",
+        "Ao ouvir alguém justificar racismo, exploração ou violência com este capítulo, retome com calma 9:6 e 9:25: explique quem fala, quem é nomeado e o que o relato nunca diz."
+      ],
+      "prayer": "Deus da aliança, ensina-nos a respeitar a vida e a lembrar tua fidelidade. Livra-nos de usar tua Palavra para envergonhar, oprimir ou justificar vingança. Dá-nos coragem para proteger a dignidade dos outros e buscar justiça com verdade.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:9",
+        "edition": "ONBV",
+        "thesis": "O Deus que preserva a criação estabelece limites para proteger a vida e firma uma aliança duradoura, sem esconder a fragilidade que ainda existe na família humana.",
+        "summary": "Deus abençoa Noé e seus filhos, renova a vocação de povoar a terra e permite alimento de origem animal sob uma restrição que vincula sangue e vida. Ele exige prestação de contas pelo homicídio porque o ser humano carrega sua imagem. Depois, a palavra da aliança inclui descendentes e animais e aponta para o arco nas nuvens como sinal. A segunda metade impede uma visão idealizada do recomeço: Noé se embriaga, Cam o vê despido e conta aos irmãos, e Sem e Jafé o cobrem. A fala posterior de Noé distingue Canaã de Cam e não deve ser usada como mandamento divino para escravizar. A idade e a morte de Noé concluem uma história em que libertação da catástrofe e fim de todo pecado estão longe de ser a mesma coisa.",
+        "reading_method": "Leia primeiro as falas de Deus em 1–17 e anote o alcance de cada ordem, limite e promessa. Depois, identifique ações e falas humanas em 18–29. Verifique quem é chamado de imagem de Deus, quem estabelece a aliança e quem pronuncia a maldição.",
+        "movements": [
+          {
+            "title": "Bênção, sustento e proteção da vida",
+            "start": 1,
+            "end": 7,
+            "explanation": "A multiplicação enquadra a permissão de alimento, o limite ligado ao sangue e a exigência de responder pela morte de alguém."
+          },
+          {
+            "title": "A aliança e seu sinal",
+            "start": 8,
+            "end": 17,
+            "explanation": "Deus promete não repetir o dilúvio destruidor; descendentes e criaturas estão incluídos, e o arco torna o compromisso visível."
+          },
+          {
+            "title": "A família na terra e dentro da tenda",
+            "start": 18,
+            "end": 24,
+            "explanation": "Os povos são ligados aos filhos de Noé, mas o foco se estreita até uma cena que contrasta a exposição e a cobertura da nudez do pai."
+          },
+          {
+            "title": "As palavras de Noé e seu fim",
+            "start": 25,
+            "end": 29,
+            "explanation": "O discurso humano reúne maldição e bênção; a informação da morte de Noé encerra o relato sem converter essas palavras em norma moral geral."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "A permissão alimentar do verso 3 é limitada pelo reconhecimento de que o sangue representa a vida."
+          },
+          {
+            "verse": 6,
+            "insight": "O motivo explícito para exigir contas pelo homicídio é a imagem de Deus."
+          },
+          {
+            "verse": 10,
+            "insight": "A aliança não está limitada aos seres humanos."
+          },
+          {
+            "verse": 23,
+            "insight": "O percurso de costas e a capa dão relevo à escolha de cobrir sem expor."
+          },
+          {
+            "verse": 25,
+            "insight": "É Noé quem fala, e o nome pronunciado é Canaã."
+          }
+        ],
+        "biblical_theology": "Gênesis 1 e 9 sustentam juntos a dignidade recebida do Criador: o dilúvio não apaga sua imagem. A aliança com Noé é de preservação e envolve a terra e seus viventes; a nova aliança em Cristo não torna essa promessa irrelevante, mas trata de reconciliação e perdão em outro horizonte. Tiago 3:7–10 vincula a semelhança de Deus à fala diante do próximo, e Atos 17:24–28 insiste no Criador comum e doador da vida.",
+        "doctrines": [
+          {
+            "title": "A dignidade de quem vive",
+            "verse": 6,
+            "teaching": "O homicídio recebe resposta grave devido à imagem de Deus na vítima. O valor da pessoa não se mede por prestígio, origem, força ou capacidade.",
+            "limit": "Tradições cristãs divergem sobre aplicações penais atuais. O verso não delega vingança privada nem dispensa justiça, devido processo e cuidado com vítimas."
+          },
+          {
+            "title": "A fidelidade de Deus beneficia a criação",
+            "verse": 11,
+            "teaching": "O compromisso inclui gerações e criaturas. O arco recorda que a preservação não repousa no controle humano dos céus e da terra.",
+            "limit": "Não é promessa de ausência de enchentes locais nem uma declaração de que toda pessoa já foi reconciliada com Deus."
+          },
+          {
+            "title": "Honra sem conivência",
+            "verse": 23,
+            "teaching": "O cuidado de Sem e Jafé é narrado como gesto que não faz da nudez de Noé um espetáculo. A aplicação cristã distingue proteção da dignidade de proteção da impunidade.",
+            "limit": "Cobrir a nudez nesta cena não significa calar testemunhos de violência, nem dispensar medidas de proteção e responsabilização."
+          }
+        ],
+        "interpretive_care": "A fala de maldição é de Noé, o alvo nomeado é Canaã e nenhuma cor de pele é mencionada. A violência histórica que invocou uma suposta maldição racial não tem respaldo aqui. O texto não narra um ato sexual oculto; propostas sobre isso devem permanecer hipóteses e não entrar como fatos na aplicação pastoral. Respeitar a privacidade de alguém não exige ocultar dano, impedir denúncia ou permanecer perto de um agressor.",
+        "questions": [
+          "Como a imagem de Deus funciona como limite tanto para a violência quanto para a maneira de interpretar a cena de Canaã?",
+          "O que se perde se lermos o arco somente como conforto pessoal e esquecermos os animais e as gerações vindouras?",
+          "Como distinguir uma atitude que protege a dignidade de alguém de outra que encobre um dano que precisa ser tratado?"
+        ],
+        "exercise": "Faça duas colunas: na primeira, copie apenas as referências das promessas e ordens divinas dos versos 1–17; na segunda, as referências das falas e ações humanas de 18–29. Descreva em uma frase por que as categorias não podem ser trocadas ao aplicar o capítulo.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Deus abençoa Noé e os filhos e os chama a povoar a terra.",
+            "interpretation": "O recomeço aparece como bênção antes de se tornar tarefa. A ordem faz eco à criação e repõe a família no mundo habitável, em vez de encerrar sua missão na arca.",
+            "limit": "O chamado à multiplicação não desvaloriza pessoas sem filhos nem autoriza coerção reprodutiva."
+          },
+          {
+            "verse": 2,
+            "observation": "O medo dos animais é associado à autoridade humana sobre eles.",
+            "interpretation": "O domínio reaparece em um quadro de medo, não de harmonia idêntica à de Gênesis 1. A vida é confiada aos seres humanos, mas o próximo mandamento mostra que isso tem limites.",
+            "limit": "A autoridade descrita não autoriza crueldade nem destruição indiscriminada de habitats."
+          },
+          {
+            "verse": 3,
+            "observation": "A alimentação agora inclui animais, além dos vegetais.",
+            "interpretation": "A provisão torna possível a vida após o dilúvio e amplia o campo alimentar expresso anteriormente. Deve ser lida junto ao limite do verso 4, não isoladamente.",
+            "limit": "A permissão não torna o consumo de carne obrigatório nem estabelece um cardápio completo para todo leitor."
+          },
+          {
+            "verse": 4,
+            "observation": "A carne não deve ser consumida com o sangue, ligado à vida.",
+            "interpretation": "A permissão anterior não faz da vida animal algo disponível sem restrição. O limite à mesa reinsere, no ato de alimentar-se, respeito pela vida recebida.",
+            "limit": "Não transforme a instrução alimentar em proibição de procedimento médico moderno."
+          },
+          {
+            "verse": 5,
+            "observation": "Deus exige contas pelo sangue humano derramado, inclusive quando um animal o derrama.",
+            "interpretation": "A vida humana não fica à mercê de quem tenha força para tirá-la. O verso começa com a prerrogativa divina de exigir prestação de contas.",
+            "limit": "A inclusão do animal não o torna agente moral idêntico a um ser humano."
+          },
+          {
+            "verse": 6,
+            "observation": "A gravidade do homicídio é enunciada junto à imagem de Deus.",
+            "interpretation": "A justificativa protege a dignidade da pessoa cuja vida foi tirada, inclusive após o dilúvio. O princípio se opõe a medir a vida por força física, povo ou condição social.",
+            "limit": "O verso não autoriza justiça pelas próprias mãos; aplicações penais atuais são discutidas entre cristãos."
+          },
+          {
+            "verse": 7,
+            "observation": "A ordem de multiplicação e ocupação da terra reaparece ao fim do bloco.",
+            "interpretation": "Retomar a vocação inicial depois dos limites de 4–6 liga crescimento à proteção da vida. A fecundidade não é licença para multiplicar violência ou dominar sem cuidado.",
+            "limit": "Não derive da ordem um direito de ocupar à força qualquer terra ou expulsar quem já a habita."
+          },
+          {
+            "verse": 8,
+            "observation": "Deus volta a dirigir sua palavra a Noé e a seus filhos.",
+            "interpretation": "O verso marca transição de mandamentos sobre convivência para a declaração de um compromisso divino. A repetição do destinatário também prepara sua ampliação.",
+            "limit": "A fórmula introdutória não esgota a aliança nos personagens presentes."
+          },
+          {
+            "verse": 9,
+            "observation": "Deus estabelece aliança com a família e os descendentes.",
+            "interpretation": "A palavra ultrapassa a circunstância imediata e promete um futuro para quem não viu a arca. Seu começo está na iniciativa de Deus, não num acordo extraído dele por Noé.",
+            "limit": "A duração da aliança não equivale a conversão ou fidelidade automática de cada descendente."
+          },
+          {
+            "verse": 10,
+            "observation": "A aliança menciona os animais que saíram e todos os animais da terra.",
+            "interpretation": "O alcance inclui criaturas que não negociam o compromisso. O Deus da aliança não trata como descartável aquilo que não pode lhe oferecer reciprocidade.",
+            "limit": "O texto não atribui aos animais o papel de partes humanas que juram obedecer."
+          },
+          {
+            "verse": 11,
+            "observation": "Deus promete não repetir um dilúvio que destrua a terra.",
+            "interpretation": "A palavra retoma a crise que o leitor acabou de acompanhar e põe um limite explícito para sua repetição. A estabilidade é dádiva, não domínio humano sobre a criação.",
+            "limit": "A aliança não promete o fim de toda enchente, chuva extrema ou sofrimento local."
+          },
+          {
+            "verse": 12,
+            "observation": "A palavra sobre o sinal inclui os seres vivos e as gerações futuras.",
+            "interpretation": "O sinal torna possível transmitir memória para além das primeiras testemunhas. Não faz a terra depender de Noé contar sozinho o ocorrido.",
+            "limit": "O sinal não reduz a aliança a uma experiência privada ou a um grupo étnico."
+          },
+          {
+            "verse": 13,
+            "observation": "O arco nas nuvens passa a ser o sinal da aliança entre Deus e a terra.",
+            "interpretation": "Um fenômeno visível no lugar onde antes se temia a tempestade recebe função de memória. Seu valor aqui decorre do compromisso anunciado, não de poder próprio.",
+            "limit": "O capítulo não exige que arco-íris jamais tenha existido antes, nem concorre com explicações ópticas."
+          },
+          {
+            "verse": 14,
+            "observation": "As nuvens e o arco aparecem juntos na condição descrita por Deus.",
+            "interpretation": "O narrador faz reaparecer a imagem de um céu ameaçador, mas agora a lê à luz da promessa. O sinal não depende de céu sempre aberto.",
+            "limit": "Nuvens não se tornam, por sua presença, prova de ira particular contra alguém."
+          },
+          {
+            "verse": 15,
+            "observation": "Deus diz que se lembrará da aliança com as pessoas e os seres vivos.",
+            "interpretation": "Como em 8:1, lembrar comunica atenção fiel em ação. O tema é segurança do compromisso, não um mecanismo para recuperar informação esquecida.",
+            "limit": "Ver ou não ver um arco não permite inferir que Deus esteja presente ou ausente."
+          },
+          {
+            "verse": 16,
+            "observation": "O arco é associado ao compromisso duradouro com todos os tipos de seres vivos.",
+            "interpretation": "A repetição reafirma o alcance e a persistência da palavra em vez de acrescentar uma condição nova aos destinatários. A visão do sinal recai sobre a fidelidade de Deus.",
+            "limit": "A extensão a todos os viventes não equivale a um enunciado de salvação eterna universal."
+          },
+          {
+            "verse": 17,
+            "observation": "Deus encerra a fala identificando de novo o sinal da aliança.",
+            "interpretation": "O fecho repete o alcance da promessa da criação antes que a narrativa estreite o foco para uma tenda e seus conflitos. A aliança permanece maior que a família de Noé.",
+            "limit": "O arco não é apresentado como objeto para culto ou controle de forças espirituais."
+          },
+          {
+            "verse": 18,
+            "observation": "Sem, Cam e Jafé são lembrados, e Cam é ligado a Canaã.",
+            "interpretation": "A observação antecipa a presença de Canaã no discurso de Noé. Manter pai e filho distintos é indispensável para não deslocar a maldição depois.",
+            "limit": "O verso não atribui cor de pele, inferioridade ou destino moral obrigatório a qualquer povo."
+          },
+          {
+            "verse": 19,
+            "observation": "O narrador liga a expansão dos povos à família que saiu da arca.",
+            "interpretation": "A história dos povos é retomada no quadro de parentesco compartilhado, coerente com a dignidade humana já afirmada. Diferença de origem imediata não destrói essa conexão.",
+            "limit": "O verso não oferece uma classificação racial moderna nem uma lista completa de populações atuais."
+          },
+          {
+            "verse": 20,
+            "observation": "Noé retoma o trabalho da terra e planta vinhas.",
+            "interpretation": "O cultivo concretiza o retorno a um mundo onde semeadura e colheita continuam. A vinha aparecerá na cena seguinte sem que o plantio em si seja o problema que o narrador salienta.",
+            "limit": "O verso não afirma que Noé tenha inventado a agricultura, nem condena todo trabalho com videiras."
+          },
+          {
+            "verse": 21,
+            "observation": "Noé se embriaga e se expõe dentro da tenda.",
+            "interpretation": "O narrador não idealiza o homem que antes recebeu favor. A exposição decorre de uma cena de vulnerabilidade familiar, não da perda de sua imagem de Deus.",
+            "limit": "O episódio não autoriza culpar indiscriminadamente alguém por tornar-se vítima quando vulnerável."
+          },
+          {
+            "verse": 22,
+            "observation": "Cam vê a nudez do pai e leva o fato aos dois irmãos.",
+            "interpretation": "A oposição entre divulgar a cena e cobrir o pai é preparada pelo modo como o relato distribui as ações. A repetição de Canaã conecta este verso à fala que virá.",
+            "limit": "O texto não descreve ato sexual; hipóteses não devem ser ensinadas como se fossem narradas."
+          },
+          {
+            "verse": 23,
+            "observation": "Sem e Jafé usam uma capa e se aproximam sem olhar a nudez do pai.",
+            "interpretation": "O cuidado é descrito em passos concretos que preservam a dignidade, sem transformar a fragilidade em espetáculo. O contraste está no modo de agir dos irmãos.",
+            "limit": "Preservar dignidade não exige esconder violência, impedir denúncia ou silenciar quem precisa de proteção."
+          },
+          {
+            "verse": 24,
+            "observation": "Recuperado da embriaguez, Noé toma conhecimento do ocorrido.",
+            "interpretation": "A informação recebida prepara a reação do pai. O narrador não especifica a fonte da informação nem acrescenta uma descrição pormenorizada da conduta do filho.",
+            "limit": "Não preencha o silêncio sobre o que foi contado com acusações que o texto não sustenta."
+          },
+          {
+            "verse": 25,
+            "observation": "Noé pronuncia uma maldição nomeando Canaã e mencionando servidão.",
+            "interpretation": "A fala humana distingue Canaã de Cam, seu pai. Seu lugar na narrativa não transforma a frase em ordem divina, regra social perpétua ou licença para reproduzir servidão.",
+            "limit": "Nenhum povo contemporâneo pode ser declarado inferior, racialmente maldito ou escravizável por este verso."
+          },
+          {
+            "verse": 26,
+            "observation": "Noé bendiz o Senhor como Deus de Sem e retoma a servidão de Canaã.",
+            "interpretation": "O direcionamento da bênção ao Senhor distingue a primeira frase do anúncio de servidão que vem a seguir. É importante preservar quem fala e para quem se dirige.",
+            "limit": "A linguagem do discurso familiar não autoriza impor servidão a pessoas identificadas por origem ou religião."
+          },
+          {
+            "verse": 27,
+            "observation": "Noé deseja que Deus abençoe Jafé e o liga à prosperidade de Sem, segundo a ONBV.",
+            "interpretation": "A formulação reconhece possibilidade de benefício compartilhado, embora mantenha elementos difíceis das falas anteriores. A tradução ilumina a relação de Jafé com Sem sem resolver todas as questões do hebraico.",
+            "limit": "O verso não fornece um mapa de supremacia de descendentes nem obrigação de submeter povos modernos."
+          },
+          {
+            "verse": 28,
+            "observation": "A vida de Noé continua por trezentos e cinquenta anos depois do dilúvio.",
+            "interpretation": "A informação reconecta o episódio familiar à forma genealógica de Gênesis e separa a duração da vida de Noé da duração da crise que atravessou.",
+            "limit": "O relato não pretende preencher todos os acontecimentos desses anos nem dar uma data absoluta para o dilúvio."
+          },
+          {
+            "verse": 29,
+            "observation": "A morte de Noé é registrada com a idade total de novecentos e cinquenta anos.",
+            "interpretation": "O fecho lembra que a longa vida do homem preservado permanece finita. O futuro prometido inclui gerações que viverão sem Noé, e não depende de sua permanência.",
+            "limit": "A idade narrada não é promessa de longevidade correspondente para quem obedece hoje."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 6,
+    "study": {
+      "literary_context": {
+        "author": "O cabeçalho atribui o salmo a Davi e o destina ao mestre de música com instrumentos de cordas. A ONBV traduz a indicação musical como 'em oitava' e traz o cabeçalho sem numeração, antes do v. 1. O modo exato de executar a peça não é conhecido.",
+        "audience": "Nos vv. 1–7, uma pessoa aflita se dirige ao Senhor. A partir do v. 8, ela interpela os que praticam o mal e passa a falar da resposta de Deus. A instrução musical oferece à comunidade palavras para acolher o lamento de quem sofre.",
+        "genre": "Lamento individual com súplica por misericórdia e cura, seguido de declaração de confiança.",
+        "setting": "A dor atinge o corpo, o ânimo e o sono, enquanto muitos inimigos pesam sobre o orante. Não sabemos a doença, o episódio ou a identidade dos oponentes. O poema teme correção divina, mas não narra uma transgressão específica nem diagnostica a origem de todos os sintomas."
+      },
+      "exegesis": {
+        "structure": "Os vv. 1–3 pedem misericórdia na disciplina, cura e limite para a aflição. Os vv. 4–5 pedem que Deus intervenha por seu amor e preserve uma vida capaz de louvá-lo. Os vv. 6–7 descrevem noites de lágrimas e o peso da hostilidade. Os vv. 8–10 mudam de destinatário e afirmam que Deus ouviu.",
+        "terms": [
+          {
+            "term": "Disciplina",
+            "explanation": "O v. 1 formula dois apelos paralelos sobre a correção e a ira. A ênfase recai no apelo por misericórdia: a pessoa não argumenta que Deus não possa corrigi-la, mas implora que não seja consumida pelo juízo."
+          },
+          {
+            "term": "Até quando?",
+            "explanation": "Pergunta típica do lamento. Aqui não fornece um prazo nem interrompe o relacionamento: é a forma que a pessoa aflita encontra de continuar se dirigindo ao Senhor."
+          },
+          {
+            "term": "Grande amor",
+            "explanation": "No v. 4, o salmista apela ao ḥésed, o amor leal do Senhor. A esperança se ancora no caráter de Deus, não no tamanho do sofrimento, no volume das lágrimas ou no mérito do orante."
+          },
+          {
+            "term": "Entre os mortos",
+            "explanation": "A linguagem se refere ao domínio dos mortos, o Sheol no hebraico. Na oração, representa a interrupção da capacidade de recordar e celebrar publicamente a ação de Deus entre os vivos; não é uma exposição completa sobre o destino após a morte."
+          }
+        ]
+      },
+      "theology": "Deus pode ser invocado com reverência por quem teme sua correção e com franqueza por quem sofre. O amor leal do Senhor, e não uma técnica para sair da aflição, sustenta a petição. O ponto de virada é ter o choro ouvido; por isso a oração não precisa aguardar a cura ou o fim do conflito para encontrar palavras de confiança.",
+      "connections": [
+        {
+          "book_id": 23,
+          "chapter": 38,
+          "start": 18,
+          "end": 20,
+          "explanation": "Na oração de Ezequias, o contraste entre o silêncio dos mortos e o louvor dos vivos confirma a função do argumento de Sl 6:5: o livramento prolonga uma vida que pode testemunhar as obras do Senhor."
+        },
+        {
+          "book_id": 19,
+          "chapter": 4,
+          "start": 4,
+          "end": 8,
+          "explanation": "No Salmo 4, o leito é lugar de exame e, no fim, de repouso. No Salmo 6, aparece encharcado de lágrimas. A aproximação impede tomar uma única experiência noturna como medida de fé."
+        },
+        {
+          "book_id": 58,
+          "chapter": 5,
+          "start": 7,
+          "end": 9,
+          "explanation": "Hebreus lembra a oração de Jesus com clamor e lágrimas, ouvida por Deus. O paralelo mostra que ser ouvido não se mede por evitar toda dor; não equipara o pecado ou a situação do orante à obediência do Filho."
+        },
+        {
+          "book_id": 47,
+          "chapter": 1,
+          "start": 8,
+          "end": 11,
+          "explanation": "Paulo não esconde uma aflição acima de suas forças. Ele associa o livramento à confiança no Deus que ressuscita e às orações de outros, ampliando a resposta comunitária ao lamento."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Indicação para aprofundar a linguagem de doença, morte e culto no Antigo Testamento. O cabeçalho, o próprio Salmo 6 e Isaías 38 são as fontes primárias usadas aqui; a nota musical não permite fixar uma técnica de execução."
+        }
+      ],
+      "reflection": "Quem chora à noite pode achar que precisa se recompor antes de orar. O salmista faz o contrário: o corpo enfraquecido, a confusão e os olhos cansados entram na oração. No v. 8, ele chama o próprio choro de algo que Deus ouviu. Que uma comunidade aprenda a escutá-lo também, antes de tentar explicá-lo.",
+      "tension": "De um lado, a angústia é intensa a ponto de a morte parecer próxima. Do outro, a última estrofe fala com confiança sobre o que Deus ouviu. A passagem entre essas vozes é real no poema, mas não permite reconstruir se houve recuperação física imediata nem exigir de toda pessoa aflita que sinta a mesma virada.",
+      "learning": "Siga as expressões corporais: ossos, agitação interior, cama, olhos e choro. Depois marque as palavras de escuta. O salmo não opõe corpo e fé; começa com a pessoa inteira em sofrimento e termina com sua voz ainda dirigida a Deus e capaz de estabelecer distância do mal.",
+      "applications": [
+        "Diante de sofrimento difícil de explicar, ore em três frases breves: 'Isto me dói'; 'não sei até quando'; 'peço tua misericórdia'. Se só conseguir dizer uma, ela já nomeia uma necessidade real.",
+        "Se a aflição se prolonga, conte a uma pessoa segura o que está acontecendo e peça uma ajuda concreta, como companhia, transporte ou apoio para buscar atendimento. Oração e cuidado profissional não precisam competir.",
+        "Ao acompanhar alguém, pergunte se a pessoa quer ser ouvida, quer ajuda prática ou gostaria de orar junto. Não atribua causa espiritual aos sintomas nem use o final do salmo para exigir recuperação."
+      ],
+      "prayer": "Senhor, tem misericórdia de mim onde meu corpo e meu ânimo já estão cansados. Sustenta-me enquanto a resposta demora e dá-me coragem para receber ajuda. Guarda também quem chora sem conseguir falar. Que eu reconheça tua bondade e tenha quem caminhe comigo enquanto espero.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:6",
+        "edition": "ONBV",
+        "thesis": "O salmista não esconde a dor nem negocia o socorro. Pede misericórdia com a pessoa inteira e volta a respirar esperança porque o Senhor ouviu seu choro.",
+        "summary": "O título remete ao culto, mas o texto começa na fragilidade mais particular. A súplica atravessa correção temida, ossos doloridos, confusão e ameaça de morte. O orante pede que Deus volte sua atenção para ele por amor e recorda que a vida preservada é vida que pode louvar. O leito molhado e os olhos gastos dão corpo à oração, sem exigir explicações sobre a causa da dor. Na estrofe final, a escuta do Senhor muda o modo como ele se posiciona diante dos adversários.",
+        "reading_method": "Separe o texto em quatro partes e anote uma palavra do corpo e um verbo de oração na leitura. Compare o 'até quando?' do v. 3 com as três afirmações de escuta e resposta nos vv. 8–9. Leia Isaías 38:18–20 depois para esclarecer por que o louvor dos vivos é importante para o argumento do v. 5.",
+        "movements": [
+          {
+            "title": "Mercê para a pessoa inteira",
+            "start": 1,
+            "end": 3,
+            "explanation": "A petição sai do temor da disciplina para a dor dos ossos e da alma. O orante não escolhe entre apresentar seu corpo e levar sua angústia espiritual."
+          },
+          {
+            "title": "Pela vida e pelo louvor",
+            "start": 4,
+            "end": 5,
+            "explanation": "A razão invocada para o resgate é o amor do Senhor. A morte tem peso no argumento porque silenciaria o louvor que o salmista ainda pode oferecer entre os vivos."
+          },
+          {
+            "title": "A noite que custa forças",
+            "start": 6,
+            "end": 7,
+            "explanation": "Lágrimas e olhos enfraquecidos dão forma concreta ao desgaste. A hostilidade aparece como parte do sofrimento, sem explicar cada dimensão da crise."
+          },
+          {
+            "title": "O choro foi ouvido",
+            "start": 8,
+            "end": 10,
+            "explanation": "A linguagem passa do pedido à afirmação de que Deus escutou. O orante põe limites aos que praticam o mal e espera uma reversão que não atribui à própria força."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "As duas negativas do verso correspondem uma à outra: pedem que a correção não venha em furor. A oração começa pedindo misericórdia, não oferecendo uma defesa de inocência."
+          },
+          {
+            "verse": 3,
+            "insight": "A pergunta interrompe a descrição do mal-estar e se dirige a Deus pelo nome. A relação persiste até na frase que não consegue apontar um fim para a dor."
+          },
+          {
+            "verse": 6,
+            "insight": "A cama, em vez de recuperar o corpo, é o lugar em que o sofrimento se torna visível. A imagem de inundação dá peso à repetição das noites, sem ser uma medição literal."
+          },
+          {
+            "verse": 8,
+            "insight": "A mudança de interlocutor indica uma mudança no relato. O primeiro fundamento para mandar o mal se afastar não é coragem recém-descoberta, mas a escuta do Senhor."
+          }
+        ],
+        "biblical_theology": "Isaías 38 usa a possibilidade de louvar entre os vivos como motivo para celebrar o livramento, à maneira do pedido de Sl 6. Salmos 4 e 6, lidos em conjunto, lembram que tanto o sono tranquilo quanto as lágrimas podem estar dentro da vida de oração. Hebreus 5 menciona o clamor ouvido de Jesus e dá ao leitor cristão razão para não desprezar lágrimas. Em 2 Coríntios 1, a esperança no Deus que ressuscita convive com a confissão de fraqueza e com ajuda recebida pela oração da comunidade.",
+        "doctrines": [
+          {
+            "title": "Misericórdia que sustenta a súplica",
+            "verse": 4,
+            "teaching": "A razão declarada para pedir livramento é o amor leal do Senhor. Isso permite ao orante pedir mesmo sem conseguir compreender plenamente como chegou à aflição.",
+            "limit": "Não se deve deduzir que todo sofrimento seja disciplina por uma falta pessoal, nem que se deva descobrir uma culpa para então buscar tratamento."
+          },
+          {
+            "title": "A pessoa inteira diante de Deus",
+            "verse": 3,
+            "teaching": "O salmista fala de ossos e da vida interior na mesma oração. O ser humano não precisa mutilar sua experiência para apresentar a Deus uma necessidade supostamente espiritual.",
+            "limit": "As palavras do salmo não são um diagnóstico médico ou psicológico e não substituem avaliação profissional."
+          },
+          {
+            "title": "Escuta que não depende de eloquência",
+            "verse": 8,
+            "teaching": "O salmista afirma que Deus ouviu seu choro, não apenas a parte verbal de sua prece. A confiança brota da atenção de Deus à pessoa vulnerável.",
+            "limit": "A experiência particular do orante não garante melhora imediata a todos, nem permite cobrar de quem sofre certeza emocional permanente."
+          }
+        ],
+        "interpretive_care": "O uso cristão tradicional do Salmo 6 entre os salmos penitenciais é uma forma histórica de recebê-lo, não prova de que uma doença específica tenha sido causada por pecado pessoal. No v. 5, leia o argumento no horizonte do louvor entre os vivos, sem usá-lo para negar a ressurreição. A confiança final não é autorização para constranger enfermos a contar uma cura que não aconteceu.",
+        "questions": [
+          "Que parte da sua dor você costuma deixar de fora das orações e como os vv. 2–3 mudam esse hábito?",
+          "O que o salmista está defendendo quando pede a vida para continuar louvando no v. 5?",
+          "Que diferença faria, no cuidado com alguém aflito, valorizar o choro ouvido no v. 8 sem cobrar que a pessoa pule os vv. 6–7?"
+        ],
+        "exercise": "Anote de manhã ou à noite uma dor nomeável, uma frase de pedido e o nome de alguém a quem você pode recorrer. Se ajudar, releia os vv. 2–4 e 8–9 juntos. Combine uma ação pequena e segura com essa pessoa. Não condicione a ação a conseguir se sentir melhor no momento.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O cabeçalho musical antecede duas petições paralelas para que a disciplina não venha sob o furor divino.",
+            "interpretation": "A repetição cria o tom de quem não está argumentando sua superioridade. O salmista nomeia o temor e pede que a misericórdia governe como é tratado.",
+            "limit": "O verso não identifica uma transgressão, nem autoriza diagnóstico sobre a causa de toda dor."
+          },
+          {
+            "verse": 2,
+            "observation": "Fraqueza e ossos em agonia entram no pedido de misericórdia e cura.",
+            "interpretation": "O poema começa a dar forma à queixa pelo que o corpo sente. Pedir cura não é falta de maturidade, e nomear sinais concretos ajuda outros a oferecer apoio que não se limite a frases prontas.",
+            "limit": "O texto não manda deixar de buscar avaliação de saúde ou atribui a fraqueza a uma causa única."
+          },
+          {
+            "verse": 3,
+            "observation": "A aflição interior segue o pedido pelo corpo, e a descrição termina no 'até quando?'.",
+            "interpretation": "A pergunta não abandona Deus: fala diretamente a ele quando o tempo da dor estourou a capacidade de explicá-la. Corpo e ânimo aparecem juntos, sem reduzir um ao outro.",
+            "limit": "Não é possível fazer diagnóstico clínico com a descrição poética ou saber o tempo real que a aflição durou."
+          },
+          {
+            "verse": 4,
+            "observation": "O salmista pede que o Senhor venha, preserve sua vida e o faça por seu grande amor.",
+            "interpretation": "O pedido não negocia uma recompensa pelas lágrimas nem por um bom comportamento. A esperança é que Deus volte sua atenção ao aflito em fidelidade a quem ele é.",
+            "limit": "A oração pede intervenção e não fixa para Deus o modo, o momento ou um único resultado aceitável."
+          },
+          {
+            "verse": 5,
+            "observation": "Duas perguntas associam morrer e perder a possibilidade de recordar e louvar.",
+            "interpretation": "O contraste justifica o pedido anterior: a vida preservada pode celebrar a ação de Deus entre os vivos. Isaías 38 oferece um paralelo explícito entre a voz que se perde na morte e os vivos que dão graças.",
+            "limit": "Não trate a retórica de um lamento como descrição exaustiva da vida após a morte."
+          },
+          {
+            "verse": 6,
+            "observation": "O gemido esgota o corpo, e a duplicação da imagem do leito molhado mostra a quantidade de lágrimas.",
+            "interpretation": "A noite faz a aflição tomar espaço íntimo. Ao tornar essa experiência matéria de canto, o salmo oferece linguagem para quem talvez só consiga chorar a sós.",
+            "limit": "A imagem é poética e não estabelece um número de noites nem um padrão de choro que a fé exija."
+          },
+          {
+            "verse": 7,
+            "observation": "O enfraquecimento dos olhos é acompanhado da tristeza causada pelos muitos inimigos.",
+            "interpretation": "A fonte de sofrimento mencionada aqui inclui gente agindo contra o orante. Isso desloca a leitura de uma crise puramente interior para uma aflição que pode exigir mudar uma situação de hostilidade.",
+            "limit": "O verso não identifica os adversários nem permite atribuir a eles toda a condição física anterior."
+          },
+          {
+            "verse": 8,
+            "observation": "O orante manda os que desobedecem se afastarem e justifica a ordem dizendo que Deus ouviu seu choro.",
+            "interpretation": "Estabelecer distância do mal agora é possível na força da escuta recebida; o sofrimento não precisa conciliar-se com quem o agrava. A virada é proclamada antes de qualquer descrição de cura.",
+            "limit": "O verso não autoriza confrontar sozinho um agressor, ignorar risco concreto ou promover represália."
+          },
+          {
+            "verse": 9,
+            "observation": "A declaração de escuta é repetida e somada à afirmação de resposta às orações.",
+            "interpretation": "No começo, a voz pede misericórdia; agora, reconhece que a prece foi recebida. A ênfase na escuta faz a passagem da súplica à confiança sem exigir do leitor uma narrativa médica que o salmo não traz.",
+            "limit": "O texto não especifica se, como ou em quanto tempo todos os sintomas e conflitos acabaram."
+          },
+          {
+            "verse": 10,
+            "observation": "Os adversários, antes causa de tristeza, aparecem no fim como quem foge com vergonha e medo.",
+            "interpretation": "A reversão dá forma à esperança de que o mal não conserve a palavra final. Lida com os vv. 8–9, essa expectativa depende da ação do Senhor, não da retaliação do salmista.",
+            "limit": "Não converta a imagem em previsão para identificar nem humilhar alguém que considera inimigo."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 43,
+    "chapter_number": 6,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído a João. Seu final vincula o testemunho ao discípulo amado, mas João 6 não identifica seu escritor pelo nome.",
+        "audience": "Leitores chamados a perceber o significado dos sinais e a crer em Jesus como o Cristo, recebendo vida em seu nome (João 20:30–31).",
+        "genre": "Narrativa de sinais, diálogo com a multidão, discurso de revelação e cena de decisão entre seguidores.",
+        "setting": "Margens do mar da Galileia perto da Páscoa, travessia noturna e ensino na sinagoga de Cafarnaum."
+      },
+      "exegesis": {
+        "structure": "Jesus alimenta o povo e recusa ser feito rei pela força (1–15), alcança os discípulos sobre as águas (16–21), redireciona a procura da multidão (22–34), apresenta-se como o pão e explica a entrega de sua carne (35–59), e é recebido ou abandonado por discípulos (60–71).",
+        "terms": [
+          {
+            "term": "Sinal",
+            "explanation": "Ação concreta que revela quem Jesus é. A multidão pode colher o benefício do sinal e ainda perder o seu sentido."
+          },
+          {
+            "term": "Pão da vida",
+            "explanation": "Jesus não se apresenta apenas como quem entrega sustento; ele mesmo sustenta a vida. João liga vir e crer ao sentido de comer do pão oferecido."
+          },
+          {
+            "term": "Atrair",
+            "explanation": "O Pai toma a iniciativa sem a qual ninguém vem a Jesus. O verso seguinte relaciona essa atração a ouvir e aprender de Deus, enquanto o capítulo registra também resistência."
+          },
+          {
+            "term": "Carne e sangue",
+            "explanation": "A expressão chama os ouvintes a acolher Jesus em sua entrega real. Evoca a Ceia para muitos leitores cristãos, sem apagar a diferença entre receber pela fé e interpretar fisicamente a imagem."
+          }
+        ]
+      },
+      "theology": "Jesus tem compaixão da fome real e dá um alimento que ultrapassa toda provisão temporária: ele mesmo, entregue em favor do mundo. A fé recebe esse dom e permanece em Cristo. Na leitura pentecostal arminiana, a iniciativa do Pai e a ação vivificadora do Espírito precedem qualquer resposta; a oferta não é recompensa por capacidade humana, e a resistência que o capítulo narra não é irrelevante. O texto dá fundamento à esperança da ressurreição e não faz de um rito automático, de uma experiência emocional ou de uma cura imediata a medida da fé.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 16,
+          "start": 11,
+          "end": 16,
+          "explanation": "Deus responde à murmuração e dá alimento ao povo no deserto. Em João, quem deu maná oferece agora o pão verdadeiro, e a identidade do doador corrige a leitura da multidão."
+        },
+        {
+          "book_id": 12,
+          "chapter": 4,
+          "start": 42,
+          "end": 44,
+          "explanation": "No relato de Eliseu, pão de cevada insuficiente alimenta a todos e ainda sobra. A semelhança ajuda a perceber a dimensão profética do sinal, sem reduzir Jesus a uma repetição de Eliseu."
+        },
+        {
+          "book_id": 23,
+          "chapter": 54,
+          "start": 11,
+          "end": 14,
+          "explanation": "A Jerusalém afligida é convidada a esperar restauração e filhos ensinados pelo Senhor. Jesus aplica a palavra sobre o ensino divino ao ato de ouvir o Pai e vir a ele."
+        },
+        {
+          "book_id": 46,
+          "chapter": 11,
+          "start": 23,
+          "end": 26,
+          "explanation": "Paulo apresenta a Ceia como anúncio da morte de Cristo. A ligação ilumina os ecos entre pão, corpo e sangue, sem apagar os diferentes objetivos do discurso e da instrução à igreja."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura complementar indicada para estudar o contexto de peregrinação, medidas de valor e sinagogas no mundo do Evangelho. Não é apresentada como testemunho direto de cada detalhe geográfico ou como parecer sobre a Ceia."
+        }
+      ],
+      "reflection": "A multidão fez esforço para reencontrar Jesus, mas ele perguntou, em efeito, o que esperavam receber desse reencontro. Pedro tampouco declara ter resolvido toda a dificuldade; ele diz que encontrou em Jesus palavras que dão vida. Entre exigir outra prova e fingir que não temos perguntas, há espaço para uma confiança que leva a sério a palavra e ainda admite onde precisa aprender.",
+      "tension": "Jesus não ignora a fome e também não aceita ser reduzido a fornecedor de benefícios ou rei imposto por aclamação. A dificuldade do ensino revela quem quer controlar o doador e quem está disposto a receber a vida como ele a oferece.",
+      "learning": "Alimentar alguém e confiar no Filho não competem entre si. Jesus ensina a acolher a provisão com gratidão e a olhar para além da própria vantagem, recebendo sua entrega com fé, permanecendo nele e esperando a ressurreição.",
+      "applications": [
+        "Separe uma refeição ou ajuda concreta para alguém que precise e ofereça-a sem exigir adesão religiosa ou retorno.",
+        "Releia os versos 26–29 e escreva o que você espera de Jesus quando ora. Transforme um pedido legítimo em conversa honesta sobre o motivo pelo qual busca o Senhor.",
+        "Leia os versos 60–69 com alguém de confiança. Cada pessoa pode nomear uma pergunta difícil e uma palavra de Jesus que a ajuda a permanecer, sem pressionar por resposta imediata."
+      ],
+      "prayer": "Pai, ensina-nos a ouvir tua palavra e a receber Jesus sem tentar controlá-lo. Espírito Santo, dá-nos vida e perseverança. Que reconheçamos o alimento como dom e que nos lembremos de quem tem fome. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "43:6",
+        "edition": "ONBV",
+        "thesis": "Jesus atende a fome da multidão e se revela como o pão vivo, entregue em favor do mundo; sua palavra chama a crer, permanecer e esperar a ressurreição.",
+        "summary": "A refeição junto ao mar satisfaz a multidão, mas o sinal não entrega Jesus ao projeto de quem quer fazê-lo rei à força. Na travessia, os discípulos o reconhecem pela sua palavra. Em Cafarnaum, Jesus move a conversa do alimento perecível para a dádiva do Pai que permanece. Ele se identifica como o pão, liga fé à vida presente e futura, e fala de sua carne entregue. A palavra difícil divide os discípulos: muitos partem, Pedro confessa, e Jesus explica que até entre os Doze há quem o entregue.",
+        "reading_method": "Na primeira leitura, anote como cada grupo reage aos sinais e às palavras de Jesus. Compare os versos 35, 40 e 54, observando o que recebem os que vêm, os que creem e os que comem. Depois leia 60–71 e pergunte o que diferencia pertencer externamente de permanecer em confiança.",
+        "movements": [
+          {
+            "title": "Pão para todos, sem coroa imposta",
+            "start": 1,
+            "end": 15,
+            "explanation": "A fome recebe resposta concreta, com gratidão e sobra. A multidão reconhece algo profético, mas a proposta de fazê-lo rei força uma identidade que Jesus recusa."
+          },
+          {
+            "title": "O encontro no mar",
+            "start": 16,
+            "end": 21,
+            "explanation": "No escuro e sob vento, os discípulos veem Jesus aproximar-se, mas só sua palavra torna a presença reconhecível e acolhida."
+          },
+          {
+            "title": "Por que vocês me procuram?",
+            "start": 22,
+            "end": 34,
+            "explanation": "A pergunta sobre a chegada de Jesus abre espaço para falar do desejo que move a multidão. O Pai, não Moisés, é quem dá o verdadeiro pão."
+          },
+          {
+            "title": "Quem vem recebe vida",
+            "start": 35,
+            "end": 51,
+            "explanation": "Jesus reúne vir e crer, insiste na iniciativa do Pai e promete ressurreição. O pão logo se identifica com sua própria carne entregue em favor do mundo."
+          },
+          {
+            "title": "Comer, beber e permanecer",
+            "start": 52,
+            "end": 59,
+            "explanation": "A linguagem mais intensa exige que se enfrente o escândalo da entrega. Comer e beber estão ligados a permanecer em Jesus, em vez de apenas aprovar seu ensino."
+          },
+          {
+            "title": "Quem quer permanecer?",
+            "start": 60,
+            "end": 71,
+            "explanation": "O ensino divide os discípulos, e Jesus remete a vida ao Espírito. A confissão de Pedro contrasta com a saída de muitos e com a notícia de futura traição."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "A Páscoa abre o horizonte do Êxodo sem transformar a refeição numa descrição de ritual pascal."
+          },
+          {
+            "verse": 15,
+            "insight": "Reconhecer um profeta não dá à multidão poder para impor a Jesus seu próprio projeto de reinado."
+          },
+          {
+            "verse": 35,
+            "insight": "O paralelismo entre vir e crer orienta a leitura das imagens de fome e sede."
+          },
+          {
+            "verse": 56,
+            "insight": "A linguagem da alimentação tem como resultado declarado uma relação de permanência mútua."
+          },
+          {
+            "verse": 63,
+            "insight": "Dar vida pertence ao Espírito; o verso não cancela a entrega da carne anunciada anteriormente."
+          }
+        ],
+        "biblical_theology": "Êxodo 16 fornece a memória do povo alimentado no deserto, e Isaías 54 ajuda a entender a esperança de ser ensinado pelo Senhor. Jesus não trata essas dádivas como erro: mostra que apontam para a iniciativa viva do Pai. A promessa de ensinar conduz à escuta do Filho; a provisão chega ao ápice na entrega dele e na ressurreição prometida para o último dia.",
+        "doctrines": [
+          {
+            "title": "O Filho enviado oferece a si mesmo",
+            "verse": 51,
+            "teaching": "O pão que vivifica não é apenas um conjunto de ideias. É o Filho que vem do Pai, assume a realidade da carne e entrega a si mesmo em favor do mundo.",
+            "limit": "A linguagem da entrega não promete imunidade a todo sofrimento nem permite reduzir a salvação a subsistência material."
+          },
+          {
+            "title": "A graça precede a fé",
+            "verse": 44,
+            "teaching": "A possibilidade de vir ao Filho é recebida da iniciativa do Pai. O ensino de Deus convida à confiança, e Jesus promete acolher quem vem (37).",
+            "limit": "A relação exata entre atração, liberdade e perseverança precisa ser tratada com outros textos; não se ganha mérito por responder."
+          },
+          {
+            "title": "Comunhão real pela fé",
+            "verse": 56,
+            "teaching": "Comer e beber apontam para receber o Filho que se entregou e permanecer nele. A linguagem tem ressonância eucarística para muitas tradições, enquanto o discurso inteiro insiste na fé.",
+            "limit": "Não confundir a imagem com comer carne humana nem supor que a execução de um rito substitua a confiança em Cristo."
+          },
+          {
+            "title": "Vida no presente e no último dia",
+            "verse": 54,
+            "teaching": "O texto reúne vida eterna já recebida e ressurreição futura. A promessa não termina em uma sensação agora nem adia todo o seu efeito para além da sepultura.",
+            "limit": "O capítulo não oferece data para o último dia nem nega a mortalidade presente do cristão."
+          }
+        ],
+        "interpretive_care": "Os interlocutores caracterizados pelo narrador participam de cenas específicas de confronto; não use a oposição para depreciar o judaísmo. Não imponha uma única explicação sacramental como se João 6 resolvesse todas as discussões cristãs da Ceia. Respeite a ligação interna entre crer (35–47), receber a carne entregue (51–58) e o Espírito que vivifica (63).",
+        "questions": [
+          "Que diferença o capítulo estabelece entre receber o pão, compreender o sinal e confiar em quem o deu?",
+          "Como a iniciativa do Pai nos versos 37, 44 e 45 trata nossa tendência de medir a fé como desempenho pessoal?",
+          "O que Pedro faz com uma palavra difícil, e como sua resposta pode ajudar quem tem perguntas sem fingir que já encontrou todas as respostas?"
+        ],
+        "exercise": "Faça uma tabela com quatro linhas: a multidão após o pão, os discípulos no barco, os que deixam Jesus e Pedro. Anote em cada linha o que viram, ouviram e fizeram. Em seguida, escolha um gesto concreto de gratidão ou perseverança para os próximos dois dias.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus atravessa o mar da Galileia, também chamado de mar de Tiberíades.",
+            "interpretation": "Os dois nomes designam o mesmo lago. A travessia introduz uma mudança de cenário e antecipa o papel do lago nas cenas seguintes.",
+            "limit": "A rota exata da primeira travessia não é necessária para compreender o capítulo."
+          },
+          {
+            "verse": 2,
+            "observation": "Uma multidão segue Jesus por ter visto seus sinais entre os doentes.",
+            "interpretation": "Os sinais despertam interesse e levam pessoas à presença de Jesus. O discurso perguntará se essa atração resulta em confiança ou só na busca por outro benefício.",
+            "limit": "A motivação inicial da multidão não descreve o coração de cada pessoa."
+          },
+          {
+            "verse": 3,
+            "observation": "Jesus sobe ao monte e se assenta com os discípulos.",
+            "interpretation": "O versículo coloca os discípulos perto de Jesus antes que a multidão se torne o centro da cena. O monte também contribui para a atmosfera de recordação do Êxodo.",
+            "limit": "O narrador não identifica este monte com o Sinai."
+          },
+          {
+            "verse": 4,
+            "observation": "O narrador faz questão de situar a cena perto da Páscoa.",
+            "interpretation": "A proximidade da festa convida a lembrar a libertação do Egito quando surgem pão, mar e maná. A referência ajuda a entender mais que a data.",
+            "limit": "A refeição no monte não é descrita como uma celebração ritual da Páscoa."
+          },
+          {
+            "verse": 5,
+            "observation": "Ao ver a multidão, Jesus pergunta a Filipe onde comprar pão.",
+            "interpretation": "A pergunta inclui o discípulo na consideração de uma necessidade material real. Jesus não começa desprezando a fome para depois falar de vida eterna.",
+            "limit": "O verso não apresenta a compra de pão como única resposta possível."
+          },
+          {
+            "verse": 6,
+            "observation": "O narrador diz que Jesus testava Filipe e sabia o que faria.",
+            "interpretation": "O leitor recebe um conhecimento que o discípulo ainda não tem. A pergunta prepara aprendizado, não serve para Jesus descobrir uma informação ausente.",
+            "limit": "O texto não autoriza líderes a criar dificuldades artificiais para provar a fé alheia."
+          },
+          {
+            "verse": 7,
+            "observation": "Filipe calcula que nem duzentos denários bastariam para dar um pedaço a cada pessoa.",
+            "interpretation": "O cálculo dá escala ao problema. A resposta razoável de Filipe mostra a distância entre os recursos imaginados e a alimentação de todos.",
+            "limit": "Não há conversão exata do valor em reais nem indicação de que fazer contas seja falta de fé."
+          },
+          {
+            "verse": 8,
+            "observation": "André, identificado como irmão de Simão Pedro, toma a palavra.",
+            "interpretation": "O diálogo não fica restrito a Filipe. André passa dos recursos que não podem ser comprados para aquilo que de fato está presente.",
+            "limit": "A fala de André sozinha ainda não resolve a necessidade."
+          },
+          {
+            "verse": 9,
+            "observation": "André identifica um rapaz com cinco pães de cevada e dois peixes, mas pergunta se isso adianta.",
+            "interpretation": "A pequena quantidade prepara o contraste com o resultado. O pão de cevada aproxima a cena da multiplicação narrada no ministério de Eliseu.",
+            "limit": "João não relata o nome do rapaz, sua reação nem uma promessa de retorno financeiro por sua participação."
+          },
+          {
+            "verse": 10,
+            "observation": "Jesus pede que todos se sentem; o narrador menciona grama e cerca de cinco mil homens.",
+            "interpretation": "O pedido organiza a multidão antes da distribuição. O número indicado se refere aos homens contados, e dá medida da abundância que o relato vai mostrar.",
+            "limit": "O total de pessoas presentes não pode ser calculado com precisão."
+          },
+          {
+            "verse": 11,
+            "observation": "Jesus toma os pães, agradece e distribui pão e peixe até todos se satisfazerem.",
+            "interpretation": "O agradecimento situa o alimento como dom. Para ler corretamente o discurso posterior, importa lembrar que a necessidade física foi de fato atendida e não tratada como ilusão.",
+            "limit": "O gesto antecipa temas do discurso sem, por si só, estabelecer todas as palavras de uma liturgia."
+          },
+          {
+            "verse": 12,
+            "observation": "Depois da refeição, Jesus manda recolher os fragmentos para que nada se perca.",
+            "interpretation": "A abundância não justifica desperdício. A ordem também ecoa mais adiante, quando Jesus fala de não perder os que o Pai lhe deu, embora sejam objetos diferentes.",
+            "limit": "A ligação verbal não torna cada pedaço de pão um símbolo individual de uma pessoa."
+          },
+          {
+            "verse": 13,
+            "observation": "Doze cestos de fragmentos mostram quanto restou dos pães.",
+            "interpretation": "A sobra manifesta provisão mais ampla que a necessidade imediata. A diferença entre cinco pães e doze cestos dá força ao relato sem explicação mecânica.",
+            "limit": "O narrador não dá uma chave obrigatória para interpretar o número doze."
+          },
+          {
+            "verse": 14,
+            "observation": "Ao ver o sinal, a multidão identifica Jesus com o profeta esperado.",
+            "interpretation": "A expectativa profética ajuda a explicar como o sinal é recebido. No verso seguinte aparece o limite desse reconhecimento: querer impor a Jesus uma função desenhada pela multidão.",
+            "limit": "Não é preciso negar todo acerto no título para reconhecer que a resposta da multidão é parcial."
+          },
+          {
+            "verse": 15,
+            "observation": "Jesus percebe a tentativa de fazê-lo rei pela força e volta sozinho ao monte.",
+            "interpretation": "A retirada recusa que a identidade e a missão de Jesus sejam definidas pelo entusiasmo de uma multidão. Sua autoridade não nasce de ser capturado pelo projeto de outros.",
+            "limit": "O episódio não nega o reinado de Jesus; ele recusa esta forma de impô-lo."
+          },
+          {
+            "verse": 16,
+            "observation": "Ao anoitecer, os discípulos descem até a margem.",
+            "interpretation": "A cena muda da multidão alimentada para os discípulos expostos ao risco da travessia. O marcador de tempo prepara a dificuldade de ver e de reconhecer quem vem.",
+            "limit": "O verso não diz por que os discípulos desceram naquele momento."
+          },
+          {
+            "verse": 17,
+            "observation": "Eles partem rumo a Cafarnaum, no escuro, sem Jesus no barco.",
+            "interpretation": "A direção será importante quando o povo for procurá-lo. A ausência descrita é temporária e prepara a aproximação que os discípulos não esperavam.",
+            "limit": "A escuridão literal pode contribuir para a atmosfera sem precisar ser transformada em código alegórico."
+          },
+          {
+            "verse": 18,
+            "observation": "A ventania agita o lago enquanto os discípulos remam.",
+            "interpretation": "O perigo tem forma comum: água agitada e pessoas tentando atravessar. A narrativa não os critica por remar antes que Jesus apareça.",
+            "limit": "Não há motivo no texto para atribuir a ventania a uma falta dos discípulos."
+          },
+          {
+            "verse": 19,
+            "observation": "Já longe da margem, os discípulos veem Jesus andando sobre o mar e ficam assustados.",
+            "interpretation": "O espanto recai na aproximação inesperada, não só na tempestade. A ação lembra imagens bíblicas da autoridade de Deus sobre as águas.",
+            "limit": "João não narra aqui a tentativa de Pedro caminhar sobre a água, relatada em outro Evangelho."
+          },
+          {
+            "verse": 20,
+            "observation": "Jesus se identifica e os chama a não temer.",
+            "interpretation": "A palavra de Jesus permite reconhecer quem se aproxima. A identidade dita no meio do medo é central, mesmo sem decidir que a expressão funcione sozinha como citação direta do nome divino.",
+            "limit": "A cena não transforma o medo humano em culpa quando surge diante de um perigo real."
+          },
+          {
+            "verse": 21,
+            "observation": "Os discípulos recebem Jesus de boa vontade e chegam logo ao destino.",
+            "interpretation": "A resposta ao reconhecimento é acolhimento. A narrativa fecha a travessia com chegada, deixando para o dia seguinte a pergunta de quem não viu o que aconteceu.",
+            "limit": "O texto não obriga a decidir se o modo da chegada foi um milagre separado."
+          },
+          {
+            "verse": 22,
+            "observation": "No dia seguinte, a multidão tenta entender a ausência de Jesus depois da partida dos discípulos.",
+            "interpretation": "Os leitores conhecem a travessia que a multidão não viu. A diferença de informação prepara uma pergunta legítima, mas que não chega ao centro da missão de Jesus.",
+            "limit": "A perplexidade logística não deve ser confundida automaticamente com incredulidade deliberada."
+          },
+          {
+            "verse": 23,
+            "observation": "Barcos de Tiberíades chegam perto do local da refeição, que o narrador recorda pelo agradecimento de Jesus.",
+            "interpretation": "A lembrança poderia focalizar somente quanto o povo comeu. O narrador destaca o gesto de agradecimento, dando à procura seguinte uma moldura de dom recebido.",
+            "limit": "O texto não fornece uma lista completa dos trajetos dos barcos."
+          },
+          {
+            "verse": 24,
+            "observation": "Sem encontrar Jesus ou os discípulos, as pessoas embarcam para procurá-lo em Cafarnaum.",
+            "interpretation": "Elas se mobilizam para encontrar Jesus. O esforço de procurá-lo depende, porém, de expectativas que o diálogo vai expor.",
+            "limit": "Procurar fisicamente Jesus não é ainda o mesmo que vir a ele na fé descrita no verso 35."
+          },
+          {
+            "verse": 25,
+            "observation": "Ao encontrá-lo, as pessoas perguntam como ele chegou.",
+            "interpretation": "A pergunta retoma a informação que falta à multidão. Jesus deslocará a conversa do modo de atravessar para o motivo pelo qual o procuram.",
+            "limit": "Não é necessário repreender a curiosidade em si; Jesus está respondendo a uma questão mais profunda."
+          },
+          {
+            "verse": 26,
+            "observation": "Jesus confronta a procura motivada pela refeição, sem compreensão do sinal.",
+            "interpretation": "Ele distingue ficar satisfeito de perceber o que a provisão revela sobre quem a deu. A crítica não desfaz a compaixão que a refeição demonstrou.",
+            "limit": "Não use o verso para desqualificar quem procura ajuda por ter fome."
+          },
+          {
+            "verse": 27,
+            "observation": "Jesus contrapõe a comida perecível à que o Filho do Homem dá para a vida eterna.",
+            "interpretation": "Há uma tensão deliberada: buscar o que permanece é urgente, mas é o Filho quem o dá, com a autoridade do Pai. Vida não é produto comprado pelo esforço.",
+            "limit": "O contraste não ordena abandonar o trabalho, a alimentação ou a responsabilidade cotidiana."
+          },
+          {
+            "verse": 28,
+            "observation": "Os interlocutores perguntam o que precisam fazer para agradar a Deus.",
+            "interpretation": "A pergunta traz hábitos de pensar em tarefas, que Jesus redireciona à confiança no enviado. Não é uma pergunta sem valor; revela como esperam chegar ao resultado.",
+            "limit": "Não atribua a todos os judeus a ideia de salvação comprada por obras."
+          },
+          {
+            "verse": 29,
+            "observation": "Jesus identifica a resposta desejada com crer naquele que Deus enviou.",
+            "interpretation": "O centro passa de uma lista de realizações para uma pessoa. A confiança que responde ao envio divino não é somar pontos nem negar a importância da obediência.",
+            "limit": "O verso não diz que a fé é mérito humano ou mero assentimento a uma informação."
+          },
+          {
+            "verse": 30,
+            "observation": "As pessoas pedem um sinal que justifique a fé e perguntam o que Jesus faz.",
+            "interpretation": "Depois da alimentação, o pedido revela um modo de adiar a confiança até que o sinal satisfaça um novo critério. O verso seguinte informa qual comparação fazem.",
+            "limit": "Pedir evidências não é sempre resistência; aqui a narrativa mostra pessoas que já receberam um sinal."
+          },
+          {
+            "verse": 31,
+            "observation": "Os interlocutores trazem o maná recebido no deserto para a conversa.",
+            "interpretation": "O pão se torna argumento baseado nas Escrituras. A lembrança da provisão é pertinente, mas Jesus vai corrigir quem dá o pão e o que ele oferece agora.",
+            "limit": "A fórmula recorda a tradição do maná; não é necessário atribuí-la com exclusividade a uma única frase bíblica."
+          },
+          {
+            "verse": 32,
+            "observation": "Jesus corrige a atribuição a Moisés e identifica o Pai como quem oferece o verdadeiro pão.",
+            "interpretation": "O contraste é entre confundir mediador com doador e perceber a dádiva de Deus. O tempo presente da oferta faz a conversa avançar do passado para o encontro atual.",
+            "limit": "Verdadeiro não significa que o maná tenha sido fraude ou alimento imaginário."
+          },
+          {
+            "verse": 33,
+            "observation": "O pão de Deus é descrito como aquele que desce do céu e vivifica o mundo.",
+            "interpretation": "O pão começa a ser compreendido como presença pessoal, e seu alcance já não cabe na lembrança de um único acampamento. O verso 35 vai declarar a identidade diretamente.",
+            "limit": "A extensão ao mundo não afirma que todas as pessoas respondam da mesma maneira."
+          },
+          {
+            "verse": 34,
+            "observation": "A multidão pede esse pão de maneira contínua.",
+            "interpretation": "O pedido é honesto em seus termos, mas ainda precisa ser reorientado para Jesus em vez de para uma provisão repetida. Lembra a dinâmica da conversa sobre água em João 4.",
+            "limit": "A fala não documenta uma confissão explícita de fé da multidão."
+          },
+          {
+            "verse": 35,
+            "observation": "Jesus se declara o pão da vida e aproxima vir a ele de crer nele.",
+            "interpretation": "O paralelismo oferece uma chave para a imagem do alimento. Fome e sede expressam a insuficiência que Jesus responde, sem reduzir sua vida a uma sensação passageira.",
+            "limit": "Não é promessa de nunca mais experimentar fome material, luto ou angústia."
+          },
+          {
+            "verse": 36,
+            "observation": "Jesus diz que as pessoas o viram sem chegar a crer.",
+            "interpretation": "O contraste entre visão e fé esclarece o limite da exigência de mais sinais. Ver apresenta uma ocasião de confiança, mas não a substitui.",
+            "limit": "O verso não afirma que sinais sejam inúteis para testemunhar sobre Jesus."
+          },
+          {
+            "verse": 37,
+            "observation": "Jesus relaciona os que o Pai lhe dá ao ato de vir e promete não rejeitar quem vem.",
+            "interpretation": "O texto une iniciativa de Deus e acolhimento por Jesus. Quem se aproxima não encontra uma porta arbitrariamente fechada; é essa segurança que a frase comunica no discurso.",
+            "limit": "O verso não responde sozinho a todas as questões sobre eleição, liberdade e perseverança."
+          },
+          {
+            "verse": 38,
+            "observation": "Jesus explica a descida do céu pela missão de fazer a vontade de quem o enviou.",
+            "interpretation": "Sua origem aparece junto do propósito, como em João 5:19–30. A unidade da missão evita imaginar Pai e Filho como vontades rivais competindo pelo mesmo povo.",
+            "limit": "O envio não exige negar a verdadeira humanidade de Jesus."
+          },
+          {
+            "verse": 39,
+            "observation": "A vontade do Pai é que Jesus não perca os que lhe deu e os ressuscite no último dia.",
+            "interpretation": "A preservação está orientada para a ressurreição, não só para alívio presente. O verbo perder lembra a preocupação com as sobras, agora aplicada de modo mais profundo a pessoas.",
+            "limit": "A afinidade verbal não permite igualar pessoas a objetos recolhidos."
+          },
+          {
+            "verse": 40,
+            "observation": "A vontade do Pai liga olhar para o Filho, crer, ter vida eterna e ressuscitar.",
+            "interpretation": "O verso explicita a amplitude do convite: todo aquele que olha com fé recebe vida. O último dia não apaga a promessa já feita no presente.",
+            "limit": "Não basta transformar o olhar em gesto físico ou separar o crer do Filho em quem se crê."
+          },
+          {
+            "verse": 41,
+            "observation": "Alguns interlocutores murmuram por causa da declaração de que Jesus é pão vindo do céu.",
+            "interpretation": "A reação ecoa a murmuração no deserto e mostra que a origem de Jesus se tornou o ponto de resistência. O eco confronta também o leitor que se reconhece nesse padrão.",
+            "limit": "O grupo em disputa não representa todo o povo judeu e a crítica não é étnica."
+          },
+          {
+            "verse": 42,
+            "observation": "Eles opõem a familiaridade com a família de Jesus a sua afirmação de origem celeste.",
+            "interpretation": "Conhecer laços familiares pode se tornar presunção de conhecer tudo sobre uma pessoa. João põe lado a lado a experiência humana visível e a reivindicação de que o Pai o enviou.",
+            "limit": "A objeção dos interlocutores não é a opinião final do narrador sobre quem Jesus é."
+          },
+          {
+            "verse": 43,
+            "observation": "Jesus pede que não murmurem entre si.",
+            "interpretation": "A resposta interrompe uma conversa fechada em torno das próprias certezas. A seguir ele apontará para a iniciativa e o ensino do Pai.",
+            "limit": "A repreensão não proíbe perguntar, examinar a Escritura ou pedir esclarecimento."
+          },
+          {
+            "verse": 44,
+            "observation": "Jesus afirma que ninguém vem sem que o Pai o atraia e promete ressurreição no último dia.",
+            "interpretation": "A fé não começa na suficiência humana: depende da iniciativa divina. A atração não perde de vista seu destino final, que é vida restaurada pelo Filho.",
+            "limit": "O versículo não descreve, em todos os seus detalhes, a forma da atração nem elimina a responsabilidade da resposta."
+          },
+          {
+            "verse": 45,
+            "observation": "Jesus lembra a promessa profética de que Deus ensinará e a liga a ouvir e aprender do Pai.",
+            "interpretation": "A imagem do ensino esclarece como o discurso descreve a atração: o Pai não é uma força anônima, mas aquele de quem se ouve e aprende para vir ao Filho.",
+            "limit": "A promessa não transforma toda informação religiosa recebida em fé automática."
+          },
+          {
+            "verse": 46,
+            "observation": "Somente quem vem de Deus viu o Pai.",
+            "interpretation": "Ninguém pode tratar o aprendizado divino como posse de acesso irrestrito ao Pai separado do Filho. Jesus reivindica conhecimento singular daquele que o enviou.",
+            "limit": "O verso não contradiz a realidade de Deus falar por meio dos Profetas."
+          },
+          {
+            "verse": 47,
+            "observation": "Jesus garante vida eterna a quem crê nele.",
+            "interpretation": "A declaração retorna em termos diretos depois do debate sobre origem e atração. A promessa fornece a chave para não separar o discurso do pão da confiança em Jesus.",
+            "limit": "Não se deve converter a certeza da promessa em segurança para desprezar a fé viva."
+          },
+          {
+            "verse": 48,
+            "observation": "Jesus repete o título pão da vida.",
+            "interpretation": "A repetição reúne o argumento antes de voltar ao maná. O título não depende de o público pedir outra refeição para começar a valer.",
+            "limit": "O verso não pede que o leitor identifique cada propriedade do pão com um atributo separado de Jesus."
+          },
+          {
+            "verse": 49,
+            "observation": "Os antepassados comeram o maná e mesmo assim morreram.",
+            "interpretation": "A morte deles mostra que a dádiva do deserto tinha alcance real, mas temporário. A comparação distingue a finalidade das dádivas sem insultar quem recebeu a primeira.",
+            "limit": "Não é uma declaração sobre o destino eterno de cada israelita."
+          },
+          {
+            "verse": 50,
+            "observation": "Jesus contrapõe ao maná um pão que desce do céu e comunica vida que a morte não encerra.",
+            "interpretation": "Comer caracteriza a apropriação pessoal do dom, não a simples observação do pão. A promessa mira o destino para além da morte física.",
+            "limit": "Não promete que os discípulos permaneçam biologicamente vivos para sempre nesta era."
+          },
+          {
+            "verse": 51,
+            "observation": "Jesus identifica sua carne entregue como o pão vivo em favor do mundo.",
+            "interpretation": "O discurso passa da origem celeste para a entrega concreta da vida de Jesus. A cruz é horizonte coerente da linguagem, que impede transformar o pão em pura ideia espiritual.",
+            "limit": "O verso não reduz a encarnação a uma aparência, nem trata a entrega como sacrifício que cada leitor precisa repetir."
+          },
+          {
+            "verse": 52,
+            "observation": "Os interlocutores discutem como Jesus pode dar sua carne para comer.",
+            "interpretation": "A reação mostra a dificuldade da imagem e prepara seu aprofundamento. Em João, o mal-entendido muitas vezes faz a conversa passar da primeira impressão ao centro da revelação.",
+            "limit": "Reconhecer a dificuldade não legitima caricaturar as pessoas da cena como incapazes de pensar."
+          },
+          {
+            "verse": 53,
+            "observation": "Jesus insiste que comer a carne e beber o sangue do Filho do Homem são necessários à vida.",
+            "interpretation": "A linguagem obriga a lidar com a entrega do próprio Jesus, não apenas admirar suas ideias. A referência ao sangue intensifica a dificuldade num contexto em que a Lei proibia seu consumo.",
+            "limit": "Não é instrução de canibalismo nem autorização para ingerir sangue."
+          },
+          {
+            "verse": 54,
+            "observation": "Quem come e bebe recebe vida eterna e a promessa de ressurreição.",
+            "interpretation": "A promessa coincide com a feita a quem crê no verso 40. A imagem, portanto, deve continuar ligada à fé no Filho que se entrega, ainda quando se reconheçam ecos da Ceia.",
+            "limit": "Não se deduz que a execução mecânica de um rito, sem fé, garanta vida eterna."
+          },
+          {
+            "verse": 55,
+            "observation": "A carne de Jesus é chamada verdadeira comida, e seu sangue verdadeira bebida.",
+            "interpretation": "A fala sustenta a realidade do alimento oferecido: Jesus mesmo em sua entrega, não um sinal disperso de seus atos. O adjetivo intensifica a confiança na suficiência do dom.",
+            "limit": "As diferenças cristãs sobre a presença na Ceia não se resolvem apenas por esta frase."
+          },
+          {
+            "verse": 56,
+            "observation": "Comer e beber são ligados à permanência mútua entre Jesus e a pessoa.",
+            "interpretation": "O resultado da participação não é uma experiência que acaba ao terminar uma refeição. A linguagem apresenta uma relação duradoura na qual a vida do discípulo depende de Cristo.",
+            "limit": "Permanência não significa fusão entre Jesus e o discípulo nem perda da individualidade."
+          },
+          {
+            "verse": 57,
+            "observation": "Jesus relaciona a vida que recebe do Pai à vida de quem se alimenta dele.",
+            "interpretation": "A frase desenha uma direção: do Pai ao Filho enviado e do Filho a quem dele se alimenta. A vida cristã continua recebida, não se torna autossuficiente depois do primeiro encontro.",
+            "limit": "A comparação não torna idênticas a relação eterna do Filho com o Pai e a relação da criatura com Cristo."
+          },
+          {
+            "verse": 58,
+            "observation": "Jesus fecha a comparação entre o pão verdadeiro e o maná recebido pelos antepassados.",
+            "interpretation": "O discurso volta ao ponto levantado pela multidão e redefine o que ela deve procurar: vida que não termina na próxima fome ou na sepultura.",
+            "limit": "A conclusão não autoriza desprezar a história de Israel que deu linguagem à promessa."
+          },
+          {
+            "verse": 59,
+            "observation": "O narrador situa a fala na sinagoga de Cafarnaum.",
+            "interpretation": "O local retorna ao destino procurado pela multidão. A observação ancora o discurso em ambiente público de ensino e faz transição para a resposta dos discípulos.",
+            "limit": "O verso não registra outros detalhes da reunião ou de quem estava presente."
+          },
+          {
+            "verse": 60,
+            "observation": "Mesmo entre os discípulos há quem considere a palavra muito difícil de aceitar.",
+            "interpretation": "O problema não é apresentado apenas como falta de informação. O ensino exige que seguidores revisem ideias já feitas sobre o que esperam de Jesus.",
+            "limit": "O grupo de discípulos aqui é mais amplo que os Doze; a narrativa fará a distinção."
+          },
+          {
+            "verse": 61,
+            "observation": "Jesus percebe a murmuração e pergunta se o ensino os perturba.",
+            "interpretation": "A pergunta traz a reação implícita para o diálogo. O movimento de murmurar não é mais atribuído apenas aos que de início contestavam Jesus.",
+            "limit": "O verso permite reconhecer desconforto sem tratar qualquer pergunta sincera como deserção."
+          },
+          {
+            "verse": 62,
+            "observation": "Jesus pergunta como reagiriam ao ver o Filho do Homem voltar para onde estava antes.",
+            "interpretation": "O possível espanto do retorno completa a afirmação da origem celeste. A missão de Jesus não pode ser entendida de modo suficiente pela aparência imediata que os ouvintes conhecem.",
+            "limit": "A referência aponta para sua elevação sem fornecer aqui todos os detalhes da ascensão."
+          },
+          {
+            "verse": 63,
+            "observation": "O Espírito dá vida, e as palavras de Jesus são apresentadas como espírito e vida.",
+            "interpretation": "A vida não nasce de mãos humanas tentando dominar o sinal ou a linguagem. O contraste recusa uma recepção que prescinda do Espírito; não desmente a entrega da carne de Jesus afirmada no verso 51.",
+            "limit": "Não leia como condenação do corpo, negação da encarnação ou rejeição sumária de toda leitura ligada à Ceia."
+          },
+          {
+            "verse": 64,
+            "observation": "O narrador distingue pessoas que não creem e aquele que trairia Jesus.",
+            "interpretation": "Jesus não é surpreendido pela profundidade da recusa, ainda que esteja olhando para seguidores externos. A crise revela que proximidade social e fé não são sinônimos.",
+            "limit": "A presciência de Jesus, aqui, não constitui explicação de que ele tenha provocado a traição."
+          },
+          {
+            "verse": 65,
+            "observation": "Jesus retoma a necessidade de o Pai conceder que alguém venha a ele.",
+            "interpretation": "Repetir a iniciativa divina diante do conflito impede atribuir a fé a capacidade ou superioridade pessoal. Ao mesmo tempo, o próximo verso narra a saída humana sem fingir que ela não importa.",
+            "limit": "Não aplique o princípio para desencorajar alguém que deseja ouvir e se aproximar."
+          },
+          {
+            "verse": 66,
+            "observation": "Muitos discípulos voltam atrás e deixam de caminhar com Jesus.",
+            "interpretation": "A fase de entusiasmo pelos sinais não garante permanência. O capítulo deixa a ruptura aparecer, sem converter a adesão em obrigação mantida à força.",
+            "limit": "O narrador registra a partida, não o destino posterior de cada pessoa que saiu."
+          },
+          {
+            "verse": 67,
+            "observation": "Jesus pergunta aos Doze se também desejam ir embora.",
+            "interpretation": "A pergunta singulariza a resposta dos mais próximos. Jesus não diminui a exigência do ensino para preservar o tamanho do grupo.",
+            "limit": "Os Doze não recebem imunidade moral pela proximidade de sua função."
+          },
+          {
+            "verse": 68,
+            "observation": "Pedro responde perguntando a quem iriam e aponta as palavras de vida eterna de Jesus.",
+            "interpretation": "A fé de Pedro não consiste em ter solucionado cada dificuldade levantada pelo discurso. Ele identifica onde encontrou a palavra que dá vida e permanece.",
+            "limit": "A resposta não ensina que abandonar uma liderança humana seja equivalente a abandonar Jesus."
+          },
+          {
+            "verse": 69,
+            "observation": "Pedro associa crer e saber; na ONBV, ele chama Jesus de ‘o Santo Filho de Deus’.",
+            "interpretation": "A confiança tem objeto definido: aquele que pertence singularmente a Deus. Conhecer, aqui, não aparece como distanciamento neutro de quem já ouviu sua palavra.",
+            "limit": "Há variantes antigas na formulação do título; o estudo acompanha a edição ONBV sem depender da variante para o argumento."
+          },
+          {
+            "verse": 70,
+            "observation": "Jesus recorda sua escolha dos Doze e chama um deles de ‘um diabo’, a expressão forte que a ONBV conserva.",
+            "interpretation": "A confissão representativa de Pedro não apaga a resposta individual de cada um. Ter sido escolhido para o círculo apostólico não permite presumir fidelidade interior.",
+            "limit": "A palavra dura não autoriza diagnósticos espirituais sobre toda pessoa que discorda ou deixa um grupo."
+          },
+          {
+            "verse": 71,
+            "observation": "O narrador identifica Judas Iscariotes como aquele que entregaria Jesus.",
+            "interpretation": "A nota orienta o leitor para um desenvolvimento posterior do enredo e encerra o capítulo com contraste: estar perto de Jesus externamente não equivale a permanecer fiel.",
+            "limit": "João não fornece aqui uma explicação exaustiva dos motivos de Judas."
+          }
+        ]
+      }
+    }
+  }
+]
