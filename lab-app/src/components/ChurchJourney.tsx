@@ -9,6 +9,11 @@ type RegistryPlace={city:string;state?:string};
 type RegistryChurch=RegistryPlace&{trade:string;legal:string};
 const clean=(value:string)=>value.trim().replace(/\s+/g," ");
 const keyOf=(value:string)=>clean(value).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+function matchingCity(hits:ChurchHit[],city:string,state?:string){
+ const target=keyOf(city),uf=keyOf(state??"");
+ return (Array.isArray(hits)?hits:[]).filter(hit=>typeof hit.city==="string"&&keyOf(hit.city)===target&&
+  (!uf||(typeof hit.state==="string"&&keyOf(hit.state)===uf)));
+}
 function directoryTerm(name:string,city:string){
  return clean(clean(name).slice(0,Math.max(2,99-clean(city).length))+" "+clean(city));
 }
@@ -41,11 +46,10 @@ export function ChurchJourney({onClose,onChanged,onSkip=onClose,onSupport,initia
   finally{inflight.current=false;setBusy(false)}
  }
  function clearResults(){setResults(undefined);select(undefined);setError("")}
- async function find(churchName:string,churchCity:string){
+ async function find(churchName:string,churchCity:string,state?:string){
   setResults(undefined);select(undefined);
   const hits=await cup<ChurchHit[]>("church_find",{name:directoryTerm(churchName,churchCity)});
-  const targetCity=keyOf(churchCity);
-  setResults((Array.isArray(hits)?hits:[]).filter(hit=>typeof hit.city==="string"&&keyOf(hit.city).includes(targetCity)));
+  setResults(matchingCity(hits,churchCity,state));
  }
  const validLabel=clean(label).length>=2&&!/[@\p{Cc}]/u.test(label);
  const searchReady=clean(name).length>=2&&clean(city).length>=2;
@@ -96,13 +100,12 @@ export function ChurchJourney({onClose,onChanged,onSkip=onClose,onSupport,initia
         const match=await lookup<RegistryChurch>("cnpj",cnpj);
         const fullName=clean(match.trade||match.legal||""),locality=clean(match.city||"");
         if(fullName.length<2||locality.length<2)throw Error("O CNPJ não retornou nome e cidade para a busca.");
-        setName(fullName);setCity(locality);await find(fullName,locality);
+        setName(fullName);setCity(locality);await find(fullName,locality,match.state);
         const legal=clean(match.legal||"");
         if(legal.length>=2&&keyOf(legal)!==keyOf(fullName)){
          // Prefer the trade name as the visible query; merge matches under the legal name.
          const alt=await cup<ChurchHit[]>("church_find",{name:directoryTerm(legal,locality)});
-         const cityKey=keyOf(locality);
-         const found=(Array.isArray(alt)?alt:[]).filter(hit=>typeof hit.city==="string"&&keyOf(hit.city).includes(cityKey));
+         const found=matchingCity(alt,locality,match.state);
          setResults(current=>Array.from(new Map([...(current??[]),...found].map(hit=>[hit.id,hit])).values()));
         }
        })}>Consultar CNPJ</button>

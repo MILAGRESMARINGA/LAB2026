@@ -9,6 +9,7 @@ vi.mock("../src/features/cup",()=>({cup}));
 vi.mock("../src/lib/supabase",()=>({supabase:{functions:{invoke}}}));
 
 const iglesia={id:"12345678-0000-4000-8000-000000000001",name:"Igreja Modelo",city:"Maringá",state:"PR",neighborhood:"Centro"};
+const novaMaringa={...iglesia,id:"outra-igreja",city:"Nova Maringá",state:"MT"};
 const options=()=>({onClose:vi.fn(),onChanged:vi.fn(),onSkip:vi.fn(),onSupport:vi.fn()});
 let host:HTMLDivElement,root:ReturnType<typeof createRoot>;
 beforeEach(()=>{
@@ -36,13 +37,15 @@ async function find(name="Igreja Modelo",city="Maringá"){
 }
 describe("entrada voluntária na igreja pela tela real do LABGAME",()=>{
  it("busca como leitor normal por nome e cidade sem pedir CNPJ ou CEP; exige aceite explícito, não vínculo automático",async()=>{
-  cup.mockResolvedValueOnce([iglesia,{...iglesia,id:"longe",city:"Curitiba"}]).mockResolvedValueOnce({});
+  cup.mockResolvedValueOnce([novaMaringa,iglesia,{...iglesia,id:"longe",city:"Curitiba"}]).mockResolvedValueOnce({});
   const props=await open();
   expect(host.querySelector<HTMLElement>("#church-alternate-lookups")?.hidden).toBe(true);
   expect(button("Buscar igreja").disabled).toBe(true);
   await find("  Igreja Modelo  ","Maringa");
   expect(cup.mock.calls).toEqual([["church_find",{name:"Igreja Modelo Maringa"}]]);
   expect(host.textContent).not.toContain("Curitiba");
+  expect(host.textContent).not.toContain("Nova Maringá");
+  expect(host.textContent).toContain("Centro · Maringá · PR");
   const result=host.querySelector<HTMLButtonElement>('article button')!;
   await act(()=>result.click());
   expect(cup).toHaveBeenCalledTimes(1);
@@ -72,7 +75,7 @@ describe("entrada voluntária na igreja pela tela real do LABGAME",()=>{
  it("CEP preenche apenas a cidade, e CNPJ busca no diretório sem chamar criação",async()=>{
   invoke.mockResolvedValueOnce({data:{city:"Maringá",state:"PR"}})
    .mockResolvedValueOnce({data:{trade:"Igreja Modelo",legal:"Associação Modelo",city:"Maringá",state:"PR"}});
-  cup.mockResolvedValueOnce([iglesia]).mockResolvedValueOnce([iglesia]);
+  cup.mockResolvedValueOnce([novaMaringa,iglesia]).mockResolvedValueOnce([novaMaringa,iglesia]);
   await open();
   await click("Tenho o CNPJ ou CEP (opcional)");
   await change("CEP","00000-001");
@@ -86,5 +89,15 @@ describe("entrada voluntária na igreja pela tela real do LABGAME",()=>{
   ]);
   expect(cup.mock.calls.map(([action])=>action)).toEqual(["church_find","church_find"]);
   expect(host.querySelectorAll("article")).toHaveLength(1);
+  expect(host.textContent).not.toContain("Nova Maringá");
+ });
+ it("não troca Nova Maringá por Maringá e não cria vínculo ao mostrar o resultado",async()=>{
+  cup.mockResolvedValueOnce([iglesia,novaMaringa]);
+  await open();
+  await find("Igreja Modelo","  Nova  Maringa ");
+  expect(host.querySelectorAll("article")).toHaveLength(1);
+  expect(host.querySelector("article")?.textContent).toContain("Nova Maringá · MT");
+  expect(cup.mock.calls).toEqual([["church_find",{name:"Igreja Modelo Nova Maringa"}]]);
+  expect(button("Continuar sem vincular igreja")).toBeDefined();
  });
 });
