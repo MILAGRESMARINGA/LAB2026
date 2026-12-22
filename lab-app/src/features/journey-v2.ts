@@ -8,18 +8,21 @@ import type {GCLeagueEntry,GCGroupSummary,LabRankingEntry} from "./lab-game";
  * - lab_v2_release_controls gates the PostgreSQL RPC (default OFF).
  * Do not add V2 to navigation until migrations, staging E2E and opt-in migration.
  */
+export const historicalSoloEnabled=import.meta.env.VITE_LAB_HISTORICAL_SOLO_READY==="true";
 export type JourneyV2Length=365|366;
 export type JourneyV2Status="active"|"failed"|"completed";
 export type JourneyV2State={
  run_id:string;
  status:JourneyV2Status;
  plan_length:JourneyV2Length;
+ plan_key?:"historica-2027-v1"|"legacy-v2";
  stage:number|null;
  activated_at:string|null;
  completed_at:string|null;
  next_eligible_at:string|null;
  normal_deadline_at:string|null;
  grace_deadline_at:string|null;
+ rescue_deadline_at?:string|null;
  run_xp:number;
  reading_xp?:number;
  cycle_bonus_xp?:number;
@@ -38,7 +41,7 @@ export type JourneyV2State={
 export type JourneyV2Chapter={day_number:number;slot:number;chapter_id:string};
 
 export function assertV2ClientEnabled():void{
- if(import.meta.env.VITE_LAB_V2_READY!=="true")
+ if(import.meta.env.VITE_LAB_V2_READY!=="true"&&!historicalSoloEnabled)
   throw Error("A Jornada V2 está em homologação e ainda não foi liberada neste aplicativo.");
  if(!supabase)throw Error("Serviço da Jornada indisponível.");
 }
@@ -55,7 +58,7 @@ function validLength(days:number):JourneyV2Length{
  if(days!==365&&days!==366)throw Error("Plano inválido.");
  return days;
 }
-async function requestV2(rpc:string,args:Record<string,string|number>):Promise<JourneyV2State>{
+async function requestV2(rpc:string,args:Record<string,string|number|boolean>):Promise<JourneyV2State>{
  assertV2ClientEnabled();
  const {data,error}=await supabase!.rpc(rpc,args);
  if(error)throw error;
@@ -67,7 +70,8 @@ async function requestV2(rpc:string,args:Record<string,string|number>):Promise<J
 }
 
 /** User must explicitly choose and activate a 365/366 plan after eligibility checks. */
-export function startJourneyV2(days:JourneyV2Length){
+export function startJourneyV2(days:JourneyV2Length,replaceLegacy=false){
+ if(historicalSoloEnabled)return requestV2("lab_v2_start_historical",{p_replace_legacy:Boolean(replaceLegacy)});
  return requestV2("lab_v2_start",{p_plan_length:validLength(days)});
 }
 /** Reads server-authoritative timestamps; never calculates a deadline to commit to SQL. */
@@ -95,8 +99,15 @@ export function confirmJourneyV2Chapter(runId:string,stage:number,chapterId:stri
  });
 }
 /** Read-only canonical reference; the server is the source of truth for progression. */
-export async function getJourneyV2Chapters(days:JourneyV2Length,stage:number):Promise<JourneyV2Chapter[]>{
+export async function getJourneyV2Chapters(days:JourneyV2Length,stage:number,runId?:string):Promise<JourneyV2Chapter[]>{
  assertV2ClientEnabled();
+ if(historicalSoloEnabled&&runId){
+  const {data,error}=await supabase!.rpc("lab_my_v2_plan_day",{p_run:validRunId(runId),p_day:validStage(stage)});
+  if(error)throw error;
+  const ordered=(data??[]) as JourneyV2Chapter[];
+  if(ordered.length<1||ordered.length>4)throw Error("Etapa não encontrada no plano confirmado pelo servidor.");
+  return ordered;
+ }
  const {data,error}=await supabase!.from("lab_v2_plan_chapters")
   .select("day_number,slot,chapter_id")
   .eq("plan_length",validLength(days))

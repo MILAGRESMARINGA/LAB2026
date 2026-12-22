@@ -1,0 +1,73 @@
+[
+  {
+    "id": 1,
+    "title": "Criação e promessa",
+    "marks": [
+      "01/01 · Gênesis 1",
+      "08/01 · Gênesis 12"
+    ],
+    "body": "Da criação e da ruptura à promessa feita a Abraão. A família de Jacó chega ao Egito; o fim de Gênesis prepara Êxodo."
+  },
+  {
+    "id": 2,
+    "title": "Egito, Sinai e deserto",
+    "marks": [
+      "02/02 · Êxodo 12",
+      "06/02 · Êxodo 19"
+    ],
+    "body": "A Páscoa marca a saída. No Sinai, Deus faz aliança com o povo; Levítico trata da vida santa e Números narra a caminhada."
+  },
+  {
+    "id": 3,
+    "title": "Canaã, juízes e Samuel",
+    "marks": [
+      "04/04 · Josué 3",
+      "26/04 · Rute 1"
+    ],
+    "body": "Deuteronômio prepara a nova geração; Josué atravessa o Jordão. Rute se passa no tempo dos juízes e sua genealogia chega a Davi."
+  },
+  {
+    "id": 4,
+    "title": "Saul, Davi e Salomão",
+    "marks": [
+      "28/05 · 2 Samuel 7 + 1 Crônicas 17"
+    ],
+    "body": "Ao retomar acontecimentos de Samuel, Crônicas acrescenta outra perspectiva, com atenção à linhagem de Davi e ao culto. O templo marca o reinado de Salomão."
+  },
+  {
+    "id": 5,
+    "title": "Reinos divididos e Assíria",
+    "marks": [
+      "10/07 · divisão",
+      "28/08 · queda de Samaria"
+    ],
+    "body": "Israel é o Norte, com capital em Samaria durante boa parte da monarquia; Judá é o Sul, com capital em Jerusalém. Elias, Eliseu e os profetas entram nesse cenário."
+  },
+  {
+    "id": 6,
+    "title": "Judá, Babilônia e exílio",
+    "marks": [
+      "18/10 · 2 Reis 25 + Jeremias 39"
+    ],
+    "body": "Jerusalém cai após deportações anteriores. Lamentações dá voz à perda; Ezequiel e Daniel mostram perspectivas do exílio."
+  },
+  {
+    "id": 7,
+    "title": "Consolo e retorno sob a Pérsia",
+    "marks": [
+      "24/11 · Isaías 40",
+      "01/12 · Esdras 1"
+    ],
+    "body": "Isaías anuncia consolo e nomeia Ciro. Esdras, Ageu e Zacarias se cruzam na reconstrução do templo. Ester se passa na Pérsia; Neemias volta aos muros de Jerusalém."
+  },
+  {
+    "id": 8,
+    "title": "Jesus, Igreja e nova criação",
+    "marks": [
+      "22/08 · Lucas 24",
+      "23/08 · Atos 1",
+      "31/12 · Apocalipse 21-22"
+    ],
+    "body": "A trilha do Novo Testamento corre em paralelo: os Evangelhos apresentam Jesus, Atos continua a narrativa, as cartas acompanham a Igreja e Apocalipse encerra com a nova criação."
+  }
+]

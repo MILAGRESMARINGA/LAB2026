@@ -74,7 +74,10 @@ it("opens contextual verse tools, preserves the study text, and reviews a select
  await click('[aria-label="Opções do versículo 1"]');
  await clickText("Exegese do versículo");
  expect(host.querySelector("blockquote")?.textContent).toBe("No princípio Deus criou os céus e a terra.");
+ expect(host.querySelector("dialog")?.textContent).not.toContain("H7225");
+ await click("dialog .reader-study-tabs button:nth-child(2)");
  expect(host.querySelector("dialog")?.textContent).toContain("H7225");
+ expect(host.querySelector("dialog")?.textContent).not.toContain("Comentário exegético");
  await click("dialog .reader-study-tabs button:last-child");
  expect(host.querySelector("dialog")?.textContent).toContain("João 1:1–5");
  await click('[aria-label="Fechar estudo"]');

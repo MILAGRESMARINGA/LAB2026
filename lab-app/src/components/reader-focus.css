@@ -1,0 +1,156 @@
+/* A single grid for the reader. Keep optional tools quieter than the text. */
+.game-app.is-journey-screen .game-content:has(.journey-reader) {
+  padding: max(6px, env(safe-area-inset-top)) max(14px, env(safe-area-inset-right))
+    max(8px, env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
+}
+.game-app.is-journey-screen .game-content :is(.journey-viewport,.lesson-screen):has(.journey-reader) {
+  max-width: 46rem;
+  margin-inline: auto;
+}
+.game-app .journey-reading-bar {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex: none;
+  flex-wrap: wrap;
+}
+.game-app .journey-reading-bar .journey-reading-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 4px 9px;
+  margin: 0;
+  font-size: .875rem;
+}
+.game-app .journey-reading-bar .journey-timer {
+  gap: 6px;
+  padding: 3px 8px;
+  margin: 0 0 0 auto;
+  background: transparent;
+  border: 0;
+}
+.game-app .journey-reading-bar .journey-timer svg { width: 16px; height: 16px; }
+.game-app .journey-reading-bar .journey-timer-label { font-size: .75rem; color: var(--subtle); }
+.game-app .journey-reading-bar .journey-timer strong { font-size: 1rem; }
+.game-app .journey-chapter-menu summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: fit-content;
+  line-height: 1.2;
+  padding: 0 6px;
+}
+.game-app .journey-chapter-menu summary::before { content: "▸"; }
+.game-app .journey-chapter-menu[open] summary::before { content: "▾"; }
+.game-app .journey-reader .bible-reader-header.journey-chapter-heading {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  padding: 0;
+  column-gap: 8px;
+  border: 0;
+}
+.game-app .journey-chapter-heading h2 {
+  color: var(--ink);
+  font-size: clamp(1.2rem, 5vw, 1.55rem);
+  line-height: 1.2;
+  font-weight: 780;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 0 4px;
+  overflow-wrap: anywhere;
+}
+.game-app .journey-chapter-heading h2 svg { flex: 0 0 auto; }
+.game-app .journey-reader :is(.journey-type-button,.reader-study-tools .reader-study-tool,.reader-study-tools .daily-bread-trigger,.reader-study-tools .reader-voice button) {
+  min-width: 0;
+  min-height: 44px;
+  border: 1px solid color-mix(in srgb,var(--ink) 24%,transparent);
+  border-radius: 10px;
+  color: var(--ink);
+  background: var(--panel);
+  padding: 4px 6px;
+  font: 650 .82rem/1.1 system-ui,sans-serif;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.game-app .journey-reader .bible-reader-header .journey-type-button {
+  min-width: 44px;
+  font-size: 1rem;
+}
+.game-app .journey-reader .reader-study-tools {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(64px, 1fr));
+  gap: 6px;
+  align-items: stretch;
+  padding: 4px 0 8px;
+}
+.game-app .journey-reader .reader-study-tools .reader-voice {
+  order: -1;
+  align-items: stretch;
+  min-width: 0;
+  gap: 4px;
+}
+.game-app .journey-reader .reader-study-tools .reader-voice:has(:is(button:nth-child(2),small)) { grid-column: 1 / -1; }
+.game-app .journey-reader .reader-study-tools .reader-voice button { flex: 1; }
+.game-app .journey-reader .reader-study-tools .reader-voice small { color: var(--subtle); }
+.game-app .journey-reader .reader-study-tools button[aria-pressed=true] { background: #d0ec94; color: #263d22; }
+.game-app .journey-reader .reader-study-tools svg { flex-shrink: 0; width: 15px; height: 15px; }
+@media (max-width: 380px) {
+  .game-app .journey-reader .reader-study-tools button { gap: 3px; font-size: .75rem; }
+  .game-app .journey-reader .reader-study-tools button svg { width: 13px; height: 13px; }
+}
+.game-app .game-content .bible-reader.journey-reader .bible-verse-scroll {
+  flex: 1 0 9rem;
+  padding: 12px clamp(12px, 4vw, 28px);
+  border: 1px solid color-mix(in srgb,var(--ink) 18%,transparent);
+  border-radius: 14px;
+  line-height: 1.62;
+}
+.game-app .journey-reader .reader-confirm { width: 100%; }
+.game-app .journey-reader .reader-scroll-hint {
+  justify-content: center;
+  font-size: .875rem;
+  margin: 2px 0 0;
+  padding: 6px 0;
+}
+.game-app .journey-reader .journey-panorama-offer {
+  background: var(--panel);
+  color: var(--ink);
+  border-color: color-mix(in srgb,var(--ink) 20%,transparent);
+}
+.game-app .journey-reader .journey-panorama-offer small { color: var(--subtle); }
+.game-app .journey-reader .journey-panorama-offer .journey-panorama-skip { color: var(--ink); }
+.game-app .journey-reader .reader-options .reader-font-controls {
+  margin: 0 0 10px;
+}
+.game-app .journey-reader .reader-options .reader-font-controls span { color: inherit; }
+@media (max-height: 530px) and (orientation: landscape) {
+  .game-app .journey-reader .reader-scroll-hint { display: none; }
+}
+.game-app .journey-reader .bible-verse-scroll .journey-panorama-offer {
+  font: .9rem/1.3 system-ui,sans-serif;
+  margin-bottom: 4px;
+}
+html[data-theme] .game-app .journey-reader .reader-study-tools .reader-voice button:first-child {
+  color: var(--ink);
+  background: color-mix(in srgb,var(--ink) 7%,var(--panel));
+  border-color: color-mix(in srgb,var(--ink) 24%,transparent);
+}
+.game-app .journey-reading-bar {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+}
+.game-app .journey-reading-bar .journey-reading-back { justify-self: start; }
+@media (max-width: 360px) {
+  .game-app .journey-reading-bar { gap: 4px; }
+  .game-app .journey-reading-bar .journey-reading-back { font-size: .8rem; padding-inline: 6px; }
+  .game-app .journey-reading-bar .journey-timer { padding-inline: 4px; }
+}
+@media (max-width:380px) {
+ .game-app .journey-reader .reader-study-tools .daily-bread-trigger svg {display:none}
+}

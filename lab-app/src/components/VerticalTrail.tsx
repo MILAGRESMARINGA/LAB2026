@@ -1,4 +1,4 @@
-import {useId,useState,type ComponentPropsWithoutRef} from "react";
+import {useId,useState,type ComponentPropsWithoutRef,type ReactNode} from "react";
 import {BookOpen,Check,CheckCircle2,ChevronDown,LockKeyhole} from "lucide-react";
 import type {GameDay} from "../domain/game-plan";
 import {weekWindow} from "../domain/journey-atlas";
@@ -21,6 +21,7 @@ type Props={
  preview?:boolean;
  timedRules?:boolean;
  readLabel?:string;
+ contextAction?:ReactNode;
 };
 
 function TrailButton(props:ComponentPropsWithoutRef<"button">){
@@ -40,7 +41,7 @@ function references(item:GameDay){
  return item.chapters.map(ch=>ch.book+" "+ch.chapter).join(" · ");
 }
 
-export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRead,onReread,completedMessage,timing,simple,preview,timedRules,readLabel}:Props){
+export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRead,onReread,completedMessage,timing,simple,preview,timedRules,readLabel,contextAction}:Props){
  const [pastDay,setPastDay]=useState<number|null>(null);
  const pastDaySelect=useId();
  const current=plan[stage-1];
@@ -56,7 +57,8 @@ export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRea
  const notice=completedMessage||(completedStages>=plan.length?"Plano concluído.":complete?"Etapa concluída. Aguarde a próxima liberação.":"Aguarde a liberação da leitura.");
  return <section className="vertical-trail" aria-label="Trilha de leitura">
   <div className="vt-today">
-   <span className="vt-eyebrow">Semana {week} · Dia {stage} de {plan.length}</span>
+   {contextAction?<div className="vt-context-heading"><span className="vt-eyebrow">Semana {week} · Dia {stage} de {plan.length}</span>{contextAction}</div>
+    :<span className="vt-eyebrow">Semana {week} · Dia {stage} de {plan.length}</span>}
    <h2>Leitura de hoje</h2>
    <p className="vt-references">{references(current)}</p>
    {canRead?<TrailButton className="vt-read" data-testid="trail-read" onClick={onRead}>

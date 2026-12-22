@@ -111,7 +111,7 @@ export function StudyReadingSelection({signedIn,includeV2,runId,planLength,layer
   {!open&&submitted.length>0&&v2Day!==null&&planLength&&<details>
    <summary>Aprofundar esta seleção</summary>
    <StudyGeneratorPanel enabled journeyDay={v2Day} layer={layer} resolveChapterRefs={async()=>{
-    const stage=await getJourneyV2Chapters(planLength,v2Day);
+    const stage=await getJourneyV2Chapters(planLength,v2Day,runId??undefined);
     return stage.map(chapter=>chapter.chapter_id).filter(id=>submittedIds.includes(id));
    }}/>
   </details>}

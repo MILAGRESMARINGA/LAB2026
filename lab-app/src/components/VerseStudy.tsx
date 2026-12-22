@@ -9,7 +9,7 @@ import type {DailyBread} from "../../supabase/functions/study-generate/daily-bre
 import {ExegeticalComment} from "./DailyBread";
 import "./reader-study-tools.css";
 
-export type VerseStudySection="exegesis"|"connections";
+export type VerseStudySection="exegesis"|"connections"|"lexicon";
 type VerseText={number:number;text:string};
 
 export function VerseStudy({chapterId,verses,edition,onClose,initialSection}: {
@@ -18,7 +18,6 @@ export function VerseStudy({chapterId,verses,edition,onClose,initialSection}: {
  const {book,chapter}=bibleReferenceById(chapterId);
  const [index,setIndex]=useState(0);
  const [section,setSection]=useState(initialSection);
- const [strongOpen,setStrongOpen]=useState(false);
  const [saved,setSaved]=useState<DailyBread|null>(null);
  useEffect(()=>{
   if(edition!=="ONBV")return;
@@ -40,11 +39,11 @@ export function VerseStudy({chapterId,verses,edition,onClose,initialSection}: {
    <blockquote className="verse-study-text" lang={edition==="KJV"?"en":"pt-BR"}>{verse.text}</blockquote>
    <div className="reader-study-tabs" role="group" aria-label="Seção do estudo por versículo">
     <button type="button" aria-pressed={section==="exegesis"} onClick={()=>setSection("exegesis")}>Exegese</button>
+    <button type="button" aria-pressed={section==="lexicon"} onClick={()=>setSection("lexicon")}>Léxico Strong</button>
     <button type="button" aria-pressed={section==="connections"} onClick={()=>setSection("connections")}>Referências cruzadas</button>
    </div>
-   {section==="exegesis"?<>
-    <div className="reader-study-sections"><details open={editorialStrong||undefined} onToggle={event=>setStrongOpen(event.currentTarget.open)}>
-     <summary>Léxico Strong</summary>
+   {section==="lexicon"?<section aria-label="Termos do versículo">
+     <h3>Léxico Strong</h3>
      {editorialStrong?<><p>Termos hebraicos selecionados para Gênesis 1:1.</p>
       <dl className="verse-strong-list">{GENESIS_1_1_STRONG.map(term=><div key={term.code}>
        <dt><span>{term.code}</span> <bdi lang="he">{term.lemma}</bdi> · {term.transliteration}</dt>
@@ -53,12 +52,10 @@ export function VerseStudy({chapterId,verses,edition,onClose,initialSection}: {
       <p className="reader-attribution">Dados lexicais <a href="https://github.com/STEPBible/STEPBible-Data" target="_blank" rel="noreferrer">STEPBible, Tyndale House</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>. Notas de contexto em português do LABGAME. <a href="https://classic.net.bible.org/bible.php?book=Gen&amp;chapter=1" target="_blank" rel="noreferrer">NET Bible, notas em Gênesis 1:1–4</a>.</p>
      </>:!STRONG_READER_READY?<p>Os termos deste versículo ainda aguardam publicação.</p>:
      !sameCoordinates?<p>Para consultar a coordenada Strong, abra este versículo na King James pelas opções de leitura.</p>:
-     strongOpen&&<StrongLexiconTerms key={verse.number} chapterId={chapterId} verse={verse.number}/>}
-    </details></div>
-    <section><h3>{detailed?"Comentário exegético":"Observação introdutória"}</h3>
+     <StrongLexiconTerms key={verse.number} chapterId={chapterId} verse={verse.number}/>}
+   </section>:section==="exegesis"?<section><h3>{detailed?"Comentário exegético":"Observação introdutória"}</h3>
      {detailed?<ExegeticalComment comment={detailed}/>:<p>{comment??"O comentário deste versículo ainda está em preparação."}</p>}
-    </section>
-   </>:<section>
+    </section>:<section>
     <h3>Conexões da passagem</h3>
     {connections.length?<ul className="verse-study-connections">{connections.map(connection=>{
      const reference=bibleReferenceById(connection.chapterId);

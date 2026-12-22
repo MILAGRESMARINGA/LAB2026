@@ -1,0 +1,80 @@
+.game-app .historical-context-trigger {
+ display:inline-flex; align-items:center; justify-content:center; gap:7px;
+ color:var(--ink); background:transparent; border:1px solid var(--edge);
+ border-radius:10px; font:650 .875rem/1.2 system-ui,sans-serif;
+ min-height:44px; min-width:44px; padding:6px 10px; cursor:pointer;
+}
+.game-app .historical-context-trigger svg { width:18px; height:18px; flex:none; }
+.game-app .historical-context-trigger:hover { background:var(--tint); }
+.game-app .vt-context-heading {
+ display:flex; justify-content:space-between; align-items:center;
+ gap:4px 12px; flex-wrap:wrap; margin:0;
+}
+.game-app .home-map-context {
+ width:min(100%,880px); margin:0 auto 6px; text-align:right;
+}
+.game-app .historical-context-dialog {
+ box-sizing:border-box; width:min(480px,calc(100% - 28px));
+ max-height:min(84dvh,calc(100% - 28px)); overflow:auto; overscroll-behavior:contain;
+ padding:clamp(16px,5vw,24px); margin:auto; border:1px solid var(--edge);
+ border-radius:20px; background:var(--panel); color:var(--ink);
+ font:1rem/1.55 system-ui,sans-serif; text-align:left;
+}
+.game-app .historical-context-dialog::backdrop { background:#081a24bc; }
+.game-app .historical-context-dialog header { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.game-app .historical-context-dialog header p { margin:0; color:var(--subtle); }
+.game-app .historical-context-dialog h2 { margin:6px 0 10px; font-size:1.45rem; color:var(--ink); line-height:1.25; }
+.game-app .historical-context-dialog p { color:var(--ink); }
+.game-app .historical-context-dialog dl { border-top:1px solid var(--edge); margin:14px 0; padding-top:10px; }
+.game-app .historical-context-dialog dl div { display:flex; flex-wrap:wrap; gap:3px 8px; margin:3px 0; }
+.game-app .historical-context-dialog dt { font-weight:750; }
+.game-app .historical-context-dialog dt::after { content:":"; }
+.game-app .historical-context-dialog dd { margin:0; }
+.game-app .historical-context-dialog .historical-context-x {
+ display:grid; place-items:center; min-width:44px; min-height:44px;
+ color:var(--ink); background:transparent; border:1px solid var(--edge); border-radius:10px; cursor:pointer;
+}
+.game-app .historical-context-dialog .historical-context-back { font-size:.875rem; min-height:44px; margin:0; }
+@media(max-width:380px) {
+ .game-app .historical-context-trigger { font-size:.8rem; padding-inline:7px; }
+ .game-app .vt-context-heading { column-gap:5px; }
+}
+
+@media (max-width:380px) {
+ .game-app .vt-context-heading .vt-eyebrow {font-size:.72rem;letter-spacing:.04em;}
+}
+.game-app .historical-context-trigger {
+ background:var(--tint); border-color:color-mix(in srgb,var(--ink) 30%,transparent);
+}
+.game-app .historical-context-dialog h2:focus {outline:none;}
+.game-app .historical-context-dialog :is(.historical-guide-launch,.historical-guide-back) {
+ display:inline-flex; align-items:center; gap:7px; min-height:44px; font-size:.875rem;
+ margin:0 8px 8px 0;
+}
+.game-app .historical-context-dialog .historical-guide-note {color:var(--subtle);margin:8px 0 12px;}
+.game-app .historical-guide-list {margin:8px 0 18px; padding-inline-start:1.45rem;}
+.game-app .historical-guide-list > li {padding:10px 4px 12px; border-top:1px solid var(--edge);}
+.game-app .historical-guide-list > li::marker {color:var(--accent);font-weight:800;}
+.game-app .historical-guide-list h3 {margin:0 0 5px;font-size:1.03rem;line-height:1.35;}
+.game-app .historical-guide-list ul {list-style:none;padding:0;margin:0 0 5px;font-size:.86rem;color:var(--accent);font-weight:700;}
+.game-app .historical-guide-list p {margin:0;font-size:.92rem;}
+.game-app .historical-context-dialog .historical-block-range {
+ margin:0 0 12px; color:var(--subtle); font-size:.86rem; font-weight:650;
+}
+.game-app .historical-day-context {
+ padding:12px; border-radius:12px; border:1px solid var(--edge); background:var(--tint);
+}
+.game-app .historical-day-context h3 {font-size:.98rem;margin:10px 0 2px;}
+.game-app .historical-day-context p {margin:0 0 5px;}
+.game-app .historical-day-context .eyebrow {letter-spacing:.04em;color:var(--accent);}
+.game-app .historical-block-details {border-top:1px solid var(--edge);margin:8px 0;padding-top:3px;}
+.game-app .historical-block-details summary {font-size:.93rem;font-weight:750;cursor:pointer;display:flex;align-items:center;gap:7px;min-height:44px;}
+.game-app .historical-block-details summary::before {content:"▸";}
+.game-app .historical-block-details[open] summary::before {content:"▾";}
+.game-app .historical-block-details p {margin:3px 0 8px;}
+.game-app .historical-context-dialog header {position:sticky;top:0;z-index:1;background:var(--panel);}
+.game-app .historical-block-select {display:grid;gap:5px;font-size:.86rem;margin:8px 0 12px;}
+.game-app .historical-block-select select {
+ width:100%; min-height:44px;color:var(--ink);background:var(--panel);border:1px solid var(--edge);
+ border-radius:10px;padding:6px 8px;font:inherit;
+}

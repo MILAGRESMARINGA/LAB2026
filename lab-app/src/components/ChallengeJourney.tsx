@@ -2,6 +2,8 @@ import type {BibleProjectResource} from "../domain/bibleproject";
 import type {GameDay} from "../domain/game-plan";
 import type {LabGameState} from "../features/lab-game";
 import {JourneyHome} from "./JourneyHome";
+import {NativeHistoricalContext} from "./NativeHistoricalContext";
+import {historicalSoloEnabled} from "../features/journey-v2";
 import {parseJourneyTime,useJourneyNow,useRefreshAtJourneyTime,type JourneyTiming} from "./JourneyTimer";
 type Props={plan:ReadonlyArray<GameDay>;game:LabGameState|null;totalXP:number;preview?:boolean;onVideo?:(resource:BibleProjectResource,book:string)=>void;onStart:()=>void;onStudyUnlocked?:(day:number)=>void;onUpgrade?:()=>void;onRestart?:()=>void;onExploreBible?:()=>void;onStageBoundary?:()=>Promise<void>};
 export function ChallengeJourney({plan,game,preview=false,onStart,onUpgrade,onRestart,onVideo,onStageBoundary,onStudyUnlocked}:Props){
@@ -19,7 +21,7 @@ export function ChallengeJourney({plan,game,preview=false,onStart,onUpgrade,onRe
   ?"Atualize a jornada para carregar a etapa disponível."
   :timing?.kind==="wait"?"Etapa concluída.":"Concluído. Próxima etapa amanhã.";
  return <section className="journey-clean journey-viewport" aria-label="Jornada de leitura">
-  <JourneyHome preview={preview} onStudyUnlocked={onStudyUnlocked} onVideo={onVideo} stage={current} completedStages={game?.completed_days??0} chapters={[]} plan={plan} onRead={onStart} readingAvailable={!done&&!expired} completedMessage={notice} timing={timing}/>
+  <JourneyHome contextAction={!preview&&historicalSoloEnabled?<NativeHistoricalContext/>:undefined} preview={preview} onStudyUnlocked={onStudyUnlocked} onVideo={onVideo} stage={current} completedStages={game?.completed_days??0} chapters={[]} plan={plan} onRead={onStart} readingAvailable={!done&&!expired} completedMessage={notice} timing={timing}/>
 
   {expired&&onStageBoundary&&<button type="button" className="secondary-cta" onClick={()=>void onStageBoundary()}>Atualizar jornada</button>}
   {game?.finished&&onRestart&&<button className="secondary-cta" onClick={onRestart}>INICIAR NOVO CICLO</button>}

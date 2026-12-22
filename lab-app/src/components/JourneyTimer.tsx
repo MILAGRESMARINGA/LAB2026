@@ -2,7 +2,7 @@ import {useEffect,useMemo,useRef,useState} from "react";
 import {Clock3} from "lucide-react";
 import "./journey-timer.css";
 
-export type JourneyTiming={kind:"wait"|"reading"|"grace";remainingMs:number};
+export type JourneyTiming={kind:"wait"|"reading"|"grace"|"rescue";remainingMs:number};
 
 export function parseJourneyTime(iso?:string|null):number|null{
  const result=iso?Date.parse(iso):NaN;
@@ -46,15 +46,15 @@ export function formatJourneyDuration(ms:number){
  return {elapsed,spoken};
 }
 
-const labels={wait:"Próxima etapa em",reading:"Tempo para concluir a leitura",grace:"Carência para concluir a leitura"};
+const labels={wait:"Próxima etapa em",reading:"Tempo para concluir a leitura",grace:"Carência para concluir a leitura",rescue:"Prazo de recuperação com vida"};
 
-export function JourneyTimer({timing}:{timing:JourneyTiming}){
+export function JourneyTimer({timing,compact=false}:{timing:JourneyTiming;compact?:boolean}){
  const label=labels[timing.kind];
  const duration=formatJourneyDuration(timing.remainingMs);
  return <div className="journey-timer" data-kind={timing.kind}>
   <Clock3 size={21} aria-hidden="true"/>
   <span>
-   <span className="journey-timer-label" aria-hidden="true">{label}</span>
+   <span className="journey-timer-label" aria-hidden="true">{compact?{wait:"Próxima etapa",reading:"Tempo restante",grace:"Carência",rescue:"Recuperação"}[timing.kind]:label}</span>
    <strong role="timer" aria-label={label+" "+duration.spoken}>{duration.elapsed}</strong>
   </span>
  </div>;

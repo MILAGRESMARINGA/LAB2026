@@ -118,7 +118,7 @@ function Study({study,editorial,mode}:{study:DailyBreadContent;editorial?:boolea
  </article>;
 }
 
-export function DailyBread({chapterId,onStudyVerses}: {chapterId:string;onStudyVerses?:()=>void}){
+export function DailyBread({chapterId,compact=false,onStudyVerses}: {chapterId:string;compact?:boolean;onStudyVerses?:()=>void}){
  const reference=bibleReferenceById(chapterId);
  const title=`Pão Diário · ${reference.book} ${reference.chapter}`;
  const [open,setOpen]=useState(false);
@@ -143,8 +143,8 @@ export function DailyBread({chapterId,onStudyVerses}: {chapterId:string;onStudyV
   setAttempt(previous=>previous+1);
  }
  return <>
-  <button type="button" className="daily-bread-trigger" onClick={()=>{retry();setMode("exposition");setOpen(true)}}>
-   <BookOpen size={16} aria-hidden="true"/> Estudo do capítulo
+  <button type="button" className="daily-bread-trigger" aria-label="Pão Diário do capítulo" onClick={()=>{retry();setMode("exposition");setOpen(true)}}>
+   <BookOpen size={16} aria-hidden="true"/> {compact?"Pão Diário":"Pão Diário do capítulo"}
   </button>
   <StudyReadingScreen title={title} eyebrow="Estudo do capítulo" backLabel="Voltar à leitura" open={open} onClose={()=>setOpen(false)}>
    {onStudyVerses&&<button type="button" className="reader-study-tool chapter-study-verse-link" onClick={()=>{setOpen(false);onStudyVerses()}}>Abrir exegese no texto bíblico</button>}

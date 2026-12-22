@@ -7,7 +7,7 @@ import {JourneyHome} from '../src/components/JourneyHome';
 import {createGamePlan} from '../src/domain/game-plan';
 import {activateJourneyV2,beginJourneyV2Chapter,confirmJourneyV2Chapter} from '../src/features/journey-v2';
 const fixtures=vi.hoisted(()=>({game:{run_id:'test-run',status:'active',stage:1,plan_length:365,completed_at:null,normal_deadline_at:'2026-10-24T12:00:00Z',grace_deadline_at:'2026-10-24T18:00:00Z',server_at:'2026-10-23T12:00:00Z',completed_stages:0,remaining_lives_this_month:3,run_xp:0},chapters:[{chapter_id:'1:1'},{chapter_id:'19:1'},{chapter_id:'43:1'}]}));
-vi.mock('../src/features/journey-v2',()=>({loadLatestJourneyV2:vi.fn(async()=>fixtures.game),getJourneyV2Chapters:vi.fn(async()=>fixtures.chapters),getJourneyV2Checks:vi.fn(async()=>[]),activateJourneyV2:vi.fn(),startJourneyV2:vi.fn(),beginJourneyV2Chapter:vi.fn(),confirmJourneyV2Chapter:vi.fn()}));
+vi.mock('../src/features/journey-v2',()=>({historicalSoloEnabled:false,loadLatestJourneyV2:vi.fn(async()=>fixtures.game),getJourneyV2Chapters:vi.fn(async()=>fixtures.chapters),getJourneyV2Checks:vi.fn(async()=>[]),activateJourneyV2:vi.fn(),startJourneyV2:vi.fn(),beginJourneyV2Chapter:vi.fn(),confirmJourneyV2Chapter:vi.fn()}));
 vi.mock('../src/components/BibleReader',()=>({BibleReader:({chapterId,onOpen,onConfirm}:{chapterId:string;onOpen?:unknown;onConfirm?:unknown})=>React.createElement('article',{'data-testid':'reader','data-track':String(Boolean(onOpen||onConfirm))},chapterId)}));
 vi.mock('../src/components/JourneyScene3D',()=>({JourneyScene3D:()=>React.createElement('div',{'data-testid':'scene3d-mock'})}));
 describe('Fluxo direto da Jornada',()=>{
