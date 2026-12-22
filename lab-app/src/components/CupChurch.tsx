@@ -255,7 +255,7 @@ export function CupChurch({onChange,initialTab="church",initialGroup}:{onChange:
     <option value="remove">Remover da igreja</option>
    </select></label>}</>;
  }
- if(registering)return <ChurchJourney onClose={()=>setRegistering(false)} onChanged={()=>{setRevision(n=>n+1);onChange()}} onOpen={id=>{setRegistering(false);setFocusedGroup(id);setTab("groups")}}/>;
+ if(registering)return <ChurchJourney onClose={()=>setRegistering(false)} onChanged={()=>{setRevision(n=>n+1);onChange()}}/>;
  const navigation=<label>Igreja e grupos de leitura
   <select value={tab} onChange={e=>{setTab(e.target.value);setFocusedGroup(undefined);setFilter("");setError("");setNotice("")}}>
    <option value="church">Minha igreja</option>

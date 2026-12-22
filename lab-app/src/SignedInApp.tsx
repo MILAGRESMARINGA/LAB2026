@@ -201,7 +201,10 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
 
  const [openingGroup,setOpeningGroup]=useState<string>();
  const [intro,setIntro]=useState<"ask"|"church">();
- const [introError,setIntroError]=useState("");
+ const finishChurchIntro=(next:Tab)=>{
+  setIntro(undefined);goTab(next);
+  void readingCommunity("registry_dismiss_intro").catch(()=>undefined);
+ };
  useEffect(()=>{let live=true;setIntro(undefined);
   const linked=hasCupInvite();
   void readingCommunity<boolean>("registry_intro").then(async show=>{
@@ -212,8 +215,9 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
  if(!passwordRecoveryMode&&intro)return <div data-theme={theme} className="game-app"><main className="game-content">
  {intro==="ask"?<section className="cup community-card"><h1>Você frequenta ou é membro de uma igreja?</h1><div className="community-actions">
  <button className="cup-primary" onClick={()=>setIntro("church")}>Sim</button>
- <button onClick={()=>void readingCommunity("registry_dismiss_intro").then(()=>setIntro(undefined)).catch(()=>setIntroError("Tente novamente."))}>Não</button></div>{introError&&<p role="alert">{introError}</p>}</section>
- :<ChurchJourney onChanged={()=>refreshCommunity(n=>n+1)} onClose={()=>{setIntro(undefined);goTab("groups")}} onOpen={id=>{setOpeningGroup(id);setIntro(undefined);goTab("groups")}}/>}</main></div>;
+ <button type="button" onClick={()=>finishChurchIntro("journey")}>Continuar sem vincular</button></div></section>
+ :<ChurchJourney initialName={displayName==="Leitor LAB"?"":displayName} onChanged={()=>refreshCommunity(n=>n+1)}
+   onClose={()=>setIntro("ask")} onSkip={()=>finishChurchIntro("journey")} onSupport={()=>finishChurchIntro("support")}/> }</main></div>;
  if(passwordRecoveryMode&&user)return <div className="password-recovery-mask">
    <form className="password-recovery-modal" aria-label="Criar nova senha" onSubmit={e=>{e.preventDefault();void changePassword()}}>
     <span className="eyebrow">SEGURANÇA DA CONTA</span>

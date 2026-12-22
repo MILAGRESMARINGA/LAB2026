@@ -264,7 +264,7 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingG
   finally{setBusy(false)}
  }
 
- if(churchFlow)return <ChurchJourney onChanged={onChanged} onClose={()=>{setChurchFlow(false);showCreation(false)}} onOpen={id=>{setChurchFlow(false);openGroup(id)}}/>;
+ if(churchFlow)return <ChurchJourney onChanged={onChanged} onClose={()=>{setChurchFlow(false);showCreation(false)}} onSkip={()=>{setChurchFlow(false);showCreation(false);onRead()}}/>;
  if(creating&&home)return <CreateReadingGroup onLink={()=>setChurchFlow(true)} church={home.church} onCreated={onChanged} onOpen={openGroup} onBack={()=>showCreation(false)}/>;
  if(selected&&!group&&!error)return <p className="groups-workspace" role="status">Abrindo grupo…</p>;
  if(group?.can_invite)return <GroupLeaderDashboard key={group.id} group={group} revision={revision} onBack={back} onChanged={onChanged}/>;
