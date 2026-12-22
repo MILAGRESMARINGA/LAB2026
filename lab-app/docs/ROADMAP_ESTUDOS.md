@@ -44,7 +44,8 @@ Encontros completos incluídos nesta versão da biblioteca:
 - [x] Dia 3: Gênesis 3, Salmo 3 e João 3; a exposição de Gênesis 3 complementa o estudo editorial anterior.
 - [x] Dia 4: Gênesis 4–5, Salmo 4 e João 4 publicados, com 120 comentários. Em Gênesis 5, só foi acrescentada a exposição à base editorial já publicada.
 - [x] Dia 5: Gênesis 6–7, Salmo 5 e João 5 publicados; 105 comentários conferidos na ONBV. Total: 5 dias, 17 capítulos e 443 comentários.
-- [ ] Dias 6 e 7: fechar a primeira semana, com validação e publicação por etapa.
+- [x] Dia 6: Gênesis 8–9, Salmo 6 e João 6 publicados; 132 comentários conferidos na ONBV. Total: 6 dias, 21 capítulos e 575 comentários.
+- [ ] Dia 7: fechar a primeira semana, com validação e publicação por etapa.
 - [ ] Etapas seguintes: avançar pela ordem da Jornada Histórica, mantendo as ferramentas por versículo separadas dos encontros de formação.
 - [ ] Avaliar busca assistida apenas com conteúdo próprio ou material com direitos confirmados; revisão editorial continua obrigatória.
 
