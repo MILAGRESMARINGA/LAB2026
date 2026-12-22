@@ -42,7 +42,8 @@ Encontros completos incluídos nesta versão da biblioteca:
 - [x] Dia 1: exposições integrais de Gênesis 1, Salmo 1 e João 1 no Pão Diário do capítulo.
 - [x] Dia 2: Gênesis 2, Salmo 2 e João 2, com exposição, aplicações e comentários de todos os versículos.
 - [x] Dia 3: Gênesis 3, Salmo 3 e João 3; a exposição de Gênesis 3 complementa o estudo editorial anterior.
-- [ ] Dias 4 a 7: completar uma etapa por vez; validar referências, capítulos e disponibilidade.
+- [x] Dia 4: Gênesis 4–5, Salmo 4 e João 4 publicados, com 120 comentários. Em Gênesis 5, só foi acrescentada a exposição à base editorial já publicada.
+- [ ] Dias 5 a 7: completar uma etapa por vez; validar referências, capítulos e disponibilidade.
 - [ ] Etapas seguintes: avançar pela ordem da Jornada Histórica, mantendo as ferramentas por versículo separadas dos encontros de formação.
 - [ ] Avaliar busca assistida apenas com conteúdo próprio ou material com direitos confirmados; revisão editorial continua obrigatória.
 
