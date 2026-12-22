@@ -20,7 +20,7 @@ it("navega por Grupos e sai apenas da turma, com confirmação e sem voltar à t
  const onLeaveGroup=vi.fn();
  const changes=vi.fn();
  let enrollment={stage_number:4,completed_stages:3,cohort_xp:60,participation:"active"};
- vi.mocked(readingCommunity).mockResolvedValue({church:"CIA",groups:[{id:"gc",name:"GC O Caminho",church:"CIA",role:"Participante",member_count:2,kind:"church",can_invite:false}]});
+ vi.mocked(readingCommunity).mockResolvedValue({church:"CIA",groups:[{id:"gc",name:"GC O Caminho",church:"CIA",role:"Participante",member_count:2,kind:"church",can_invite:false,is_member:true}]});
  vi.mocked(cohortRpc).mockImplementation(async<T,>(method:string,args:Record<string,string|number>):Promise<T>=>{
   if(method==="list") return [{id:"turma",title:"Primeira turma",opened_at:"2027-01-01T12:00:00Z",closed_at:null,
     mine:enrollment,totals:{enrolled:2,active:enrollment.participation==="active"?2:1,completed:0,not_completed:enrollment.participation==="active"?0:1}}] as T;
@@ -51,10 +51,10 @@ it("navega por Grupos e sai apenas da turma, com confirmação e sem voltar à t
   await click("Turmas de leitura (homologação)");
   await click("Em leitura · ver minha tentativa");
   await click("Sair da turma");
-  expect(confirm).toHaveBeenCalledWith(expect.stringContaining("continua no GC"));
+  expect(confirm).toHaveBeenCalledWith(expect.stringContaining("continua no grupo"));
   expect(cohortRpc).not.toHaveBeenCalledWith("leave",expect.anything());
   await click("Sair da turma");
-  expect(text()).toContain("Você saiu da turma e continua no GC");
+  expect(text()).toContain("Você saiu da turma e continua no grupo");
   expect(text()).toContain("60 XP na turma");
   expect(onLeaveGroup).not.toHaveBeenCalled();
   expect(changes).not.toHaveBeenCalled();

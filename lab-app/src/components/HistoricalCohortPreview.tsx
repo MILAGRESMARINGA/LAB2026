@@ -1,4 +1,4 @@
-import {useEffect,useState} from "react";
+import {useEffect,useRef,useState} from "react";
 import {CHAPTERS} from "../domain/canon";
 import {historicalPlan} from "../domain/historical-plan";
 import {cohortRpc,type AuthCohort,type CohortReply} from "../features/historical-cohort-preview";
@@ -7,7 +7,7 @@ import {BibleReader} from "./BibleReader";
 import {getBibleProjectVideoForChapter} from "../domain/bibleproject";
 
 const messages:Record<string,string>={
- reader_disabled:"As operações estão desativadas neste banco.",
+ reader_disabled:"A criação e a leitura em turmas ainda não estão liberadas neste ambiente.",
  cannot_rejoin:"Sua tentativa nesta turma já encerrou. Escolha uma nova turma.",
  cohort_closed:"A turma já está encerrada.",
  another_active_enrollment:"Ainda existe outra turma ativa.",
@@ -18,18 +18,19 @@ const messages:Record<string,string>={
  chapter_out_of_order:"A leitura mudou. Atualize a etapa para ver o próximo capítulo.",
  open_chapter_first:"Reabra o capítulo antes de confirmar sua leitura.",
  enrollment_required:"Entre na turma para começar.",
- feature_disabled:"As operações estão desativadas neste banco.",
+ feature_disabled:"A criação e a leitura em turmas ainda não estão liberadas neste ambiente.",
 };
 const date=(value:string)=>new Date(value).toLocaleString("pt-BR",{timeZone:"America/Sao_Paulo"});
 const labels={active:"Em leitura",completed:"Leitura concluída",eliminated:"Eliminado",left_gc:"Saiu do GC",left_cohort:"Saiu da turma"} as const;
 
-export default function HistoricalCohortPreview({gcId,gcName,canCreate,onBack}:{gcId:string;gcName:string;canCreate:boolean;onBack:()=>void}){
+export default function HistoricalCohortPreview({gcId,gcName,canCreate,openCreate=false,onBack}:{gcId:string;gcName:string;canCreate:boolean;openCreate?:boolean;onBack:()=>void}){
  const [items,setItems]=useState<AuthCohort[]>();
  const [selection,select]=useState<string>();
  const [snapshot,setSnapshot]=useState<CohortReply>();
  const [reading,setReading]=useState<{id:string;stage:number;eligible?:string|null}>();
  const [name,setName]=useState("");
  const [busy,setBusy]=useState(false);
+ const pending=useRef(false);
  const [error,setError]=useState("");
  const [status,setStatus]=useState("");
  const [revision,setRevision]=useState(0);
@@ -55,9 +56,9 @@ export default function HistoricalCohortPreview({gcId,gcName,canCreate,onBack}:{
   setSnapshot(undefined);setReading(undefined);setError("");setStatus("");select(next);
  }
  async function perform(action:()=>Promise<void>){
-  if(busy)return;
-  setBusy(true);setError("");setStatus("");
-  try{await action()}catch(error){setError(error instanceof Error?error.message:"Tente novamente.")}finally{setBusy(false)}
+  if(pending.current)return;
+  pending.current=true;setBusy(true);setError("");setStatus("");
+  try{await action()}catch(error){setError(error instanceof Error?error.message:"Tente novamente.")}finally{pending.current=false;setBusy(false)}
  }
  async function join(id:string){
   let result=await cohortRpc<CohortReply>("join",{p_cohort_id:id});
@@ -69,12 +70,12 @@ export default function HistoricalCohortPreview({gcId,gcName,canCreate,onBack}:{
   else setError(messages[result.code]??"Não foi possível entrar nesta turma.");
  }
  async function leave(){
-  if(!selection||!window.confirm("Sair desta turma? Você continua no GC e mantém seu XP e histórico, mas não pode voltar para esta mesma turma."))return;
+  if(!selection||!window.confirm("Sair desta turma? Você continua no grupo e mantém seu XP e histórico, mas não pode voltar para esta mesma turma."))return;
   const result=await cohortRpc<CohortReply>("leave",{p_cohort_id:selection});
   if(result.code==="left_cohort"){
    setReading(undefined);
    setSnapshot({...result,code:"enrollment_terminal"});
-   setStatus("Você saiu da turma e continua no GC. Seu XP e histórico foram preservados.");
+   setStatus("Você saiu da turma e continua no grupo. Seu XP e histórico foram preservados.");
    setRevision(value=>value+1);
   }else{
    setError(messages[result.code]??"Não foi possível sair da turma.");
@@ -100,17 +101,23 @@ export default function HistoricalCohortPreview({gcId,gcName,canCreate,onBack}:{
  }
  return <section className="cup reading-community groups-workspace" aria-label="Turmas em homologação">
   <button type="button" className="community-back" disabled={busy} onClick={()=>selection?change(undefined):onBack()}>Voltar</button>
-  <h1>{active?.title??"Turmas de leitura"}</h1>
+  <h1>{active?.title??(openCreate?"Criar turma de leitura":"Turmas de leitura")}</h1>
   <p><strong>Homologação autenticada.</strong> Use apenas contas autorizadas de teste. {gcName}. Este registro não se soma ao ranking e ao saldo pessoal vigentes.</p>
   {error&&<p role="alert">{error}</p>}
   {status&&<p role="status">{status}</p>}
   {!selection?<>
-   {canCreate&&<form className="cup-stack" onSubmit={event=>{event.preventDefault();void perform(async()=>{
-    const result=await cohortRpc<CohortReply>("create",{p_gc_id:gcId,p_title:name.trim()});
-    if(result.code==="reader_disabled"||result.code==="feature_disabled"){setError(messages[result.code]);return}
-    setName("");setRevision(value=>value+1);
-   })}}>
-    <label>Nome da turma<input value={name} onChange={event=>setName(event.target.value)} minLength={2} maxLength={100} required/></label>
+   {canCreate&&<form className="cup-stack" onSubmit={event=>{
+    event.preventDefault();
+    const title=name.trim();
+    if(!canCreate||title.length<2||title.length>100)return;
+    void perform(async()=>{
+     const result=await cohortRpc<CohortReply|Pick<AuthCohort,"id"|"title">>("create",{p_gc_id:gcId,p_title:title});
+     if("code" in result){setError(messages[result.code]??"Não foi possível criar a turma.");return}
+     if(!result.id||!result.title){setError("Não foi possível confirmar a criação. Confira a lista de turmas.");return}
+     setStatus(`Turma criada: ${result.title}.`);setName("");setRevision(value=>value+1);
+    });
+   }}>
+    <label>Nome da turma<input autoFocus={openCreate} value={name} onChange={event=>setName(event.target.value)} minLength={2} maxLength={100} required/></label>
     <button type="submit" disabled={busy||name.trim().length<2}>Criar turma</button>
    </form>}
    {!items&&!error&&<p role="status">Carregando turmas…</p>}

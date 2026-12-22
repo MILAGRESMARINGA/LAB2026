@@ -1,0 +1,6 @@
+# Criar turma no grupo
+
+- **Liderança:** Grupos → abra seu GC, grupo independente ou grupo familiar → **Criar turma**. O botão abre o formulário. Nome e confirmação são necessários. O formulário não convida nem matricula ninguém.
+- **Participantes:** em Turmas de leitura, consultam somente o grupo do qual fazem parte. O botão Criar turma não aparece. Ser gestor de uma igreja não dá direito automático de criar turma em cada GC.
+- **Servidor:** confere vínculo ativo e permissão da liderança do grupo exato. Mantém a trava de liberação e o escopo do piloto. Familiares seguem a mesma regra de grupos independentes. A configuração de independentes/familiares não cria turmas nem ativa a funcionalidade, mas, se ligada, admite todos os grupos desses tipos sem vínculo de igreja; só ativar com a liberação autorizada.
+- **Lançamento:** não promover a branch inteira para produção. O banco público não tem os RPCs de turma; em homologação o recurso permanece desligado e não há grupo configurado. Antes de liberar com leitores, validar o convite com aprovação manual e a data de início, incluindo entradas tardias sem impacto no placar coletivo. Nenhum reset, alteração de XP ou turma automática faz parte desta entrega.

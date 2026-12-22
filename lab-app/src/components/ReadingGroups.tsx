@@ -246,11 +246,13 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingG
  const [search,showSearch]=useState(false);
  const [creating,showCreation]=useState(false);
  const [selected,setSelected]=useState<string>();
- const [showTurmas,setShowTurmas]=useState(false);
- useEffect(()=>{if(openingGroup){setShowTurmas(false);setSelected(openingGroup);onOpened?.()}},[openingGroup,onOpened]);
+ const [turmasView,setTurmasView]=useState<"list"|"create">();
+ useEffect(()=>{if(openingGroup){setTurmasView(undefined);setSelected(openingGroup);onOpened?.()}},[openingGroup,onOpened]);
  const group=home?.groups.find(item=>item.id===selected);
- const back=()=>{setShowTurmas(false);setSelected(undefined);setError("");window.scrollTo(0,0)};
- const openGroup=(id:string)=>{showCreation(false);setSelected(id);window.scrollTo(0,0)};
+ const isGroupMember=group?.is_member===true;
+ const canCreateCohort=Boolean(isGroupMember&&group?.can_invite&&(group.role==="Líder"||group.role==="Colíder"));
+ const back=()=>{setTurmasView(undefined);setSelected(undefined);setError("");window.scrollTo(0,0)};
+ const openGroup=(id:string)=>{showCreation(false);setTurmasView(undefined);setSelected(id);window.scrollTo(0,0)};
 
  useEffect(()=>{
   let live=true;
@@ -270,9 +272,17 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingG
  if(churchFlow)return <ChurchJourney onChanged={onChanged} onClose={()=>{setChurchFlow(false);showCreation(false)}} onOpen={id=>{setChurchFlow(false);openGroup(id)}}/>;
  if(creating&&home)return <CreateReadingGroup onLink={()=>setChurchFlow(true)} church={home.church} onCreated={onChanged} onOpen={openGroup} onBack={()=>showCreation(false)}/>;
  if(selected&&!group&&!error)return <p className="groups-workspace" role="status">Abrindo grupo…</p>;
- if(historicalCohortUiEnabled&&showTurmas&&group)return <Suspense fallback={<p role="status">Abrindo turmas…</p>}><HistoricalCohortPreview key={group.id} gcId={group.id} gcName={group.name} canCreate={group.can_invite} onBack={()=>setShowTurmas(false)}/></Suspense>;
- const previewButton=historicalCohortUiEnabled?<button type="button" className="community-back" onClick={()=>setShowTurmas(true)}>Turmas de leitura (homologação)</button>:null;
- if(group?.can_invite)return <>{previewButton}<GroupLeaderDashboard key={group.id} group={group} revision={revision} onBack={back} onChanged={onChanged}/></>;
+ if(historicalCohortUiEnabled&&turmasView&&group&&isGroupMember)return <Suspense fallback={<p role="status">Abrindo turmas…</p>}>
+  <HistoricalCohortPreview key={group.id} gcId={group.id} gcName={group.name} canCreate={canCreateCohort}
+   openCreate={turmasView==="create"&&canCreateCohort} onBack={()=>setTurmasView(undefined)}/>
+ </Suspense>;
+ const previewButton=historicalCohortUiEnabled&&isGroupMember
+  ?<button type="button" className="community-back" onClick={()=>setTurmasView("list")}>Turmas de leitura (homologação)</button>:null;
+ const cohortActions=previewButton?<div className="community-actions" role="group" aria-label="Turmas de leitura">
+  {previewButton}
+  {canCreateCohort&&<button type="button" className="cup-primary" onClick={()=>setTurmasView("create")}><Plus size={18} aria-hidden="true"/>Criar turma</button>}
+ </div>:undefined;
+ if(group?.can_invite)return <GroupLeaderDashboard key={group.id} group={group} revision={revision} onBack={back} onChanged={onChanged} cohortActions={cohortActions}/>;
  if(group)return <section className="cup reading-community groups-workspace">
   <button type="button" className="community-back" onClick={back}><ChevronLeft aria-hidden="true"/>Voltar aos grupos</button>
   <header className="group-detail-header">

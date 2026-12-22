@@ -1,5 +1,5 @@
 import {DiscoverySettings,PeopleSearch} from "./GroupDiscovery";
-import {useEffect,useRef,useState,type FormEvent} from "react";
+import {useEffect,useRef,useState,type FormEvent,type ReactNode} from "react";
 import {BadgeCheck,BarChart3,ChevronLeft,Download,Settings,Share2,TrendingUp,Users} from "lucide-react";
 import {readingCommunity,type GroupRosterPerson,type WorkspaceGroup} from "../features/reading-community";
 import {
@@ -116,8 +116,8 @@ function ShareGroupCard({report,period}:{report:GroupDashboard;period:GroupTrend
 
 type Area="dashboard"|"participants"|"settings";
 
-export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
- group:WorkspaceGroup;revision:number;onBack:()=>void;onChanged:()=>void;
+export function GroupLeaderDashboard({group,revision,onBack,onChanged,cohortActions}:{
+ group:WorkspaceGroup;revision:number;onBack:()=>void;onChanged:()=>void;cohortActions?:ReactNode;
 }){
  const [area,setArea]=useState<Area>("participants");
  const [report,setReport]=useState<GroupDashboard>();
@@ -199,6 +199,7 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
    <h1 ref={heading} tabIndex={-1}>{report?.name??group.name}</h1>
    <GroupStatus official={report?.official??Boolean(group.official)} formed={(report?.member_count??group.member_count)>=3}/>
   </header>
+  {cohortActions}
   <div className="group-area-nav" role="group" aria-label="Áreas do grupo">
    <button type="button" aria-pressed={area==="participants"} onClick={()=>select("participants")}><Users aria-hidden="true"/>Participantes</button>
    <button type="button" aria-pressed={area==="dashboard"} onClick={()=>select("dashboard")}><BarChart3 aria-hidden="true"/>Dashboard</button>
