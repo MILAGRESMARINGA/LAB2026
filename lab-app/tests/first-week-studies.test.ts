@@ -6,6 +6,7 @@ import {DailyJourneyStudy} from "../src/components/FirstWeekStudies";
 import {JourneyHome} from "../src/components/JourneyHome";
 import {FIRST_WEEK_GUIDES,FIRST_WEEK_STUDIES} from "../src/domain/first-week-studies";
 import {createGamePlan} from "../src/domain/game-plan";
+import {historicalPlan,historicalChapters} from "../src/domain/historical-plan";
 import {createNextGamePlan} from "../src/domain/game-plan-next";
 
 const plans=[createGamePlan(),createNextGamePlan(365).stages,createNextGamePlan(366).stages];
@@ -76,6 +77,33 @@ it("keeps the most recent Pão Diário openable until the following reading is f
   expect(host.querySelector("dialog")).toBeNull();
  }finally{
   act(()=>root.unmount());
+  host.remove();
+  vi.unstubAllGlobals();
+ }
+});
+
+it("abre uma reflexão específica de Salmo 119 só depois da confirmação da etapa",async()=>{
+ const host=document.createElement("div");
+ document.body.append(host);
+ const root=createRoot(host);
+ vi.stubGlobal("IS_REACT_ACT_ENVIRONMENT",true);
+ const plan=historicalPlan.map(entry=>({day:entry.day,old:entry.old,psalms:entry.poetry,newTestament:entry.newTestament,chapters:historicalChapters(entry)}));
+ try{
+  const draw=(completedDays:number,initialDay:number)=>act(async()=>root.render(
+   createElement(DailyJourneyStudy,{plan,completedDays,initialDay,onRead:()=>{},historical:true,key:initialDay+"-"+completedDays})
+  ));
+  await draw(118,119);
+  expect(host.querySelector("dialog")).toBeNull();
+  await draw(119,119);
+  const dialog=host.querySelector("dialog");
+  expect(dialog?.querySelector("header")?.textContent).toContain("Salmo 119");
+  expect(dialog?.querySelector(".editorial-study")?.textContent).toContain("Salmo 119:105–114");
+  expect(dialog?.querySelector(".editorial-study")?.textContent).not.toMatch(/Juízes|Rute/);
+  await draw(119,118);
+  expect(host.querySelector("dialog .editorial-study")?.textContent).toContain("Para refletir sobre o bloco");
+  expect(host.querySelector("dialog .editorial-study")?.textContent).not.toContain("leitura de hoje");
+ }finally{
+  await act(async()=>root.unmount());
   host.remove();
   vi.unstubAllGlobals();
  }

@@ -26,6 +26,7 @@ export function DailyJourneyStudy({plan,completedDays,initialDay,onRead,includeP
  const readingDay=openDay!==null&&openDay>=1&&openDay<=last?openDay:null;
  const unit=readingDay!==null?plan[readingDay-1]:undefined;
  const authored=readingDay!==null&&(!historical||readingDay===1)?FIRST_WEEK_STUDIES[readingDay-1]:undefined;
+ const psalm119=historical&&unit?.chapters.length===1&&unit.chapters[0].id==="19:119";
  const blockStudy=historical&&readingDay!==null?historicalReadingFlow(readingDay)?.block:undefined;
  const [published,setPublished]=useState<GeneratedStudy[]|null>(null);
  const [error,setError]=useState(false);
@@ -38,7 +39,7 @@ export function DailyJourneyStudy({plan,completedDays,initialDay,onRead,includeP
   return()=>{active=false};
  },[readingDay,authored,includePublished,unit]);
  const titleFor=(entry:GameDay)=>historical
-  ?historicalReadingFlow(entry.day)?.block.title??"Leitura histórica"
+  ?entry.chapters.length===1&&entry.chapters[0].id==="19:119"?"Salmo 119":historicalReadingFlow(entry.day)?.block.title??"Leitura histórica"
   :FIRST_WEEK_STUDIES[entry.day-1]?.title??(entry.chapters[0]&&literaryBlockFor(entry.chapters[0].book)?.name)??"Leitura diária";
  return <section className="daily-journey-study" aria-labelledby="daily-bread-day">
   <h2 id="daily-bread-day">Estudo da etapa</h2>
@@ -59,11 +60,17 @@ export function DailyJourneyStudy({plan,completedDays,initialDay,onRead,includeP
    {last>0&&next&&<p className="daily-study-next"><LockKeyhole size={16} aria-hidden="true"/> Dia {next.day} libera após confirmar toda a leitura.</p>}
   </article>}
   {unit&&<StudyReadingScreen key={unit.day} title={titleFor(unit)} eyebrow={`Estudo da etapa · Dia ${unit.day}`} open onClose={()=>setOpenDay(null)}>
-   {blockStudy&&<article className="study-detail editorial-study" aria-label="Estudo guiado do bloco">
+   {psalm119&&<article className="study-detail editorial-study" aria-label="Estudo guiado do Salmo 119">
+    <h3>Salmo 119 · A Palavra amada em meio à aflição</h3>
+    <p>O poema reúne 22 estrofes, uma para cada letra do alfabeto hebraico. Ao longo delas, o salmista alterna declarações de amor pela instrução de Deus com pedidos de ajuda. A confiança na Palavra não apaga a aflição; dá ao salmista palavras para orar dentro dela.</p>
+    <section><h4>Para refletir sobre a leitura de hoje</h4><p>Compare Salmo 119:97 com 119:105–107. O que muda quando quem ama e medita na Palavra também reconhece que está aflito e precisa de socorro?</p></section>
+    <section><h4>Exercício de leitura</h4><p>Releia Salmo 119:105–114. Escolha um verso de confiança e um pedido de ajuda. Em suas próprias palavras, transforme os dois numa oração para uma situação concreta da sua semana.</p></section>
+   </article>}
+   {blockStudy&&!psalm119&&<article className="study-detail editorial-study" aria-label="Estudo guiado do bloco">
     <h3>Estudo guiado · Bloco {blockStudy.id}</h3>
     <p>{unit.chapters.map(ch=>ch.book+" "+ch.chapter).join(" · ")}</p>
-    <section><h4>Para refletir sobre a leitura de hoje</h4><p>{blockStudy.study[0]}</p></section>
-    <section><h4>Exercício de leitura</h4><p>{blockStudy.study[1]}</p></section>
+    <section><h4>Para refletir sobre o bloco</h4><p>{blockStudy.study[0]}</p></section>
+    <section><h4>Exercício para aprofundar o bloco</h4><p>{blockStudy.study[1]}</p></section>
    </article>}
    {authored&&<article className="study-detail editorial-study">
     <p>{authored.focus}</p>
