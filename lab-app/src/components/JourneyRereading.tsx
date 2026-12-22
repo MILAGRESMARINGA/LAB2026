@@ -27,8 +27,10 @@ export function JourneyRereading({day,chapters,onClose}:Props){
   onCancel={event=>{event.preventDefault();onClose()}}>
   <header className="journey-rereading-header">
    <button type="button" className="secondary-cta" autoFocus onClick={onClose}><ArrowLeft size={18}/> Voltar à jornada</button>
-   <h2>Reler etapa {day}</h2>
-   <p>Releitura livre, sem XP ou avanço na Jornada.</p>
+   <div className="journey-rereading-context">
+    <h2>Reler etapa {day}</h2>
+    <p>Releitura livre, sem XP ou avanço na Jornada.</p>
+   </div>
    {chapters.length>1&&<div className="journey-rereading-choice">
     <label htmlFor={chapterSelect}>Capítulo</label>
     <select id={chapterSelect} value={selected?.id} onChange={event=>setChapterId(event.target.value)}>
