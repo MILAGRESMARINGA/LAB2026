@@ -1,11 +1,16 @@
-import {useState} from "react";
+import {useLayoutEffect,useRef,useState} from "react";
 import {BookOpen,GraduationCap,HeartHandshake,Layers} from "lucide-react";
 import {CHRISTIAN_FORMATION} from "../domain/christian-formation";
 import {DISCIPLESHIP_LESSONS} from "../domain/discipleship-lessons";
 import {StudyReadingScreen} from "./StudyReadingScreen";
 import {FormationLessonText} from "./FormationLessonText";
+import {StudyLayerRoadmap} from "./StudyLayerRoadmap";
+import {activeStudyLayer} from "../domain/study-layers";
 
-export function FormationLibrary(){
+export function FormationLibrary({completedDays=0}:{completedDays?:number}){
+ const trackHeading=useRef<HTMLHeadingElement>(null);
+ const [jump,setJump]=useState(0);
+ useLayoutEffect(()=>{if(jump)trackHeading.current?.focus()},[jump]);
  const [trackId,setTrackId]=useState<string>(CHRISTIAN_FORMATION[0].id);
  const [lessonId,setLessonId]=useState<string|null>(null);
  const selected=CHRISTIAN_FORMATION.find(t=>t.id===trackId)??CHRISTIAN_FORMATION[0];
@@ -28,7 +33,7 @@ export function FormationLibrary(){
   </div>
   <div className="lab-formation-detail" aria-live="polite">
    <span className="eyebrow">{selected.audience}</span>
-   <h3>{selected.title}</h3>
+   <h3 ref={trackHeading} tabIndex={-1} style={{scrollMarginBlockStart:"1rem"}}>{selected.title}</h3>
    <p>{selected.intro}</p>
    <ol>{selected.lessons.map((item,i)=><li key={item.id}>
     <span className="lab-formation-number" aria-hidden="true">{String(i+1).padStart(2,"0")}</span>
@@ -42,5 +47,7 @@ export function FormationLibrary(){
     :<><p>{lesson.summary}</p><div className="lab-formation-refs">{lesson.references.map(ref=><span key={ref}><BookOpen size={12} aria-hidden="true"/>{ref}</span>)}</div><p>Leia as referências, observe o contexto e reflita sobre como aplicar o ensino à sua vida.</p></>}
   </StudyReadingScreen>}
   {selected.id!=="discipulado"&&<p className="lab-formation-footnote">Roteiro inicial de estudo, não uma exegese concluída. Cada lição aprofundada será publicada após revisão teológica e pastoral; nenhum dom espiritual é concedido por pontos ou etapas.</p>}
+  <details><summary>Meu caminho de estudos</summary><StudyLayerRoadmap completedDays={completedDays} selectedLayer={activeStudyLayer(completedDays)}
+    onOpenDiscipleship={()=>{setTrackId("discipulado");setLessonId(null);setJump(n=>n+1)}}/></details>
  </section>;
 }

@@ -3,11 +3,9 @@ import {BookOpen,ExternalLink,Library,Play,Sparkles,Video} from "lucide-react";
 import {OLD_TESTAMENT,NEW_TESTAMENT} from "../domain/canon";
 import {STUDY_BLOCKS,BIBLEPROJECT_PLAYLISTS,BIBLEPROJECT_OFFICIAL_COLLECTIONS,getBibleProjectVideos} from "../domain/studies";
 import type {BibleProjectResource} from "../domain/bibleproject";
-import {activeStudyLayer} from "../domain/study-layers";
 import {confirmV2Study,getV2StudyRewards,type JourneyV2State} from "../features/journey-v2";
 import {CreationAndWordStudy} from "./CreationAndWordStudy";
 import {FormationLibrary} from "./FormationLibrary";
-import {StudyLayerRoadmap} from "./StudyLayerRoadmap";
 import {StudyReadingScreen} from "./StudyReadingScreen";
 import {TypologyReferenceIndex} from "./TypologyReferenceIndex";
 import "./reader-study-tools.css";
@@ -34,7 +32,6 @@ export function StudyLibrary({completedDays,v2Game,onVideo,onReward}:{
  const runId=v2Game?.run_id;
  const selectedBlock=STUDY_BLOCKS.find(block=>block.id===selectedStudy)??STUDY_BLOCKS[0];
  const selectedBookVideos=getBibleProjectVideos(selectedBook);
- const studyLayer=activeStudyLayer(completedDays);
  useEffect(()=>{
   setStudyRewarded([]);
   if(!runId||group!=="themes")return;
@@ -74,8 +71,7 @@ export function StudyLibrary({completedDays,v2Game,onVideo,onReward}:{
  </div>}</article></StudyReadingScreen>
   </>}
   {group==="formation"&&<>
-   <FormationLibrary/>
-   <details><summary>Meu caminho de estudos</summary><StudyLayerRoadmap completedDays={completedDays} selectedLayer={studyLayer}/></details>
+   <FormationLibrary completedDays={completedDays}/>
   </>}
   {group==="resources"&&<>
    <TypologyReferenceIndex/>
