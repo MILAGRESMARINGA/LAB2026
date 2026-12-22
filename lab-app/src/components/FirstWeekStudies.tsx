@@ -5,17 +5,20 @@ import {FIRST_WEEK_GUIDES,FIRST_WEEK_STUDIES} from "../domain/first-week-studies
 import {historicalReadingFlow} from "./historical-reading-flow";
 import {literaryBlockFor} from "../domain/literary-blocks";
 import {loadDayStudies,type GeneratedStudy} from "../features/study-generate";
+import {HistoricalStudyReward} from "./HistoricalStudyReward";
 import {StudyReadingScreen} from "./StudyReadingScreen";
 import "./editorial-studies.css";
 import "./reader-study-tools.css";
 
-export function DailyJourneyStudy({plan,completedDays,initialDay,onRead,includePublished=false,historical=false}: {
+export function DailyJourneyStudy({plan,completedDays,initialDay,onRead,includePublished=false,historical=false,studyRunId,onStudyAward}: {
  plan:readonly GameDay[];
  completedDays:number;
  initialDay?:number|null;
  onRead:()=>void;
  includePublished?:boolean;
  historical?:boolean;
+ studyRunId?:string;
+ onStudyAward?:()=>void;
 }){
  const last=Math.max(0,Math.min(plan.length,completedDays));
  const [selected,setSelected]=useState<number|null>(null);
@@ -94,6 +97,7 @@ export function DailyJourneyStudy({plan,completedDays,initialDay,onRead,includeP
      <h3>Aplicação</h3><p>{content.application}</p>
      <h3>Reflexão</h3><ol>{content.reflection_questions.map(question=><li key={question}>{question}</li>)}</ol>
      <h3>Oração</h3><p>{content.prayer}</p>
+     {historical&&studyRunId&&onStudyAward&&<HistoricalStudyReward key={studyRunId+":"+study_key} runId={studyRunId} studyKey={study_key} onRecorded={onStudyAward}/>}
     </details>)}</div>)}
   </StudyReadingScreen>}
  </section>;

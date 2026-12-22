@@ -31,3 +31,5 @@
   background: #b8e6dc; color: #123840; border: 0; border-radius: .85rem; font-weight: 700;
 }
 .lab-support .lab-support-send:disabled { opacity: .65; }
+
+.lab-support-email a {color:var(--link,var(--ink)); text-decoration:underline; overflow-wrap:anywhere;}

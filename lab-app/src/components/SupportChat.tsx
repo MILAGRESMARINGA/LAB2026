@@ -147,7 +147,10 @@ function SupportConversation() {
   return <section className="lab-support" aria-labelledby="lab-support-title">
     <header className="lab-support-heading">
       <span className="lab-support-icon"><MessageCircle aria-hidden="true"/></span>
-      <div><h2 id="lab-support-title">Suporte</h2><p>Envie sua pergunta à equipe do LABGAME e acompanhe a resposta aqui.</p></div>
+      <div><h2 id="lab-support-title">Suporte</h2>
+        <p>Envie sua pergunta à equipe do LABGAME e acompanhe a resposta aqui.</p>
+        <p className="lab-support-email">Prefere e-mail?{" "}<a href="mailto:suporte@institutoavivamento.com.br">suporte@institutoavivamento.com.br</a></p>
+      </div>
     </header>
     <div className="lab-support-actions">
       {master && <button type="button" disabled={busy} onClick={() => navigate(null, !inbox)}>

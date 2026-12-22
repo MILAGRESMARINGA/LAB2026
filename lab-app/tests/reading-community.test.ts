@@ -35,7 +35,7 @@ afterEach(async()=>{
  element.remove();
 });
 
-it("mantém o convite depois do cadastro ou de adiar e só entra após aceitar",async()=>{
+it("mantém o convite depois do cadastro ou de adiar e só pede entrada após confirmação",async()=>{
  history.replaceState(null,"","/?tab=ranking#convite="+token);
  captureCupInvite();
  expect(location.search).toBe("?tab=groups");
@@ -43,16 +43,17 @@ it("mantém o convite depois do cadastro ou de adiar e só entra após aceitar",
  sessionStorage.clear();
  expect(currentCupInvite()).toBe(token);
  rpc.mockResolvedValueOnce({name:"GC Esperança",church:"Minha Igreja"})
-  .mockResolvedValueOnce({name:"GC Esperança",joined:true});
+  .mockResolvedValueOnce({name:"GC Esperança",joined:false,request_state:"pending"});
  const joined=vi.fn();
  await act(async()=>root.render(createElement(ReadingInvite,{onJoin:joined})));
  await click("Agora não");
  expect(currentCupInvite()).toBe(token);
  expect(rpc).toHaveBeenCalledTimes(1);
  await click("Responder ao convite");
- await click("Aceitar convite");
- expect(rpc).toHaveBeenCalledWith("accept",{token});
- expect(joined).toHaveBeenCalledOnce();
+ await click("Solicitar entrada");
+ expect(rpc).toHaveBeenCalledWith("request_shared_invite",{token});
+ expect(joined).not.toHaveBeenCalled();
+ expect(element.textContent).toContain("Aguarde a aprovação da liderança.");
  expect(currentCupInvite()).toBeNull();
 });
 

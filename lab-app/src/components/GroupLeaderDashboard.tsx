@@ -9,6 +9,7 @@ import {
 import {GroupPushControl,GroupReaders,ReaderReminder} from "./GroupReaders";
 import {GroupRequests} from "./GroupRequests";
 import {GroupInviteActions} from "./GroupInviteActions";
+import {CohortDraftButton} from "./CohortDraftButton";
 import "./group-leader-dashboard.css";
 
 const describe=(error:unknown)=>error instanceof Error?error.message:"Tente novamente.";
@@ -199,6 +200,7 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
    <h1 ref={heading} tabIndex={-1}>{report?.name??group.name}</h1>
    <GroupStatus official={report?.official??Boolean(group.official)} formed={(report?.member_count??group.member_count)>=3}/>
   </header>
+  <CohortDraftButton key={group.id} group={group}/>
   <div className="group-area-nav" role="group" aria-label="Áreas do grupo">
    <button type="button" aria-pressed={area==="participants"} onClick={()=>select("participants")}><Users aria-hidden="true"/>Participantes</button>
    <button type="button" aria-pressed={area==="dashboard"} onClick={()=>select("dashboard")}><BarChart3 aria-hidden="true"/>Dashboard</button>

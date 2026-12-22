@@ -32,5 +32,7 @@ test("Strong feature opt-in and no exposure of KJV definition in Portuguese",()=
  assert.match(sql,/reviewed_at is not null/);
  assert.match(drawer,/KJV/);
  assert.match(drawer,/O sentido de uma palavra é determinado pelo contexto/);
- assert.match(reader,/!STRONG_READER_READY[\s\S]+strongOpen&&<StrongLexiconTerms/);
+ const panel=reader.slice(reader.indexOf('{section==="lexicon"?'),reader.indexOf('</section>:section==="exegesis"'));
+ assert.match(panel,/^\{section==="lexicon"\?/);
+ assert.match(panel,/editorialStrong[\s\S]*!STRONG_READER_READY\?[\s\S]*!sameCoordinates\?[\s\S]*:\s*<StrongLexiconTerms/);
 });
