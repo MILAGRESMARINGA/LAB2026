@@ -19,7 +19,7 @@ export type ReaderPerformance={name:string;group:string|null;mine:boolean;score:
  studies:number;videos:number;duels:number;wins:number;losses:number;best:number;lives:number|null;
  bibles:number;galardoes:number;legacy_awards_missing?:boolean;achievements:number;awards:string[]};
 export type LeadershipOverview={id:string;name:string;members:number;readers:number};
-export type PendingGroupInvite={name?:string;church?:string|null;joined?:boolean;dismissed?:boolean};
+export type PendingGroupInvite={name?:string;church?:string|null;joined?:boolean;dismissed?:boolean;request_state?:"pending"|"declined"};
 
 export async function readingCommunity<T>(action:string,data:Record<string,unknown>={}):Promise<T>{
  if(!supabase)throw Error("Conecte-se para abrir seus grupos.");

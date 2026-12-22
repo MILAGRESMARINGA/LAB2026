@@ -23,6 +23,7 @@ const pageSize=12;
 export function ReadingInvite({onJoin}:{onJoin:()=>void}){
  const [token,setToken]=useState(currentCupInvite);
  const [invite,setInvite]=useState<PendingGroupInvite>();
+ const [inviteNotice,setInviteNotice]=useState("");
  const [expanded,expand]=useState(true);
  const [busy,setBusy]=useState(false);
  const [error,setError]=useState("");
@@ -33,7 +34,9 @@ export function ReadingInvite({onJoin}:{onJoin:()=>void}){
   setInvite(undefined);setError("");
   void readingCommunity<PendingGroupInvite>("invite",{token}).then(data=>{
    if(!live)return;
-   if(data.joined||data.dismissed){
+   if(data.request_state==="pending")setInviteNotice("Pedido enviado. Aguarde a aprovação da liderança.");
+   if(data.request_state==="declined")setInviteNotice("A liderança não aprovou este pedido de entrada.");
+   if(data.joined||data.dismissed||data.request_state){
     finishCupInvite(token);
     const next=currentCupInvite();
     setToken(next===token?null:next);
@@ -41,7 +44,9 @@ export function ReadingInvite({onJoin}:{onJoin:()=>void}){
   }).catch(e=>{if(live)setError(describe(e))});
   return()=>{live=false};
  },[token,revision]);
- if(!token)return null;
+ if(!token)return inviteNotice?<section className="cup reading-invite community-card" aria-label="Pedido de entrada">
+  <p role="status">{inviteNotice}</p><button type="button" onClick={()=>setInviteNotice("")}>Fechar aviso</button>
+ </section>:null;
  async function respond(action:"accept"|"decline"){
   if(!token||busy)return;
   setBusy(true);setError("");
@@ -52,6 +57,8 @@ export function ReadingInvite({onJoin}:{onJoin:()=>void}){
    setInvite(undefined);
    setToken(next===token?null:next);
    if(action==="accept"&&response.joined)onJoin();
+   else if(action==="accept"&&response.request_state==="pending")setInviteNotice("Pedido enviado. Aguarde a aprovação da liderança.");
+   else if(action==="accept"&&response.request_state==="declined")setInviteNotice("A liderança não aprovou este pedido de entrada.");
   }catch(e){setError(describe(e))}finally{setBusy(false)}
  }
  return <section className="cup reading-invite community-card" aria-label="Convite para grupo de leitura">
@@ -61,8 +68,8 @@ export function ReadingInvite({onJoin}:{onJoin:()=>void}){
    {error?<><button type="button" onClick={()=>reload(n=>n+1)}>Tentar de novo</button><button type="button" onClick={()=>{
     finishCupInvite(token);const next=currentCupInvite();setToken(next===token?null:next);
    }}>Fechar convite</button></>:<p role="status">Carregando convite…</p>}
-  </div>:expanded?<><p>{invite.church??"Grupo independente"} · Sua leitura conta para o grupo depois que você entrar.</p>
-   <div className="community-actions"><button type="button" className="cup-primary" disabled={busy} onClick={()=>void respond("accept")}>Aceitar convite</button>
+  </div>:expanded?<><p>{invite.church??"Grupo independente"} · A liderança precisa aprovar seu pedido antes da entrada.</p>
+   <div className="community-actions"><button type="button" className="cup-primary" disabled={busy} onClick={()=>void respond("accept")}>Solicitar entrada</button>
     <button type="button" disabled={busy} onClick={()=>expand(false)}>Agora não</button>
     <button type="button" className="community-subtle" disabled={busy} onClick={()=>void respond("decline")}>Recusar convite</button></div>
   </>:<button type="button" className="cup-primary" onClick={()=>expand(true)}>Responder ao convite</button>}
