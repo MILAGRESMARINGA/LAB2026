@@ -75,7 +75,9 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
  const [lessonOpen,setLessonOpen]=useState(false);
  const [activeVideo,setActiveVideo]=useState<{resource:BibleProjectResource;book:string}|null>(null);
  const [videoCredit,setVideoCredit]=useState({key:"",scope:""});
- const videoScope=v2Enabled?v2Game?.run_id??"": "v1";
+ // undefined = legacy V1, null = no scoring until the authoritative run is active.
+ const videoRunId=journeyVariant==="loading"?null:v2Enabled?(v2Game?.status==="active"?v2Game.run_id:null):undefined;
+ const videoScope=videoRunId===null?"":videoRunId??"v1";
  const openVideo=(resource:BibleProjectResource,book:string)=>setActiveVideo({resource,book});
  const [lastConfirmed,setLastConfirmed]=useState<{book:string;chapter:number}|null>(null);
  const [showPerformance,setShowPerformance]=useState(false);
@@ -118,7 +120,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
   void refreshGame();void refreshScorecard();
  },[user?.id,refreshGame,refreshScorecard,passwordRecoveryMode,journeyVariant]);
  useEffect(()=>{
-  if(!v2Enabled||passwordRecoveryMode||(tab!=="studies"&&tab!=="profile"))return;
+  if(!v2Enabled||passwordRecoveryMode||(tab!=="studies"&&tab!=="profile"&&tab!=="bible"))return;
   let active=true;
   const loadingForStudies=tab==="studies";
   if(loadingForStudies)setStudyProgressStatus("loading");
@@ -237,7 +239,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
    graceDeadlineAt={v2Enabled?(v2Game?.grace_deadline_at??null):null}
    serverAt={v2Enabled?(v2Game?.server_at??null):null}
    onRead={()=>{if(v2Enabled){setTab("journey")}else{setTab("today");setLessonOpen(true);setLastConfirmed(null)}}}/>
-  <PanoramaScope.Provider value={user&&videoScope?{userId:user.id,runId:v2Enabled?videoScope:null,completed:videoCredit.scope===videoScope?videoCredit.key:""}:null}>
+  <PanoramaScope.Provider value={user&&videoScope?{userId:user.id,runId:videoRunId??null,completed:videoCredit.scope===videoScope?videoCredit.key:""}:null}>
   <main className="game-content">
    {user&&<GroupReadingAlerts userId={user.id} onRead={()=>goTab("journey")}/>}
    <ReadingInvite onJoin={()=>{setJoinedGroup(true);refreshCommunity(n=>n+1);goTab("groups")}}/>
@@ -260,8 +262,10 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
      ?<p role="status">Consultando seu progresso…</p>
      :v2Enabled&&!v2Game&&studyProgressStatus==="error"?<p role="alert">Não foi possível consultar as leituras confirmadas. Volte à Jornada e tente novamente.</p>
      :<DailyJourneyStudy key={(v2Enabled?v2Game?.run_id:game?.run_id)+"-"+studyDay} plan={studyPlan} completedDays={activeDays}
-       initialDay={studyDay} includePublished={v2Enabled} historical={historicalStudy} onRead={()=>goTab("journey")}/>}
-    <StudyLibrary key={v2Game?.run_id??"classic"} completedDays={activeDays} v2Game={v2Enabled?v2Game:null} onVideo={openVideo}
+       initialDay={studyDay} includePublished={v2Enabled} historical={historicalStudy} onRead={()=>goTab("journey")}
+       studyRunId={v2Enabled&&v2Game?.status==="active"?v2Game.run_id:undefined}
+       onStudyAward={()=>{if(v2Game)void syncJourneyV2(v2Game.run_id).then(setV2Game).catch(e=>setMessage(describeError(e)))}}/>}
+    <StudyLibrary key={v2Game?.run_id??"classic"} completedDays={activeDays} v2Game={v2Enabled&&!historicalStudy?v2Game:null} onVideo={openVideo}
      onReward={async()=>{if(v2Game)setV2Game(await syncJourneyV2(v2Game.run_id))}}/>
    </section>}
    {tab==="ranking"&&<section className="game-panel ranking-panel" aria-label="Ranking">
@@ -277,6 +281,10 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
     onPerformance={()=>setShowPerformance(true)}
     scoreDetails={v2Enabled?<section className="personal-scorecard" aria-label="Pontuação da tentativa">
      <h3>{v2Game?.run_xp??0} XP nesta sequência</h3>
+     {v2Game&&<div className="scorecard-breakdown">
+      <div><Video size={20}/><strong>{v2Game.video_xp??0}</strong><span>XP de panoramas</span></div>
+      <div><BookMarked size={20}/><strong>{v2Game.study_xp??0}</strong><span>XP de estudos</span><small>{v2Game.studies_this_run??0} estudos confirmados nesta tentativa</small></div>
+     </div>}
      <p className="muted">Uma nova tentativa começa no Dia 1. O XP acumulado e as conquistas anteriores ficam no Perfil.</p>
     </section>:<section className="personal-scorecard" aria-label="Pontuação individual detalhada">
  <div className="scorecard-breakdown">
@@ -329,7 +337,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
     </>}/>}
   </main></PanoramaScope.Provider>
   <MainNavigation activeTab={tab==="today"?"journey":tab} onNavigate={goTab}/>
-  {activeVideo&&<BibleProjectPlayer key={activeVideo.resource.url} resource={activeVideo.resource} book={activeVideo.book} signedIn={Boolean(user)} runId={v2Enabled?v2Game?.status==="active"?v2Game.run_id:null:null} onClose={()=>setActiveVideo(null)} onRecorded={()=>setVideoCredit({scope:videoScope,key:videoKeyFromUrl(activeVideo.resource.url)})} onBonus={total=>{
+  {activeVideo&&<BibleProjectPlayer key={activeVideo.resource.url} resource={activeVideo.resource} book={activeVideo.book} signedIn={Boolean(user)} runId={videoRunId} onClose={()=>setActiveVideo(null)} onRecorded={()=>setVideoCredit({scope:videoScope,key:videoKeyFromUrl(activeVideo.resource.url)})} onBonus={total=>{
     if(v2Enabled){if(v2Game)void syncJourneyV2(v2Game.run_id).then(next=>setV2Game(next)).catch(e=>setMessage(describeError(e)))}
     else {setGame(prev=>prev?{...prev,total_xp:total}:prev);void refreshScorecard()}
    }}/>}

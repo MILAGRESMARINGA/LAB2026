@@ -11,7 +11,6 @@ import {supabase} from "../lib/supabase";
 
 import {embeddedPlayer,videoKeyFromUrl} from "../domain/bibleproject-embeds";
 export {embeddedPlayer,videoKeyFromUrl} from "../domain/bibleproject-embeds";
-const v2Enabled=import.meta.env.VITE_LAB_V2_READY==="true";
 async function watch(payload:Record<string,unknown>){
  const request=supabase!.rpc("lab_video_watch",payload);
  const abort=new AbortController();
@@ -19,7 +18,7 @@ async function watch(payload:Record<string,unknown>){
  try{return await (request.abortSignal?.(abort.signal)??request)}
  finally{clearTimeout(timeout)}
 }
-export function BibleProjectPlayer({resource,book,signedIn,onClose,onBonus,onRecorded,runId=null}:{resource:BibleProjectResource;book:string;signedIn:boolean;onClose:()=>void;onRecorded?:()=>void;onBonus:(total:number)=>void;runId?:string|null}){
+export function BibleProjectPlayer({resource,book,signedIn,onClose,onBonus,onRecorded,runId}:{resource:BibleProjectResource;book:string;signedIn:boolean;onClose:()=>void;onRecorded?:()=>void;onBonus:(total:number)=>void;runId?:string|null}){
  const containerRef=useRef<HTMLDivElement>(null);
  const frameRef=useRef<HTMLDivElement>(null);
  const playerRef=useRef<MuxPlayerElement>(null);
@@ -92,7 +91,7 @@ export function BibleProjectPlayer({resource,book,signedIn,onClose,onBonus,onRec
   leaveScreen();
   setMessage("Validação interrompida. Reconecte para retomar do último trecho salvo.");
  };
- const eligibleContext=signedIn&&(!v2Enabled||Boolean(runId));
+ const eligibleContext=signedIn&&runId!==null;
  // Serialize progress and pause messages: a delayed heartbeat must never arrive after a pause.
  const send=(action:"tick"|"pause"|"ended"|"quiz",position=playerRef.current?.currentTime??0)=>{
   const token=sessionRef.current?.session_id;
@@ -106,7 +105,7 @@ export function BibleProjectPlayer({resource,book,signedIn,onClose,onBonus,onRec
   const submittedAnswers=action==="quiz"?{...answers}:null;
   queue.current=queue.current.then(async()=>{
    if(blocked.current||!alive.current||version!==generation.current||token!==sessionRef.current?.session_id||sessionRef.current.already_awarded||(sessionRef.current.playback_complete&&action!=="quiz"))return;
-   const {data,error}=await watch({p_video_key:key,p_run:v2Enabled?runId:null,p_action:action,p_position:position,p_sequence:seq,p_answers:submittedAnswers,p_session:token});
+   const {data,error}=await watch({p_video_key:key,p_run:runId??null,p_action:action,p_position:position,p_sequence:seq,p_answers:submittedAnswers,p_session:token});
    if(!alive.current||version!==generation.current||token!==sessionRef.current?.session_id)return;
    if(error||!data){stopValidation();return}
    const state=data as VideoWatchState;
@@ -146,7 +145,7 @@ export function BibleProjectPlayer({resource,book,signedIn,onClose,onBonus,onRec
   if(eligibleContext&&supabase){
    beginQueue=beginQueue.catch(()=>undefined).then(async()=>{
     if(!alive.current||version!==generation.current)return;
-    const {data,error}=await watch({p_video_key:key,p_run:v2Enabled?runId:null,p_action:"state"});
+    const {data,error}=await watch({p_video_key:key,p_run:runId??null,p_action:"state"});
     if(!alive.current||version!==generation.current)return;
     if(error){stopValidation();return}
     publish(data as VideoWatchState);
@@ -222,7 +221,7 @@ export function BibleProjectPlayer({resource,book,signedIn,onClose,onBonus,onRec
  ].join("\n"):"";
  return <div className="video-modal-backdrop" role="presentation" onClick={onClose}>
   <section className="video-modal" role="dialog" aria-modal="true" aria-label={"Panorama "+resource.title} ref={containerRef} onClick={e=>e.stopPropagation()}>
-   <header className="video-modal-header"><div><span className="eyebrow">PANORAMA DO LIVRO · +5 XP EXTRA</span><h2>{resource.title}</h2></div><button type="button" aria-label="Fechar vídeo" onClick={onClose}><X size={24}/></button></header>
+   <header className="video-modal-header"><div><span className="eyebrow">PANORAMA DO LIVRO{eligibleContext?" · +5 XP EXTRA":""}</span><h2>{resource.title}</h2></div><button type="button" aria-label="Fechar vídeo" onClick={onClose}><X size={24}/></button></header>
    {receipt&&session?<div className="panorama-proof">
     <div className="victory-icon"><CheckCircle2 size={48}/></div>
     <span className="eyebrow">VÍDEO E RESPOSTAS CONFIRMADOS</span>
@@ -255,7 +254,7 @@ export function BibleProjectPlayer({resource,book,signedIn,onClose,onBonus,onRec
     onEnded={()=>{void send("ended")}} onError={()=>setMessage("Não foi possível reproduzir o panorama. Tente novamente; nenhum XP foi concedido.")}/></Suspense>:<div role="alert"><Video size={25}/><p>Vídeo indisponível neste momento.</p></div>}</div>
    <div className="video-controls">{source.exact&&<button type="button" className="secondary-cta" onClick={fullscreen}><Expand size={17}/> TELA CHEIA</button>}<a href={resource.url} target="_blank" rel="noopener noreferrer"><ExternalLink size={16}/> Fonte original</a></div>
    <p className="video-credit"><strong>BibleProject</strong> é o autor e proprietário deste conteúdo. Mais recursos em <a href="https://bibleproject.com" target="_blank" rel="noopener noreferrer">bibleproject.com</a>. O vídeo não substitui os capítulos da leitura anual.</p>
-   {!signedIn?<p className="video-status">Entre na sua conta para conquistar XP extra pelos vídeos.</p>:v2Enabled&&!runId?<p className="video-status">Ative sua Jornada V2 para conquistar XP pelos vídeos.</p>:session?.daily_limit?<p role="status">Você já ganhou XP por um vídeo hoje. Pode assistir aos demais e voltar amanhã para pontuar.</p>:session?.already_awarded?<div className="video-success"><CheckCircle2 size={20}/> +5 XP já registrados para este panorama.
+   {!signedIn?<p className="video-status">Entre na sua conta para conquistar XP extra pelos vídeos.</p>:runId===null?<p className="video-status">Ative sua Jornada para conquistar XP pelos vídeos.</p>:session?.daily_limit?<p role="status">Você já ganhou XP por um vídeo hoje. Pode assistir aos demais e voltar amanhã para pontuar.</p>:session?.already_awarded?<div className="video-success"><CheckCircle2 size={20}/> +5 XP já registrados para este panorama.
     {session.passed&&<button className="secondary-cta" type="button" onClick={()=>showReceipt(new Date().toLocaleString("pt-BR",{timeZone:"America/Sao_Paulo"}))}>Ver comprovante</button>}</div>:<div className="video-reward">
     {session?.ready?<><p>Duração: <strong>{formatVideoTime(session.duration_seconds)}</strong> · Tempo validado: <strong>{formatVideoTime(session.covered_seconds)}</strong> · Restante: <strong>{formatVideoTime(Math.max(0,session.duration_seconds-session.covered_seconds))}</strong></p>
     <progress aria-label="Progresso validado do panorama" max={session.duration_seconds} value={session.covered_seconds}/>
