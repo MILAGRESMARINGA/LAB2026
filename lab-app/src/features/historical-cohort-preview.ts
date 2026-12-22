@@ -23,7 +23,6 @@ export async function cohortRpc<T>(method:Method,args:Record<string,string|numbe
   const pilotErrors:Readonly<Record<string,string>>={
    lab_pilot_group_not_allowed:"As turmas deste grupo ainda não estão liberadas no piloto.",
    lab_pilot_cohort_limit:"Este grupo atingiu o limite de turmas abertas no piloto.",
-   lab_pilot_cohort_full:"Esta turma já recebeu 20 leitores. Aguarde uma nova turma.",
   };
   throw Error(Object.hasOwn(pilotErrors,error.message)?pilotErrors[error.message]:"Não foi possível concluir a ação da turma. Confira seu acesso e tente novamente.");
  }

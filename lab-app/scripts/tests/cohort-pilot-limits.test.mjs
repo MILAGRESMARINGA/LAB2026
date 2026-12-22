@@ -3,6 +3,7 @@ import {test} from "node:test";
 import assert from "node:assert/strict";
 
 const migration=readFileSync(new URL("../../supabase/migrations/20261222144000_historical_cohort_pilot_limits.sql",import.meta.url),"utf8");
+const correction=readFileSync(new URL("../../supabase/migrations/20261222150100_historical_cohort_no_participant_cap.sql",import.meta.url),"utf8");
 const pglite=process.env.LAB_COHORT_PGLITE_MODULE;
 test("pilot migration has no enable or seed step",()=>{
  assert.doesNotMatch(migration,/update\s+lab_cup\.reading_cohort_reader_release|insert\s+into\s+lab_cup\.reading_cohort_pilot_scope/i);
@@ -29,6 +30,7 @@ create table lab_cup.reading_cohorts(id uuid primary key,gc_id uuid,closed_at ti
 create table lab_cup.reading_cohort_enrollments(cohort_id uuid,reader_id uuid,participation text default 'active',primary key(cohort_id,reader_id));
 `);
   await db.exec(migration);
+  await db.exec(correction);
   for(const [id,kind] of [[gc,"church"],[ind,"independent"],[other,"church"],[unlisted,"church"],[uuid(5),"church"],[uuid(6),"church"]]){
    await db.query("insert into public.reading_groups(id,group_kind) values($1,$2)",[id,kind]);
   }
@@ -43,10 +45,11 @@ create table lab_cup.reading_cohort_enrollments(cohort_id uuid,reader_id uuid,pa
   await add(c1,gc); await add(c2,gc);
   await assert.rejects(add(c3,gc),/lab_pilot_cohort_limit/);
   await add(ci,ind);
-  for(let n=100;n<120;n++)await join(c1,n);
-  await assert.rejects(join(c1,120),/lab_pilot_cohort_full/);
+  for(let n=100;n<141;n++)await join(c1,n);
+  const all=await db.query("select count(*)::int as count from lab_cup.reading_cohort_enrollments where cohort_id=$1",[c1]);
+  assert.equal(all.rows[0].count,41);
   await db.query("update lab_cup.reading_cohort_enrollments set participation='eliminated' where cohort_id=$1 and reader_id=$2",[c1,uuid(100)]);
-  await assert.rejects(join(c1,120),/lab_pilot_cohort_full/);
+  await join(c1,141);
   await join(c2,100);
   await db.query("update lab_cup.reading_cohorts set closed_at=now() where id=$1",[c1]);
   await add(c3,gc);
