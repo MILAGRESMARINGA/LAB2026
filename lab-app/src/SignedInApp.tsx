@@ -5,6 +5,7 @@ import {StudyLibrary} from "./components/StudyLibrary";
 import {DailyJourneyStudy} from "./components/FirstWeekStudies";
 import {historicalPlan,historicalChapters} from "./domain/historical-plan";
 import {createNextGamePlan} from "./domain/game-plan-next";
+import {journeyFlameSignal} from "./domain/flame-presentation";
 import {AnimatedFlame} from "./components/AnimatedFlame";
 import {CLOCK_RULES} from "./domain/journey-clock-next";
 import './components/journey-viewport.css';
@@ -137,6 +138,16 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
  const stageDone=Boolean(game)&&!nextChapter;
  const stageProgress=stage.chapters.length?Math.round(completedIds.size/stage.chapters.length*100):0;
  const activeDays=v2Enabled?(v2Game?.completed_stages??0):(game?.completed_days??0);
+ const flame=journeyFlameSignal({
+  days:activeDays,monthlyLives:CLOCK_RULES.monthlyLives,
+  completed:v2Enabled?v2Game?.status==="completed":game?.finished,
+  failed:v2Enabled&&v2Game?.status==="failed",
+  lives:v2Enabled?v2Game?.remaining_lives_this_month:undefined,
+  studies:v2Enabled?v2Game?.studies_this_run:undefined,
+  stageCompleted:v2Enabled?Boolean(v2Game?.completed_at):stageDone,
+  serverAt:v2Enabled?v2Game?.server_at:game?.server_at,
+  deadlineAt:v2Enabled?v2Game?.normal_deadline_at:game?.day_ends_at
+ });
  const runXP=v2Enabled?(v2Game?.run_xp??0):(scorecard?.total_xp??game?.total_xp??0);
  const totalXP=historicalAccountXP??runXP;
  useEffect(()=>{
@@ -215,7 +226,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
    </form>
   </div>;
  return <div data-theme={theme} className={`game-app${user&&(tab==="journey"||tab==="today")?" is-journey-screen":""}`}>
-  <header className="game-header"><div className="brandmark"><span className="brand-symbol"><Flame size={23}/></span><div><strong>LAB<span>GAME</span></strong><small>LEITURA ANUAL DA BÍBLIA</small></div></div><div className="header-status">{tab==="journey"&&!lessonOpen&&<AnimatedFlame days={activeDays} showDays ended={v2Enabled&&v2Game?.status==="failed"} lifeRatio={v2Enabled&&v2Game&&v2Game.status!=="completed"?v2Game.remaining_lives_this_month/CLOCK_RULES.monthlyLives:1}/>}<span className="xp-counter" title="Pontos validados no servidor"><Award size={18}/>{totalXP} XP</span><span className="talents-counter" title="Marcos semanais da melhor sequência de leitura"><Trophy size={17}/>{talentMilestones} Talentos</span>{themeControl}</div></header>
+  <header className="game-header"><div className="brandmark"><span className="brand-symbol"><Flame size={23}/></span><div><strong>LAB<span>GAME</span></strong><small>LEITURA ANUAL DA BÍBLIA</small></div></div><div className="header-status"><div className="journey-header-metrics">{(tab==="journey"||tab==="today")&&!lessonOpen&&<AnimatedFlame days={activeDays} lifeRatio={flame.warmth} note={flame.note}/>}<span className="xp-counter" title="Pontos validados no servidor"><Award size={18}/>{totalXP.toLocaleString("pt-BR")} XP</span><span className="talents-counter" title="Marcos semanais da melhor sequência de leitura"><Trophy size={17}/>{talentMilestones} Talentos</span></div>{themeControl}</div></header>
   <NetworkStatus/>
   <DailyInAppPopup userId={user?.id??null}
    day={v2Enabled?(v2Game?.status==="active"?v2Game.stage:null):(game?.day??null)}

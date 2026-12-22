@@ -61,3 +61,29 @@ export function flameEnergy(completedDays:number,readingProgress:number|undefine
  }
  return {warmth,scale:(.58+growth*.42)*(.65+.35*warmth)};
 }
+
+
+/** Header indicator only. Missing telemetry is neutral; no game rules are changed. */
+export function journeyFlameSignal(input:{
+ days:number; completed?:boolean; failed?:boolean; lives?:number; monthlyLives:number;
+ studies?:number; stageCompleted?:boolean; serverAt?:string|null; deadlineAt?:string|null;
+}):{warmth:number;note:string}{
+ if(input.completed)return {warmth:1,note:"Jornada concluída"};
+ if(input.failed)return {warmth:0,note:"Tentativa encerrada"};
+ const reasons:string[]=[];
+ let warmth=input.days>0?1:.65;
+ const now=Date.parse(input.serverAt??"");
+ const deadline=Date.parse(input.deadlineAt??"");
+ if(!input.stageCompleted&&Number.isFinite(now)&&Number.isFinite(deadline)&&now>=deadline){
+  warmth*=.53;reasons.push("leitura em atraso");
+ }
+ if(typeof input.lives==="number"&&Number.isFinite(input.lives)&&input.monthlyLives>0&&input.lives<input.monthlyLives){
+  const lives=Math.max(0,input.lives);
+  warmth*=.45+.55*lives/input.monthlyLives;
+  reasons.push(lives===1?"1 vida neste mês":lives+" vidas neste mês");
+ }
+ if(input.studies===0&&input.days>0){
+  warmth*=.85;reasons.push("sem estudo confirmado nesta jornada");
+ }
+ return {warmth,note:reasons.join(" · ")||(input.days>0?"Leitura em dia":"Aguardando primeira etapa confirmada")};
+}

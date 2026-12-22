@@ -15,6 +15,7 @@ import "./journey-reader.css";
 import "./reader-access.css";
 import "./reader-focus.css";
 
+const MIN_READER_SIZE=24, MAX_READER_SIZE=52, DEFAULT_READER_SIZE=26;
 const SIZE_KEY="lab.reader.fontSize";
 
 function EditionCredit({edition}:{edition:string}){
@@ -29,9 +30,9 @@ function EditionCredit({edition}:{edition:string}){
 function savedReaderSize(){
  try{
   const value=Number(window.localStorage.getItem(SIZE_KEY));
-  if(Number.isInteger(value)&&value>=18&&value<=36)return value;
+  if(Number.isInteger(value)&&value>=MIN_READER_SIZE&&value<=MAX_READER_SIZE)return value;
  }catch{/* Storage may be unavailable. */}
- return 22;
+ return DEFAULT_READER_SIZE;
 }
 
 // The voice controls access only the main edition. They never confirm a reading or advance a lesson.
@@ -140,7 +141,7 @@ export function BibleReader({chapterId,libraryActions,onConfirm,onOpen,busy=fals
  const [fontSize,setFontSize]=useState(savedReaderSize);
  const voice=useChapterVoice(chapter);
  const changeSize=(delta:number)=>{
-  const next=Math.min(36,Math.max(18,fontSize+delta));
+  const next=Math.min(MAX_READER_SIZE,Math.max(MIN_READER_SIZE,fontSize+delta));
   setFontSize(next);
   try{window.localStorage.setItem(SIZE_KEY,String(next))}catch{/* Keep the session preference. */}
  };
@@ -220,7 +221,7 @@ export function BibleReader({chapterId,libraryActions,onConfirm,onOpen,busy=fals
   {journeyMode?<div className="bible-reader-header journey-chapter-heading">
    <h2><BookOpen size={18} aria-hidden="true"/> <span>{chapter?chapter.book_name+" "+chapter.chapter_number:"Leitura bíblica"}</span></h2>
    <button type="button" className="reader-study-tool journey-type-button" aria-label="Opções de leitura" onClick={()=>settings.current?.showModal()}>Aa</button>
-  </div>:!libraryActions&&<div className="bible-reader-header"><div><span className="eyebrow">LEIA NA PRÓPRIA PLATAFORMA</span><strong><BookOpen size={17}/> {editionTitle}</strong></div>{voice.controls}<div className="reader-font-controls"><button type="button" aria-label="Diminuir fonte" disabled={fontSize<=18} onClick={()=>changeSize(-2)}><Minus size={17}/></button><span aria-live="polite">{fontSize} px</span><button type="button" aria-label="Aumentar fonte" disabled={fontSize>=36} onClick={()=>changeSize(2)}><Plus size={17}/></button></div></div>}
+  </div>:!libraryActions&&<div className="bible-reader-header"><div><span className="eyebrow">LEIA NA PRÓPRIA PLATAFORMA</span><strong><BookOpen size={17}/> {editionTitle}</strong></div>{voice.controls}<div className="reader-font-controls"><button type="button" aria-label="Diminuir fonte" disabled={fontSize<=MIN_READER_SIZE} onClick={()=>changeSize(-2)}><Minus size={17}/></button><span aria-live="polite">{fontSize} px</span><button type="button" aria-label="Aumentar fonte" disabled={fontSize>=MAX_READER_SIZE} onClick={()=>changeSize(2)}><Plus size={17}/></button></div></div>}
   {!journeyMode&&!libraryActions&&<>
   <div className="reader-editions"><label>Tradução<select aria-label="Tradução" value={edition} onChange={event=>changeEdition(event.target.value)}>{editions.map(item=><option key={item.code} value={item.code} disabled={!item.available}>{item.title}{!item.available?" · indisponível":""}</option>)}</select></label>
    <button type="button" className="secondary-cta" disabled={!alternatives.length} onClick={()=>{setCompare(value=>!value);if(!compareEdition||compareEdition===edition)setCompareEdition(alternatives[0]?.code??"")}}>{compare?"Fechar comparação":"Comparar 2 versões"}</button>
@@ -253,7 +254,7 @@ export function BibleReader({chapterId,libraryActions,onConfirm,onOpen,busy=fals
    </button>}
   </div>}
   {studyNotice&&<p role="status" className="reader-study-notice">{studyNotice}</p>}
-  {!journeyMode&&!libraryActions&&chapter.chapter_number===1&&<BookIntroduction book={chapter.book_name} onVideo={onVideo?(resource,book)=>{voice.stop();onVideo(resource,book)}:undefined}/>}<div id="bible-chapter-text" lang={edition==="KJV"?"en-US":"pt-BR"} className="bible-verse-scroll" tabIndex={0} ref={scrollRef} onScroll={observe} style={{fontSize:fontSize+"px"}} aria-label={"Texto de "+chapter.book_name+" capítulo "+chapter.chapter_number}>
+  {!journeyMode&&!libraryActions&&chapter.chapter_number===1&&<BookIntroduction book={chapter.book_name} onVideo={onVideo?(resource,book)=>{voice.stop();onVideo(resource,book)}:undefined}/>}<div id="bible-chapter-text" lang={edition==="KJV"?"en-US":"pt-BR"} className="bible-verse-scroll" tabIndex={0} ref={scrollRef} onScroll={observe} style={{fontSize:(fontSize/18)+"rem"}} aria-label={"Texto de "+chapter.book_name+" capítulo "+chapter.chapter_number}>
    {!journeyMode&&<h2>{chapter.book_name} {chapter.chapter_number}</h2>}
    {chapter.verses.map((verse,index)=>{
     const second=compared?.verses.find(item=>item.number===verse.number);
@@ -294,7 +295,7 @@ export function BibleReader({chapterId,libraryActions,onConfirm,onOpen,busy=fals
   {!journeyMode&&<p className="reader-attribution">Falas de Jesus em vermelho conforme revisão editorial de cada tradução. A ausência de destaque não indica ausência de fala.</p>}
   </>}
   {(journeyMode||libraryActions)&&<dialog ref={settings} className="journey-reader-options reader-options" aria-label="Opções de leitura"><button type="button" className="journey-options-close" aria-label="Fechar opções" onClick={()=>settings.current?.close()}>✕</button><h2>Opções de leitura</h2>
-  {(journeyMode||libraryActions)&&<div className="reader-font-controls"><button type="button" aria-label="Diminuir fonte" disabled={fontSize<=18} onClick={()=>changeSize(-2)}>−</button><span aria-live="polite">{fontSize} px</span><button type="button" aria-label="Aumentar fonte" disabled={fontSize>=36} onClick={()=>changeSize(2)}>+</button></div>}
+  {(journeyMode||libraryActions)&&<div className="reader-font-controls"><button type="button" aria-label="Diminuir fonte" disabled={fontSize<=MIN_READER_SIZE} onClick={()=>changeSize(-2)}>−</button><span aria-live="polite">{fontSize} px</span><button type="button" aria-label="Aumentar fonte" disabled={fontSize>=MAX_READER_SIZE} onClick={()=>changeSize(2)}>+</button></div>}
   <div className="reader-editions"><label>Tradução<select aria-label="Tradução" value={edition} onChange={event=>changeEdition(event.target.value)}>{editions.map(item=><option key={item.code} value={item.code} disabled={!item.available}>{item.title}{!item.available?" · indisponível":""}</option>)}</select></label>
    <button type="button" className="secondary-cta" disabled={!alternatives.length} onClick={()=>{setCompare(value=>!value);if(!compareEdition||compareEdition===edition)setCompareEdition(alternatives[0]?.code??"")}}>{compare?"Fechar comparação":"Comparar 2 versões"}</button>
    {compare&&<label>Segunda versão<select aria-label="Segunda versão" value={compareEdition} onChange={event=>setCompareEdition(event.target.value)}>{alternatives.map(item=><option key={item.code} value={item.code}>{item.title}</option>)}</select></label>}

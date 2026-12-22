@@ -35,7 +35,7 @@ it("reads aloud only on request, cancels stale speech and saves only the font pr
   expect(engine.speak).not.toHaveBeenCalled();
   await click("Aumentar fonte");
   expect(localStorage.getItem("lab.reader.fontSize")).toBe("32");
-  expect(host.querySelector<HTMLElement>(".bible-verse-scroll")?.style.fontSize).toBe("32px");
+  expect(host.querySelector<HTMLElement>(".bible-verse-scroll")?.style.fontSize).toBe(`${32/18}rem`);
   await click("Ouvir");
   const first=engine.speak.mock.calls[0][0];
   expect(first.lang).toBe("pt-BR");

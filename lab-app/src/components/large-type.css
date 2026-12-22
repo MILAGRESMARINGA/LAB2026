@@ -1,0 +1,68 @@
+/* Larger type without disabling pinch zoom or the browser's text preference. */
+:root { font-size: 112.5%; }
+.game-app > .game-header,
+.game-app.is-journey-screen > .game-header {
+  height: auto; min-height: 3.75rem; flex: none; padding-block: .45rem;
+}
+.game-app .game-header .header-status {
+  display: flex; flex-wrap: nowrap; align-items: center; max-width: none; min-width: 0;
+}
+.game-app .journey-header-metrics {
+  display: grid; grid-auto-flow: column; align-items: center;
+  justify-content: end; gap: 4px 9px;
+}
+.game-app .game-header .journey-header-metrics .xp-counter,
+.game-app .game-header .journey-header-metrics .talents-counter {
+  display: inline-flex; gap: 4px; font-size: .84rem; font-variant-numeric: tabular-nums; line-height: 1.15;
+}
+.game-app .journey-header-metrics .animated-flame { --flame-box: 2.15rem; }
+.game-app .journey-header-metrics .animated-flame[data-state="enfraquecida"] .animated-flame-shape {
+  filter: saturate(calc(.35 + var(--flame-warmth) * .60))
+    brightness(calc(.76 + var(--flame-warmth) * .24)) drop-shadow(0 0 2px #e77c434f);
+}
+.game-app .game-header .theme-switch { font-size: .84rem; min-height: 44px; }
+.game-app .game-footer, .game-app .small-caption {font-size: .83rem; line-height: 1.55;}
+.game-app .muted {font-size: .92rem;}
+.game-app .eyebrow {font-size: .78rem; letter-spacing: .065em;}
+.game-app .game-content :is(input:not([type=checkbox]):not([type=radio]),select,textarea),
+.access-page :is(input,select,textarea) {font-size: max(16px,1rem);}
+.game-app .game-content :is(.primary-cta,.secondary-cta),
+.game-app .study-library-panel .reader-study-tabs button {
+  font-size: .9rem; white-space: normal; overflow-wrap: anywhere;
+}
+.game-app :is(.study-reading-dialog,.historical-context-dialog,.daily-studies-panel,.lab-formation-detail) {
+  overflow-wrap: anywhere;
+}
+.game-app :is(.study-reading-dialog,.historical-context-dialog,.daily-studies-panel) :is(p,li,dd,dt,blockquote) {
+  font-size: 1rem; line-height: 1.65;
+}
+.game-app .study-reading-dialog .study-reading-body {font-size: 1.1rem; line-height: 1.65;}
+.game-app .study-reading-dialog .study-reading-body :is(p,li,dd,dt,blockquote) {font-size: inherit;}
+.game-app :is(.historical-context-dialog,.historical-day-context) summary {font-size: 1rem; white-space: normal;}
+.game-app .bible-reader .bible-verse-scroll {line-height: 1.6;}
+.game-app .bible-reader .bible-comparison-row p {font-size: inherit; overflow-wrap: anywhere;}
+.game-app .bible-reader .bible-verse sup {font-size: .68em;}
+.game-app .bible-reader .reader-font-controls span {font-size: .9rem;}
+.game-app .bible-reader .reader-attribution {font-size: .8rem; line-height: 1.5;}
+.game-app .journey-reader .reader-study-tools :is(button,.reader-study-tool,.daily-bread-trigger) {
+  font-size: .83rem; line-height: 1.2;
+}
+.game-app .journey-reader .reader-scroll-hint {font-size: .87rem;}
+.game-app .game-bottom-nav > :is(button,a) {font-size: .79rem; line-height: 1.2; white-space: normal;}
+@media(max-width: 620px) {
+  .game-app .game-header .header-status {gap: 6px;}
+  .game-app .journey-header-metrics {grid-template-columns: auto minmax(0,auto); grid-auto-flow: row; row-gap: 2px; column-gap: 4px;}
+  .game-app .journey-header-metrics .animated-flame {grid-area: 1/1/3/2; --flame-box: 1.95rem;}
+  .game-app .journey-header-metrics :is(.xp-counter,.talents-counter) {grid-column: 2;}
+  .game-app .journey-header-metrics :is(.xp-counter,.talents-counter) svg {width: .85rem; flex-shrink: 0;}
+  .game-app .game-header .theme-switch {width: 44px; min-width: 44px; padding: 0; justify-content: center; font-size: 0;}
+  .game-app .game-header .theme-switch svg {width: 20px; height: 20px;}
+  .game-app .journey-reader .reader-study-tools {grid-template-columns: repeat(auto-fit,minmax(min(84px,100%),1fr));}
+  .game-app .journey-reader .reader-study-tools:has(> :nth-child(4)) {grid-template-columns: repeat(2,minmax(0,1fr));}
+  .game-app .game-bottom-nav > :is(button,a) {font-size: .72rem; letter-spacing: 0; min-width: 0;}
+}
+@media(max-width: 380px) {
+  .game-app > .game-header {padding-inline: 8px;}
+  .game-app .game-header .brand-symbol {display: none;}
+  .game-app .game-header .brandmark strong {font-size: 1.13rem;}
+}

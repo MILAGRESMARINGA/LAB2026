@@ -1,5 +1,5 @@
 /* Offline shell only. No Supabase API, Bible text, auth, or personal progress is cached. */
-const CACHE="labgame-app-shell-v2";
+const CACHE="labgame-app-shell-v3";
 const PREFIX="labgame-app-shell-";
 self.addEventListener("install",event=>{
  event.waitUntil((async()=>{

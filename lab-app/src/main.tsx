@@ -10,6 +10,7 @@ import "./components/ranking.css";
 import "./components/theme-surfaces.css";
 import "./components/studies-and-navigation-depth.css";
 import "./components/reading-contrast.css";
+import "./components/large-type.css";
 import {initializeAppearance} from "./components/Appearance";
 import {captureCupInvite} from "./features/cup";
 initializeAppearance();
