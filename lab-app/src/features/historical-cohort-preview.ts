@@ -19,6 +19,13 @@ type Method="list"|"create"|"join"|"sync"|"reader_state"|"begin_chapter"|"confir
 export async function cohortRpc<T>(method:Method,args:Record<string,string|number>):Promise<T>{
  if(!historicalCohortUiEnabled||!supabase)throw Error("Ambiente autenticado de teste indisponível.");
  const {data,error}=await supabase.rpc("lab_reading_cohort_"+method,args);
- if(error)throw Error("Não foi possível concluir a ação da turma. Confira seu acesso e tente novamente.");
+ if(error){
+  const pilotErrors:Readonly<Record<string,string>>={
+   lab_pilot_group_not_allowed:"As turmas deste grupo ainda não estão liberadas no piloto.",
+   lab_pilot_cohort_limit:"Este grupo atingiu o limite de turmas abertas no piloto.",
+   lab_pilot_cohort_full:"Esta turma já recebeu 20 leitores. Aguarde uma nova turma.",
+  };
+  throw Error(Object.hasOwn(pilotErrors,error.message)?pilotErrors[error.message]:"Não foi possível concluir a ação da turma. Confira seu acesso e tente novamente.");
+ }
  return data as T;
 }
