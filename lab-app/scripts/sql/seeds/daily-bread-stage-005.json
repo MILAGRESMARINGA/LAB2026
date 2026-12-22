@@ -1,0 +1,1298 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 6,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco, tradicionalmente associado a Moisés; a narrativa aqui não identifica seu redator.",
+        "audience": "Nas Escrituras de Israel, esse relato confronta comunidades que poderiam se acostumar com o uso da força e convida a reconhecer a justiça e a misericórdia de Deus.",
+        "genre": "Narrativa primeva com fala divina de juízo, instruções e promessa",
+        "setting": "Entre a genealogia de Adão e a chegada do dilúvio, a violência toma conta da terra. Noé é destacado dentro dessa geração, não fora da sociedade humana."
+      },
+      "exegesis": {
+        "structure": "Em 1–4, a multiplicação humana é acompanhada de uniões enigmáticas e de um limite divino. Em 5–8, Deus vê a expansão do mal e Noé aparece como contraste. Em 9–13, o relato volta a olhar a terra corrompida; em 14–22, a palavra de juízo vem acompanhada de instruções para preservar a vida.",
+        "terms": [
+          {
+            "term": "Filhos de Deus",
+            "explanation": "A expressão recebe leituras antigas e posteriores: seres celestes, governantes poderosos ou uma linhagem humana. Nenhuma deve ser imposta como a única interpretação que o capítulo torna possível."
+          },
+          {
+            "term": "Arrependimento divino",
+            "explanation": "A linguagem narrativa comunica pesar real diante da violência humana e uma mudança no modo de Deus tratar aquela situação, não uma confissão de culpa ou ignorância."
+          },
+          {
+            "term": "Violência",
+            "explanation": "Mais do que falhas privadas, o termo põe à vista um mundo social corrompido pela agressão e pela injustiça; essa é a razão declarada do juízo em 6:13."
+          },
+          {
+            "term": "Aliança",
+            "explanation": "Compromisso que Deus toma a iniciativa de prometer a Noé e sua casa. Gênesis 9 retomará a palavra e mostrará a amplitude da promessa após o dilúvio."
+          }
+        ]
+      },
+      "theology": "O Juiz não é indiferente: vê a degradação, lamenta-a e responde. É também Deus quem fala primeiro e toma a iniciativa da aliança. Em uma leitura pentecostal arminiana, a obediência de Noé ilustra resposta à graça, não compra de salvação; o relato não formula por si um sistema completo sobre liberdade ou eleição.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 3,
+          "start": 17,
+          "end": 19,
+          "explanation": "O solo e o trabalho já haviam sido atingidos na ruptura do Éden; em Gênesis 6, a violência humana tem consequências que alcançam a terra e os outros seres vivos."
+        },
+        {
+          "book_id": 1,
+          "chapter": 9,
+          "start": 8,
+          "end": 15,
+          "explanation": "O compromisso anunciado a Noé torna-se explícito depois do dilúvio e inclui seus descendentes e os seres vivos, com o arco como sinal."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 7,
+          "end": 7,
+          "explanation": "Hebreus interpreta a construção da arca como resposta de fé a uma advertência sobre o que ainda não se via."
+        },
+        {
+          "book_id": 40,
+          "chapter": 24,
+          "start": 37,
+          "end": 39,
+          "explanation": "Jesus usa os dias de Noé para alertar sobre a falta de preparo diante da sua vinda. O uso do episódio não resolve a identidade dos personagens dos versos 1–4."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada para aprofundar o pano de fundo: consulte o comentário em Gênesis 6 junto aos relatos antigos de dilúvio. Compare a função de cada narrativa antes de tirar conclusões sobre a relação histórica entre elas."
+        }
+      ],
+      "reflection": "O perigo não é só praticar violência evidente, mas deixar de reconhecê-la quando a vantagem é nossa. A integridade de Noé chama a identificar uma atitude tolerada no próprio meio, escutar quem sofre seu efeito e responder de forma concreta.",
+      "tension": "Deus é paciente, mas sua paciência não é aprovação do mal. Noé começa a obedecer enquanto o perigo anunciado ainda não tomou forma visível.",
+      "learning": "O texto une três realidades que não devem ser separadas: Deus nomeia a violência, Deus oferece um caminho de preservação e Noé coopera com o que lhe foi confiado.",
+      "applications": [
+        "Escolha uma prática que seu grupo trata como normal, mas que humilha alguém. Pense numa forma segura de interrompê-la ou apoiar a pessoa afetada.",
+        "Volte a um compromisso legítimo que você tem adiado por não ver resultado. Defina uma ação pequena, verificável e possível nesta semana.",
+        "Separe em papel o que é responsabilidade sua e o que não pode controlar. Use isso para orar e procurar ajuda quando a situação ultrapassar suas forças."
+      ],
+      "prayer": "Senhor, não deixes que eu me acostume com a injustiça. Dá-me sensibilidade para ouvir quem sofre, coragem para mudar o que depende de mim e fé para obedecer quando ainda não vejo o resultado.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:6",
+        "edition": "ONBV",
+        "thesis": "Ao confrontar uma terra tomada pela violência, Deus expressa pesar, anuncia juízo e inicia uma aliança que convoca Noé a agir para preservar a vida.",
+        "summary": "Gênesis 6 não começa com uma descrição da arca, mas com o crescimento da humanidade e uma cena de uniões cuja identidade é discutida. A mudança de foco é decisiva: o Senhor vê a expansão do mal e lamenta o rumo da criação, enquanto Noé se destaca. A narrativa volta a examinar a terra e nomeia a violência como causa do juízo. Então a fala divina dá instruções concretas: preparar uma embarcação, receber a família e os animais e guardar alimento. A promessa de aliança contrasta com a destruição anunciada; a resposta de Noé aparece em suas ações. O capítulo não oferece uma licença para julgar vítimas de desastres, mas descreve como Deus lida com a violência e chama uma pessoa à fidelidade naquela situação.",
+        "reading_method": "Leia os verbos atribuídos a Deus nos versos 5–13 e, depois, os mandamentos de 14–21. Compare os retratos de Noé nos versos 8–9 e 22. Ao encontrar termos difíceis, distinga o que a ONBV traduz, o que o contexto sustenta e o que depende de uma interpretação debatida.",
+        "movements": [
+          {
+            "title": "Crescimento e limite",
+            "start": 1,
+            "end": 4,
+            "explanation": "A expansão humana desemboca numa cena de apropriação e renome antigo. A sentença divina introduz um limite sem responder a todas as perguntas sobre aquelas uniões."
+          },
+          {
+            "title": "O mal diante do Senhor",
+            "start": 5,
+            "end": 8,
+            "explanation": "O olhar divino evidencia a extensão do mal; o pesar conduz ao anúncio do juízo. O contraste com Noé prepara a possibilidade de preservação."
+          },
+          {
+            "title": "Noé e a terra corrompida",
+            "start": 9,
+            "end": 13,
+            "explanation": "O perfil de Noé e sua família é colocado ao lado do estado da terra. A fala divina dá a razão do juízo: a violência que encheu o mundo humano."
+          },
+          {
+            "title": "A arca, a promessa e a resposta",
+            "start": 14,
+            "end": 22,
+            "explanation": "A ordem de construir antecede a promessa de aliança e as instruções de sustento. Noé faz o que Deus lhe pede, dando forma prática à sua resposta."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 5,
+            "insight": "O Senhor examina tanto as ações quanto o rumo habitual dos pensamentos."
+          },
+          {
+            "verse": 8,
+            "insight": "A primeira menção de Noé nesta cena aparece como contraste antes da descrição de suas obras."
+          },
+          {
+            "verse": 13,
+            "insight": "O motivo declarado não é simplesmente a multiplicação da população, mas a violência que enche a terra."
+          },
+          {
+            "verse": 18,
+            "insight": "A promessa de aliança é pronunciada antes de Noé poder colher qualquer resultado de seu trabalho."
+          },
+          {
+            "verse": 22,
+            "insight": "O capítulo termina com a ação de Noé, não com um discurso de autojustificação."
+          }
+        ],
+        "biblical_theology": "A culpa humana que já afetava a terra em Gênesis 3 toma dimensão social no dilúvio. A promessa a Noé aponta para Gênesis 9, onde Deus se compromete também com seus descendentes e os seres vivos. Hebreus 11:7 chama a preparação da arca de obra da fé; Mateus 24:37–39 usa o episódio para chamar à vigilância. Essas releituras não transformam as medidas da arca ou a idade humana em fórmulas de salvação.",
+        "doctrines": [
+          {
+            "title": "A santidade de Deus e seu pesar",
+            "verse": 6,
+            "teaching": "O narrador faz o leitor ouvir a dor de Deus diante daquilo que destrói a vida criada. A santidade não é indiferença diante do sofrimento e da perversidade.",
+            "limit": "A expressão não atribui erro moral a Deus nem pretende definir como o conhecimento divino funciona."
+          },
+          {
+            "title": "Iniciativa da aliança",
+            "verse": 18,
+            "teaching": "Deus anuncia o compromisso e inclui uma casa inteira no caminho de preservação. O primeiro movimento da aliança, nesta cena, é palavra dada por Deus.",
+            "limit": "O verso não torna parentesco garantia de salvação eterna nem elimina a necessidade de resposta pessoal à graça."
+          },
+          {
+            "title": "Obediência como resposta",
+            "verse": 22,
+            "teaching": "Noé traduz a confiança em tarefas ordinárias: constrói, organiza e prepara provisões. Hebreus 11:7 lê essa ação como fé diante do que ainda não se via.",
+            "limit": "A experiência de Noé não promete proteção física idêntica a todo fiel, nem autoriza agir sob qualquer impulso apresentado como ordem divina."
+          }
+        ],
+        "interpretive_care": "Não assente uma doutrina de anjos, demônios ou sexualidade em 6:1–4 isoladamente. Os 120 anos são entendidos como limite de vida ou prazo até o juízo; na tradução usada aqui, a frase soa como limite, mas as idades posteriores de Gênesis impedem simplificá-la como teto imediatamente universal. Não use o juízo narrado para acusar vítimas de enchentes contemporâneas.",
+        "questions": [
+          "Por que a violência reaparece no diagnóstico divino mesmo depois de o texto descrever Noé?",
+          "Que diferença faz ler a promessa de aliança antes da frase final sobre a obediência de Noé?",
+          "Como reconhecer uma prática violenta normalizada na nossa convivência sem culpar quem já sofre seus efeitos?"
+        ],
+        "exercise": "Faça duas colunas: anote nos versos 13–22 o que Deus promete fazer e o que Noé precisa fazer. Escreva em seguida um exemplo atual de confiança que não é passividade e de ação que não é tentativa de controlar tudo.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A população cresce, e o narrador menciona o nascimento de filhas.",
+            "interpretation": "A multiplicação, por si, corresponde à continuidade da vida. Este verso prepara a cena seguinte sem atribuir o mal ao nascimento das mulheres.",
+            "limit": "Não leia a presença das filhas como causa moral do juízo."
+          },
+          {
+            "verse": 2,
+            "observation": "Os chamados filhos de Deus escolhem mulheres de acordo com sua preferência.",
+            "interpretation": "O relato focaliza quem vê e toma; nessa descrição assimétrica, o desejo de quem tem a iniciativa não é apresentado como medida da justiça.",
+            "limit": "A frase não basta para identificar esses personagens nem para reconstruir o consentimento em cada união."
+          },
+          {
+            "verse": 3,
+            "observation": "O Senhor anuncia que seu Espírito não continuará indefinidamente com os humanos e menciona 120 anos.",
+            "interpretation": "A rebelião não torna a humanidade independente de Deus: ela continua sujeita ao limite que o Senhor enuncia. A ONBV apresenta o número como duração da vida.",
+            "limit": "Há leituras como prazo até o dilúvio; não trate a cifra como previsão cronológica indiscutível."
+          },
+          {
+            "verse": 4,
+            "observation": "O narrador aproxima gigantes, uniões e figuras de renome antigo.",
+            "interpretation": "Fama e poder não equivalem à aprovação divina. O verso conduz a um diagnóstico do mal, em vez de transformar os heróis numa referência de conduta.",
+            "limit": "A relação exata entre os grupos mencionados e os acontecimentos do relato permanece debatida."
+          },
+          {
+            "verse": 5,
+            "observation": "O Senhor vê a piora da maldade e sua presença nos pensamentos humanos.",
+            "interpretation": "A corrupção atinge as disposições que dão origem aos atos. O narrador não deixa o leitor medir a injustiça apenas pelo que consegue ver de fora.",
+            "limit": "Pensamento intrusivo ou tentação não são, automaticamente, intenção aprovada ou agressão cometida."
+          },
+          {
+            "verse": 6,
+            "observation": "O pesar do Senhor é expresso como dor no coração.",
+            "interpretation": "O movimento de ver e doer contrasta com a ideia de um Juiz impassível diante da destruição da sua criação. A linguagem narrativa torna a gravidade da ruptura perceptível.",
+            "limit": "Não é preciso atribuir erro, ignorância ou arrependimento de pecado a Deus para levar esse pesar a sério."
+          },
+          {
+            "verse": 7,
+            "observation": "O anúncio inclui seres humanos e animais no juízo sobre a terra.",
+            "interpretation": "A narrativa descreve um mundo interligado: a ruína moral de quem ocupa a terra tem alcance para além da espécie humana.",
+            "limit": "A inclusão dos animais não significa que tenham cometido a violência atribuída aos humanos."
+          },
+          {
+            "verse": 8,
+            "observation": "Noé recebe um tratamento distinto em meio ao anúncio de destruição.",
+            "interpretation": "A exceção faz o leitor passar do diagnóstico coletivo à possibilidade de uma relação preservada com Deus. A linguagem de favor em outras traduções ajuda a perceber a iniciativa divina.",
+            "limit": "O verso não descreve uma tabela de méritos nem informa que Noé nunca pecou."
+          },
+          {
+            "verse": 9,
+            "observation": "Noé é descrito como justo, íntegro e orientado pela vontade de Deus.",
+            "interpretation": "A integridade tem contorno relacional e cotidiano. Em contraste com o ambiente, a direção da vida de Noé é reconhecida pelo narrador, antes de as instruções da arca aparecerem.",
+            "limit": "Integridade aqui não é a afirmação de impecabilidade ou de autossalvação."
+          },
+          {
+            "verse": 10,
+            "observation": "Sem, Cam e Jafé são apresentados como filhos de Noé.",
+            "interpretation": "A lista liga a história de um homem à casa que compartilhará a preservação. Os nomes voltam quando a família entra e ganha continuidade após o dilúvio.",
+            "limit": "A ordem da lista não resolve por si a idade relativa dos filhos."
+          },
+          {
+            "verse": 11,
+            "observation": "A violência domina a terra, qualificada como corrompida aos olhos de Deus.",
+            "interpretation": "O mal deixa de parecer somente uma soma de conflitos particulares: caracteriza o ambiente social examinado pelo Senhor.",
+            "limit": "Não aplique o rótulo de geração condenada para justificar hostilidade contra grupos atuais."
+          },
+          {
+            "verse": 12,
+            "observation": "Deus vê a corrupção e a conduta da humanidade.",
+            "interpretation": "O olhar divino antecede a sentença e dá continuidade ao diagnóstico do verso 11. A percepção de Deus, e não um boato entre personagens, governa a cena.",
+            "limit": "O verso não enumera todos os tipos de crime daquela geração."
+          },
+          {
+            "verse": 13,
+            "observation": "Deus anuncia a Noé a destruição e nomeia o crime que enche a terra.",
+            "interpretation": "O juízo é apresentado com uma razão moral expressa. A palavra dirigida a Noé também abre o caminho das instruções seguintes.",
+            "limit": "O anúncio pertence a Deus nesta narrativa; não é ordem para leitores executarem vingança."
+          },
+          {
+            "verse": 14,
+            "observation": "A arca deve ter madeira, compartimentos e revestimento nos dois lados.",
+            "interpretation": "A resposta exigida de Noé é trabalhosa e verificável. A ameaça ainda não visível requer que ele trabalhe com cuidado e organize espaço para outras vidas.",
+            "limit": "A identificação exata da madeira antiga é discutida; cipreste é a opção da tradução adotada."
+          },
+          {
+            "verse": 15,
+            "observation": "Noé recebe medidas concretas para comprimento, largura e altura.",
+            "interpretation": "O tamanho dá materialidade ao compromisso em vez de oferecer apenas consolo abstrato. Na ONBV, as unidades foram convertidas para a leitura contemporânea.",
+            "limit": "Conversões de côvados variam; o verso não demonstra por si a viabilidade de qualquer reconstrução moderna."
+          },
+          {
+            "verse": 16,
+            "observation": "Instruções distinguem abertura, níveis interiores e acesso lateral.",
+            "interpretation": "A distribuição interna pertence ao cuidado prático com a preservação. A precisão põe em foco a instrução que Noé recebe, não sua improvisação.",
+            "limit": "O termo antigo da abertura é debatido; não retire do desenho uma alegoria obrigatória."
+          },
+          {
+            "verse": 17,
+            "observation": "Deus relaciona a construção ao dilúvio e enuncia sua gravidade.",
+            "interpretation": "O mesmo Deus que manda preparar preservação anuncia a ruína que a torna necessária. A arca não surge como abstração religiosa, mas em resposta à ameaça concreta.",
+            "limit": "A linguagem abrangente do relato não é um tratado de hidrologia, geologia ou classificação biológica."
+          },
+          {
+            "verse": 18,
+            "observation": "Deus promete aliança e inclui a família de Noé na entrada.",
+            "interpretation": "A promessa não surge por acúmulo de resultados da construção. Deus se compromete, e esse compromisso abre futuro para uma comunidade, não só para um indivíduo.",
+            "limit": "A sobrevivência da casa na narrativa não equivale ao perdão automático de todos os familiares de um crente."
+          },
+          {
+            "verse": 19,
+            "observation": "Animais de ambos os sexos devem ser recebidos para sobreviver.",
+            "interpretation": "O objetivo declarado é conservar a vida. O cuidado de Noé, portanto, não termina nas necessidades de sua própria família.",
+            "limit": "A instrução geral é especificada em 7:2–3; o verso não é uma classificação zoológica moderna."
+          },
+          {
+            "verse": 20,
+            "observation": "A enumeração inclui aves, animais de quatro patas e os que rastejam.",
+            "interpretation": "A variedade faz eco à criação e ressalta que seres distintos têm lugar na preservação. O texto une a vinda dos animais ao dever de recebê-los.",
+            "limit": "Não extraia do catálogo um mapa de origem ou migração de cada espécie."
+          },
+          {
+            "verse": 21,
+            "observation": "A reserva de alimento abrange as pessoas e os animais.",
+            "interpretation": "O compromisso com a sobrevivência não termina ao abrir espaço na arca. Sustentar vidas durante a crise requer preparar provisões antes que faltem.",
+            "limit": "O trecho não prescreve método universal de armazenamento nem legitima acumulação indiferente à necessidade do próximo."
+          },
+          {
+            "verse": 22,
+            "observation": "Noé realiza o que Deus lhe ordena, conforme o fecho da cena.",
+            "interpretation": "Em vez de atribuir crédito à sua própria competência, o narrador mede sua ação pela palavra recebida. Hebreus 11:7 reconhecerá aí a obediência da fé.",
+            "limit": "A frase não indica que o fiel possa dispensar discernimento nem que agir corretamente elimine todo risco."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 1,
+    "chapter_number": 7,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco, tradicionalmente associado a Moisés. O narrador de Gênesis 7 não se identifica.",
+        "audience": "Nas Escrituras de Israel, a história da preservação de Noé chama a levar a sério a palavra de Deus e o cuidado com a vida.",
+        "genre": "Narrativa de dilúvio com ordens, listas e marcas de tempo",
+        "setting": "Noé já recebeu instruções para a construção. O capítulo começa com a convocação para entrar na arca e se encerra antes de as águas começarem a baixar."
+      },
+      "exegesis": {
+        "structure": "Os versos 1–5 convocam Noé e indicam quem e o que entra; 6–12 situam o início do dilúvio e retomam a entrada. Em 13–16 a família e os animais são enumerados, e o Senhor fecha a porta. Nos versos 17–24, a subida das águas culmina na perda de vidas e no registro da duração.",
+        "terms": [
+          {
+            "term": "Puro e impuro",
+            "explanation": "Categorias ligadas ao uso ritual, não a valor moral dos animais. Gênesis 8:20 liga animais e aves puros ao sacrifício de Noé; Gênesis 7 não apresenta a classificação completa."
+          },
+          {
+            "term": "Fontes do abismo e comportas do céu",
+            "explanation": "A narrativa usa imagens de águas vindas de baixo e de cima. Leia a cena em contraste com a ordenação das águas e do chão seco em Gênesis 1."
+          },
+          {
+            "term": "Pares e sete casais",
+            "explanation": "A ONBV fala em sete casais de animais puros e de aves e em um casal de cada animal impuro. A entrada de dois em dois descreve o arranjo em pares, sem suprimir a diferença de quantidade."
+          },
+          {
+            "term": "Quarenta e cento e cinquenta dias",
+            "explanation": "O primeiro número acompanha a chuva e a subida que ergue a arca; o segundo marca a longa permanência das águas. O texto não manda somar os períodos como se fossem sucessivos."
+          }
+        ]
+      },
+      "theology": "O Senhor, que denuncia a violência em Gênesis 6, cumpre o aviso e preserva vida por meio da arca. A fé de Noé é uma resposta à palavra recebida, não controle da tempestade. A proteção de Deus, na história, não elimina a espera nem autoriza atribuir tragédias atuais ao pecado das vítimas.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 8,
+          "start": 1,
+          "end": 5,
+          "explanation": "As águas começam a baixar quando Deus se lembra de Noé e dos animais. A longa duração de Gênesis 7 prepara a virada, não exige supor que Deus os tenha esquecido."
+        },
+        {
+          "book_id": 1,
+          "chapter": 8,
+          "start": 18,
+          "end": 22,
+          "explanation": "A saída e o holocausto de animais e aves puros esclarecem, adiante, a função da distinção ritual; depois Deus anuncia seu compromisso com o curso das estações."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 7,
+          "end": 7,
+          "explanation": "Hebreus coloca a arca entre as ações da fé: Noé ouviu a advertência sobre o que ainda não se via e preparou abrigo para sua casa."
+        },
+        {
+          "book_id": 60,
+          "chapter": 3,
+          "start": 18,
+          "end": 22,
+          "explanation": "Pedro aproxima a travessia pela água e o batismo, mas situa a salvação na ressurreição de Jesus Cristo e distingue o batismo de uma simples lavagem do corpo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada para aprofundar a linguagem do abismo e a representação do dilúvio no antigo Oriente Próximo: consulte as notas a Gênesis 7, distinguindo formas literárias compartilhadas das afirmações próprias de Gênesis."
+        }
+      ],
+      "reflection": "Depois de entrar, Noé não determina quando as águas baixam. Há momentos em que já fizemos a parte que nos cabe e ainda resta esperar. Nessa espera, a fidelidade inclui manter cuidados ordinários, dividir responsabilidades e não confundir o que demora com abandono por Deus.",
+      "tension": "O aviso exige ação antes do perigo, mas a ação não dá domínio sobre o desfecho. A arca é erguida pelas mesmas águas que trazem ruína ao redor.",
+      "learning": "A história distingue a palavra dada por Deus, a resposta de Noé, o cuidado com vidas que lhe foram confiadas e a espera que ninguém consegue abreviar por vontade própria.",
+      "applications": [
+        "Em uma situação que exige espera, faça duas listas: o que já está encaminhado e o que ainda depende de você. Realize uma ação concreta da segunda.",
+        "Se alguém sofreu enchente ou outra calamidade, evite explicações fáceis. Pergunte de que precisa e apoie iniciativas confiáveis de cuidado e proteção.",
+        "Escolha uma responsabilidade cotidiana que normalmente passa despercebida. Nesta semana, combine com sua família ou comunidade como dividi-la sem sobrecarregar quem já faz mais."
+      ],
+      "prayer": "Senhor, ensina-nos a ouvir antes de agir e a agir quando somos chamados. Sustenta-nos quando não podemos apressar respostas. Dá-nos compaixão por quem perdeu casa, trabalho ou família, e mãos dispostas a ajudar.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:7",
+        "edition": "ONBV",
+        "thesis": "A entrada na arca dá forma à fé de Noé; o aumento das águas revela a gravidade do juízo e a preservação que Deus realiza no meio dele.",
+        "summary": "A palavra que mandou construir agora pede a entrada de uma casa e de muitos animais. Gênesis 7 distingue as quantidades dos animais puros e impuros, relata o intervalo de sete dias e marca o início das águas com referência precisa à vida de Noé. A retomada da entrada põe diante do leitor a família e os animais que atravessarão a crise, e o Senhor fecha a porta. As águas levantam a arca, dominam a paisagem e fazem morrer os seres da terra seca descritos no relato. O contraste não fecha rapidamente a história: as águas permanecem por cento e cinquenta dias. O capítulo ensina a ler juntos o cumprimento da advertência, o custo da violência e o compromisso de Deus em preservar a vida.",
+        "reading_method": "Sublinhe os verbos de entrada nos versos 1–16 e os verbos que marcam a subida em 17–20. Compare as quantidades de 7:2–3 com o modo de entrada de 7:8–9. Ao ler 7:24, prossiga até 8:1–5 para notar quais períodos o narrador distingue.",
+        "movements": [
+          {
+            "title": "A convocação para entrar",
+            "start": 1,
+            "end": 5,
+            "explanation": "A palavra de Deus identifica quem entra, diferencia categorias de animais e avisa quando começa a chuva. Noé responde à ordem."
+          },
+          {
+            "title": "Sete dias e a chegada das águas",
+            "start": 6,
+            "end": 12,
+            "explanation": "O relato registra a idade de Noé, suas companhias e o intervalo anunciado. Águas vindas de cima e de baixo marcam a dimensão da crise."
+          },
+          {
+            "title": "O Senhor fecha a porta",
+            "start": 13,
+            "end": 16,
+            "explanation": "O texto repete a entrada com atenção às pessoas e aos tipos de animais. A ação de Deus ao fechar a porta encerra a preparação."
+          },
+          {
+            "title": "A arca sobe e as águas prevalecem",
+            "start": 17,
+            "end": 20,
+            "explanation": "O que ameaça a terra ergue a arca; enquanto ela flutua, nem as elevações mais altas descritas permanecem acima da água."
+          },
+          {
+            "title": "Perda, sobrevivência e espera",
+            "start": 21,
+            "end": 24,
+            "explanation": "A morte dos que viviam sobre terra seca contrasta com a sobrevivência dos que estão na arca. A longa permanência das águas impede encerrar a cena cedo demais."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "O número de pares difere segundo a classificação; isso não contradiz o relato da entrada em pares."
+          },
+          {
+            "verse": 10,
+            "insight": "O intervalo de sete dias cumpre na narrativa a antecedência informada no verso 4."
+          },
+          {
+            "verse": 16,
+            "insight": "Noé responde à ordem; fechar a porta é ação explicitamente atribuída ao Senhor."
+          },
+          {
+            "verse": 18,
+            "insight": "O narrador focaliza ao mesmo tempo a terra coberta e a arca sustentada pelas águas."
+          },
+          {
+            "verse": 24,
+            "insight": "O fecho não é a saída da arca: a duração das águas cria a espera retomada em Gênesis 8."
+          }
+        ],
+        "biblical_theology": "A invasão da terra seca inverte, na composição de Gênesis, a separação das águas que abriu espaço à vida em Gênesis 1. Depois, o ressurgimento da terra e a saída retomam a esperança de um mundo habitável. Hebreus 11:7 interpreta a preparação de Noé como ato de fé, e 1 Pedro 3:18–22 liga a salvação através da água ao batismo sem separar este da ressurreição de Cristo. Não transforme a correspondência bíblica numa alegoria obrigatória de cada detalhe.",
+        "doctrines": [
+          {
+            "title": "Deus cumpre a palavra dada",
+            "verse": 10,
+            "teaching": "O intervalo de sete dias conecta aviso e acontecimento. O relato apresenta a chegada das águas como horizonte da palavra divina, não como revés que invalida as instruções.",
+            "limit": "O verso não concede a pregadores autoridade para prever calamidades com base em cálculos derivados do relato."
+          },
+          {
+            "title": "Fé é ação e dependência",
+            "verse": 16,
+            "teaching": "Noé obedece e entra, mas o Senhor fecha a porta. A distinção permite reconhecer a cooperação humana sem torná-la fonte independente do livramento.",
+            "limit": "Não é promessa de imunidade a desastres para os fiéis nem justificativa para negligenciar medidas de proteção."
+          },
+          {
+            "title": "Vida preservada no meio do juízo",
+            "verse": 23,
+            "teaching": "O relato aproxima perdas amplas e sobrevivência localizada na arca. A preservação antecede a restauração da terra: não exige que a crise já tenha terminado.",
+            "limit": "A narrativa não autoriza medir a fé atual de vítimas e sobreviventes pelo fato de terem sofrido ou escapado."
+          }
+        ],
+        "interpretive_care": "As listas e medidas servem à narrativa e não fornecem um cronograma absoluto ou um modelo geofísico. A abrangência do dilúvio é discutida nas tradições cristãs; reconheça a força da linguagem totalizante sem pressupor que a pergunta científica determine a mensagem. Quarenta dias de chuva e cento e cinquenta dias de águas prevalecentes descrevem aspectos distintos. Ler a tipologia do batismo em 1 Pedro não torna toda madeira, número ou medida um símbolo espiritual.",
+        "questions": [
+          "O que o verso 16 ajuda a distinguir entre a responsabilidade de Noé e a ação de Deus?",
+          "Por que o fecho com cento e cinquenta dias muda a maneira de pensar em livramento e espera?",
+          "Como falar do juízo narrado sem converter o sofrimento de vítimas modernas em motivo de condenação?"
+        ],
+        "exercise": "Em três colunas, registre anúncio, início e permanência: 7:4, 7:10–12 e 7:24. Marque o que efetivamente dura quarenta dias e o que permanece cento e cinquenta; conclua com uma frase sobre o que a arca já garantiu e o que seus ocupantes ainda aguardavam.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor convoca Noé a entrar com a família e menciona a justiça que reconhece nele.",
+            "interpretation": "O destaque de Noé no capítulo anterior agora toma forma concreta na entrada. A convivência de sua casa com ele beneficia a todos, sem que o narrador compare a vida moral de cada familiar.",
+            "limit": "O texto não ensina que parentesco por si garanta a salvação cristã."
+          },
+          {
+            "verse": 2,
+            "observation": "A ordem distingue sete casais de animais puros e um casal de cada animal impuro.",
+            "interpretation": "A especificação acrescenta informação à instrução geral do capítulo 6. A maior quantidade dos puros também prepara o leitor para o sacrifício narrado em 8:20.",
+            "limit": "Puro e impuro são categorias rituais, não juízos sobre a bondade dos animais."
+          },
+          {
+            "verse": 3,
+            "observation": "As aves também são recebidas em sete casais para conservar sua continuidade.",
+            "interpretation": "O motivo aqui é explícito: há futuro para além da subida das águas. A arca preserva representantes das aves para que a vida não termine na crise.",
+            "limit": "A palavra espécie não exige presumir a taxonomia científica moderna."
+          },
+          {
+            "verse": 4,
+            "observation": "O Senhor dá uma semana de antecedência e descreve quarenta dias e noites de chuva.",
+            "interpretation": "A ordem não chega como reação de última hora; Deus anuncia a aproximação da crise e dá margem para a entrada. A duração da chuva é distinguida da permanência das águas.",
+            "limit": "A advertência não é autorização para prever o calendário de futuras tragédias."
+          },
+          {
+            "verse": 5,
+            "observation": "Noé faz o que o Senhor lhe ordena, como antes na construção.",
+            "interpretation": "A retomada de 6:22 liga duas obediências: preparar espaço e depois entrar, mobilizando a casa e recebendo os animais. A confiança não se limita à intenção.",
+            "limit": "Obedecer nesta cena não significa aceitar ordens abusivas apresentadas como religiosas."
+          },
+          {
+            "verse": 6,
+            "observation": "A idade de seiscentos anos situa Noé quando chegam as águas.",
+            "interpretation": "O marcador ancora a crise na história pessoal do protagonista e prepara a precisão do verso 11. O narrador mede o acontecimento por referência a uma vida e sua geração.",
+            "limit": "O verso não fornece sozinho uma data absoluta para ligar o dilúvio a um calendário moderno."
+          },
+          {
+            "verse": 7,
+            "observation": "Entram Noé, sua mulher, os filhos e as noras para escapar das águas.",
+            "interpretation": "A preservação envolve pessoas em relações concretas. A casa não entra para observar o acontecimento, mas porque depende do abrigo diante do risco.",
+            "limit": "O silêncio sobre os nomes das mulheres neste verso não as torna secundárias para a continuidade da vida."
+          },
+          {
+            "verse": 8,
+            "observation": "As categorias de animais incluem puros, impuros, aves e os que rastejam.",
+            "interpretation": "A presença dos impuros mostra que a distinção ritual não elimina a responsabilidade de preservá-los. A lista reativa a diversidade que a ordem de entrada já contemplava.",
+            "limit": "O verso não diz que somente animais utilizáveis no culto merecem proteção."
+          },
+          {
+            "verse": 9,
+            "observation": "Os animais entram em pares de macho e fêmea conforme a ordem.",
+            "interpretation": "O foco é o modo de organizar a entrada e preservar continuidade. Não desfaz a instrução anterior sobre quantos pares de cada categoria devem entrar.",
+            "limit": "Entrar em pares não quer dizer que toda categoria tenha apenas um par."
+          },
+          {
+            "verse": 10,
+            "observation": "As águas chegam após o intervalo de sete dias.",
+            "interpretation": "A correspondência com 7:4 demonstra cumprimento dentro da narrativa e liga a preparação ao início da enchente. O aviso e a inundação não são histórias soltas.",
+            "limit": "O intervalo não permite determinar as horas exatas de todas as ações de entrada."
+          },
+          {
+            "verse": 11,
+            "observation": "O narrador situa o início na vida de Noé e fala das fontes e comportas abertas.",
+            "interpretation": "Águas de baixo e de cima convergem, compondo uma cena que evoca a desordem das águas antes da terra seca habitável. A data relativa dá contorno ao começo do episódio.",
+            "limit": "As imagens não exigem um modelo geométrico do céu nem uma data absoluta moderna."
+          },
+          {
+            "verse": 12,
+            "observation": "A chuva forte cai por quarenta dias e quarenta noites.",
+            "interpretation": "O verso confirma o período anunciado e o torna experiência prolongada. Depois de entrar, os ocupantes não determinam quando o aguaceiro acaba.",
+            "limit": "A duração da chuva não é idêntica à duração total das águas sobre a terra."
+          },
+          {
+            "verse": 13,
+            "observation": "O relato nomeia os filhos e volta a mencionar a esposa e as noras na entrada.",
+            "interpretation": "A retomada desacelera a cena e faz o leitor contar pessoas antes de olhar as águas. O evento tem efeitos sobre uma casa inteira e não apenas sobre o herói narrativo.",
+            "limit": "A repetição não obriga a postular duas entradas completas diferentes."
+          },
+          {
+            "verse": 14,
+            "observation": "Animais domésticos e selvagens, os que rastejam e os alados são enumerados.",
+            "interpretation": "A diversidade da criação ganha espaço na arca. A listagem não se limita a seres econômicos ou úteis ao culto, de modo que a preservação vai além dos interesses dos ocupantes.",
+            "limit": "As classes da linguagem antiga não compõem catálogo biológico exaustivo de espécies individuais."
+          },
+          {
+            "verse": 15,
+            "observation": "Pares de seres vivos vêm a Noé e entram na embarcação.",
+            "interpretation": "A vinda dos pares retoma a promessa prática do capítulo 6. O texto associa as condições que Noé recebe ao trabalho de acolher, sem descrever a captura de cada animal.",
+            "limit": "O verso não explica a rota ou a logística de cada par até a arca."
+          },
+          {
+            "verse": 16,
+            "observation": "A entrada segue a ordem divina, e o Senhor fecha a porta.",
+            "interpretation": "Noé cumpre a sua parte, porém o último ato narrado nesta cena é de Deus. A porta fechada marca a passagem da preparação à dependência durante as águas.",
+            "limit": "A imagem não concede a ninguém autoridade para declarar fechado o acesso à graça para outras pessoas."
+          },
+          {
+            "verse": 17,
+            "observation": "A ONBV associa quarenta dias ao dilúvio e diz que a subida das águas levanta a arca.",
+            "interpretation": "O mecanismo de preservação não evita o contato com a crise: a arca é erguida no próprio cenário do perigo. O narrador contrapõe elevação da arca e perda do chão habitável.",
+            "limit": "O livramento particular não é promessa de que toda adversidade resultará em benefício observável. Os cento e cinquenta dias do v. 24 descrevem a permanência das águas, não outra duração da chuva."
+          },
+          {
+            "verse": 18,
+            "observation": "A água continua a subir enquanto a arca flutua na superfície.",
+            "interpretation": "A repetição do aumento das águas mantém a tensão. Flutuar é receber sustento na crise, não chegar a terra seca ou controlar o movimento.",
+            "limit": "Não se diz que os ocupantes navegaram para um destino escolhido por eles."
+          },
+          {
+            "verse": 19,
+            "observation": "A subida cobre até as montanhas mais altas descritas na cena.",
+            "interpretation": "Os pontos que pareceriam refúgio no mundo narrado deixam de oferecer terreno seco. A intensidade do verso prepara a totalidade das perdas seguintes.",
+            "limit": "Há debate sobre como relacionar essa linguagem abrangente à extensão geográfica; o verso não identifica cume por nome."
+          },
+          {
+            "verse": 20,
+            "observation": "A ONBV apresenta a altura adicional como quase sete metros acima dos picos.",
+            "interpretation": "A medida amplia a impressão de que nenhum cume oferece saída no quadro narrado. É uma forma de tornar a profundidade concreta para o leitor.",
+            "limit": "O valor traduz uma medida antiga; não é uma cota altimétrica de referência para cálculo moderno."
+          },
+          {
+            "verse": 21,
+            "observation": "O narrador enumera humanos e animais entre os que morreram na terra.",
+            "interpretation": "A lista de mortes faz contraponto à lista de entradas. O leitor precisa dar atenção ao alcance da perda, e não tratar o episódio apenas como aventura marítima.",
+            "limit": "O foco do relato está nos seres que habitam a terra; não generalize a frase para todas as formas de vida aquática."
+          },
+          {
+            "verse": 22,
+            "observation": "A morte é ligada à terra seca e aos seres que nela respiravam.",
+            "interpretation": "O verso volta a nomear precisamente o ambiente perdido. Na composição de Gênesis, o chão que antes abrigava vida já não a sustenta nesta cena.",
+            "limit": "A linguagem de respiração humana e animal não é uma classificação fisiológica moderna."
+          },
+          {
+            "verse": 23,
+            "observation": "Noé e os que estão com ele sobrevivem, em contraste com as perdas.",
+            "interpretation": "A sobrevivência destaca o compromisso de Deus de preservar vida sem atenuar o juízo descrito. O texto pede que o leitor veja a exceção sem deixar de lamentar a perda.",
+            "limit": "Sobreviver a uma catástrofe hoje não é evidência automática de superioridade moral ou de fé."
+          },
+          {
+            "verse": 24,
+            "observation": "As águas permanecem sobre a terra por cento e cinquenta dias.",
+            "interpretation": "O fecho acrescenta duração à intensidade. A arca preservou seus ocupantes da morte, mas a entrada não abrevia o tempo até a terra voltar a ser habitável.",
+            "limit": "O texto não pede somar quarenta dias de chuva e cento e cinquenta como períodos necessariamente sucessivos."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 5,
+    "study": {
+      "literary_context": {
+        "author": "O cabeçalho atribui o salmo a Davi e o destina ao mestre de música, com indicação de flautas. Na ONBV, o cabeçalho não recebe número próprio e precede a oração do v. 1; no texto hebraico massorético, é contado como v. 1, deslocando a numeração.",
+        "audience": "A voz de um orante aflito dirige-se ao Senhor como rei. No fim ela pede alegria para todos que procuram proteção em Deus. A indicação musical mostra que essa oração em primeira pessoa também podia ser cantada por uma comunidade.",
+        "genre": "Súplica individual de manhã, com afirmação da santidade de Deus, pedido de juízo e bênção para os que nele se refugiam.",
+        "setting": "O conflito envolve mentira, ameaça e violência, mas o salmo não identifica os adversários nem data a situação. Casa e templo são imagens do culto de Israel: apontam para o lugar de audiência e reverência, sem por si sós identificar o edifício ou o momento de composição."
+      },
+      "exegesis": {
+        "structure": "O orante pede audiência e aguarda (vv. 1–3). Contrasta a incompatibilidade do mal com a presença divina e seu próprio acesso pelo amor do Senhor (vv. 4–7). Pede direção e justiça diante de adversários enganosos (vv. 8–10). Encerra com refúgio, alegria e favor para uma comunidade (vv. 11–12).",
+        "terms": [
+          {
+            "term": "Meu Rei e meu Deus",
+            "explanation": "A linguagem une proximidade pessoal e autoridade. O salmista dirige o pedido de socorro a quem julga acima dos envolvidos, não a um poder que possa manipular."
+          },
+          {
+            "term": "Imenso amor",
+            "explanation": "Traduz, no v. 7, a abundância do ḥésed do Senhor: amor leal que se manifesta em favor concreto. É a razão explicitada para a entrada na casa, em contraste com a arrogância dos vv. 4–6."
+          },
+          {
+            "term": "Aplainar o caminho",
+            "explanation": "A metáfora do v. 8 aproxima direção e justiça: o orante quer que Deus lhe mostre um modo reto de agir sob pressão. Não pede apenas que adversários sejam retirados do caminho."
+          },
+          {
+            "term": "A bondade como escudo",
+            "explanation": "No v. 12, o escudo representa o favor do Senhor que cerca o justo. É linguagem poética de amparo em meio ao perigo, não promessa de que o perigo nunca virá."
+          }
+        ]
+      },
+      "theology": "O Senhor é santo: mentira, violência e arrogância não podem conviver com ele como se fossem normais. O mesmo Senhor acolhe pelo seu amor, orienta a resposta do orante e ampara quem nele se refugia. Pedir a Deus que julgue é diferente de tomar para si o direito de retaliar.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 34,
+          "start": 6,
+          "end": 7,
+          "explanation": "A revelação do caráter do Senhor a Moisés aproxima amor leal e justiça. Ajuda a entender por que o salmo pode afirmar que Deus rejeita o mal e, ainda assim, atribuir a entrada em sua casa ao seu imenso amor."
+        },
+        {
+          "book_id": 45,
+          "chapter": 3,
+          "start": 13,
+          "end": 18,
+          "explanation": "Em uma sequência de citações, Paulo retoma a imagem da garganta como sepulcro aberto, correspondente à fala que cheira a morte na ONBV do Sl 5:9. Ele inclui o leitor no exame da condição humana, em vez de permitir que a linguagem da mentira seja aplicada só aos adversários."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "A carta distingue deixar o juízo com Deus de fazer justiça pelas próprias mãos. Essa orientação ajuda a comunidade cristã a orar contra o mal sem transformar o pedido do v. 10 em licença para vingança."
+        },
+        {
+          "book_id": 58,
+          "chapter": 10,
+          "start": 19,
+          "end": 22,
+          "explanation": "Hebreus atribui ao sacerdócio de Jesus o acesso confiante dos cristãos. A conexão é canônica, não uma identificação simples entre o santuário do salmista e o argumento de Hebreus: nos dois casos acessa-se a presença pelo que Deus concede."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Indicação para pesquisa posterior sobre culto e santuário em Israel. O cabeçalho e os vv. 7–8 do Salmo 5 são a base direta para a leitura do cenário; eles não identificam uma data ou edificação específica."
+        }
+      ],
+      "reflection": "Antes de formular uma resposta ao que aconteceu, o salmista pede que Deus escute até o que ele mal consegue dizer. Depois, pede que seu próprio caminho se torne reto. Quando sofremos injustiça, há espaço para fazer as duas coisas: nomear o dano e perguntar como agir sem reproduzi-lo.",
+      "tension": "O poema pede que Deus condene os adversários e que dê alegria permanente aos que nele confiam. Não há relato de punição consumada nem de saída do risco. Essa tensão impede tanto tratar o mal com indiferença quanto transformar a certeza do juízo numa previsão sobre a sorte de uma pessoa.",
+      "learning": "Acompanhe os contrastes: gemido e canto, a fala que carrega morte e a boca que pede socorro, soberba e reverência, armadilha e caminho aplainado. O foco muda de sobreviver à hostilidade para andar com Deus, sem ceder à forma de agir dos adversários.",
+      "applications": [
+        "Ao começar o dia, fale a Deus de uma preocupação concreta. Quando faltar vocabulário, nomeie só o que consegue e deixe um breve silêncio. A oração não precisa ser eloquente para ser verdadeira.",
+        "Diante de uma mentira, separe os fatos que você pode comprovar daquilo que apenas suspeita. Preserve registros, procure ajuda ou faça uma denúncia pelos canais adequados quando necessário, sem divulgar acusações por impulso.",
+        "Ao orar por justiça, inclua quem mais foi atingido e peça um próximo passo seguro. Se houver ameaça, procure proteção e auxílio humano; não tente resolver a situação sozinho em nome da fé."
+      ],
+      "prayer": "Senhor, meu Rei e meu Deus, escuta o que consigo dizer e o que ainda é só gemido. Agradeço porque teu amor me dá lugar diante de ti. Mostra-me onde devo pisar, protege as pessoas atingidas pela maldade e não deixes que minha resposta se torne vingança. Cerca-nos com tua bondade e devolve-nos a alegria.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:5",
+        "edition": "ONBV",
+        "thesis": "O Deus que não tolera a mentira acolhe o orante pelo seu amor, guia-o no caminho justo e oferece refúgio a quem confia nele.",
+        "summary": "Este salmo começa com duas formas de oração: palavras audíveis e gemido que mal se expressa. De manhã, o orante apresenta a causa ao seu Rei e espera. A santidade divina expõe a violência dos adversários, mas o orante não reivindica entrada por superioridade; a razão que oferece é o amor do Senhor. Em seguida ele pede um caminho reto para si e juízo sobre a armadilha dos outros. A bênção final amplia a súplica de um só para todos que buscam refúgio, onde o favor do Senhor é figurado como escudo.",
+        "reading_method": "Leia duas vezes. Primeiro, marque as palavras ligadas à fala: gemido, clamor, mentira, elogio e canto. Depois, marque os verbos que só Deus executa no poema. Releia os vv. 7–8 em sequência: anote separadamente o motivo da acolhida e a direção pedida por quem foi acolhido.",
+        "movements": [
+          {
+            "title": "Clamor e espera",
+            "start": 1,
+            "end": 3,
+            "explanation": "O orante não disfarça a fragilidade: põe palavras e gemidos diante de seu Rei. A oração matinal desemboca em espera confiante, não em prazo imposto a Deus."
+          },
+          {
+            "title": "Santidade e acolhida",
+            "start": 4,
+            "end": 7,
+            "explanation": "O Senhor não faz morada com o mal nem dá lugar ao soberbo. O orante se volta para o culto e atribui sua entrada ao amor leal de Deus, que chama à reverência."
+          },
+          {
+            "title": "Caminho reto frente à mentira",
+            "start": 8,
+            "end": 10,
+            "explanation": "Diante da linguagem que engana e fere, o salmista pede direção para os próprios passos e entrega ao juízo de Deus as armadilhas do adversário."
+          },
+          {
+            "title": "Alegria para quem se refugia",
+            "start": 11,
+            "end": 12,
+            "explanation": "O final pede segurança e canto para toda a comunidade de confiança. O poeta descreve o favor que cerca, não o triunfo de vingança do orante."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "A manhã indica quando o orante clama, não quando Deus tem obrigação de responder. O segundo movimento do verso é esperar depois de apresentar o pedido."
+          },
+          {
+            "verse": 7,
+            "insight": "O contraste do 'quanto a mim' não é seguido de currículo de boas obras. O motivo nomeado para entrar é o imenso amor do Senhor."
+          },
+          {
+            "verse": 8,
+            "insight": "Em meio à hostilidade, o primeiro pedido da sequência não é para destruir o inimigo: é para Deus guiar a conduta do próprio orante."
+          },
+          {
+            "verse": 9,
+            "insight": "A lisonja parece elogio, mas o poema a coloca ao lado da morte. O contraste mostra que o efeito da fala importa tanto quanto sua aparência."
+          },
+          {
+            "verse": 11,
+            "insight": "O salmo troca os pronomes da queixa particular por um pedido que alcança todos os que confiam. O bem recebido é solicitado para outros."
+          }
+        ],
+        "biblical_theology": "A aliança de Êxodo 34 ajuda a manter juntos misericórdia e juízo. Em Romanos 3, a imagem de uma garganta ligada à morte entra numa acusação mais ampla que alcança a humanidade; não é carimbo reservado a um grupo inimigo. Romanos 12 orienta a leitura cristã da súplica de justiça sem represália. Hebreus 10 mostra o acesso a Deus por Jesus: à luz do cânon, a igreja se aproxima com reverência pela graça, não por insensibilidade ao mal.",
+        "doctrines": [
+          {
+            "title": "Santidade e juízo",
+            "verse": 4,
+            "teaching": "O Senhor não é indiferente à injustiça. A sequência dos vv. 4–6 afirma que o caráter de Deus não pode ser invocado para legitimar violência e mentira.",
+            "limit": "Santidade não autoriza rotular inimigos pessoais como excluídos definitivamente da possibilidade de arrependimento."
+          },
+          {
+            "title": "Graça que acolhe e forma",
+            "verse": 7,
+            "teaching": "O amor leal de Deus sustenta o acesso do salmista ao culto. A reverência do v. 7 e o pedido por direção no v. 8 mostram uma resposta ao amor recebido, não o preço do acolhimento.",
+            "limit": "A passagem não é um tratado sobre os debates posteriores da justificação; também não apresenta graça como permissão para permanecer no engano."
+          },
+          {
+            "title": "Justiça sem vingança privada",
+            "verse": 10,
+            "teaching": "O pedido para frustrar armadilhas e julgar a rebeldia é dirigido ao Senhor. A resistência ao mal pode incluir proteção, denúncia e testemunho veraz sem assumir para si o juízo divino.",
+            "limit": "Não use este salmo para ameaçar, incitar represálias ou presumir qual desfecho Deus decretou para uma pessoa."
+          }
+        ],
+        "interpretive_care": "Leia o ódio divino do v. 5 no contexto do juízo contra quem pratica o mal, sem reduzi-lo a mera antipatia e sem transferi-lo para o nosso ressentimento. O v. 10 é oração por juízo, não instrução para atacar alguém. O v. 11 não diz que toda aflição cessou, e a menção ao templo não prova uma data. Na leitura cristã, ore pela interrupção da injustiça sem abandonar a possibilidade de arrependimento do agressor nem dispensar proteção à vítima.",
+        "questions": [
+          "O que muda em uma oração quando você pode levar ao mesmo tempo palavras, gemidos e uma espera que não controla?",
+          "Como os vv. 7–8 distinguem o motivo de ser acolhido por Deus do modo de viver diante dele?",
+          "Como uma comunidade pode pedir justiça por uma violência real sem usar o v. 10 para justificar uma vingança ou silenciar a vítima?"
+        ],
+        "exercise": "Faça duas colunas: 'O que peço que Deus julgue ou impeça' e 'O caminho reto que posso praticar'. Preencha um item real em cada coluna. Ore e escolha uma ação segura e verificável para hoje. Se a situação for de violência, priorize ajuda e proteção em vez de contato com o agressor.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A nota musical precede a súplica; no v. 1, a ONBV distingue palavras e gemido.",
+            "interpretation": "A justaposição abre espaço para uma oração que não depende de explicar bem a própria aflição. O silêncio do gemido não o coloca fora da audiência de Deus.",
+            "limit": "O texto não prescreve um método de oração silenciosa nem exige que a aflição produza uma sensação especial."
+          },
+          {
+            "verse": 2,
+            "observation": "O pedido de socorro é endereçado ao mesmo tempo ao 'meu Rei' e ao 'meu Deus'.",
+            "interpretation": "A repetição do apelo não infantiliza o orante; mostra sua liberdade para falar com quem tem autoridade e não é indiferente à sua causa.",
+            "limit": "A intimidade de dizer 'meu' não transforma o Rei em aliado automático de qualquer posição minha."
+          },
+          {
+            "verse": 3,
+            "observation": "O orante ora cedo e, depois de apresentar seu clamor, fica esperando.",
+            "interpretation": "Em vez de preencher toda a espera com novas tentativas de controlar o resultado, o orante deixa a causa nas mãos de Deus. A manhã assinala a prioridade que a oração recebe.",
+            "limit": "Não há promessa de resposta dentro da manhã, nem desvalorização da oração feita em outro horário."
+          },
+          {
+            "verse": 4,
+            "observation": "O primeiro fundamento oferecido para a súplica é que Deus não tem prazer na injustiça nem acolhe o mal.",
+            "interpretation": "O clamor não apela ao humor de um governante arbitrário. A vítima pode nomear a injustiça porque ela contraria o próprio caráter de Deus.",
+            "limit": "A frase não diz que toda injustiça será detida imediatamente, nem que sofrer injustiça sinaliza culpa da vítima."
+          },
+          {
+            "verse": 5,
+            "observation": "A presunção impede estar diante de Deus; o verso atribui a ele oposição a quem pratica maldade.",
+            "interpretation": "O poema não lida só com uma ideia abstrata de mal: confronta a postura de agentes responsáveis. Quem exalta a si mesmo não pode tomar a própria posição como passaporte para a presença divina.",
+            "limit": "A afirmação não autoriza a comunidade a odiar pessoas ou decidir que um ofensor não pode se arrepender."
+          },
+          {
+            "verse": 6,
+            "observation": "O verso nomeia mentirosos, assassinos e enganadores, com linguagem de forte repulsa e juízo.",
+            "interpretation": "Ao aproximar violência e falsidade, o poema tira a mentira da categoria de mero inconveniente. Enganar pode proteger ou promover a violência que Deus julga.",
+            "limit": "O paralelismo não iguala todos os atos em gravidade nem dá ao orante permissão para punir por conta própria."
+          },
+          {
+            "verse": 7,
+            "observation": "O 'quanto a mim' introduz acesso à casa por causa do grande amor do Senhor, com reverência na adoração.",
+            "interpretation": "O verso evita a conclusão de que o salmista tem acesso por ser intrinsecamente superior. Ele entra porque recebe favor, e sua postura corporal expressa reverência a quem o acolhe.",
+            "limit": "Não se fixa aqui o nome do edifício nem se impõe ajoelhar-se como única posição válida na oração."
+          },
+          {
+            "verse": 8,
+            "observation": "O orante pede que seus passos sejam guiados no caminho justo, justamente quando há adversários.",
+            "interpretation": "O pedido de retidão vem antes do pedido de juízo. Para o salmista, a existência de adversários não suspende o dever de decidir com verdade e ouvir a direção de Deus.",
+            "limit": "Caminho aplainado não significa percurso sem obstáculos nem sinal seguro em cada decisão cotidiana."
+          },
+          {
+            "verse": 9,
+            "observation": "O poema contrasta o elogio enganoso com o cheiro de morte vindo da fala; falsidade exterior e intenção interior se sustentam.",
+            "interpretation": "A imagem expõe uma palavra que parece favorável enquanto prepara dano. Romanos 3 usa a imagem relacionada para levar também o leitor a examinar sua própria linguagem.",
+            "limit": "Não conclua que todo elogio esconde intenção má nem que a palavra dura prova, sozinha, a verdade de uma acusação."
+          },
+          {
+            "verse": 10,
+            "observation": "Davi pede que Deus julgue, faça a trama recair sobre os responsáveis e os afaste por sua rebeldia.",
+            "interpretation": "O pedido quer desarmar uma prática destrutiva e atribui o veredito ao Juiz divino. Nomear o mal na oração não exige que a pessoa o retribua nem dispense medidas legítimas de proteção.",
+            "limit": "A súplica não delega ao leitor o poder de decretar condenação moral definitiva ou de fazer justiça privada."
+          },
+          {
+            "verse": 11,
+            "observation": "O orante passa dos seus inimigos para todas as pessoas que confiam no Senhor e amam seu nome.",
+            "interpretation": "O salmista não pede apenas o alívio que encerraria sua queixa particular. Pede um bem compartilhado: segurança e alegria que possam tornar-se canto para quem procura refúgio.",
+            "limit": "A alegria do refúgio não exige aparência alegre durante o luto, nem comprova que a crise já terminou."
+          },
+          {
+            "verse": 12,
+            "observation": "A razão final do canto é a bênção do Senhor: sua bondade cerca o justo como um escudo.",
+            "interpretation": "O fechamento não retrata um orante protegido por sua própria astúcia; é o favor do Senhor que o cerca. A imagem responde ao medo do caminho sem deslocar a confiança para a força pessoal.",
+            "limit": "O escudo poético não promete imunidade a ferimentos, ausência de doença ou dispensa de medidas reais de segurança."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 43,
+    "chapter_number": 5,
+    "study": {
+      "literary_context": {
+        "author": "Evangelho tradicionalmente atribuído a João. O capítulo não identifica o autor; o final do livro associa seu testemunho ao discípulo amado.",
+        "audience": "Leitores chamados a compreender os sinais de Jesus, confiar nele como o Cristo e receber vida em seu nome (João 20:30–31).",
+        "genre": "Narrativa de sinal seguida de controvérsia e discurso de Jesus, com linguagem de testemunhas.",
+        "setting": "Jerusalém durante uma festa não identificada. A cura ocorre junto ao tanque de Betesda em um sábado; o homem volta a encontrar Jesus no templo."
+      },
+      "exegesis": {
+        "structure": "A cura e sua repercussão (1–18) levantam a questão da autoridade. Jesus explica sua unidade de ação com o Pai e distingue vida presente e ressurreição futura (19–30). João, as obras, o Pai e as Escrituras entram no argumento das testemunhas (31–47).",
+        "terms": [
+          {
+            "term": "Sábado",
+            "explanation": "O dia consagrado ao descanso torna-se o lugar da controvérsia pela ordem de carregar a maca. Jesus responde em termos da obra contínua do Pai, não de uma dispensa genérica do descanso."
+          },
+          {
+            "term": "Dar vida",
+            "explanation": "O Filho concede vida agora aos que ouvem e creem, e chama futuramente os mortos de seus túmulos. Observe onde o texto diz que a hora já chegou e onde a anuncia como futura."
+          },
+          {
+            "term": "Filho do Homem",
+            "explanation": "O título acompanha a autoridade para julgar. Daniel 7:13–14 ilumina o horizonte de uma autoridade recebida de Deus, sem exigir que o leitor transfira para João todos os detalhes daquela visão."
+          },
+          {
+            "term": "Testemunho",
+            "explanation": "A fala de João Batista, as obras dadas por Deus, o testemunho do Pai e as Escrituras convergem no enviado. O interesse do texto não é contar espectadores, mas examinar o que sustenta uma resposta de fé."
+          }
+        ]
+      },
+      "theology": "O Pai e o Filho não atuam como concorrentes: o Filho faz a obra do Pai, dá vida, julga com justiça e recebe a mesma honra. A recuperação junto ao tanque torna concreta essa ação, mas a promessa ultrapassa a cura: há vida eterna no presente e ressurreição no futuro. A leitura pentecostal arminiana pode reconhecer tanto a prioridade da graça, que toma a iniciativa e oferece vida, quanto a seriedade da resposta humana, que pode resistir. O capítulo não promete cura física universal agora nem separa a fé salvadora de uma vida que frutifica em obediência.",
+      "connections": [
+        {
+          "book_id": 24,
+          "chapter": 17,
+          "start": 21,
+          "end": 22,
+          "explanation": "A advertência sobre carregar cargas no sábado em Jerusalém ajuda a entender a preocupação dos dirigentes em João 5. O caso do homem restaurado levanta a questão de como aplicar esse zelo diante de uma obra de misericórdia."
+        },
+        {
+          "book_id": 27,
+          "chapter": 7,
+          "start": 13,
+          "end": 14,
+          "explanation": "A figura semelhante a um filho de homem recebe autoridade da parte de Deus. Essa imagem ilumina o título e a autoridade de julgar em João 5:27."
+        },
+        {
+          "book_id": 5,
+          "chapter": 18,
+          "start": 15,
+          "end": 19,
+          "explanation": "Moisés anuncia uma palavra que o povo deverá ouvir quando Deus levantar um profeta. É uma conexão possível com João 5:46, não uma identificação exclusiva de tudo o que Jesus tem em mente."
+        },
+        {
+          "book_id": 43,
+          "chapter": 9,
+          "start": 1,
+          "end": 3,
+          "explanation": "Jesus recusa a explicação automática que transforma a deficiência de alguém em culpa pessoal. Isso delimita o uso da advertência de João 5:14."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura complementar indicada para investigar o pano de fundo da observância sabática e da linguagem de testemunho em João 5. Não é a fonte da contagem de versículos nem prova isolada de uma identificação arqueológica."
+        }
+      ],
+      "reflection": "O homem só consegue imaginar uma saída: alcançar a água antes de outra pessoa. Jesus o vê dentro desse impasse, escuta o que falta e age sem exigir que ele vença a disputa. Em seguida, o capítulo vira o foco para quem tem muito acesso a textos e reconhecimento, mas não quer vir a Jesus. Uma leitura pode nos tornar mais atentos à pessoa diante de nós, ou mais hábeis em nos justificar sem sair do lugar.",
+      "tension": "É possível estudar a Escritura, defender uma regra importante e ainda assim não perceber a pessoa restaurada diante de nós. Na outra direção, é possível desejar uma cura sem escutar o chamado para uma vida que muda também moralmente.",
+      "learning": "O sinal começa com a iniciativa de Jesus; o discurso revela por que se pode confiar em sua voz. Leia a Escritura atentamente e responda à graça recebida com fé e atos concretos, sem usar a fragilidade de alguém como evidência de culpa.",
+      "applications": [
+        "Identifique hoje uma barreira concreta que alguém enfrenta para participar, pedir cuidado ou receber ajuda. Pergunte do que a pessoa precisa e ofereça um auxílio que ela possa aceitar ou recusar.",
+        "Ao reler João 5:24 e 5:39–40, escreva uma frase sobre Jesus e escolha uma ação que demonstre que você acolheu sua palavra, mesmo sem receber elogios por isso.",
+        "Ore por uma pessoa enferma, com consentimento e sem prometer desfecho. Acompanhe a oração de uma oferta prática de apoio e respeite o cuidado profissional que a pessoa recebe."
+      ],
+      "prayer": "Pai, obrigado porque teu Filho vê quem sofre e oferece vida. Dá-nos ouvidos para acolher sua palavra e humildade para não confundir prestígio com aprovação tua. Que nossa fé apareça em cuidado, verdade e perseverança. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "43:5",
+        "edition": "ONBV",
+        "thesis": "Jesus revela que a restauração em Betesda é obra do Filho em unidade com o Pai; sua voz dá vida e o testemunho das Escrituras chama a uma resposta de fé.",
+        "summary": "Em Jerusalém, Jesus vê um homem enfermo havia 38 anos. A cura não segue a lógica de chegar primeiro à água; vem pela palavra de Jesus. Carregar a maca num sábado provoca oposição e abre a pergunta pelo trabalho do Pai e do Filho. A resposta distingue a passagem da morte para a vida, já experimentada por quem crê, e a ressurreição futura. Em lugar de exigir aceitação por afirmação própria, Jesus convoca testemunhas e confronta o estudo que busca a vida sem querer aproximar-se daquele de quem as Escrituras dão testemunho.",
+        "reading_method": "Em uma primeira leitura, marque o que Jesus faz, o que perguntam ao homem e o motivo da oposição. Na segunda, compare as expressões de tempo em 24–29. Na terceira, liste as testemunhas e registre o contraste entre buscar a aprovação de pessoas e receber a palavra de Deus.",
+        "movements": [
+          {
+            "title": "Jesus vê e restaura",
+            "start": 1,
+            "end": 9,
+            "explanation": "A longa espera e a falta de ajuda contrastam com a iniciativa de Jesus. A cura se verifica na caminhada, e só ao fim da cena o narrador informa que era sábado."
+          },
+          {
+            "title": "A obra no sábado leva à controvérsia",
+            "start": 10,
+            "end": 18,
+            "explanation": "A maca que evidencia a cura é também o foco da acusação. Depois do reencontro no templo, a questão pública se concentra em Jesus e em sua afirmação sobre a obra do Pai."
+          },
+          {
+            "title": "O Filho dá vida e julga",
+            "start": 19,
+            "end": 30,
+            "explanation": "A unidade de ação e honra não dissolve a relação de Pai e Filho. Passar da morte para a vida é realidade presente na fé; ouvir a voz a partir dos túmulos é expectativa futura."
+          },
+          {
+            "title": "Testemunhas, resistência e uma chamada à vida",
+            "start": 31,
+            "end": 47,
+            "explanation": "O testemunho de João aponta além de si mesmo; as obras e o Pai confirmam o envio. As Escrituras dão testemunho de Jesus, e Moisés é convocado contra a incoerência de quem nele depositava a esperança."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 7,
+            "insight": "A primeira barreira dita pelo homem é falta de ajuda, não uma explicação para a origem da sua condição."
+          },
+          {
+            "verse": 17,
+            "insight": "A resposta sobre o sábado liga diretamente a restauração visível ao trabalho contínuo do Pai."
+          },
+          {
+            "verse": 24,
+            "insight": "O verbo no presente e a passagem já ocorrida sustentam uma dimensão presente da vida eterna."
+          },
+          {
+            "verse": 28,
+            "insight": "A menção a todos os que estão nos túmulos não repete simplesmente o quadro do verso 25."
+          },
+          {
+            "verse": 39,
+            "insight": "O problema não é examinar as Escrituras, mas resistir à pessoa de quem elas dão testemunho."
+          }
+        ],
+        "biblical_theology": "A santidade do sábado e o testemunho de Moisés situam o episódio na história de Israel. Jesus interpreta o que faz como a obra do Pai e se coloca em continuidade com as Escrituras. A esperança da ressurreição, expressa em Daniel 12, reaparece agora centrada na voz do Filho. Em João, o sinal específico não esgota a promessa: Deus dá vida por meio daquele que envia.",
+        "doctrines": [
+          {
+            "title": "Unidade de ação do Pai e do Filho",
+            "verse": 19,
+            "teaching": "O Filho não age isoladamente; faz o que o Pai faz. A tradição cristã lê essa afirmação juntamente com a honra comum do verso 23, preservando unidade divina e distinção pessoal.",
+            "limit": "Não confundir a dependência relacional descrita aqui com inferioridade de natureza, nem identificar o Pai com o Filho."
+          },
+          {
+            "title": "Vida e ressurreição",
+            "verse": 25,
+            "teaching": "A vida começa na resposta à voz de Jesus; a ressurreição futura convocará os mortos dos túmulos. A diferença de tempo no discurso impede reduzir toda esperança cristã a uma experiência interior presente.",
+            "limit": "O texto não detalha cronologias do fim nem garante que os que creem deixem de adoecer."
+          },
+          {
+            "title": "Graça, fé e obras",
+            "verse": 29,
+            "teaching": "O capítulo anuncia vida para quem ouve e crê e, sem contradição, leva a sério o bem e o mal no juízo. As obras não compram a vida; a resposta à graça é que muda como se vive.",
+            "limit": "Nem pontos de desempenho nem uma declaração de fé isolada resumem o discernimento justo do Filho."
+          }
+        ],
+        "interpretive_care": "O verso 4 e parte do 3, impressos na ONBV usada no app, faltam em testemunhos antigos importantes. Leia o episódio sem fazer dessa passagem a base de uma doutrina. Não culpabilize pessoas enfermas a partir do verso 14 e não transforme o conflito localizado com autoridades em acusação contra o povo judeu.",
+        "questions": [
+          "O que a resposta do homem revela sobre a diferença entre desejar ajuda e conseguir acesso a ela?",
+          "Ao comparar os versos 24–25 com 28–29, o que muda na maneira de esperar a vida que Jesus promete?",
+          "Que diferença prática existe entre estudar as Escrituras para se confirmar e examiná-las para responder ao que testemunham de Jesus?"
+        ],
+        "exercise": "Desenhe três colunas: o que Jesus faz, o que o Pai confirma e como as pessoas respondem. Preencha cada uma com duas referências do capítulo. Escolha uma resposta que você pode praticar durante a semana, sem exigir que outra pessoa mude primeiro.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus volta a Jerusalém por ocasião de uma festa judaica.",
+            "interpretation": "A viagem situa a cura numa cidade de peregrinação. Depois de se revelar na Galileia, Jesus age agora num ambiente em que sua ação será publicamente questionada.",
+            "limit": "João não identifica a festa; não convém nomeá-la como se houvesse certeza."
+          },
+          {
+            "verse": 2,
+            "observation": "O narrador localiza Betesda junto ao portão das Ovelhas e menciona cinco alpendres.",
+            "interpretation": "A descrição conduz o leitor a um espaço de espera e abrigo, não a uma sala de debates. É ali que o conflito que ocupará o capítulo começa sem plateia deliberadamente convocada.",
+            "limit": "O nome do tanque tem variantes na transmissão do texto; seu significado não precisa fundamentar a interpretação."
+          },
+          {
+            "verse": 3,
+            "observation": "Sob os alpendres aguardam muitas pessoas com condições físicas diversas.",
+            "interpretation": "A presença da multidão destaca uma necessidade que excede o caso individual narrado. O foco em uma pessoa não torna invisível o sofrimento das demais.",
+            "limit": "Não sabemos o desfecho das outras pessoas; o evangelista seleciona um sinal."
+          },
+          {
+            "verse": 4,
+            "observation": "Na edição ONBV usada aqui, o movimento da água é explicado pela visita de um anjo, e o benefício cabe a quem entra primeiro.",
+            "interpretation": "A explicação presente nesta edição ajuda a compreender por que, no verso 7, o homem diz não conseguir chegar antes dos outros. A cura que Jesus realiza não depende da água nem dessa competição.",
+            "limit": "A passagem final do verso 3 e o verso 4 faltam em muitos testemunhos antigos. Não formule uma doutrina da cura a partir desse detalhe textual."
+          },
+          {
+            "verse": 5,
+            "observation": "Entre os que esperam está um homem que vivia com aquela incapacidade havia 38 anos.",
+            "interpretation": "O tempo dá peso ao encontro: o efeito imediato da palavra de Jesus será contrastado com décadas de limitação. O narrador já introduz a duração antes de qualquer acusação ou interpretação moral.",
+            "limit": "Trinta e oito anos descreve a condição, não necessariamente todo o período que ele passou no tanque."
+          },
+          {
+            "verse": 6,
+            "observation": "Jesus vê o homem, conhece a duração da doença e pergunta se ele quer ficar curado.",
+            "interpretation": "A iniciativa vem de Jesus, mas o homem é tratado como interlocutor, não como objeto da ação. A pergunta abre espaço para que ele exponha a situação concreta em que vive.",
+            "limit": "Não use a pergunta para insinuar que pessoas com doenças crônicas não desejam melhorar."
+          },
+          {
+            "verse": 7,
+            "observation": "O homem diz que não tem quem o leve à água e que outra pessoa sempre chega antes.",
+            "interpretation": "Ele responde com a única possibilidade que conhece e aponta uma barreira social: falta ajuda. A limitação não se resume à doença; o modo de acesso também o deixa para trás.",
+            "limit": "A resposta não é apresentada como desculpa nem como recusa consciente de Jesus."
+          },
+          {
+            "verse": 8,
+            "observation": "Jesus ordena que o homem se levante, carregue a maca e caminhe.",
+            "interpretation": "O comando não ensina uma técnica para entrar no tanque. Ele promete na própria ação a capacidade que o homem não tinha, e a maca torna visível a mudança que se seguirá.",
+            "limit": "A fala é uma ordem específica de Jesus neste episódio, não uma fórmula para reproduzir curas."
+          },
+          {
+            "verse": 9,
+            "observation": "A recuperação é imediata, o homem leva a maca e começa a caminhar; o narrador então informa que era sábado.",
+            "interpretation": "A ordem dos fatos convida a ver primeiro a restauração e depois a controvérsia. Aquilo que antes carregava o homem se torna o sinal visível da sua recuperação.",
+            "limit": "A narrativa não estabelece que toda cura divina deva ocorrer imediatamente."
+          },
+          {
+            "verse": 10,
+            "observation": "Os dirigentes abordam o homem curado por estar carregando a maca no sábado.",
+            "interpretation": "É o ato público de carregar, não uma investigação sobre seu estado anterior, que abre o debate. A preocupação lembra textos sobre cargas no sábado, mas a cena pergunta como esse zelo responde à restauração diante deles.",
+            "limit": "É uma controvérsia interna ao contexto judaico; a crítica não descreve todos os judeus nem condena o descanso sabático."
+          },
+          {
+            "verse": 11,
+            "observation": "O homem atribui a ordem de carregar a maca à mesma pessoa que lhe devolveu a capacidade de andar.",
+            "interpretation": "Sua resposta une cura e comando. O leitor sabe por que ele carrega a maca, embora os interlocutores ainda não saibam quem lhe falou.",
+            "limit": "O homem não apresenta aqui um argumento completo sobre a Lei."
+          },
+          {
+            "verse": 12,
+            "observation": "Os dirigentes perguntam quem lhe deu a ordem de levantar a maca e andar.",
+            "interpretation": "Na pergunta deles, o sinal de restauração aparece reduzido à identificação de quem autorizou uma conduta. A cena vai transferir a controvérsia para Jesus.",
+            "limit": "A pergunta isolada não permite deduzir o motivo pessoal de cada dirigente."
+          },
+          {
+            "verse": 13,
+            "observation": "O homem não sabe identificar seu benfeitor, e Jesus já se retirou em meio à multidão.",
+            "interpretation": "O desconhecimento é explícito. A cura não dependeu de uma declaração prévia sobre quem Jesus era, e a retirada evita que o sinal se torne um espetáculo controlado pela multidão.",
+            "limit": "A retirada não significa que Jesus rejeitou um relacionamento posterior com o homem."
+          },
+          {
+            "verse": 14,
+            "observation": "Jesus o encontra no templo, reconhece a cura e o adverte a abandonar o pecado.",
+            "interpretation": "Jesus não reduz o cuidado à melhora física: a pessoa restaurada é chamada a levar sua vida moral a sério. A advertência olha para um perigo maior sem explicar a causa médica do sofrimento passado.",
+            "limit": "O verso não identifica um pecado anterior, nem ensina que cada doença resulta de culpa pessoal. João 9:1–3 impede essa generalização."
+          },
+          {
+            "verse": 15,
+            "observation": "O homem informa às autoridades que Jesus foi quem o curou.",
+            "interpretation": "O homem agora pode dar um nome, e apresenta Jesus como o autor da cura. Isso prepara o confronto que o narrador atribui à reação dos opositores.",
+            "limit": "O relato não explica se o homem pretendia agradecer, defender-se ou incriminar Jesus."
+          },
+          {
+            "verse": 16,
+            "observation": "A atuação de Jesus no sábado provoca perseguição.",
+            "interpretation": "A questão deixou de ser apenas a maca. O modo de agir de Jesus passa a desafiar a maneira como aqueles interlocutores compreendem a observância da Lei.",
+            "limit": "A linguagem sobre opositores precisa ser lida no contexto da cena, sem condenação étnica ou religiosa coletiva."
+          },
+          {
+            "verse": 17,
+            "observation": "Jesus liga seu próprio trabalho ao trabalho contínuo do Pai.",
+            "interpretation": "O fundamento da resposta não é uma licença genérica para trabalhar: Jesus situa o sinal na ação vivificadora de Deus. O sábado não faz cessar o cuidado divino pelo mundo.",
+            "limit": "Não é preciso supor que Jesus negue o descanso da criação ou a legitimidade de descansar."
+          },
+          {
+            "verse": 18,
+            "observation": "A hostilidade aumenta quando o narrador reúne o sábado e a afirmação de Jesus sobre seu próprio Pai.",
+            "interpretation": "O ponto decisivo emerge: Jesus reivindica agir com uma autoridade ligada singularmente à de Deus. O discurso seguinte explica esta igualdade como plena comunhão de ação, não como competição.",
+            "limit": "A reação dos adversários não é a última palavra; leia como Jesus mesmo descreve a relação nos versos seguintes."
+          },
+          {
+            "verse": 19,
+            "observation": "O Filho diz que não age por conta própria e que faz o que vê o Pai fazer.",
+            "interpretation": "O verso reúne dependência relacional e uma autoridade extraordinária: aquilo que o Pai faz, o Filho também faz. Jesus não reivindica uma obra paralela ou rival.",
+            "limit": "A unidade afirmada não apaga a distinção entre o Pai e o Filho, nem implica fraqueza divina."
+          },
+          {
+            "verse": 20,
+            "observation": "O amor do Pai pelo Filho fundamenta o que lhe mostra e aponta para obras maiores.",
+            "interpretation": "A transparência entre Pai e Filho não é forçada. As obras maiores recebem conteúdo nos versos seguintes: dar vida e julgar, não apenas oferecer um sinal mais vistoso.",
+            "limit": "Não transforme a promessa num desafio para medir ministérios pelo tamanho dos milagres."
+          },
+          {
+            "verse": 21,
+            "observation": "O Filho comunica vida assim como o Pai ressuscita os mortos e lhes dá vida.",
+            "interpretation": "Dar vida é obra que o verso atribui a ambos, e o Filho não aparece como espectador. O alcance desse poder se desdobra na voz que vivifica agora e na ressurreição futura.",
+            "limit": "A frase sobre a vontade do Filho não sugere arbitrariedade nem conflito com a vontade do Pai."
+          },
+          {
+            "verse": 22,
+            "observation": "O Pai confia ao Filho o julgamento.",
+            "interpretation": "Quem dá vida tem também autoridade para o juízo. O Pai não é apresentado como indiferente; o julgamento do Filho é a forma pela qual a vontade de quem o enviou se realiza.",
+            "limit": "A entrega do juízo ao Filho não deve ser lida à parte da justiça declarada no verso 30."
+          },
+          {
+            "verse": 23,
+            "observation": "O objetivo declarado é que o Filho receba a mesma honra que o Pai.",
+            "interpretation": "O enviado não compete pela glória do remetente: honrar Jesus é parte de honrar o Pai. Esse vínculo está no centro da identidade apresentada pelo capítulo.",
+            "limit": "A honra partilhada não torna Pai e Filho nomes intercambiáveis para a mesma pessoa."
+          },
+          {
+            "verse": 24,
+            "observation": "Ouvir Jesus e crer no Pai que o enviou são ligados à vida eterna e à passagem da morte para a vida.",
+            "interpretation": "A promessa não espera apenas a sepultura se abrir. Uma nova condição diante do juízo já é afirmada para quem ouve e crê, e as duas ações se encontram na mesma resposta.",
+            "limit": "O verso não autoriza tratar a fé viva como simples lembrança de um ato antigo ou como permissão para desprezar o próximo."
+          },
+          {
+            "verse": 25,
+            "observation": "Jesus fala de uma hora que está chegando e que, em certo sentido, já chegou.",
+            "interpretation": "A voz do Filho tem efeito vital no presente, em continuidade com o verso 24. A linguagem sobre ouvir distingue uma resposta à voz, sem apagar a convocação universal dos túmulos mais adiante.",
+            "limit": "Não reduza todos os usos da palavra morte no discurso a uma só imagem."
+          },
+          {
+            "verse": 26,
+            "observation": "O Pai tem vida em si mesmo e concede ao Filho ter vida em si mesmo.",
+            "interpretation": "O que o Filho comunica não é uma provisão que lhe falte: o verso fala de vida em si mesmo. A linguagem relacional da concessão deve permanecer junto da obra comum descrita nos versos anteriores.",
+            "limit": "O texto não localiza essa relação numa data nem ensina que o Filho foi criado."
+          },
+          {
+            "verse": 27,
+            "observation": "A autoridade de julgar é ligada ao título Filho do Homem.",
+            "interpretation": "O título pode ser lido no horizonte de Daniel 7, em que uma figura semelhante a um filho de homem recebe autoridade de Deus. Aqui essa autoridade se manifesta no juízo exercido por Jesus.",
+            "limit": "Daniel esclarece o horizonte da imagem, mas João não cita todo o capítulo nem resolve todas as leituras de suas visões."
+          },
+          {
+            "verse": 28,
+            "observation": "Jesus anuncia que a hora chegará para todos nos túmulos ouvirem sua voz.",
+            "interpretation": "A palavra todos e a referência explícita aos túmulos ampliam o quadro. A esperança cristã inclui o futuro dos mortos, não só transformação interior enquanto vivemos.",
+            "limit": "A fala não fornece datas, etapas detalhadas ou um esquema completo dos acontecimentos finais."
+          },
+          {
+            "verse": 29,
+            "observation": "Os mortos sairão, e o verso distingue os que fizeram o bem dos que praticaram o mal.",
+            "interpretation": "Os atos importam diante de quem julga. Lido com o verso 24, o verso 29 impede separar uma fé que recebe vida de uma existência que responde a ela com o bem.",
+            "limit": "Não ensina salvação por acúmulo de méritos nem autoriza calcular o destino final de outra pessoa."
+          },
+          {
+            "verse": 30,
+            "observation": "Jesus afirma que seu juízo é justo porque segue o que ouve de quem o enviou.",
+            "interpretation": "O discurso retorna à recusa de agir isoladamente. A justiça de Jesus não se apoia em agradar a si mesmo, mas na perfeita conformidade com a missão recebida.",
+            "limit": "Buscar a vontade do Pai não significa que Jesus esteja corrigindo um interesse injusto próprio."
+          },
+          {
+            "verse": 31,
+            "observation": "Jesus introduz o problema de uma declaração em causa própria.",
+            "interpretation": "A frase abre um argumento com outras testemunhas. Num contexto de contestação pública, Jesus não pede que a discussão termine porque ele mesmo fez uma afirmação.",
+            "limit": "Não confunda insuficiência do testemunho isolado nesse argumento com falsidade ou incapacidade de Jesus de dizer a verdade."
+          },
+          {
+            "verse": 32,
+            "observation": "Jesus diz que há outro testemunho verdadeiro a seu respeito.",
+            "interpretation": "O verso prepara a cadeia de testemunhas. A nota ONBV identifica o outro como João Batista; há também leitura que antecipa o Pai, nomeado adiante. A sequência permite reconhecer ambos sem nivelá-los.",
+            "limit": "Não apague a distinção entre o testemunho humano reapresentado e o testemunho maior do Pai."
+          },
+          {
+            "verse": 33,
+            "observation": "Os interlocutores haviam procurado João, e Jesus afirma que João testemunhou da verdade.",
+            "interpretation": "A prova invocada inclui uma voz que eles conheciam e haviam procurado. A história do debate não começa com a cura junto ao tanque.",
+            "limit": "O verso não indica que todos os que ouviram João aceitaram seu testemunho a respeito de Jesus."
+          },
+          {
+            "verse": 34,
+            "observation": "Jesus menciona a fala de João para que os ouvintes sejam salvos, sem fazer de um humano o fundamento final de sua reivindicação.",
+            "interpretation": "O propósito declarado ainda é oferecer salvação a quem o contesta. João pode apontar para Jesus sem constituir a autoridade pela qual Jesus é o Filho.",
+            "limit": "Não é uma recusa de testemunho humano em geral; o próprio discurso o emprega."
+          },
+          {
+            "verse": 35,
+            "observation": "João é comparado a uma lamparina, e os interlocutores se alegraram com a sua luz por um tempo.",
+            "interpretation": "A acolhida passageira não equivale a seguir a direção da luz. A imagem atribui valor à função de João sem fazer dele o ponto final do caminho.",
+            "limit": "Essa luz não se confunde com Jesus como a verdadeira luz no prólogo de João."
+          },
+          {
+            "verse": 36,
+            "observation": "As obras que o Pai deu a Jesus para concluir são testemunho maior que o de João.",
+            "interpretation": "A obra tem sentido por sua origem e finalidade: foi dada pelo Pai e atesta o envio. O sinal do início do capítulo é agora visto dentro desse conjunto mais amplo.",
+            "limit": "O texto não convoca o leitor a aceitar qualquer prodígio como prova automática de origem divina."
+          },
+          {
+            "verse": 37,
+            "observation": "Jesus diz que o próprio Pai deu testemunho, embora os destinatários não o tenham encontrado pelos sentidos da maneira esperada.",
+            "interpretation": "A realidade do testemunho não depende de Deus se tornar um objeto visível para os opositores. O verso seguinte identifica a recusa do enviado como o indício de que a palavra não os habita.",
+            "limit": "Na cena não é indicado um único episódio preciso de testemunho do Pai; não se deve impor um."
+          },
+          {
+            "verse": 38,
+            "observation": "O não acolhimento do enviado é associado à ausência da palavra do Pai no interior dos interlocutores.",
+            "interpretation": "Há diferença entre ter acesso exterior a textos ou relatos e deixar a palavra determinar a resposta. O argumento passa do conhecimento disponível para o que esse conhecimento faz no ouvinte.",
+            "limit": "Não use o verso para desconsiderar dúvidas honestas ou julgar de fora cada pessoa que está aprendendo."
+          },
+          {
+            "verse": 39,
+            "observation": "Os interlocutores examinam as Escrituras na expectativa de vida, e Jesus afirma que elas testemunham dele.",
+            "interpretation": "Jesus reconhece a relevância do estudo e aponta seu alcance: as Escrituras são testemunhas, não um fim concorrente com o Filho. A leitura competente inclui perguntar para quem seu testemunho conduz.",
+            "limit": "O grego permite ler o verbo como descrição ou ordem; em ambas as leituras, o testemunho das Escrituras permanece afirmado."
+          },
+          {
+            "verse": 40,
+            "observation": "Mesmo diante desse testemunho, os interlocutores não querem se aproximar de Jesus para receber vida.",
+            "interpretation": "A distância entre conhecer e vir é formulada como recusa responsável. A vida é dádiva do Filho, não recompensa simplesmente pela quantidade de textos examinados.",
+            "limit": "A seriedade da recusa não transforma a resposta humana em mérito que produz vida por si."
+          },
+          {
+            "verse": 41,
+            "observation": "Jesus declara que sua missão não depende da aprovação dos interlocutores.",
+            "interpretation": "A crítica ao prestígio que vem a seguir não é uma disputa para obter aplauso. Jesus não retira a oferta de vida quando deixa claro que não busca ser validado por eles.",
+            "limit": "O verso não proíbe receber encorajamento legítimo nem conversar com quem discorda."
+          },
+          {
+            "verse": 42,
+            "observation": "Jesus confronta aqueles interlocutores por não terem o amor de Deus.",
+            "interpretation": "A crítica atinge a disposição interior revelada na reação ao enviado. Ela é mais profunda que uma disputa entre métodos de estudo ou interpretações de sábado.",
+            "limit": "Não autoriza que leitores atuais julguem com a mesma certeza o interior de pessoas ou comunidades inteiras."
+          },
+          {
+            "verse": 43,
+            "observation": "Jesus põe lado a lado sua vinda em nome do Pai e a acolhida dada a quem chega em seu próprio nome.",
+            "interpretation": "O contraste expõe critérios contraditórios de recepção. Rejeita-se quem responde a Deus e se acolhe rapidamente quem constrói sua credibilidade ao redor de si mesmo.",
+            "limit": "O capítulo não identifica pelo nome um pretendente específico no segundo exemplo."
+          },
+          {
+            "verse": 44,
+            "observation": "O reconhecimento trocado entre pessoas aparece em contraste com a honra que vem do único Deus.",
+            "interpretation": "A pressão de proteger posição ou aprovação pode deformar o modo de ouvir. A dificuldade de crer não é atribuída apenas à falta de provas: as fidelidades de um grupo também pesam.",
+            "limit": "Não se condena aqui todo elogio humano, mas o prestígio que substitui a busca de Deus."
+          },
+          {
+            "verse": 45,
+            "observation": "Jesus diz que Moisés, em quem os interlocutores puseram a esperança, será seu acusador.",
+            "interpretation": "A testemunha em que confiam se torna crítica de sua resposta ao enviado. A inversão encerra o discurso com uma questão sobre a coerência da própria esperança deles.",
+            "limit": "Moisés não aparece como inimigo de Jesus, e a acusação não é motivo para desprezar a Torá."
+          },
+          {
+            "verse": 46,
+            "observation": "Crer no que Moisés escreveu levaria, segundo Jesus, a crer nele.",
+            "interpretation": "Jesus reivindica continuidade com o ensino de Moisés. Deuteronômio 18 pode ilustrar a expectativa de uma palavra que deve ser ouvida, sem que seja necessário limitar a referência a um único texto.",
+            "limit": "O capítulo não entrega uma lista de profecias, e ler de modo cristológico não exige alegorizar cada frase da Lei."
+          },
+          {
+            "verse": 47,
+            "observation": "Jesus encerra perguntando como ouvirão suas palavras se não creem no que Moisés escreveu.",
+            "interpretation": "A última pergunta faz o leitor retornar ao início do debate: o problema não era reverenciar demais as Escrituras, mas não receber o testemunho que elas apresentam.",
+            "limit": "A pergunta encerra este confronto; não declara inútil a leitura perseverante de quem ainda está buscando."
+          }
+        ]
+      }
+    }
+  }
+]

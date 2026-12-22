@@ -176,3 +176,19 @@ test("o Dia 4 traz os 120 comentários da ONBV sem reescrever Gênesis 5",()=>{
   assert.equal(validChapterExposition(study.exposition,ids[i],verses),true);
  });
 });
+
+test("o Dia 5 cobre os 105 versículos de Gênesis 6–7, Salmo 5 e João 5",()=>{
+ const read=path=>JSON.parse(readFileSync(new URL(path,import.meta.url),"utf8"));
+ const rows=read("../sql/seeds/daily-bread-stage-005.json");
+ const ids=rows.map(row=>`${row.book_id}:${row.chapter_number}`);
+ assert.deepEqual(ids,read("../../src/domain/historical-plan-2027.json")[4].flat());
+ assert.deepEqual(ids,["1:6","1:7","19:5","43:5"]);
+ const books=read("../../src/data/onbv.json").books;
+ for(const [i,{book_id,chapter_number,study}] of rows.entries()){
+  const chapter=read(`../../public/bible/onbv/${books[book_id-1].id}.json`)[chapter_number-1];
+  const verses=Array.from(new Set(chapter.flatMap(p=>p.parts??[]).map(p=>p.verse).filter(Number.isInteger)));
+  assert.equal(verses.length,[22,24,12,47][i]);
+  assert.equal(validDailyBread(study,ids[i]),true);
+  assert.equal(validChapterExposition(study.exposition,ids[i],verses),true);
+ }
+});
