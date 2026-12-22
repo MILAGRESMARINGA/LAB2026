@@ -1,0 +1,1488 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 10,
+    "study": {
+      "literary_context": {
+        "author": "A tradição judaica e cristã associa Gênesis a Moisés. O catálogo das nações não nomeia seu autor e pode ser lido por sua função na forma final do livro sem decidir todas as questões de composição do Pentateuco.",
+        "audience": "O relato ensina a comunidade de Israel a situar sua história entre outros povos. Seu horizonte começa com toda a humanidade pós-diluviana, não apenas com a família que será chamada em Gênesis 12.",
+        "genre": "Genealogia geográfica e narrativa, conhecida como Tabela das Nações, com uma unidade sobre Ninrode e seu reino.",
+        "setting": "O quadro reúne nomes de ancestrais, grupos, cidades e regiões do mundo conhecido dos antigos leitores, inclusive terras mediterrâneas e mesopotâmicas. Algumas localizações são reconhecíveis; outras são incertas e não devem ser forçadas a coincidir com fronteiras atuais."
+      },
+      "exegesis": {
+        "structure": "O título vincula todas as linhagens a Noé (v. 1). Seguem Jafé e os povos marítimos (vv. 2–5), Cam e seus ramos, com destaque para Ninrode e Canaã (vv. 6–20), e Sem, com atenção a Héber e à divisão entre Pelegue e Joctã (vv. 21–31). O v. 32 fecha o inventário pela dispersão.",
+        "terms": [
+          {
+            "term": "Filhos e descendentes",
+            "explanation": "A linguagem de parentesco organiza povos e linhagens. Em um mesmo catálogo há indivíduos, nomes coletivos e nomes que também evocam lugares; a fórmula não é uma declaração sobre genética moderna."
+          },
+          {
+            "term": "Famílias, línguas, terras e nações",
+            "explanation": "As conclusões dos ramos combinam parentesco, fala e localização. A diversidade aparece como dado da história humana e não como um ranking de dignidade."
+          },
+          {
+            "term": "Ninrode",
+            "explanation": "A lista interrompe sua forma habitual para retratar um caçador lembrado em provérbio e o alcance de seu reino. O texto não o nomeia como construtor da torre de Babel."
+          },
+          {
+            "term": "Pelegue",
+            "explanation": "O v. 25 associa seu nome à divisão da terra. A palavra cria uma conexão temática com a dispersão, mas não fornece um calendário exato nem descreve um fenômeno geológico."
+          }
+        ]
+      },
+      "theology": "Os povos diversos pertencem à mesma humanidade e sua história interessa ao Criador. No quadro cristão mais amplo, a eleição de uma família em Abraão serve à bênção das famílias da terra, não a uma superioridade natural de origem ou idioma.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 9,
+          "start": 18,
+          "end": 19,
+          "explanation": "A apresentação dos três filhos de Noé anuncia que deles a terra foi povoada. Gênesis 10 expande esse fio em famílias, línguas e lugares."
+        },
+        {
+          "book_id": 1,
+          "chapter": 11,
+          "start": 7,
+          "end": 9,
+          "explanation": "O relato de Babel focaliza a confusão da língua e a dispersão que o catálogo já deixa à vista. A sequência literária vai do quadro amplo para uma cena explicativa."
+        },
+        {
+          "book_id": 44,
+          "chapter": 17,
+          "start": 24,
+          "end": 28,
+          "explanation": "No discurso de Paulo em Atenas, um só Criador dá vida e ordena a habitação de todos os povos. A unidade da origem não exige uniformidade cultural."
+        },
+        {
+          "book_id": 66,
+          "chapter": 7,
+          "start": 9,
+          "end": 12,
+          "explanation": "O louvor diante do Cordeiro reúne gente de muitas nações e línguas. A comunhão do povo redimido não é descrita como desaparecimento da diversidade reconhecível."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Indicação para consulta de contexto geográfico e do ambiente das genealogias no antigo Oriente Próximo. Este estudo não usa a obra para fixar identificações modernas ou atribuir certezas onde o capítulo não as oferece."
+        }
+      ],
+      "reflection": "A lista de nomes contraria o hábito de contar somente a história do próprio grupo. O livro acompanha Israel em meio a outros povos que também têm terra, língua, memória e lugar no horizonte do Criador.",
+      "tension": "O leitor pode confundir parentesco literário com linhagem racial, ou imaginar que a presença de Babel e Canaã autoriza desprezo por descendentes reais ou supostos. O capítulo não dá esse passo; começa e termina vinculando os povos à mesma família humana.",
+      "learning": "Leia a lista como um mapa textual antigo, com os olhos nos refrões e nas mudanças de ritmo. Isso ajuda a reconhecer o valor do quadro sem convertê-lo em fronteiras nacionais, testes de sangue ou biografias que a Bíblia não escreveu.",
+      "applications": [
+        "Na próxima leitura, anote onde aparecem família, língua, terra e nação. Depois compare uma semelhança e uma diferença entre os três ramos.",
+        "Converse com alguém de tradição regional diferente da sua sobre uma prática que você não conhece. Ouça antes de generalizar como se o grupo inteiro tivesse uma única voz.",
+        "Se alguém citar a maldição de Canaã para sustentar preconceito, volte a Gênesis 9:25, ao nome específico e ao contexto. Rejeite a aplicação a pessoas modernas ou a outras linhagens."
+      ],
+      "prayer": "Senhor de todos os povos, livra-nos de transformar a nossa origem em motivo de orgulho. Ensina-nos a receber pessoas de outras culturas com respeito e a servir sem exigir que se tornem cópias de nós.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:10",
+        "edition": "ONBV",
+        "thesis": "A Tabela das Nações apresenta uma humanidade aparentada, já diversa em terras e línguas, e a situa no cenário em que Deus chamará Abrão.",
+        "summary": "Gênesis 10 começa e termina com os três filhos de Noé e, entre esses marcos, distribui povos segundo parentesco, território e língua. O inventário alterna listas breves com a narrativa do poder de Ninrode e a atenção ao território de Canaã. No ramo de Sem, a linhagem de Héber cria uma transição para a genealogia de Gênesis 11. A unidade do começo não torna os povos indistintos, e a diversidade do fim não os transforma em humanidades separadas.",
+        "reading_method": "Leia primeiro os resumos dos vv. 5, 20, 31 e 32. Volte ao miolo e marque onde o narrador muda da genealogia para o relato de cidades e do reino. Diferencie observação bíblica de hipótese geográfica moderna.",
+        "movements": [
+          {
+            "title": "De Noé às terras de Jafé",
+            "start": 1,
+            "end": 5,
+            "explanation": "O título liga a lista ao dilúvio; o primeiro ramo termina com povos que passam de nomes de ancestrais a línguas e terras identificáveis na narrativa."
+          },
+          {
+            "title": "De Cam ao reino de Ninrode",
+            "start": 6,
+            "end": 12,
+            "explanation": "Depois do primeiro nível da descendência, a narrativa destaca um homem poderoso e enuncia as cidades de seu reino."
+          },
+          {
+            "title": "De Mizraim a Canaã",
+            "start": 13,
+            "end": 20,
+            "explanation": "Mizraim e Canaã aparecem em listas de povos, e a descrição se estende a uma fronteira antiga antes do refrão final de Cam."
+          },
+          {
+            "title": "Sem, Héber e os dois ramos",
+            "start": 21,
+            "end": 31,
+            "explanation": "Dos filhos de Sem a Héber, a lista se adensa. O episódio nominal de Pelegue e o conjunto de Joctã são encerrados pelo terceiro refrão."
+          },
+          {
+            "title": "Famílias e povos espalhados",
+            "start": 32,
+            "end": 32,
+            "explanation": "O fecho recolhe todas as ramificações sob Noé e dá à dispersão o alcance do conjunto do capítulo."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 5,
+            "insight": "A referência às línguas já aparece nesta lista. Gênesis 11:1–9 não precisa ser lido como se só pudesse ocorrer depois de tudo que o catálogo resume."
+          },
+          {
+            "verse": 10,
+            "insight": "Babel pertence à geografia do reino de Ninrode neste versículo, mas a narrativa de sua torre não nomeia um fundador individual."
+          },
+          {
+            "verse": 19,
+            "insight": "Um trecho de fronteira substitui a enumeração de nomes; isso explica como as listas fazem memória tanto com parentesco quanto com lugares."
+          },
+          {
+            "verse": 25,
+            "insight": "O narrador interrompe a sequência para explicar o nome de Pelegue por meio da divisão. O jogo de palavras não especifica o mecanismo ou a data da divisão."
+          },
+          {
+            "verse": 32,
+            "insight": "A dispersão é narrada como desdobramento de uma só família pós-diluviana. A reunião das três linhas impede ler qualquer uma delas como uma humanidade de segunda classe."
+          }
+        ],
+        "biblical_theology": "A bênção de frutificar e povoar a terra (Gn 9:1) dá horizonte ao quadro de Gênesis 10. Já a aliança anuncia uma bênção que alcançará as famílias da terra (Gn 12:3). Em Atos, Paulo fala do mesmo Criador para todos (At 17:24–28), e Apocalipse mostra o louvor de povos diversos (Ap 7:9–12). Essas conexões são canônicas: não fazem da tabela uma profecia de estados modernos.",
+        "doctrines": [
+          {
+            "title": "Origem comum",
+            "verse": 32,
+            "teaching": "A Escritura apresenta a multiplicidade dos povos como a história de uma humanidade de origem compartilhada. O pertencimento humano não depende do prestígio de uma língua, de um reino ou de uma linhagem.",
+            "limit": "Não construa uma genealogia racial moderna a partir desta tabela nem atribua degradação moral a pessoas por descendência."
+          },
+          {
+            "title": "Providência e diversidade",
+            "verse": 31,
+            "teaching": "A vida humana em línguas e lugares distintos continua dentro do interesse do Criador. Deus não necessita de um monolito cultural para chamar ou reunir pessoas.",
+            "limit": "A diversidade não torna todos os poderes, práticas ou conquistas moralmente equivalentes; cada ação ainda deve ser discernida."
+          },
+          {
+            "title": "Poder humano relativo",
+            "verse": 10,
+            "teaching": "Países e reinos podem ocupar muitas terras, mas seu alcance territorial não substitui a soberania do Senhor. A narrativa dá a Ninrode destaque sem torná-lo o centro da história da salvação.",
+            "limit": "O catálogo não revela toda a ética ou a biografia de Ninrode nem o nomeia chefe da construção da torre."
+          }
+        ],
+        "interpretive_care": "Não use Sem, Cam e Jafé como rótulos biológicos modernos. Em Gênesis 9:25, a maldição menciona Canaã, não todos os descendentes de Cam, e não justifica racismo, escravidão ou desprezo. Nem a repetição de nomes nem semelhanças fonéticas resolvem identidades geográficas discutidas.",
+        "questions": [
+          "O que muda na leitura quando você percebe que cada ramo termina com idiomas e terras, não só com nomes de parentes?",
+          "Como a história de Ninrode se destaca dentro da lista e que perguntas sobre ele o texto deixa abertas?",
+          "De que maneira a origem comum do v. 32 e o louvor diverso de Apocalipse 7 podem corrigir um preconceito da sua comunidade?"
+        ],
+        "exercise": "Em três colunas, escreva Jafé, Cam e Sem; copie apenas o número do versículo que encerra cada ramo. Acrescente abaixo da tabela uma observação sobre diversidade e uma inferência que você decidiu não transformar em certeza.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A abertura nomeia Noé, seus três filhos e a época posterior ao dilúvio.",
+            "interpretation": "O título coloca as diferenças que vêm a seguir dentro de uma história familiar comum, não numa disputa entre origens independentes.",
+            "limit": "É uma moldura narrativa, não a abertura de um censo moderno."
+          },
+          {
+            "verse": 2,
+            "observation": "O texto enumera sete nomes na primeira geração do ramo de Jafé.",
+            "interpretation": "O leitor recebe o tronco principal antes de ver descendências escolhidas em detalhe. A lista não dá o mesmo espaço a cada nome.",
+            "limit": "Ausência de detalhes sobre um ramo não significa que tenha deixado de existir."
+          },
+          {
+            "verse": 3,
+            "observation": "Somente Gômer é acompanhado aqui de seus três filhos.",
+            "interpretation": "O versículo abre uma ramificação dentro do ramo de Jafé e mostra que a tabela alterna gerações em vez de fazer uma lista plana de povos.",
+            "limit": "Não derive nacionalidades atuais por semelhança entre esses nomes e nomes modernos."
+          },
+          {
+            "verse": 4,
+            "observation": "A segunda expansão do ramo acompanha os descendentes de Javã.",
+            "interpretation": "O novo grupo aproxima o leitor do panorama marítimo do próximo versículo, sem transformar seu catálogo em um itinerário de migração.",
+            "limit": "Nem todo nome da lista admite localização geográfica segura."
+          },
+          {
+            "verse": 5,
+            "observation": "O resumo liga os povos marítimos a territórios, nações e línguas.",
+            "interpretation": "A genealogia passa da memória de parentesco para o modo como as comunidades se organizaram e se distinguiram na terra.",
+            "limit": "A referência à conquista na ONBV não aprova toda conquista como regra moral."
+          },
+          {
+            "verse": 6,
+            "observation": "Cam é ligado a Cuxe, Mizraim, Pute e Canaã no início de seu ramo.",
+            "interpretation": "A posição de Canaã prepara um desenvolvimento específico mais adiante, sem reduzir todos os outros ramos a ele.",
+            "limit": "O versículo não atribui uma condenação coletiva aos quatro nem aos povos atuais."
+          },
+          {
+            "verse": 7,
+            "observation": "A lista distingue o nível dos filhos de Cuxe do nível dos filhos de Raamá.",
+            "interpretation": "O texto conserva as relações dentro de uma ramificação já numerosa. A convergência de nomes em outras listas não apaga a estrutura daqui.",
+            "limit": "Grafias parecidas não bastam para fundir nomes distintos."
+          },
+          {
+            "verse": 8,
+            "observation": "Em vez de apenas listar Ninrode, a narrativa realça seu poder.",
+            "interpretation": "A mudança de voz aponta para o surgimento de figuras de grande força no quadro das nações e prepara o tema do reino.",
+            "limit": "O qualificativo não oferece uma biografia completa ou um juízo moral explícito."
+          },
+          {
+            "verse": 9,
+            "observation": "A habilidade de caçador aparece também numa expressão proverbial.",
+            "interpretation": "O provérbio testemunha a fama de Ninrode dentro do relato; não o converte automaticamente em modelo de justiça ou de piedade a imitar.",
+            "limit": "A ONBV verte a fórmula como desejo proverbial; a frase não é uma ordem de Deus."
+          },
+          {
+            "verse": 10,
+            "observation": "O início do reino é descrito por quatro centros na terra de Sinear, entre eles Babel.",
+            "interpretation": "O inventário localiza o exercício do poder e introduz um nome que voltará em outra cena, no próximo capítulo.",
+            "limit": "O texto não diz que Ninrode planejou ou construiu a torre de Gênesis 11."
+          },
+          {
+            "verse": 11,
+            "observation": "A ONBV acompanha a expansão do reino para a Assíria e dá nomes de cidades.",
+            "interpretation": "A narrativa passa da origem do domínio para seu alcance, fazendo das cidades sinais de concentração de poder e organização.",
+            "limit": "O sujeito do trecho é discutido em traduções; a ONBV mantém Ninrode como sujeito."
+          },
+          {
+            "verse": 12,
+            "observation": "Resém é situada entre Nínive e Calá no fim da enumeração assíria.",
+            "interpretation": "A expressão espacial preserva uma relação entre cidades mais do que fornece coordenadas para desenhar um mapa exato.",
+            "limit": "Não extrapole desta indicação um traçado arqueológico seguro de toda a região."
+          },
+          {
+            "verse": 13,
+            "observation": "A lista retorna ao formato genealógico ao nomear povos associados a Mizraim.",
+            "interpretation": "O narrador volta do retrato excepcional de Ninrode à apresentação coletiva das linhagens, evidenciando a alternância literária.",
+            "limit": "As formas coletivas não equivalem a certidões sobre todos os indivíduos de cada povo."
+          },
+          {
+            "verse": 14,
+            "observation": "O parêntese da ONBV liga aos casluítas a origem dos filisteus na frase.",
+            "interpretation": "É uma observação de parentesco que ajuda a situar um povo que reaparecerá na Bíblia; o versículo não narra todos os seus deslocamentos.",
+            "limit": "Não faça a frase responder sozinha a todos os textos sobre origem e migração filisteia."
+          },
+          {
+            "verse": 15,
+            "observation": "Sidom e Hete são distinguidos como os dois primeiros filhos de Canaã.",
+            "interpretation": "A lista concentra a atenção em Canaã e abre a parte do quadro que se tornará especialmente relevante para a história de Israel.",
+            "limit": "Nome de pessoa e nome de cidade podem se relacionar sem terem o mesmo papel na frase."
+          },
+          {
+            "verse": 16,
+            "observation": "Jebuseus, amorreus e girgaseus são incluídos no conjunto cananeu.",
+            "interpretation": "A genealogia agrupa vários povos sob um nome mais amplo; essa relação literária não os torna uma única comunidade uniforme.",
+            "limit": "Nada aqui permite transferir a classificação a vizinhos contemporâneos."
+          },
+          {
+            "verse": 17,
+            "observation": "Heveus, arqueus e sineus aparecem como continuação da mesma série.",
+            "interpretation": "O versículo amplia o panorama e impede imaginar que Canaã designa, nesta passagem, só um lugar ou somente uma família nuclear.",
+            "limit": "O relato não oferece aqui a localização precisa de cada povo."
+          },
+          {
+            "verse": 18,
+            "observation": "A lista chega aos arvadeus, zemareus e hamateus e então menciona a dispersão.",
+            "interpretation": "A frase de movimento funciona como ponte: o autor sai dos nomes de povos e passa à extensão do território em que aparecem.",
+            "limit": "O texto não fornece um único itinerário cronológico percorrido por todos eles."
+          },
+          {
+            "verse": 19,
+            "observation": "A descrição marca a extensão cananeia com cidades e direções antigas.",
+            "interpretation": "A fronteira dá espessura geográfica à memória genealógica e liga a lista a pontos que os leitores encontrarão em narrativas posteriores.",
+            "limit": "Não trate essa descrição antiga como reivindicação político-territorial contemporânea."
+          },
+          {
+            "verse": 20,
+            "observation": "O ramo de Cam termina com nações espalhadas e línguas distintas.",
+            "interpretation": "O refrão recoloca esse ramo no mesmo quadro humano dos demais: numerosos povos, e não um bloco uniforme.",
+            "limit": "Ele não impõe a uma população inteira um único caráter religioso ou moral."
+          },
+          {
+            "verse": 21,
+            "observation": "A introdução de Sem destaca Héber antes de trazer a lista de seus filhos.",
+            "interpretation": "O relevo dado a Héber antecipa o afunilamento da narrativa, que continuará a seguir uma linha específica sem negar o valor das demais.",
+            "limit": "Tanto a identificação étnica de Héber quanto detalhes da ordem dos irmãos exigem cautela."
+          },
+          {
+            "verse": 22,
+            "observation": "A lista de Sem nomeia Elão, Assur, Arfaxade, Lude e Arã.",
+            "interpretation": "Estes nomes apresentam vários caminhos possíveis; a narrativa futura acompanhará Arfaxade de perto, mas aqui preserva também os demais.",
+            "limit": "Repetições de nomes em outro ramo não identificam automaticamente a mesma pessoa ou grupo."
+          },
+          {
+            "verse": 23,
+            "observation": "Arã recebe uma pequena expansão com os quatro nomes de seus filhos.",
+            "interpretation": "O ramo é lembrado por si mesmo antes de o texto voltar a Arfaxade. A seleção posterior de outra linha não torna esses descendentes irrelevantes.",
+            "limit": "Esta breve menção não define todos os territórios ou diásporas associados ao nome Arã."
+          },
+          {
+            "verse": 24,
+            "observation": "A linha avança de Arfaxade para Salá e, a partir dele, para Héber.",
+            "interpretation": "É a ligação que explica o destaque de Héber no v. 21 e prepara a genealogia mais concentrada depois de Babel.",
+            "limit": "É esclarecimento literário, não um registro civil independente do mundo antigo."
+          },
+          {
+            "verse": 25,
+            "observation": "O nascimento de Pelegue e Joctã permite ao texto explicar o nome do primeiro.",
+            "interpretation": "O jogo de nome e divisão cria um ponto de memória dentro da lista e liga a genealogia ao tema da dispersão humana.",
+            "limit": "O verso não diz que houve uma ruptura de continentes nem sincroniza explicitamente a divisão com um ano de Babel."
+          },
+          {
+            "verse": 26,
+            "observation": "A enumeração dos filhos de Joctã começa com quatro nomes.",
+            "interpretation": "O autor abre espaço para o ramo de Joctã embora a narrativa posterior prossiga pela linha de Pelegue. A escolha de uma linha em outro capítulo não apaga esta.",
+            "limit": "A brevidade da lista não indica inferioridade dos grupos citados."
+          },
+          {
+            "verse": 27,
+            "observation": "Adorão, Uzal e Dicla se somam à enumeração iniciada no versículo anterior.",
+            "interpretation": "A lista ganha densidade por acúmulo; o texto deixa o leitor ver a pluralidade interna de um único ramo antes de definir sua área de habitação.",
+            "limit": "Não imponha atribuições geográficas exatas aos três apenas com base na ordem."
+          },
+          {
+            "verse": 28,
+            "observation": "O texto acrescenta Obal, Abimael e Sabá ao conjunto de Joctã.",
+            "interpretation": "O parentesco narrado aqui se define pelo lugar do nome na lista: Sabá está neste ramo embora possa lembrar outros nomes já lidos.",
+            "limit": "Nomes repetidos não autorizam construir uma única genealogia a partir de ocorrências parecidas."
+          },
+          {
+            "verse": 29,
+            "observation": "Ofir, Havilá e Jobabe fecham a lista, seguidos de um breve resumo de Joctã.",
+            "interpretation": "O fechamento deixa claro qual grupo o próximo versículo situa geograficamente. A lista não é uma excursão particular à terra de Ofir.",
+            "limit": "A ocorrência do nome Ofir não basta para fixar a localização da Ofir de outras narrativas."
+          },
+          {
+            "verse": 30,
+            "observation": "A habitação do grupo é situada de Messa a Sefar, numa região montanhosa oriental.",
+            "interpretation": "A mudança de lista para espaço repete o método do capítulo: parentesco se torna memória de comunidades que ocupam terras reais.",
+            "limit": "O versículo não resolve todas as identificações modernas de Messa e Sefar."
+          },
+          {
+            "verse": 31,
+            "observation": "O resumo da descendência de Sem reúne povos, línguas e localizações.",
+            "interpretation": "O mesmo esquema aplicado às outras linhagens também se aplica a Sem. Sua importância na narrativa de Abraão não apaga sua diversidade interna.",
+            "limit": "A língua ou o nome de um ramo não dá a ninguém acesso automático à aliança."
+          },
+          {
+            "verse": 32,
+            "observation": "O fecho retorna a Noé e afirma a dispersão dos povos após o dilúvio.",
+            "interpretation": "A moldura une o que a enumeração distinguiu: as muitas famílias e nações são uma história humana comum a partir de Noé.",
+            "limit": "Isso não faz da tabela um inventário biológico exaustivo nem um mapa do mundo atual."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 1,
+    "chapter_number": 11,
+    "study": {
+      "literary_context": {
+        "author": "A tradição judaica e cristã associa Gênesis a Moisés. O capítulo não identifica seu autor. É possível observar como a narrativa de Babel e a genealogia de Sem funcionam na forma final do livro sem resolver toda a discussão sobre composição.",
+        "audience": "A comunidade que recebe Gênesis aprende a relacionar o mundo dos povos e cidades à família frágil de Abrão e Sarai. O capítulo prepara a promessa a Israel sem abandonar o horizonte de todas as famílias da terra.",
+        "genre": "Narrativa da cidade e da torre, seguida de genealogia com idades e de uma breve história familiar de Terá.",
+        "setting": "Sinear é o cenário mesopotâmico em que a ONBV situa a planície de Babel. Tijolos cozidos e betume fazem sentido nesse ambiente de construção. Torres com plataformas são um pano de fundo comparativo plausível, mas o relato não identifica uma estrutura arqueológica específica. O final passa por Ur e Harã no caminho indicado para Canaã."
+      },
+      "exegesis": {
+        "structure": "Os vv. 1–4 mostram terra, técnica e intuito dos construtores. Nos vv. 5–9, Deus desce, interrompe o projeto e os dispersa. Os vv. 10–26 estreitam a escala aos descendentes de Sem até Terá; os vv. 27–32 introduzem a família de Abrão, a morte de Harã, a esterilidade de Sarai e a migração interrompida.",
+        "terms": [
+          {
+            "term": "Fazer um nome",
+            "explanation": "A fama é uma razão expressa do projeto no v. 4, ao lado do medo da dispersão. Em Gênesis 12:2, é Deus quem promete engrandecer o nome de Abrão para que ele seja bênção."
+          },
+          {
+            "term": "Até os céus",
+            "explanation": "A expressão retrata a audácia e a altura desejada. A cena ironiza essa escala ao dizer que o Senhor desceu para ver a obra; não descreve literalmente um acesso humano ao lugar de Deus."
+          },
+          {
+            "term": "Babel e confundir",
+            "explanation": "O v. 9 aproxima Babel do verbo hebraico balal, confundir, por jogo de palavras. Trata-se da explicação literária que o narrador dá na língua do relato, não de uma etimologia comparativa demonstrada para todas as línguas."
+          },
+          {
+            "term": "Esta é a história de Terá",
+            "explanation": "A fórmula introduz a história familiar e leva da lista de gerações a personagens, relações, perdas e deslocamentos. Põe o leitor na porta da vocação de Abrão."
+          }
+        ]
+      },
+      "theology": "O Senhor não é ameaçado por tijolos ou por capacidade técnica. Ele limita um projeto coletivo orientado pelo próprio nome e pela resistência à dispersão. A passagem prepara a iniciativa de Deus, que promete a Abrão bênção para outras famílias e trabalha apesar de itinerários incompletos e da fragilidade de sua casa.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 10,
+          "start": 30,
+          "end": 32,
+          "explanation": "O catálogo anterior termina com povos, línguas e a dispersão. Babel focaliza um episódio que ajuda a ler esse panorama, sem exigir que o capítulo 11 aconteça somente depois de tudo resumido no capítulo 10."
+        },
+        {
+          "book_id": 1,
+          "chapter": 12,
+          "start": 1,
+          "end": 3,
+          "explanation": "Contraste entre o nome que os construtores querem obter por si e o nome que Deus promete engrandecer em Abrão. O propósito da promessa é ser bênção, não reproduzir a busca de prestígio da cidade."
+        },
+        {
+          "book_id": 44,
+          "chapter": 2,
+          "start": 5,
+          "end": 11,
+          "explanation": "Em Pentecostes, os ouvintes reconhecem suas próprias línguas ao ouvir as grandezas de Deus. É um contraste canônico com Babel: o Espírito abre a compreensão sem apagar a diversidade linguística."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 8,
+          "end": 12,
+          "explanation": "Hebreus retoma Abrão e Sarai pelo ângulo da fé em uma promessa que excedia seus recursos. Isso ilumina Gênesis 11 sem converter a história deles em garantia de fertilidade para todos."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Indicação de leitura para verificar o cenário dos centros urbanos, dos materiais de construção e da geografia mesopotâmica no antigo Oriente Próximo. Nenhuma identificação arqueológica da torre é pressuposta nesta exposição."
+        }
+      ],
+      "reflection": "Antes de perguntar se um grande projeto é viável, pergunte a quem ele serve. O capítulo contrasta o esforço para preservar a própria fama com a abertura a um chamado que leva bênção para fora da própria casa.",
+      "tension": "Babel não condena toda obra coletiva. O conflito nasce do fim a que o grupo orienta sua cooperação: a reputação comum e a recusa de dispersar-se. Depois, o livro prepara outra forma de caminhar, que não depende de uma cidade central nem de uma família sem dificuldades.",
+      "learning": "Uma técnica não é boa ou má apenas pelo seu tamanho. Examine as intenções declaradas e a direção da ação. A virada para a genealogia e a casa de Terá ensina que o propósito de Deus não precisa seguir a escala que o poder humano imagina.",
+      "applications": [
+        "Discuta no GC um projeto em que todos trabalham juntos. Escrevam uma forma concreta de medir a quem ele serve, além de tamanho, alcance e reconhecimento.",
+        "Em uma conversa com pessoas de outra cultura ou variedade do português, evite confundir unidade com uniformidade. Pergunte que termos precisam de explicação e ouça quem costuma ficar de fora.",
+        "Se sua família enfrenta luto ou infertilidade, não esconda essa dor para parecer espiritual. Busque apoio pastoral e, quando adequado, cuidado de saúde, sem usar a história de Sarai para prometer um desfecho particular."
+      ],
+      "prayer": "Deus de todas as línguas, corrige a nossa ânsia de engrandecer a nós mesmos. Ensina-nos a cooperar para servir e a ouvir quem fala de modo diferente. Sustenta a nossa caminhada quando os planos travam e torna-nos disponíveis à tua direção.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:11",
+        "edition": "ONBV",
+        "thesis": "Deus dispersa a comunidade que quer fabricar fama e controlar seu futuro; o relato passa então à família ferida e móvel pela qual virá a promessa.",
+        "summary": "A mesma língua torna possível reunir trabalho, materiais e projeto em uma cidade. O narrador explicita duas intenções: adquirir nome e evitar a dispersão. A descida do Senhor inverte a escala da torre e seu juízo contém o projeto pela confusão da fala. Sem explicar tecnicamente a origem de cada língua, o relato liga Babel a um mundo de povos dispersos. A genealogia de Sem estreita o foco até Terá, e a última unidade apresenta Abrão, Sarai, Ló e outros familiares no meio de perda e viagem incompleta. O capítulo termina antes que a promessa de Gênesis 12 seja dita.",
+        "reading_method": "Sublinhe quem fala nos vv. 3–4 e nos vv. 6–7, e compare os seus propósitos. Observe depois as duas fórmulas de abertura nos vv. 10 e 27: a primeira orienta a genealogia, a segunda apresenta personagens e obstáculos.",
+        "movements": [
+          {
+            "title": "A decisão dos construtores",
+            "start": 1,
+            "end": 4,
+            "explanation": "Uma comunidade de fala comum se estabelece em Sinear, fabrica materiais e orienta a construção para seu nome e para impedir a dispersão."
+          },
+          {
+            "title": "O Senhor desce e dispersa",
+            "start": 5,
+            "end": 9,
+            "explanation": "A perspectiva divina revela os limites da obra. A confusão de línguas interrompe o projeto e a dispersão acontece apesar da estratégia dos construtores."
+          },
+          {
+            "title": "De Sem até Terá",
+            "start": 10,
+            "end": 26,
+            "explanation": "A genealogia oferece uma ponte entre o horizonte disperso dos povos e a família que ocupará o próximo ciclo narrativo."
+          },
+          {
+            "title": "A casa de Terá a caminho",
+            "start": 27,
+            "end": 32,
+            "explanation": "Morte, casamentos, esterilidade e migração incompleta dão forma à família que receberá no capítulo seguinte uma nova palavra de futuro."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "Os objetivos explícitos são fama e resistência à dispersão. O material de construção e a capacidade de colaborar não são, em si, apontados como pecado."
+          },
+          {
+            "verse": 5,
+            "insight": "O movimento de descida ironiza a altura anunciada anteriormente: a perspectiva do Senhor não coincide com o tamanho que os construtores atribuem a sua obra."
+          },
+          {
+            "verse": 9,
+            "insight": "A relação narrativa entre Babel, confusão da fala e dispersão não faz da diferença linguística um sinal permanente de inferioridade de falantes."
+          },
+          {
+            "verse": 27,
+            "insight": "A fórmula sobre Terá apresenta Ló e os vínculos familiares que importam para a migração e para a história posterior de Abrão."
+          },
+          {
+            "verse": 30,
+            "insight": "Sarai sem filhos é uma informação decisiva para o enredo da promessa; o narrador não associa sua condição a culpa ou falta de fé."
+          }
+        ],
+        "biblical_theology": "Em Babel, seres humanos tentam assegurar nome e futuro em seu próprio centro. O contraste com Gênesis 12:1–3 é a bênção recebida para servir outras famílias. Atos 2 mostra pessoas ouvindo as grandezas de Deus em suas próprias línguas: a ação do Espírito produz compreensão e não impõe uma língua única. Hebreus 11 recorda a fé de Abrão e de Sarai diante da promessa que excede seus meios.",
+        "doctrines": [
+          {
+            "title": "Limite divino ao poder",
+            "verse": 8,
+            "teaching": "Deus não é rival técnico dos seres humanos. Ele vê o que a ação conjunta pode fazer quando se volta para autoproteção e fama, e é livre para interromper a direção do projeto.",
+            "limit": "O juízo de Babel não autoriza condenar ciência, cidades, arquitetura ou planejamento coletivo em si."
+          },
+          {
+            "title": "Unidade sem uniformidade",
+            "verse": 9,
+            "teaching": "A perda de uma fala comum não exclui povos da história de Deus. No testemunho cristão posterior, o Espírito faz a boa notícia ser compreendida sem apagar a língua de quem a recebe.",
+            "limit": "O relato de Pentecostes não exige um único modo de culto e não deve apagar o contexto de juízo no relato de Babel."
+          },
+          {
+            "title": "Graça diante de fragilidade",
+            "verse": 30,
+            "teaching": "A promessa posterior de Deus não parte de uma família que controla o futuro. A esterilidade de Sarai e a migração incompleta tornam visível a distância entre capacidade humana e iniciativa divina.",
+            "limit": "A história não promete que toda experiência de infertilidade acabará em gravidez ou indica como lidar com decisões clínicas."
+          }
+        ],
+        "interpretive_care": "Não identifique a torre com um monumento específico como fato estabelecido ou use o capítulo como tratado técnico sobre todas as línguas. O plural do v. 7 tem leituras discutidas e não formula sozinho a doutrina da Trindade. Aplique a crítica à autopromoção, não às pessoas de outros idiomas ou origens.",
+        "questions": [
+          "Que diferença existe entre construir juntos para servir outras pessoas e construir juntos para assegurar apenas o próprio nome?",
+          "Por que a descida do Senhor muda a perspectiva do leitor sobre a altura da torre e o alcance da cidade?",
+          "Que contraste você vê entre a segurança buscada na planície e a família sem garantias que o texto apresenta nos vv. 27–32?"
+        ],
+        "exercise": "Em uma folha, trace duas colunas: O que o grupo tenta garantir e O que Deus interrompe. Preencha-as apenas com elementos dos vv. 1–9. Depois escreva abaixo como Gênesis 12:1–3 altera a pergunta sobre o nome e o futuro.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O relato começa com toda a humanidade falando uma mesma língua.",
+            "interpretation": "O ponto de partida é um recurso de compreensão compartilhada. O narrador quer mostrar o que um grupo faz com essa capacidade comum.",
+            "limit": "O versículo não identifica o idioma falado nem diz que deveria voltar a ser o único."
+          },
+          {
+            "verse": 2,
+            "observation": "O movimento termina numa planície em Sinear, onde o grupo se instala.",
+            "interpretation": "A decisão de se fixar antecede o projeto e dá ao medo da dispersão, expresso depois, uma situação concreta e compreensível.",
+            "limit": "O relato não oferece a localização exata do ponto em que a obra foi iniciada."
+          },
+          {
+            "verse": 3,
+            "observation": "O grupo fabrica tijolos cozidos e emprega piche como argamassa.",
+            "interpretation": "A competência técnica, adequada ao cenário, é apresentada antes dos fins a que ela será posta. Técnica e intenção são questões distintas.",
+            "limit": "O texto não condena o uso desses materiais nem atribui a Babel a invenção da alvenaria."
+          },
+          {
+            "verse": 4,
+            "observation": "A cidade e a torre são meios para ganhar fama e evitar espalhar-se.",
+            "interpretation": "O problema se vê nas razões ditas pelo próprio grupo: controlar pertencimento, memória e território em seu favor. A altura torna visível a ambição do plano.",
+            "limit": "Não trate toda cidade ou torre como rebelião, nem toda busca de segurança como pecado."
+          },
+          {
+            "verse": 5,
+            "observation": "O Senhor desce para ver a obra que os construtores erguiam.",
+            "interpretation": "Há ironia na comparação: a torre que, vista de baixo, subiria aos céus ainda é uma obra que Deus desce para ver.",
+            "limit": "A linguagem narrativa não implica que Deus fosse ignorante do projeto enquanto estava longe."
+          },
+          {
+            "verse": 6,
+            "observation": "O Senhor menciona um só povo, uma só língua e planos capazes de avançar.",
+            "interpretation": "A cooperação amplifica a ação. O perigo está no rumo que o grupo imprime a esse potencial, não em Deus perder sua soberania.",
+            "limit": "O reconhecimento do potencial humano não significa que os construtores fossem onipotentes."
+          },
+          {
+            "verse": 7,
+            "observation": "O plural divino antecede a decisão de confundir a língua do grupo.",
+            "interpretation": "A resposta divina se volta à condição que sustenta a concentração da obra: a compreensão imediata entre os construtores.",
+            "limit": "O sentido do plural é discutido; o v. 7 não deve funcionar como prova isolada da Trindade."
+          },
+          {
+            "verse": 8,
+            "observation": "A dispersão atribuída ao Senhor vem acompanhada da paralisação da cidade.",
+            "interpretation": "O que os construtores temiam acontece. O controle que buscavam pela organização comum revela-se limitado diante do juízo.",
+            "limit": "O versículo diz que a obra parou; não diz que o Senhor derrubou fisicamente a torre."
+          },
+          {
+            "verse": 9,
+            "observation": "O nome de Babel, a confusão da língua e a dispersão se encontram no fecho.",
+            "interpretation": "A explicação por jogo de palavras dá à cidade uma memória oposta à fama perseguida por seus construtores.",
+            "limit": "A associação literária não é uma demonstração da origem histórica de cada idioma."
+          },
+          {
+            "verse": 10,
+            "observation": "A genealogia de Sem abre com Arfaxade e o marco de dois anos após o dilúvio.",
+            "interpretation": "O narrador muda da dispersão geral para uma linha que continua no tempo. A lembrança do dilúvio liga a família ao passado de Noé.",
+            "limit": "O marco interno não fornece, sozinho, uma data para Babel ou uma cronologia universal."
+          },
+          {
+            "verse": 11,
+            "observation": "O registro soma 500 anos após Arfaxade e inclui filhos e filhas de Sem.",
+            "interpretation": "A genealogia escolhe Arfaxade como fio principal, mas usa a fórmula de filhos e filhas para lembrar uma casa mais ampla.",
+            "limit": "O silêncio sobre o nome dos demais não significa que eram irrelevantes para Deus."
+          },
+          {
+            "verse": 12,
+            "observation": "A idade de Arfaxade no nascimento de Salá marca a passagem a uma nova geração.",
+            "interpretation": "O ritmo de idade e nascimento organiza a narrativa como transmissão da vida, em contraste com a busca de imortalizar o próprio nome em Babel.",
+            "limit": "As idades devem ser lidas respeitando o texto, sem impor uma datação moderna ao capítulo."
+          },
+          {
+            "verse": 13,
+            "observation": "Arfaxade é acompanhado de anos posteriores e de outros filhos e filhas.",
+            "interpretation": "O segundo enunciado de cada geração abriga uma realidade que a linha principal não detalha: outras relações florescem além do nome escolhido.",
+            "limit": "Não complete com nomes imaginados o que a genealogia deixa sem especificar."
+          },
+          {
+            "verse": 14,
+            "observation": "Salá, aos 35 anos, é vinculado ao nascimento de Héber.",
+            "interpretation": "O nome Héber ressurge do catálogo de Gênesis 10. O leitor acompanha agora a linha específica que ali havia sido destacada.",
+            "limit": "O versículo não explica, por si, a origem de todas as designações posteriores ligadas a Héber."
+          },
+          {
+            "verse": 15,
+            "observation": "A ONBV registra os 403 anos posteriores de Salá e sua família ampliada.",
+            "interpretation": "A repetição não é mero enchimento: a genealogia fixa a sucessão escolhida e mantém à vista a pluralidade de parentes em cada geração.",
+            "limit": "Não suponha que todos os membros da família tiveram a mesma duração de vida."
+          },
+          {
+            "verse": 16,
+            "observation": "Héber tinha 34 anos quando nasceu Pelegue, segundo a linha narrada.",
+            "interpretation": "A genealogia de Sem em Gênesis 11 escolhe a linha de Pelegue. Gênesis 10 havia apresentado também a descendência de Joctã.",
+            "limit": "A seleção de Pelegue não é um juízo de valor sobre o ramo de Joctã."
+          },
+          {
+            "verse": 17,
+            "observation": "Os anos posteriores de Héber aparecem com a fórmula de filhos e filhas.",
+            "interpretation": "A lista volta à continuidade da casa, sem transformar a observação anterior sobre divisão (Gn 10:25) no assunto deste versículo.",
+            "limit": "A idade registrada não data o momento de divisão da terra nem a construção de Babel."
+          },
+          {
+            "verse": 18,
+            "observation": "Pelegue é ligado ao nascimento de Reú aos 30 anos.",
+            "interpretation": "A atenção se desloca para o sucessor na linha. O texto deixa de explicar os nomes e adota o ritmo de memória genealógica.",
+            "limit": "Nada aqui autoriza construir uma biografia específica para Reú."
+          },
+          {
+            "verse": 19,
+            "observation": "A fórmula registra 209 anos de Pelegue depois de Reú e outros filhos.",
+            "interpretation": "O tempo após o sucessor aparece menor do que na geração de Héber. O leitor vê mudança no panorama das longevidades sem receber uma teoria sobre ela.",
+            "limit": "A lista não explica biologicamente a variação das idades."
+          },
+          {
+            "verse": 20,
+            "observation": "Reú torna-se pai de Serugue aos 32 anos no relato.",
+            "interpretation": "O nascimento preserva uma linha cujos nomes são lembrados mesmo sem grandes feitos narrados. O futuro do enredo passa por gerações comuns.",
+            "limit": "Isso não prova que Reú foi líder religioso ou político em seu tempo."
+          },
+          {
+            "verse": 21,
+            "observation": "A vida de Reú depois de Serugue inclui 207 anos e outros descendentes.",
+            "interpretation": "A segunda parte une continuidade temporal à formação de uma casa. O sucessor nomeado não monopoliza toda a história da família.",
+            "limit": "Não confunda uma linha selecionada com inventário de toda a população da época."
+          },
+          {
+            "verse": 22,
+            "observation": "Aos 30 anos, Serugue vê nascer Naor, o próximo nome da lista.",
+            "interpretation": "A genealogia se aproxima da família de Terá por elos que o narrador deliberadamente não dramatiza. A transição é familiar antes de ser nacional.",
+            "limit": "O Naor mencionado como filho de Serugue não deve ser confundido com o filho de Terá, mais adiante."
+          },
+          {
+            "verse": 23,
+            "observation": "Serugue aparece depois do nascimento de Naor com 200 anos adicionais e outros filhos.",
+            "interpretation": "O padrão de duas etapas continua deixando o leitor distinguir o nascimento da geração seguinte e a duração posterior do pai.",
+            "limit": "O texto não apresenta cada idade como ideal ou promessa para outros leitores."
+          },
+          {
+            "verse": 24,
+            "observation": "Naor, aos 29 anos, é ligado a Terá.",
+            "interpretation": "Terá entra primeiro como elo genealógico; em seguida, os vínculos de sua casa passam a dirigir o enredo.",
+            "limit": "O parentesco aqui não descreve as convicções pessoais de Naor ou Terá."
+          },
+          {
+            "verse": 25,
+            "observation": "A ONBV indica 119 anos de Naor após Terá e outros filhos e filhas.",
+            "interpretation": "A fórmula fecha o último par regular da lista antes de Terá ser apresentado por três filhos. A mudança de ritmo prepara nova unidade.",
+            "limit": "A diminuição desta idade não é explicada como punição atribuída a Naor."
+          },
+          {
+            "verse": 26,
+            "observation": "O v. 26 encerra a série nomeando Abrão, Naor e Harã como filhos de Terá.",
+            "interpretation": "A atenção se amplia de um sucessor nominal para três irmãos, porque a história seguinte depende dos vínculos de todos.",
+            "limit": "A fórmula não afirma que os três nasceram no mesmo parto nem fixa a ordem de nascimento."
+          },
+          {
+            "verse": 27,
+            "observation": "A nova unidade recapitula os filhos de Terá e identifica Ló como filho de Harã.",
+            "interpretation": "O verso converte a genealogia em trama familiar. Ló aparece como sobrinho de Abrão antes de participar da viagem.",
+            "limit": "O Harã da família é uma pessoa; a Harã onde a família se estabelece é uma localidade."
+          },
+          {
+            "verse": 28,
+            "observation": "Harã morre em Ur enquanto seu pai, Terá, ainda vive.",
+            "interpretation": "O futuro da família será narrado depois de uma perda, não como marcha intacta e sem sofrimento. O dado explica o contexto em que Ló viaja com os parentes.",
+            "limit": "O relato não informa a causa da morte nem insinua uma punição particular."
+          },
+          {
+            "verse": 29,
+            "observation": "O texto registra os casamentos de Abrão com Sarai e de Naor com Milca.",
+            "interpretation": "A narrativa nomeia mulheres e relações que não cabiam no ritmo linear dos versos anteriores. Esses vínculos serão decisivos para desdobramentos da família.",
+            "limit": "A descrição de arranjos familiares antigos não é uma prescrição universal de casamento."
+          },
+          {
+            "verse": 30,
+            "observation": "Sarai é apresentada como mulher que não tinha filhos.",
+            "interpretation": "O narrador detém o leitor na fragilidade da casa antes de Deus falar de descendência. A informação faz da promessa posterior uma surpresa, não uma obra controlável.",
+            "limit": "Não atribua infertilidade a falta de fé, castigo ou inferioridade de uma mulher."
+          },
+          {
+            "verse": 31,
+            "observation": "Terá sai com Abrão, Sarai e Ló rumo a Canaã e se estabelece em Harã.",
+            "interpretation": "A direção pretendida não coincide com a chegada efetiva. A família já está em movimento quando encontramos a vocação narrada no capítulo seguinte.",
+            "limit": "Não apresente a parada como desobediência de Terá; o verso não a julga assim."
+          },
+          {
+            "verse": 32,
+            "observation": "A notícia da morte de Terá em Harã encerra o capítulo.",
+            "interpretation": "O último verso fecha a geração de Terá e deixa em suspenso a viagem da família. A história vai depender de nova palavra, não de uma obra já garantida.",
+            "limit": "O fechamento literário não precisa ser tratado como enunciado preciso sobre cada sobreposição cronológica."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 7,
+    "study": {
+      "literary_context": {
+        "author": "O cabeçalho associa o canto a Davi e a Cuxe, o benjamita. A ONBV traz 'Confissão de Davi'; a palavra que encabeça o salmo no hebraico designa um tipo de canto cujo sentido técnico é incerto. A nota aparece sem numeração, antes da oração inicial do v. 1 na ONBV.",
+        "audience": "O orante fala ao Senhor e apresenta sua causa a ele como juiz de todas as nações. A imagem da assembleia dos povos abre uma queixa pessoal ao horizonte público da justiça divina, e o canto final oferece à comunidade a mesma esperança.",
+        "genre": "Súplica individual contra perseguição, com declaração condicional de inocência, apelo ao tribunal divino e louvor final.",
+        "setting": "O nome de Cuxe, o benjamita, vem do cabeçalho. Não há elementos suficientes para fixar a data, identificar a acusação ou associar esse Cuxe a outra personagem bíblica. O perigo é pintado como perseguição e ameaça de dilaceração; o salmo alterna essa realidade com metáforas jurídicas e poéticas."
+      },
+      "exegesis": {
+        "structure": "Nos vv. 1–2 o orante pede refúgio. Nos vv. 3–5 põe a própria conduta em exame e aceita as consequências se for culpado. Nos vv. 6–10 apela ao juiz que sonda a todos, inclusive a ele. Nos vv. 11–16 o juízo divino e a autodestruição da trama mostram o destino do mal não abandonado. O v. 17 termina em gratidão.",
+        "terms": [
+          {
+            "term": "Culpa nas mãos",
+            "explanation": "Nos vv. 3–5, mãos representam atos que podem ser atribuídos ao orante. A declaração de inocência é acompanhada de condições verificáveis, não de uma alegação de que nunca tenha cometido pecado."
+          },
+          {
+            "term": "Acorde",
+            "explanation": "O v. 6 fala a Deus com um imperativo poético próprio do lamento. Pede intervenção visível diante de uma demora sentida; não afirma que o Senhor durma, desconheça o que se passa ou precise ser informado."
+          },
+          {
+            "term": "Sonda mentes e corações",
+            "explanation": "O juiz do v. 9 não se limita à reputação, aos discursos ou à impressão pública. Ele conhece disposições interiores e ações, e pode julgar o caso sem adotar a versão de quem fala mais alto."
+          },
+          {
+            "term": "Arrepender-se",
+            "explanation": "A condição do v. 12 impede ler o juízo como fatalismo. O perigo descrito é o de persistir no mal. A resposta requerida é mudar de direção, não melhorar apenas as aparências."
+          },
+          {
+            "term": "Senhor Altíssimo",
+            "explanation": "O título do v. 17 fecha o pedido dirigido ao juiz das nações. O orante louva a justiça que está acima de seu caso, não a própria habilidade de vencer a disputa."
+          }
+        ]
+      },
+      "theology": "A justiça de Deus é esperança para quem sofre uma acusação injusta e critério para examinar a conduta de quem pede socorro. Deus não precisa escolher um lado por conveniência nem incorre no mal que condena. O apelo reconhece que a persistência na violência expõe ao juízo, enquanto a possibilidade de arrependimento permanece aberta na própria frase que adverte.",
+      "connections": [
+        {
+          "book_id": 9,
+          "chapter": 24,
+          "start": 10,
+          "end": 15,
+          "explanation": "Na narrativa da caverna, Davi poupa Saul e pede que o Senhor julgue a causa entre eles. É um paralelo para distinguir defesa legítima de vingança privada, não uma identificação de Cuxe com Saul nem da situação narrada com o salmo."
+        },
+        {
+          "book_id": 20,
+          "chapter": 26,
+          "start": 23,
+          "end": 28,
+          "explanation": "A denúncia da fala enganosa e a imagem da cova que captura quem a cavou retomam a lógica dos vv. 14–16. São retratos sapienciais do mal que se volta contra seu autor, não uma fórmula para prever o dia de sua queda."
+        },
+        {
+          "book_id": 60,
+          "chapter": 2,
+          "start": 19,
+          "end": 25,
+          "explanation": "Cristo, diante do sofrimento injusto, entrega sua causa ao justo Juiz. A carta oferece à igreja um modo de resistir sem reproduzir a ofensa; a inocência singular de Jesus não se confunde com a integridade relativa afirmada pelo salmista."
+        },
+        {
+          "book_id": 61,
+          "chapter": 3,
+          "start": 8,
+          "end": 10,
+          "explanation": "Pedro liga a aparente demora do juízo à paciência que abre espaço para o arrependimento. Em diálogo com o v. 12, ajuda a distinguir a seriedade do juízo de uma vontade humana de vê-lo executado imediatamente."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Indicação para aprofundar as imagens de tribunal e realeza no mundo do Antigo Testamento. O próprio Salmo 7 e 1 Samuel 24 sustentam a comparação feita aqui; esta não depende de identificar Cuxe."
+        }
+      ],
+      "reflection": "Quando se sente acuado, o salmista não diz simplesmente 'eu estou do lado certo'. Ele torna enunciável aquilo que poderia contrariar sua versão. A justiça pedida ao Senhor começa pelo direito de defender-se e, ao mesmo tempo, pela disposição de responder por sua própria conduta.",
+      "tension": "O mal recebe oposição judicial e também se enrola na trama que ele mesmo prepara. As duas imagens convivem, mas não prometem que cada injustiça será revertida a tempo de ser vista pela vítima. O texto encerra louvando Deus, sem narrar a sentença do caso de Davi.",
+      "learning": "Acompanhe o alargamento do horizonte: fuga de um perseguidor, exame das mãos, assembleia das nações, sondagem do coração, aviso de arrependimento, reversão da trama. A causa particular é levada a um juiz maior que o interesse do orante.",
+      "applications": [
+        "Se uma versão injusta circula a seu respeito, reúna fatos e indique o que pode ser conferido. Procure orientação de alguém confiável ou um canal legítimo de defesa, sem responder com a mesma desinformação.",
+        "Antes de pedir que outra pessoa seja responsabilizada, escolha uma pergunta que também aceite responder: 'O que fiz?', 'de que efeito sou responsável?' ou 'que reparação devo?'. Não confunda autoexame com tomar para si a culpa da agressão de alguém.",
+        "Quando houver ameaça concreta, estabeleça limites e busque auxílio adequado. Deixar a vingança de lado não exige entregar-se ao perigo, reatar contato nem abrir mão de medidas de proteção."
+      ],
+      "prayer": "Senhor Altíssimo, protege os que sofrem perseguição e traz a verdade à luz. Examina também minha conduta e mostra o que preciso reparar. Dá-me coragem para procurar justiça por meios íntegros, sem imitar a violência que me feriu. Que os que praticam o mal o abandonem e que tua justiça seja motivo de louvor.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:7",
+        "edition": "ONBV",
+        "thesis": "O salmista procura refúgio no justo Juiz, oferece sua conduta ao exame e confia que o Senhor detém o mal sem precisar de sua vingança.",
+        "summary": "Perseguido como presa diante de um leão, o orante pede que Deus o salve. Faz então uma defesa com cláusula de responsabilidade: se praticou o mal alegado, que responda por isso. A imagem se amplia para a assembleia das nações diante do Juiz que conhece o coração. Há aviso ao que persiste no mal e uma sequência de metáforas em que a trama produz traição, a cova captura quem a fez e a violência recai sobre seu autor. O salmo termina louvando o Senhor Altíssimo, sem relatar o desfecho da situação.",
+        "reading_method": "Leia os vv. 3–5 como um único período: marque os 'se' e o 'então'. Depois anote as imagens de juízo nos vv. 6–13 e de reversão nos vv. 14–16. Compare a defesa de Davi diante de Saul em 1 Samuel 24:10–15, mantendo separados os dois contextos.",
+        "movements": [
+          {
+            "title": "Refúgio sob perseguição",
+            "start": 1,
+            "end": 2,
+            "explanation": "O orante clama a quem reconhece como proteção. A imagem do leão dá proporção à ameaça percebida e mostra por que o livramento não pode depender só de sua própria força."
+          },
+          {
+            "title": "Integridade posta à prova",
+            "start": 3,
+            "end": 5,
+            "explanation": "A defesa não é um simples 'não fui eu': enumera faltas e aceita o peso de ver a causa julgada. A mesma justiça solicitada contra os perseguidores vale para o orante."
+          },
+          {
+            "title": "O tribunal de quem sonda por dentro",
+            "start": 6,
+            "end": 10,
+            "explanation": "Deus é chamado a se levantar e julgar as nações. O orante inclui a si próprio no exame e, diante de um juiz que conhece o coração, confessa que seu amparo é o Senhor."
+          },
+          {
+            "title": "Juízo e oportunidade de mudar",
+            "start": 11,
+            "end": 13,
+            "explanation": "As imagens marciais dão peso à advertência de que Deus não esquece o mal. A condição do arrependimento mostra que persistir nele não é o único curso à disposição."
+          },
+          {
+            "title": "A trama e o cântico",
+            "start": 14,
+            "end": 17,
+            "explanation": "A maldade cultivada produz traição e prende seu autor na própria armadilha. Em contraste, o salmista termina não com nova ameaça, mas com louvor à justiça do Senhor."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "A ONBV explicita sua defesa com a palavra 'inocente', mas a oração continua no registro condicional. O objeto do exame são atos da disputa, não o estado de toda a vida."
+          },
+          {
+            "verse": 7,
+            "insight": "A assembleia de povos quebra a escala exclusivamente privada. A jurisdição do Senhor não se restringe ao orante, aos seus acusadores ou a um grupo privilegiado."
+          },
+          {
+            "verse": 9,
+            "insight": "O pedido não é só negativo: que o mal termine e que o justo receba segurança. A justiça visa interromper dano e sustentar a vida íntegra."
+          },
+          {
+            "verse": 12,
+            "insight": "O verso abre com uma condição. As imagens de juízo pressupõem que a continuidade do mal tem consequências, mas a palavra sobre arrependimento impede tratar o agressor como intrinsecamente incapaz de mudar."
+          },
+          {
+            "verse": 17,
+            "insight": "O último verso não menciona a execução da pena. O motivo declarado para agradecer antes do veredito narrado é a justiça do Senhor."
+          }
+        ],
+        "biblical_theology": "A disposição de Davi de se defender sem matar Saul em 1 Samuel 24 ilustra como justiça e não vingança podem andar juntas. Provérbios 26 torna familiar a imagem da cova que recai sobre quem a cavou. Primeiro Pedro 2 aponta para a conduta singular de Cristo, que não respondeu à ofensa ameaçando e cuja entrega salva, não apenas oferece um exemplo. A paciência lembrada em 2 Pedro 3 não diminui a certeza do juízo; permite entender por que chamar ao arrependimento é mais fiel do que desejar a morte do ofensor.",
+        "doctrines": [
+          {
+            "title": "Justiça também sobre quem ora",
+            "verse": 8,
+            "teaching": "O orante invoca o caráter do Juiz e pede avaliação de sua honestidade na causa. A verdade não vira propriedade de quem consegue orar em público ou se dizer mais piedoso.",
+            "limit": "A integridade reivindicada na disputa não é impecabilidade nem um argumento para comprar a salvação."
+          },
+          {
+            "title": "Arrependimento e responsabilidade",
+            "verse": 12,
+            "teaching": "A condição aponta para a possibilidade real de abandonar o mal. Paciência não transforma persistência em algo indiferente: ela abre espaço para uma resposta concreta de mudança.",
+            "limit": "O salmo não autoriza prometer que arrependimento elimina automaticamente as consequências legais ou a necessidade de reparar o dano."
+          },
+          {
+            "title": "Amparo do justo Juiz",
+            "verse": 10,
+            "teaching": "O escudo confessado é Deus. A confiança de quem age de coração sincero não depende de construir uma versão imune a questionamentos nem de sacrificar outros para preservar a própria honra.",
+            "limit": "A imagem do escudo não garante que nenhuma pessoa justa seja ferida ou que uma decisão humana seja sempre correta."
+          }
+        ],
+        "interpretive_care": "Não associe Cuxe a Saul ou a outro personagem sem evidência. Nos vv. 3–5, a fórmula condicional pertence à defesa de uma causa; ela não manda vítimas aceitarem violência. Nos vv. 12–13, espada e arco são imagens do juízo divino, não um modelo de resposta humana. A reversão dos vv. 15–16 não permite concluir que toda pessoa atingida por sofrimento esteja colhendo uma maldade anterior.",
+        "questions": [
+          "Como a condição dos vv. 3–5 ajuda a distinguir uma defesa honesta de uma tentativa de se colocar acima de qualquer exame?",
+          "Qual é a diferença entre orar pela interrupção da maldade no v. 9 e torcer por uma represália pessoal?",
+          "O que a possibilidade de arrependimento no v. 12 muda no modo de responsabilizar quem causou dano, sem abrir mão de proteger a vítima?"
+        ],
+        "exercise": "Escreva uma situação em que deseja reparação. Separe: fatos verificáveis, sua parcela de responsabilidade e o limite que precisa estabelecer. Diante de Deus, peça verdade, proteção e coragem para o passo possível. Se houver risco, não leve o exercício diretamente ao agressor; use um canal seguro de assistência.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O cabeçalho menciona Cuxe; o salmista chama Deus de proteção e pede livramento dos que o perseguem.",
+            "interpretation": "A primeira palavra sobre o conflito não é a identidade do inimigo, mas a relação do orante com o Senhor. A oração enquadra sua fuga como busca de refúgio, não como busca de vingança.",
+            "limit": "O cabeçalho não fornece a acusação, o ano nem prova de que Cuxe seja alguém conhecido de outra narrativa."
+          },
+          {
+            "verse": 2,
+            "observation": "O perseguidor é figurado como leão faminto, e a ausência de quem livre agrava a imagem.",
+            "interpretation": "A metáfora dá ao leitor uma noção da desproporção entre a ameaça e o amparo humano disponível. O pedido por intervenção nasce dessa vulnerabilidade.",
+            "limit": "Não trate a imagem como relato de ataque literal de animal nem use a fé para minimizar uma ameaça concreta."
+          },
+          {
+            "verse": 3,
+            "observation": "A ONBV explicita a alegação de inocência e logo a submete à condição de haver culpa nas próprias mãos.",
+            "interpretation": "A defesa é posta sob exame em vez de encerrada por uma autodeclaração. O salmista pede que o mesmo padrão de verdade alcance suas ações.",
+            "limit": "A afirmação se refere aos fatos questionados; não diz que Davi esteja isento de pecado em toda a vida."
+          },
+          {
+            "verse": 4,
+            "observation": "Na série de condições, o orante menciona pagar com o mal quem vivia em paz e explorar o inimigo sem motivo.",
+            "interpretation": "A busca pela verdade não trata aliados como os únicos dignos de consideração. Até a relação com um inimigo pode revelar uma falta que o orante não tem direito de esconder.",
+            "limit": "Não se deve usar a recusa de exploração para proibir defesa legítima ou exigir convivência sem limites."
+          },
+          {
+            "verse": 5,
+            "observation": "O 'então' explicita consequências temidas caso as condições anteriores correspondam aos fatos.",
+            "interpretation": "A figura de ser lançado no chão dá seriedade à defesa e põe sua honra sob julgamento. É linguagem de autocompromisso poético, não mecanismo pelo qual uma vítima se pune.",
+            "limit": "O verso não dá ao perseguidor permissão de agredir nem obriga quem sofre a aceitar punição privada."
+          },
+          {
+            "verse": 6,
+            "observation": "O orante acumula imperativos: que o Senhor se levante, desperte e ponha em ação sua justiça.",
+            "interpretation": "No lamento, 'acorde' expressa o que parece demora para quem sofre. O que o orante pede que se erga contra a fúria dos adversários é o juízo do Senhor, não a sua própria ira.",
+            "limit": "Não se pode deduzir do imperativo que Deus estivesse dormindo ou que o orante deva imitar sua prerrogativa de julgar."
+          },
+          {
+            "verse": 7,
+            "observation": "O salmista pede que os povos se reúnam em torno de Deus e que o Senhor ocupe o lugar de juiz.",
+            "interpretation": "A cena pública amplia uma disputa de escala pessoal: o juiz invocado tem autoridade sobre povos, e não funciona como protetor partidário de quem o chamou em oração.",
+            "limit": "A imagem não fornece data ou local de uma audiência histórica específica nem descreve todos os detalhes do juízo final."
+          },
+          {
+            "verse": 8,
+            "observation": "Depois de pedir o juízo sobre as nações, o salmista pede que o Senhor o julgue segundo sua justiça e honestidade.",
+            "interpretation": "O pedido torna explícito que ele não se retira do tribunal enquanto pede responsabilização dos outros. A honestidade alegada é uma razão para desejar apuração, não para recusá-la.",
+            "limit": "Não se trata de ensinar salvação comprada por um histórico moral irrepreensível."
+          },
+          {
+            "verse": 9,
+            "observation": "Quem examina mentes e corações é chamado a terminar a maldade e sustentar quem lhe obedece.",
+            "interpretation": "No mesmo movimento, o salmo faz justiça ser proteção concreta e fim da opressão. Ao afirmar que Deus sonda o interior, ele limita a confiança em reputação ou testemunho manipulável.",
+            "limit": "O exame divino do coração não dá ao leitor capacidade de conhecer motivos íntimos de outra pessoa."
+          },
+          {
+            "verse": 10,
+            "observation": "Deus é chamado de escudo e de salvador dos que têm coração puro e sincero diante dele.",
+            "interpretation": "Contra a imagem inicial de uma presa abandonada, o verso põe a proteção do Senhor. A sinceridade é disposição de estar diante dele sem precisar defender-se por fraude.",
+            "limit": "Bondade de coração não é fórmula para imunidade nem argumento para acusar o ferido de falta de fé."
+          },
+          {
+            "verse": 11,
+            "observation": "Deus é nomeado como justo juiz, e sua indignação diante do mal é apresentada como reiterada.",
+            "interpretation": "A constância conserva o adjetivo 'justo': não é irritabilidade imprevisível, mas oposição moral ao mal. A demora vista pelo aflito não quer dizer que Deus se habituou à injustiça.",
+            "limit": "O verso não ensina que toda calamidade diária seja punição específica por um pecado identificável."
+          },
+          {
+            "verse": 12,
+            "observation": "A descrição de instrumentos de juízo começa na ONBV com a condição de o pecador não se arrepender.",
+            "interpretation": "A imagem dá gravidade à persistência no mal e a condição preserva a abertura para uma mudança real de direção. A advertência não se confunde com prazer na destruição.",
+            "limit": "Não imite a imagem na prática nem use o arrependimento como pretexto para dispensar proteção ou reparação."
+          },
+          {
+            "verse": 13,
+            "observation": "O verso prolonga a imagem anterior: o salmista figura o juízo como pronto para ocorrer.",
+            "interpretation": "A repetição reforça a prontidão do Juiz, que não está desarmado diante da violência praticada. O efeito da linguagem é advertir, não instruir a comunidade a violentar o ofensor.",
+            "limit": "Não se extrai o dia, o modo ou o alvo contemporâneo de punição a partir desta metáfora."
+          },
+          {
+            "verse": 14,
+            "observation": "O mal planejado deliberadamente é descrito como algo que faz nascer traição e mentira.",
+            "interpretation": "O verso dá duração e responsabilidade à trama: a falsidade que aparece no fim foi cultivada, não caiu sobre o autor por acaso. A imagem convida também quem ora a interromper cedo procedimentos desonestos.",
+            "limit": "O poema não afirma que todo dano foi premeditado nem autoriza presumir intenção com base no resultado sozinho."
+          },
+          {
+            "verse": 15,
+            "observation": "A pessoa que cava uma cova acaba ela mesma apanhada na armadilha.",
+            "interpretation": "A inversão expõe a fragilidade de confiar no engano: o que foi feito para controlar o outro pode prender o próprio agente. Provérbios 26 apresenta a mesma figura no contexto de mentira e ódio encoberto.",
+            "limit": "Não use a figura para alegar que cada agressor sofrerá imediatamente a mesma coisa que fez."
+          },
+          {
+            "verse": 16,
+            "observation": "O verso explicita a metáfora anterior: o dano e a violência tramados retornam sobre quem os preparou.",
+            "interpretation": "A própria ação do malfeitor produz uma dinâmica que Deus pode converter contra a opressão. Isso dá esperança sem sugerir que o orante deva construir uma armação concorrente.",
+            "limit": "Nem todo sofrimento decorre de falta anterior. Culpar a vítima faria a metáfora dizer o contrário do clamor do salmo."
+          },
+          {
+            "verse": 17,
+            "observation": "O poema encerra com promessa de agradecer pela justiça e louvar o nome do Senhor Altíssimo.",
+            "interpretation": "O resultado narrativo permanece aberto, mas a oração ganha uma última palavra que não é a voz do perseguidor. A gratidão orienta o leitor à justiça do Juiz acima de uma vitória de reputação.",
+            "limit": "O louvor não exige que a vítima finja que já houve reparação, nem faz da gratidão um teste de espiritualidade."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 43,
+    "chapter_number": 7,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído a João; seus versículos finais relacionam o testemunho ao discípulo amado. Este capítulo não dá o nome do escritor.",
+        "audience": "Leitores convidados a discernir a identidade de Jesus, reconhecer o Pai que o envia e receber vida pela fé (João 20:30–31).",
+        "genre": "Narrativa de festa e controvérsia pública, com diálogo, discurso de Jesus e explicação do narrador.",
+        "setting": "Galileia e Jerusalém na Festa dos Tabernáculos; Jesus vai discretamente e ensina depois no templo. A cena final reúne guardas e lideranças."
+      },
+      "exegesis": {
+        "structure": "Os irmãos tentam pautar a exposição de Jesus (1–13); ele ensina no templo e chama a julgar com justiça (14–24); a cidade discute sua origem e seu destino (25–36); o convite à água viva divide os ouvintes (37–44); guardas e Nicodemos expõem falhas na resposta da liderança (45–53).",
+        "terms": [
+          {
+            "term": "Tabernáculos",
+            "explanation": "Festa bíblica que reúne gratidão pela colheita e memória da vida em abrigos após o Êxodo. É nesse ambiente que Jesus convida os sedentos a beber."
+          },
+          {
+            "term": "Julgar com justiça",
+            "explanation": "Examinar a ação e a situação à luz da verdade e dos critérios que já se reconhecem. Jesus não proíbe discernir; impede que a aparência substitua a escuta."
+          },
+          {
+            "term": "Hora",
+            "explanation": "Em João 7:30, indica um momento ainda não chegado, ligado ao curso da missão. Não se confunde simplesmente com o horário em que os irmãos querem que Jesus apareça."
+          },
+          {
+            "term": "Água viva",
+            "explanation": "O narrador identifica a água oferecida com o Espírito que os crentes receberiam, ligando a promessa à glorificação de Jesus."
+          }
+        ]
+      },
+      "theology": "Jesus não deixa que família, multidão ou autoridades ditem sua missão. Sua palavra vem do Pai e denuncia o juízo guiado por aparência e prestígio. Em meio à Festa dos Tabernáculos, ele convida qualquer pessoa sedenta a vir, e o narrador entende a água viva como dádiva do Espírito ligada à sua glorificação. Na leitura pentecostal arminiana, a iniciativa é divina, a oferta é sincera e ampla, e o ser humano pode ouvir, buscar e responder sem possuir mérito sobre o dom. O Espírito não é prêmio de visibilidade nem depende de um modo único de manifestação.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 23,
+          "start": 39,
+          "end": 43,
+          "explanation": "A celebração agradece a provisão da terra e relembra os abrigos de Israel. Esse duplo contexto ilumina a Festa dos Tabernáculos em que Jesus anuncia água viva."
+        },
+        {
+          "book_id": 23,
+          "chapter": 55,
+          "start": 1,
+          "end": 3,
+          "explanation": "A promessa convida os sedentos a receber água sem dinheiro e a ouvir para viver. A imagem ajuda a ler a amplitude e a gratuidade do convite de Jesus."
+        },
+        {
+          "book_id": 26,
+          "chapter": 47,
+          "start": 1,
+          "end": 5,
+          "explanation": "Ezequiel vê água saindo do templo e crescendo até se tornar um rio. É um paralelo temático para a abundância da água viva, não uma identificação obrigatória da citação de João 7:38."
+        },
+        {
+          "book_id": 43,
+          "chapter": 16,
+          "start": 5,
+          "end": 8,
+          "explanation": "Jesus liga sua partida ao envio do Consolador. Isso ilumina a explicação de João 7:39 sobre o dom do Espírito em relação à glorificação do Filho."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Referência complementar indicada para investigar a prática festiva e os ambientes de ensino em Jerusalém. O relato bíblico e as conexões canônicas sustentam o estudo, sem atribuir ao comentarista uma reconstrução específica do dia ou do rito."
+        }
+      ],
+      "reflection": "Os parentes de Jesus lhe propõem exposição; parte da multidão exige que ele corresponda a categorias prontas; os dirigentes mandam prender Jesus, mas os guardas voltam tendo escutado sua palavra. Nesse cenário, Jesus chama justamente quem tem sede. Quem admite que precisa receber algo de Deus parece menos poderoso, mas está em condição diferente de quem já decidiu o que pode e o que não pode ouvir.",
+      "tension": "A sede admitida abre espaço para receber. O prestígio e o juízo precipitado podem fechar os ouvidos mesmo quando a religião é o assunto da conversa. Jesus não oferece o Espírito para vencer uma disputa de reputação.",
+      "learning": "O Pai envia Jesus, e o Espírito é recebido como dom. Quem ouve Jesus pode praticar o julgamento justo: examinar os fatos, ouvir quem está sendo julgado e reconhecer a própria necessidade antes de falar sobre a fé dos outros.",
+      "applications": [
+        "Antes de repassar hoje uma acusação sobre alguém, suspenda o comentário, procure os fatos e, se couber e for seguro, escute a pessoa envolvida antes de formar juízo.",
+        "Ore pedindo a ação do Espírito sem impor a si ou a outros uma sensação que deva acontecer. Depois escolha um gesto de acolhimento que decorra dessa oração.",
+        "Em grupo, leiam João 7:23–24 e 50–51. Retomem uma decisão comunitária recente e perguntem quem foi ouvido, quais fatos foram verificados e que critérios foram usados."
+      ],
+      "prayer": "Pai, torna-nos atentos à palavra do teu Filho. Espírito Santo, dá vida a quem reconhece a própria sede e corrige nossa pressa de julgar pela aparência. Ensina-nos a praticar a justiça sem desprezo e a acolher com gratidão o teu dom. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "43:7",
+        "edition": "ONBV",
+        "thesis": "Jesus ensina no tempo da sua missão, chama a julgar com justiça e oferece água viva aos sedentos, o Espírito que os crentes receberiam após sua glorificação.",
+        "summary": "A Festa dos Tabernáculos aproxima Jesus de Jerusalém, apesar da ameaça. Ele não se apresenta como sugerem seus irmãos, e, quando toma a palavra, desloca a controvérsia sobre o sábado para a justiça do julgamento. As perguntas sobre sua origem e sobre a partida confrontam certezas humanas com sua relação com o Pai. O convite público a quem tem sede recebe a explicação do narrador: é promessa do Espírito. A divisão prossegue, os guardas voltam sem prendê-lo e Nicodemos questiona a condenação antes de ouvir.",
+        "reading_method": "Leia primeiro identificando quem fala em cada trecho; não atribua a fala dos interlocutores ao narrador. Compare a pergunta pela origem e pelo destino em 27–36 com o que Jesus diz do Pai. Por fim, leia a promessa de 37–39 ao lado do julgamento justo em 24 e 51.",
+        "movements": [
+          {
+            "title": "Uma festa e dois modos de se apresentar",
+            "start": 1,
+            "end": 13,
+            "explanation": "A ameaça é conhecida do narrador. Os irmãos propõem exposição, mas Jesus vai discretamente, enquanto o povo discute sua credibilidade e teme falar."
+          },
+          {
+            "title": "Autoridade e juízo justo",
+            "start": 14,
+            "end": 24,
+            "explanation": "O ensino aberto surpreende. Jesus declara a origem de sua palavra e responde ao conflito pelo sábado a partir da própria prática de seus interlocutores."
+          },
+          {
+            "title": "De onde vem e para onde vai?",
+            "start": 25,
+            "end": 36,
+            "explanation": "Moradores, dirigentes e multidão interpretam Jesus de modos diferentes. Ele aponta para quem o enviou e anuncia que voltará a esse remetente."
+          },
+          {
+            "title": "O convite a quem tem sede",
+            "start": 37,
+            "end": 44,
+            "explanation": "A água viva recebe explicação do narrador: é o Espírito que os crentes receberiam. A resposta divide o povo entre fé, objeção e tentativa de controle."
+          },
+          {
+            "title": "A palavra que os guardas ouviram",
+            "start": 45,
+            "end": 53,
+            "explanation": "Os enviados retornam impressionados pela palavra, e Nicodemos pergunta se é justo condenar sem escutar. O conselho reage com desprezo em vez de enfrentar o argumento."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 10,
+            "insight": "Jesus não evita a festa a qualquer preço; evita chegar no tempo e no modo da exposição sugerida."
+          },
+          {
+            "verse": 24,
+            "insight": "A recuperação da pessoa concreta é decisiva para não julgar o gesto de Jesus apenas por classificação exterior."
+          },
+          {
+            "verse": 30,
+            "insight": "A hora ainda não chegada explica por que a escalada não consegue decidir autonomamente a missão."
+          },
+          {
+            "verse": 39,
+            "insight": "A própria narrativa identifica o sentido da água viva e dá seu horizonte temporal: a glorificação de Jesus."
+          },
+          {
+            "verse": 51,
+            "insight": "Nicodemos propõe na prática a escuta que o julgamento justo requer."
+          }
+        ],
+        "biblical_theology": "O Deus que supriu Israel no deserto prometeu restauração em imagens de fonte, rio e convite aos sedentos. Na festa que conserva a memória da peregrinação, Jesus centraliza o acesso a esse dom em si mesmo. João 7 liga o dom do Espírito à glorificação, e João 16 esclarece essa relação pela promessa do Consolador. A continuidade com Israel não apaga a novidade da presença concedida por meio do Filho.",
+        "doctrines": [
+          {
+            "title": "O enviado revela o Pai",
+            "verse": 16,
+            "teaching": "O ensino de Jesus não busca engrandecimento autônomo: ele vem daquele que o enviou e guarda completa fidelidade a ele.",
+            "limit": "A missão recebida não faz o Filho rival do Pai nem diminui a autoridade de sua palavra."
+          },
+          {
+            "title": "O Espírito como dom",
+            "verse": 39,
+            "teaching": "A água viva designa o Espírito recebido pelos crentes à luz da glorificação do Filho. O convite alcança quem tem sede, não quem possui a posição mais alta.",
+            "limit": "A explicação não nega a ação anterior do Espírito nem prescreve uma única manifestação de sua presença."
+          },
+          {
+            "title": "Obediência e discernimento",
+            "verse": 17,
+            "teaching": "O ensino não pode ser julgado apenas por credenciais quando o ouvinte se recusa a responder à vontade de Deus. Discernir inclui examinar e ouvir com disposição de obedecer.",
+            "limit": "A disposição não substitui interpretação cuidadosa, e a dúvida sincera não deve ser tratada como culpa automática."
+          }
+        ],
+        "interpretive_care": "Não generalize as falas de opositores para judeus, judeus de uma região ou lideranças religiosas de hoje. João 7:38 tem discussão de pontuação, mas o dom permanece ligado a Jesus e ao Espírito. A ONBV inclui 7:53, ligado a uma seção de transmissão manuscrita discutida; este estudo comenta o versículo que a edição exibe.",
+        "questions": [
+          "Onde a pressão por visibilidade dos versos 3–5 aparece hoje, e qual alternativa a atitude de Jesus oferece?",
+          "Por que o apelo ao sábado ou à origem de uma pessoa pode se tornar julgamento pela aparência quando não se conhece a situação inteira?",
+          "O que muda na compreensão da água viva quando lemos a explicação sobre o Espírito no verso 39 e o convite a quem tem sede no verso 37?"
+        ],
+        "exercise": "Organize quatro cartões: irmãos, moradores, guardas e Nicodemos. Em cada cartão, escreva uma pergunta ou reação daquela voz. Depois explique como a palavra de Jesus responde a pelo menos duas delas e escolha um cuidado de escuta para praticar nesta semana.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus permanece na Galileia porque há gente na Judeia planejando sua morte.",
+            "interpretation": "O narrador informa a existência da ameaça antes que a multidão a negue no verso 20. Jesus não vive alheio ao perigo, mas também não deixa que ele determine sozinho sua missão.",
+            "limit": "A ameaça é atribuída a opositores específicos, não a toda a população judaica."
+          },
+          {
+            "verse": 2,
+            "observation": "A proximidade da Festa dos Tabernáculos redefine o cenário da ação.",
+            "interpretation": "A festa de Israel recorda a caminhada no deserto e a provisão de Deus. Mais adiante, a sede e a promessa de água viva ressoarão dentro dessa memória comunitária.",
+            "limit": "João não descreve cada cerimônia da festa nem exige que todas sejam reconstruídas."
+          },
+          {
+            "verse": 3,
+            "observation": "Os irmãos dizem a Jesus que vá à Judeia para que seus discípulos vejam suas obras.",
+            "interpretation": "O conselho toma a visibilidade das obras como critério de sucesso. O modo pelo qual Jesus entende o envio não se confunde com a estratégia de seus irmãos.",
+            "limit": "O verso não informa todos os motivos pessoais de cada irmão."
+          },
+          {
+            "verse": 4,
+            "observation": "Os irmãos contrapõem agir discretamente a tornar-se publicamente conhecido.",
+            "interpretation": "Eles entendem revelação como maximizar a exposição. O capítulo mostrará Jesus ensinando abertamente, mas sem obedecer à pressão por espetáculo.",
+            "limit": "Não se conclui que toda comunicação pública seja motivada por vaidade."
+          },
+          {
+            "verse": 5,
+            "observation": "O narrador afirma que nem mesmo os irmãos criam nele naquele momento.",
+            "interpretation": "A proximidade familiar não basta para acolher quem Jesus é. Conhecer suas ações e querer que sejam vistas ainda pode deixar sua missão incompreendida.",
+            "limit": "A nota não descreve o que cada irmão acreditou mais tarde."
+          },
+          {
+            "verse": 6,
+            "observation": "Jesus distingue seu tempo do tempo que serve aos irmãos.",
+            "interpretation": "Sua ida à festa não obedece à urgência da publicidade. O contraste prepara a passagem discreta e, depois, o ensino público quando ele decide começar.",
+            "limit": "Não identifique automaticamente toda menção a tempo com o mesmo momento narrativo da hora da glorificação."
+          },
+          {
+            "verse": 7,
+            "observation": "Jesus diz que o mundo o odeia porque ele expõe suas obras más.",
+            "interpretation": "A hostilidade é ligada ao conteúdo do testemunho, não a uma antipatia sem causa. A crítica de Jesus não se reduz a procurar conflito para demonstrar coragem.",
+            "limit": "Mundo, aqui, caracteriza a resistência ao testemunho; não é licença para desprezar pessoas."
+          },
+          {
+            "verse": 8,
+            "observation": "Jesus indica que os irmãos podem subir e, na ONBV, afirma que não subirá ainda.",
+            "interpretation": "A fala recusa o tempo e o modo da proposta dos irmãos. O contraste entre o convite à exposição e a viagem discreta ajuda a explicar a sequência.",
+            "limit": "Há diferença antiga entre leituras com e sem ainda; não dependa de uma só formulação para explicar toda a cena."
+          },
+          {
+            "verse": 9,
+            "observation": "Jesus permanece na Galileia depois de responder.",
+            "interpretation": "A pausa confirma que ele não acompanha os irmãos de imediato. O efeito narrativo é mostrar independência de decisão antes de sua ida a Jerusalém.",
+            "limit": "O intervalo não recebe uma duração exata no verso."
+          },
+          {
+            "verse": 10,
+            "observation": "Depois da partida dos irmãos, Jesus também vai, de forma discreta.",
+            "interpretation": "Ele não cancela sua presença na festa; muda a maneira de ir. Discrição na chegada não é o contrário de falar com franqueza quando começa a ensinar.",
+            "limit": "O verso não descreve uma técnica de escapar das autoridades."
+          },
+          {
+            "verse": 11,
+            "observation": "Os dirigentes o procuram e perguntam onde está.",
+            "interpretation": "A ausência percebida confirma que Jesus já era objeto de atenção oficial. Essa procura prepara o contraste com a surpresa de vê-lo ensinando em público.",
+            "limit": "A pergunta não prova o que cada autoridade pretendia fazer se o encontrasse."
+          },
+          {
+            "verse": 12,
+            "observation": "As pessoas discordam sobre a integridade de Jesus, tratando-o como bom ou como enganador.",
+            "interpretation": "O narrador não faz da multidão um bloco. A divisão começa antes de ele ensinar no templo e se intensificará após o convite a quem tem sede.",
+            "limit": "A opinião de que ele era bom não equivale necessariamente à confissão messiânica que aparece depois."
+          },
+          {
+            "verse": 13,
+            "observation": "O receio das autoridades limita as manifestações públicas a favor de Jesus.",
+            "interpretation": "A conversa velada expõe o peso social da controvérsia. O contraste entre povo temeroso e Jesus ensinando abertamente torna a cena do templo significativa.",
+            "limit": "Não se pode concluir que todas as pessoas tenham ficado em silêncio absoluto durante toda a festa."
+          },
+          {
+            "verse": 14,
+            "observation": "Na metade da festa, Jesus aparece no templo e ensina abertamente.",
+            "interpretation": "Aquele que não subiu para ser visto agora toma a palavra por iniciativa própria. O ensino, não a propaganda de suas obras, ocupa o centro da exposição pública.",
+            "limit": "A passagem não especifica o dia exato pelo calendário moderno."
+          },
+          {
+            "verse": 15,
+            "observation": "Os interlocutores se espantam com sua competência sem reconhecer nele a formação escolar esperada.",
+            "interpretation": "A surpresa põe em causa os sinais convencionais de autoridade. Jesus responderá não desvalorizando estudo, mas esclarecendo de quem recebe sua palavra.",
+            "limit": "Não se conclui que Jesus fosse analfabeto nem que preparação seja desprezível."
+          },
+          {
+            "verse": 16,
+            "observation": "Jesus situa a origem do seu ensino naquele que o enviou.",
+            "interpretation": "Sua autoridade não é uma pretensão de ter criado doutrina por conta própria. A resposta continua a unidade de missão entre Pai e Filho já apresentada em João 5 e 6.",
+            "limit": "O verso não apaga a voz própria de Jesus nem ensina que ele seja um mensageiro comum."
+          },
+          {
+            "verse": 17,
+            "observation": "Jesus conecta a disposição de fazer a vontade de Deus ao discernimento sobre seu ensino.",
+            "interpretation": "Há um modo moral de conhecer: ouvir com disposição para obedecer abre uma pergunta diferente daquela feita só para desqualificar. O teste não se limita à comparação de credenciais.",
+            "limit": "Não trate toda dúvida intelectual como desobediência deliberada nem prometa certeza instantânea."
+          },
+          {
+            "verse": 18,
+            "observation": "Jesus contrapõe buscar glória própria e honrar quem o enviou.",
+            "interpretation": "O alvo da fala ajuda a identificar sua veracidade. Quem fala apenas para engrandecer-se pode manipular o ouvinte; Jesus se apresenta em fidelidade ao Pai.",
+            "limit": "O verso não dá aos leitores capacidade infalível de discernir o coração de outros mestres."
+          },
+          {
+            "verse": 19,
+            "observation": "Jesus interpela os que receberam a Lei e pergunta por que querem matá-lo.",
+            "interpretation": "O ponto não é atacar Moisés, mas expor a incoerência de reivindicar a Lei enquanto se planeja matar. A reação seguinte revelará que nem todos têm a mesma informação.",
+            "limit": "A acusação se dirige à situação em disputa e não afirma que nenhum judeu jamais obedecesse à Lei."
+          },
+          {
+            "verse": 20,
+            "observation": "Parte da multidão nega conhecer o plano e responde com acusação contra Jesus.",
+            "interpretation": "O leitor já ouviu a informação do verso 1. O contraste lembra que testemunhas do mesmo conflito podem estar em posições diferentes e não perceber a mesma ameaça.",
+            "limit": "A acusação contra Jesus não é afirmação do narrador sobre sua condição."
+          },
+          {
+            "verse": 21,
+            "observation": "Jesus lembra uma obra que deixou os ouvintes admirados.",
+            "interpretation": "Ele aponta para a cura de sábado narrada antes, quando a recuperação do homem abriu o conflito sobre a Lei. O que parecia um caso isolado volta como questão de julgamento público.",
+            "limit": "O texto não reduz todo o ministério de Jesus a um único milagre."
+          },
+          {
+            "verse": 22,
+            "observation": "Jesus lembra que a circuncisão é realizada no sábado e que sua origem antecede Moisés.",
+            "interpretation": "Ele argumenta de dentro da memória e da prática de Israel. A continuidade entre patriarcas e Lei ajuda a ver por que algumas obrigações podiam coincidir com o descanso.",
+            "limit": "A frase não exige que todos os detalhes das decisões judaicas fossem uniformes."
+          },
+          {
+            "verse": 23,
+            "observation": "Jesus compara a prática no sábado à restauração da pessoa inteira que realizou.",
+            "interpretation": "Se o sinal da aliança não é suspenso nessas condições, a restauração de uma pessoa exige pelo menos a mesma seriedade no discernimento. A comparação desmascara a incoerência da indignação.",
+            "limit": "Não diz que a circuncisão seja prejudicial ou que o sábado não tenha valor."
+          },
+          {
+            "verse": 24,
+            "observation": "Jesus pede que o juízo não se detenha na aparência e seja justo.",
+            "interpretation": "A regra nasce de um caso concreto: não basta classificar o gesto sem considerar o que ele realizou e como a própria Lei já é interpretada.",
+            "limit": "Julgar com justiça não é licença para falar de intenções que não se conhecem."
+          },
+          {
+            "verse": 25,
+            "observation": "Alguns moradores de Jerusalém reconhecem Jesus como alvo de um plano de morte.",
+            "interpretation": "Seu conhecimento contrasta com a surpresa da multidão no verso 20. O narrador mantém diferentes vozes e graus de informação dentro da cidade.",
+            "limit": "O fato de alguns moradores saberem do plano não significa que o aprovassem."
+          },
+          {
+            "verse": 26,
+            "observation": "A presença pública de Jesus sem intervenção faz alguns suspeitarem que as autoridades o reconheceram.",
+            "interpretation": "Eles interpretam o silêncio do poder e tentam deduzir o que ele significa. O próprio capítulo logo mostrará que esse silêncio momentâneo não é aceitação oficial.",
+            "limit": "A pergunta da multidão não confirma que a liderança tenha declarado Jesus o Cristo."
+          },
+          {
+            "verse": 27,
+            "observation": "Alguns julgam conhecer a origem de Jesus e esperam que a origem do Cristo seja desconhecida.",
+            "interpretation": "A observação expõe um critério popular entre os interlocutores. No verso 42, outros invocam precisamente uma localização, mostrando que nem todas as expectativas coincidem.",
+            "limit": "Não transforme a opinião de um grupo em definição de toda esperança messiânica judaica."
+          },
+          {
+            "verse": 28,
+            "observation": "Jesus confronta a alegação de conhecê-lo e aponta para o verdadeiro remetente que eles não conhecem.",
+            "interpretation": "A familiaridade com lugar de criação ou parentesco não esgota a questão decisiva de sua origem. O ensino liga conhecimento de Jesus ao reconhecimento daquele que o envia.",
+            "limit": "O tom da declaração inicial admite nuances; não a reduza a uma lição sobre cadastro de nascimento."
+          },
+          {
+            "verse": 29,
+            "observation": "Jesus diz que conhece aquele de quem vem e que o enviou.",
+            "interpretation": "O Filho fala com autoridade de quem tem relação singular com o Pai. É o envio que dá sentido à sua presença no templo e ao seu testemunho.",
+            "limit": "O verso não requer imaginar Pai e Filho como deuses separados."
+          },
+          {
+            "verse": 30,
+            "observation": "Há tentativa de prendê-lo, mas ninguém o alcança, pois sua hora não chegou.",
+            "interpretation": "O narrador explica a ausência de prisão por uma dimensão mais funda que a indecisão dos guardas. A escalada é real, mas não decide independentemente o curso da missão.",
+            "limit": "A referência à hora não torna a hostilidade inocente nem apaga responsabilidade humana."
+          },
+          {
+            "verse": 31,
+            "observation": "Muitos creem e consideram se o Cristo faria mais sinais que Jesus.",
+            "interpretation": "A mesma multidão que inclui opositores também contém pessoas que começam a responder com fé. A pergunta mostra o valor do sinal como testemunho, sem confundi-lo com espetáculo.",
+            "limit": "Não se conhece o grau de maturidade ou perseverança de cada pessoa mencionada."
+          },
+          {
+            "verse": 32,
+            "observation": "Fariseus e chefes dos sacerdotes enviam guardas após ouvir a reação do povo.",
+            "interpretation": "O movimento da multidão chega à liderança e produz uma tentativa oficial de controle. O capítulo distinguirá a ordem recebida da resposta de quem escutou Jesus.",
+            "limit": "O verso não afirma que todo fariseu ou sacerdote sustentasse a mesma posição."
+          },
+          {
+            "verse": 33,
+            "observation": "Jesus anuncia que permanecerá pouco tempo e voltará àquele que o enviou.",
+            "interpretation": "A fala sobre partir não nasce do plano dos guardas, mas do retorno ao Pai. O leitor é convidado a interpretar a partida na linha da missão, não só no mapa.",
+            "limit": "O verso não fornece um itinerário terrestre nem uma data para a partida."
+          },
+          {
+            "verse": 34,
+            "observation": "Jesus diz que não o encontrarão e que não podem ir aonde ele estará.",
+            "interpretation": "A dificuldade agora diz respeito ao destino junto do Pai. A frase põe em causa os limites da busca que presume controlar onde Jesus permanece.",
+            "limit": "Não a transforme em afirmação de que ninguém poderá vir a Jesus; o verso 37 contém um convite aberto."
+          },
+          {
+            "verse": 35,
+            "observation": "Os interlocutores imaginam que Jesus possa ir à diáspora ou a povos não judeus.",
+            "interpretation": "O raciocínio é geográfico e plausível para quem desconhece a referência ao Pai. A ideia de alcance maior antecipa uma ironia possível, pois o Evangelho se dirige além do cenário imediato.",
+            "limit": "A conjectura não prova uma viagem assim realizada por Jesus."
+          },
+          {
+            "verse": 36,
+            "observation": "Eles repetem as palavras de Jesus e perguntam o que significam.",
+            "interpretation": "A repetição mantém aberta a distância entre o dito e sua primeira compreensão. É um uso característico do diálogo joanino para ensinar o leitor a ouvir além da superfície.",
+            "limit": "A pergunta deles ainda não identifica a ressurreição ou o retorno de Jesus ao Pai."
+          },
+          {
+            "verse": 37,
+            "observation": "No último dia da festa, Jesus convida publicamente quem tem sede a vir a ele e beber.",
+            "interpretation": "O convite contrasta com as tentativas de excluir, prender e rotular. Sede, aqui, se torna imagem da necessidade que Jesus recebe em vez de exigir posição ou prestígio.",
+            "limit": "O texto não pede localizar com certeza o rito exato que coincidia com a fala."
+          },
+          {
+            "verse": 38,
+            "observation": "A ONBV descreve rios de água viva correndo do íntimo de quem crê.",
+            "interpretation": "A imagem amplia o convite desde beber até uma vida marcada pela abundância do dom. Ela recorda promessas das Escrituras sobre Deus dando água e vida.",
+            "limit": "A pontuação antiga é discutida, e há leituras sobre a origem dos rios; nenhuma torna o crente fonte independente de Jesus."
+          },
+          {
+            "verse": 39,
+            "observation": "O narrador explica a água viva como o Espírito que os crentes receberiam após a glorificação de Jesus.",
+            "interpretation": "A promessa se liga ao curso da missão do Filho e se torna explícita para o leitor. O verbo receber preserva o caráter de dom; a abundância não nasce de desempenho pessoal.",
+            "limit": "A frase não nega a atuação anterior do Espírito nas Escrituras, nem exige uma manifestação uniforme para provar o dom."
+          },
+          {
+            "verse": 40,
+            "observation": "Alguns ouvem a declaração e identificam Jesus como o profeta esperado.",
+            "interpretation": "A palavra pública suscita uma resposta que remete à esperança de um enviado de Deus. Ela se soma, sem se confundir automaticamente, à identificação messiânica do verso seguinte.",
+            "limit": "O texto não diz que todo uso desse título exprimisse compreensão completa de Jesus."
+          },
+          {
+            "verse": 41,
+            "observation": "Uns o chamam de Cristo; outros fazem de sua associação com a Galileia uma objeção.",
+            "interpretation": "A divergência organiza a recepção de uma mesma fala. O leitor é chamado a enxergar que a origem de Jesus já foi discutida num plano mais fundo em 28–29.",
+            "limit": "Não confunda a associação pública com a Galileia com uma afirmação do narrador sobre o local de seu nascimento."
+          },
+          {
+            "verse": 42,
+            "observation": "Alguns apelam à procedência davídica e a Belém.",
+            "interpretation": "A tese combina a esperança ligada à casa de Davi e à cidade de Belém, como em Miqueias 5. Seus conhecimentos bíblicos são relevantes, mas a narrativa mostra o risco de supor que já possuem todos os fatos.",
+            "limit": "João não apresenta aqui um relato do nascimento nem diz que a promessa sobre Davi seja falsa."
+          },
+          {
+            "verse": 43,
+            "observation": "O narrador registra uma divisão da multidão por causa de Jesus.",
+            "interpretation": "A divisão não nasce de falta completa de comunicação. A mesma palavra confronta pessoas com expectativas e certezas diferentes; o capítulo mantém as respostas à vista.",
+            "limit": "A divisão não é sinal automático de que qualquer mensagem controversa venha de Deus."
+          },
+          {
+            "verse": 44,
+            "observation": "Alguns querem prendê-lo, mas ninguém põe as mãos nele.",
+            "interpretation": "O verso retoma o contraste do 30: vontade de controlar não equivale a controlar. A tensão encaminha o leitor à resposta inesperada dos guardas.",
+            "limit": "A ausência de prisão nesta cena não elimina a oposição nem a prisão futura."
+          },
+          {
+            "verse": 45,
+            "observation": "Os guardas retornam sem Jesus e são interrogados pelos que os enviaram.",
+            "interpretation": "A incumbência institucional encontra um resultado inesperado. O relato volta dos debates públicos para a reação da liderança diante de seus próprios enviados.",
+            "limit": "Não se informa uma punição imediata para os guardas."
+          },
+          {
+            "verse": 46,
+            "observation": "Os guardas dizem que jamais ouviram alguém falar como Jesus.",
+            "interpretation": "Pessoas enviadas para prender passaram a ouvir. Sua resposta atesta o impacto da palavra, em contraste com aqueles que queriam a prisão antes de considerar a fala.",
+            "limit": "O narrador não os identifica como discípulos nem descreve uma conversão formal."
+          },
+          {
+            "verse": 47,
+            "observation": "Os fariseus perguntam se os guardas também foram enganados.",
+            "interpretation": "Em vez de acolher o que foi ouvido, a pergunta classifica a reação como erro e pressiona os guardas a seguir a opinião superior. Sua forma antecipa o argumento de prestígio seguinte.",
+            "limit": "É uma fala situada de oponentes, não caracterização eterna de todos os fariseus."
+          },
+          {
+            "verse": 48,
+            "observation": "Os dirigentes apelam à suposta falta de fé entre pessoas de autoridade.",
+            "interpretation": "O argumento usa posição social como critério de verdade. A entrada de Nicodemos na conversa logo complica a pretensão de unanimidade.",
+            "limit": "A fala da liderança não é um censo confiável da fé de todos os seus membros."
+          },
+          {
+            "verse": 49,
+            "observation": "A resposta oficial deprecia a multidão como ignorante e maldita.",
+            "interpretation": "O desprezo revela um modo de blindar interpretações pela exclusão de quem não tem prestígio. Jesus já pediu julgamento justo, não mera classificação pela aparência.",
+            "limit": "Não repita a fala como se fosse o juízo de Deus sobre pessoas sem formação."
+          },
+          {
+            "verse": 50,
+            "observation": "Nicodemos, membro do grupo e já conhecido do encontro com Jesus, toma a palavra.",
+            "interpretation": "Sua intervenção mostra que o retrato de unanimidade era insuficiente. Ele começa por uma questão de justiça, não por declarar o que todos devem acreditar a respeito de Jesus.",
+            "limit": "O verso não o apresenta como alguém que já fez uma confissão pública explícita."
+          },
+          {
+            "verse": 51,
+            "observation": "Nicodemos questiona se a Lei admite condenar alguém antes de ouvi-lo e examinar o caso.",
+            "interpretation": "Ele aplica dentro do conselho a justiça que Jesus exigiu na pátio do templo. Sua pergunta não cancela a importância de julgar; exige ouvir e apurar primeiro.",
+            "limit": "O verso não depende de identificar um único artigo jurídico citado palavra por palavra."
+          },
+          {
+            "verse": 52,
+            "observation": "Eles questionam se Nicodemos seria galileu e afirmam que de lá não sai profeta.",
+            "interpretation": "A procedência é usada para evitar a questão de justiça levantada. O narrador expõe a fraqueza de responder com rótulo geográfico em vez de investigar o que ocorreu.",
+            "limit": "Não receba a fala dos oponentes como tese do narrador, nem como resumo de toda a geografia dos profetas."
+          },
+          {
+            "verse": 53,
+            "observation": "Na ONBV, a reunião termina e as pessoas voltam para casa.",
+            "interpretation": "A cena se encerra sem solucionar a disputa nem prender Jesus. A transição pertence ao texto apresentado ao leitor desta edição e não encerra o tema da justiça no Evangelho.",
+            "limit": "O verso abre a seção de João 7:53–8:11, ausente em vários testemunhos gregos antigos; não o retire da ONBV nem funde uma doutrina na transição."
+          }
+        ]
+      }
+    }
+  }
+]

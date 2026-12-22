@@ -208,3 +208,19 @@ test("o Dia 6 cobre os 132 versículos de Gênesis 8–9, Salmo 6 e João 6",()=
   assert.equal(validChapterExposition(study.exposition,ids[i],verses),true);
  }
 });
+
+test("o Dia 7 cobre os 134 versículos de Gênesis 10–11, Salmo 7 e João 7",()=>{
+ const read=path=>JSON.parse(readFileSync(new URL(path,import.meta.url),"utf8"));
+ const rows=read("../sql/seeds/daily-bread-stage-007.json");
+ const ids=rows.map(row=>`${row.book_id}:${row.chapter_number}`);
+ assert.deepEqual(ids,read("../../src/domain/historical-plan-2027.json")[6].flat());
+ assert.deepEqual(ids,["1:10","1:11","19:7","43:7"]);
+ const books=read("../../src/data/onbv.json").books;
+ for(const [i,{book_id,chapter_number,study}] of rows.entries()){
+  const chapter=read(`../../public/bible/onbv/${books[book_id-1].id}.json`)[chapter_number-1];
+  const verses=Array.from(new Set(chapter.flatMap(p=>p.parts??[]).map(p=>p.verse).filter(Number.isInteger)));
+  assert.equal(verses.length,[32,32,17,53][i]);
+  assert.equal(validDailyBread(study,ids[i]),true);
+  assert.equal(validChapterExposition(study.exposition,ids[i],verses),true);
+ }
+});
