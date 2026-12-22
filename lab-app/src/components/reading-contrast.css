@@ -1,0 +1,44 @@
+/* Keep reading colors tied to the actual surface, not to the component's
+   DOM ancestors. A dialog in the trail must not inherit a trail-only lime. */
+html[data-theme] .game-app .historical-context-dialog :is(summary,summary svg) {
+ color:var(--accent);
+}
+html[data-theme] .game-app .historical-context-dialog :is(h2,h3,p:not(.eyebrow),dd,dt) { color:var(--ink); }
+html[data-theme] .game-app .historical-context-dialog :is(.historical-block-range,.historical-guide-note) { color:var(--subtle); }
+html[data-theme] .game-app .historical-context-dialog .historical-context-x { color:var(--ink); }
+html[data-theme] .game-app .historical-context-dialog .historical-context-back { color:var(--link); }
+html[data-theme] .game-app .vertical-trail .vt-past > summary,
+html[data-theme] .game-app .vertical-trail .vt-past .vt-past-choice label,
+html[data-theme] .game-app .vertical-trail .vt-past .vt-past-choice button,
+html[data-theme] .game-app .vertical-trail .vt-week .vt-reread {
+ color:var(--accent);
+}
+html[data-theme] .game-app .vertical-trail .vt-past-choice select {
+ background:var(--panel);color:var(--ink);border-color:var(--edge);
+}
+
+/* Body, metadata, citations and the distinctive Jesus-speech color have a
+   paired reading surface in both modes. Decorative colors remain untouched. */
+html[data-theme="night"] {
+ --bible-reading-bg:#10252d; --bible-reading-ink:#f8fbfc; --bible-reading-muted:#c5d8da;
+ --bible-reading-mark:#c6ec79; --bible-reading-jesus:#ffb8b0;
+}
+html[data-theme="day"] {
+ --bible-reading-bg:#ffffff; --bible-reading-ink:#17353a; --bible-reading-muted:#405d61;
+ --bible-reading-mark:#27612e; --bible-reading-jesus:#8c1e2e;
+}
+html[data-theme] .game-app .bible-reader .bible-verse-scroll { background:var(--bible-reading-bg); color:var(--bible-reading-ink); }
+html[data-theme] .game-app .bible-reader .bible-verse-scroll .bible-verse { color:var(--bible-reading-ink); }
+html[data-theme] .game-app .bible-reader .bible-verse-scroll :is(.bible-verse sup,.chapter-finish) { color:var(--bible-reading-mark); }
+html[data-theme] .game-app .bible-reader .bible-verse-scroll .bible-jesus-words { color:var(--bible-reading-jesus); }
+html[data-theme] .game-app .bible-reader .bible-verse-scroll :is(.reader-attribution,small) { color:var(--bible-reading-muted); }
+html[data-theme] .game-app :is(.bible-reader,.historical-context-dialog,.study-screen,.strong-drawer) a {
+ color:var(--link);text-decoration:underline;text-underline-offset:.15em;
+}
+html[data-theme] .game-app :is(.bible-reader div,.historical-context-dialog,.study-screen,.vertical-trail) :is(button,select,summary):focus-visible {
+ outline:2px solid var(--focus);outline-offset:3px;
+}
+
+/* Muted navigation and footer links still convey information. */
+html[data-theme] .game-app :is(.game-footer,.main-navigation-caption,.main-navigation-brand small) { color:var(--subtle); }
+html[data-theme] .game-app .game-footer a { color:var(--link);text-decoration:underline;text-underline-offset:.15em; }
