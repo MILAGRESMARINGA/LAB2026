@@ -1,0 +1,1352 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 26,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco, tradicionalmente associado a Moisés; o capítulo não identifica seu narrador.",
+        "audience": "Israel recorda a continuidade da promessa a Abraão na vida de Isaque; leitores cristãos acompanham essa história até a esperança realizada em Cristo.",
+        "genre": "Narrativa patriarcal de aliança, conflito e reconciliação",
+        "setting": "Em meio à fome, Isaque permanece na região de Gerar e, após disputas por água, segue para Berseba, onde recebe a reafirmação divina."
+      },
+      "exegesis": {
+        "structure": "1–6: direção e promessa; 7–11: temor e engano; 12–22: prosperidade e poços; 23–25: reafirmação e culto; 26–33: tratado e água; 34–35: escolhas de Esaú.",
+        "terms": [
+          {
+            "term": "Juramento",
+            "explanation": "Compromisso solene que confirma a palavra divina a Abraão e, de modo distinto, o pacto de paz entre Isaque e a delegação."
+          },
+          {
+            "term": "Eseque e Sitna",
+            "explanation": "Nomes memoriais de poços associados a conflito e oposição na narrativa, não a poderes espirituais independentes."
+          },
+          {
+            "term": "Reobote",
+            "explanation": "Nome que recorda o espaço encontrado sem contenda, interpretado por Isaque como provisão do Senhor."
+          },
+          {
+            "term": "Berseba",
+            "explanation": "Lugar associado à memória de poços e juramentos nas histórias de Abraão e Isaque."
+          }
+        ]
+      },
+      "theology": "A aliança continua por iniciativa do Deus fiel, que promete presença e bênção a Isaque. A resposta humana é significativa: permanecer, cultivar, adorar, buscar paz e confessar falhas são ações que não compram a promessa. A bênção desta família orienta-se às nações; em perspectiva cristã, não é uma fórmula de enriquecimento.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 12,
+          "start": 1,
+          "end": 3,
+          "explanation": "A vocação inicial de Abraão estabelece a promessa de bênção aos povos, reafirmada em Isaque."
+        },
+        {
+          "book_id": 1,
+          "chapter": 21,
+          "start": 30,
+          "end": 34,
+          "explanation": "O juramento e a memória de Berseba na geração de Abraão ajudam a interpretar a nomeação do poço de Isaque."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 8,
+          "end": 10,
+          "explanation": "Hebreus inclui Isaque entre os herdeiros peregrinos da promessa e situa a esperança para além da posse presente."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "Paulo orienta os cristãos a procurar paz quando possível e não retribuir o mal com mal; ilumina a aplicação do relato sem transformar cada decisão de Isaque em mandamento."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário IVP de contexto histórico em Gênesis 26, útil para investigar poços, pastoreio, tratados e hospitalidade no mundo antigo."
+        }
+      ],
+      "reflection": "Deus permanece fiel quando sua família enfrenta fome, medo, conflitos e frustrações. A confiança pode aparecer em decisões discretas: dizer a verdade, perseverar no trabalho e procurar paz sem esconder a injustiça.",
+      "tension": "A bênção prometida convive com a insegurança de Isaque, a inveja dos vizinhos e a amargura doméstica. A presença de Deus não torna a vida isenta de tais tensões.",
+      "learning": "A promessa é sustentada pela fidelidade divina, não pela impecabilidade de Isaque. Podemos responder com fé, integridade e disposição para diálogo, mantendo limites responsáveis diante do perigo.",
+      "applications": [
+        "Examine uma decisão movida pelo medo e procure uma forma honesta e segura de corrigi-la, especialmente se outra pessoa estiver exposta pelo seu comportamento.",
+        "Diante de conflito, reconheça seus limites, nomeie os fatos com honestidade e procure diálogo ou mediação segura; não se exponha a violência para preservar aparência de paz.",
+        "Agradeça pela provisão atual e pratique trabalho responsável e generosidade sem usar bens materiais como medida da fé."
+      ],
+      "prayer": "Senhor fiel, firma nossa confiança em tua presença. Dá-nos coragem para dizer a verdade, perseverança no trabalho e sabedoria para buscar paz com justiça. Guarda-nos da inveja e ensina-nos a servir ao próximo.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:26",
+        "edition": "ONBV",
+        "thesis": "O Senhor reafirma a aliança com Isaque e o acompanha entre fome, temor, disputas e busca de paz.",
+        "summary": "Durante uma fome, Deus dirige Isaque a permanecer na região e reafirma a promessa feita a Abraão. O patriarca, temeroso, esconde seu casamento; Abimeleque descobre o engano e protege o casal. A prosperidade gera inveja e disputas por poços, levando Isaque a deslocar-se até encontrar espaço. Em Berseba, Deus reafirma sua presença e Isaque adora. A visita de Abimeleque termina em tratado de paz, enquanto novos problemas familiares aparecem com os casamentos de Esaú.",
+        "reading_method": "Compare as duas aparições divinas (2–5 e 24) com as decisões de Isaque entre elas. Observe quem fala em cada disputa, o sentido memorial dos nomes e a transição do conflito externo à tensão doméstica.",
+        "movements": [
+          {
+            "title": "Promessa em meio à fome",
+            "start": 1,
+            "end": 6,
+            "explanation": "A direção para permanecer vem acompanhada da reafirmação da presença divina e da promessa de Abraão."
+          },
+          {
+            "title": "Medo e verdade revelada",
+            "start": 7,
+            "end": 11,
+            "explanation": "O engano de Isaque põe Rebeca em risco, até que o governante descobre o casamento e estabelece proteção."
+          },
+          {
+            "title": "Poços e perseverança",
+            "start": 12,
+            "end": 22,
+            "explanation": "A prosperidade provoca hostilidade, mas o trabalho perseverante conduz a um poço não disputado."
+          },
+          {
+            "title": "Presença e adoração",
+            "start": 23,
+            "end": 25,
+            "explanation": "A palavra de Deus em Berseba encoraja Isaque, que responde com culto e organização da vida cotidiana."
+          },
+          {
+            "title": "Tratado e provisão",
+            "start": 26,
+            "end": 33,
+            "explanation": "Isaque confronta a hostilidade anterior, recebe a delegação e celebra acordo de não agressão; seus servos encontram água."
+          },
+          {
+            "title": "Tensão familiar",
+            "start": 34,
+            "end": 35,
+            "explanation": "A história de Esaú introduz novas dificuldades sob o mesmo teto da família da promessa."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 5,
+            "insight": "O Senhor liga a promessa atual à memória da obediência de Abraão, sem apagar a iniciativa divina anterior."
+          },
+          {
+            "verse": 10,
+            "insight": "O governante estrangeiro identifica a culpa potencial que o engano de Isaque poderia provocar."
+          },
+          {
+            "verse": 22,
+            "insight": "O nome Reobote nasce da experiência concreta de espaço sem disputa."
+          },
+          {
+            "verse": 27,
+            "insight": "Isaque nomeia publicamente a hostilidade; a negociação não exige negar o passado."
+          },
+          {
+            "verse": 35,
+            "insight": "A breve transição para o sofrimento doméstico impede uma conclusão triunfalista."
+          }
+        ],
+        "biblical_theology": "O Deus que chama Abraão para abençoar os povos confirma seu propósito na geração de Isaque. Hebreus 11 lê os patriarcas como peregrinos que aguardavam cumprimento maior que a posse imediata. Em Cristo, o povo de Deus acolhe a promessa pela fé; a prática da paz e da integridade é fruto de graça, não um mecanismo para assegurar riqueza particular.",
+        "doctrines": [
+          {
+            "title": "Fidelidade da aliança",
+            "verse": 3,
+            "teaching": "Deus permanece fiel ao juramento anterior e declara sua presença antes que Isaque responda ao chamado de permanecer.",
+            "limit": "Não implica que todas as promessas específicas dos patriarcas sejam transferidas literalmente a cada cristão."
+          },
+          {
+            "title": "Graça e obediência",
+            "verse": 5,
+            "teaching": "A obediência de Abraão tem lugar real na história da promessa; uma leitura arminiana reconhece a resposta humana sustentada pela iniciativa divina.",
+            "limit": "Não ensina salvação por mérito, nem elimina a responsabilidade pelas falhas posteriores de Isaque."
+          },
+          {
+            "title": "Paz e responsabilidade",
+            "verse": 31,
+            "teaching": "A fé pode produzir uma disposição para negociação, hospitalidade e renúncia à vingança sem omitir conflitos anteriores.",
+            "limit": "Não impõe reconciliação imediata nem retorno a relações abusivas ou inseguras."
+          }
+        ],
+        "interpretive_care": "Evite a teologia da prosperidade, a culpabilização de Rebeca e a generalização preconceituosa sobre as esposas de Esaú. Distinga descrição de costumes antigos e mandamentos cristãos; o juízo narrativo sobre o medo ou a hostilidade não autoriza inventar motivos não narrados.",
+        "questions": [
+          "Como a promessa da presença de Deus nos ajuda a enfrentar insegurança sem recorrer ao engano?",
+          "O que as diferentes reações aos poços ensinam sobre perseverança, conflito e busca responsável de paz?",
+          "Por que o relato termina com a amargura familiar apesar da provisão e do tratado?"
+        ],
+        "exercise": "Faça duas colunas: iniciativas do Senhor e respostas humanas. Liste as aparições divinas, decisões de Isaque e ações de seus servos. Escolha uma situação cotidiana em que praticará integridade ou buscará diálogo seguro nesta semana.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A fome leva Isaque a Gerar, junto a Abimeleque, e recorda a experiência de Abraão.",
+            "interpretation": "A repetição narrativa mostra que a geração herdeira da promessa enfrenta vulnerabilidades semelhantes às do pai. A aliança não elimina crises reais de subsistência.",
+            "limit": "Não se exige identificar os dois reis chamados Abimeleque como a mesma pessoa."
+          },
+          {
+            "verse": 2,
+            "observation": "O Senhor aparece e instrui Isaque a não descer ao Egito, mas permanecer onde lhe indicar.",
+            "interpretation": "A direção divina se torna concreta diante de uma decisão migratória. Diferentemente da experiência de Abraão, aqui Isaque recebe uma ordem específica de permanecer na terra indicada.",
+            "limit": "Não é proibição universal de migração em tempos de fome."
+          },
+          {
+            "verse": 3,
+            "observation": "Deus promete presença, bênção, terra e confirmação do juramento anterior.",
+            "interpretation": "O centro do encorajamento não é a posse imediata, mas a presença do Senhor que vincula a experiência pessoal de Isaque à fidelidade da aliança com Abraão.",
+            "limit": "A promessa territorial não constitui garantia individual de adquirir imóveis."
+          },
+          {
+            "verse": 4,
+            "observation": "A descendência numerosa é comparada às estrelas e torna-se meio de bênção às nações.",
+            "interpretation": "A eleição da família patriarcal serve a um propósito que excede sua própria prosperidade. O fio de Gênesis 12:3 reaparece e aponta para o alcance universal da promessa.",
+            "limit": "Não reduzamos essa bênção à riqueza material ou à superioridade étnica."
+          },
+          {
+            "verse": 5,
+            "observation": "A razão apresentada remete à obediência de Abraão aos mandamentos do Senhor.",
+            "interpretation": "A fidelidade de Abraão integra a história da promessa recebida pela graça. Sua obediência é resposta real à iniciativa divina, e não uma compra dos favores de Deus.",
+            "limit": "Os termos de obediência não implicam que Abraão já tivesse recebido a legislação completa do Sinai."
+          },
+          {
+            "verse": 6,
+            "observation": "Isaque corresponde à ordem recebida e estabelece-se em Gerar.",
+            "interpretation": "A narrativa passa da palavra divina à ação humana: confiar significa também ajustar decisões concretas à direção de Deus, mesmo quando permanecer envolve dificuldades.",
+            "limit": "A permanência não prova que todos os riscos desapareceram."
+          },
+          {
+            "verse": 7,
+            "observation": "Isaque nega seu vínculo conjugal por medo dos homens atraídos pela beleza de Rebeca.",
+            "interpretation": "A resposta reproduz um padrão de autoproteção encontrado na história de Abraão. O medo leva Isaque a ocultar a verdade e expõe sua esposa a riscos que ela não criou.",
+            "limit": "O texto explica o medo, mas não justifica a mentira nem culpa Rebeca."
+          },
+          {
+            "verse": 8,
+            "observation": "Depois de longa permanência, Abimeleque observa a intimidade do casal pela janela.",
+            "interpretation": "A realidade do casamento contradiz a versão divulgada por Isaque. O relato faz a verdade emergir mediante um observador externo, não por iniciativa do próprio patriarca.",
+            "limit": "O gesto descrito não autoriza especulações sobre detalhes da intimidade."
+          },
+          {
+            "verse": 9,
+            "observation": "O rei questiona Isaque, que reconhece ter mentido por medo de morrer.",
+            "interpretation": "A confissão revela a lógica da conduta e permite ver o contraste entre a segurança prometida por Deus e a estratégia imposta pelo temor. Reconhecer o motivo é um primeiro passo, mas o texto não descreve arrependimento ou reparação completos.",
+            "limit": "A admissão não significa que todo dano da mentira já foi reparado."
+          },
+          {
+            "verse": 10,
+            "observation": "Abimeleque denuncia o risco de alguém se relacionar com Rebeca e incorrer em culpa.",
+            "interpretation": "Um governante estrangeiro percebe a gravidade moral do engano. O texto não apresenta os povos de fora da família escolhida como incapazes de discernimento ético.",
+            "limit": "A advertência trata de uma possibilidade, não de uma relação consumada."
+          },
+          {
+            "verse": 11,
+            "observation": "O rei decreta proteção para Isaque e Rebeca mediante pena capital.",
+            "interpretation": "A medida pública impede que a ameaça imaginada por Isaque se concretize e protege também Rebeca, apesar da falha do patriarca; a intervenção vem por uma autoridade política.",
+            "limit": "O decreto antigo não é modelo obrigatório de legislação penal cristã."
+          },
+          {
+            "verse": 12,
+            "observation": "Isaque semeia e colhe cem vezes mais no mesmo ano; o narrador atribui a bênção ao Senhor.",
+            "interpretation": "A abundância agrícola no contexto de fome ressalta a providência divina nesta trajetória particular, sem apagar a ação humana de cultivar a terra.",
+            "limit": "Não é promessa de retorno financeiro de cem vezes para cada oferta."
+          },
+          {
+            "verse": 13,
+            "observation": "O crescimento econômico de Isaque é descrito de maneira progressiva.",
+            "interpretation": "O relato apresenta uma etapa de prosperidade acumulada, não apenas um acontecimento isolado. Essa condição prepara a tensão política dos versos seguintes.",
+            "limit": "Riqueza não é medida infalível de maturidade espiritual."
+          },
+          {
+            "verse": 14,
+            "observation": "Rebanhos, servos e bens de Isaque despertam inveja entre os filisteus.",
+            "interpretation": "A bênção recebida não produz automaticamente relações harmoniosas. O narrador identifica a inveja como fator que transforma a prosperidade em motivo de conflito.",
+            "limit": "A menção aos servos descreve a estrutura social antiga, não a aprova como norma."
+          },
+          {
+            "verse": 15,
+            "observation": "Os filisteus inutilizam os poços cavados pelos servos de Abraão.",
+            "interpretation": "Em região de subsistência pastoril, bloquear recursos hídricos ameaça a continuidade da vida. A hostilidade agora alcança estruturas herdadas da geração anterior.",
+            "limit": "Não se conhece a localização arqueológica de cada poço pelo texto."
+          },
+          {
+            "verse": 16,
+            "observation": "Abimeleque ordena que Isaque se afaste em razão de seu crescente poder.",
+            "interpretation": "A riqueza que parecia assegurar estabilidade também desperta receio no governante. O contraste antecipa que a presença de Deus não depende de aceitação política.",
+            "limit": "O texto não estabelece uma política geral de expulsão de pessoas prósperas."
+          },
+          {
+            "verse": 17,
+            "observation": "Isaque aceita sair e estabelece acampamento no vale de Gerar.",
+            "interpretation": "O deslocamento preserva a vida e evita uma escalada imediata. Não é abandono da promessa, pois o Senhor pode acompanhar seu servo em outro local da região.",
+            "limit": "Ceder neste caso não exige que vítimas de injustiça abdiquem sempre de direitos."
+          },
+          {
+            "verse": 18,
+            "observation": "Os antigos poços são reabertos e recebem de novo os nomes dados por Abraão.",
+            "interpretation": "Recuperar recursos e seus nomes preserva a memória da família. A continuidade da promessa se torna visível em trabalho concreto, ainda sujeito a obstáculos.",
+            "limit": "Os nomes não funcionam como fórmulas espirituais para obter prosperidade."
+          },
+          {
+            "verse": 19,
+            "observation": "Os servos encontram uma fonte subterrânea ao cavar no vale.",
+            "interpretation": "A disponibilidade de água resulta do esforço dos trabalhadores dentro da história da provisão divina. O texto chama atenção para o recurso compartilhado que sustentava os assentamentos.",
+            "limit": "Não identifica o mecanismo geológico ou atribui o achado a uma técnica milagrosa."
+          },
+          {
+            "verse": 20,
+            "observation": "Pastores de Gerar reivindicam a água; o nome Eseque recorda a disputa.",
+            "interpretation": "O recurso encontrado por meio do trabalho se torna objeto de reivindicações concorrentes. A memória do conflito é registrada no nome, sem ocultar a realidade do sofrimento.",
+            "limit": "Não é possível deduzir todo o regime jurídico de propriedade da água nesse episódio."
+          },
+          {
+            "verse": 21,
+            "observation": "A abertura de outro poço repete o conflito e origina o nome Sitna.",
+            "interpretation": "A repetição impede uma leitura simplista segundo a qual a primeira decisão pacífica encerra todas as dificuldades. Isaque precisa perseverar sem que o narrador idealize as circunstâncias.",
+            "limit": "O nome não descreve uma entidade espiritual ou uma fórmula de libertação."
+          },
+          {
+            "verse": 22,
+            "observation": "O terceiro poço não é disputado e Isaque o chama Reobote, atribuindo ao Senhor o espaço.",
+            "interpretation": "Isaque interpreta a possibilidade de habitar e produzir sem litígio como dádiva divina. O reconhecimento de Deus acompanha a perseverança e o esforço dos servos.",
+            "limit": "A narrativa não garante que toda renúncia conduza a ganho material maior."
+          },
+          {
+            "verse": 23,
+            "observation": "Isaque prossegue até Berseba depois de encontrar espaço em Reobote.",
+            "interpretation": "O deslocamento encaminha o relato para um lugar significativo na memória de Abraão, onde uma nova palavra do Senhor terá centralidade.",
+            "limit": "Não informa por que Isaque decidiu partir naquele momento."
+          },
+          {
+            "verse": 24,
+            "observation": "O Senhor aparece naquela noite, identifica-se como Deus de Abraão e ordena que Isaque não tema.",
+            "interpretation": "Ao reiterar presença e promessa, Deus responde à vulnerabilidade recorrente do patriarca e mantém a ligação entre gerações. O encorajamento precede sua resposta cultual.",
+            "limit": "A presença divina não implica ausência de conflito futuro."
+          },
+          {
+            "verse": 25,
+            "observation": "Isaque constrói altar, cultua, instala suas tendas e os servos cavam outro poço.",
+            "interpretation": "Adoração e sustento aparecem no mesmo quadro narrativo: o encontro com Deus orienta a vida cotidiana, sem dispensar moradia e trabalho.",
+            "limit": "O altar não é apresentado como pagamento pela água ou pela aliança."
+          },
+          {
+            "verse": 26,
+            "observation": "Abimeleque, Auzate e Ficol chegam de Gerar para visitar Isaque.",
+            "interpretation": "Uma delegação com figuras de governo e comando busca contato com aquele a quem antes mandara partir. A narrativa abre possibilidade de reconfigurar a relação.",
+            "limit": "Os motivos individuais dos três visitantes não são descritos."
+          },
+          {
+            "verse": 27,
+            "observation": "Isaque pergunta diretamente por que o procuram depois de hostilizá-lo e expulsá-lo.",
+            "interpretation": "A busca de paz permite nomear a injustiça anterior, em vez de apagá-la. A sua pergunta mostra que acolher diálogo não exige fingir que não houve conflito.",
+            "limit": "O verso não registra vingança nem exige silêncio de quem sofreu."
+          },
+          {
+            "verse": 28,
+            "observation": "A delegação declara reconhecer a presença do Senhor com Isaque e propõe juramento.",
+            "interpretation": "A razão expressa para negociar é o reconhecimento de que Deus acompanha o patriarca. A relação antes marcada pelo temor de seu poder passa a buscar compromisso mútuo.",
+            "limit": "Essa declaração não comprova conversão religiosa de todos os visitantes."
+          },
+          {
+            "verse": 29,
+            "observation": "Os visitantes propõem não agressão e apresentam a despedida anterior como pacífica.",
+            "interpretation": "A proposta abre caminho para segurança recíproca, embora a descrição dos visitantes não elimine a hostilidade que Isaque acaba de mencionar. O texto permite reconhecer essa tensão.",
+            "limit": "Aceitar acordo não significa endossar toda a versão da outra parte."
+          },
+          {
+            "verse": 30,
+            "observation": "Isaque oferece um banquete à delegação; eles comem e bebem juntos.",
+            "interpretation": "A refeição funciona como gesto de acolhimento no processo de negociação. A hospitalidade possibilita convivência sem exigir que as duas partes passem a ter identidade religiosa comum.",
+            "limit": "Hospitalidade não substitui medidas de proteção em situações de ameaça."
+          },
+          {
+            "verse": 31,
+            "observation": "Na manhã seguinte há juramento e despedida em paz.",
+            "interpretation": "O compromisso verbal confirma uma relação de não agressão e encerra a visita sem violência. A paz agora recebe forma concreta e pública na narrativa.",
+            "limit": "O acordo não é garantia de que nunca haverá conflito entre gerações posteriores."
+          },
+          {
+            "verse": 32,
+            "observation": "No mesmo dia do juramento os servos comunicam que acharam água.",
+            "interpretation": "A notícia associa a resolução do conflito à continuidade do abastecimento. O narrador aproxima os eventos sem apresentar uma regra causal que assegure prosperidade a toda negociação.",
+            "limit": "A coincidência narrativa não torna um achado material prova obrigatória de aprovação divina."
+          },
+          {
+            "verse": 33,
+            "observation": "O poço recebe o nome Seba, associado ao nome da cidade Berseba.",
+            "interpretation": "A nomeação preserva a memória do acontecimento, em diálogo com a história anterior de Abraão em Gênesis 21. O local reúne elementos de juramento e provisão.",
+            "limit": "Não precisamos decidir uma cronologia arqueológica a partir dessa explicação literária."
+          },
+          {
+            "verse": 34,
+            "observation": "Aos quarenta anos, Esaú casa-se com Judite e Basemate, filhas de heteus.",
+            "interpretation": "O relato muda o foco de Isaque para as escolhas familiares de Esaú, indicando nominalmente as duas esposas. Isso prepara o conflito doméstico que prosseguirá no capítulo seguinte.",
+            "limit": "O pertencimento étnico das mulheres não prova qualquer falha moral pessoal."
+          },
+          {
+            "verse": 35,
+            "observation": "O narrador afirma que ambas tornam amarga a vida de Isaque e Rebeca.",
+            "interpretation": "O fechamento impede que a paz externa de Berseba seja confundida com harmonia plena dentro da casa. A família da promessa continua enfrentando decisões relacionais difíceis.",
+            "limit": "Não são descritas condutas específicas das esposas; não se devem inventar acusações."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 1,
+    "chapter_number": 27,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis pertence ao Pentateuco tradicionalmente associado a Moisés; não nomeia aqui seu redator.",
+        "audience": "Israel recebe a memória dos patriarcas com suas fragilidades e sua participação na história da promessa; a Igreja lê o relato à luz de Cristo.",
+        "genre": "Narrativa patriarcal de conflito familiar e transmissão da bênção, com pronunciamentos poéticos.",
+        "setting": "Na velhice de Isaque, após a rivalidade dos gêmeos e os casamentos de Esaú, a família enfrenta uma crise que levará Jacó para a terra de seus parentes."
+      },
+      "exegesis": {
+        "structure": "1–17: intenções e disfarce; 18–29: falsa identidade e bênção; 30–40: descoberta e pronunciamento sobre Esaú; 41–46: ameaça e preparação da fuga.",
+        "terms": [
+          {
+            "term": "Bênção",
+            "explanation": "Palavra solene relativa ao futuro do descendente, com pedidos de provisão e primazia; distingue-se do direito vendido anteriormente."
+          },
+          {
+            "term": "Primogenitura",
+            "explanation": "Direitos ligados ao primeiro filho, que Esaú negociara sob juramento no capítulo 25; sua perda não é o único assunto do capítulo 27."
+          },
+          {
+            "term": "Astúcia",
+            "explanation": "Termo usado por Isaque para descrever o meio empregado por Jacó; a narrativa não o apresenta como virtude."
+          },
+          {
+            "term": "Jugo",
+            "explanation": "Imagem de sujeição na fala de Isaque sobre Esaú, acompanhada da perspectiva de libertação futura."
+          }
+        ]
+      },
+      "theology": "A promessa de Deus antecede as decisões dos irmãos. Sua liberdade para conduzir a aliança não faz da mentira uma causa meritória nem elimina a responsabilidade moral. A leitura arminiana reconhece a iniciativa soberana da graça e a realidade das respostas humanas; a narrativa mostra suas consequências familiares sem reduzir cada sofrimento a castigo direto.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 25,
+          "start": 22,
+          "end": 28,
+          "explanation": "O oráculo sobre os gêmeos antecede sua ação moral e anuncia a relação entre duas nações; a preferência dos pais prepara o ambiente de conflito."
+        },
+        {
+          "book_id": 1,
+          "chapter": 28,
+          "start": 1,
+          "end": 5,
+          "explanation": "Isaque despede Jacó conscientemente com a bênção de Abraão, distinguindo essa reafirmação da cena do disfarce."
+        },
+        {
+          "book_id": 45,
+          "chapter": 9,
+          "start": 10,
+          "end": 16,
+          "explanation": "Paulo recorre ao anúncio anterior ao nascimento para explicar a iniciativa divina e a liberdade da misericórdia, não para atribuir mérito à fraude."
+        },
+        {
+          "book_id": 58,
+          "chapter": 12,
+          "start": 14,
+          "end": 17,
+          "explanation": "Hebreus associa paz, santidade, vigilância contra amargura e o episódio de Esaú ao cuidado perseverante com a graça."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário IVP sobre Gênesis 25–28, para aprofundar costumes de transmissão de bens e bênçãos familiares sem equiparar os costumes à norma cristã."
+        }
+      ],
+      "reflection": "O capítulo convida a examinar a diferença entre desejar a bênção de Deus e confiar nele quando temos vontade de controlar o resultado. A restauração das relações começa quando abandonamos os atalhos e reconhecemos nossas responsabilidades.",
+      "tension": "A palavra divina sobre o futuro dos irmãos antecede seus atos, mas a família tenta conduzir o resultado mediante preferências, mentira e ameaça.",
+      "learning": "A fidelidade do Senhor permanece mesmo quando pessoas agem de maneira desleal; isso não licencia fraude. Cuidar da segurança, dizer a verdade e abandonar favoritismos são respostas coerentes à graça.",
+      "applications": [
+        "Identifique uma situação em que a vontade de controlar o resultado possa estar afetando sua honestidade; escolha uma resposta transparente.",
+        "Evite comparações entre familiares ou preferências que distribuam injustamente atenção e oportunidades; reconheça os efeitos de suas palavras.",
+        "Se existe ameaça concreta de violência, priorize a proteção da pessoa ameaçada e busque auxílio responsável; não pressione por reconciliação imediata."
+      ],
+      "prayer": "Senhor, livra-nos das mentiras que vestimos de religiosidade. Ensina-nos a confiar na tua fidelidade, agir com justiça, reconhecer nossos erros e cuidar dos vulneráveis. Concede sabedoria para procurar paz sem ocultar o mal.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:27",
+        "edition": "ONBV",
+        "thesis": "A promessa divina atravessa uma família marcada por favoritismo, fraude e rancor, sem transformar o pecado humano em caminho legítimo para a bênção.",
+        "summary": "Isaque pretende abençoar Esaú; Rebeca ouve e convence Jacó a se passar pelo irmão. O patriarca suspeita da troca, mas acaba pronunciando a bênção. O retorno de Esaú revela a fraude, e Isaque pronuncia palavras distintas sobre o filho mais velho. Sua amargura torna-se ameaça de morte. Rebeca então organiza a fuga de Jacó e prepara a conversa com Isaque sobre seu casamento. A sequência não silencia a dor de Esaú nem atribui ao engano uma qualidade espiritual.",
+        "reading_method": "Observe as perguntas repetidas sobre identidade, compare as duas refeições e ouça separadamente as falas de cada personagem. Depois releia Gn25 e Gn28 para distinguir a promessa anterior, o engano e a bênção consciente de Isaque.",
+        "movements": [
+          {
+            "title": "Do pedido ao disfarce",
+            "start": 1,
+            "end": 17,
+            "explanation": "A intenção particular de Isaque e o plano contrário de Rebeca provocam a participação consciente de Jacó."
+          },
+          {
+            "title": "Identidade falsa e bênção",
+            "start": 18,
+            "end": 29,
+            "explanation": "Jacó insiste na impostura apesar das dúvidas do pai, que pronuncia uma bênção voltada à provisão e à primazia."
+          },
+          {
+            "title": "Revelação e perda",
+            "start": 30,
+            "end": 40,
+            "explanation": "O retorno de Esaú descobre a trama e leva a um pronunciamento diferente, permeado de dor e conflito."
+          },
+          {
+            "title": "A ameaça e o refúgio",
+            "start": 41,
+            "end": 46,
+            "explanation": "O ódio ameaça a vida de Jacó; Rebeca propõe afastamento e encaminha sua partida para a casa dos parentes."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 12,
+            "insight": "Jacó teme ser descoberto e perder a bênção que pretende obter."
+          },
+          {
+            "verse": 20,
+            "insight": "Jacó usa o nome de Deus para sustentar uma declaração falsa."
+          },
+          {
+            "verse": 29,
+            "insight": "A fórmula retoma temas de bênção e primazia da história patriarcal."
+          },
+          {
+            "verse": 35,
+            "insight": "Isaque caracteriza expressamente como astúcia a ação de Jacó."
+          },
+          {
+            "verse": 43,
+            "insight": "O refúgio proposto é resposta ao risco de violência, não conclusão pacífica do conflito."
+          }
+        ],
+        "biblical_theology": "Gênesis 25 anuncia a relação futura entre os irmãos antes de suas escolhas, e Romanos 9 relembra a liberdade misericordiosa de Deus. A tradição arminiana enfatiza que a graça é anterior ao mérito e que a resposta humana continua responsável; há interpretações cristãs diferentes sobre o alcance da eleição em Romanos 9. Neste relato, o oráculo trata explicitamente de duas nações e não permite concluir sozinho o destino eterno de cada pessoa. Hebreus 12 adverte a comunidade contra a negligência e a amargura. Na história maior, a promessa abrange as nações e encontra seu cumprimento em Cristo, não na imitação dos erros de Jacó.",
+        "doctrines": [
+          {
+            "title": "Graça anterior ao mérito",
+            "verse": 29,
+            "teaching": "A bênção pertence à história da iniciativa divina que antecede os atos dos gêmeos e não depende de mérito conquistado pela fraude.",
+            "limit": "Não reduza a eleição divina a uma autorização de desonestidade."
+          },
+          {
+            "title": "Verdade e responsabilidade",
+            "verse": 20,
+            "teaching": "A falsidade religiosa compromete relações e não pode ser confundida com a participação fiel na promessa.",
+            "limit": "Não transfira para Deus a autoria de palavras enganosas."
+          },
+          {
+            "title": "Paz e proteção do próximo",
+            "verse": 41,
+            "teaching": "A ameaça homicida revela a necessidade de interromper a violência e procurar segurança antes de eventual reconciliação.",
+            "limit": "Não obrigue uma vítima de ameaça a permanecer perto do agressor."
+          }
+        ],
+        "interpretive_care": "Distinguir as falas de personagens da voz normativa da Escritura, reconhecer a dor de ambos os irmãos sem desculpar mentira ou violência e não equiparar a preferência patriarcal à dignidade das pessoas. A perda de uma vantagem temporal não demonstra que alguém esteja eternamente sem possibilidade de arrependimento. O conflito antigo entre as descendências não autoriza preconceito contemporâneo.",
+        "questions": [
+          "Que diferenças encontramos entre a promessa de Deus e as estratégias utilizadas pela família?",
+          "Que sinais de favoritismo e falsidade aparecem antes de o conflito tornar-se ameaça?",
+          "Como distinguir reconciliação desejável de retorno imprudente a uma situação de risco?"
+        ],
+        "exercise": "Monte quatro colunas para Isaque, Rebeca, Jacó e Esaú; registre intenção, decisão e consequência de cada um. Leia Gn25:23 e Gn28:3–4 e identifique como a promessa de Deus permanece distinta de suas falhas.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Isaque envelheceu e quase não enxerga; chama Esaú, o filho mais velho.",
+            "interpretation": "A fragilidade física do patriarca torna possível a trama, enquanto a preferência familiar ajuda a explicar o encontro reservado.",
+            "limit": "Deficiência visual não implica deficiência moral ou espiritual."
+          },
+          {
+            "verse": 2,
+            "observation": "Isaque reconhece a velhice e a incerteza da hora da morte.",
+            "interpretation": "A proximidade percebida da morte motiva a transmissão da bênção e dá urgência ao diálogo.",
+            "limit": "O relato não informa que Isaque morreria em seguida."
+          },
+          {
+            "verse": 3,
+            "observation": "O pai pede que Esaú use suas habilidades de caçador para obter alimento.",
+            "interpretation": "A caça liga o pedido à identidade de Esaú e ao gosto pessoal do patriarca, já mencionado em Gn25.",
+            "limit": "A ocupação de caçador não é condenada."
+          },
+          {
+            "verse": 4,
+            "observation": "A refeição precederia a bênção paterna que Isaque deseja comunicar.",
+            "interpretation": "O ato tem significado familiar e futuro; o pai quer confirmar sua intenção antes de morrer.",
+            "limit": "Não é uma receita ritual para obter favor divino."
+          },
+          {
+            "verse": 5,
+            "observation": "Rebeca ouve o diálogo, e Esaú segue ao campo para cumprir o pedido.",
+            "interpretation": "O conhecimento assim adquirido cria a oportunidade para uma ação paralela que interrompe o plano de Isaque.",
+            "limit": "Ouvir a conversa não torna legítimo qualquer uso da informação."
+          },
+          {
+            "verse": 6,
+            "observation": "Rebeca comunica a Jacó o que ouviu de Isaque sobre Esaú.",
+            "interpretation": "A iniciativa da mãe forma uma aliança particular com o filho preferido, aprofundando a divisão doméstica.",
+            "limit": "Não se deve interpretar solidariedade familiar como aprovação da fraude."
+          },
+          {
+            "verse": 7,
+            "observation": "Rebeca relata a intenção de Isaque de abençoar Esaú diante do Senhor.",
+            "interpretation": "A presença da linguagem religiosa eleva a seriedade do ato; a bênção não é simples questão de alimento.",
+            "limit": "Invocar o Senhor não torna a preferência de Isaque infalível."
+          },
+          {
+            "verse": 8,
+            "observation": "A mãe conclama Jacó a obedecer às suas próprias palavras.",
+            "interpretation": "A obediência familiar se torna teste ético quando a instrução exige desonestidade; Jacó ainda responde por seus atos.",
+            "limit": "Honrar os pais não requer participar de injustiça."
+          },
+          {
+            "verse": 9,
+            "observation": "Rebeca manda buscar dois cabritos para imitar o prato apreciado pelo marido.",
+            "interpretation": "O plano usa o conhecimento íntimo dos hábitos de Isaque para substituição enganosa da caça.",
+            "limit": "Cuidar da alimentação de alguém não deve instrumentalizar sua confiança."
+          },
+          {
+            "verse": 10,
+            "observation": "Jacó seria encarregado de entregar a comida e receber a bênção.",
+            "interpretation": "A promessa do benefício torna explícita a finalidade da impostura: obter para si a palavra destinada a outro.",
+            "limit": "Um objetivo desejável não justifica meios corruptos."
+          },
+          {
+            "verse": 11,
+            "observation": "Jacó observa a diferença física entre ele e seu irmão.",
+            "interpretation": "A objeção concentra-se na possibilidade de descoberta, não numa recusa clara da conduta.",
+            "limit": "O narrador não explica tudo que Jacó sentia a respeito da proposta."
+          },
+          {
+            "verse": 12,
+            "observation": "Jacó teme ser reconhecido como enganador e receber maldição.",
+            "interpretation": "O filho percebe que a fraude pode inverter o resultado esperado; o cálculo de risco não equivale por si a arrependimento.",
+            "limit": "Não atribua automaticamente toda doença ou perda a uma maldição."
+          },
+          {
+            "verse": 13,
+            "observation": "Rebeca dispõe-se a assumir a maldição e reafirma sua ordem.",
+            "interpretation": "A resposta procura remover a resistência de Jacó mediante uma promessa que não elimina a responsabilidade moral dele.",
+            "limit": "Ninguém pode garantir imunidade às consequências espirituais da mentira."
+          },
+          {
+            "verse": 14,
+            "observation": "Jacó traz os cabritos e a mãe prepara o prato.",
+            "interpretation": "O filho passa da discussão à colaboração material; a fraude torna-se ação compartilhada.",
+            "limit": "A habilidade culinária é neutra; o engano é que está em questão."
+          },
+          {
+            "verse": 15,
+            "observation": "A mãe veste Jacó com as roupas de Esaú guardadas em casa.",
+            "interpretation": "O disfarce explora marcas de reconhecimento pessoal que deveriam servir à confiança entre parentes.",
+            "limit": "A roupa, em si, não possui poder de transferir herança."
+          },
+          {
+            "verse": 16,
+            "observation": "As peles cobrem as mãos e o pescoço de Jacó.",
+            "interpretation": "O narrador descreve o artifício usado para imitar a diferença física apontada anteriormente.",
+            "limit": "Narrar um ardil não significa autorizá-lo como técnica de fé."
+          },
+          {
+            "verse": 17,
+            "observation": "Rebeca entrega a comida e o pão que preparara para Jacó.",
+            "interpretation": "O plano sai do espaço privado da mãe e passa à interação decisiva com Isaque.",
+            "limit": "A participação de ambos não anula a escolha individual de cada um."
+          },
+          {
+            "verse": 18,
+            "observation": "Jacó chama pelo pai, que pergunta pela identidade de quem chegou.",
+            "interpretation": "A pergunta oferece uma oportunidade concreta para a verdade; a confiança paterna será usada indevidamente.",
+            "limit": "A dúvida de Isaque não representa ausência de amor aos filhos."
+          },
+          {
+            "verse": 19,
+            "observation": "Jacó afirma ser Esaú e atribui a si o cumprimento da ordem do pai.",
+            "interpretation": "Há falsidade direta de identidade e de procedência do alimento; a bênção é buscada mediante deslealdade.",
+            "limit": "Não confunda ousadia com fé quando a palavra é falsa."
+          },
+          {
+            "verse": 20,
+            "observation": "Jacó responde à dúvida sobre a rapidez atribuindo a caça ao Senhor.",
+            "interpretation": "O nome de Deus é empregado para dar credibilidade à invenção; o relato não apresenta essa alegação como fala divina.",
+            "limit": "Deus não é o autor da mentira narrada."
+          },
+          {
+            "verse": 21,
+            "observation": "Isaque pede que o filho se aproxime para que possa tocá-lo.",
+            "interpretation": "A incerteza persiste e o pai tenta decidir por meio da percepção tátil, pois sua visão está debilitada.",
+            "limit": "Vulnerabilidade sensorial merece cuidado, não exploração."
+          },
+          {
+            "verse": 22,
+            "observation": "Isaque reconhece a voz de Jacó, mas as mãos parecem de Esaú.",
+            "interpretation": "Os sinais conflitantes produzem ironia narrativa: o leitor sabe a verdade que o pai tenta discernir.",
+            "limit": "Não transforme voz e toque em regras universais de discernimento espiritual."
+          },
+          {
+            "verse": 23,
+            "observation": "O disfarce impede Isaque de reconhecer Jacó, e ele o abençoa.",
+            "interpretation": "O versículo resume o êxito da fraude e antecipa a fórmula de bênção apresentada nos versos seguintes.",
+            "limit": "O êxito de uma ação indevida não prova aprovação de Deus."
+          },
+          {
+            "verse": 24,
+            "observation": "O pai volta a perguntar, e Jacó confirma a identidade falsa.",
+            "interpretation": "A insistência mostra que a fraude não é acidente, pois Jacó tem outra oportunidade de responder honestamente.",
+            "limit": "A cumplicidade da mãe não elimina a responsabilidade do filho."
+          },
+          {
+            "verse": 25,
+            "observation": "Isaque come a refeição e bebe vinho trazido por Jacó.",
+            "interpretation": "O ato que deveria preparar a bênção de Esaú ocorre com o irmão disfarçado; a cena avança para o pronunciamento.",
+            "limit": "A comida não funciona como mecanismo mágico de obtenção da bênção."
+          },
+          {
+            "verse": 26,
+            "observation": "Isaque solicita a aproximação e o beijo do filho.",
+            "interpretation": "O gesto esperado de afeto paterno é inserido na situação de engano, aumentando o peso relacional da fraude.",
+            "limit": "Não condene demonstrações legítimas de carinho familiar."
+          },
+          {
+            "verse": 27,
+            "observation": "O cheiro da roupa leva Isaque a evocar o campo abençoado pelo Senhor.",
+            "interpretation": "A percepção olfativa parece resolver para o pai a contradição anterior; inicia-se o poema de bênção ligado à terra.",
+            "limit": "O Senhor é fonte da bênção, não o aroma ou a roupa."
+          },
+          {
+            "verse": 28,
+            "observation": "Isaque pede orvalho e abundância de trigo e vinho para o filho.",
+            "interpretation": "Em uma sociedade agrícola, fertilidade e água representam sustento e futuro; o pedido tem caráter de bênção material patriarcal.",
+            "limit": "Não garante riqueza universal a cada cristão fiel."
+          },
+          {
+            "verse": 29,
+            "observation": "Isaque pronuncia serviço de povos, primazia familiar e proteção pela bênção e maldição.",
+            "interpretation": "A linguagem ecoa a promessa abraâmica e a inversão anunciada em Gn25; seu horizonte ultrapassa o patrimônio imediato.",
+            "limit": "Não legitima dominação abusiva de familiares ou de povos."
+          },
+          {
+            "verse": 30,
+            "observation": "Esaú chega da caça pouco depois de Jacó deixar Isaque.",
+            "interpretation": "O contraste temporal revela a proximidade da descoberta e intensifica dramaticamente a colisão dos dois planos.",
+            "limit": "A coincidência temporal não é prova de que Deus tenha causado a fraude."
+          },
+          {
+            "verse": 31,
+            "observation": "Esaú prepara a comida e pede a bênção conforme a instrução paterna.",
+            "interpretation": "O filho realmente executa a tarefa recebida e desconhece que a bênção pretendida já foi pronunciada.",
+            "limit": "O cumprimento dessa tarefa não apaga a anterior venda da primogenitura."
+          },
+          {
+            "verse": 32,
+            "observation": "Isaque pergunta novamente pela identidade e ouve a resposta verdadeira de Esaú.",
+            "interpretation": "A repetição da pergunta do verso 18 conduz à identificação da pessoa real que deveria trazer a caça.",
+            "limit": "Não se trata de mentira de Esaú neste diálogo."
+          },
+          {
+            "verse": 33,
+            "observation": "Isaque fica muito abalado ao perceber a troca e mantém a bênção pronunciada.",
+            "interpretation": "Sua reação confirma que não agiu conscientemente para beneficiar Jacó nessa ocasião; a palavra patriarcal é tratada como compromisso sério.",
+            "limit": "Não conclua que qualquer declaração humana seja espiritualmente irrevogável."
+          },
+          {
+            "verse": 34,
+            "observation": "Esaú reage com um clamor profundamente amargo e pede outra bênção.",
+            "interpretation": "A dor é real e o narrador lhe dá voz, mesmo após ter relatado anteriormente o desprezo de Esaú pela primogenitura.",
+            "limit": "O sofrimento não autoriza vingança nem torna toda reivindicação justa."
+          },
+          {
+            "verse": 35,
+            "observation": "Isaque aponta a astúcia do irmão como causa da perda da bênção.",
+            "interpretation": "O relato nomeia expressamente a conduta enganosa de Jacó, sem celebrá-la como mérito de sua eleição.",
+            "limit": "A fidelidade divina não converte fraude em virtude."
+          },
+          {
+            "verse": 36,
+            "observation": "Esaú associa o nome Jacó aos dois episódios de perda e pede outra bênção.",
+            "interpretation": "Esaú interpreta sua experiência de forma acusatória; Gn25 registra que ele próprio jurou vender a primogenitura.",
+            "limit": "Sua acusação não deve substituir a informação do narrador sobre a venda."
+          },
+          {
+            "verse": 37,
+            "observation": "O pai reafirma a primazia concedida a Jacó e mostra-se limitado pelo que declarou.",
+            "interpretation": "A pergunta de Isaque exprime o conflito entre o compromisso já assumido e o pedido do filho que chegou depois.",
+            "limit": "A declaração não deve definir o valor pessoal de nenhum filho."
+          },
+          {
+            "verse": 38,
+            "observation": "Esaú insiste na bênção e chora diante de seu pai.",
+            "interpretation": "O texto acolhe a gravidade da perda; Hebreus depois a usa como advertência contra desprezar privilégios duradouros.",
+            "limit": "Não diga a alguém arrependido que suas lágrimas jamais poderão ser acolhidas por Deus."
+          },
+          {
+            "verse": 39,
+            "observation": "Isaque descreve a morada de Esaú longe da terra fértil e do orvalho.",
+            "interpretation": "A ONBV entende a expressão como contraste geográfico com o pedido de abundância para Jacó; a tradução é interpretativa.",
+            "limit": "Não use essa poesia antiga como previsão sobre pessoas de uma etnia atual."
+          },
+          {
+            "verse": 40,
+            "observation": "O pai anuncia vida pela espada, serviço ao irmão e futura libertação do jugo.",
+            "interpretation": "O pronunciamento projeta tensão entre comunidades descendentes dos irmãos e inclui a possibilidade de romper a sujeição.",
+            "limit": "A descrição não ordena violência aos leitores nem justifica guerra religiosa."
+          },
+          {
+            "verse": 41,
+            "observation": "Esaú alimenta ódio e pretende matar Jacó após o luto pelo pai.",
+            "interpretation": "A amargura progride para uma ameaça deliberada; a narrativa revela como a competição familiar pode gerar perigo físico.",
+            "limit": "A perda sofrida não desculpa a ameaça nem torna obrigatória a convivência insegura."
+          },
+          {
+            "verse": 42,
+            "observation": "Rebeca toma conhecimento da ameaça e alerta Jacó sobre o risco.",
+            "interpretation": "Diante do perigo concreto, a mãe deixa de buscar a vantagem imediata e procura evitar a morte de seu filho.",
+            "limit": "A segurança da pessoa ameaçada não depende de provar primeiro o arrependimento do agressor."
+          },
+          {
+            "verse": 43,
+            "observation": "A mãe aconselha Jacó a refugiar-se com Labão em Harã.",
+            "interpretation": "A separação oferece proteção imediata e antecipa a etapa seguinte da peregrinação do herdeiro da promessa.",
+            "limit": "Fugir do perigo não substitui a futura responsabilização pela fraude."
+          },
+          {
+            "verse": 44,
+            "observation": "Rebeca propõe permanência temporária junto ao tio até a fúria diminuir.",
+            "interpretation": "A avaliação de que a ira passará expressa esperança humana e não uma garantia de segurança já confirmada.",
+            "limit": "Não imponha prazo fixo para retorno a uma relação violenta."
+          },
+          {
+            "verse": 45,
+            "observation": "Rebeca deseja que Esaú deixe o rancor e teme perder ambos os filhos.",
+            "interpretation": "O plano inclui a expectativa de reencontro, mas a narrativa não assegura que a reconciliação ocorrerá rapidamente.",
+            "limit": "Perdão não exige contato imediato nem ignorância do risco."
+          },
+          {
+            "verse": 46,
+            "observation": "Rebeca expõe a Isaque seu desgosto com as noras heteias e o casamento futuro de Jacó.",
+            "interpretation": "O tema retoma a tensão de Gn26:34–35 e prepara a partida autorizada em Gn28, distinta do motivo de fuga contado a Jacó.",
+            "limit": "A passagem não autoriza preconceito étnico nem desprezo por mulheres."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 15,
+    "study": {
+      "literary_context": {
+        "author": "O título não numerado da ONBV atribui o poema a Davi. Não informa a ocasião de sua composição.",
+        "audience": "A comunidade de Israel que buscava a presença do Senhor, especialmente em seu lugar de culto.",
+        "genre": "Salmo didático em forma de pergunta e resposta",
+        "setting": "O santuário e o monte santo evocam o lugar de culto escolhido por Deus. A pergunta sobre habitar ali torna explícita a relação entre adoração e conduta social; o poema não identifica uma cerimônia precisa."
+      },
+      "exegesis": {
+        "structure": "O verso 1 formula duas perguntas paralelas. Os versos 2–5 descrevem o perfil do adorador por ações, palavras, lealdades e relações econômicas. O verso final promete firmeza diante do Senhor.",
+        "terms": [
+          {
+            "term": "Habitar",
+            "explanation": "A linguagem do santuário apresenta comunhão e proximidade com Deus, não apenas o direito de entrar fisicamente em um edifício."
+          },
+          {
+            "term": "Integridade",
+            "explanation": "A honestidade evocada no verso 2 une palavra, intenção e ação; não equivale à pretensão de jamais ter pecado."
+          },
+          {
+            "term": "Temor do Senhor",
+            "explanation": "Reverência a Deus que orienta a conduta e o reconhecimento dos que lhe são fiéis."
+          },
+          {
+            "term": "Juros",
+            "explanation": "A referência ao empréstimo ao necessitado envolve a proteção do vulnerável contra a exploração; a legislação de Israel dá contexto a essa prática."
+          }
+        ]
+      },
+      "theology": "A santidade de Deus envolve toda a vida humana, inclusive decisões relacionais e financeiras. A ética descrita pelo salmo não compra a presença divina. A leitura cristã reconhece que, reconciliados pela graça, os discípulos respondem com integridade e justiça capacitadas pelo Espírito.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 24,
+          "start": 3,
+          "end": 6,
+          "explanation": "O salmo paralelo associa aproximação do lugar santo a mãos e coração puros, honestidade e bênção recebida de Deus."
+        },
+        {
+          "book_id": 33,
+          "chapter": 6,
+          "start": 6,
+          "end": 8,
+          "explanation": "Miqueias contrapõe a pretensão de comprar perdão por grandes ofertas ao chamado divino para justiça, fidelidade e humildade."
+        },
+        {
+          "book_id": 40,
+          "chapter": 7,
+          "start": 21,
+          "end": 24,
+          "explanation": "Jesus distingue a profissão verbal da prática da vontade do Pai, mostrando que a obediência não pode ser substituída por prestígio religioso."
+        },
+        {
+          "book_id": 62,
+          "chapter": 4,
+          "start": 19,
+          "end": 21,
+          "explanation": "João relaciona o amor ao próximo com o amor a Deus, cuja iniciativa precede a resposta dos crentes."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente: o comentário histórico-cultural pode ajudar a explorar as práticas de culto israelitas e as obrigações comunitárias ligadas a empréstimos e juramentos."
+        }
+      ],
+      "reflection": "O convite à presença do Senhor alcança o modo como falamos dos outros e como tratamos dinheiro. É possível celebrar com entusiasmo e ainda causar dano por meio de uma fofoca ou de uma vantagem obtida contra alguém vulnerável. A oração do salmo convida a trazer essas contradições à luz da graça.",
+      "tension": "O desejo de morar perto de Deus encontra a realidade cotidiana dos relacionamentos. A pergunta pela presença divina recebe uma resposta ética, não uma lista de cerimônias.",
+      "learning": "A ética que acompanha a adoração é resposta de fé, e não mecanismo para comprar o favor de Deus. Retidão de coração ganha forma concreta na verdade, na justiça e na misericórdia.",
+      "applications": [
+        "Interrompa uma conversa em que circulam acusações não verificadas e preserve a dignidade dos envolvidos.",
+        "Reveja uma promessa feita e busque cumpri-la de forma honesta ou negociar sua revisão com a pessoa afetada.",
+        "Examine se suas decisões financeiras ou profissionais se aproveitam da fragilidade de alguém e procure uma alternativa justa."
+      ],
+      "prayer": "Senhor, aproxima-nos de ti por tua graça e transforma nossa palavra e nossas escolhas. Ensina-nos a amar a verdade, proteger os vulneráveis, honrar compromissos justos e reconhecer nossas falhas sem esconder o pecado. Que nosso culto seja acompanhado por uma vida íntegra.",
+      "exposition": {
+        "thesis": "A comunhão reverente com o Senhor se expressa em integridade de coração, palavra, lealdade e justiça para com o próximo.",
+        "summary": "O Salmo 15 começa perguntando quem pode viver junto ao Senhor. A resposta progride da honestidade interior e exterior à proteção do próximo contra difamação, à fidelidade em compromissos e à recusa de explorar pobres ou condenar inocentes por ganho. A conclusão associa esse caráter à firmeza na presença divina. O poema aproxima a santidade do culto da justiça comum, sem narrar como um pecador obtém a reconciliação com Deus.",
+        "reading_method": "Leia a pergunta inicial antes de examinar as ações dos versos 2–5. Agrupe-as em verdade, relacionamentos, lealdade e economia. Observe o vínculo entre coração e atos; compare a resposta com Miqueias 6:6–8.",
+        "movements": [
+          {
+            "title": "A questão do adorador",
+            "start": 1,
+            "end": 1,
+            "explanation": "Duas perguntas paralelas apresentam a busca pela proximidade do Senhor no lugar santo."
+          },
+          {
+            "title": "Integridade perante o próximo",
+            "start": 2,
+            "end": 4,
+            "explanation": "O perfil do adorador reúne honestidade, controle da palavra, discernimento moral e fidelidade aos compromissos."
+          },
+          {
+            "title": "Justiça econômica e firmeza",
+            "start": 5,
+            "end": 5,
+            "explanation": "O empréstimo ao necessitado e a recusa do suborno revelam a justiça que acompanha a adoração."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A pergunta refere-se a morar perto de Deus, não apenas participar de uma cerimônia."
+          },
+          {
+            "verse": 2,
+            "insight": "O verso conecta sinceridade interior, justiça e verdade falada."
+          },
+          {
+            "verse": 4,
+            "insight": "A fidelidade é testada quando manter a palavra custa alguma vantagem."
+          },
+          {
+            "verse": 5,
+            "insight": "O texto encerra a descrição do adorador com dois exemplos econômicos e judiciais."
+          }
+        ],
+        "biblical_theology": "Salmo 24:3–6 apresenta pergunta semelhante sobre o monte do Senhor. Miqueias 6:6–8 mostra que o culto não substitui a justiça e a humildade. Em Mateus 7:21–24, Jesus exige coerência entre profissão e prática, e 1 João 4:19–21 fundamenta o amor ao próximo no amor que Deus demonstrou primeiro. Na leitura pentecostal arminiana, a graça precede e possibilita a resposta humana; a vida transformada testemunha a fé, sem tornar as obras preço da salvação.",
+        "doctrines": [
+          {
+            "title": "Santidade e adoração",
+            "verse": 1,
+            "teaching": "O Senhor chama os que procuram sua presença a uma vida coerente com seu caráter santo.",
+            "limit": "O poema não formula por si só toda a doutrina da justificação nem ensina impecabilidade humana."
+          },
+          {
+            "title": "Ética da palavra",
+            "verse": 3,
+            "teaching": "A sinceridade diante de Deus inclui a recusa de falar para destruir o próximo ou divulgar boatos.",
+            "limit": "Isso não proíbe denúncias verdadeiras ou a busca responsável de proteção e justiça."
+          },
+          {
+            "title": "Justiça e misericórdia",
+            "verse": 5,
+            "teaching": "A recusa de lucro exploratório e de corrupção protege a pessoa vulnerável e manifesta fidelidade a Deus.",
+            "limit": "A situação do necessitado em Israel não resolve automaticamente toda a complexidade dos contratos financeiros atuais."
+          }
+        ],
+        "interpretive_care": "O desprezo pelo pecado rebelde não autoriza humilhar pecadores, estimular discriminação nem encobrir o pecado de pessoas religiosas. Cumprir uma promessa não exige perpetuar abuso ou executar compromisso injusto. A firmeza prometida não é imunidade a perdas econômicas ou sofrimentos; não use o salmo para acusar quem sofre de ter pouca integridade.",
+        "questions": [
+          "Como o salmo relaciona aquilo que ocorre no culto ao modo como falamos durante a semana?",
+          "Em que situações podemos confundir fidelidade a um compromisso com tolerância a uma injustiça?",
+          "O que muda em nossas decisões econômicas quando reconhecemos a dignidade da pessoa vulnerável?"
+        ],
+        "exercise": "Escolha uma atitude concreta dos versos 2–5 e descreva como praticá-la nesta semana. Ao final, reflita sobre dificuldades e pequenos avanços, sem transformar a atividade em medida de superioridade espiritual.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O adorador formula duas perguntas sobre viver no santuário e morar no monte santo.",
+            "interpretation": "A repetição enfatiza proximidade duradoura; o lugar de culto simboliza o desejo de comunhão com o Senhor.",
+            "limit": "Não define um cargo religioso nem estabelece uma moradia física obrigatória."
+          },
+          {
+            "verse": 2,
+            "observation": "O perfil começa com honestidade, justiça e verdade que procede do coração.",
+            "interpretation": "A vida íntegra não divide interior e exterior: a palavra sincera deve corresponder a atos justos nas relações.",
+            "limit": "Integridade não significa ausência absoluta de falhas nem mérito para comprar perdão."
+          },
+          {
+            "verse": 3,
+            "observation": "O verso rejeita palavras destrutivas, danos deliberados e repetição de boatos.",
+            "interpretation": "O amor ao próximo aparece na responsabilidade com a fala e na recusa de alimentar hostilidades que destroem reputações sem fundamento.",
+            "limit": "Denunciar abuso com verdade e pedir ajuda não é difamar."
+          },
+          {
+            "verse": 4,
+            "observation": "O adorador rejeita o pecado rebelde, respeita os que temem a Deus e mantém a palavra mesmo com prejuízo.",
+            "interpretation": "O discernimento moral e a fidelidade custosa indicam que a lealdade ao Senhor supera vantagens sociais e econômicas.",
+            "limit": "Não licencia ódio pessoal nem obriga a cumprir promessa abusiva ou ilícita."
+          },
+          {
+            "verse": 5,
+            "observation": "O verso reúne empréstimo ao necessitado, recusa de suborno contra inocente e promessa de firmeza.",
+            "interpretation": "A justiça alcança dinheiro e decisões públicas: o fiel não explora a fragilidade do pobre nem troca a verdade por lucro; sua segurança se encontra na presença de Deus.",
+            "limit": "Não é promessa de prosperidade financeira irrestrita nem regra completa sobre todo tipo de crédito."
+          }
+        ],
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:15",
+        "edition": "ONBV"
+      }
+    }
+  },
+  {
+    "book_id": 43,
+    "chapter_number": 15,
+    "study": {
+      "literary_context": {
+        "author": "O quarto Evangelho é tradicionalmente atribuído ao apóstolo João. O discurso integra o testemunho narrativo ligado ao discípulo amado, sem indicar aqui o nome do escritor.",
+        "audience": "Jesus fala aos discípulos na véspera de sua morte. O Evangelho conserva o discurso para leitores chamados a crer nele e viver como sua comunidade.",
+        "genre": "Discurso de despedida com metáfora agrícola e instrução aos discípulos",
+        "setting": "Após a ceia e a saída de Judas, Jesus prepara os discípulos para sua partida. As imagens da videira e dos ramos, do amor e da rejeição pelo mundo convergem para a promessa do Espírito e a missão testemunhal."
+      },
+      "exegesis": {
+        "structure": "Os versos 1–8 apresentam a videira e o fruto. Nos versos 9–17, permanecer em Jesus envolve permanecer no amor e na obediência. Nos versos 18–25, o Mestre prepara os discípulos para a oposição. Nos versos 26–27, promete o testemunho do Espírito e convoca as testemunhas.",
+        "terms": [
+          {
+            "term": "Videira verdadeira",
+            "explanation": "A metáfora identifica Jesus como fonte de vida e fecundidade para os discípulos. O tema da vinha tem precedentes no Antigo Testamento, especialmente Isaías 5."
+          },
+          {
+            "term": "Permanecer",
+            "explanation": "A continuidade da comunhão e da fidelidade ao Senhor é um aspecto central do discurso; implica receber sua palavra e responder em obediência."
+          },
+          {
+            "term": "Fruto",
+            "explanation": "A imagem reúne os resultados da vida dependente de Cristo, incluindo amor, obediência e missão. Não se reduz a métricas de desempenho."
+          },
+          {
+            "term": "Mundo",
+            "explanation": "Nos versos 18–25, designa o ambiente humano que se opõe à revelação de Jesus. O termo tem sentidos diversos no Evangelho; não se refere uniformemente a cada pessoa."
+          },
+          {
+            "term": "Consolador",
+            "explanation": "O Espírito da verdade, chamado Paráclito na tradição cristã, testemunha a respeito de Jesus e capacita os discípulos na missão."
+          }
+        ]
+      },
+      "theology": "O Pai é o lavrador, o Filho é a videira e o Espírito testemunha do Filho. A imagem de dependência vital fundamenta a santificação na união com Cristo. A ordem de permanecer e a advertência sobre os ramos estéreis mostram a seriedade da perseverança. A teologia arminiana entende a graça como iniciativa e sustento divinos e a permanência como resposta de fé real, não como aquisição autônoma da salvação.",
+      "connections": [
+        {
+          "book_id": 23,
+          "chapter": 5,
+          "start": 1,
+          "end": 7,
+          "explanation": "A vinha cuidadosamente cultivada representa Israel e Judá, cujas injustiças frustram o fruto esperado; esse pano de fundo ajuda a perceber a centralidade de Jesus como videira verdadeira."
+        },
+        {
+          "book_id": 19,
+          "chapter": 35,
+          "start": 19,
+          "end": 19,
+          "explanation": "O salmo lamenta o ódio injustificado de inimigos, iluminando a alusão bíblica citada no verso 25; há linguagem semelhante em Salmo 69:4."
+        },
+        {
+          "book_id": 48,
+          "chapter": 5,
+          "start": 22,
+          "end": 25,
+          "explanation": "Paulo descreve o fruto do Espírito e chama os crentes a seguir sua direção. O paralelo desloca o foco dos resultados exteriores para a vida transformada."
+        },
+        {
+          "book_id": 62,
+          "chapter": 4,
+          "start": 9,
+          "end": 13,
+          "explanation": "O amor divino se manifesta no envio do Filho, motiva o amor mútuo e se relaciona à presença do Espírito; aprofunda os temas de permanecer e amar."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada diretamente nesta redação: o comentário histórico-cultural de Craig S. Keener a João 15 auxilia a investigar o vocabulário da viticultura, da amizade e do testemunho no mundo antigo."
+        }
+      ],
+      "reflection": "Um ramo não se torna fecundo porque se compara aos demais, mas porque recebe vida da videira. A comunidade cristã é chamada a substituir ansiedade por dependência, competição por amor e autopromoção por testemunho fiel. Os tempos de poda clamam por discernimento e cuidado, não por condenação apressada.",
+      "tension": "Jesus promete alegria e comunhão, mas adverte sobre esterilidade, rejeição e perseguição. A fecundidade prometida convive com o custo real do discipulado.",
+      "learning": "A vida cristã é sustentada pela graça de Cristo, recebe sua palavra, persevera no amor e testemunha com o auxílio do Espírito. O fruto não dispensa obediência nem constitui mérito independente.",
+      "applications": [
+        "Escolha um mandamento de Jesus para refletir em oração e praticar em uma relação concreta hoje.",
+        "Procure discernir o motivo de uma dificuldade com ajuda madura; não atribua automaticamente cada dor à poda divina.",
+        "Em um contexto hostil, peça ajuda ao Espírito para testemunhar com mansidão e verdade, preservando a própria segurança."
+      ],
+      "prayer": "Pai, conserva-nos em Cristo, nossa videira verdadeira. Que a tua palavra transforme nossa conduta e que teu Espírito sustente nosso testemunho. Ensina-nos a amar segundo o exemplo de Jesus, a perseverar sem orgulho e a glorificar-te com frutos de fidelidade.",
+      "exposition": {
+        "thesis": "A vida frutífera dos discípulos depende da permanência em Cristo, que se manifesta no amor obediente e no testemunho sustentado pelo Espírito.",
+        "summary": "Jesus compara a comunhão de seus discípulos à relação orgânica entre ramos e videira. O Pai cuida da vinha; Jesus comunica a necessidade de permanecer nele e a consequência da ruptura. O discurso explica como a permanência se manifesta em amor, obediência, oração e alegria. O Mestre também prepara os seus para a oposição decorrente de sua missão, distingue essa rejeição da ignorância anterior à revelação e promete o Consolador. A união com Jesus dá origem a uma comunidade que ama e testemunha em vez de reivindicar autossuficiência.",
+        "reading_method": "Leia os versos 1–8 procurando as imagens agrícolas e sua interpretação no próprio discurso. Nos versos 9–17, associe amor e obediência; nos versos 18–25, identifique a razão da rejeição; nos versos 26–27, observe quem testemunha e de que maneira.",
+        "movements": [
+          {
+            "title": "A videira verdadeira",
+            "start": 1,
+            "end": 8,
+            "explanation": "A relação de dependência entre ramo e videira permite compreender fruto, cuidado, permanência e advertência."
+          },
+          {
+            "title": "Amor, obediência e amizade",
+            "start": 9,
+            "end": 17,
+            "explanation": "Jesus declara amor aos discípulos e os convoca a permanecer no amor, receber sua revelação e dar fruto duradouro."
+          },
+          {
+            "title": "Oposição ao Filho e aos discípulos",
+            "start": 18,
+            "end": 25,
+            "explanation": "A rejeição decorre da relação dos discípulos com Jesus e revela a gravidade da recusa da revelação divina."
+          },
+          {
+            "title": "O Espírito e as testemunhas",
+            "start": 26,
+            "end": 27,
+            "explanation": "O Consolador testemunha de Cristo e os discípulos que o acompanharam são chamados a testemunhar."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A metáfora distingue o lavrador da videira, sem insinuar inferioridade de natureza do Filho."
+          },
+          {
+            "verse": 4,
+            "insight": "A permanência é descrita reciprocamente, sobre a base da dependência vital do ramo."
+          },
+          {
+            "verse": 9,
+            "insight": "O amor do Filho antecede o chamado à permanência e à obediência."
+          },
+          {
+            "verse": 20,
+            "insight": "O dito acerca do servo retoma a relação entre Mestre e discípulo apresentada na ceia."
+          },
+          {
+            "verse": 26,
+            "insight": "O Espírito da verdade testemunha de Jesus, em ligação com o testemunho histórico dos discípulos."
+          }
+        ],
+        "biblical_theology": "Isaías 5:1–7 descreve a vinha cultivada do povo de Deus e denuncia sua injustiça. Jesus se apresenta como a videira verdadeira, sem que a figura autorize desprezo por Israel. Salmo 35:19 fornece um paralelo do ódio sem motivo citado em João 15:25. Gálatas 5:22–25 explicita o fruto do Espírito na vida cristã, e 1 João 4:9–13 relaciona o amor dos crentes à iniciativa de Deus no envio do Filho e à presença do Espírito. A leitura arminiana entende a união e a perseverança como dependentes da graça, reconhecendo a seriedade das advertências de Jesus, sem reduzir a fé a mérito.",
+        "doctrines": [
+          {
+            "title": "União com Cristo e perseverança",
+            "verse": 4,
+            "teaching": "A vida dos discípulos é sustentada por Cristo; a permanência nele não é uma conquista independente, mas a resposta contínua de fé capacitada pela graça.",
+            "limit": "A metáfora não resolve sozinha todas as discussões sobre a segurança da salvação ou o estado espiritual de cada pessoa."
+          },
+          {
+            "title": "Santificação",
+            "verse": 2,
+            "teaching": "O Pai cuida dos ramos para que produzam fruto, mostrando que a vida com Deus inclui transformação e crescimento.",
+            "limit": "Não permite identificar toda enfermidade, abuso ou perda como ação disciplinar de Deus."
+          },
+          {
+            "title": "Amor e obediência",
+            "verse": 12,
+            "teaching": "O amor revelado por Jesus fornece o padrão dos relacionamentos cristãos e se concretiza em cuidado e fidelidade.",
+            "limit": "Não exige tolerar violência nem reproduzir literalmente o sacrifício redentor único de Cristo."
+          },
+          {
+            "title": "Testemunho do Espírito",
+            "verse": 26,
+            "teaching": "O Espírito da verdade testemunha sobre Jesus, vindo do Pai e sendo enviado pelo Filho, em conexão com a missão dos discípulos.",
+            "limit": "O verso não promete que todo impulso interior ou revelação alegada seja automaticamente palavra de Deus."
+          }
+        ],
+        "interpretive_care": "Não transforme a poda em explicação automática de toda dor, a frutificação em competição espiritual ou a oração em fórmula para receber qualquer desejo. A advertência sobre os ramos merece seriedade, mas não autoriza declarar condenado alguém que atravesse depressão ou enfrente dúvidas. A hostilidade em nome de Cristo não legitima a hostilidade cristã contra judeus ou não cristãos. O ensino sobre o amor inclui limites prudentes diante de violência.",
+        "questions": [
+          "O que a relação entre ramo e videira ensina sobre o esforço humano e a graça?",
+          "Como distinguir o amor obediente da tentativa de conquistar aceitação divina ou das pessoas?",
+          "De que maneira o testemunho do Espírito e dos discípulos molda nossa resposta quando enfrentamos oposição?"
+        ],
+        "exercise": "Anote uma forma concreta de permanecer na palavra de Jesus, uma oportunidade de amar uma pessoa e uma maneira de testemunhar de Cristo com respeito. Ore sobre as três e reveja ao longo da semana, sem usar resultados como comparação com outros.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus identifica a si mesmo como videira verdadeira e o Pai como lavrador.",
+            "interpretation": "A imagem da vinha, presente em Isaías 5, recebe um centro cristológico: a fecundidade dos discípulos depende de Jesus e do cuidado do Pai.",
+            "limit": "A metáfora não ensina desigualdade de natureza entre Pai e Filho."
+          },
+          {
+            "verse": 2,
+            "observation": "O lavrador corta ramos estéreis e poda os que já produzem fruto.",
+            "interpretation": "O cuidado divino distingue ruptura e cultivo. A advertência combate esterilidade, enquanto a poda exprime transformação para maior fecundidade.",
+            "limit": "Não atribua todo sofrimento pessoal a uma poda ou punição divina."
+          },
+          {
+            "verse": 3,
+            "observation": "Jesus afirma que sua palavra já limpou os discípulos.",
+            "interpretation": "O jogo de imagens entre limpar e podar vincula a transformação à palavra recebida de Jesus, não à autossuficiência do discípulo.",
+            "limit": "O verso não estabelece perfeição moral já consumada."
+          },
+          {
+            "verse": 4,
+            "observation": "Jesus ordena permanência recíproca e compara o discípulo a um ramo dependente.",
+            "interpretation": "A união com Cristo fundamenta a fecundidade. Permanecer é uma relação contínua em que o discípulo recebe vida e responde em fé.",
+            "limit": "Não reduz comunhão a emoção ou atividade religiosa constante."
+          },
+          {
+            "verse": 5,
+            "observation": "O Mestre repete a identificação e declara a incapacidade do ramo separado.",
+            "interpretation": "A repetição desfaz a pretensão de autoproduzir fruto espiritual; a abundância nasce da relação sustentadora com Cristo.",
+            "limit": "Não nega que pessoas não cristãs pratiquem atos humanamente bons."
+          },
+          {
+            "verse": 6,
+            "observation": "O ramo que não permanece é descartado, seca e termina queimado.",
+            "interpretation": "A imagem adverte sobre a gravidade da ruptura com Jesus. A leitura arminiana acolhe a seriedade da necessidade de perseverar na fé.",
+            "limit": "Não autoriza decidir o destino eterno de uma pessoa a partir de uma crise isolada."
+          },
+          {
+            "verse": 7,
+            "observation": "A promessa de resposta à oração aparece ligada à permanência e à obediência.",
+            "interpretation": "O discípulo que recebe as palavras de Jesus é convidado a orar em comunhão com sua vontade, não a exercer domínio sobre o Pai.",
+            "limit": "Não garante todos os desejos materiais nem culpa quem não recebeu cura."
+          },
+          {
+            "verse": 8,
+            "observation": "A colheita abundante dos discípulos glorifica o Pai.",
+            "interpretation": "A finalidade do fruto é tornar reconhecível o caráter do Pai, não aumentar a fama ou a posição religiosa do discípulo.",
+            "limit": "Não mede discipulado por riqueza, popularidade ou números."
+          },
+          {
+            "verse": 9,
+            "observation": "Jesus afirma amar os discípulos segundo o amor recebido do Pai.",
+            "interpretation": "O chamado para permanecer vem depois da declaração de amor, ressaltando a iniciativa divina que sustenta a resposta de fé.",
+            "limit": "A analogia não reduz o amor trinitário a mero sentimento humano."
+          },
+          {
+            "verse": 10,
+            "observation": "A obediência aos mandamentos está ligada à permanência no amor, segundo o exemplo de Jesus.",
+            "interpretation": "O amor e a fidelidade não são concorrentes: obedecer expressa a relação recebida e imita a obediência filial de Cristo.",
+            "limit": "Não converte obediência em preço para obter previamente a graça."
+          },
+          {
+            "verse": 11,
+            "observation": "A finalidade das palavras é comunicar a alegria de Jesus aos discípulos.",
+            "interpretation": "A alegria pertence à comunhão oferecida pelo Mestre e pode sustentar o discípulo mesmo às vésperas de sofrimento.",
+            "limit": "Não promete euforia permanente ou ausência de sofrimento psíquico."
+          },
+          {
+            "verse": 12,
+            "observation": "Jesus define o amor mútuo tomando seu próprio amor como padrão.",
+            "interpretation": "O centro ético da comunidade não é simples afinidade, mas a entrega de Jesus que forma uma prática concreta de cuidado.",
+            "limit": "Não confunde amor com aceitar toda conduta do próximo."
+          },
+          {
+            "verse": 13,
+            "observation": "A entrega da vida pelos amigos é apresentada como a maior demonstração de amor.",
+            "interpretation": "À luz da hora de Jesus, o verso aponta para sua entrega singular e ilumina a disposição de servir sem buscar vantagem.",
+            "limit": "Não exige que pessoas assumam riscos imprudentes nem permaneçam sob abuso."
+          },
+          {
+            "verse": 14,
+            "observation": "Jesus relaciona a amizade dos discípulos à obediência.",
+            "interpretation": "A amizade com o Mestre não elimina sua autoridade: recebe forma concreta na confiança que responde ao seu ensino.",
+            "limit": "Não ensina que a amizade divina possa ser comprada por desempenho."
+          },
+          {
+            "verse": 15,
+            "observation": "A distinção entre escravos e amigos se baseia na comunicação do que Jesus recebeu do Pai.",
+            "interpretation": "Jesus comunica o propósito de sua missão aos seus, elevando a relação além de uma execução cega de ordens.",
+            "limit": "Não promete conhecimento exaustivo de todos os mistérios de Deus."
+          },
+          {
+            "verse": 16,
+            "observation": "Jesus declara a iniciativa de sua escolha e associa a missão a fruto duradouro e oração em seu nome.",
+            "interpretation": "A iniciativa de Cristo precede a missão dos discípulos. A escolha aqui é explicitamente orientada para ir e frutificar, e a oração se relaciona ao nome de Jesus.",
+            "limit": "Não resolve isoladamente debates sobre eleição eterna nem garante desejos desvinculados da missão."
+          },
+          {
+            "verse": 17,
+            "observation": "O mandamento de amar uns aos outros reaparece no encerramento do bloco.",
+            "interpretation": "A repetição enquadra a responsabilidade comunitária como fruto indispensável do vínculo com Jesus, não acessório opcional.",
+            "limit": "Não exige concordância ilimitada nem suprime a verdade e a justiça."
+          },
+          {
+            "verse": 18,
+            "observation": "Jesus prepara os discípulos para o ódio do mundo lembrando sua própria rejeição.",
+            "interpretation": "A oposição por causa da fidelidade ao Mestre deve ser compreendida à luz da experiência anterior de Jesus, não como surpresa absoluta.",
+            "limit": "Não faz de toda crítica ao cristão uma perseguição injusta."
+          },
+          {
+            "verse": 19,
+            "observation": "A oposição é relacionada à escolha que Jesus fez dos discípulos, tirando-os do mundo.",
+            "interpretation": "A diferença de lealdade introduz tensão com sistemas que rejeitam Jesus; pertencer a Cristo não significa deixar de viver entre pessoas.",
+            "limit": "Não autoriza isolamento social ou desprezo contra não cristãos."
+          },
+          {
+            "verse": 20,
+            "observation": "Jesus retoma o dito do servo e do senhor e menciona tanto perseguição quanto escuta.",
+            "interpretation": "O discípulo não deve esperar tratamento superior ao de seu Mestre; a possibilidade de que a palavra seja ouvida permanece aberta.",
+            "limit": "Não garante que todas as pessoas perseguirão ou aceitarão o testemunho."
+          },
+          {
+            "verse": 21,
+            "observation": "A perseguição ocorre por causa de Jesus e do desconhecimento daquele que o enviou.",
+            "interpretation": "O conflito descrito é fundamentalmente cristológico: rejeitar Jesus manifesta falha de reconhecimento de sua origem e missão.",
+            "limit": "Não transforma divergências pessoais em sinal automático de ódio a Deus."
+          },
+          {
+            "verse": 22,
+            "observation": "A vinda e a fala de Jesus tornam indesculpável o pecado de seus opositores.",
+            "interpretation": "A revelação recebida intensifica a responsabilidade pela recusa consciente do Filho; a comparação enfatiza essa culpa diante da luz dada.",
+            "limit": "Não declara humanidade sem pecado antes da encarnação."
+          },
+          {
+            "verse": 23,
+            "observation": "Jesus liga diretamente o ódio contra ele ao ódio contra o Pai.",
+            "interpretation": "A relação inseparável entre o Filho e o Pai mostra a gravidade de rejeitar a revelação dada no próprio Jesus.",
+            "limit": "Não autoriza julgar intenções interiores de toda pessoa que faça perguntas."
+          },
+          {
+            "verse": 24,
+            "observation": "As obras singulares de Jesus constituem evidência diante dos que o rejeitam.",
+            "interpretation": "A rejeição persiste apesar dos sinais vistos, expondo a seriedade da resistência diante da revelação divina em ação.",
+            "limit": "Não transforma sinais em coerção irresistível da fé nem culpa povos inteiros."
+          },
+          {
+            "verse": 25,
+            "observation": "Jesus cita a Escritura sobre o ódio sem motivo, chamando-a de Lei.",
+            "interpretation": "O lamento dos justos odiados injustamente, como em Salmo 35:19 e 69:4, encontra correspondência na rejeição de Jesus; Lei aqui abrange a Escritura citada.",
+            "limit": "Cumprimento não torna justa a hostilidade nem legitima revide."
+          },
+          {
+            "verse": 26,
+            "observation": "Jesus promete enviar do Pai o Consolador, Espírito da verdade que testemunha dele.",
+            "interpretation": "O testemunho cristão é sustentado pela ação pessoal do Espírito, que procede do Pai e é enviado pelo Filho no contexto da missão.",
+            "limit": "O verso não resolve sozinho todos os debates históricos sobre a processão eterna do Espírito."
+          },
+          {
+            "verse": 27,
+            "observation": "Os discípulos também devem testemunhar porque estiveram com Jesus desde o princípio.",
+            "interpretation": "O testemunho apostólico tem fundamento histórico na convivência com Jesus e está ligado à ação do Espírito prometido.",
+            "limit": "Os leitores posteriores dependem desse testemunho, não reivindicam ser testemunhas oculares da missão terrena."
+          }
+        ],
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "43:15",
+        "edition": "ONBV"
+      }
+    }
+  }
+]
