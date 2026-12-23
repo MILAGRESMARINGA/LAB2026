@@ -1,0 +1,1348 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 20,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco, tradicionalmente associado a Moisés; o relato não informa sua autoria individual.",
+        "audience": "Israel recebe as memórias de seus patriarcas à luz da aliança com o Senhor.",
+        "genre": "Narrativa patriarcal de conflito, confronto divino e reparação",
+        "setting": "Abraão se instala temporariamente no Neguebe e em Gerar, antes do nascimento de Isaque. O episódio retoma a tensão da identificação de Sara como irmã, já narrada em Gênesis 12."
+      },
+      "exegesis": {
+        "structure": "Versos 1–7: ameaça a Sara e intervenção divina; 8–13: confronto e explicação; 14–18: devolução, reparação e cura.",
+        "terms": [
+          {
+            "term": "Temor de Deus",
+            "explanation": "Abraão atribui aos habitantes de Gerar falta de temor, mas a reação do rei evidencia que seu juízo precipitado não descrevia toda a situação."
+          },
+          {
+            "term": "Sinceridade",
+            "explanation": "Deus reconhece a intenção de Abimeleque e o impede de consumar um pecado; inocência quanto à intenção não dispensa a devolução de Sara."
+          },
+          {
+            "term": "Profeta",
+            "explanation": "Abraão recebe essa designação no contexto da oração em favor do rei, embora seu próprio comportamento tenha provocado a crise."
+          },
+          {
+            "term": "Reparação",
+            "explanation": "A devolução de Sara e a declaração pública de sua inocência procuram reparar o dano sofrido; não tornam o ocorrido justo."
+          }
+        ]
+      },
+      "theology": "Deus preserva Sara, protege a família da promessa e confronta a conduta de Abraão por meio de outro governante. A graça não transforma a eleição em licença para enganar; restauração e oração caminham junto com responsabilidade moral.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 12,
+          "start": 10,
+          "end": 16,
+          "explanation": "A experiência anterior no Egito ilumina a repetição da estratégia de apresentar Sara como irmã diante de governantes."
+        },
+        {
+          "book_id": 1,
+          "chapter": 26,
+          "start": 7,
+          "end": 11,
+          "explanation": "Isaque repete um engano semelhante com Rebeca; Abimeleque reage para impedir que alguém contraia culpa."
+        },
+        {
+          "book_id": 49,
+          "chapter": 4,
+          "start": 25,
+          "end": 28,
+          "explanation": "A exortação apostólica à verdade, ao trabalho honesto e ao abandono do pecado contrasta com a defesa do próprio interesse por meio do engano."
+        },
+        {
+          "book_id": 59,
+          "chapter": 5,
+          "start": 16,
+          "end": 18,
+          "explanation": "A oração e a confissão de falhas aparecem ligadas à vida da comunidade, sem que o efeito da oração seja atribuído à perfeição do intercessor."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta edição: comentário de contexto IVP para Gênesis 20, em diálogo crítico com o relato e seu cenário cultural."
+        }
+      ],
+      "reflection": "A honestidade exige reconhecer não apenas se a frase contém um fato, mas se sua intenção e seus efeitos fazem o próximo compreender a verdade. A coragem de ouvir correção pode começar por alguém de fora do nosso círculo religioso.",
+      "tension": "O portador da promessa precisa de correção, enquanto o rei estrangeiro é advertido e age para reparar um erro. A história desafia a presunção de superioridade moral religiosa.",
+      "learning": "A graça divina que antecede e preserva vidas também convoca a abandonar enganos, devolver o que foi tomado e interceder pelo próximo.",
+      "applications": [
+        "Revise um relato seu que tenha ocultado fatos importantes para evitar responsabilidade; corrija-o de maneira segura e honesta.",
+        "Ao receber uma crítica justa, procure compreender o dano causado antes de defender sua imagem.",
+        "Ore por pessoas prejudicadas por decisões suas e procure reparar o dano sem pressioná-las a restaurar confiança imediatamente."
+      ],
+      "prayer": "Senhor, livra-nos de palavras usadas para manipular e do medo que nos leva a transferir riscos ao próximo. Dá-nos humildade para ouvir a correção e reparar injustiças.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:20",
+        "edition": "ONBV",
+        "thesis": "O Senhor preserva Sara e confronta o engano de Abraão, conduzindo a situação de Gerar à restituição e à intercessão.",
+        "summary": "Abraão teme por sua vida e oculta a relação conjugal com Sara; o rei de Gerar a toma. Deus adverte o rei em sonho, reconhece sua sinceridade e exige a devolução. A repreensão pública de Abraão expõe a insuficiência de uma justificativa baseada em parentesco. Sara é restituída e declarada inocente. Abraão ora, e Deus restaura a casa do rei. A fidelidade divina à promessa convive com correção e responsabilidade humana.",
+        "reading_method": "Observe quem fala, a diferença entre informação parcial e verdade comunicada e a ordem entre advertência, restituição e oração. Não confunda intervenção divina com aprovação das ações humanas.",
+        "movements": [
+          {
+            "title": "O perigo em Gerar",
+            "start": 1,
+            "end": 7,
+            "explanation": "A estratégia de Abraão ameaça Sara e a casa real, mas o Senhor intervém antes da consumação do pecado."
+          },
+          {
+            "title": "Confronto e explicações",
+            "start": 8,
+            "end": 13,
+            "explanation": "Abimeleque questiona a conduta do patriarca, que explica sua motivação e um acordo prévio sem desfazer os efeitos do engano."
+          },
+          {
+            "title": "Restituição e cura",
+            "start": 14,
+            "end": 18,
+            "explanation": "Sara é devolvida e declarada sem culpa, Abraão intercede e Deus remove a esterilidade da casa do rei."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "A declaração sobre parentesco funciona como ocultação da condição de esposa."
+          },
+          {
+            "verse": 6,
+            "insight": "Deus reconhece a sinceridade do rei e impede a consumação da ofensa."
+          },
+          {
+            "verse": 9,
+            "insight": "A repreensão ética vem do governante que Abraão havia presumido não temer a Deus."
+          },
+          {
+            "verse": 16,
+            "insight": "O relato se ocupa explicitamente da dignidade e inocência de Sara."
+          },
+          {
+            "verse": 17,
+            "insight": "A eficácia da intercessão é atribuída ao Deus que cura."
+          }
+        ],
+        "biblical_theology": "Na linha da aliança, Gênesis 20 protege a continuidade da história que levará a Isaque. A graça de Deus precede a resposta humana, impede um dano e chama à restituição; a leitura arminiana distingue essa intervenção concreta da tese de que toda resposta de fé seja irresistivelmente produzida. À luz de Cristo, o povo chamado pela graça é responsável por uma vida verdadeira e reconciliadora.",
+        "doctrines": [
+          {
+            "title": "Providência",
+            "verse": 6,
+            "teaching": "A ação preventiva do Senhor protege Sara sem fazer da conduta de Abraão um exemplo a seguir.",
+            "limit": "Não se deduz daqui que todo risco será impedido por Deus em todos os contextos."
+          },
+          {
+            "title": "Verdade e santidade",
+            "verse": 9,
+            "teaching": "O chamado de Deus não isenta Abraão de uma avaliação moral nem de ouvir a repreensão legítima de um estrangeiro.",
+            "limit": "O episódio não torna todo juízo de autoridades humanas infalível."
+          },
+          {
+            "title": "Intercessão",
+            "verse": 17,
+            "teaching": "O Senhor responde à oração do profeta e restaura a casa de Abimeleque, depois que Sara é devolvida.",
+            "limit": "Oração por cura não é garantia mecânica de fecundidade."
+          }
+        ],
+        "interpretive_care": "Sara não deve ser culpabilizada pela estratégia conjugal que a expôs. O costume de um patriarca não se converte em regra moral sobre matrimônio entre parentes; tampouco a esterilidade atual autoriza identificar um pecado específico como sua causa. A reparação narrada não compra o direito de ferir ninguém.",
+        "questions": [
+          "Por que dizer um fato parcial pode ser uma forma de enganar?",
+          "Que contraste os versos 6 e 9 produzem com o pressuposto de Abraão no verso 11?",
+          "Como restituição, dignidade de Sara e oração aparecem ligadas no desfecho?"
+        ],
+        "exercise": "Faça três colunas: riscos criados, intervenções de Deus e atitudes humanas de reparação. Releia os versos 2, 6, 9, 16 e 17 e anote como cada um contribui para a sequência.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Abraão muda-se para o Neguebe e habita também em Gerar.",
+            "interpretation": "O deslocamento coloca a família da promessa em contato com uma autoridade política estrangeira.",
+            "limit": "O verso não condena a migração."
+          },
+          {
+            "verse": 2,
+            "observation": "Abraão apresenta Sara como irmã e o rei manda buscá-la.",
+            "interpretation": "Ocultar a condição conjugal transfere a Sara e aos moradores de Gerar o risco que Abraão deseja evitar.",
+            "limit": "O parentesco não justifica a ocultação."
+          },
+          {
+            "verse": 3,
+            "observation": "Deus aparece em sonho e adverte Abimeleque de morte.",
+            "interpretation": "A advertência declara que o casamento de Sara deve ser respeitado e abre caminho para impedir a consumação do dano.",
+            "limit": "Não torna todo sonho uma revelação."
+          },
+          {
+            "verse": 4,
+            "observation": "O rei não havia tocado em Sara e apela à inocência.",
+            "interpretation": "A narrativa diferencia o que ocorreu da ofensa conjugal consumada e registra a objeção do rei ao juízo.",
+            "limit": "Não elimina a necessidade de devolução."
+          },
+          {
+            "verse": 5,
+            "observation": "Abimeleque recorda as declarações de Abraão e Sara.",
+            "interpretation": "O rei explica que agiu baseado nas informações recebidas, não numa intenção deliberada de tomar a esposa alheia.",
+            "limit": "Não atribui responsabilidade igual a Sara."
+          },
+          {
+            "verse": 6,
+            "observation": "Deus reconhece a sinceridade e diz ter impedido o pecado.",
+            "interpretation": "A intenção do rei é considerada, mas é a proteção providencial de Deus que impede o ato contra Sara.",
+            "limit": "Não generaliza uma intervenção irresistível."
+          },
+          {
+            "verse": 7,
+            "observation": "Deus ordena a devolução de Sara e anuncia a oração de Abraão.",
+            "interpretation": "A advertência exige resposta concreta; ser profeta não livra Abraão da responsabilidade pelo conflito ocorrido.",
+            "limit": "Não confere imunidade moral ao profeta."
+          },
+          {
+            "verse": 8,
+            "observation": "O rei reúne seu pessoal pela manhã e todos temem.",
+            "interpretation": "A crise passa a ser conhecida pela corte, que percebe a seriedade do aviso recebido em sonho.",
+            "limit": "Não prova conversão de toda a corte."
+          },
+          {
+            "verse": 9,
+            "observation": "Abimeleque repreende Abraão pelo mal que poderia resultar.",
+            "interpretation": "A voz de fora da família da aliança expõe o alcance comunitário de uma decisão tomada por autoproteção.",
+            "limit": "Autoridade humana não é sempre justa."
+          },
+          {
+            "verse": 10,
+            "observation": "O rei pergunta qual foi a motivação de Abraão.",
+            "interpretation": "Além de denunciar a conduta, o rei inquire sobre sua origem, criando espaço para que o patriarca responda.",
+            "limit": "Explicar não equivale a absolver."
+          },
+          {
+            "verse": 11,
+            "observation": "Abraão revela o medo de ser morto por causa de Sara.",
+            "interpretation": "Sua suposição sobre a falta de temor de Deus no local é questionada pela atitude responsável de Abimeleque.",
+            "limit": "Não condena a cautela em risco real."
+          },
+          {
+            "verse": 12,
+            "observation": "Abraão esclarece o parentesco pelo lado paterno.",
+            "interpretation": "A afirmação contém informação factual segundo sua explicação, mas não desfaz a ocultação do casamento.",
+            "limit": "Não estabelece norma conjugal atual."
+          },
+          {
+            "verse": 13,
+            "observation": "Abraão relata a estratégia combinada durante as viagens.",
+            "interpretation": "O engano é apresentado como procedimento premeditado de segurança, não apenas reação espontânea a Gerar.",
+            "limit": "Não permite presumir consentimento livre de Sara."
+          },
+          {
+            "verse": 14,
+            "observation": "O rei oferece presentes a Abraão e devolve Sara.",
+            "interpretation": "A resposta de Abimeleque realiza a exigência central da advertência divina, com bens acrescentados.",
+            "limit": "Presentes não legitimam o dano."
+          },
+          {
+            "verse": 15,
+            "observation": "Abimeleque oferece liberdade para Abraão escolher onde morar.",
+            "interpretation": "A hospitalidade do rei contrasta com o receio inicial do patriarca de encontrar hostilidade generalizada.",
+            "limit": "Não implica cessão irrestrita de soberania."
+          },
+          {
+            "verse": 16,
+            "observation": "O rei se dirige a Sara e declara sua inocência pública.",
+            "interpretation": "A reparação inclui reconhecimento de sua dignidade perante os demais, além da restituição ao marido.",
+            "limit": "Prata não compra perdão ou silêncio."
+          },
+          {
+            "verse": 17,
+            "observation": "Abraão ora; Deus cura o rei, sua mulher e suas servas.",
+            "interpretation": "A restauração vem do Senhor em resposta à intercessão, sem ocultar a falha anterior de Abraão.",
+            "limit": "Não promete cura em todo caso."
+          },
+          {
+            "verse": 18,
+            "observation": "O narrador relaciona a esterilidade à situação de Sara.",
+            "interpretation": "O episódio recebe uma explicação particular da ação divina e encerra a ameaça que recaíra sobre a casa real.",
+            "limit": "Não diagnostica infertilidade contemporânea pelo pecado."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 1,
+    "chapter_number": 21,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco, tradicionalmente associado a Moisés; o relato não informa sua autoria individual.",
+        "audience": "Israel recebe as memórias de seus patriarcas à luz da aliança com o Senhor.",
+        "genre": "Narrativa patriarcal de nascimento, deserto e pacto entre moradores",
+        "setting": "O nascimento de Isaque cumpre a promessa reiterada nos capítulos 17–18. Depois, Hagar e Ismael enfrentam a separação familiar no deserto de Berseba; o relato termina com o acordo pelo poço e a adoração de Abraão."
+      },
+      "exegesis": {
+        "structure": "Versos 1–8: nascimento e alegria; 9–14: conflito de herança e separação; 15–21: socorro no deserto; 22–34: acordo em Berseba e adoração.",
+        "terms": [
+          {
+            "term": "Isaque",
+            "explanation": "O nome do filho prometido aparece associado narrativamente ao riso de Sara, que agora tem motivo para alegria compartilhada."
+          },
+          {
+            "term": "Herança",
+            "explanation": "Sara reivindica para Isaque uma posição exclusiva na casa; Deus distingue a linha da promessa sem negar a descendência de Ismael."
+          },
+          {
+            "term": "Deserto",
+            "explanation": "A falta de água expõe a vulnerabilidade de Hagar e Ismael e oferece o cenário para a intervenção divina."
+          },
+          {
+            "term": "Juramento",
+            "explanation": "Abraão e Abimeleque firmam uma obrigação pública de honestidade, reciprocidade e reconhecimento do poço."
+          },
+          {
+            "term": "Deus Eterno",
+            "explanation": "O título aparece na adoração de Abraão em Berseba, após a formalização do acordo."
+          }
+        ]
+      },
+      "theology": "O Senhor é fiel à promessa feita a Sara e Abraão, sem abandonar Ismael e Hagar. A bênção da aliança não justifica desprezo social. A fé em Deus inclui relações de paz, honestidade e respeito a compromissos com outras comunidades.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 17,
+          "start": 15,
+          "end": 21,
+          "explanation": "O anúncio anterior nomeia Isaque como filho da aliança e promete também bênção e multiplicação a Ismael."
+        },
+        {
+          "book_id": 1,
+          "chapter": 16,
+          "start": 7,
+          "end": 13,
+          "explanation": "O primeiro episódio de Hagar no deserto já apresenta Deus ouvindo sua aflição e anunciando o futuro de seu filho."
+        },
+        {
+          "book_id": 45,
+          "chapter": 9,
+          "start": 6,
+          "end": 9,
+          "explanation": "Paulo retoma Isaque no argumento de que a promessa divina não se reduz à descendência natural; o foco é o propósito de Deus."
+        },
+        {
+          "book_id": 48,
+          "chapter": 4,
+          "start": 21,
+          "end": 28,
+          "explanation": "Paulo usa Sara e Hagar numa argumentação figurativa sobre liberdade e promessa; não autoriza desprezo por povos ou pessoas descendentes de Ismael."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta edição: comentário de contexto IVP para Gênesis 21, em diálogo crítico com o relato e seu cenário cultural."
+        }
+      ],
+      "reflection": "O Deus que cumpre uma promessa particular também ouve o desamparo de quem não ocupa o centro daquela promessa. Quem lê como comunidade cristã deve resistir ao impulso de tratar o próximo vulnerável como obstáculo ao próprio bem.",
+      "tension": "A festa familiar antecede uma ruptura dolorosa. O Senhor distingue a linha da promessa, mas escuta o menino ameaçado e concede caminho de vida.",
+      "learning": "A promessa é iniciativa graciosa do Senhor e pede confiança obediente; relações familiares e comunitárias exigem cuidado dos vulneráveis, verdade e compromissos de paz.",
+      "applications": [
+        "Celebre uma alegria concreta com gratidão sem comparar sua experiência com a de quem sofre.",
+        "Identifique uma pessoa vulnerável em sua comunidade e ofereça ajuda prática que respeite sua vontade e segurança.",
+        "Ao resolver um desacordo, documente o que foi combinado e procure uma solução honesta sem esconder a queixa real."
+      ],
+      "prayer": "Deus eterno, ensina-nos a celebrar tua fidelidade sem desprezar quem sofre. Abre nossos olhos para necessidades concretas e guia-nos a compromissos de justiça e paz.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:21",
+        "edition": "ONBV",
+        "thesis": "Deus cumpre a promessa de Isaque, ouve Ismael no deserto e acompanha Abraão na construção de relações de paz.",
+        "summary": "Sara dá à luz Isaque no tempo anunciado e transforma a surpresa em alegria. Um conflito sobre o filho de Hagar e a herança leva à separação da casa de Abraão. No deserto, a mãe enfrenta o fim de seus recursos, mas Deus ouve o menino, reafirma sua promessa e mostra um poço de água. Mais tarde, Abimeleque procura um acordo de não engano com Abraão, que apresenta sua queixa sobre outro poço. O pacto se firma em Berseba, onde Abraão invoca o Deus eterno.",
+        "reading_method": "Leia as três partes sem reduzir Ismael a um símbolo: observe a promessa a Isaque, a voz de Sara, a experiência de Hagar e a resposta de Deus. Compare os dois episódios de água sem fundi-los.",
+        "movements": [
+          {
+            "title": "Promessa cumprida",
+            "start": 1,
+            "end": 8,
+            "explanation": "O nascimento esperado e a celebração familiar expressam a fidelidade divina ao que fora anunciado."
+          },
+          {
+            "title": "Separação dolorosa",
+            "start": 9,
+            "end": 14,
+            "explanation": "O conflito sobre o futuro da casa conduz ao afastamento de Hagar e Ismael e exige distinguir promessa de desprezo."
+          },
+          {
+            "title": "Cuidado no deserto",
+            "start": 15,
+            "end": 21,
+            "explanation": "A falta de água expõe os dois ao perigo, mas Deus ouve o menino e provê socorro e futuro."
+          },
+          {
+            "title": "Paz em Berseba",
+            "start": 22,
+            "end": 34,
+            "explanation": "O acordo de não engano inclui uma disputa concreta sobre água e termina com o culto de Abraão ao Deus eterno."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "O narrador vincula diretamente o nascimento à palavra anterior do Senhor."
+          },
+          {
+            "verse": 13,
+            "insight": "A bênção anunciada para Ismael não é cancelada pela eleição de Isaque."
+          },
+          {
+            "verse": 17,
+            "insight": "O clamor de Ismael é ouvido longe da casa de Abraão."
+          },
+          {
+            "verse": 25,
+            "insight": "A negociação de paz não exige omitir a disputa pelo poço."
+          },
+          {
+            "verse": 33,
+            "insight": "A invocação do Deus eterno sucede ao compromisso público entre os dois líderes."
+          }
+        ],
+        "biblical_theology": "Isaque participa de uma promessa que, na leitura cristã, conduz à bênção das nações em Cristo. A leitura apostólica distingue graça e mera descendência, sem converter Hagar ou Ismael em inimigos étnicos. A perspectiva arminiana reconhece a prioridade do favor divino e a resposta de fé sem deduzir da eleição para uma função histórica o destino eterno de cada indivíduo.",
+        "doctrines": [
+          {
+            "title": "Promessa e providência",
+            "verse": 1,
+            "teaching": "A palavra divina sobre Sara se cumpre no tempo anunciado, independentemente da impossibilidade humana descrita anteriormente.",
+            "limit": "Não promete uma gestação a cada pessoa que ora."
+          },
+          {
+            "title": "Misericórdia",
+            "verse": 17,
+            "teaching": "O Senhor ouve Ismael e atende Hagar fora da residência de Abraão, reafirmando a bênção que lhe anunciara.",
+            "limit": "Não legitima abandono infantil nem converte o socorro em técnica."
+          },
+          {
+            "title": "Paz responsável",
+            "verse": 25,
+            "teaching": "Abraão expressa a queixa real enquanto constrói um pacto que impede novos enganos entre as comunidades.",
+            "limit": "Buscar paz não exige renunciar à proteção contra abuso."
+          }
+        ],
+        "interpretive_care": "A separação de Hagar e Ismael constitui situação particular da narrativa da aliança, não autorização para expulsar filhos ou abandonar pessoas vulneráveis. O texto distingue a promessa por Isaque do cuidado de Deus por Ismael; aplicações cristãs não devem converter a leitura figurativa de Gálatas 4 em ataque a religiões, etnias ou famílias contemporâneas.",
+        "questions": [
+          "O que o contraste entre a festa e o deserto revela sobre a complexidade daquela família?",
+          "Como os versos 12–13 e 17–19 distinguem linha da promessa e cuidado divino?",
+          "Por que o acordo de Berseba une honestidade, queixa legítima e compromisso de paz?"
+        ],
+        "exercise": "Faça uma linha do tempo com quatro cenas: nascimento, separação, socorro e pacto. Para cada cena, identifique uma palavra ou ação divina e uma resposta humana, sem transformar as decisões antigas em normas automáticas.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor visita Sara e cumpre o que prometera.",
+            "interpretation": "O nascimento é interpretado desde o começo como fidelidade de Deus à palavra anunciada anteriormente.",
+            "limit": "Não estabelece garantia generalizada de gravidez."
+          },
+          {
+            "verse": 2,
+            "observation": "Sara dá à luz na velhice no prazo indicado.",
+            "interpretation": "A precisão temporal sublinha a relação entre a promessa específica e seu cumprimento na história da aliança.",
+            "limit": "Não anuncia datas para milagres atuais."
+          },
+          {
+            "verse": 3,
+            "observation": "Abraão dá ao filho o nome de Isaque.",
+            "interpretation": "A nomeação obedece à palavra que Deus lhe dera em Gênesis 17 e marca a identidade do filho prometido.",
+            "limit": "O nome não tem poder automático."
+          },
+          {
+            "verse": 4,
+            "observation": "Abraão circuncida Isaque no oitavo dia.",
+            "interpretation": "O pai responde ao nascimento com o sinal da aliança já ordenado, vinculando dádiva e obediência.",
+            "limit": "Não obriga cristãos a esse rito."
+          },
+          {
+            "verse": 5,
+            "observation": "Abraão tinha cem anos quando Isaque nasceu.",
+            "interpretation": "A idade reforça a improbabilidade natural já destacada e confirma o longo caminho de espera do patriarca.",
+            "limit": "Não é receita de longevidade."
+          },
+          {
+            "verse": 6,
+            "observation": "Sara atribui a Deus seu riso e prevê alegria partilhada.",
+            "interpretation": "A experiência que despertara incredulidade torna-se testemunho alegre da palavra cumprida diante dos demais.",
+            "limit": "Não exige alegria fingida no sofrimento."
+          },
+          {
+            "verse": 7,
+            "observation": "Sara expressa surpresa por amamentar na velhice.",
+            "interpretation": "Ela dá voz à dimensão corporal e pessoal de um acontecimento que ultrapassava expectativas ordinárias.",
+            "limit": "Não mede o valor feminino pela maternidade."
+          },
+          {
+            "verse": 8,
+            "observation": "Abraão promove festa após o desmame de Isaque.",
+            "interpretation": "A narrativa mostra a alegria familiar prolongada até uma transição importante na vida da criança.",
+            "limit": "Não fixa idade ou ritual universal."
+          },
+          {
+            "verse": 9,
+            "observation": "Sara observa que Ismael caçoa de Isaque.",
+            "interpretation": "A festa é seguida de tensão entre os filhos, mas a frase não descreve todos os detalhes da conduta.",
+            "limit": "Não autoriza demonizar crianças ou povos."
+          },
+          {
+            "verse": 10,
+            "observation": "Sara pede que Hagar e Ismael saiam por questão de herança.",
+            "interpretation": "Sua declaração expõe a disputa pela posição e pelo futuro dos filhos numa casa marcada pela desigualdade.",
+            "limit": "Não transforma expulsão em regra familiar."
+          },
+          {
+            "verse": 11,
+            "observation": "Abraão fica perturbado porque Ismael é seu filho.",
+            "interpretation": "Seu vínculo paterno permanece relevante apesar da promessa que se cumpriu por meio de outro filho.",
+            "limit": "Não prova ausência de responsabilidade dele."
+          },
+          {
+            "verse": 12,
+            "observation": "Deus manda atender Sara e distingue a promessa por Isaque.",
+            "interpretation": "O Senhor determina por qual descendência cumprirá a palavra, no contexto desta história particular da aliança.",
+            "limit": "Não autoriza abandonar crianças hoje."
+          },
+          {
+            "verse": 13,
+            "observation": "Deus promete fazer de Ismael uma grande nação.",
+            "interpretation": "A escolha de Isaque não equivale ao cancelamento de toda bênção sobre Ismael, também filho de Abraão.",
+            "limit": "Não determina salvação individual por linhagem."
+          },
+          {
+            "verse": 14,
+            "observation": "Abraão fornece pão e água e despede Hagar com Ismael.",
+            "interpretation": "A separação deixa mãe e filho vulneráveis em meio às limitações materiais do caminho pelo deserto.",
+            "limit": "Não exemplifica assistência parental suficiente hoje."
+          },
+          {
+            "verse": 15,
+            "observation": "A água acaba e Hagar coloca o filho sob um arbusto.",
+            "interpretation": "O esgotamento dos recursos torna concreta a ameaça à vida, e a mãe busca algum abrigo para o filho.",
+            "limit": "Não sugere renúncia ao dever de cuidar."
+          },
+          {
+            "verse": 16,
+            "observation": "Hagar se afasta para não presenciar a morte do filho e chora.",
+            "interpretation": "O sofrimento da mãe é narrado como realidade grave, não como um defeito espiritual a ser ridicularizado.",
+            "limit": "Não julga mães sob crise."
+          },
+          {
+            "verse": 17,
+            "observation": "Deus ouve o menino e o anjo chama Hagar.",
+            "interpretation": "O socorro surge quando a família está longe da casa patriarcal, pois Deus não limita seu cuidado àquele lar.",
+            "limit": "Não garante alívio imediato em todo sofrimento."
+          },
+          {
+            "verse": 18,
+            "observation": "O mensageiro ordena que Hagar levante e segure o filho.",
+            "interpretation": "A reafirmação da promessa de futuro encoraja a mãe a retomar uma ação concreta de proteção.",
+            "limit": "Não transforma promessa em dispensa de cuidado."
+          },
+          {
+            "verse": 19,
+            "observation": "Deus abre os olhos de Hagar para um poço.",
+            "interpretation": "Ela identifica a provisão, enche o recipiente e dá água ao filho, respondendo ativamente ao socorro.",
+            "limit": "Não afirma inexistência anterior do poço."
+          },
+          {
+            "verse": 20,
+            "observation": "Deus abençoa Ismael, que cresce e vive no deserto.",
+            "interpretation": "A continuidade de sua vida confirma que o menino separado não foi esquecido pelo Senhor.",
+            "limit": "A ocupação dele não constitui norma."
+          },
+          {
+            "verse": 21,
+            "observation": "Ismael vive em Parã e Hagar arranja seu casamento.",
+            "interpretation": "A mãe egípcia continua participando da construção de seu futuro familiar depois da crise.",
+            "limit": "Não institui matrimônio sem consentimento."
+          },
+          {
+            "verse": 22,
+            "observation": "Abimeleque e Ficol reconhecem que Deus acompanha Abraão.",
+            "interpretation": "A percepção dos estrangeiros motiva uma negociação pública, sem exigir que se integrem à família da aliança.",
+            "limit": "Não prova que toda ação de Abraão era justa."
+          },
+          {
+            "verse": 23,
+            "observation": "Abimeleque pede juramento de honestidade e reciprocidade.",
+            "interpretation": "O encontro trata da confiabilidade das relações entre moradores e seus descendentes, especialmente após o conflito anterior.",
+            "limit": "Não torna todo juramento automaticamente válido."
+          },
+          {
+            "verse": 24,
+            "observation": "Abraão concorda explicitamente com o juramento proposto.",
+            "interpretation": "A palavra de compromisso cria uma responsabilidade ética diante de quem lhe ofereceu hospitalidade.",
+            "limit": "Não substitui a prática da honestidade."
+          },
+          {
+            "verse": 25,
+            "observation": "Abraão reclama de um poço tomado pelos servos do rei.",
+            "interpretation": "A disposição para paz permite tratar uma injustiça concreta, em vez de escondê-la em nome do acordo.",
+            "limit": "Não recomenda confronto inseguro."
+          },
+          {
+            "verse": 26,
+            "observation": "Abimeleque declara que desconhecia o fato até aquele dia.",
+            "interpretation": "A resposta mostra que a queixa fornece ao governante informação que ele diz não ter recebido antes.",
+            "limit": "Não verifica suas intenções interiores."
+          },
+          {
+            "verse": 27,
+            "observation": "Abraão oferece ovelhas e bois para firmar o acordo.",
+            "interpretation": "A troca de bens acompanha a formalização pública de uma relação que inclui compromisso de paz.",
+            "limit": "Não compra proteção divina."
+          },
+          {
+            "verse": 28,
+            "observation": "Abraão separa sete ovelhas de seu rebanho.",
+            "interpretation": "A ação distinta prepara um testemunho específico sobre o poço que será explicado ao rei.",
+            "limit": "O número não constitui fórmula espiritual."
+          },
+          {
+            "verse": 29,
+            "observation": "Abimeleque pergunta a razão daquela separação.",
+            "interpretation": "O diálogo esclarece o significado de um gesto cuja finalidade não era evidente para ambas as partes.",
+            "limit": "Não confere sentido místico ao gesto."
+          },
+          {
+            "verse": 30,
+            "observation": "Abraão explica que as sete ovelhas testemunham sua escavação.",
+            "interpretation": "A transação torna explícita a reivindicação sobre o poço, protegendo a memória do compromisso feito.",
+            "limit": "Não estabelece direito atual sobre territórios."
+          },
+          {
+            "verse": 31,
+            "observation": "O lugar recebe o nome Berseba por causa do juramento.",
+            "interpretation": "A memória geográfica associa o acordo praticado pelos dois líderes ao lugar em que ocorreu.",
+            "limit": "Não exige que todo pacto nomeie um lugar."
+          },
+          {
+            "verse": 32,
+            "observation": "Após o acordo, Abimeleque e Ficol regressam ao seu território.",
+            "interpretation": "O encerramento do encontro registra a separação pacífica dos negociadores depois do compromisso assumido.",
+            "limit": "Não prova ausência definitiva de conflitos."
+          },
+          {
+            "verse": 33,
+            "observation": "Abraão planta uma tamargueira e invoca o Deus eterno.",
+            "interpretation": "A adoração do Senhor sucede aos atos públicos de convivência, ligando vida material e devoção sem confundi-las.",
+            "limit": "A árvore não é objeto de culto obrigatório."
+          },
+          {
+            "verse": 34,
+            "observation": "Abraão permanece muito tempo na terra dos filisteus.",
+            "interpretation": "O cumprimento da promessa inicial convive com longa residência fora de plena posse da terra anunciada.",
+            "limit": "Não sustenta reivindicações políticas contemporâneas."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 12,
+    "study": {
+      "literary_context": {
+        "author": "O título musical do Salmo 12 atribui a composição a Davi e a destina ao mestre de música. A expressão musical traduzida na ONBV como em oitava não permite reconstruir com segurança a execução original. Nenhum episódio específico da vida de Davi é identificado.",
+        "audience": "Uma comunidade que experimenta o enfraquecimento da confiança nas relações humanas tem neste poema uma oração coletiva de socorro. As formas plurais nos versos 1 e 7 fazem ouvir a aflição e a esperança compartilhadas.",
+        "genre": "Lamento comunitário com oráculo divino e confissão de confiança",
+        "setting": "A sociedade descrita pelo poeta valoriza a capacidade de manipular pessoas mediante palavras, enquanto os pobres sofrem. O contraste central não é entre pessoas eloquentes e pessoas silenciosas, mas entre uma fala usada para dominar e a palavra fiel do Senhor, que anuncia socorro."
+      },
+      "exegesis": {
+        "structure": "Os versos 1–2 apresentam o pedido inicial e a deterioração da sinceridade. Os versos 3–4 anunciam o fim da arrogância e expõem a pretensão de autonomia dos manipuladores. O verso 5 introduz a resposta do Senhor ao sofrimento dos oprimidos. Os versos 6–7 celebram a confiabilidade de sua promessa e o verso 8 volta ao cenário presente, em que a falta de caráter ainda recebe aprovação.",
+        "terms": [
+          {
+            "term": "Fiéis e sinceros",
+            "explanation": "As qualidades perdidas no primeiro verso dizem respeito à integridade nas relações, não à ausência absoluta de pecadores ou à capacidade humana de salvar a si mesma. A queixa do poeta dramatiza a gravidade da crise moral."
+          },
+          {
+            "term": "Lábios e coração",
+            "explanation": "A fala e a intenção interior aparecem juntas no verso 2. A tradição hebraica descreve o coração dividido por meio de uma expressão idiomática de duplicidade, representada na ONBV pela imagem do coração fingido. A comunicação manipuladora revela uma relação rompida entre o que se diz e o que se pretende."
+          },
+          {
+            "term": "Pobres e necessitados",
+            "explanation": "São pessoas expostas à exploração, cujo gemido motiva a promessa de intervenção divina. O poema não deixa a sinceridade no plano de mera cortesia: a mentira produz consequências sobre quem tem menos recursos para defender-se."
+          },
+          {
+            "term": "Prata refinada sete vezes",
+            "explanation": "A comparação do verso 6 utiliza a metalurgia para afirmar a pureza e a confiabilidade da palavra de Deus. O refinamento reiterado intensifica a ideia de que nada nela corresponde à falsidade dos lábios humanos. Não quer dizer que a palavra divina tenha precisado ser corrigida para alcançar perfeição."
+          }
+        ]
+      },
+      "theology": "O Senhor não participa da duplicidade humana. Sua palavra corresponde ao seu caráter santo e fiel, e sua ação anunciada responde à exploração dos fracos. A leitura cristã reconhece nesta fidelidade a coerência da revelação divina, plenamente manifesta em Jesus Cristo, e encontra no Espírito Santo a força para responder à graça mediante verdade, arrependimento e cuidado com o próximo. A esperança neste Deus não torna desnecessárias a denúncia responsável da injustiça, a prudência ou a reparação do dano.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 3,
+          "start": 7,
+          "end": 10,
+          "explanation": "O Senhor declara que viu a opressão de Israel, ouviu seu clamor e desceu para libertá-lo; chama Moisés para participar da missão. Esta ação oferece um paralelo ao Salmo 12:5, em que o sofrimento dos necessitados encontra resposta em Deus. O salmo não identifica sua crise com o Egito."
+        },
+        {
+          "book_id": 23,
+          "chapter": 55,
+          "start": 10,
+          "end": 11,
+          "explanation": "Isaías compara a palavra divina à chuva que realiza seu propósito na terra. A passagem amplia o tema do Salmo 12:6: o Senhor não emprega palavras vazias nem promete com a duplicidade dos homens."
+        },
+        {
+          "book_id": 59,
+          "chapter": 3,
+          "start": 5,
+          "end": 10,
+          "explanation": "Tiago mostra o alcance destrutivo de uma fala aparentemente pequena e a incoerência de bendizer a Deus enquanto se amaldiçoa o próximo feito à sua imagem. O contraste ilumina o perigo dos lábios que o salmo denuncia."
+        },
+        {
+          "book_id": 49,
+          "chapter": 4,
+          "start": 25,
+          "end": 29,
+          "explanation": "Paulo liga verdade, domínio da ira, trabalho honesto, generosidade e fala edificante à vida dos membros de um mesmo corpo. A resposta cristã ao ambiente de falsidade denunciado no salmo passa pela reconstrução concreta dessas relações."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente nesta exposição: o comentário de contexto do Antigo Testamento pode apoiar o estudo dos títulos musicais dos Salmos e das imagens de purificação de metais. A leitura específica aqui se baseia no texto bíblico ONBV e não atribui conclusões sobre sua composição a essa obra."
+        }
+      ],
+      "reflection": "Uma palavra convincente nem sempre é uma palavra verdadeira. Quando a falsidade recebe elogios, a pessoa íntegra pode sentir que não existe lugar para ela. O salmo não manda fingir que isso é normal; permite orar, reconhecer o dano e distinguir o poder persuasivo dos homens da fidelidade do Senhor. A esperança nasce do caráter divino, não da quantidade de pessoas que aprovam uma mentira.",
+      "tension": "Deus anuncia que agirá em favor dos pobres, e o povo manifesta certeza da sua proteção. No entanto, a última linha ainda descreve um ambiente que promove a falta de caráter. Confessar a promessa divina não exige negar as contradições que persistem no presente.",
+      "learning": "As palavras não são moralmente neutras, sobretudo quando ocultam intenções e favorecem exploração. A confiança na palavra fiel de Deus chama seu povo a falar com verdade, ouvir os vulneráveis e reparar injustiças em vez de copiar os recursos dos manipuladores.",
+      "applications": [
+        "Revise uma mensagem, contrato ou conversa em que escolher palavras ambíguas poderia ocultar uma informação importante. Prefira uma comunicação clara que permita ao próximo fazer uma escolha informada.",
+        "Antes de compartilhar uma denúncia, confira as informações e distinga fatos de suspeitas. Proteja a identidade e a segurança das pessoas envolvidas e recorra aos canais responsáveis quando houver sinais de exploração.",
+        "Se você tiver ferido alguém mediante exagero, bajulação ou engano, reconheça a responsabilidade e procure corrigir a informação e o dano na medida do possível. Peça ao Espírito Santo que renove suas intenções."
+      ],
+      "prayer": "Senhor, tua palavra é pura e verdadeira quando tantas vozes tentam manipular meus julgamentos. Ouve os que sofrem sem poder defender-se. Purifica minhas intenções, guarda minha língua e concede-me coragem para agir com honestidade e proteger o próximo. Sustenta minha confiança em ti mesmo quando a mentira parece vencer.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:12",
+        "edition": "ONBV",
+        "thesis": "Em uma sociedade que transforma a fala em instrumento de exploração, a palavra pura do Senhor responde ao clamor dos necessitados e fundamenta a esperança de viver com integridade.",
+        "summary": "O Salmo 12 começa com o clamor de uma comunidade que já não sabe em quem confiar. A mentira e os elogios manipuladores não são retratados como defeitos superficiais: quem os pratica reivindica o direito de controlar os acontecimentos por meio da própria fala. A resposta de Deus, no verso 5, confronta essa pretensão. É ele quem toma a iniciativa a favor dos que sofrem. O contraste entre as duas espécies de palavra se torna explícito no verso 6: a palavra do Senhor é comparada à prata refinada, em oposição à linguagem de pessoas com coração fingido. A comunidade responde confessando a proteção divina, mas o último verso conserva a referência ao mundo que a cerca. Fé madura é capaz de sustentar essa confiança sem transformar o sofrimento atual em aparência nem concluir que as promessas de Deus dependem da aprovação social.",
+        "reading_method": "Sublinhe as expressões ligadas à fala nos versos 2–4 e identifique seu efeito sobre o próximo. Leia então o verso 5 como mudança de voz: o Senhor toma a palavra. Compare a promessa divina com a fala humana dos versos anteriores. Por fim, coloque lado a lado a certeza do verso 7 e a situação ainda descrita no verso 8.",
+        "movements": [
+          {
+            "title": "Crise da sinceridade",
+            "start": 1,
+            "end": 2,
+            "explanation": "O pedido de salvação expõe a fragilidade da confiança comunitária quando o engano invade as relações e palavras aparentemente amigáveis ocultam intenções contrárias."
+          },
+          {
+            "title": "Palavras usadas para dominar",
+            "start": 3,
+            "end": 4,
+            "explanation": "O juízo anunciado desmascara a arrogância de quem confunde a capacidade de persuadir com liberdade absoluta de responsabilidade diante do Senhor e do próximo."
+          },
+          {
+            "title": "A resposta fiel do Senhor",
+            "start": 5,
+            "end": 6,
+            "explanation": "O Senhor se compromete com a causa dos necessitados. A imagem da prata refinada confirma a qualidade de sua promessa e estabelece um contraste decisivo com a falsidade humana."
+          },
+          {
+            "title": "Confiança em meio ao mal persistente",
+            "start": 7,
+            "end": 8,
+            "explanation": "A esperança confessada não cancela a percepção da realidade: Deus é protetor mesmo quando a cultura que exalta a falta de caráter continua oferecendo resistência à justiça."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A oração começa no plural: a crise de confiança não se limita à frustração particular de uma pessoa, pois afeta a vida comum."
+          },
+          {
+            "verse": 4,
+            "insight": "A própria fala dos arrogantes explicita o pressuposto moral do conflito: acreditam que suas palavras não estão sujeitas a nenhuma autoridade."
+          },
+          {
+            "verse": 5,
+            "insight": "A voz divina interrompe a fala da arrogância humana e apresenta a dor dos vulneráveis como motivo da intervenção anunciada."
+          },
+          {
+            "verse": 6,
+            "insight": "A pureza da palavra divina é ilustrada imediatamente após a promessa de socorro, ressaltando a confiabilidade dessa promessa concreta."
+          },
+          {
+            "verse": 8,
+            "insight": "A conclusão conserva o diagnóstico da injustiça social, ainda que a comunidade já tenha afirmado a fidelidade protetora do Senhor."
+          }
+        ],
+        "biblical_theology": "Êxodo 3:7–10 mostra o Senhor ouvindo a aflição e chamando alguém para participar de sua ação libertadora; Isaías 55:10–11 confessa a eficácia da palavra divina. Tiago 3:5–10 e Efésios 4:25–29 aplicam à vida cristã o cuidado com a linguagem, a generosidade e a verdade. No horizonte pentecostal arminiano, o Senhor fiel age primeiro pela graça e chama a pessoa a responder mediante fé obediente, dependente do Espírito. O salmo não apresenta uma teoria completa da inspiração bíblica ou da salvação; oferece uma base importante ao afirmar que a palavra daquele que promete socorro é inteiramente confiável.",
+        "doctrines": [
+          {
+            "title": "Verdade e fidelidade de Deus",
+            "verse": 6,
+            "teaching": "O caráter fiel do Senhor garante a confiabilidade de sua palavra. A metáfora do metal puro contrasta o compromisso divino com os discursos manipuladores do contexto.",
+            "limit": "A pureza da palavra divina não permite condenar outras traduções bíblicas sem análise textual e histórica."
+          },
+          {
+            "title": "Providência e justiça",
+            "verse": 5,
+            "teaching": "O sofrimento dos pequenos encontra no Senhor um defensor atento. Sua iniciativa de agir desmente a suposta independência absoluta de quem oprime.",
+            "limit": "O verso não fornece o calendário da intervenção divina nem promete imunidade ao sofrimento para o fiel."
+          },
+          {
+            "title": "Santidade na fala",
+            "verse": 2,
+            "teaching": "A duplicidade compromete a vida comum. À luz da graça em Cristo, a caminhada de santificação alcança tanto as palavras quanto as intenções de quem fala.",
+            "limit": "A comunicação cuidadosa é fruto da graça, não meio de comprar o favor de Deus ou razão para exigir silêncio de vítimas."
+          }
+        ],
+        "interpretive_care": "A expressão de que os fiéis desaparecem é uma queixa poética, não um levantamento estatístico que autorize desacreditar todas as pessoas. A fala de Deus no verso 5 não permite que indivíduos se arroguem o poder de eliminar opositores. No verso 7, existem nuances de tradução a respeito dos referentes dos pronomes hebraicos; a ONBV explicita a proteção dos aflitos. O contexto da promessa não estabelece a preservação exclusiva de determinada edição bíblica. A oração pela intervenção divina não dispensa meios prudentes de proteção, justiça ou acolhimento de quem sofre.",
+        "questions": [
+          "O que a ausência de sinceridade nos versos 1–2 revela sobre a importância da confiança para a vida em comunidade?",
+          "Como o verso 5 corrige a convicção dos arrogantes de que podem controlar tudo pelas palavras?",
+          "Como sustentar a esperança do verso 7 sem minimizar a realidade de injustiça que ainda aparece no encerramento?"
+        ],
+        "exercise": "Escolha uma conversa recente em que talvez tenha havido exagero, omissão ou julgamento precipitado. Registre separadamente o que sabia de fato e o que apenas supunha. Ore com os versos 5–6 e escolha uma forma respeitosa de corrigir a informação, quando necessária e segura.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O salmista pede socorro ao Senhor porque percebe o rápido desaparecimento da fidelidade e da sinceridade entre as pessoas.",
+            "interpretation": "O pedido inicial mostra que a falta de integridade não é apenas um incômodo privado: ameaça a capacidade da comunidade de confiar e cooperar. O poeta dirige sua aflição ao Senhor, em vez de aceitar que a mentira seja uma condição inevitável da convivência.",
+            "limit": "A linguagem de que não se encontra pessoa sincera é um lamento poético, não autorização para desconfiar indiscriminadamente de todos."
+          },
+          {
+            "verse": 2,
+            "observation": "A mentira ao próximo está associada a lábios traiçoeiros e a uma intenção fingida no coração.",
+            "interpretation": "O verso coloca em relação a aparência externa e o propósito escondido. A mesma boca pode demonstrar amizade enquanto prepara uma vantagem indevida. O alvo da denúncia é a duplicidade moral que desfaz o compromisso entre palavra e ação.",
+            "limit": "Nem toda discrição ou reserva pessoal significa engano; é preciso distinguir manipulação de proteção legítima da intimidade."
+          },
+          {
+            "verse": 3,
+            "observation": "O poeta anuncia que o Senhor dará fim aos bajuladores e arrogantes que caracterizam a crise.",
+            "interpretation": "Diante de palavras que parecem garantir a superioridade dos perversos, a resposta vem do governo justo de Deus. O poder das pessoas que exploram relações de confiança não é ilimitado nem constitui garantia de impunidade definitiva. O verso encontra sua explicitação na fala arrogante que se segue.",
+            "limit": "O juízo atribuído ao Senhor não concede aos leitores licença para perseguir, ferir ou calar quem discorda deles."
+          },
+          {
+            "verse": 4,
+            "observation": "Os arrogantes afirmam que conseguirão realizar seus planos por meio de conversa persuasiva e que ninguém pode controlar o que dizem.",
+            "interpretation": "O problema não se reduz à disponibilidade de recursos retóricos. A fala dos personagens explicita sua pretensão de autonomia ética: acreditam que a própria palavra pode criar vantagens sem nenhum limite de responsabilidade. O desenvolvimento do salmo contrapõe a essa falsa soberania a iniciativa do Senhor.",
+            "limit": "Boa comunicação ou liberdade de expressão não são condenadas; o alvo é o uso da linguagem para dominar e escapar da responsabilidade."
+          },
+          {
+            "verse": 5,
+            "observation": "O Senhor anuncia que intervirá diante da exploração dos pobres e do sofrimento dos necessitados, concedendo proteção.",
+            "interpretation": "A mudança para a voz divina corresponde ao centro da oração. A realidade que os manipuladores tentam ocultar é conhecida pelo Senhor, e sua promessa não desconsidera quem não tem capacidade de impor a própria vontade. A confiança do grupo repousa nesta iniciativa divina, não no poder da sua argumentação.",
+            "limit": "A promessa não dá prazo para a libertação de cada pessoa nem justifica aconselhar alguém a permanecer em uma situação perigosa."
+          },
+          {
+            "verse": 6,
+            "observation": "A palavra e as promessas do Senhor são descritas como puras e confiáveis por meio da imagem da prata sete vezes refinada.",
+            "interpretation": "O refinamento do metal serve ao contraste entre a pureza divina e a linguagem ambígua dos opressores. A comparação imediatamente posterior ao verso 5 sustenta a confiança no compromisso de Deus; seu anúncio de socorro não é uma estratégia para obter vantagens sobre os necessitados.",
+            "limit": "A metáfora não estabelece técnica de tradução bíblica nem afirma que apenas uma edição particular da Bíblia preserva a verdade."
+          },
+          {
+            "verse": 7,
+            "observation": "O povo responde à promessa, afirmando sua certeza de que o Senhor os salvará dos perversos e guardará para sempre.",
+            "interpretation": "A esperança comunitária produzida pela palavra do Senhor é distinta do sentimento de invulnerabilidade dos arrogantes. O grupo confia na proteção de Deus porque seu caráter é fiel. Nesta edição, a fala se refere expressamente às pessoas que necessitam de socorro.",
+            "limit": "Não é garantia de ausência de perseguição, doença ou perdas durante a vida, nem prova isolada de uma doutrina de perseverança."
+          },
+          {
+            "verse": 8,
+            "observation": "O salmo termina constatando a presença generalizada dos maus num ambiente que considera virtuosa a falta de caráter.",
+            "interpretation": "O final dá profundidade à esperança anterior: o fiel ainda precisa viver e agir em uma sociedade que pode recompensar o engano. O socorro confessado não apaga a necessidade de discernir valores e resistir à inversão de critérios morais. A avaliação de Deus permanece distinta do aplauso público.",
+            "limit": "O verso não nomeia partidos, classes ou povos atuais como perversos por natureza, nem recomenda abandonar a convivência responsável."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 43,
+    "chapter_number": 12,
+    "study": {
+      "literary_context": {
+        "author": "O livro é transmitido como Evangelho segundo João; o narrador interpreta os acontecimentos à luz da glorificação do Filho.",
+        "audience": "Leitores convidados a crer na identidade messiânica de Jesus e a discernir a glória de Deus na entrega do Filho.",
+        "genre": "Narrativa de paixão iminente, discurso de revelação e comentário profético",
+        "setting": "Próximo da Páscoa, uma refeição em Betânia e a entrada de Jesus em Jerusalém sucedem à ressurreição de Lázaro. A oposição cresce e o ministério público se encaminha para a paixão."
+      },
+      "exegesis": {
+        "structure": "1–11: unção em Betânia e ameaça a Lázaro; 12–19: entrada do Rei em Jerusalém; 20–26: a hora da glorificação; 27–36: a cruz e a luz; 37–43: incredulidade e temor social; 44–50: fé, salvação e julgamento.",
+        "terms": [
+          {
+            "term": "Hosana",
+            "explanation": "A nota da ONBV registra o sentido de pedido de salvação. Na entrada em Jerusalém, o clamor se associa à bênção do Salmo 118 e ao reconhecimento do Rei."
+          },
+          {
+            "term": "Hora",
+            "explanation": "O momento decisivo da missão do Filho, que inclui sua entrega na cruz e glorificação. A chegada dos gregos antecede o anúncio da hora."
+          },
+          {
+            "term": "Levantado",
+            "explanation": "O narrador interpreta explicitamente a expressão como referência à maneira pela qual Jesus morreria, isto é, na cruz. Não significa somente receber louvor humano."
+          },
+          {
+            "term": "Glória",
+            "explanation": "A manifestação da identidade divina e do propósito do Filho contrasta com a procura de aprovação humana dos versos 42–43."
+          },
+          {
+            "term": "Luz",
+            "explanation": "Imagem da presença reveladora do Filho. Andar e crer na luz contrapõem-se a ignorar a revelação disponível e permanecer nas trevas."
+          }
+        ]
+      },
+      "theology": "O Filho encarnado revela o Pai e, em obediência, entrega a própria vida. A cruz é simultaneamente juízo do mundo e derrota de seu príncipe, caminho de salvação para pessoas de todas as nações. Na leitura arminiana, a atração graciosa de Cristo antecede e torna possível a resposta de fé, que não é mérito nem automatismo. João também apresenta a incredulidade persistente sob o juízo divino, sem eliminar a urgência real do chamado à fé.",
+      "connections": [
+        {
+          "book_id": 38,
+          "chapter": 9,
+          "start": 9,
+          "end": 10,
+          "explanation": "O rei humilde anunciado por Zacarias chega montado num jumento; sua paz alcança as nações. João identifica Jesus como esse Rei sem reduzir sua missão à força militar."
+        },
+        {
+          "book_id": 19,
+          "chapter": 118,
+          "start": 25,
+          "end": 26,
+          "explanation": "O pedido de salvação e a bênção do que vem em nome do Senhor dão vocabulário à recepção messiânica de Jesus."
+        },
+        {
+          "book_id": 23,
+          "chapter": 53,
+          "start": 1,
+          "end": 3,
+          "explanation": "A pergunta sobre quem crê na mensagem, citada em João 12:38, integra o retrato do servo rejeitado e ilumina a oposição ao Filho."
+        },
+        {
+          "book_id": 43,
+          "chapter": 3,
+          "start": 14,
+          "end": 18,
+          "explanation": "O Filho levantado oferece vida aos que creem; o propósito salvador e a responsabilidade diante da revelação antecipam João 12:32–50."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: o comentário de Craig S. Keener pode auxiliar na pesquisa do valor do perfume, da hospitalidade, da Páscoa e das imagens messiânicas."
+        }
+      ],
+      "reflection": "Maria serve com generosidade, enquanto Judas usa uma causa legítima como disfarce. Os seguidores aclamam Jesus, mas sua glória se revela na entrega. O discípulo é convidado a trocar o prestígio pela fidelidade, acolhendo a luz de Cristo de modo concreto.",
+      "tension": "A multidão celebra o Rei, os gregos procuram Jesus e o anúncio que recebem no contexto narrativo é o da morte. Sinais públicos despertam fé em muitos, mas não impedem a incredulidade, a pressão social e a decisão de eliminar Lázaro, testemunha viva do sinal.",
+      "learning": "Reconheça o Rei crucificado, não um instrumento de seus projetos. Responda à sua graça com fé, sirva sem ostentação, ame os vulneráveis e não esconda a verdade por desejo de aprovação.",
+      "applications": [
+        "Separe hoje um recurso de tempo ou dinheiro para atender alguém vulnerável, sem exigir reconhecimento público.",
+        "Examine em oração uma decisão em que o desejo de agradar pessoas compete com a fidelidade a Jesus, e procure conselho de alguém maduro.",
+        "Leia os versos 24–26 e escolha uma forma concreta de serviço que respeite sua saúde e os limites das pessoas envolvidas."
+      ],
+      "prayer": "Pai, glorifica teu nome em nossa vida. Obrigado pelo Filho que veio como luz e entregou-se por nós. Ajuda-nos a receber tua graça, reconhecer o Rei humilde e servir com verdade, compaixão e coragem. Guarda-nos da dureza do coração e do desejo de aprovação acima de ti.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "43:12",
+        "edition": "ONBV",
+        "thesis": "A glória do Rei Jesus manifesta-se na cruz: o Filho atrai pessoas de todas as nações, chama-as à fé e expõe a incredulidade diante de sua luz.",
+        "summary": "Seis dias antes da Páscoa, Maria unge Jesus numa refeição em Betânia. O narrador desmascara Judas, e Jesus associa o gesto ao seu sepultamento. A ressurreição de Lázaro faz crescer tanto a fé quanto a conspiração. Jesus entra em Jerusalém como o Rei humilde prometido nas Escrituras. Quando gregos procuram vê-lo, ele anuncia sua hora e ilustra a fecundidade de sua morte por um grão de trigo. Sua alma perturbada pede que o Pai glorifique o próprio nome. O Filho anuncia sua elevação na cruz, a derrota do príncipe do mundo e a urgência de crer na luz. A incredulidade de muitos é lida à luz de Isaías, sem ocultar os dirigentes que creem mas temem a exclusão. O discurso final reúne fé no Pai e no Filho, missão salvadora e julgamento pela palavra rejeitada.",
+        "reading_method": "Sublinhe as referências à glória, à hora, à fé e à luz. Observe os contrastes entre Maria e Judas, multidões e líderes, e glória divina e aprovação humana. Distinga o relato do comentário interpretativo dos versos 16, 33 e 41.",
+        "movements": [
+          {
+            "title": "Unção e oposição em Betânia",
+            "start": 1,
+            "end": 11,
+            "explanation": "Maria honra Jesus com perfume caro. Jesus associa seu gesto ao sepultamento e o narrador distingue o interesse de Judas pelo dinheiro da preocupação verdadeira com os pobres. Lázaro também se torna alvo de ameaça."
+          },
+          {
+            "title": "O Rei humilde",
+            "start": 12,
+            "end": 19,
+            "explanation": "A procissão recebe Jesus com linguagem de salvação e realeza, enquanto o jumento e o comentário retrospectivo dos discípulos revelam o cumprimento da Escritura."
+          },
+          {
+            "title": "A hora e o grão de trigo",
+            "start": 20,
+            "end": 26,
+            "explanation": "A procura dos gregos antecede o anúncio da glória por meio da morte. A metáfora do grão e o convite a seguir Jesus mostram a ligação entre sua entrega singular e o caminho do discípulo."
+          },
+          {
+            "title": "A cruz e a urgência da luz",
+            "start": 27,
+            "end": 36,
+            "explanation": "O Filho expressa perturbação real e ora pela glória do Pai. Sua elevação julga o mundo, derruba seu príncipe e chama os ouvintes a não adiar a fé."
+          },
+          {
+            "title": "Incredulidade e honra humana",
+            "start": 37,
+            "end": 43,
+            "explanation": "O narrador lê a resistência à revelação por meio de Isaías e mostra que até o reconhecimento de Jesus pode ser reprimido pelo temor da rejeição e pela procura de prestígio."
+          },
+          {
+            "title": "A palavra do enviado",
+            "start": 44,
+            "end": 50,
+            "explanation": "Jesus apresenta sua comunhão com o Pai, vem como luz e anuncia que sua palavra julgará quem a rejeita no último dia."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 6,
+            "insight": "A informação editorial sobre Judas impede confundir suas palavras com motivação genuína."
+          },
+          {
+            "verse": 16,
+            "insight": "A compreensão dos discípulos amadurece retrospectivamente, à luz da glorificação."
+          },
+          {
+            "verse": 24,
+            "insight": "A morte de uma única semente precede o fruto múltiplo, invertendo expectativas comuns de triunfo."
+          },
+          {
+            "verse": 33,
+            "insight": "O narrador identifica o levantamento de Jesus com o modo como ele morreria."
+          },
+          {
+            "verse": 43,
+            "insight": "O contraste entre aprovação humana e divina expõe uma razão explicitada para a confissão reprimida."
+          }
+        ],
+        "biblical_theology": "A entrada em Jerusalém liga o clamor do Salmo 118 ao Rei humilde de Zacarias 9. O Servo rejeitado de Isaías 53 e a visão da glória de Isaías 6 oferecem chaves para ler conjuntamente revelação e incredulidade. Em João, a elevação do Filho não se separa de sua missão salvadora nem da comunhão com o Pai: o Rei vence por sua entrega voluntária. A atração de todos aponta para o alcance da cruz além de uma única comunidade étnica; o próprio discurso exige a resposta da fé. A vida eterna prometida não é prestígio atual nem imunidade ao sofrimento.",
+        "doctrines": [
+          {
+            "title": "Humanidade e obediência do Filho",
+            "verse": 27,
+            "teaching": "O Filho genuinamente perturbado diante da paixão permanece comprometido com a missão recebida do Pai.",
+            "limit": "O sofrimento do Filho não demonstra pecado nem inferioridade de sua natureza divina."
+          },
+          {
+            "title": "Graça e alcance da cruz",
+            "verse": 32,
+            "teaching": "Cristo promete atrair todos a si por sua elevação. A leitura arminiana reconhece aí a iniciativa graciosa e o alcance da obra para todos os povos.",
+            "limit": "O verso não ensina que todos serão necessariamente salvos, nem determina sozinho o mecanismo de toda experiência de conversão."
+          },
+          {
+            "title": "Juízo e endurecimento",
+            "verse": 40,
+            "teaching": "João aplica Isaías à incredulidade e reconhece a gravidade do juízo divino. A tradição arminiana lê o endurecimento juntamente com a resistência humana e com o chamado real dos versos 35–36.",
+            "limit": "Não equipare a resistência narrada a todo caso de dúvida, nem use este texto isolado para resolver todo debate sobre predestinação."
+          },
+          {
+            "title": "O Filho revela o Pai",
+            "verse": 45,
+            "teaching": "Jesus manifesta o Pai de modo singular. Na confissão trinitária clássica, Pai e Filho são distintos nas pessoas e plenamente unidos na natureza divina.",
+            "limit": "A expressão não confunde as pessoas do Pai e do Filho nem afirma que o Pai se encarnou."
+          },
+          {
+            "title": "Salvação e julgamento",
+            "verse": 48,
+            "teaching": "A missão do Filho oferece salvação agora; a palavra rejeitada constitui critério de julgamento no último dia, quando será manifesta a responsabilidade diante da revelação.",
+            "limit": "Não cabe ao discípulo antecipar o veredicto final de Deus sobre pessoas ou comunidades."
+          }
+        ],
+        "interpretive_care": "Não use a unção para justificar ostentação religiosa, a presença contínua dos pobres para dispensar solidariedade ou o chamado à renúncia para incentivar autolesão, negligência ou permanência sob abuso. Diferencie a morte redentora única do Filho da fidelidade dos discípulos. As reações de grupos particulares não justificam hostilidade contra judeus; o capítulo também registra muitos judeus que creram. As citações de Isaías exigem leitura em seu contexto, não diagnóstico arbitrário do coração alheio.",
+        "questions": [
+          "Como se distinguem as ações e motivações de Maria e Judas no relato da unção?",
+          "Por que a imagem do grão de trigo redefine o sentido da glória anunciada pelo Rei?",
+          "Que forma de aprovação humana pode tornar sua confissão de fé menos coerente com sua vida?"
+        ],
+        "exercise": "Compare os versos 23–26, 32–33 e 42–43 em três colunas: identidade de Jesus, propósito da sua entrega e resposta humana. Escreva uma oração e uma ação de serviço que expressem fé sem buscar aplauso.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus retorna a Betânia seis dias antes da Páscoa.",
+            "interpretation": "A data liga o sinal anterior à etapa final da missão, aproximando a refeição e a paixão.",
+            "limit": "O verso não estabelece sozinho todo o calendário da semana."
+          },
+          {
+            "verse": 2,
+            "observation": "Marta serve e Lázaro participa da refeição oferecida a Jesus.",
+            "interpretation": "A presença à mesa testemunha que Lázaro foi restaurado à vida e que a família responde com hospitalidade.",
+            "limit": "Não imponha função doméstica específica a toda mulher."
+          },
+          {
+            "verse": 3,
+            "observation": "Maria unge os pés de Jesus e a casa recebe a fragrância.",
+            "interpretation": "A ação custosa expressa honra pessoal, cuja relação com a morte é esclarecida pelo próprio Jesus adiante.",
+            "limit": "Não transforme o gesto em exigência de ofertas luxuosas."
+          },
+          {
+            "verse": 4,
+            "observation": "Judas é identificado como discípulo e futuro traidor.",
+            "interpretation": "O relato antecipa a duplicidade de alguém próximo do Mestre, mostrando que acesso externo não equivale a fidelidade.",
+            "limit": "Não conclua que toda crítica a gasto religioso seja traição."
+          },
+          {
+            "verse": 5,
+            "observation": "Judas estima o perfume em trezentos denários e invoca os pobres.",
+            "interpretation": "A nota da ONBV relaciona o denário a uma diária de trabalho, destacando o custo do gesto e a aparente plausibilidade da objeção.",
+            "limit": "O valor não autoriza conversão monetária exata para hoje."
+          },
+          {
+            "verse": 6,
+            "observation": "O narrador esclarece que Judas roubava da caixa comum.",
+            "interpretation": "O contraste entre discurso e prática expõe o uso da justiça social como pretexto para interesse próprio.",
+            "limit": "Não suspeite automaticamente de toda pessoa que administra recursos."
+          },
+          {
+            "verse": 7,
+            "observation": "Jesus defende Maria e associa o ato a seu sepultamento.",
+            "interpretation": "O sentido da unção vai além da hospitalidade e antecipa a realidade da entrega do Filho, que o relato aproxima.",
+            "limit": "Não atribua a Maria uma compreensão completa não descrita."
+          },
+          {
+            "verse": 8,
+            "observation": "Jesus distingue a presença prolongada dos pobres de sua presença imediata.",
+            "interpretation": "A ocasião singular torna o gesto oportuno, sem abolir o cuidado contínuo com os necessitados.",
+            "limit": "Não use a pobreza persistente para justificar indiferença."
+          },
+          {
+            "verse": 9,
+            "observation": "Pessoas procuram Jesus e Lázaro depois de saber da chegada.",
+            "interpretation": "O sinal anterior desperta interesse público, pois agora há uma testemunha viva de sua autoridade.",
+            "limit": "Curiosidade não é automaticamente confissão de fé."
+          },
+          {
+            "verse": 10,
+            "observation": "Os principais sacerdotes decidem matar também Lázaro.",
+            "interpretation": "A oposição chega a pretender eliminar a testemunha em vez de acolher a evidência do sinal.",
+            "limit": "Não responsabilize todo o sacerdócio ou povo judaico."
+          },
+          {
+            "verse": 11,
+            "observation": "Muitos judeus mudam de posição e creem por causa de Lázaro.",
+            "interpretation": "A vida restaurada serve de testemunho que encaminha à confiança em Jesus, distinguindo respostas diversas entre os judeus.",
+            "limit": "Não confunda todo sinal de interesse com maturidade espiritual."
+          },
+          {
+            "verse": 12,
+            "observation": "A notícia mobiliza muitos peregrinos que vieram à Páscoa.",
+            "interpretation": "A celebração religiosa torna a chegada de Jesus um acontecimento público e prepara a aclamação real.",
+            "limit": "O verso não indica a quantidade exata de participantes."
+          },
+          {
+            "verse": 13,
+            "observation": "A multidão leva palmas e proclama salvação e realeza.",
+            "interpretation": "O Salmo 118 é retomado no clamor que identifica aquele que chega como o Rei de Israel.",
+            "limit": "A aclamação não demonstra que todos compreendiam a cruz."
+          },
+          {
+            "verse": 14,
+            "observation": "Jesus entra montado num jumentinho em cumprimento das Escrituras.",
+            "interpretation": "A escolha do animal corresponde ao retrato profético de um Rei humilde, não à expectativa de poder pela força.",
+            "limit": "A humildade não diminui sua autoridade messiânica."
+          },
+          {
+            "verse": 15,
+            "observation": "A profecia apresenta Sião recebendo seu Rei sem medo.",
+            "interpretation": "A realeza prometida oferece esperança em vez de terror e reconhece a chegada de Jesus em termos bíblicos.",
+            "limit": "Não use a imagem de Sião para resolver disputas políticas atuais."
+          },
+          {
+            "verse": 16,
+            "observation": "Os discípulos compreendem o acontecimento depois da glorificação.",
+            "interpretation": "A fé e a compreensão bíblica do episódio crescem quando os acontecimentos são relidos à luz do destino de Jesus.",
+            "limit": "Não projete nos discípulos compreensão plena naquele momento."
+          },
+          {
+            "verse": 17,
+            "observation": "Testemunhas do sinal de Lázaro continuam a divulgá-lo.",
+            "interpretation": "O testemunho preserva a memória do fato que desperta o reconhecimento público de Jesus.",
+            "limit": "O relato não identifica individualmente cada testemunha."
+          },
+          {
+            "verse": 18,
+            "observation": "A notícia do milagre leva a multidão a encontrar Jesus.",
+            "interpretation": "O sinal atrai pessoas para o Filho, mas o restante do capítulo mostra que atração não garante compreensão ou fé.",
+            "limit": "A notoriedade não é medida infalível de fidelidade."
+          },
+          {
+            "verse": 19,
+            "observation": "Fariseus lamentam o aparente fracasso de sua oposição.",
+            "interpretation": "A hipérbole de que o mundo segue Jesus expressa frustração e antecipa a procura dos gregos adiante.",
+            "limit": "Não leia a expressão como estatística universal."
+          },
+          {
+            "verse": 20,
+            "observation": "Gregos vieram adorar a Deus no contexto da Páscoa.",
+            "interpretation": "Sua presença amplia o horizonte do encontro, preparando narrativamente uma missão além de Israel.",
+            "limit": "O texto não informa seu grau de vínculo com o judaísmo."
+          },
+          {
+            "verse": 21,
+            "observation": "Os visitantes procuram Filipe para encontrar Jesus.",
+            "interpretation": "O pedido é simples e pessoal, mostrando o interesse que ultrapassa o círculo imediato de discípulos.",
+            "limit": "O verso não informa o motivo exato da escolha de Filipe."
+          },
+          {
+            "verse": 22,
+            "observation": "Filipe conversa com André e ambos levam o pedido a Jesus.",
+            "interpretation": "A mediação dos discípulos oferece um modelo de encaminhamento ao Mestre, em vez de centralização em si mesmos.",
+            "limit": "O texto não relata o resultado de uma entrevista privada."
+          },
+          {
+            "verse": 23,
+            "observation": "Jesus anuncia a chegada da hora da sua glorificação.",
+            "interpretation": "O momento procurado não é definido por prestígio, mas pela entrega que Jesus passa a explicar com a semente.",
+            "limit": "Não reduza a glória a sucesso temporal."
+          },
+          {
+            "verse": 24,
+            "observation": "A semente que morre produz fruto em vez de ficar isolada.",
+            "interpretation": "A metáfora aponta primeiramente para a morte fecunda do Filho e seu alcance salvador, iluminando também o discipulado.",
+            "limit": "Não converta a figura agrícola em mandamento de buscar dano."
+          },
+          {
+            "verse": 25,
+            "observation": "Jesus contrasta apego à vida presente e vida eterna.",
+            "interpretation": "O discípulo relativiza a autopreservação como valor absoluto diante de Cristo, buscando a vida que ele oferece.",
+            "limit": "Não legitima suicídio, abuso ou negligência com a própria saúde."
+          },
+          {
+            "verse": 26,
+            "observation": "O serviço envolve seguir Jesus e receber honra do Pai.",
+            "interpretation": "Servir não é controlar a missão de Cristo, mas permanecer ligado a ele e aceitar sua direção.",
+            "limit": "A honra prometida não equivale a fama religiosa agora."
+          },
+          {
+            "verse": 27,
+            "observation": "Jesus exprime perturbação diante da hora e afirma a missão.",
+            "interpretation": "O Filho participa genuinamente do peso da paixão, enquanto sua decisão manifesta obediência voluntária ao Pai.",
+            "limit": "Sentir angústia não significa desobediência ou culpa."
+          },
+          {
+            "verse": 28,
+            "observation": "Jesus ora pela glória do Pai, que responde de modo audível.",
+            "interpretation": "A oração e a voz estabelecem a relação entre a honra do Pai e a missão do Filho, que se aproxima do seu ápice.",
+            "limit": "Não espere uma voz audível em toda oração fiel."
+          },
+          {
+            "verse": 29,
+            "observation": "A multidão interpreta o som como trovão ou voz de anjo.",
+            "interpretation": "Mesmo diante da manifestação, as pessoas não discernem uniformemente seu significado e precisam da palavra de Jesus.",
+            "limit": "Não generalize que todo evento incomum seja voz divina."
+          },
+          {
+            "verse": 30,
+            "observation": "Jesus declara que a voz veio por causa dos ouvintes.",
+            "interpretation": "O sinal serve para confirmar publicamente a missão do Filho, não para suprir falta de autoridade de Jesus.",
+            "limit": "O texto não promete manifestações idênticas a todo ouvinte."
+          },
+          {
+            "verse": 31,
+            "observation": "A hora inclui juízo do mundo e expulsão de seu príncipe.",
+            "interpretation": "A cruz inverte a aparência de fracasso ao revelar juízo sobre o poder que se opõe ao governo de Deus.",
+            "limit": "A derrota decisiva não implica ausência imediata de tentações."
+          },
+          {
+            "verse": 32,
+            "observation": "Jesus promete atrair todos a si quando for levantado.",
+            "interpretation": "A cruz abre o horizonte da salvação a todos os povos; a atração é iniciativa de Cristo e não conquista humana.",
+            "limit": "O verso não ensina salvação automática de todos."
+          },
+          {
+            "verse": 33,
+            "observation": "O narrador explica a figura como referência à morte de Jesus.",
+            "interpretation": "A orientação editorial esclarece que o levantamento é a crucificação, impedindo leitura exclusiva como aclamação ou exaltação litúrgica.",
+            "limit": "Não separe a glória da entrega histórica do Filho."
+          },
+          {
+            "verse": 34,
+            "observation": "Os ouvintes contrapõem a permanência do Messias ao anúncio da elevação.",
+            "interpretation": "A expectativa da duração do reinado precisa acolher o caminho da cruz, que a multidão ainda considera paradoxal.",
+            "limit": "A pergunta não equivale a rejeição consciente em todos os ouvintes."
+          },
+          {
+            "verse": 35,
+            "observation": "Jesus convida a caminhar enquanto a luz está presente.",
+            "interpretation": "A imagem comunica urgência diante da revelação, porque ignorá-la implica desorientação espiritual.",
+            "limit": "Não diagnostique toda dúvida como trevas voluntárias."
+          },
+          {
+            "verse": 36,
+            "observation": "Jesus chama à fé na luz e se retira do público.",
+            "interpretation": "Tornar-se filho da luz está vinculado a responder ao Filho enquanto ele se oferece, e sua retirada intensifica a advertência.",
+            "limit": "Não imponha uma data fatal de conversão a pessoas específicas."
+          },
+          {
+            "verse": 37,
+            "observation": "O narrador registra incredulidade apesar dos muitos sinais.",
+            "interpretation": "O acesso a evidências externas não produz mecanicamente confiança, e o relato introduz a interpretação profética dessa resistência.",
+            "limit": "Não conclua que os sinais de Jesus tenham sido inúteis."
+          },
+          {
+            "verse": 38,
+            "observation": "João cita a pergunta de Isaías sobre a mensagem recebida.",
+            "interpretation": "Isaías 53 oferece linguagem para compreender a rejeição do enviado mesmo quando Deus manifesta seu poder.",
+            "limit": "A citação não transfere culpa coletiva a todo Israel."
+          },
+          {
+            "verse": 39,
+            "observation": "O narrador introduz uma incapacidade de crer por meio de Isaías.",
+            "interpretation": "A incredulidade é lida em perspectiva de juízo, exigindo consideração conjunta da resistência persistente e da ação divina descrita adiante.",
+            "limit": "Não use este verso isolado para explicar todo caso de descrença."
+          },
+          {
+            "verse": 40,
+            "observation": "A citação atribui a Deus a ação judicial de cegar os olhos e endurecer o coração, relacionando-a à ausência de conversão e cura.",
+            "interpretation": "A linguagem judicial de Isaías 6 descreve a gravidade de resistir à palavra; no contexto, João mantém o chamado anterior à fé.",
+            "limit": "Não atribua endurecimento definitivo a quem está buscando ajuda."
+          },
+          {
+            "verse": 41,
+            "observation": "João relaciona a visão de Isaías à glória de Jesus.",
+            "interpretation": "A interpretação apostólica insere a identidade do Filho na revelação divina, sem separar a glória de sua missão histórica.",
+            "limit": "A afirmação não confunde as pessoas do Pai e do Filho."
+          },
+          {
+            "verse": 42,
+            "observation": "Muitos líderes creem, mas temem expulsão da sinagoga.",
+            "interpretation": "O relato distingue o reconhecimento interior da confissão pública, que pode sofrer pressão social real.",
+            "limit": "Não despreze ou exponha pessoas sob ameaça por causa da fé."
+          },
+          {
+            "verse": 43,
+            "observation": "A preferência pela aprovação humana explica sua reserva.",
+            "interpretation": "A busca de prestígio pode subordinar a resposta à revelação aos critérios do grupo, contrariando a honra que vem de Deus.",
+            "limit": "Não confunda prudência responsável com vaidade em todos os casos."
+          },
+          {
+            "verse": 44,
+            "observation": "Jesus liga a fé nele à fé em quem o enviou.",
+            "interpretation": "O Filho não é rival do Pai: acolher a missão de Jesus é acolher o Deus que o enviou.",
+            "limit": "Não trate o Filho como mero representante humano."
+          },
+          {
+            "verse": 45,
+            "observation": "Jesus declara que vê-lo é ver quem o enviou.",
+            "interpretation": "O Filho revela singularmente o Pai, em unidade divina sem perder a distinção pessoal do enviado.",
+            "limit": "Não identifique Pai e Filho como uma única pessoa."
+          },
+          {
+            "verse": 46,
+            "observation": "Jesus afirma vir como luz que liberta da escuridão quem crê.",
+            "interpretation": "A iniciativa salvadora do Filho oferece nova relação com Deus, recebida pela fé e manifestada em mudança de caminho.",
+            "limit": "Não promete ausência de toda luta moral ao crente."
+          },
+          {
+            "verse": 47,
+            "observation": "Jesus descreve sua missão presente como salvadora, não condenatória.",
+            "interpretation": "A oferta de salvação é real mesmo diante da recusa, e o verso seguinte preserva a seriedade do julgamento futuro.",
+            "limit": "Não conclua que Cristo jamais exercerá juízo."
+          },
+          {
+            "verse": 48,
+            "observation": "A palavra rejeitada julgará no último dia.",
+            "interpretation": "O encontro presente com a revelação tem consequências escatológicas, porque a palavra salvadora constitui critério de responsabilidade.",
+            "limit": "Não use a declaração para condenar pessoas por conta própria."
+          },
+          {
+            "verse": 49,
+            "observation": "Jesus situa sua mensagem na missão recebida do Pai.",
+            "interpretation": "A obediência do Filho garante a fidelidade da revelação, mostrando que a salvação não depende de opiniões humanas autônomas.",
+            "limit": "A obediência na missão não implica inferioridade divina."
+          },
+          {
+            "verse": 50,
+            "observation": "O ensino recebido do Pai está ligado à vida eterna.",
+            "interpretation": "O discurso termina reafirmando a unidade de propósito e mensagem entre Pai e Filho, fonte da esperança dos ouvintes.",
+            "limit": "A vida eterna não é recompensa por acúmulo de informação religiosa."
+          }
+        ]
+      }
+    }
+  }
+]
