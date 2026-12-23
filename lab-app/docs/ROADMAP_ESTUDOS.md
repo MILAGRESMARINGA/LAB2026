@@ -52,7 +52,9 @@ Encontros completos incluídos nesta versão da biblioteca:
 - [x] Dia 11: Gênesis 18–19, Salmo 11 e João 11 publicados; 135 comentários conferidos na ONBV. Total: 11 dias, 41 capítulos e 1.159 comentários.
 - [x] Dia 12: Gênesis 20–21, Salmo 12 e João 12 publicados; 110 comentários conferidos na ONBV. Total: 12 dias, 45 capítulos e 1.269 comentários.
 - [x] Dia 13: Gênesis 22–23, Salmo 13 e João 13 publicados; 88 comentários conferidos na ONBV. Total: 13 dias, 49 capítulos e 1.357 comentários.
-- [ ] Dia 14: Gênesis 24–25, Salmo 14 e João 14.
+- [x] Dia 14: Gênesis 24–25, Salmo 14 e João 14 publicados; 139 comentários conferidos na ONBV. Total: 14 dias, 53 capítulos e 1.496 comentários.
+- [x] Dia 15: Gênesis 26–27, Salmo 15 e João 15 publicados; 113 comentários conferidos na ONBV. Total: 15 dias, 57 capítulos e 1.609 comentários.
+- [ ] Dia 16: Gênesis 28–29, Salmo 16 e João 16.
 - [ ] Etapas seguintes: avançar pela ordem da Jornada Histórica, mantendo as ferramentas por versículo separadas dos encontros de formação.
 - [ ] Avaliar busca assistida apenas com conteúdo próprio ou material com direitos confirmados; revisão editorial continua obrigatória.
 
