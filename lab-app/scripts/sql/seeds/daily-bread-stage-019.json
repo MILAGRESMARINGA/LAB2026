@@ -1,0 +1,1362 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 34,
+    "study": {
+      "literary_context": {
+        "author": "O Pentateuco é tradicionalmente associado a Moisés; este episódio não identifica individualmente o narrador.",
+        "audience": "Israel lê uma memória crítica de sua família ancestral; a Igreja encontra advertência contra o abuso e a vingança.",
+        "genre": "Narrativa patriarcal de violência, negociação e conflito",
+        "setting": "Depois do retorno de Jacó à terra de Canaã e de sua instalação nas proximidades de Siquém (Gn 33:18–20), o estupro de Diná precipita um conflito entre sua família e os habitantes da cidade."
+      },
+      "exegesis": {
+        "structure": "1–7: violação de Diná e reação familiar; 8–12: proposta de casamento e aliança; 13–24: engano e adesão coletiva; 25–29: mortes, resgate e saque; 30–31: confronto verbal.",
+        "terms": [
+          {
+            "term": "Desonrar",
+            "explanation": "A ONBV descreve a violência sexual inicialmente pela força de Siquém; a linguagem de desonra usada depois não transfere a vergonha moral à vítima."
+          },
+          {
+            "term": "Dote",
+            "explanation": "A oferta material integra a negociação matrimonial do relato, mas não estabelece o consentimento de Diná nem reparação suficiente."
+          },
+          {
+            "term": "Circuncisão",
+            "explanation": "Sinal do pacto abraâmico em Gênesis 17, aqui empregado em uma negociação que o narrador caracteriza como enganosa."
+          },
+          {
+            "term": "Vingança",
+            "explanation": "Retaliação que pretende responder ao mal, mas pode ultrapassar a responsabilização do autor e multiplicar danos a inocentes."
+          }
+        ]
+      },
+      "theology": "A graça de Deus na história da aliança não santifica a violência dos seus portadores. Nem a agressão de Siquém nem a retaliação coletiva representa uma ordem divina neste capítulo. A dignidade da pessoa ferida exige proteção e justiça; a leitura cristã rejeita a vingança e reconhece responsabilidade moral diante da graça.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 17,
+          "start": 9,
+          "end": 14,
+          "explanation": "A circuncisão é sinal da aliança com Abraão, não expediente para enganar ou tornar o outro vulnerável."
+        },
+        {
+          "book_id": 1,
+          "chapter": 49,
+          "start": 5,
+          "end": 7,
+          "explanation": "Jacó condena posteriormente a violência e a fúria cruel de Simeão e Levi; essa avaliação ilumina os limites do episódio."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "Paulo proíbe retribuir mal com mal e orienta a vencer o mal pelo bem, sem confundir paz possível com tolerância ao abuso."
+        },
+        {
+          "book_id": 42,
+          "chapter": 10,
+          "start": 30,
+          "end": 37,
+          "explanation": "Na parábola do samaritano, Jesus apresenta cuidado concreto com a vítima de agressão como expressão de misericórdia."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário IVP de contexto histórico em Gênesis 34, para aprofundar práticas de negociação matrimonial, dote e assembleias nas cidades antigas."
+        }
+      ],
+      "reflection": "A dor de Diná não recebe fala direta no capítulo. Ler com atenção a essa ausência pode ajudar a reconhecer quando vítimas são silenciadas por negociações, interesses familiares, religiosos ou econômicos.",
+      "tension": "A indignação contra uma agressão real é seguida por mentira, morte e outros abusos. A pergunta final não resolve essa tensão; não precisamos escolher entre aceitar o estupro e aceitar a vingança.",
+      "learning": "A resposta cristã busca proteger a pessoa agredida, reconhecer o dano, responsabilizar quem o causou e impedir novas violências. O perdão não exige convivência forçada, silêncio ou abandono de meios legítimos de justiça.",
+      "applications": [
+        "Ao receber um relato de abuso, ofereça escuta sem exigir detalhes, culpar a pessoa ou impor reconciliação; respeite sua vontade e priorize segurança e apoio especializado.",
+        "Examine se alguma ação tomada em nome da fé usa a religião para pressionar, silenciar ou obter vantagem sobre pessoas vulneráveis.",
+        "Ao testemunhar injustiça, busque proteção e responsabilização pelos caminhos legítimos, sem transformar indignação em perseguição coletiva."
+      ],
+      "prayer": "Senhor justo e misericordioso, acolhe quem sofreu violência. Dá-nos discernimento para proteger os vulneráveis, denunciar o mal sem multiplicá-lo e rejeitar a mentira praticada em nome da fé. Concede sabedoria e compaixão para acompanhar quem precisa de cuidado.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:34",
+        "edition": "ONBV",
+        "thesis": "Gênesis 34 expõe a violência contra Diná e a multiplicação do mal quando a resposta à agressão se converte em engano, vingança e exploração.",
+        "summary": "Diná sai para conhecer as mulheres da região; Siquém a viola e depois busca casá-la consigo por intermédio de seu pai. Jacó recebe a notícia e seus filhos se indignam. Hamor propõe uma união social e comercial, aos poucos negociada com os habitantes mediante a circuncisão. Os filhos de Jacó apresentam essa condição com falsidade. Simeão e Levi matam os homens da cidade, retiram Diná da casa de Siquém e os irmãos saqueiam propriedades e levam prisioneiros. A discussão final entre Jacó e os filhos deixa em tensão a indignação pela vítima e as consequências de uma retaliação desproporcional.",
+        "reading_method": "Observe primeiro o que o narrador atribui explicitamente aos personagens. Diferencie a agressão sofrida por Diná das propostas dos negociadores e da reação dos irmãos. Leia Gênesis 49:5–7 antes de concluir a avaliação de Simeão e Levi; não preencha o silêncio de Diná com hipóteses sobre seus sentimentos.",
+        "movements": [
+          {
+            "title": "Violência e indignação",
+            "start": 1,
+            "end": 7,
+            "explanation": "O narrador situa Diná, identifica Siquém como agressor e registra a reação dolorosa da família."
+          },
+          {
+            "title": "A proposta de aliança",
+            "start": 8,
+            "end": 12,
+            "explanation": "Hamor vincula casamento a convivência comercial; Siquém oferece bens para obter o matrimônio desejado."
+          },
+          {
+            "title": "O pacto enganoso",
+            "start": 13,
+            "end": 24,
+            "explanation": "Os irmãos usam um sinal de aliança como condição enganosa e Hamor persuade a comunidade pela promessa de ganhos."
+          },
+          {
+            "title": "Vingança e outras vítimas",
+            "start": 25,
+            "end": 29,
+            "explanation": "O ataque, a retirada de Diná e o saque atingem uma comunidade inteira e geram vítimas adicionais."
+          },
+          {
+            "title": "O confronto familiar",
+            "start": 30,
+            "end": 31,
+            "explanation": "Jacó teme consequências e os irmãos evocam a injustiça original; o diálogo permanece sem resolução moral completa."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "A força é atribuída explicitamente a Siquém, não a uma escolha de Diná."
+          },
+          {
+            "verse": 7,
+            "insight": "O narrador identifica a violação como coisa que não se devia fazer."
+          },
+          {
+            "verse": 13,
+            "insight": "O engano dos irmãos é identificado diretamente, não apenas inferido pelo leitor."
+          },
+          {
+            "verse": 29,
+            "insight": "O relato registra mulheres e crianças entre as vítimas da retaliação."
+          },
+          {
+            "verse": 31,
+            "insight": "A pergunta final remete à agressão inicial sem justificar os meios utilizados."
+          }
+        ],
+        "biblical_theology": "O sinal pactual de Gênesis 17 não deve ser instrumentalizado para a violência. Gênesis 49:5–7 oferece condenação explícita da fúria cruel dos irmãos. Romanos 12 afirma que o mal não deve ser enfrentado com outro mal, enquanto Lucas 10 apresenta misericórdia ativa para com quem sofreu agressão. Em leitura arminiana, a soberania graciosa de Deus não elimina a responsabilidade dos agentes humanos; a continuidade da aliança não transforma suas decisões pecaminosas em modelos de fé.",
+        "doctrines": [
+          {
+            "title": "Dignidade humana",
+            "verse": 2,
+            "teaching": "A vítima de violência não perde seu valor diante de Deus. O agressor responde por seu ato, independentemente de sua posição social.",
+            "limit": "O texto não deve ser usado para impor casamento, culpabilizar a vítima ou minimizar a violência."
+          },
+          {
+            "title": "Santidade e integridade",
+            "verse": 13,
+            "teaching": "Sinais religiosos não podem servir de disfarce para mentira e exploração; a fidelidade ao Senhor exige coerência moral.",
+            "limit": "Não concluir que a circuncisão em si é perversa, pois seu propósito na aliança era diferente."
+          },
+          {
+            "title": "Justiça sem vingança",
+            "verse": 29,
+            "teaching": "A responsabilização pelo mal não autoriza punição coletiva nem abuso de pessoas que não praticaram a agressão.",
+            "limit": "Abandonar a vingança não significa impedir denúncia, proteção ou atuação legítima das autoridades."
+          }
+        ],
+        "interpretive_care": "O capítulo contém abuso sexual e violência coletiva; não force a leitura ou relato pessoal de quem sofreu trauma. O silêncio literário de Diná não indica aceitação. As propostas de casamento, a fala ofensiva dos irmãos e a linguagem de desonra não definem o valor da vítima. Distinguir descrição e prescrição impede justificar a violência em nome de honra familiar ou identidade religiosa.",
+        "questions": [
+          "Como o silêncio de Diná chama nossa atenção para o lugar das pessoas que sofreram violência?",
+          "O que distingue a indignação diante do mal da vingança que produz novas vítimas?",
+          "Como impedir que símbolos e práticas religiosas sejam instrumentalizados para ocultar injustiças?"
+        ],
+        "exercise": "Anote três características de uma resposta ética ao abuso, orientadas pela proteção, escuta e responsabilização. Compare com as propostas do capítulo, sem transformar a atividade em convite para compartilhar experiências pessoais.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Diná, filha de Lia, sai para conhecer as mulheres da região.",
+            "interpretation": "O narrador introduz a jovem e um gesto comum de convivência antes de focalizar a violência de Siquém; o simples deslocamento dela não explica moralmente a agressão.",
+            "limit": "A saída de Diná não constitui consentimento nem culpa."
+          },
+          {
+            "verse": 2,
+            "observation": "Siquém, filho de Hamor, agride sexualmente Diná contra sua vontade.",
+            "interpretation": "A ação é atribuída ao agressor com linguagem explícita de força, de modo que a responsabilidade pertence a ele; a posição social de sua família não altera a natureza da violação.",
+            "limit": "Não suavizar o estupro como sedução ou romance."
+          },
+          {
+            "verse": 3,
+            "observation": "O narrador relata a paixão posterior de Siquém e sua tentativa de conquistar Diná.",
+            "interpretation": "O contraste é perturbador: a afeição declarada pelo agressor não altera a violência já praticada, e o texto não registra reciprocidade da jovem.",
+            "limit": "A linguagem de afeto não comprova arrependimento."
+          },
+          {
+            "verse": 4,
+            "observation": "Siquém pede ao pai que obtenha Diná para seu casamento.",
+            "interpretation": "O pedido revela o papel da autoridade familiar nos arranjos matrimoniais do relato; ele procura alcançar seu desejo sem que Diná tenha voz registrada na negociação.",
+            "limit": "Não confundir casamento arranjado com consentimento."
+          },
+          {
+            "verse": 5,
+            "observation": "Jacó recebe a notícia e permanece em silêncio até a volta dos filhos.",
+            "interpretation": "O texto informa o intervalo de silêncio e a ausência dos filhos, mas não revela as razões interiores de Jacó; a ausência de resposta imediata intensifica a tensão.",
+            "limit": "Não prescrever silêncio a famílias diante de violência."
+          },
+          {
+            "verse": 6,
+            "observation": "Hamor procura Jacó para conversar sobre a situação.",
+            "interpretation": "O pai de Siquém assume uma posição de negociador; a questão passa para o diálogo entre chefes familiares, embora o dano à pessoa agredida permaneça central.",
+            "limit": "Não supor que a conversa seja reparação suficiente."
+          },
+          {
+            "verse": 7,
+            "observation": "Os irmãos reagem com indignação profunda diante do ato de Siquém.",
+            "interpretation": "O narrador marca a violação como algo inaceitável, fornecendo razão para condenar o abuso; a indignação moral, porém, ainda precisa ser distinguida dos atos que se seguirão.",
+            "limit": "A ira justa não torna toda reação justa."
+          },
+          {
+            "verse": 8,
+            "observation": "Hamor apresenta a paixão de Siquém como argumento para o casamento.",
+            "interpretation": "Ao invés de abordar explicitamente o dano, a proposta concentra-se no desejo do filho e no acordo com a família de Diná; a perspectiva dela permanece sem registro.",
+            "limit": "Não aceitar matrimônio como solução imposta ao estupro."
+          },
+          {
+            "verse": 9,
+            "observation": "A proposta se amplia para casamentos entre as duas comunidades.",
+            "interpretation": "O pedido individual passa a representar um projeto coletivo de relações familiares; o orador procura interesses comuns, mas isso não resolve a injustiça inicial.",
+            "limit": "O valor da vítima não pode ser trocado por alianças."
+          },
+          {
+            "verse": 10,
+            "observation": "Hamor oferece terra, residência, negócios e aquisição de propriedades.",
+            "interpretation": "O argumento econômico procura tornar atraente a fusão social; bens e oportunidades aparecem ao lado de uma questão que exige resposta moral, não apenas vantagem material.",
+            "limit": "Compensação econômica não substitui justiça nem proteção."
+          },
+          {
+            "verse": 11,
+            "observation": "Siquém pede favor ao pai e aos irmãos de Diná e oferece pagamento.",
+            "interpretation": "O agressor dirige sua oferta a familiares da vítima, não a ela; a narrativa evidencia uma assimetria entre o interesse dele e a voz de Diná, que não é ouvida.",
+            "limit": "Não deduzir perdão da disposição de pagar."
+          },
+          {
+            "verse": 12,
+            "observation": "Siquém aceita um dote elevado em troca do casamento desejado.",
+            "interpretation": "Sua oferta subordina a negociação a uma meta pessoal, sem uma confissão explícita do dano causado; o preço proposto não expressa a vontade da mulher.",
+            "limit": "Diná não é mercadoria a ser adquirida."
+          },
+          {
+            "verse": 13,
+            "observation": "Os filhos de Jacó respondem com falsidade à proposta de Hamor e Siquém.",
+            "interpretation": "O narrador identifica expressamente o engano, mesmo explicando seu motivo pela violência sofrida pela irmã; assim, razão do ato e legitimidade do ato não se confundem.",
+            "limit": "Ter sofrido injustiça não torna a fraude virtuosa."
+          },
+          {
+            "verse": 14,
+            "observation": "Os irmãos alegam que dar a irmã a um incircunciso seria vergonhoso.",
+            "interpretation": "A linguagem da identidade do pacto é trazida à negociação; à luz da falsidade indicada antes, percebe-se que a objeção faz parte de uma estratégia enganosa.",
+            "limit": "Não reduzir a violência sofrida a distinções étnicas."
+          },
+          {
+            "verse": 15,
+            "observation": "Os irmãos estabelecem a circuncisão masculina como condição para aceitar a proposta.",
+            "interpretation": "Um sinal religioso de pertencimento à aliança é instrumentalizado como requisito político; sua finalidade original em Gênesis 17 ajuda a expor o desvio.",
+            "limit": "Não supor que o rito legitime os fins dos irmãos."
+          },
+          {
+            "verse": 16,
+            "observation": "Os filhos de Jacó prometem casamentos mútuos e integração em um povo.",
+            "interpretation": "A promessa de convivência cria expectativa de reciprocidade, enquanto o leitor já sabe que o discurso foi marcado pela falsidade, realçando sua dimensão de traição.",
+            "limit": "Não tratar promessa enganosa como pacto verdadeiro."
+          },
+          {
+            "verse": 17,
+            "observation": "Os irmãos afirmam que partirão com Diná se a condição não for aceita.",
+            "interpretation": "A alternativa apresentada parece delimitar os termos do acordo; o relato posterior mostra que essa possibilidade de saída não corresponde ao propósito oculto dos negociadores.",
+            "limit": "Não atribuir à jovem as condições impostas pelos irmãos."
+          },
+          {
+            "verse": 18,
+            "observation": "Hamor e Siquém recebem favoravelmente a condição apresentada.",
+            "interpretation": "O acordo verbal ocorre entre negociadores com interesses próprios; a satisfação deles ignora tanto o engano dos irmãos quanto a questão da violência contra Diná.",
+            "limit": "Consentimento de representantes não comprova consentimento dela."
+          },
+          {
+            "verse": 19,
+            "observation": "Siquém aceita prontamente e sua posição de respeito familiar é destacada.",
+            "interpretation": "A urgência decorre do desejo de casar, e o prestígio explica a força de sua influência naquele contexto; a honra social contrasta com sua ação anterior.",
+            "limit": "Respeitabilidade pública não isenta ninguém de responsabilidade."
+          },
+          {
+            "verse": 20,
+            "observation": "Hamor e Siquém levam a proposta aos cidadãos, à porta da cidade.",
+            "interpretation": "A reunião pública mostra a passagem da negociação doméstica para uma decisão comunitária, envolvendo pessoas além do agressor e da família diretamente afetada.",
+            "limit": "Não imputar a todos o crime singular de Siquém."
+          },
+          {
+            "verse": 21,
+            "observation": "Os oradores apresentam a família de Jacó como pacífica e oferecem convivência.",
+            "interpretation": "Seu discurso destaca espaço, negócios e matrimônios, mas desconhece o propósito oculto dos irmãos; o contraste entre aparência pacífica e intenção real prepara a tragédia.",
+            "limit": "Não confundir apresentação favorável com avaliação verdadeira."
+          },
+          {
+            "verse": 22,
+            "observation": "A circuncisão é anunciada como condição coletiva de residência e união.",
+            "interpretation": "O que começou como exigência dos irmãos é transmitido como requisito de integração; assim, um grupo inteiro é mobilizado para um acordo cujo engano ignora.",
+            "limit": "Não atribuir sinceridade religiosa à aceitação comunitária."
+          },
+          {
+            "verse": 23,
+            "observation": "Hamor e Siquém sugerem que a união trará posse dos bens de Jacó.",
+            "interpretation": "A expectativa de vantagem econômica revela outro interesse no acordo, para além do casamento; os cidadãos são persuadidos por possíveis ganhos patrimoniais.",
+            "limit": "Ganância não torna admissível a matança posterior."
+          },
+          {
+            "verse": 24,
+            "observation": "Os cidadãos concordam e os homens da cidade são circuncidados.",
+            "interpretation": "A ação coletiva concretiza a condição e coloca os participantes em situação vulnerável, sem que o narrador descreva uma adesão sincera à aliança de Deus.",
+            "limit": "Não confundir ato externo com transformação espiritual."
+          },
+          {
+            "verse": 25,
+            "observation": "Simeão e Levi atacam a cidade e matam seus homens quando estão debilitados.",
+            "interpretation": "A passagem desloca o foco da negociação enganosa para a violência de alcance coletivo, que ultrapassa a responsabilização de Siquém e causa outras vítimas.",
+            "limit": "O ataque não é mandamento divino nem modelo de justiça."
+          },
+          {
+            "verse": 26,
+            "observation": "Hamor e Siquém são mortos e Diná é retirada da casa de Siquém.",
+            "interpretation": "A retirada da jovem encerra sua permanência naquele lugar, mas vem acompanhada de mortes; o texto não descreve seu estado interior nem sua recuperação.",
+            "limit": "Não presumir que a morte do agressor cure o trauma."
+          },
+          {
+            "verse": 27,
+            "observation": "Os demais filhos de Jacó participam do saque da cidade após as mortes.",
+            "interpretation": "A justificativa narrada remete à violação de Diná, porém o saque amplia a violência para os bens alheios e deixa a indignação inicial transformada em exploração.",
+            "limit": "Motivo compreensível não significa permissão moral."
+          },
+          {
+            "verse": 28,
+            "observation": "Rebanhos e bens da cidade e do campo são levados pelos saqueadores.",
+            "interpretation": "A enumeração de propriedades revela a escala material da apropriação; o conflito deixa de se limitar à busca de proteção para Diná.",
+            "limit": "Não celebrar espólios como bênção de Deus."
+          },
+          {
+            "verse": 29,
+            "observation": "Mulheres e crianças são levadas prisioneiras com os bens saqueados.",
+            "interpretation": "A narrativa mostra pessoas vulneráveis convertidas em vítimas de outra violência coletiva; a dor sofrida por Diná não justifica multiplicar o sofrimento de terceiros.",
+            "limit": "Não tratar mulheres e crianças como propriedade."
+          },
+          {
+            "verse": 30,
+            "observation": "Jacó censura Simeão e Levi e teme represálias contra sua casa.",
+            "interpretation": "Sua fala explicita o risco de sobrevivência da pequena família em meio aos povos vizinhos; o argumento registrado enfatiza consequências, sem constituir a avaliação moral completa da história.",
+            "limit": "Não fazer da segurança da reputação o centro da resposta ao abuso."
+          },
+          {
+            "verse": 31,
+            "observation": "Os irmãos encerram a discussão questionando o tratamento imposto à irmã.",
+            "interpretation": "A pergunta recorda a injustiça real contra Diná e desafia o silêncio, mas a narrativa não oferece autorização para os métodos usados; Gênesis 49 condena a violência de Simeão e Levi.",
+            "limit": "Não aplicar à vítima a comparação ofensiva usada pelos irmãos."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 1,
+    "chapter_number": 35,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco tradicionalmente associado a Moisés; o capítulo não identifica seu redator.",
+        "audience": "Israel recebe a história de Jacó como memória de sua origem e da fidelidade do Deus da aliança; a Igreja a lê na história bíblica da redenção.",
+        "genre": "Narrativa patriarcal de culto, renovação da promessa, luto e genealogia.",
+        "setting": "Após a crise de Siquém, a família se dirige a Betel, segue por Efrata e chega à antiga morada patriarcal em Hebrom. A narrativa acompanha a renovação da aliança e o encerramento de gerações."
+      },
+      "exegesis": {
+        "structure": "1–8: purificação, retorno a Betel e morte de Débora; 9–15: renovação da bênção; 16–20: nascimento de Benjamim e luto por Raquel; 21–26: transgressão de Rúben e genealogia; 27–29: chegada a Isaque e seu sepultamento.",
+        "terms": [
+          {
+            "term": "Betel e El-Betel",
+            "explanation": "Os nomes preservam a memória da aparição e do Deus que se revelou naquele lugar; o foco da adoração é o Senhor."
+          },
+          {
+            "term": "Purificação",
+            "explanation": "A retirada dos ídolos e os gestos corporais preparam a família para a adoração; são sinais de ruptura com lealdades rivais."
+          },
+          {
+            "term": "Israel",
+            "explanation": "Nome anunciado em Gênesis 32 e reafirmado aqui, ligado à identidade de Jacó e do povo que virá dele."
+          },
+          {
+            "term": "Deus Todo-poderoso",
+            "explanation": "Título pelo qual Deus se apresenta ao prometer descendência e continuidade da aliança."
+          }
+        ]
+      },
+      "theology": "A renovação graciosa da promessa antecede e fundamenta a resposta da família. O relato combina adoração, vulnerabilidade e responsabilidade humana: a fidelidade de Deus não elimina o luto nem legitima a transgressão. Na leitura arminiana, sua iniciativa demanda resposta livre e perseverante, sem fazer da obediência uma compra da graça.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 28,
+          "start": 13,
+          "end": 19,
+          "explanation": "A aparição anterior em Betel reúne promessa de retorno, presença e o primeiro memorial de pedra; o capítulo 35 retoma esses temas."
+        },
+        {
+          "book_id": 1,
+          "chapter": 32,
+          "start": 24,
+          "end": 30,
+          "explanation": "Na luta noturna, Jacó recebe o nome Israel, reafirmado na nova manifestação divina."
+        },
+        {
+          "book_id": 13,
+          "chapter": 5,
+          "start": 1,
+          "end": 2,
+          "explanation": "A genealogia posterior associa a desonra cometida por Rúben à transferência dos direitos de filho mais velho para os filhos de José."
+        },
+        {
+          "book_id": 43,
+          "chapter": 4,
+          "start": 21,
+          "end": 24,
+          "explanation": "Jesus anuncia a adoração ao Pai em espírito e em verdade, para além da disputa sobre lugares de culto; ilumina a leitura cristã sem negar a importância histórica de Betel."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP sobre Gênesis 35, para aprofundar costumes de purificação, monumentos de pedra, sepultamento e genealogias."
+        }
+      ],
+      "reflection": "Nem toda caminhada acompanhada por Deus é uma caminhada sem lágrimas. Betel recorda o retorno prometido e cumprido; o caminho de Efrata recorda a fragilidade da vida. A fé não precisa apagar uma lembrança para acolher a outra.",
+      "tension": "A família abandona seus ídolos e recebe a renovação da promessa, mas sofre mortes e uma grave ruptura interna. O narrador conserva tanto a graça quanto a realidade das perdas e dos pecados.",
+      "learning": "A resposta à graça envolve adoração sincera, abandono de lealdades rivais e responsabilidade nas relações. O luto tem lugar legítimo na história dos que confiam em Deus.",
+      "applications": [
+        "Identifique uma prática que compete com sua fidelidade a Deus e procure uma mudança concreta, sem impor sinais religiosos externos a outras pessoas.",
+        "Reserve espaço para ouvir alguém enlutado, sem atribuir sua perda à falta de fé nem apressar sua recuperação.",
+        "Leia a história de Rúben com atenção às pessoas sem voz: assuma responsabilidade por abusos e procure ajuda segura diante de violações."
+      ],
+      "prayer": "Senhor fiel, obrigado porque tua palavra sustenta o caminho mesmo quando há perdas. Ensina-nos a renunciar à idolatria, cultivar uma adoração verdadeira, acolher quem sofre e assumir a responsabilidade por nossas escolhas. Dá-nos graça para caminhar em verdade.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:35",
+        "edition": "ONBV",
+        "thesis": "O Deus da aliança conduz Israel de volta a Betel, reafirma sua palavra e mantém sua história através da fragilidade humana, sem transformar bênção em imunidade ao sofrimento.",
+        "summary": "Deus manda Jacó voltar a Betel, e a família entrega os ídolos antes de partir. A viagem é protegida, Jacó ergue um altar e Débora morre. Deus reaparece, reafirma o nome Israel e promete descendência e terra; Jacó marca o encontro com uma coluna. A caminho de Efrata nasce Benjamim, mas Raquel morre. Depois da notícia da transgressão de Rúben, o narrador lista os doze filhos. Jacó chega a Isaque, e seu pai, ao morrer, é enterrado por Esaú e Jacó.",
+        "reading_method": "Compare Betel em Gênesis 28 com o retorno em Gênesis 35. Distinga as palavras divinas, os gestos cultuais de Jacó, os relatos de perda e as fórmulas genealógicas; note a presença de Benjamim fora de Padã-Arã.",
+        "movements": [
+          {
+            "title": "Retorno e adoração",
+            "start": 1,
+            "end": 8,
+            "explanation": "Deus chama Jacó a Betel, e a família abandona os ídolos, celebra o encontro e registra a morte de Débora."
+          },
+          {
+            "title": "Renovação da aliança",
+            "start": 9,
+            "end": 15,
+            "explanation": "O nome Israel, as promessas de descendência e terra, e o memorial reafirmam a continuidade da palavra divina."
+          },
+          {
+            "title": "Nascimento e luto",
+            "start": 16,
+            "end": 20,
+            "explanation": "O nascimento de Benjamim coincide com a morte de Raquel, unindo a continuidade da vida familiar à dor da despedida."
+          },
+          {
+            "title": "Ruptura e genealogia",
+            "start": 21,
+            "end": 26,
+            "explanation": "O relato de Rúben precede a lista dos doze filhos organizados segundo suas mães e preserva a memória da família."
+          },
+          {
+            "title": "Encerramento de uma geração",
+            "start": 27,
+            "end": 29,
+            "explanation": "Jacó retorna à casa do pai, e o sepultamento de Isaque reúne os dois irmãos no cumprimento de seu dever."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "A motivação para a adoração deriva da presença divina reconhecida por Jacó ao longo do caminho."
+          },
+          {
+            "verse": 10,
+            "insight": "O nome Israel, anunciado antes na luta, é reafirmado pela palavra de Deus."
+          },
+          {
+            "verse": 18,
+            "insight": "Os nomes dados ao filho conservam justapostas as perspectivas dos pais em meio ao nascimento e à morte."
+          },
+          {
+            "verse": 22,
+            "insight": "A notícia da transgressão de Rúben vem imediatamente antes da lista dos doze filhos de Jacó."
+          },
+          {
+            "verse": 29,
+            "insight": "O sepultamento de Isaque reúne os irmãos numa responsabilidade compartilhada."
+          }
+        ],
+        "biblical_theology": "A promessa de Gênesis 28:13–19 e a mudança de nome em 32:24–30 convergem na experiência de Betel. O nascimento, o luto e as desordens familiares mostram que a aliança não pressupõe perfeição humana. A perda dos direitos de Rúben é explicitada em 1 Crônicas 5:1–2. Na perspectiva cristã clássica, a graça divina é anterior ao culto e convoca à fidelidade; João 4:21–24 situa a adoração no horizonte da revelação de Jesus, sem reduzir Deus a lugares ou rituais. A leitura pentecostal arminiana reconhece a presença e a ação divinas e a responsabilidade real da resposta humana.",
+        "doctrines": [
+          {
+            "title": "Adoração e santidade",
+            "verse": 2,
+            "teaching": "A retirada dos ídolos concretiza a resposta à convocação divina e ilustra a necessidade de fidelidade exclusiva ao Senhor.",
+            "limit": "Não se deve deduzir um código universal de vestimenta ou proibição de adornos."
+          },
+          {
+            "title": "Fidelidade e identidade",
+            "verse": 10,
+            "teaching": "O Senhor reafirma tanto o nome Israel quanto o propósito da aliança, mostrando a continuidade de sua ação ao longo das gerações.",
+            "limit": "Identidade recebida não dispensa arrependimento nem significa perfeição dos personagens."
+          },
+          {
+            "title": "Esperança em meio ao luto",
+            "verse": 19,
+            "teaching": "A narrativa integra a morte de Raquel à história da promessa, permitindo lamentar sem concluir que Deus abandonou a família.",
+            "limit": "Não explica a causa de toda perda nem atribui o sofrimento à incredulidade."
+          }
+        ],
+        "interpretive_care": "Não confunda purificação ritual antiga com mérito da salvação, nem prosperidade familiar com garantia de ausência de sofrimento. Não atribua culpa a Raquel pela morte, nem a Bila pela ação de Rúben; o texto não fornece a perspectiva dela. A lista resume a origem dos filhos em Padã-Arã sem apagar o nascimento de Benjamim em Canaã, registrado poucos versos antes. O relato não prescreve poligamia ou servidão.",
+        "questions": [
+          "Como a recordação de Betel transforma a adoração de Jacó em resposta à graça?",
+          "De que modo as mortes registradas neste capítulo corrigem a ideia de que bênção significa ausência de sofrimento?",
+          "O que a genealogia e a transgressão de Rúben ensinam sobre dignidade, memória e responsabilidade familiar?"
+        ],
+        "exercise": "Trace o itinerário de Siquém a Betel, Efrata e Hebrom conforme o capítulo. Em cada ponto, registre um acontecimento e diferencie o que Deus promete, o que os personagens decidem e o que a narrativa relata sem explicação causal.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Deus ordena a Jacó que suba a Betel, ali resida e construa um altar.",
+            "interpretation": "A ordem retoma o encontro durante a fuga de Esaú e chama Jacó a responder, no presente, à fidelidade que reconheceu ao longo da viagem.",
+            "limit": "Não equivale a uma ordem de mudança para todo crente."
+          },
+          {
+            "verse": 2,
+            "observation": "Jacó orienta sua família e os acompanhantes a abandonar imagens estrangeiras, purificar-se e trocar de roupas.",
+            "interpretation": "O abandono da idolatria e os gestos de purificação marcam a preparação comunitária para a adoração do Deus da aliança.",
+            "limit": "A roupa limpa não purifica automaticamente o coração."
+          },
+          {
+            "verse": 3,
+            "observation": "Jacó convoca todos e recorda o Deus que o ouviu na angústia e o acompanhou.",
+            "interpretation": "Sua convocação deriva do testemunho da presença divina: o altar é resposta agradecida à graça anterior, não meio de comprá-la.",
+            "limit": "Não promete que toda oração terá o mesmo desfecho."
+          },
+          {
+            "verse": 4,
+            "observation": "O grupo entrega os ídolos e os brincos, e Jacó os enterra perto de Siquém.",
+            "interpretation": "A renúncia recebe expressão concreta: os objetos entregues deixam de acompanhar o grupo no caminho a Betel.",
+            "limit": "O texto não diz que todo brinco seja idólatra."
+          },
+          {
+            "verse": 5,
+            "observation": "O terror de Deus alcança as cidades próximas e impede a perseguição.",
+            "interpretation": "Depois da crise em Siquém, a narrativa atribui a proteção da viagem à ação de Deus, não à superioridade militar da família.",
+            "limit": "Não legitima ameaça religiosa nem assegura imunidade a ataques."
+          },
+          {
+            "verse": 6,
+            "observation": "Jacó e seus acompanhantes chegam a Luz, identificada como Betel, em Canaã.",
+            "interpretation": "A chegada confirma que o caminho de volta conduz ao lugar da antiga promessa e que a família participa daquela memória.",
+            "limit": "A localização não confere poder mágico ao solo."
+          },
+          {
+            "verse": 7,
+            "observation": "Jacó constrói o altar e chama o lugar El-Betel, recordando a aparição durante a fuga.",
+            "interpretation": "O nome relaciona o lugar ao Deus que se revelou, de modo que a memória é centrada no Senhor e na sua iniciativa.",
+            "limit": "O monumento não substitui o Deus que o motivou."
+          },
+          {
+            "verse": 8,
+            "observation": "Débora, ama de Rebeca, morre e é sepultada junto ao carvalho chamado Alom-Bacute.",
+            "interpretation": "A breve notícia preserva a memória de uma mulher ligada à história familiar e insere o luto no próprio retorno a Betel.",
+            "limit": "O relato não especifica a causa da morte nem todo seu percurso."
+          },
+          {
+            "verse": 9,
+            "observation": "Após o retorno de Padã-Arã, Deus volta a aparecer a Jacó e o abençoa.",
+            "interpretation": "A renovação da bênção evidencia continuidade entre a jornada anterior e a permanência na terra prometida.",
+            "limit": "Bênção não significa ausência de perdas na etapa seguinte."
+          },
+          {
+            "verse": 10,
+            "observation": "Deus reafirma a mudança de nome de Jacó para Israel.",
+            "interpretation": "A palavra retoma a identidade anunciada na luta de Gênesis 32; a história do indivíduo passa a antecipar a história de seu povo.",
+            "limit": "A mudança de nome não torna Jacó impecável."
+          },
+          {
+            "verse": 11,
+            "observation": "O Deus Todo-poderoso promete descendência, nações e reis.",
+            "interpretation": "A fecundidade da aliança aponta para gerações futuras, mostrando que o propósito divino ultrapassa a existência individual de Jacó.",
+            "limit": "Não é promessa universal de filhos nem de autoridade política."
+          },
+          {
+            "verse": 12,
+            "observation": "Deus promete a Jacó e seus descendentes a terra dada a Abraão e Isaque.",
+            "interpretation": "O mesmo compromisso conecta as três gerações patriarcais e mantém o fio da promessa dentro da história de Israel.",
+            "limit": "Não dá ao leitor direito automático sobre bens alheios."
+          },
+          {
+            "verse": 13,
+            "observation": "Deus se eleva do lugar onde tinha falado com Jacó.",
+            "interpretation": "O encerramento da manifestação distingue a aparição recebida naquele momento da presença divina que sustenta a história.",
+            "limit": "Não descreve a totalidade do ser divino como localizado no espaço."
+          },
+          {
+            "verse": 14,
+            "observation": "Jacó ergue coluna de pedra, derrama vinho e unge a coluna com azeite.",
+            "interpretation": "O memorial e os gestos cultuais marcam a gratidão pela palavra recebida e conservam a lembrança do encontro.",
+            "limit": "Não institui sacramento nem técnica obrigatória de consagração."
+          },
+          {
+            "verse": 15,
+            "observation": "Jacó chama de Betel o lugar em que Deus falou.",
+            "interpretation": "A repetição do nome realça a continuidade entre a antiga experiência e a renovação da promessa naquele lugar.",
+            "limit": "A sacralidade do encontro não torna indispensável aquele local para a oração cristã."
+          },
+          {
+            "verse": 16,
+            "observation": "Na viagem em direção a Efrata, Raquel sofre durante o parto.",
+            "interpretation": "A narrativa põe o risco da vida ao lado da promessa de descendência, recusando uma leitura triunfalista da bênção.",
+            "limit": "Não se deve atribuir complicações obstétricas à pouca fé."
+          },
+          {
+            "verse": 17,
+            "observation": "A parteira procura encorajar Raquel anunciando outro filho.",
+            "interpretation": "O gesto de apoio humano destaca o cuidado em meio à dor, ainda que o anúncio não remova a gravidade da situação.",
+            "limit": "A palavra de ânimo não garante a recuperação da mãe."
+          },
+          {
+            "verse": 18,
+            "observation": "Raquel, morrendo, chama o bebê Benoni; Jacó lhe dá o nome Benjamim.",
+            "interpretation": "Os dois nomes preservam a tensão entre a perspectiva da perda e a continuidade da vida familiar na chegada do filho.",
+            "limit": "A mudança do nome não apaga a dor nem desvaloriza a voz de Raquel."
+          },
+          {
+            "verse": 19,
+            "observation": "Raquel morre e é sepultada junto ao caminho de Efrata, identificada como Belém.",
+            "interpretation": "A sepultura situa a morte na geografia da caminhada e fixa na memória familiar o peso daquela perda.",
+            "limit": "A identificação literária não resolve todas as questões arqueológicas."
+          },
+          {
+            "verse": 20,
+            "observation": "Jacó estabelece sobre a sepultura de Raquel uma coluna lembrada pelo narrador.",
+            "interpretation": "A coluna de memória testemunha o luto e a importância da pessoa perdida, distinta do memorial de adoração em Betel.",
+            "limit": "O marcador não manda venerar sepulturas."
+          },
+          {
+            "verse": 21,
+            "observation": "Israel prossegue a viagem e arma sua tenda além da torre de Éder.",
+            "interpretation": "O uso do novo nome acompanha a continuidade da peregrinação apesar da perda, mostrando que luto e responsabilidade podem coexistir.",
+            "limit": "Não exige recomeço imediato de quem está sofrendo."
+          },
+          {
+            "verse": 22,
+            "observation": "Rúben tem relações com Bila, concubina de seu pai; Israel fica sabendo, e o relato introduz os doze filhos.",
+            "interpretation": "A notícia revela a ruptura dentro da família da promessa. Crônicas associa depois a desonra à perda do direito de primogenitura.",
+            "limit": "Não se presume consentimento ou culpa de Bila; o texto não relata sua perspectiva."
+          },
+          {
+            "verse": 23,
+            "observation": "O texto enumera os seis filhos de Lia, começando pelo primogênito Rúben.",
+            "interpretation": "A genealogia preserva o lugar dos filhos de Lia e fornece a base familiar para as tribos reconhecidas mais tarde.",
+            "limit": "Primogenitura genealógica não é garantia de superioridade moral."
+          },
+          {
+            "verse": 24,
+            "observation": "José e Benjamim são identificados como os filhos de Raquel.",
+            "interpretation": "A lista mantém a memória materna após a notícia da morte, conectando os irmãos aos acontecimentos narrados adiante.",
+            "limit": "A genealogia não autoriza favorecer um ramo familiar em detrimento de outro."
+          },
+          {
+            "verse": 25,
+            "observation": "Dã e Naftali são registrados como filhos de Bila, serva de Raquel.",
+            "interpretation": "A enumeração reconhece os dois filhos na família de Israel e registra a condição social da mãe sem ocultá-la.",
+            "limit": "A existência da relação não legitima a exploração de pessoas escravizadas."
+          },
+          {
+            "verse": 26,
+            "observation": "Gade e Aser são filhos de Zilpa, serva de Lia; a lista termina com a fórmula de nascimento em Padã-Arã.",
+            "interpretation": "A conclusão reúne os doze filhos; a fórmula geográfica deve ser lida com a exceção explícita de Benjamim, nascido a caminho de Efrata.",
+            "limit": "Não se deve apagar a exceção nem transformar servidão em ideal."
+          },
+          {
+            "verse": 27,
+            "observation": "Jacó chega à casa de Isaque em Manre, na região identificada como Hebrom.",
+            "interpretation": "A reunião com o pai liga o regresso de Jacó às antigas moradas dos patriarcas e encerra parte do percurso iniciado na fuga.",
+            "limit": "O texto não descreve em detalhe a convivência familiar após a chegada."
+          },
+          {
+            "verse": 28,
+            "observation": "O narrador registra os cento e oitenta anos vividos por Isaque.",
+            "interpretation": "A informação biográfica prepara o encerramento da geração de Isaque e situa sua morte no curso da história patriarcal.",
+            "limit": "A longevidade não é medida automática da aprovação divina."
+          },
+          {
+            "verse": 29,
+            "observation": "Isaque morre idoso, é reunido a seus antepassados e enterrado pelos dois filhos.",
+            "interpretation": "O sepultamento conjunto de Esaú e Jacó registra uma responsabilidade partilhada no fim da geração paterna, mesmo após conflitos anteriores.",
+            "limit": "A cena não comprova uma reconciliação sem qualquer tensão futura."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 19,
+    "study": {
+      "literary_context": {
+        "author": "O título não numerado atribui o poema a Davi, sem especificar sua ocasião.",
+        "audience": "Israel, comunidade chamada a reconhecer o Criador e a acolher a instrução divina.",
+        "genre": "Hino de louvor com reflexão sapiencial e oração.",
+        "setting": "O poema contempla a regularidade dos céus e passa à excelência da instrução do Senhor, terminando em exame da consciência."
+      },
+      "exegesis": {
+        "structure": "Versos 1–6: testemunho da criação; 7–11: excelência da instrução divina; 12–14: petição por perdão, proteção e integridade.",
+        "terms": [
+          {
+            "term": "Firmamento",
+            "explanation": "Imagem poética da vastidão celeste como testemunha do trabalho do Criador."
+          },
+          {
+            "term": "Lei",
+            "explanation": "A instrução divina orienta a vida de Israel, revitaliza o ser humano e transmite sabedoria."
+          },
+          {
+            "term": "Pecados ocultos",
+            "explanation": "Falhas que escapam à percepção do próprio orante, demonstrando sua necessidade de perdão."
+          },
+          {
+            "term": "Rocha e Libertador",
+            "explanation": "Imagens de segurança e resgate que fundamentam a confiança do suplicante."
+          }
+        ]
+      },
+      "theology": "O universo testemunha o poder do Criador, enquanto sua instrução comunica a direção ética que o ser humano necessita. Em lugar de confiar no próprio discernimento, o fiel busca perdão e transformação pela graça.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 1,
+          "start": 14,
+          "end": 18,
+          "explanation": "Gênesis atribui ao Criador a ordem dos luminares e dos tempos, iluminando a contemplação do salmo."
+        },
+        {
+          "book_id": 19,
+          "chapter": 119,
+          "start": 97,
+          "end": 104,
+          "explanation": "O amor à lei inclui meditação, sabedoria prática e repúdio à mentira, retomando imagens de doçura e instrução."
+        },
+        {
+          "book_id": 45,
+          "chapter": 1,
+          "start": 19,
+          "end": 21,
+          "explanation": "Paulo reconhece a manifestação das qualidades do Criador nas coisas feitas e a responsabilidade humana de adorá-lo."
+        },
+        {
+          "book_id": 55,
+          "chapter": 3,
+          "start": 14,
+          "end": 17,
+          "explanation": "As Escrituras ensinam e corrigem, e conduzem à sabedoria para receber a salvação mediante a fé em Cristo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para aprofundar o contexto literário e cultural da passagem."
+        }
+      ],
+      "reflection": "Contemplar o universo pode suscitar gratidão, mas o poema conduz além da admiração: ouvir a instrução divina e suplicar que ela transforme o interior.",
+      "tension": "O testemunho da criação é amplo, porém o conhecimento moral do próprio coração é limitado. A oração final reconhece essa distância.",
+      "learning": "A revelação convida a gratidão, aprendizado e arrependimento. A obediência é resposta à graça, não preço de salvação.",
+      "applications": [
+        "Reserve um momento para observar a criação e agradecer ao Senhor sem confundir criatura e Criador.",
+        "Leia uma instrução bíblica no contexto e escolha uma ação concreta coerente com ela.",
+        "Peça a Deus discernimento sobre atitudes negligenciadas e busque corrigir danos identificados."
+      ],
+      "prayer": "Senhor, tua criação proclama tua grandeza e tua palavra ilumina nossa vida. Perdoa as falhas que não reconhecemos, guarda-nos de escolhas deliberadamente destrutivas e transforma nossos pensamentos e palavras.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:19",
+        "edition": "ONBV",
+        "thesis": "A glória do Criador, a qualidade de sua instrução e a necessidade de sua graça convergem na oração por uma vida íntegra.",
+        "summary": "O salmo abre contemplando o céu como testemunha universal e silenciosa de Deus. Por imagens de noivo e atleta, celebra a regularidade do sol. Em seguida, descreve a instrução divina como perfeita, sábia, justa e preciosa. Reconhecendo que não percebe todos os próprios pecados, o adorador pede perdão, libertação do domínio do mal e integridade da palavra e do pensamento.",
+        "reading_method": "Observe a mudança das imagens celestes para os atributos da instrução e, por fim, para a oração pessoal. Compare o que Deus revela com aquilo que o adorador admite desconhecer de si.",
+        "movements": [
+          {
+            "title": "Louvor do Criador",
+            "start": 1,
+            "end": 6,
+            "explanation": "O céu e o curso do sol comunicam a glória divina sem linguagem humana."
+          },
+          {
+            "title": "Valor da instrução",
+            "start": 7,
+            "end": 11,
+            "explanation": "A palavra divina restaura, ensina, alegra e corrige quem se abre a ela."
+          },
+          {
+            "title": "Oração por integridade",
+            "start": 12,
+            "end": 14,
+            "explanation": "A percepção dos limites humanos conduz a pedidos de perdão e transformação."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "A ausência de palavras audíveis não impede a abrangência do testemunho celeste."
+          },
+          {
+            "verse": 7,
+            "insight": "O texto passa da criação à instrução explícita do Senhor."
+          },
+          {
+            "verse": 12,
+            "insight": "O conhecimento da lei não dispensa a humildade sobre a própria condição."
+          }
+        ],
+        "biblical_theology": "Gênesis apresenta os luminares como criaturas; Romanos 1 relaciona seu testemunho à responsabilidade humana. Salmo 119 celebra a sabedoria da instrução, e 2 Timóteo aponta para sua função corretiva e para a fé em Cristo. Na leitura cristã, a graça não exclui a formação ética.",
+        "doctrines": [
+          {
+            "title": "Revelação",
+            "verse": 1,
+            "teaching": "Deus manifesta sua glória na criação e comunica sua instrução ao povo por sua palavra.",
+            "limit": "A criação não equivale a uma exposição completa do evangelho."
+          },
+          {
+            "title": "Santificação",
+            "verse": 11,
+            "teaching": "A palavra corrige e orienta a vida do fiel em uma resposta contínua de obediência.",
+            "limit": "As recompensas não são garantia de riqueza ou compra da salvação."
+          },
+          {
+            "title": "Perdão",
+            "verse": 12,
+            "teaching": "A oração reconhece que Deus conhece pecados que escapam ao julgamento do ser humano.",
+            "limit": "Não exige recordar obsessivamente cada falha para receber o perdão."
+          }
+        ],
+        "interpretive_care": "A poesia descreve a experiência humana do curso do sol, não propõe um modelo astronômico. No verso 9, a formulação da ONBV sobre vida eterna não deve ser isolada como doutrina de salvação por mérito. Evite alimentar ansiedade religiosa com a linguagem sobre falhas ocultas.",
+        "questions": [
+          "Como a contemplação da criação pode conduzir a uma adoração responsável?",
+          "Por que a instrução é comparada a riquezas e à doçura do mel?",
+          "De que modo o exame do coração pode unir humildade e confiança no perdão?"
+        ],
+        "exercise": "Faça uma oração em três partes: louve o Criador, agradeça pela instrução recebida e peça discernimento sobre uma atitude concreta que precisa mudar. Escreva uma ação possível.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Os céus e o firmamento proclamam a obra divina.",
+            "interpretation": "A poesia convida a perceber no mundo criado sinais da grandeza de quem o fez.",
+            "limit": "Não identifica o universo com o próprio Deus."
+          },
+          {
+            "verse": 2,
+            "observation": "Dias e noites comunicam continuamente essa glória.",
+            "interpretation": "A sucessão regular do tempo aponta para um testemunho que não se restringe a ocasiões religiosas.",
+            "limit": "Não torna cada fenômeno um recado pessoal."
+          },
+          {
+            "verse": 3,
+            "observation": "O discurso dos céus não possui palavras audíveis.",
+            "interpretation": "A linguagem paradoxal sublinha que a criação comunica por sua existência, não mediante frases humanas.",
+            "limit": "Não substitui a instrução bíblica específica."
+          },
+          {
+            "verse": 4,
+            "observation": "O testemunho alcança a terra e o poema apresenta a morada do sol.",
+            "interpretation": "O alcance universal rompe fronteiras de idioma; o sol aparece como parte da obra ordenada por Deus.",
+            "limit": "Não implica uma mensagem verbal secreta nos astros."
+          },
+          {
+            "verse": 5,
+            "observation": "O percurso solar é comparado à alegria do noivo e à força do atleta.",
+            "interpretation": "As metáforas celebram beleza e regularidade, despertando admiração pela obra do Criador.",
+            "limit": "Não formula uma teoria astronômica."
+          },
+          {
+            "verse": 6,
+            "observation": "O calor do sol alcança toda a terra em linguagem poética.",
+            "interpretation": "A experiência comum do calor torna sensível a abrangência do testemunho da criação.",
+            "limit": "Não é afirmação técnica sobre temperaturas locais."
+          },
+          {
+            "verse": 7,
+            "observation": "A instrução do Senhor restaura e transmite sabedoria ao aprendiz.",
+            "interpretation": "A revelação específica orienta pessoas dispostas a aprender, oferecendo uma direção confiável além da contemplação da natureza.",
+            "limit": "Não promete compreensão imediata de todo texto."
+          },
+          {
+            "verse": 8,
+            "observation": "As ordens são justas e os preceitos iluminam o olhar.",
+            "interpretation": "A obediência esclarece escolhas e pode produzir alegria porque é guiada pelo caráter justo de Deus.",
+            "limit": "Não considera tristeza uma prova de desobediência."
+          },
+          {
+            "verse": 9,
+            "observation": "O verso associa pureza e vida à instrução verdadeira e justa.",
+            "interpretation": "A fidelidade ao Senhor é o horizonte da vida justa; a leitura cristã articula essa resposta com a salvação recebida por graça.",
+            "limit": "Não ensina justificação por desempenho moral."
+          },
+          {
+            "verse": 10,
+            "observation": "A palavra supera o ouro e o mel em valor e sabor.",
+            "interpretation": "As imagens deslocam o centro do desejo da riqueza material para o bem da sabedoria divina.",
+            "limit": "Não exige desprezar todos os bens materiais."
+          },
+          {
+            "verse": 11,
+            "observation": "A instrução adverte e promete recompensa à fidelidade.",
+            "interpretation": "O ensino protege contra escolhas destrutivas, e a obediência tem valor que não se reduz ao ganho econômico.",
+            "limit": "Não garante prosperidade ou ausência de sofrimento."
+          },
+          {
+            "verse": 12,
+            "observation": "O orante admite não perceber todos os próprios pecados e pede perdão.",
+            "interpretation": "A humildade surge quando a luz da instrução revela também os limites do autoconhecimento e a necessidade de graça.",
+            "limit": "Não exige uma investigação ansiosa de faltas imaginadas."
+          },
+          {
+            "verse": 13,
+            "observation": "O pedido inclui pecados voluntários e seu possível domínio.",
+            "interpretation": "O adorador reconhece responsabilidade pelas escolhas conscientes e pede auxílio para romper padrões de desobediência.",
+            "limit": "Não dispensa apoio responsável diante de compulsões."
+          },
+          {
+            "verse": 14,
+            "observation": "A oração abrange palavras e pensamentos diante da Rocha e Libertador.",
+            "interpretation": "A integridade envolve interior e expressão exterior, sustentados pela confiança naquele que salva.",
+            "limit": "Não transforma pensamentos involuntários em culpa automática."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 43,
+    "chapter_number": 19,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído a João; o próprio relato destaca o testemunho ocular sem nomear aqui a testemunha.",
+        "audience": "Leitores convocados a crer em Jesus Cristo diante do testemunho da sua paixão e morte.",
+        "genre": "Narrativa da paixão, julgamento e sepultamento.",
+        "setting": "Jerusalém sob domínio romano, na preparação da Páscoa; Pilatos exerce autoridade judicial, enquanto determinadas lideranças pressionam pela condenação."
+      },
+      "exegesis": {
+        "structure": "Versos 1–16: julgamento; 17–24: crucificação e inscrição; 25–30: cuidado e consumação; 31–37: morte testemunhada; 38–42: sepultamento.",
+        "terms": [
+          {
+            "term": "Rei dos Judeus",
+            "explanation": "Título empregado na zombaria e na inscrição pública, que adquire ironia narrativa diante da realeza de Jesus."
+          },
+          {
+            "term": "Autoridade de cima",
+            "explanation": "A palavra de Jesus coloca o poder humano sob autoridade superior, sem inocentar seu exercício injusto."
+          },
+          {
+            "term": "Consumado",
+            "explanation": "Declaração de conclusão da missão na cruz, ligada ao cumprimento das Escrituras."
+          },
+          {
+            "term": "Testemunho",
+            "explanation": "Atestação do que foi observado, oferecida com o propósito de conduzir o leitor à fé."
+          }
+        ]
+      },
+      "theology": "Jesus, verdadeiramente humano e Filho de Deus, entrega-se segundo sua missão redentora. A cruz revela a injustiça humana e o amor divino, não um conflito entre o Pai e o Filho. O testemunho convida à fé e a uma vida transformada.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 22,
+          "start": 16,
+          "end": 18,
+          "explanation": "A distribuição das vestes e o sorteio retomam a linguagem do justo perseguido nesse salmo."
+        },
+        {
+          "book_id": 38,
+          "chapter": 12,
+          "start": 10,
+          "end": 10,
+          "explanation": "A profecia daquele que foi traspassado é retomada explicitamente no relato, associando o olhar à lamentação."
+        },
+        {
+          "book_id": 43,
+          "chapter": 10,
+          "start": 17,
+          "end": 18,
+          "explanation": "Jesus anuncia a entrega voluntária de sua vida e a autoridade de retomá-la, situando sua morte na missão recebida do Pai."
+        },
+        {
+          "book_id": 60,
+          "chapter": 2,
+          "start": 21,
+          "end": 25,
+          "explanation": "Pedro relaciona a morte de Cristo ao perdão, à transformação da vida e ao exemplo de não retaliar."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para aprofundar o contexto literário e cultural da passagem."
+        }
+      ],
+      "reflection": "A cruz revela o contraste entre poder coercivo e amor que se entrega. Mesmo em sofrimento, Jesus cuida de pessoas próximas; o relato chama o leitor a confiar nele e tratar o próximo com dignidade.",
+      "tension": "Pilatos declara não encontrar culpa, mas cede à pressão. Aquele que parece derrotado cumpre a missão que recebeu e manifesta outra forma de realeza.",
+      "learning": "O testemunho sobre a morte real de Jesus conduz à fé. A graça oferecida em Cristo chama à resposta livre, à gratidão e ao abandono da injustiça.",
+      "applications": [
+        "Reconheça uma situação em que a pressão social ameaça uma decisão justa e busque agir com integridade.",
+        "Leia a narrativa atentamente, distinguindo as ações humanas do propósito redentor de Deus.",
+        "Ofereça cuidado concreto a alguém em luto, respeitando suas necessidades e limites."
+      ],
+      "prayer": "Senhor Jesus, agradecemos tua entrega voluntária por nós. Ajuda-nos a acolher tua graça pela fé, reconhecer a injustiça sem reproduzi-la e manifestar teu amor em cuidado concreto. Sustenta os que sofrem e dá-nos esperança em tua vitória.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "43:19",
+        "edition": "ONBV",
+        "thesis": "Na paixão de Jesus, o poder humano comete injustiça, mas o Filho cumpre sua missão redentora e sua morte é apresentada por um testemunho que convida à fé.",
+        "summary": "Pilatos submete Jesus à violência romana e, apesar de admitir a falta de fundamento para condená-lo, cede a pressões políticas. A crucificação é marcada pela inscrição real, pelo sorteio das roupas e pelo cuidado de Jesus com sua mãe e o discípulo amado. Ele declara sua missão consumada e morre. O relato confirma a realidade da morte e identifica o cumprimento das Escrituras, culminando no sepultamento realizado por José e Nicodemos.",
+        "reading_method": "Distinga as falas dos soldados, Pilatos e determinados dirigentes das palavras de Jesus. Observe os contrastes entre culpa judicial, título real, consumação, testemunho e sepultamento; leia as referências às Escrituras no seu contexto.",
+        "movements": [
+          {
+            "title": "Julgamento injusto",
+            "start": 1,
+            "end": 16,
+            "explanation": "A violência e a pressão política expõem a distância entre a declaração de inocência e a decisão do governador."
+          },
+          {
+            "title": "Crucificação e realeza",
+            "start": 17,
+            "end": 24,
+            "explanation": "O título público e o sorteio das roupas ligam a execução à ironia da narrativa e ao cumprimento das Escrituras."
+          },
+          {
+            "title": "Cuidado e consumação",
+            "start": 25,
+            "end": 30,
+            "explanation": "Jesus cuida dos seus e entrega sua vida, declarando concluída a missão."
+          },
+          {
+            "title": "Testemunho da morte",
+            "start": 31,
+            "end": 37,
+            "explanation": "A morte real é confirmada pelo relato dos acontecimentos, cuja interpretação recorre às Escrituras."
+          },
+          {
+            "title": "Sepultamento",
+            "start": 38,
+            "end": 42,
+            "explanation": "Discípulos antes discretos cuidam do corpo e o depositam em sepulcro novo."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "O governador declara ausência de motivo de acusação apesar da violência anterior."
+          },
+          {
+            "verse": 15,
+            "insight": "A declaração dos sacerdotes principais contrasta com o título que a narrativa atribui a Jesus."
+          },
+          {
+            "verse": 27,
+            "insight": "O cuidado familiar aparece no centro da narrativa da cruz."
+          },
+          {
+            "verse": 30,
+            "insight": "Jesus declara concluída sua missão e entrega o espírito."
+          },
+          {
+            "verse": 35,
+            "insight": "O testemunho é oferecido explicitamente para conduzir à fé."
+          }
+        ],
+        "biblical_theology": "O Salmo 22 ilumina a perseguição e a repartição das vestes; Zacarias 12 associa o traspassado à lamentação. João 10 anuncia a entrega voluntária da vida; 1 Pedro 2 interpreta a cruz como ato redentor que chama à vida santa. A cruz revela a graça que precede a resposta da fé.",
+        "doctrines": [
+          {
+            "title": "Cristologia",
+            "verse": 30,
+            "teaching": "O Filho encarnado sofre morte real e entrega sua vida na missão que recebeu do Pai.",
+            "limit": "Não significa que a natureza divina deixou de existir ou que a Trindade se desfez."
+          },
+          {
+            "title": "Redenção",
+            "verse": 30,
+            "teaching": "Cristo entrega sua vida pelos pecadores, oferecendo reconciliação e chamando a uma resposta de fé e arrependimento.",
+            "limit": "A graça não é licença para pecar nem recompensa comprada por obras."
+          },
+          {
+            "title": "Responsabilidade",
+            "verse": 11,
+            "teaching": "O poder humano não é absoluto, e Jesus reconhece graus de responsabilidade moral entre os agentes.",
+            "limit": "A providência divina não inocenta Pilatos, nem autoriza abuso de autoridade."
+          }
+        ],
+        "interpretive_care": "O texto identifica agentes concretos da execução, incluindo autoridade e soldados romanos e algumas lideranças judaicas. Não atribua culpa coletiva a um povo, ontem ou hoje: Jesus, sua mãe e os primeiros discípulos também eram judeus. Não use a cruz para exigir permanência de vítimas em situações de violência. As imagens de sangue e água admitem leituras simbólicas, mas a narração destaca o testemunho da morte.",
+        "questions": [
+          "O que o contraste entre a declaração de inocência e a sentença ensina sobre responsabilidade?",
+          "Como a entrega voluntária e o cuidado de Jesus revelam o caráter de sua realeza?",
+          "Por que o narrador destaca o testemunho da morte e do sepultamento?"
+        ],
+        "exercise": "Faça três colunas: atitudes dos agentes, palavras de Jesus e sinais de cumprimento das Escrituras. Termine com uma oração de fé e escolha uma atitude de justiça ou cuidado nesta semana.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Pilatos manda os soldados açoitarem Jesus.",
+            "interpretation": "A ação evidencia a participação direta da autoridade romana na violência contra o acusado, antes mesmo da decisão final.",
+            "limit": "Não legitima punição corporal como meio de justiça."
+          },
+          {
+            "verse": 2,
+            "observation": "Os soldados impõem coroa de espinhos e veste de aparência real.",
+            "interpretation": "A caricatura da realeza é uma humilhação deliberada, que a narrativa contrapõe à verdadeira dignidade de Cristo.",
+            "limit": "Não suaviza a responsabilidade pela violência praticada contra ele."
+          },
+          {
+            "verse": 3,
+            "observation": "Os soldados saúdam Jesus com zombaria e o agridem.",
+            "interpretation": "A ironia está em que o título desprezado anuncia uma realidade que os agressores não reconhecem.",
+            "limit": "Não permite ridicularizar pessoas de outras crenças."
+          },
+          {
+            "verse": 4,
+            "observation": "Pilatos apresenta Jesus e declara não encontrar motivo de acusação.",
+            "interpretation": "A declaração torna patente a incoerência moral do processo: a violência sofrida não corresponde a uma culpa demonstrada.",
+            "limit": "Não torna o governador inocente por suas palavras."
+          },
+          {
+            "verse": 5,
+            "observation": "Jesus aparece com os sinais da zombaria real.",
+            "interpretation": "O anúncio de Pilatos expõe o homem humilhado, enquanto o leitor contempla a dignidade do Filho encarnado.",
+            "limit": "Não reduz Jesus a mera figura trágica."
+          },
+          {
+            "verse": 6,
+            "observation": "Sacerdotes principais e guardas gritam pela crucificação.",
+            "interpretation": "O diálogo distingue os grupos presentes e mostra Pilatos tentando deslocar responsabilidade sem deixar de atuar no processo.",
+            "limit": "Não autoriza culpa coletiva contra judeus."
+          },
+          {
+            "verse": 7,
+            "observation": "Os interlocutores apelam à lei e à declaração de filiação divina.",
+            "interpretation": "O conflito alcança a identidade de Jesus: aquilo que no Evangelho fundamenta a fé é usado como acusação naquele julgamento.",
+            "limit": "Não afirma que todos os judeus rejeitavam Jesus."
+          },
+          {
+            "verse": 8,
+            "observation": "Pilatos reage ao pronunciamento com medo ainda maior.",
+            "interpretation": "A inquietação crescente revela que o governador não controla inteiramente a situação que pretende julgar.",
+            "limit": "O texto não define todas as causas psicológicas do medo."
+          },
+          {
+            "verse": 9,
+            "observation": "O governador pergunta a origem de Jesus, que permanece em silêncio.",
+            "interpretation": "A questão da origem ecoa o tema da missão celeste do Filho; o silêncio não entrega ao interrogador o controle da revelação.",
+            "limit": "Não exige silêncio de toda pessoa acusada injustamente."
+          },
+          {
+            "verse": 10,
+            "observation": "Pilatos reivindica poder de libertar ou condenar.",
+            "interpretation": "Sua autodeclaração de autoridade prepara o contraste com a fonte superior do poder exposta por Jesus.",
+            "limit": "Não representa uma autoridade humana absoluta."
+          },
+          {
+            "verse": 11,
+            "observation": "Jesus afirma que o poder recebido vem de cima e fala de pecado maior.",
+            "interpretation": "A soberania divina contextualiza o poder sem cancelar a responsabilidade dos agentes; a gradação do pecado não elimina a culpa de Pilatos.",
+            "limit": "Não torna Deus autor moral da injustiça."
+          },
+          {
+            "verse": 12,
+            "observation": "Pilatos procura libertar Jesus, mas sofre pressão relativa a César.",
+            "interpretation": "A ameaça política converte a questão da verdade em cálculo de lealdade imperial e revela a vulnerabilidade ética do governador.",
+            "limit": "Não transforma pressão em justificativa da condenação."
+          },
+          {
+            "verse": 13,
+            "observation": "Pilatos leva Jesus novamente para fora e ocupa o tribunal.",
+            "interpretation": "A menção da Calçada de Pedras situa publicamente a decisão no exercício da autoridade judicial romana.",
+            "limit": "Não prova a localização arqueológica exata do tribunal."
+          },
+          {
+            "verse": 14,
+            "observation": "O relato situa a decisão perto do meio-dia da preparação e apresenta o rei.",
+            "interpretation": "A proximidade da festa dá relevo à entrega do Filho; o título real é pronunciado no momento de aparente derrota.",
+            "limit": "Não resolve isoladamente diferenças cronológicas entre Evangelhos."
+          },
+          {
+            "verse": 15,
+            "observation": "Os sacerdotes principais declaram lealdade exclusiva a César.",
+            "interpretation": "A resposta particular contrasta com a realeza de Jesus e mostra o recurso ao poder imperial para obter sua condenação.",
+            "limit": "Não representa declaração de todos os judeus."
+          },
+          {
+            "verse": 16,
+            "observation": "Pilatos entrega Jesus para ser crucificado pelos executores.",
+            "interpretation": "A decisão efetiva contraria suas declarações de falta de acusação e evidencia responsabilidade concreta do governador.",
+            "limit": "A entrega não absolve nenhum agente participante."
+          },
+          {
+            "verse": 17,
+            "observation": "Jesus segue carregando a cruz até o lugar chamado Caveira.",
+            "interpretation": "O trajeto conduz à execução fora da cidade e apresenta o Filho caminhando para a entrega já anunciada no Evangelho.",
+            "limit": "Não transforma sofrimento imposto em dever universal."
+          },
+          {
+            "verse": 18,
+            "observation": "Jesus é crucificado entre outras duas pessoas.",
+            "interpretation": "A posição do inocente entre condenados torna visível sua solidariedade com uma humanidade submetida à morte.",
+            "limit": "Não identifica os outros condenados nem seus delitos."
+          },
+          {
+            "verse": 19,
+            "observation": "Pilatos manda afixar uma inscrição com o título real de Jesus.",
+            "interpretation": "A acusação pública se converte em ironia narrativa: o título permanece visível justamente na manifestação da entrega de Cristo.",
+            "limit": "Não implica profissão de fé do governador."
+          },
+          {
+            "verse": 20,
+            "observation": "A inscrição pode ser lida por muitos em três línguas.",
+            "interpretation": "A diversidade linguística amplia a publicidade do título e apresenta a realeza proclamada além de um único grupo de leitores.",
+            "limit": "Não afirma que todos entenderam seu sentido espiritual."
+          },
+          {
+            "verse": 21,
+            "observation": "Os sacerdotes principais pedem que a inscrição seja modificada.",
+            "interpretation": "O pedido procura transformar a afirmação de realeza em mera alegação atribuída ao acusado.",
+            "limit": "Não autoriza generalizações sobre a religião judaica."
+          },
+          {
+            "verse": 22,
+            "observation": "Pilatos recusa a alteração e mantém o que escreveu.",
+            "interpretation": "A firmeza sobre a inscrição contrasta com sua anterior concessão sobre a própria vida do acusado.",
+            "limit": "Não torna a sentença justa nem comprova convicção cristã."
+          },
+          {
+            "verse": 23,
+            "observation": "Os soldados repartem as roupas e preservam a túnica inteira.",
+            "interpretation": "A divisão evidencia a exposição do condenado e prepara o sorteio que o evangelista relaciona às Escrituras.",
+            "limit": "Não exige significado simbólico para cada detalhe da peça."
+          },
+          {
+            "verse": 24,
+            "observation": "O sorteio das vestes é associado explicitamente ao Salmo 22.",
+            "interpretation": "O Evangelho reconhece na experiência do justo perseguido uma linguagem que se cumpre na paixão de Jesus.",
+            "limit": "O cumprimento não inocenta a violência dos soldados."
+          },
+          {
+            "verse": 25,
+            "observation": "Mulheres próximas de Jesus permanecem junto à cruz.",
+            "interpretation": "A presença delas testemunha fidelidade e cuidado em uma cena de extrema vulnerabilidade e perda.",
+            "limit": "Não impõe risco físico a todo discípulo."
+          },
+          {
+            "verse": 26,
+            "observation": "Jesus vê sua mãe ao lado do discípulo amado e dirige-se a ela.",
+            "interpretation": "Em meio à própria dor, o Filho manifesta atenção à necessidade relacional e ao futuro cuidado de sua mãe.",
+            "limit": "Não resolve sozinho toda discussão mariológica."
+          },
+          {
+            "verse": 27,
+            "observation": "O discípulo recebe Maria em sua casa a partir daquele momento.",
+            "interpretation": "A palavra de Jesus produz um vínculo concreto de responsabilidade, mostrando que o cuidado cristão ultrapassa a intenção abstrata.",
+            "limit": "Não elimina as responsabilidades familiares de outras pessoas."
+          },
+          {
+            "verse": 28,
+            "observation": "Jesus reconhece a conclusão dos acontecimentos e manifesta sede.",
+            "interpretation": "A sede torna visível a realidade de sua humanidade, enquanto a referência às Escrituras situa o sofrimento na missão assumida.",
+            "limit": "Não reduz o padecimento a mera aparência."
+          },
+          {
+            "verse": 29,
+            "observation": "Uma esponja embebida em vinho azedo é oferecida a Jesus.",
+            "interpretation": "O detalhe material responde à declaração de sede e mantém a narração ligada ao acontecimento corporal da paixão.",
+            "limit": "Não atribui intenção misericordiosa certa a cada participante."
+          },
+          {
+            "verse": 30,
+            "observation": "Jesus declara tudo consumado, inclina a cabeça e entrega o espírito.",
+            "interpretation": "A frase anuncia o cumprimento da missão e é seguida pela morte real do Filho encarnado, que se entregou voluntariamente.",
+            "limit": "Não significa extinção da divindade nem fim da história da salvação."
+          },
+          {
+            "verse": 31,
+            "observation": "Determinados líderes pedem remoção dos corpos antes do sábado sagrado.",
+            "interpretation": "A preocupação ritual enquadra temporalmente o processo; o contraste com a violência convida a examinar a coerência moral da religião.",
+            "limit": "Não permite desprezar o descanso sabático ou toda tradição judaica."
+          },
+          {
+            "verse": 32,
+            "observation": "Os soldados executam a ordem nos dois outros crucificados.",
+            "interpretation": "A narração prepara o contraste entre o procedimento aplicado aos demais e a constatação da morte de Jesus.",
+            "limit": "Não apresenta prática a imitar nem explicação médica completa."
+          },
+          {
+            "verse": 33,
+            "observation": "Os soldados constatam que Jesus já está morto e não quebram suas pernas.",
+            "interpretation": "A diferença no procedimento sustenta a afirmação da morte e prepara a conexão explícita com as Escrituras.",
+            "limit": "Não torna desnecessário o testemunho que se segue."
+          },
+          {
+            "verse": 34,
+            "observation": "Um soldado traspassa o lado de Jesus e saem sangue e água.",
+            "interpretation": "O detalhe confirma a materialidade do corpo e da morte no relato; leituras simbólicas devem partir dessa função narrativa.",
+            "limit": "Não prova mecanismo fisiológico específico nem única interpretação sacramental."
+          },
+          {
+            "verse": 35,
+            "observation": "O narrador enfatiza testemunho ocular verdadeiro para suscitar fé.",
+            "interpretation": "A finalidade não é curiosidade acerca da execução, mas confiança na pessoa e na obra de Jesus com base no testemunho.",
+            "limit": "Não permite inventar a identidade da testemunha."
+          },
+          {
+            "verse": 36,
+            "observation": "A preservação dos ossos é associada ao cumprimento das Escrituras.",
+            "interpretation": "A referência evoca a proteção do justo e a linguagem pascal, vinculando o evento ao horizonte bíblico da redenção.",
+            "limit": "Não exige escolher uma única alusão veterotestamentária possível."
+          },
+          {
+            "verse": 37,
+            "observation": "O relato cita a Escritura sobre o olhar dirigido ao traspassado.",
+            "interpretation": "A menção de Zacarias relaciona a morte de Jesus à caminhada de reconhecimento e lamentação diante do agir divino.",
+            "limit": "Não fundamenta hostilidade contra descendentes dos agentes."
+          },
+          {
+            "verse": 38,
+            "observation": "José de Arimateia supera o medo e pede autorização para retirar o corpo.",
+            "interpretation": "A coragem de um discípulo antes oculto se concretiza em uma iniciativa de respeito ao corpo do mestre e à sua dignidade.",
+            "limit": "Não exige que pessoas vulneráveis ignorem ameaças reais."
+          },
+          {
+            "verse": 39,
+            "observation": "Nicodemos reaparece trazendo grande quantidade de aromas funerários.",
+            "interpretation": "O visitante noturno torna-se participante visível do sepultamento, expressando cuidado custoso por Jesus.",
+            "limit": "O texto não afirma explicitamente todas as mudanças interiores de Nicodemos."
+          },
+          {
+            "verse": 40,
+            "observation": "Os dois envolvem o corpo em linho e perfumes conforme o costume judaico.",
+            "interpretation": "O gesto confirma a realidade da morte e preserva a dignidade do falecido dentro das práticas de sua comunidade.",
+            "limit": "Não exige os mesmos costumes funerários dos cristãos atuais."
+          },
+          {
+            "verse": 41,
+            "observation": "A narrativa identifica um jardim próximo com sepulcro novo.",
+            "interpretation": "A informação espacial e a novidade do túmulo preparam a continuidade narrativa sobre o sepultamento e os acontecimentos seguintes.",
+            "limit": "O verso não estabelece localização arqueológica inequívoca."
+          },
+          {
+            "verse": 42,
+            "observation": "A proximidade do túmulo e a preparação determinam o sepultamento.",
+            "interpretation": "O relato termina com o corpo realmente depositado no sepulcro, deixando aberta a expectativa da palavra de Jesus sobre retomar a vida.",
+            "limit": "Não antecipa a descrição da ressurreição de João 20."
+          }
+        ]
+      }
+    }
+  }
+]
