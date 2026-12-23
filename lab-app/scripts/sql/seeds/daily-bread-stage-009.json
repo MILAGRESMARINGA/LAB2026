@@ -1,0 +1,1302 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 14,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco, tradicionalmente associado a Moisés. A passagem não identifica seu redator.",
+        "audience": "Para os leitores de Israel, a história distingue o caminho de Abrão das lógicas de conquista e patronagem que o cercam.",
+        "genre": "Narrativa patriarcal de guerra, resgate, bênção e juramento",
+        "setting": "Ló se instalou em Sodoma após separar-se de Abrão. Uma guerra entre coalizões atinge o vale de Sidim e leva o sobrinho ao cativeiro."
+      },
+      "exegesis": {
+        "structure": "Os versos 1–12 vão da rebelião à captura; 13–16 narram o resgate; 17–20 trazem a bênção; 21–24 mostram a oferta de Sodoma e a recusa de Abrão.",
+        "terms": [
+          {
+            "term": "Hebreu",
+            "explanation": "Abrão é nomeado hebreu quando o narrador também indica sua aliança com amorreus. A diferença não impede a cooperação."
+          },
+          {
+            "term": "Deus Altíssimo",
+            "explanation": "Título na bênção de Melquisedeque e no juramento de Abrão, que também invoca o Senhor. O Criador relativiza o poder dos reis."
+          },
+          {
+            "term": "Dízimo",
+            "explanation": "O décimo aparece como gesto após a bênção. Hebreus 7 o retoma no argumento sacerdotal; Gênesis não formula aqui uma lei de arrecadação."
+          },
+          {
+            "term": "Juramento",
+            "explanation": "Abrão compromete sua palavra diante do Senhor, sem dispor da parte dos seus aliados como se fosse sua."
+          }
+        ]
+      },
+      "theology": "O Deus Altíssimo recebe o reconhecimento pelo livramento, sem que o relato apague o trabalho dos aliados. A bênção oferece outra leitura da vitória, e a recusa impede que Sodoma reivindique a autoria da prosperidade de Abrão.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 13,
+          "start": 10,
+          "end": 13,
+          "explanation": "A escolha da planície precede a captura; Abrão não condiciona seu socorro a uma retratação de Ló."
+        },
+        {
+          "book_id": 19,
+          "chapter": 110,
+          "start": 1,
+          "end": 4,
+          "explanation": "O salmo invoca a ordem de Melquisedeque para falar do sacerdócio; não acrescenta uma biografia ao rei de Salém."
+        },
+        {
+          "book_id": 58,
+          "chapter": 7,
+          "start": 1,
+          "end": 7,
+          "explanation": "Hebreus relembra bênção e décimo em seu argumento sobre sacerdócio, sem exigir identificar Melquisedeque pessoalmente com Jesus."
+        },
+        {
+          "book_id": 1,
+          "chapter": 12,
+          "start": 1,
+          "end": 3,
+          "explanation": "O chamado a receber e transmitir bênção ajuda a ler o resgate sem reduzir a promessa a enriquecimento."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada: consulte as notas a Gênesis 14 sobre geografia, tributo e distribuição de bens, sem supor que a identificação dos reis esteja resolvida."
+        }
+      ],
+      "reflection": "Os dois encontros ao final convidam a perguntar não só o que Abrão ganhou, mas como a vitória deve ser entendida e a quem se deve gratidão.",
+      "tension": "Abrão distingue a bênção invocada sobre ele de vantagens que podem submetê-lo a um benfeitor poderoso, sem fazer seus aliados pagarem pela sua renúncia.",
+      "learning": "Socorrer pessoas e prestar contas de benefícios recebidos são expressões da mesma fé. Integridade pessoal não autoriza reter o que cabe aos colaboradores.",
+      "applications": [
+        "Antes de aceitar um benefício ligado ao poder, pergunte que dívida não declarada ele poderia criar e combine condições transparentes.",
+        "Reconheça a contribuição de alguém que colaborou em um trabalho difícil quando o crédito público recaiu apenas sobre você.",
+        "Ajude alguém que sofre as consequências de uma escolha sem fazer da ajuda uma forma de humilhação."
+      ],
+      "prayer": "Deus Altíssimo, ensina-me a servir sem explorar a fragilidade dos outros. Dá-me liberdade para recusar vantagens indevidas, gratidão pelo teu cuidado e justiça com quem trabalha ao meu lado.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:14",
+        "edition": "ONBV",
+        "thesis": "O resgate de Ló abre espaço para reconhecer o livramento divino, agir com integridade e fazer justiça aos aliados.",
+        "summary": "A disputa entre quatro governantes aliados e cinco reis da região de Sodoma chega à família de Abrão quando Ló é levado cativo. Abrão reúne sua casa e recupera pessoas e bens. Na volta, Melquisedeque traz pão e vinho e atribui o livramento ao Deus Altíssimo. Abrão responde com o dízimo. O rei de Sodoma propõe uma divisão dos bens, mas Abrão recusa ganho pessoal e preserva a porção de seus colaboradores. Sua vitória suscita decisões morais sobre gratidão, liberdade e reparação.",
+        "reading_method": "Leia até o verso 16 anotando quando pessoas e bens são levados e recuperados. Compare depois as falas dos dois reis e as respostas de Abrão, identificando quem decide em cada cena.",
+        "movements": [
+          {
+            "title": "Reis em guerra e Ló cativo",
+            "start": 1,
+            "end": 12,
+            "explanation": "A campanha desencadeada após anos de dominação converge para o caso de um familiar que perde a liberdade numa guerra que não iniciou."
+          },
+          {
+            "title": "Notícia, solidariedade e resgate",
+            "start": 13,
+            "end": 16,
+            "explanation": "Abrão recebe a notícia, conta com uma rede de alianças e recupera pessoas e bens, mais do que os interesses de seu parente."
+          },
+          {
+            "title": "Bênção do rei-sacerdote",
+            "start": 17,
+            "end": 20,
+            "explanation": "O encontro com Sodoma é interrompido pela bênção de Melquisedeque, que interpreta o resultado em relação ao Deus Altíssimo."
+          },
+          {
+            "title": "Uma recusa com limites",
+            "start": 21,
+            "end": 24,
+            "explanation": "Abrão abre mão de benefício próprio, mas preserva tanto o sustento empregado quanto a porção que cabe aos aliados."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 12,
+            "insight": "O parentesco e a residência em Sodoma ligam as duas partes da história."
+          },
+          {
+            "verse": 16,
+            "insight": "O resgate alcança mais gente do que apenas o sobrinho do patriarca."
+          },
+          {
+            "verse": 20,
+            "insight": "A bênção agradece a Deus pelo livramento antes de mencionar a oferta."
+          },
+          {
+            "verse": 24,
+            "insight": "Abrão distingue a renúncia própria do sustento empregado e do direito dos aliados."
+          }
+        ],
+        "biblical_theology": "A vocação de Gênesis 12 abre para outros o bem prometido a Abrão. Salmo 110 e Hebreus 7 retomam Melquisedeque para pensar o sacerdócio. Essa leitura cristã se apoia no uso canônico da figura, sem reduzir pão, vinho e dízimo a um código sacramental ou financeiro que o relato não explica.",
+        "doctrines": [
+          {
+            "title": "Providência e gratidão",
+            "verse": 20,
+            "teaching": "Melquisedeque credita a Deus o livramento, e Abrão responde com generosidade em vez de tomar para si o centro da história.",
+            "limit": "Isso não garante vitórias a causas religiosas nem torna justo todo resultado favorável."
+          },
+          {
+            "title": "Integridade sem apropriação",
+            "verse": 24,
+            "teaching": "O juramento limita o benefício próprio, sem transferir a terceiros o custo de uma renúncia que Abrão decidiu para si.",
+            "limit": "O relato não oferece uma regra geral de partilha de despojos em conflitos de hoje."
+          }
+        ],
+        "interpretive_care": "Não use o episódio para prescrever estratégias militares ou reivindicar aprovação divina de conflitos contemporâneos. Pão e vinho não precisam ser lidos como instituição explícita da ceia cristã. Não force identificações históricas dos reis.",
+        "questions": [
+          "Por que recuperar pessoas, e não só bens, muda a maneira de ler o resgate?",
+          "Como as falas dos dois reis atribuem sentidos diferentes à vitória?",
+          "Que diferença há entre renunciar a um benefício próprio e decidir que o outro também deve renunciar?"
+        ],
+        "exercise": "Em 14:17–24, anote quem dá ou oferece algo e quem recebe ou recusa. Pense em uma condição que tornaria transparente a aceitação de um presente em sua rotina.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Quatro governantes são nomeados com os seus reinos.",
+            "interpretation": "O início amplo coloca a história familiar de Abrão sob a pressão de tensões políticas entre regiões.",
+            "limit": "A lista não fixa a data absoluta da campanha."
+          },
+          {
+            "verse": 2,
+            "observation": "Cinco reis são listados como adversários, entre eles os governantes de Sodoma e Gomorra.",
+            "interpretation": "A identificação de Belá com Zoar liga o nome do episódio a outro nome que o leitor podia reconhecer.",
+            "limit": "Não se atribui a todos a mesma motivação."
+          },
+          {
+            "verse": 3,
+            "observation": "Os cinco se reúnem no vale de Sidim, ligado ao mar Salgado.",
+            "interpretation": "A localização situa a reunião e prepara a importância do terreno na dispersão contada adiante.",
+            "limit": "A nota não é um mapa militar completo."
+          },
+          {
+            "verse": 4,
+            "observation": "Doze anos de dominação antecedem a rebelião no décimo terceiro.",
+            "interpretation": "A sequência temporal dá profundidade à disputa; não se trata de um confronto repentino e isolado.",
+            "limit": "Os termos do domínio não são detalhados."
+          },
+          {
+            "verse": 5,
+            "observation": "Quedorlaomer e aliados derrotam outros povos no décimo quarto ano.",
+            "interpretation": "A marcha anterior ao confronto em Sidim indica que a batalha é apenas uma parte de uma campanha maior.",
+            "limit": "Não implica juízo moral sobre cada povo."
+          },
+          {
+            "verse": 6,
+            "observation": "A marcha passa pelos montes de Seir e chega à proximidade do deserto.",
+            "interpretation": "A enumeração de paisagens amplia o alcance da campanha e retarda o retorno aos reis do vale.",
+            "limit": "A localização de cada ponto não é certa."
+          },
+          {
+            "verse": 7,
+            "observation": "Na volta, os aliados passam por En-Mispate, mais tarde chamada Cades.",
+            "interpretation": "O nome posterior orienta o leitor, enquanto o relato evidencia que outras comunidades foram alcançadas pela guerra.",
+            "limit": "Os nomes não resolvem sozinhos a cronologia."
+          },
+          {
+            "verse": 8,
+            "observation": "Os cinco reis se preparam para a batalha no vale de Sidim.",
+            "interpretation": "A narrativa volta ao grupo apresentado no início e se fecha em torno do lugar de confronto.",
+            "limit": "As forças de cada rei não são descritas."
+          },
+          {
+            "verse": 9,
+            "observation": "O narrador resume as coalizões como quatro reis contra cinco.",
+            "interpretation": "O contraste mostra que o número de reis num lado não determina o resultado do conflito.",
+            "limit": "Os números não são contagem de exércitos."
+          },
+          {
+            "verse": 10,
+            "observation": "Na fuga dos reis, alguns homens caem nos poços de piche e outros escapam.",
+            "interpretation": "O mesmo terreno que localiza o combate dá forma concreta à derrota e à dispersão dos defensores.",
+            "limit": "Não prova morte do rei de Sodoma."
+          },
+          {
+            "verse": 11,
+            "observation": "Os vencedores saqueiam riquezas e provisões de Sodoma e Gomorra.",
+            "interpretation": "Ao mencionar mantimentos, a narrativa destaca perdas que afetam a sobrevivência, não só o patrimônio dos governantes.",
+            "limit": "Descrever saque não significa aprová-lo."
+          },
+          {
+            "verse": 12,
+            "observation": "Ló, sobrinho de Abrão e morador de Sodoma, é levado com seus bens.",
+            "interpretation": "O parentesco faz uma campanha entre reis tornar-se uma crise concreta na casa de Abrão.",
+            "limit": "Não se atribui a captura a culpa específica."
+          },
+          {
+            "verse": 13,
+            "observation": "Um fugitivo avisa Abrão, que vivia perto de Manre, seu aliado.",
+            "interpretation": "A notícia e a menção dos irmãos de Manre impedem ler o resgate como feito de um herói sem rede.",
+            "limit": "Ser amorreu não torna alguém inimigo."
+          },
+          {
+            "verse": 14,
+            "observation": "Abrão reúne 318 homens preparados ao saber que Ló foi capturado.",
+            "interpretation": "A prontidão de uma casa numerosa é posta a serviço do socorro em vez da autoproteção.",
+            "limit": "O número não é um código ou regra prática."
+          },
+          {
+            "verse": 15,
+            "observation": "O confronto noturno termina com a derrota e retirada dos captores.",
+            "interpretation": "O relato é breve e conduz ao resultado relevante: recuperar o que e quem havia sido levado.",
+            "limit": "A descrição não prescreve ação militar atual."
+          },
+          {
+            "verse": 16,
+            "observation": "Abrão recupera bens, Ló e os demais prisioneiros, entre eles mulheres.",
+            "interpretation": "O parentesco motiva Abrão, mas o resultado registrado excede o benefício privado do patriarca.",
+            "limit": "O destino de cada liberto não é narrado."
+          },
+          {
+            "verse": 17,
+            "observation": "O rei de Sodoma encontra Abrão no vale de Savé depois da vitória.",
+            "interpretation": "O resgate terminou, mas ainda falta interpretar a vitória e decidir o destino do que foi recuperado.",
+            "limit": "O encontro não demonstra acordo entre eles."
+          },
+          {
+            "verse": 18,
+            "observation": "Melquisedeque, rei de Salém e sacerdote, oferece pão e vinho.",
+            "interpretation": "Realeza e sacerdócio na mesma pessoa dão à recepção um peso além de uma proposta material.",
+            "limit": "O texto não institui explicitamente a ceia."
+          },
+          {
+            "verse": 19,
+            "observation": "Melquisedeque abençoa Abrão em nome do Deus Altíssimo, criador.",
+            "interpretation": "A menção à criação põe o resgate sob uma soberania que excede a influência de qualquer rei presente.",
+            "limit": "Deus não é limitado por fronteiras políticas."
+          },
+          {
+            "verse": 20,
+            "observation": "Bendito seja Deus pelo livramento; na sequência Abrão dá o dízimo.",
+            "interpretation": "A oferta sucede ao livramento atribuído ao Senhor e não compra antecipadamente a vitória celebrada.",
+            "limit": "Não institui só por si uma lei de contribuições."
+          },
+          {
+            "verse": 21,
+            "observation": "O rei de Sodoma pede as pessoas e oferece os bens.",
+            "interpretation": "A fala separa duas partes do resultado e propõe um ganho cuja implicação Abrão vai rejeitar.",
+            "limit": "O narrador não revela toda a motivação do rei."
+          },
+          {
+            "verse": 22,
+            "observation": "Abrão levanta as mãos e invoca o Senhor, Deus Altíssimo.",
+            "interpretation": "A linguagem da bênção passa a orientar o juramento que delimita sua relação com Sodoma.",
+            "limit": "O gesto não é obrigatório em toda promessa."
+          },
+          {
+            "verse": 23,
+            "observation": "Abrão recusa até os itens mínimos para que Sodoma não reivindique seu enriquecimento.",
+            "interpretation": "Fio e correia indicam a extensão da recusa; o motivo é não dar ao rei o crédito pela sua prosperidade.",
+            "limit": "Não proíbe aceitar todo presente legítimo."
+          },
+          {
+            "verse": 24,
+            "observation": "Abrão ressalva a comida consumida e a parte de Aner, Escol e Manre.",
+            "interpretation": "A renúncia pessoal não apaga despesas já feitas nem a participação reconhecida de seus aliados.",
+            "limit": "Não estabelece tabela de remuneração universal."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 1,
+    "chapter_number": 15,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco, tradicionalmente associado a Moisés. A passagem não identifica seu redator.",
+        "audience": "Na memória de Israel, a experiência de Abrão liga-se à servidão, à libertação e à volta dos seus descendentes; Paulo e Tiago retomam sua fé.",
+        "genre": "Narrativa patriarcal de visão, promessa e aliança",
+        "setting": "Depois do resgate de Ló, Abrão segue sem o descendente esperado. Duas perguntas, sobre herdeiro e terra, organizam a visão que recebe."
+      },
+      "exegesis": {
+        "structure": "1–6 tratam da descendência e da fé; 7–11, da terra e do preparo do sinal; 12–16 anunciam a opressão e a liberdade; 17–21 encerram com sinal e aliança.",
+        "terms": [
+          {
+            "term": "Escudo",
+            "explanation": "Imagem de proteção pessoal que o Senhor aplica a si, não a uma segurança política fabricada pelo patriarca."
+          },
+          {
+            "term": "Herdeiro",
+            "explanation": "Abrão considera Eliezer, mas Deus anuncia um filho do próprio Abrão; a fala ainda não nomeia a mãe."
+          },
+          {
+            "term": "Considerado justo",
+            "explanation": "A confiança tem por objeto o Senhor que promete. O crédito divino não é uma remuneração pelo ritual posterior."
+          },
+          {
+            "term": "Aliança",
+            "explanation": "O compromisso é declarado pelo Senhor e recebe forma visível com a passagem da tocha entre as partes."
+          }
+        ]
+      },
+      "theology": "Deus inicia a fala, promete e garante a aliança; Abrão crê e ainda pede confirmação. Na leitura arminiana, a resposta de fé é real e habilitada pela graça, nunca o mérito que compra justiça.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 12,
+          "start": 1,
+          "end": 3,
+          "explanation": "A visão desenvolve o chamado anterior e o futuro de descendência e bênção, sem tratar a espera como abandono."
+        },
+        {
+          "book_id": 24,
+          "chapter": 34,
+          "start": 18,
+          "end": 20,
+          "explanation": "Jeremias menciona uma passagem entre partes de um animal numa aliança; a comparação esclarece a seriedade do gesto sem igualar os ritos."
+        },
+        {
+          "book_id": 45,
+          "chapter": 4,
+          "start": 1,
+          "end": 5,
+          "explanation": "Paulo cita Gênesis 15:6 para distinguir o crédito recebido pela fé do salário devido por obra."
+        },
+        {
+          "book_id": 59,
+          "chapter": 2,
+          "start": 21,
+          "end": 24,
+          "explanation": "Tiago também cita o verso 6, agora para mostrar como a fé de Abraão tomou forma em obediência."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada: consulte as notas a Gênesis 15 sobre herança doméstica e ritos de aliança, sem colocar no narrador soluções jurídicas que ele não fornece."
+        }
+      ],
+      "reflection": "Abrão confia e pergunta. Deus não costuma ser honrado pela nossa negação da espera, mas pela confiança de quem pode expor diante dele o que não compreende.",
+      "tension": "A palavra de consolo também anuncia opressão futura. A fidelidade divina não se limita ao conforto imediato e não converte a dor em algo bom.",
+      "learning": "Crer é responder a quem promete antes de controlar resultados, sem transformar nossos prazos desejados em compromissos divinos.",
+      "applications": [
+        "Apresente a Deus uma espera concreta. Separe o que a Escritura promete do prazo que você preferiria.",
+        "Acompanhe alguém em espera ou luto com uma ajuda específica; não explique a dor como falta de fé.",
+        "Leia Romanos 4 e Tiago 2. Escreva uma ação que expresse sua fé sem tratar a ação como pagamento."
+      ],
+      "prayer": "Senhor, tu conheces os meus medos. Ensina-me a confiar em tua palavra sem negar a dor da espera e a agir com amor enquanto não vejo a saída.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:15",
+        "edition": "ONBV",
+        "thesis": "O Senhor responde à espera de Abrão com promessa, considera-o justo pela fé e garante uma aliança que atravessará gerações.",
+        "summary": "Deus se apresenta como escudo, mas a falta de um filho ainda preocupa Abrão. Deus promete descendência e lhe mostra as estrelas como imagem de sua amplitude. Abrão confia e é considerado justo. Ao pedir confirmação da terra, ele prepara animais e recebe notícia de futura opressão e retorno. A tocha passa entre as partes, e o Senhor declara sua aliança. O futuro assegurado não é um caminho sem dor, e a justiça reconhecida não resulta do preparo do ritual.",
+        "reading_method": "Organize a leitura pelas perguntas dos versos 2–3 e 8. Observe quem fala e age em cada resposta; diferencie o que Abrão prepara do que acontece no sinal.",
+        "movements": [
+          {
+            "title": "Descendência e fé",
+            "start": 1,
+            "end": 6,
+            "explanation": "A palavra de proteção acolhe a pergunta do patriarca; o Senhor responde à ausência de um filho e Abrão confia."
+          },
+          {
+            "title": "Herança e preparação",
+            "start": 7,
+            "end": 11,
+            "explanation": "A promessa da terra se liga à saída de Ur, e Abrão prepara os animais depois de pedir confirmação."
+          },
+          {
+            "title": "Escuridão e história futura",
+            "start": 12,
+            "end": 16,
+            "explanation": "Sono, medo e palavras sobre servidão mostram que a promessa ultrapassa a experiência confortável do patriarca."
+          },
+          {
+            "title": "Fogo e aliança",
+            "start": 17,
+            "end": 21,
+            "explanation": "A tocha passa entre as partes; Deus declara o pacto e situa a terra entre rios e povos mencionados."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "A fala de Abrão expõe abertamente o que lhe falta, em vez de encobrir sua preocupação."
+          },
+          {
+            "verse": 6,
+            "insight": "O reconhecimento de justiça vem antes do preparo ritual, e não como seu efeito narrativo."
+          },
+          {
+            "verse": 13,
+            "insight": "A servidão anunciada impede ler o cumprimento como imediato ou sem dor."
+          },
+          {
+            "verse": 17,
+            "insight": "A ONBV descreve o fogareiro fumegante e explicita que a tocha passa entre as partes."
+          }
+        ],
+        "biblical_theology": "Gênesis 15 desenvolve Gênesis 12 e antecipa o enredo de libertação do Êxodo. Romanos 4 e Gálatas 3 recebem a fé de Abraão como chave para falar de justiça e bênção. Tiago insiste que fé viva se manifesta em obediência. Os usos não são idênticos, mas nenhum converte a ação humana em compra da graça.",
+        "doctrines": [
+          {
+            "title": "Justiça recebida pela fé",
+            "verse": 6,
+            "teaching": "O Senhor é o objeto da confiança de Abrão. Paulo toma o verso para distinguir graça recebida de remuneração por trabalho.",
+            "limit": "Não confunda fé com moeda e não atribua infertilidade à falta de fé."
+          },
+          {
+            "title": "Fidelidade na espera",
+            "verse": 13,
+            "teaching": "A mesma voz que garante a aliança anuncia opressão e juízo sobre quem oprime; o cumprimento ultrapassa a vida de Abrão.",
+            "limit": "Prever sofrimento não torna a violência legítima nem dispensa cuidado."
+          },
+          {
+            "title": "Garantia da aliança",
+            "verse": 17,
+            "teaching": "A passagem da tocha prepara a declaração seguinte, que atribui a aliança ao Senhor em favor da descendência de Abrão.",
+            "limit": "Não é necessário decifrar alegoricamente cada animal ou objeto."
+          }
+        ],
+        "interpretive_care": "Não prometa filhos, longevidade ou terras a todo leitor. O anúncio da servidão não endossa a escravidão. Quatrocentos anos e quatro gerações devem ser lidos em seu contexto, sem harmonização forçada. A geografia do pacto antigo não é um título jurídico moderno.",
+        "questions": [
+          "Que diferença as perguntas de Abrão mostram entre confiança e ausência de dúvidas?",
+          "Por que importa que a fé do verso 6 apareça antes do preparo da aliança?",
+          "Como a esperança de libertação pode ser anunciada sem minimizar a opressão e a demora?"
+        ],
+        "exercise": "Faça duas colunas: o que Deus promete e o que Abrão consegue ver ou fazer agora. Nomeie uma espera sua; separe confiança em Deus de certeza sobre prazos.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Numa visão, o Senhor apresenta-se a Abrão como escudo e fala de recompensa.",
+            "interpretation": "A palavra de proteção vem antes da pergunta, sem exigir que o patriarca esconda as dificuldades.",
+            "limit": "O medo específico não é explicitado."
+          },
+          {
+            "verse": 2,
+            "observation": "Abrão aponta a falta de filhos e aponta Eliezer, de Damasco, como herdeiro.",
+            "interpretation": "A pergunta desloca a atenção do valor de uma recompensa para a ausência de quem a receberia depois de Abrão.",
+            "limit": "O arranjo jurídico não é detalhado."
+          },
+          {
+            "verse": 3,
+            "observation": "Abrão volta a falar da falta de descendência e prevê um servo como herdeiro.",
+            "interpretation": "A repetição dá peso à dificuldade real entre o que ele ouvira e o que existe na sua casa.",
+            "limit": "Infertilidade não implica culpa espiritual."
+          },
+          {
+            "verse": 4,
+            "observation": "O Senhor promete um herdeiro gerado pelo próprio Abrão.",
+            "interpretation": "A resposta rejeita a saída imaginada por Abrão, mas ainda não fornece todos os detalhes da promessa.",
+            "limit": "A mãe não é nomeada neste verso."
+          },
+          {
+            "verse": 5,
+            "observation": "Deus leva Abrão para fora e aponta as estrelas para falar da descendência.",
+            "interpretation": "As estrelas visíveis dão imagem de amplitude ao futuro que o patriarca ainda não consegue ver em casa.",
+            "limit": "Não oferece contagem astronômica da descendência."
+          },
+          {
+            "verse": 6,
+            "observation": "Abrão confia no Senhor, que o considera justo por causa da fé.",
+            "interpretation": "A confiança dirige-se a quem promete; o reconhecimento de justiça vem antes dos atos rituais e não é seu salário.",
+            "limit": "Fé não é um trabalho que obriga Deus."
+          },
+          {
+            "verse": 7,
+            "observation": "O Senhor recorda a saída de Ur e anuncia a terra como herança.",
+            "interpretation": "O futuro prometido encontra apoio narrativo num ato anterior de Deus já vivido pelo patriarca.",
+            "limit": "O verso não resolve o itinerário completo."
+          },
+          {
+            "verse": 8,
+            "observation": "Abrão pergunta como ter certeza de que receberá a terra.",
+            "interpretation": "A pergunta não anula o verso 6; abre caminho para receber a garantia da aliança em forma de sinal.",
+            "limit": "Não exige um sinal privado para cada escolha."
+          },
+          {
+            "verse": 9,
+            "observation": "O Senhor pede três animais de três anos e duas aves.",
+            "interpretation": "O preparo envolve objetos concretos que dão forma visível ao compromisso narrado nos versos seguintes.",
+            "limit": "As espécies não recebem legenda alegórica."
+          },
+          {
+            "verse": 10,
+            "observation": "Abrão dispõe as metades em frente umas das outras e não corta as aves.",
+            "interpretation": "O preparo cria o espaço entre as partes que será mencionado quando chegar o sinal de fogo.",
+            "limit": "Não prescreve ritual equivalente para a igreja."
+          },
+          {
+            "verse": 11,
+            "observation": "Abrão afasta as aves de rapina que descem sobre os animais.",
+            "interpretation": "A espera é feita de atenção concreta; Abrão preserva o que preparou enquanto o sinal não chega.",
+            "limit": "Não identifica as aves com pessoas ou demônios."
+          },
+          {
+            "verse": 12,
+            "observation": "Ao anoitecer, Abrão cai em sono profundo e sente pavor na escuridão.",
+            "interpretation": "O medo antecede a palavra sobre tempos difíceis e desfaz qualquer aparência de controle do patriarca.",
+            "limit": "O pavor não prova perda da fé."
+          },
+          {
+            "verse": 13,
+            "observation": "Deus anuncia que os descendentes viverão como estrangeiros e sofrerão escravização e opressão por quatrocentos anos.",
+            "interpretation": "A promessa já contém a notícia de uma história longa em que os descendentes serão vulneráveis.",
+            "limit": "Anunciar opressão não equivale a legitimá-la."
+          },
+          {
+            "verse": 14,
+            "observation": "Deus anuncia juízo dos opressores e saída dos descendentes com riqueza.",
+            "interpretation": "A palavra não torna a servidão aceitável; responsabiliza quem oprime e antecipa concretamente a libertação.",
+            "limit": "Não é promessa individual de enriquecimento."
+          },
+          {
+            "verse": 15,
+            "observation": "Abrão acabará a própria vida em paz numa velhice feliz.",
+            "interpretation": "A experiência pessoal de Abrão se distingue da história posterior da família; ele não verá tudo o que recebe em promessa.",
+            "limit": "Não se transfere a palavra a todo fiel."
+          },
+          {
+            "verse": 16,
+            "observation": "A volta é anunciada para depois de quatro gerações, com menção à maldade amorreia.",
+            "interpretation": "A demora é ligada à medida do juízo, não a uma posse imediatamente disponível por qualquer meio.",
+            "limit": "Não autoriza condenar populações modernas."
+          },
+          {
+            "verse": 17,
+            "observation": "Um fogareiro lança fumaça, e uma tocha passa entre as partes.",
+            "interpretation": "O sinal chega quando Abrão não dirige a cena; prepara o verso seguinte, que atribui a aliança ao Senhor.",
+            "limit": "Não alegorize cada objeto como doutrina."
+          },
+          {
+            "verse": 18,
+            "observation": "Deus faz aliança e declara a terra à descendência, do rio do Egito ao Eufrates.",
+            "interpretation": "A geografia dá concretude à herança, enquanto a fala identifica claramente quem concede e a quem se destina.",
+            "limit": "Não decide fronteiras jurídicas atuais."
+          },
+          {
+            "verse": 19,
+            "observation": "Queneus, quenezeus e cadmoneus abrem a lista dos povos.",
+            "interpretation": "A promessa fala de uma região habitada, não de um espaço vazio descrito apenas por acidentes geográficos.",
+            "limit": "Não mapeia precisamente cada povo."
+          },
+          {
+            "verse": 20,
+            "observation": "A enumeração prossegue com heteus, ferezeus e refains.",
+            "interpretation": "As referências mantêm visível a pluralidade humana da região tratada como herança na narrativa.",
+            "limit": "Nomes antigos não identificam povos atuais."
+          },
+          {
+            "verse": 21,
+            "observation": "Amorreus, cananeus, girgaseus e jebuseus encerram a lista.",
+            "interpretation": "A palavra de aliança fecha o capítulo situada numa geografia humana, sem narrar posse tomada naquele dia.",
+            "limit": "Não é uma ordem contemporânea de ocupação."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 9,
+    "study": {
+      "literary_context": {
+        "author": "O título preservado na ONBV atribui o salmo a Davi e o destina ao mestre de música. A indicação musical não identifica a crise histórica a que o poema responde.",
+        "audience": "A oração singular foi preservada para o culto de Israel. A voz que agradece convida a comunidade a cantar e a anunciar às nações o que o Senhor fez.",
+        "genre": "Salmo de ação de graças com súplica por justiça",
+        "setting": "O poema passa do louvor por uma libertação lembrada à súplica em meio a novo perigo. Sião é o lugar do testemunho público; as nações estão no horizonte do juízo do Senhor."
+      },
+      "exegesis": {
+        "structure": "Em 1–6, o salmista agradece porque Deus julgou sua causa; em 7–12, passa da experiência individual à justiça do Rei sobre todos. Em 13–14, pede misericórdia para voltar a louvar em público. Em 15–18, contrasta a armadilha que se volta contra o perverso com a esperança do aflito; em 19–20, pede que a pretensão humana encontre seu limite.",
+        "terms": [
+          {
+            "term": "Trono",
+            "explanation": "O contraste entre cidades arruinadas e o trono eterno distingue a duração do domínio divino da instabilidade do poder humano. O trono é lugar de exercer juízo, não símbolo de força arbitrária."
+          },
+          {
+            "term": "Torre segura",
+            "explanation": "A metáfora de 9:9 imagina proteção em meio à pressão. O aflito encontra em Deus a quem levar seu sofrimento, sem que a imagem negue o perigo que o salmista ainda vive."
+          },
+          {
+            "term": "Portas da morte e portões de Sião",
+            "explanation": "A justaposição de 9:13–14 leva da ameaça de não voltar à vida pública ao lugar em que a pessoa salva pode dar testemunho. A nota da ONBV registra a expressão hebraica figurativa para Sião."
+          },
+          {
+            "term": "Sheol",
+            "explanation": "A ONBV traduz a expressão de 9:17 por reino dos mortos e registra outros sentidos possíveis na nota. O foco do verso é o fim dos que esquecem Deus, não a descrição de um mapa do além."
+          }
+        ]
+      },
+      "theology": "O Senhor julga com retidão, ouve quem sofre e não se confunde com os poderes que caem. O favor que o salmista pede é misericórdia, não um pagamento que ele possa exigir. Deus continua sendo refúgio mesmo quando a gratidão por socorro passado precisa dar lugar à súplica por socorro presente.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 10,
+          "start": 12,
+          "end": 18,
+          "explanation": "O salmo seguinte retoma o pedido para Deus se levantar, a proteção dos desamparados e o limite do homem que é pó. A confiança do Salmo 9 não encerra a experiência do lamento."
+        },
+        {
+          "book_id": 19,
+          "chapter": 98,
+          "start": 7,
+          "end": 9,
+          "explanation": "O salmo convoca o mundo criado a se alegrar pela chegada do Juiz, cuja retidão vale para todos os povos. Amplia o horizonte universal do Salmo 9:8."
+        },
+        {
+          "book_id": 44,
+          "chapter": 17,
+          "start": 30,
+          "end": 31,
+          "explanation": "Paulo anuncia em Atenas arrependimento e juízo justo por meio daquele a quem Deus ressuscitou. É uma conexão temática cristã, não uma citação explícita do Salmo 9."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "Paulo põe lado a lado a rejeição da vingança pessoal e o combate do mal com o bem. Entregar o julgamento a Deus não equivale a deixar quem sofre desprotegido."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada: consulte o comentário aos Salmos para ampliar o contexto do culto, dos portões urbanos e das imagens de refúgio. O poema não nomeia o inimigo nem permite situar com certeza uma batalha."
+        }
+      ],
+      "reflection": "A voz que no início promete contar o que Deus fez é a mesma que depois pede para ser vista. Não é incoerência: a memória dá palavras à oração quando a ameaça presente não cede. Ouvir alguém aflito pode exigir tanto acolher sua gratidão quanto dar lugar ao medo que ainda persiste.",
+      "tension": "O Senhor defende a causa justa e não esquece o aflito, mas o salmista ainda se vê às portas da morte. A certeza do caráter de Deus e a urgência do pedido permanecem juntas.",
+      "learning": "A esperança bíblica dá memória, voz e direção à busca por justiça. Ela não promete que o sofrimento terminará no nosso prazo nem transforma a oração numa autorização para se vingar.",
+      "applications": [
+        "Escreva um motivo concreto de gratidão e uma necessidade que continua aberta. Apresente os dois a Deus sem esconder nenhum.",
+        "Ofereça escuta e apoio a alguém em situação de perseguição ou injustiça. Antes de contar a experiência de outra pessoa, pergunte como ajudá-la sem expô-la.",
+        "Se houver risco real ou violência em curso, busque proteção e ajuda adequada. Ore por justiça sem confundir a recusa da vingança com aceitar o abuso."
+      ],
+      "prayer": "Senhor, obrigado pelo bem que já pude reconhecer. Escuta a quem a injustiça tenta calar e vê o que ainda não se resolveu. Dá-me coragem para procurar ajuda, amparar o próximo e resistir à vontade de revidar.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:9",
+        "edition": "ONBV",
+        "thesis": "O Senhor permanece como Rei e Juiz justo, protege quem sofre e torna possível agradecer por livramentos sem calar o clamor pelo que ainda falta.",
+        "summary": "A voz do salmista começa decidida a narrar as obras do Senhor e interpreta a queda dos inimigos como defesa de sua causa. Mas o centro do poema não é o triunfo de quem fala. O Senhor permanece, julga o mundo com retidão e acolhe os que procuram refúgio. Sião se torna lugar de canto público, em contraste com as portas da morte de que o orante ainda pede ser livrado. A justiça aparece também quando a armadilha dos perversos se volta contra eles. Em vez de fechar com o livramento garantido para o momento presente, o salmo termina pedindo que Deus se levante e exponha o limite das pretensões humanas.",
+        "reading_method": "Leia 1–6 e sublinhe o que o salmista pretende contar. Marque a mudança com o ‘mas’ em 7, compare as duas portas em 13–14 e, em 17–20, siga o contraste entre esquecimento, esperança e mortalidade.",
+        "movements": [
+          {
+            "title": "Louvor pela causa defendida",
+            "start": 1,
+            "end": 6,
+            "explanation": "A abertura promete louvor inteiro e testemunho. A ruína dos adversários aparece como ação do Juiz que examinou a causa, não como mérito autônomo de quem ora."
+          },
+          {
+            "title": "O Rei que julga e acolhe",
+            "start": 7,
+            "end": 12,
+            "explanation": "O trono duradouro acolhe o clamor que os poderosos poderiam ignorar. A experiência pessoal se abre ao governo do mundo e ao testemunho entre os povos."
+          },
+          {
+            "title": "Das portas da morte às de Sião",
+            "start": 13,
+            "end": 14,
+            "explanation": "O pedido de misericórdia revela perigo ainda presente. O livramento desejado não acaba na pessoa: torna-se gratidão que a comunidade pode ouvir."
+          },
+          {
+            "title": "Armadilha revertida, esperança preservada",
+            "start": 15,
+            "end": 18,
+            "explanation": "O poema contrapõe a ruína que nasce da própria maldade à lembrança divina de quem sofre. A esperança persiste sem antecipar um calendário de solução."
+          },
+          {
+            "title": "Pedido para Deus se levantar",
+            "start": 19,
+            "end": 20,
+            "explanation": "O orante entrega o juízo ao Senhor e pede que as nações reconheçam a fragilidade que tentam ignorar. O salmo termina em oração, não em licença para vingança."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "Louvar de coração inteiro e contar publicamente são ações complementares na abertura."
+          },
+          {
+            "verse": 7,
+            "insight": "O ‘mas’ opõe a permanência do Senhor ao poder dos inimigos que acabaram de cair."
+          },
+          {
+            "verse": 12,
+            "insight": "A justiça do Rei é descrita tanto pela cobrança do sangue quanto pela escuta de quem clama."
+          },
+          {
+            "verse": 14,
+            "insight": "O portão da cidade é o contraponto público e vital às portas da morte no verso anterior."
+          },
+          {
+            "verse": 18,
+            "insight": "Os povos esquecem Deus no verso 17; no verso seguinte, Deus não esquece o necessitado."
+          }
+        ],
+        "biblical_theology": "O Rei que acolhe o clamor julga também os povos: refúgio e justiça pertencem ao mesmo caráter, não a duas imagens rivais de Deus. O Salmo 98 celebra a retidão desse juízo; em Atos 17, a ressurreição de Jesus sustenta o anúncio cristão de que o mundo será julgado com justiça e o chamado de todos ao arrependimento. A perspectiva pentecostal arminiana pode ler a confiança de 9:10 como uma resposta dependente à fidelidade do Senhor, mas o verso não resolve disputas sobre a ordem da salvação nem promete livramento imediato.",
+        "doctrines": [
+          {
+            "title": "O alcance do juízo divino",
+            "verse": 8,
+            "teaching": "O Deus que defende a causa do orante não pertence a uma facção: sua retidão é o critério também para os povos e para quem se identifica com o salmista.",
+            "limit": "Não use uma vitória política, militar ou pessoal como prova automática de aprovação do Senhor."
+          },
+          {
+            "title": "Misericórdia para o aflito",
+            "verse": 12,
+            "teaching": "Deus não trata o sofrimento violento como detalhe: ouve o clamor e pede contas da violência. O seu povo é chamado a perceber quem costuma ser ignorado.",
+            "limit": "A proteção divina não dispensa prevenção, acolhimento nem busca de meios legítimos de proteção."
+          },
+          {
+            "title": "Esperança sem prazo imposto",
+            "verse": 18,
+            "teaching": "O poema sustenta que o necessitado não ficará esquecido para sempre. A esperança repousa em quem Deus é, mesmo quando resta um pedido sem resposta visível.",
+            "limit": "O verso não fixa data para reparação nem atribui a demora à falta de fé da pessoa aflita."
+          }
+        ],
+        "interpretive_care": "Leia as declarações de vitória como poesia e o apelo ao juízo como oração entregue a Deus, não como programa de vingança. Não identifique adversários atuais automaticamente com os condenados do salmo. Não faça da melodia do título prova de uma morte específica. Mantenha 9:17 no âmbito do uso poético de Sheol. A compaixão pelo aflito não autoriza prometer solução imediata nem desaconselhar ajuda.",
+        "questions": [
+          "Por que o salmista pode agradecer por um livramento e ainda suplicar por misericórdia?",
+          "O que muda na ideia de justiça quando o Rei ouve o aflito e também julga todos os povos?",
+          "Como a esperança de ser lembrado por Deus inspira apoio concreto a quem sofre sem legitimar vingança?"
+        ],
+        "exercise": "Divida uma folha em memória, clamor e ação. Anote uma ação de Deus que você agradece, uma injustiça que ainda precisa ser encarada e uma forma segura de apoiar uma pessoa atingida ainda esta semana.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O salmista promete louvar de coração inteiro e narrar as obras do Senhor.",
+            "interpretation": "Louvor e testemunho começam na mesma frase: a experiência de Deus não fica reduzida ao sentimento privado, mas ganha palavras que outros podem ouvir.",
+            "limit": "Não confunda coração inteiro com emoção intensa o tempo todo."
+          },
+          {
+            "verse": 2,
+            "observation": "A alegria é dirigida ao Senhor, e o canto honra o nome do Altíssimo.",
+            "interpretation": "O paralelismo entre alegrar-se e cantar mostra que a libertação conduz o salmista à pessoa de Deus, não apenas à satisfação pelo resultado.",
+            "limit": "O verso não manda fabricar alegria quando há luto."
+          },
+          {
+            "verse": 3,
+            "observation": "Na presença do Senhor, os inimigos perdem o passo e são destruídos.",
+            "interpretation": "A vitória é narrada como efeito da presença divina. O salmista não descreve sua habilidade militar nem enumera os atos dos combatentes.",
+            "limit": "Não faça desta cena promessa de destruição de todo desafeto."
+          },
+          {
+            "verse": 4,
+            "observation": "O Senhor assume o lugar de Juiz e defende a causa do orante.",
+            "interpretation": "A metáfora do tribunal explica por que ele agradece: a sua causa é examinada à luz da justiça divina, não aceita apenas porque partiu de quem ora.",
+            "limit": "O verso não dá ao leitor direito automático de se declarar inocente."
+          },
+          {
+            "verse": 5,
+            "observation": "O juízo alcança as nações, e o nome do mau é apagado da memória.",
+            "interpretation": "A perda do nome expõe a precariedade de uma fama construída sobre injustiça. O louvor ao nome de Deus no verso 2 fornece um contraste.",
+            "limit": "A ação atribuída a Deus não licencia violência humana."
+          },
+          {
+            "verse": 6,
+            "observation": "O poeta recorda o inimigo vencido e suas cidades reduzidas a ruínas.",
+            "interpretation": "O verso intensifica a perda: a ruína atinge o espaço público e também a sua memória. A estabilidade aparente das cidades não garante sua permanência.",
+            "limit": "O salmo não identifica cidades ou dá uma data para a crise."
+          },
+          {
+            "verse": 7,
+            "observation": "O Senhor vive para sempre e tem um trono para o julgamento.",
+            "interpretation": "A oposição ao verso 6 é estrutural: poderes e cidades podem desaparecer, mas a fonte de justiça não perde sua sede nem sua autoridade.",
+            "limit": "O trono é linguagem poética de governo, não descrição de mobília celeste."
+          },
+          {
+            "verse": 8,
+            "observation": "O juízo do Senhor se estende ao mundo e é exercido com retidão.",
+            "interpretation": "O que o orante discerniu em sua própria causa ganha horizonte universal. A retidão que espera para si também vale para causas de outros povos.",
+            "limit": "Não reduza o critério de Deus aos interesses do próprio grupo."
+          },
+          {
+            "verse": 9,
+            "observation": "Os perseguidos e sofredores podem encontrar no Senhor uma torre segura.",
+            "interpretation": "Depois do quadro do tribunal, a imagem da torre aproxima o Rei de quem está sob pressão. Sua autoridade é experimentada como refúgio, não apenas sentença.",
+            "limit": "Refúgio espiritual não é ordem para permanecer em local perigoso."
+          },
+          {
+            "verse": 10,
+            "observation": "O conhecimento do nome do Senhor conduz à confiança e à busca.",
+            "interpretation": "Conhecer o nome não é dominar uma fórmula: é aprender em quem se pode confiar porque ele não abandona os que o procuram.",
+            "limit": "Não meça a sinceridade de alguém pela velocidade de seu livramento."
+          },
+          {
+            "verse": 11,
+            "observation": "A voz convida a cantar ao Senhor em Sião e anunciar seus feitos às nações.",
+            "interpretation": "O convite estende a promessa de testemunho do verso 1 à comunidade. O culto em Sião não transforma as obras de Deus em segredo local.",
+            "limit": "Sião é Jerusalém nesse cenário, não um nome para qualquer instituição atual."
+          },
+          {
+            "verse": 12,
+            "observation": "Deus pede contas pelo sangue derramado e escuta o clamor dos aflitos.",
+            "interpretation": "A justiça que confronta a violência é também atenção às vítimas. Não esquecer aqui significa que o pedido delas não se perde na indiferença do Juiz.",
+            "limit": "Não atribua a cada tragédia uma retribuição divina identificável."
+          },
+          {
+            "verse": 13,
+            "observation": "Mesmo depois de agradecer, o salmista pede misericórdia às portas da morte.",
+            "interpretation": "A abrupta volta à súplica mostra que a memória da ajuda não elimina a urgência presente. O orante pede para ser visto, não declara estar fora de perigo.",
+            "limit": "O pedido não precisa indicar uma enfermidade ou batalha específica."
+          },
+          {
+            "verse": 14,
+            "observation": "O orante deseja louvar a salvação nos portões públicos de Sião.",
+            "interpretation": "O deslocamento entre as portas da morte e os portões da cidade converte o risco de silêncio definitivo em esperança de testemunho comunitário.",
+            "limit": "Não pressione quem foi salvo do perigo a expor sua história."
+          },
+          {
+            "verse": 15,
+            "observation": "Os povos caem nas próprias armadilhas preparadas para outros.",
+            "interpretation": "A imagem inverte as posições de caçador e presa: a maldade que pretendia controlar o outro acaba atingindo quem a arquitetou.",
+            "limit": "Não conclua que toda vítima sofreu pelas próprias escolhas."
+          },
+          {
+            "verse": 16,
+            "observation": "A justiça revela quem é o Senhor, e o mal se volta contra o perverso.",
+            "interpretation": "O poema une ação divina e consequência da injustiça. O perverso não domina indefinidamente o mecanismo de dano que imaginou controlar.",
+            "limit": "A imagem não garante consequência imediata para toda injustiça."
+          },
+          {
+            "verse": 17,
+            "observation": "O verso associa o reino dos mortos aos perversos e a quem esquece Deus.",
+            "interpretation": "A ONBV registra Sheol em nota. Aqui ele reduz a pretensão dos que vivem como se Deus não importasse, situando-os sob o limite do juízo.",
+            "limit": "Não deduza apenas deste verso uma doutrina completa sobre o além."
+          },
+          {
+            "verse": 18,
+            "observation": "A esperança do necessitado não ficará para sempre frustrada.",
+            "interpretation": "Deus não replica o esquecimento denunciado no verso 17. A linguagem de duração permite reconhecer uma espera real sem confundi-la com abandono final.",
+            "limit": "O verso não autoriza dar ao aflito uma data certa de solução."
+          },
+          {
+            "verse": 19,
+            "observation": "A oração pede que Deus se levante, impeça o triunfo humano e julgue as nações.",
+            "interpretation": "O encerramento não toma o juízo em mãos próprias. O orante apela à autoridade que já celebrou, pedindo que ela responda ao poder injusto.",
+            "limit": "Não use o clamor bíblico como aval para vingança particular."
+          },
+          {
+            "verse": 20,
+            "observation": "O juízo esperado ensina às nações que elas são apenas mortais.",
+            "interpretation": "A finalidade expressa é que os povos reconheçam seu limite, em contraste com o trono eterno. Quem ora também compartilha dessa fragilidade humana.",
+            "limit": "O verso não indica que um povo atual seja intrinsecamente condenado."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 43,
+    "chapter_number": 9,
+    "study": {
+      "literary_context": {
+        "author": "O livro é transmitido como Evangelho segundo João. A narrativa do sinal não nomeia seu redator.",
+        "audience": "Leitores chamados a reconhecer Jesus e refletir sobre o custo de confessá-lo em meio à controvérsia.",
+        "genre": "Narrativa de sinal, inquéritos e encontro de fé",
+        "setting": "No contexto de Jerusalém de João 7–10, Jesus encontra um homem cego de nascença, envia-o ao tanque de Siloé e a cura no sábado entra em discussão."
+      },
+      "exegesis": {
+        "structure": "Em 1–7 Jesus vê e envia. Em 8–17 vizinhos e fariseus perguntam; em 18–23 os pais respondem. Em 24–34 o testemunho enfrenta uma conclusão imposta. Em 35–38 Jesus reencontra o homem; em 39–41 interpreta o sinal como revelação e julgamento.",
+        "terms": [
+          {
+            "term": "Enviado",
+            "explanation": "A nota sobre Siloé ressoa com a missão recebida de quem enviou Jesus; não transforma o tanque em fonte autônoma de cura."
+          },
+          {
+            "term": "Sábado",
+            "explanation": "Dia santo da aliança, torna pública a divergência sobre como reconhecer o agir divino. Os próprios fariseus reagem de modos diferentes."
+          },
+          {
+            "term": "Filho do Homem",
+            "explanation": "Na ONBV, é o título usado na pergunta de Jesus ao reencontrar o homem; em seguida ele próprio se identifica."
+          },
+          {
+            "term": "Ver",
+            "explanation": "A visão corporal é um bem real. No desfecho, a palavra também representa reconhecimento e responsabilidade sem fazer da deficiência um defeito moral."
+          }
+        ]
+      },
+      "theology": "Jesus revela a obra do Pai e confronta o julgamento que não escuta. A graça chega antes das respostas do homem: ele vai, conta e crê. Receber a graça não é produzi-la, e responder a Jesus não é mérito nem automatismo.",
+      "connections": [
+        {
+          "book_id": 23,
+          "chapter": 35,
+          "start": 4,
+          "end": 6,
+          "explanation": "A abertura de olhos pertence ao horizonte de restauração de Isaías; João não introduz aqui uma citação formal."
+        },
+        {
+          "book_id": 5,
+          "chapter": 5,
+          "start": 12,
+          "end": 15,
+          "explanation": "O sábado liga descanso e memória da libertação; a discussão não exige desqualificar sua finalidade para todo o povo."
+        },
+        {
+          "book_id": 43,
+          "chapter": 8,
+          "start": 12,
+          "end": 12,
+          "explanation": "A declaração da luz do mundo antecede e interpreta o sinal."
+        },
+        {
+          "book_id": 43,
+          "chapter": 20,
+          "start": 30,
+          "end": 31,
+          "explanation": "A finalidade escrita dos sinais é conduzir a fé e vida, horizonte explicitado no reencontro com Jesus."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada para esta redação: veja as notas a João 9 para contexto sobre Siloé, o sábado e as consequências comunitárias da ameaça de exclusão."
+        }
+      ],
+      "reflection": "Os discípulos procuram um culpado; Jesus vê uma pessoa. O homem fala sem preencher o que ignora. Nossas perguntas podem acolher um testemunho ou apenas buscar confirmação para o que decidimos antes de ouvir.",
+      "tension": "A clareza do sinal não produz unanimidade; o testemunho ganha precisão à medida que o homem perde amparo diante de seus interrogadores.",
+      "learning": "Recuse culpas presumidas, conte com precisão o que é possível saber e procure quem foi deixado sem voz.",
+      "applications": [
+        "Ao ouvir sobre uma necessidade, pergunte de que apoio a pessoa precisa antes de oferecer uma teoria sobre seu sofrimento.",
+        "Num testemunho, separe o que presenciou, o que concluiu e o que ainda não sabe.",
+        "Procure alguém excluído de uma conversa e escute sem tornar pública sua história sem consentimento."
+      ],
+      "prayer": "Senhor Jesus, luz do mundo, ensina-nos a ouvir com verdade e a servir sem acusar. Dá-nos coragem para dizer o que sabemos, humildade diante do que ignoramos e ternura para procurar os excluídos.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "43:9",
+        "edition": "ONBV",
+        "thesis": "O sinal de Siloé revela Jesus como luz enviada pelo Pai e questiona a certeza de quem se recusa a escutar.",
+        "summary": "Jesus vê um homem cego de nascença e rejeita a alternativa que culpava a ele ou a seus pais. Envia-o a Siloé; ele volta enxergando e precisa defender o acontecido diante dos vizinhos e das autoridades. Seus pais confirmam a condição anterior, mas temem as consequências de reconhecer Jesus. O homem distingue o que sabe do que ignora e argumenta a partir do sinal. Expulso, é procurado por Jesus, que se identifica e recebe sua fé e adoração. No diálogo final, afirmar que se vê já não é questão de visão corporal: é uma pretensão que mantém a culpa de quem resiste à luz.",
+        "reading_method": "Marque cada fala que nomeia Jesus e cada ocorrência de saber ou não saber. Compare o primeiro e o último diálogo e identifique como Jesus toma a iniciativa em 9:1 e 9:35.",
+        "movements": [
+          {
+            "title": "Jesus vê e envia",
+            "start": 1,
+            "end": 7,
+            "explanation": "Jesus recusa a culpa presumida, liga o sinal à obra do Pai e envia o homem a Siloé. Ele volta enxergando."
+          },
+          {
+            "title": "A identidade e o sinal em questão",
+            "start": 8,
+            "end": 17,
+            "explanation": "O testemunho passa dos vizinhos ao exame do sábado, que divide os fariseus e leva o homem a chamar Jesus de profeta."
+          },
+          {
+            "title": "Uma confirmação sob pressão",
+            "start": 18,
+            "end": 23,
+            "explanation": "Os pais confirmam a filiação e a cegueira desde o nascimento, mas temem a exclusão associada à confissão de Jesus."
+          },
+          {
+            "title": "Testemunho e expulsão",
+            "start": 24,
+            "end": 34,
+            "explanation": "O homem distingue o que sabe do que ignora, contesta a conclusão imposta e é posto para fora sem que seu argumento seja refutado."
+          },
+          {
+            "title": "Jesus procura quem foi excluído",
+            "start": 35,
+            "end": 38,
+            "explanation": "Jesus toma a iniciativa, identifica-se e recebe a resposta de fé e adoração de quem até então havia narrado a cura."
+          },
+          {
+            "title": "A pretensão de ver é julgada",
+            "start": 39,
+            "end": 41,
+            "explanation": "A metáfora da visão aponta à responsabilidade dos que afirmam enxergar e recusam acolher a luz diante de si."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "Jesus primeiro recusa as duas falsas atribuições de culpa antes de falar da obra divina."
+          },
+          {
+            "verse": 7,
+            "insight": "A nota sobre o significado de Siloé vem logo depois da menção daquele que enviou Jesus."
+          },
+          {
+            "verse": 16,
+            "insight": "O texto ressalta uma divisão interna entre os próprios fariseus."
+          },
+          {
+            "verse": 25,
+            "insight": "O homem aproxima, na mesma frase, o que não pode responder e o que pode testemunhar."
+          },
+          {
+            "verse": 35,
+            "insight": "A expulsão não é a palavra final: Jesus ouve, procura e toma a iniciativa do encontro."
+          }
+        ],
+        "biblical_theology": "A cura lembra a restauração de Isaías sem reduzir o sinal a alegoria. A luz de João 8 chega como ação e palavra do Filho enviado pelo Pai. A fé move-se do testemunho do que aconteceu ao reconhecimento de Jesus, de acordo com o horizonte de fé e vida de João 20:30–31. A metáfora de visão do fim do capítulo é uma palavra sobre esse reconhecimento, não um diagnóstico sobre quem tem deficiência.",
+        "doctrines": [
+          {
+            "title": "Responsabilidade sem culpabilização",
+            "verse": 3,
+            "teaching": "Jesus recusa atribuir a deficiência à culpa do homem ou dos pais e volta a atenção para a obra divina.",
+            "limit": "O texto não fornece causa geral para a deficiência nem culpa quem não foi curado."
+          },
+          {
+            "title": "Graça que toma a iniciativa",
+            "verse": 35,
+            "teaching": "Quando Jesus procura o excluído, sua pergunta abre espaço para resposta pessoal de fé. O convite vem antes da resposta do homem.",
+            "limit": "O convite à resposta não a torna mérito nem estabelece uma sequência técnica para toda conversão."
+          },
+          {
+            "title": "Juízo sobre a falsa segurança",
+            "verse": 41,
+            "teaching": "A alegação de ver agrava a responsabilidade de quem rejeita a luz. Posição religiosa não substitui a disponibilidade de ouvir.",
+            "limit": "Não atribua culpa moral a alguém por um diagnóstico de deficiência visual."
+          }
+        ],
+        "interpretive_care": "Não use o capítulo para prometer cura por repetição do gesto de Jesus ou culpar quem não foi curado. A disputa é interna ao mundo judaico da narrativa: Jesus e seus discípulos também pertencem a ele, e os fariseus divergem. Não infira decreto universal ou data exata da ameaça de exclusão. Preserve Filho do Homem na redação da ONBV.",
+        "questions": [
+          "Como a resposta de Jesus muda a pergunta dos discípulos sobre a cegueira?",
+          "O que o homem afirma saber e o que se recusa a afirmar no segundo interrogatório?",
+          "Como o reencontro muda o entendimento de quem é Jesus e de quem pode ver?"
+        ],
+        "exercise": "Faça duas colunas: o narrador confirma e os personagens concluem. Preencha-as com João 9:1,16,25,34–38. Escreva duas frases que contestem, com cuidado, a ideia de que a deficiência sempre decorre de pecado pessoal.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus vê um homem que nascera cego ao passar.",
+            "interpretation": "O encontro começa porque Jesus repara na pessoa, não porque alguém a apresenta como caso a examinar.",
+            "limit": "O texto não situa o ponto exato da cidade."
+          },
+          {
+            "verse": 2,
+            "observation": "Os discípulos perguntam se pecaram o homem ou seus pais.",
+            "interpretation": "As duas opções pressupõem uma culpa individual; eles ainda não perguntaram como cuidar do homem.",
+            "limit": "A pergunta não é a opinião do narrador."
+          },
+          {
+            "verse": 3,
+            "observation": "Jesus recusa as duas hipóteses de culpa e aponta para a obra de Deus.",
+            "interpretation": "A resposta conduz da procura de um culpado à ação divina que o sinal vai manifestar.",
+            "limit": "Não estabelece causa geral para deficiência nem promessa universal de cura."
+          },
+          {
+            "verse": 4,
+            "observation": "Jesus fala das tarefas daquele que o enviou, do dia e da noite.",
+            "interpretation": "O plural da ONBV envolve os ouvintes no trabalho da missão e realça a urgência do agir.",
+            "limit": "O contraste não fornece um calendário do fim."
+          },
+          {
+            "verse": 5,
+            "observation": "Jesus identifica-se como luz do mundo enquanto está no mundo.",
+            "interpretation": "O sinal que se seguirá torna visível a missão de Jesus; a declaração excede o simples ato de ver.",
+            "limit": "A luz não torna deficiência física um defeito moral."
+          },
+          {
+            "verse": 6,
+            "observation": "Jesus faz barro com saliva e aplica a mistura aos olhos.",
+            "interpretation": "A ação material atende ao corpo, antes que os demais convertam o acontecimento em controvérsia.",
+            "limit": "O procedimento não é prescrição clínica nem ritual obrigatório."
+          },
+          {
+            "verse": 7,
+            "observation": "Enviado a Siloé, o homem lava-se e volta enxergando.",
+            "interpretation": "A interpretação do nome, Enviado, ressoa com o envio de Jesus e com a resposta do homem à sua palavra.",
+            "limit": "A água não recebe poder independente no relato."
+          },
+          {
+            "verse": 8,
+            "observation": "Os vizinhos perguntam se é quem costumava pedir esmolas.",
+            "interpretation": "A mudança exige reconhecer quem já conheciam por um papel social que não esgota a sua identidade.",
+            "limit": "A mendicância daquele homem não descreve toda pessoa cega."
+          },
+          {
+            "verse": 9,
+            "observation": "Uns afirmam a identidade; outros duvidam, e o homem fala por si.",
+            "interpretation": "A voz de quem foi curado interrompe a especulação dos que discutem sobre ele.",
+            "limit": "A divergência não prova fraude nem hostilidade comum."
+          },
+          {
+            "verse": 10,
+            "observation": "Os vizinhos querem saber como os olhos foram abertos.",
+            "interpretation": "O interesse passa da identidade ao acontecimento, abrindo espaço ao testemunho em primeira pessoa.",
+            "limit": "O motivo de cada um que pergunta não é dado."
+          },
+          {
+            "verse": 11,
+            "observation": "O homem relata o barro, a orientação de Jesus e o fato de ter começado a enxergar.",
+            "interpretation": "Ele narra ação, resposta e resultado sem apresentar uma teoria sobre como a cura ocorreu.",
+            "limit": "Nesse ponto ele não faz uma confissão cristológica completa."
+          },
+          {
+            "verse": 12,
+            "observation": "O homem admite não saber onde Jesus está.",
+            "interpretation": "A narrativa faz caber ignorância franca dentro de um testemunho fiel sobre o que aconteceu.",
+            "limit": "Não saber onde Jesus está não apaga o sinal."
+          },
+          {
+            "verse": 13,
+            "observation": "Depois da conversa, levam o homem aos fariseus.",
+            "interpretation": "A passagem do convívio do bairro à avaliação religiosa muda as perguntas que o sinal suscita.",
+            "limit": "Não é identificado um tribunal formal."
+          },
+          {
+            "verse": 14,
+            "observation": "O narrador esclarece que o fato ocorreu num sábado.",
+            "interpretation": "O dia santo explica por que a controvérsia envolve não só o fato da cura, mas uma avaliação da ação de Jesus.",
+            "limit": "O verso não especifica que regra cada interlocutor invoca."
+          },
+          {
+            "verse": 15,
+            "observation": "Diante dos fariseus, ele relata de novo a aplicação e a lavagem.",
+            "interpretation": "A resposta mais curta preserva o núcleo da história e dá base ao desacordo que se segue.",
+            "limit": "A abreviação não contradiz o relato dos versos anteriores."
+          },
+          {
+            "verse": 16,
+            "observation": "Alguns fariseus condenam a atuação no sábado, e outros levam o sinal a sério.",
+            "interpretation": "Os interlocutores divergem de modo explícito; João não os reduz a uma única reação à obra de Jesus.",
+            "limit": "Não generalize a acusação a todos os fariseus ou a todo o judaísmo."
+          },
+          {
+            "verse": 17,
+            "observation": "Perguntado sobre Jesus, o homem diz que deve ser profeta.",
+            "interpretation": "O testemunho, que antes narrava uma ação, começa a formular quem é aquele que agiu.",
+            "limit": "Esta fala não antecipa toda a confissão do verso 38."
+          },
+          {
+            "verse": 18,
+            "observation": "Os líderes ainda não creem na cegueira anterior e chamam os pais.",
+            "interpretation": "Sua investigação volta à condição de nascimento antes de acolher a realidade e o significado do sinal.",
+            "limit": "Não se identifica cada autoridade que estava presente."
+          },
+          {
+            "verse": 19,
+            "observation": "Aos pais perguntam se é seu filho, se nasceu cego e como passou a ver.",
+            "interpretation": "As perguntas distinguem identidade e condição anterior da explicação que desejam obter para a mudança.",
+            "limit": "A resposta parental não equivale a exame clínico retrospectivo."
+          },
+          {
+            "verse": 20,
+            "observation": "Os pais reconhecem o filho e a cegueira desde o nascimento.",
+            "interpretation": "Seu testemunho confirma os dois fatos básicos que os interrogadores tinham posto sob suspeita.",
+            "limit": "Não diz que testemunharam o ato da cura."
+          },
+          {
+            "verse": 21,
+            "observation": "Os pais deixam o relato do ocorrido para o filho adulto.",
+            "interpretation": "A remissão a quem pode falar por si preserva o que já afirmaram e deixa com ele a explicação do acontecimento.",
+            "limit": "Não se pode deduzir que fingiram desconhecer o ato."
+          },
+          {
+            "verse": 22,
+            "observation": "O narrador explica que os pais temiam expulsão da sinagoga.",
+            "interpretation": "A ameaça ligada à confissão de Jesus como Cristo dá peso social à cautela dos pais.",
+            "limit": "O relato não data uma política geral de exclusão."
+          },
+          {
+            "verse": 23,
+            "observation": "A declaração de que o filho tem idade para responder é repetida.",
+            "interpretation": "A repetição, depois de explicitar o medo, mostra como a pressão transfere ao filho a responsabilidade de falar.",
+            "limit": "Não prova que os pais o tenham abandonado em toda a sua vida."
+          },
+          {
+            "verse": 24,
+            "observation": "Na segunda convocação, os interrogadores pedem verdade e já condenam Jesus.",
+            "interpretation": "O apelo à glória de Deus se torna contraditório quando quem o faz tenta ditar a conclusão da testemunha.",
+            "limit": "A classificação de Jesus como pecador pertence aos interlocutores."
+          },
+          {
+            "verse": 25,
+            "observation": "O homem distingue o que ignora da mudança que conhece.",
+            "interpretation": "Ele não se deixa forçar a um juízo que não pode sustentar e mantém o testemunho firmemente no que experimentou.",
+            "limit": "A precisão da fala não elimina a pergunta sobre a identidade de Jesus."
+          },
+          {
+            "verse": 26,
+            "observation": "Perguntam novamente o que foi feito e como recuperou a visão.",
+            "interpretation": "Perguntar outra vez pelo método não resolve a resistência a reconsiderar o acontecimento após ouvir a testemunha.",
+            "limit": "O texto não lista as motivações individuais de cada pergunta."
+          },
+          {
+            "verse": 27,
+            "observation": "O homem indaga se a insistência indica desejo de ser discípulo.",
+            "interpretation": "A pergunta irônica volta o exame para os examinadores, expondo a diferença entre pedir relato e escutá-lo.",
+            "limit": "O verso não implica que tivessem decidido seguir Jesus."
+          },
+          {
+            "verse": 28,
+            "observation": "Ofendido pelos interlocutores, o homem ouve que eles seguem Moisés.",
+            "interpretation": "O centro da controvérsia desloca-se do ocorrido para as lealdades alegadas por aqueles que o interrogam.",
+            "limit": "Moisés não é responsabilizado pela hostilidade que usa seu nome."
+          },
+          {
+            "verse": 29,
+            "observation": "Os interlocutores dizem conhecer a origem da palavra a Moisés, mas não a de Jesus.",
+            "interpretation": "No plano da narrativa, essa alegação de não saber abre o espaço que o homem usará para discutir a procedência daquele que o curou.",
+            "limit": "A fala dos personagens não nega a declaração de Jesus de que foi enviado."
+          },
+          {
+            "verse": 30,
+            "observation": "O homem se admira que eles não reconheçam de onde vem quem lhe abriu os olhos.",
+            "interpretation": "Seu argumento traz de volta à conversa o acontecimento que a autoridade dos interrogadores não consegue dispensar.",
+            "limit": "Não impede perguntas honestas sobre alegações de cura."
+          },
+          {
+            "verse": 31,
+            "observation": "O homem invoca uma convicção sobre a relação de Deus com quem o adora.",
+            "interpretation": "Ele recorre a uma premissa compartilhada para contestar o rótulo de pecador comum imposto a Jesus.",
+            "limit": "A fala não é axioma que proíba Deus de ouvir oração de arrependimento."
+          },
+          {
+            "verse": 32,
+            "observation": "O homem enfatiza que a condição existia desde seu nascimento.",
+            "interpretation": "A novidade da cura reforça o argumento diante de quem pôde ouvir dos pais a confirmação do fato anterior.",
+            "limit": "A frase não pretende catalogar toda experiência médica ou histórica."
+          },
+          {
+            "verse": 33,
+            "observation": "O homem conclui que tal ação remete à procedência divina de Jesus.",
+            "interpretation": "Sua posição progride do relato do fato para uma defesa da identidade de quem agiu, mesmo diante de oposição.",
+            "limit": "O caso não torna qualquer evento extraordinário prova automática de aprovação divina."
+          },
+          {
+            "verse": 34,
+            "observation": "Chamam o homem de pecador desde o nascimento e o expulsam.",
+            "interpretation": "A censura retoma a falsa associação rejeitada por Jesus no começo; a exclusão encerra a escuta sem refutar o fato.",
+            "limit": "Não trate a acusação dos interrogadores como sentença de Deus."
+          },
+          {
+            "verse": 35,
+            "observation": "Jesus ouve da expulsão, procura o homem e lhe pergunta pela fé.",
+            "interpretation": "O cuidado que inicia o episódio volta quando o homem perde lugar. Jesus toma a iniciativa do reencontro.",
+            "limit": "Filho do Homem é a forma da ONBV neste verso."
+          },
+          {
+            "verse": 36,
+            "observation": "O homem pergunta quem é para que possa crer.",
+            "interpretation": "Sua resposta distingue abertura à fé de fingir um conhecimento que só terá quando Jesus se revelar.",
+            "limit": "Não é uma recusa definitiva do convite."
+          },
+          {
+            "verse": 37,
+            "observation": "Jesus se identifica como aquele que o homem vê e ouve.",
+            "interpretation": "Aquele que dera visão se mostra pessoalmente ao homem; a pergunta sobre a identidade tem resposta na sua palavra.",
+            "limit": "Visão física não é condição geral de fé em João."
+          },
+          {
+            "verse": 38,
+            "observation": "O homem afirma a fé e adora Jesus.",
+            "interpretation": "A progressão chega à resposta dirigida a Jesus, não apenas a mais uma avaliação de uma cura excepcional.",
+            "limit": "A ação não impõe uma coreografia obrigatória para toda confissão."
+          },
+          {
+            "verse": 39,
+            "observation": "Jesus descreve sua vinda como julgamento em termos de ver e não ver.",
+            "interpretation": "A luz revela a diferença entre receber o que não se tem e recusar-se a ouvir por presumir que já se enxerga.",
+            "limit": "A imagem espiritual não é condenação de pessoas com deficiência visual."
+          },
+          {
+            "verse": 40,
+            "observation": "Alguns fariseus presentes perguntam se ele fala deles.",
+            "interpretation": "A palavra toca seus ouvintes imediatos e permite que Jesus explicite o caráter da cegueira que está em pauta.",
+            "limit": "A pergunta pertence a alguns, não a todo um povo."
+          },
+          {
+            "verse": 41,
+            "observation": "Jesus explica que a culpa dos ouvintes permanece porque afirmam ver.",
+            "interpretation": "O ponto final responsabiliza a pretensão de quem fecha a escuta à luz, não o fato material de alguém não enxergar.",
+            "limit": "Não é declaração geral de ausência de pecado em pessoas cegas."
+          }
+        ]
+      }
+    }
+  }
+]
