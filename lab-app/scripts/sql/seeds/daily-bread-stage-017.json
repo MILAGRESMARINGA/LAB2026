@@ -1,0 +1,1500 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 30,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis faz parte do Pentateuco, tradicionalmente associado a Moisés; não há identificação individual do narrador neste capítulo.",
+        "audience": "Israel recebe a memória da formação das famílias ancestrais; a Igreja reconhece a continuidade da história da promessa.",
+        "genre": "Narrativa patriarcal de conflitos familiares e negociação pastoril",
+        "setting": "Na casa de Labão, na região de Harã, os casamentos de Jacó com Lia e Raquel já produzem rivalidade, e os anos de serviço conduzem à discussão de sua remuneração."
+      },
+      "exegesis": {
+        "structure": "1–8: Raquel e Bila; 9–13: Lia e Zilpa; 14–21: mandrágoras, Lia e Diná; 22–24: nascimento de José; 25–36: negociação; 37–43: manejo do rebanho e prosperidade.",
+        "terms": [
+          {
+            "term": "Mandrágoras",
+            "explanation": "Plantas encontradas por Rúben e disputadas pelas irmãs; sua presença na narrativa não constitui comprovação de eficácia reprodutiva."
+          },
+          {
+            "term": "Lembrar-se",
+            "explanation": "No verso 22, a lembrança de Deus se manifesta em ação favorável a Raquel, não em recuperação de memória perdida."
+          },
+          {
+            "term": "Salário",
+            "explanation": "Remuneração pelo trabalho pastoral, negociada segundo cores e marcas dos animais."
+          },
+          {
+            "term": "Bênção",
+            "explanation": "Labão e Jacó reconhecem benefícios recebidos na atividade pastoril; a providência não se confunde com aprovação de cada método."
+          }
+        ]
+      },
+      "theology": "O Senhor não abandona a família da promessa em meio a suas rivalidades, mas a graça não torna justas todas as decisões dos patriarcas. Deus ouve Lia e Raquel; a narrativa permite reconhecer tanto a iniciativa divina quanto a responsabilidade das pessoas. A dignidade humana não depende da fertilidade, riqueza ou posição social.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 16,
+          "start": 1,
+          "end": 6,
+          "explanation": "O episódio de Sarai e Hagar oferece paralelo de maternidade mediada por servidão e rivalidade; não é precedente normativo."
+        },
+        {
+          "book_id": 1,
+          "chapter": 31,
+          "start": 9,
+          "end": 12,
+          "explanation": "Jacó interpreta a prosperidade como intervenção de Deus, que viu seu tratamento por Labão, não como eficácia autônoma das varas."
+        },
+        {
+          "book_id": 19,
+          "chapter": 127,
+          "start": 3,
+          "end": 5,
+          "explanation": "Os filhos são descritos como dádiva, não conquista competitiva ou medida do valor dos pais."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 9,
+          "end": 16,
+          "explanation": "O ensino apostólico sobre amor sincero, honra, oração e empatia oferece contraste ético à rivalidade familiar."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário IVP de contexto histórico em Gênesis 30, para investigar costumes domésticos, descendência, pastoreio e contratos de trabalho antigos."
+        }
+      ],
+      "reflection": "Os dons de Deus não deveriam se tornar troféus de comparação. O relato de duas irmãs e de dois homens em negociação convida a perceber a dor de quem tem menos poder e a construir relações honestas.",
+      "tension": "A continuidade da promessa acontece mediante uma família cheia de conflitos. A ação do Senhor na história não dissolve as responsabilidades humanas nem transforma a vantagem material em prova de retidão.",
+      "learning": "Receber provisão com gratidão, em vez de usar filhos ou bens como medida de sucesso, é uma resposta de fé. A leitura cristã arminiana afirma a graça anterior à resposta humana e a responsabilidade real por nossas escolhas.",
+      "applications": [
+        "Evite palavras que acentuem a vergonha de pessoas que sofrem infertilidade; ofereça escuta e apoio sem prometer um resultado.",
+        "Revise seus acordos de trabalho para que remuneração, responsabilidades e critérios de conferência sejam claros e justos.",
+        "Identifique uma situação de comparação que o leva a diminuir outra pessoa e pratique alegria solidária pela bênção dela."
+      ],
+      "prayer": "Senhor, livra-nos da inveja e da dureza. Ensina-nos a honrar as pessoas que sofrem, a respeitar a dignidade de cada vida e a trabalhar com justiça. Que tua graça sustente nossa resposta de amor e fidelidade.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:30",
+        "edition": "ONBV",
+        "thesis": "Deus continua agindo na família de Jacó em meio a rivalidades domésticas e disputas econômicas, sem canonizar as escolhas humanas.",
+        "summary": "A rivalidade entre Raquel e Lia conduz a arranjos com Bila e Zilpa, a uma negociação envolvendo mandrágoras e a novos nascimentos. Deus ouve Lia e, mais tarde, Raquel, que dá à luz José. Jacó procura estabelecer autonomia e negocia com Labão sua remuneração pastoril. Após a separação inicial dos animais, ele emprega práticas de manejo e forma um rebanho numeroso. O relato termina com prosperidade, preparando a partida narrada adiante.",
+        "reading_method": "Diferencie as falas de Raquel, Lia, Jacó e Labão das declarações do narrador. Observe a repetição dos nascimentos, a transição no verso 25 e a interpretação posterior apresentada por Jacó em Gênesis 31.",
+        "movements": [
+          {
+            "title": "Competição pela descendência",
+            "start": 1,
+            "end": 13,
+            "explanation": "As duas irmãs envolvem suas servas nos arranjos familiares, e os nomes expressam a maneira como interpretam os nascimentos."
+          },
+          {
+            "title": "Troca e novos nascimentos",
+            "start": 14,
+            "end": 21,
+            "explanation": "As mandrágoras se tornam motivo de negociação; Lia gera outros filhos e Diná, e sua expectativa de acolhimento permanece."
+          },
+          {
+            "title": "Deus ouve Raquel",
+            "start": 22,
+            "end": 24,
+            "explanation": "A mudança na fertilidade de Raquel é explicitamente atribuída ao agir divino, e o nome José expressa esperança."
+          },
+          {
+            "title": "Negociação da remuneração",
+            "start": 25,
+            "end": 36,
+            "explanation": "Jacó pede autonomia e negocia com Labão uma forma de remuneração baseada nas características do rebanho."
+          },
+          {
+            "title": "Manejo e prosperidade",
+            "start": 37,
+            "end": 43,
+            "explanation": "As práticas descritas favorecem o crescimento patrimonial de Jacó; a narrativa posterior oferece uma leitura de providência."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 6,
+            "insight": "O narrador introduz a interpretação de Raquel com discurso direto, distinguindo-a de seu próprio comentário."
+          },
+          {
+            "verse": 17,
+            "insight": "O narrador atribui a Deus a audição de Lia sem vincular o nascimento à eficácia das mandrágoras."
+          },
+          {
+            "verse": 22,
+            "insight": "Somente neste ponto a narrativa anuncia explicitamente a mudança da condição de Raquel pela ação divina."
+          },
+          {
+            "verse": 33,
+            "insight": "A verificabilidade das características dos animais é invocada por Jacó como critério de honestidade."
+          },
+          {
+            "verse": 43,
+            "insight": "A riqueza de Jacó encerra este episódio e prepara a ruptura posterior com Labão."
+          }
+        ],
+        "biblical_theology": "O Senhor que prometeu descendência a Abraão continua a história da aliança com a formação da casa de Jacó. Essa história não esconde a vulnerabilidade das servas nem a dor das mulheres. O Novo Testamento chama os cristãos a um amor não competitivo e à honra mútua; em Cristo, pessoas não se distinguem por fertilidade ou patrimônio. A resposta da fé a Deus envolve responsabilidade pelas relações que formamos.",
+        "doctrines": [
+          {
+            "title": "Providência e oração",
+            "verse": 22,
+            "teaching": "Deus atende Raquel segundo sua iniciativa e poder, mostrando cuidado por uma pessoa que vive sofrimento concreto.",
+            "limit": "Não torna a fertilidade recompensa da fé nem a infertilidade sinal de juízo."
+          },
+          {
+            "title": "Graça e responsabilidade",
+            "verse": 17,
+            "teaching": "A fidelidade divina continua apesar das decisões imperfeitas da família; a graça não dispensa arrependimento e cuidado com os vulneráveis.",
+            "limit": "A intervenção de Deus não constitui aprovação de poligamia ou exploração."
+          },
+          {
+            "title": "Trabalho e justiça",
+            "verse": 33,
+            "teaching": "A preocupação com critérios verificáveis nas negociações recorda que nossa responsabilidade inclui acordos honestos e relações econômicas justas.",
+            "limit": "O relato das varas não estabelece técnica eficaz nem promete enriquecimento."
+          }
+        ],
+        "interpretive_care": "Distinga descrição, fala de personagem, avaliação do narrador e ensino cristão. Evite culpabilizar pessoas inférteis, naturalizar violência ou servidão, usar plantas como garantia de gravidez ou defender prosperidade automática. Não imponha verificações genéticas ou científicas que o capítulo não apresenta.",
+        "questions": [
+          "Como a comparação entre as irmãs interfere no modo de receberem os nascimentos?",
+          "Por que é importante distinguir a interpretação de Lia no verso 18 da declaração do narrador no verso 17?",
+          "Que critérios de justiça e cuidado podem orientar acordos de trabalho sem buscar vantagem a qualquer preço?"
+        ],
+        "exercise": "Divida a página em três colunas: declarações do narrador, falas das personagens e respostas humanas. Liste exemplos de cada grupo e escreva uma ação concreta para substituir comparação por acolhimento ou vantagem por justiça.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Raquel sofre por não gerar filhos e inveja Lia, exigindo de Jacó uma solução.",
+            "interpretation": "A comparação transforma a dor legítima em disputa, e a fala extrema revela quanto ela se sente ameaçada.",
+            "limit": "Não atribua infertilidade à falta de fé ou a pecado pessoal."
+          },
+          {
+            "verse": 2,
+            "observation": "Jacó responde indignado que ele não ocupa o lugar de Deus.",
+            "interpretation": "O poder humano sobre a fertilidade é limitado, mas uma resposta teologicamente correta pode ser comunicada sem cuidado.",
+            "limit": "Não transforme o reconhecimento da soberania em justificativa para insensibilidade."
+          },
+          {
+            "verse": 3,
+            "observation": "Raquel propõe que Bila tenha filhos que ela criará como seus.",
+            "interpretation": "O costume doméstico de obter descendência por uma serva entrega à relação de poder uma decisão profundamente pessoal.",
+            "limit": "A proposta não mostra o consentimento de Bila nem prescreve a prática."
+          },
+          {
+            "verse": 4,
+            "observation": "Jacó recebe Bila como mulher por iniciativa de Raquel.",
+            "interpretation": "A participação efetiva de Jacó torna-o responsável pela decisão, não apenas um espectador da rivalidade das irmãs.",
+            "limit": "O relato não estabelece a poligamia como ideal cristão."
+          },
+          {
+            "verse": 5,
+            "observation": "Bila engravida e dá à luz um filho de Jacó.",
+            "interpretation": "A ação concreta de uma mulher escravizada sustenta a solução procurada pela senhora, mas sua experiência permanece pouco narrada.",
+            "limit": "Não atribua a Bila emoções ou consentimento que o texto não registra."
+          },
+          {
+            "verse": 6,
+            "observation": "Raquel interpreta o nascimento de Dã como resposta divina à sua queixa.",
+            "interpretation": "O nome preserva sua experiência de reivindicação e esperança, embora seja a própria personagem quem interpreta o acontecimento.",
+            "limit": "O discurso de Raquel não significa aprovação divina do uso de Bila."
+          },
+          {
+            "verse": 7,
+            "observation": "Bila tem o segundo filho com Jacó.",
+            "interpretation": "A estratégia deixa de ser um episódio isolado e amplia a estrutura familiar já marcada pela concorrência entre as irmãs.",
+            "limit": "O número de filhos não mede a dignidade das mães."
+          },
+          {
+            "verse": 8,
+            "observation": "Raquel nomeia Naftali ao declarar vitória em sua luta com Lia.",
+            "interpretation": "O nascimento torna-se linguagem de triunfo sobre uma irmã, expondo a mistura de bênção e rivalidade no coração humano.",
+            "limit": "Não trate a vitória reivindicada como juízo inequívoco de Deus."
+          },
+          {
+            "verse": 9,
+            "observation": "Lia dá Zilpa a Jacó como mulher em resposta à situação descrita.",
+            "interpretation": "A competição levanta uma nova estratégia doméstica, repetindo a apropriação da capacidade reprodutiva de uma serva.",
+            "limit": "Não reduza Lia a vilã nem legitime a exploração de Zilpa."
+          },
+          {
+            "verse": 10,
+            "observation": "Zilpa dá à luz um filho de Jacó.",
+            "interpretation": "A narrativa distingue a mulher que gera da senhora que reivindicará o significado do nascimento, expondo desigualdade de posição.",
+            "limit": "Não presuma que a maternidade de Zilpa tenha pouca importância."
+          },
+          {
+            "verse": 11,
+            "observation": "Lia celebra a mudança de sorte e nomeia Gade.",
+            "interpretation": "O nome associa a criança à alegria de uma circunstância favorável, dentro de uma história em que a alegria ainda é competitiva.",
+            "limit": "A expressão de sorte não fundamenta superstição."
+          },
+          {
+            "verse": 12,
+            "observation": "Zilpa tem mais um filho com Jacó.",
+            "interpretation": "A continuidade da descendência por meio das servas amplia a família da aliança, cuja história inclui relações socialmente assimétricas.",
+            "limit": "Não use o crescimento familiar como prova de justiça de cada decisão."
+          },
+          {
+            "verse": 13,
+            "observation": "Lia celebra felicidade e imagina o reconhecimento de outras mulheres, nomeando Aser.",
+            "interpretation": "O desejo de ser considerada feliz pelos outros revela que aprovação social e experiência interior podem estar ligadas.",
+            "limit": "Não é garantia de felicidade pelo número de filhos."
+          },
+          {
+            "verse": 14,
+            "observation": "Rúben encontra mandrágoras no campo; Raquel pede parte a Lia.",
+            "interpretation": "A cena começa na colheita e introduz um objeto disputado que se tornará instrumento de negociação entre duas irmãs.",
+            "limit": "Não há comprovação medicinal nem promessa de fertilidade nesse verso."
+          },
+          {
+            "verse": 15,
+            "observation": "Lia protesta sobre o marido, e Raquel oferece-lhe uma noite com Jacó pelas plantas.",
+            "interpretation": "A linguagem de troca explicita uma intimidade familiar administrada como recurso escasso e disputado.",
+            "limit": "Não apresente o acordo como modelo conjugal ou licença para coerção."
+          },
+          {
+            "verse": 16,
+            "observation": "Lia informa Jacó de que negociou a noite; o encontro ocorre.",
+            "interpretation": "A negociação anterior produz um ato concreto, mostrando como a rivalidade foi incorporada à própria organização da vida doméstica.",
+            "limit": "O texto não transforma intimidade em direito negociável sobre outra pessoa."
+          },
+          {
+            "verse": 17,
+            "observation": "Deus ouve Lia e ela tem o quinto filho.",
+            "interpretation": "O narrador identifica a ação divina sem atribuir eficácia causal às mandrágoras ou mérito automático à negociação realizada.",
+            "limit": "A intervenção não santifica todos os meios humanos utilizados."
+          },
+          {
+            "verse": 18,
+            "observation": "Lia interpreta Issacar como recompensa por ter dado sua serva a Jacó.",
+            "interpretation": "O nome registra a percepção humana de recompensa; é importante distinguir o discurso da personagem da avaliação moral do narrador.",
+            "limit": "Não ensina que ceder uma mulher ao marido mereça recompensa divina."
+          },
+          {
+            "verse": 19,
+            "observation": "Lia volta a engravidar e tem o sexto filho.",
+            "interpretation": "A sequência destaca que a fecundidade de Lia continua, enquanto a tensão entre desejo de aceitação e maternidade permanece.",
+            "limit": "Não permita que a contagem dos nascimentos apague sua dor."
+          },
+          {
+            "verse": 20,
+            "observation": "Lia associa Zebulom à esperança de ser honrada e acolhida pelo marido.",
+            "interpretation": "A fala revela que muitos nascimentos não haviam resolvido a ferida relacional: reconhecimento conjugal não deveria depender de produtividade.",
+            "limit": "Não aconselhe alguém a gerar filhos para conquistar amor."
+          },
+          {
+            "verse": 21,
+            "observation": "Lia tem uma filha chamada Diná.",
+            "interpretation": "Diná é nomeada no registro da família e voltará a aparecer na narrativa posterior, embora aqui receba descrição breve.",
+            "limit": "A brevidade não sugere menor valor da menina."
+          },
+          {
+            "verse": 22,
+            "observation": "Deus lembra-se de Raquel, ouve seu clamor e concede fertilidade.",
+            "interpretation": "Lembrar significa agir em atenção à pessoa, não recuperar informação esquecida; a iniciativa pertence a Deus e não às plantas.",
+            "limit": "Não promete que toda oração por filhos terminará em gravidez."
+          },
+          {
+            "verse": 23,
+            "observation": "Raquel dá à luz e declara que Deus removeu sua vergonha.",
+            "interpretation": "Sua fala revela o estigma experimentado em seu ambiente e a interpretação agradecida da mudança de condição.",
+            "limit": "A infertilidade nunca torna uma pessoa vergonhosa diante de Deus."
+          },
+          {
+            "verse": 24,
+            "observation": "Raquel nomeia José e pede ao Senhor outro filho.",
+            "interpretation": "A gratidão pelo presente convive com uma expectativa futura; o nome participa dessa linguagem de esperança.",
+            "limit": "O pedido não é autorização para exigir um resultado de Deus."
+          },
+          {
+            "verse": 25,
+            "observation": "Após o nascimento de José, Jacó pede autorização para voltar à terra natal.",
+            "interpretation": "O foco passa da formação da família a uma decisão migratória; a memória da terra da promessa ressurge na trajetória patriarcal.",
+            "limit": "Não deduza que toda mudança pessoal seja ordenada pelo Senhor."
+          },
+          {
+            "verse": 26,
+            "observation": "Jacó reivindica levar mulheres e filhos e recorda o próprio trabalho.",
+            "interpretation": "A declaração conecta anos de serviço e formação de um lar à necessidade de estabelecer autonomia diante do sogro.",
+            "limit": "Não trate familiares como pagamento ou propriedade do trabalhador."
+          },
+          {
+            "verse": 27,
+            "observation": "Labão pede a permanência de Jacó e reconhece a bênção recebida por sua causa.",
+            "interpretation": "Mesmo fora do núcleo imediato da aliança, alguém percebe benefícios associados à presença do patriarca, ecoando a vocação de bênção.",
+            "limit": "Não inferimos sinceridade plena nem conversão de Labão."
+          },
+          {
+            "verse": 28,
+            "observation": "Labão oferece pagar o salário que Jacó solicitar.",
+            "interpretation": "O antigo vínculo de dependência é objeto de renegociação; a promessa verbal cria uma oportunidade, mas exige condições claras.",
+            "limit": "O verso não comprova que Labão cumprirá integralmente o acordado."
+          },
+          {
+            "verse": 29,
+            "observation": "Jacó destaca o serviço prestado e o cuidado com o gado.",
+            "interpretation": "A argumentação remete a fatos observáveis do trabalho, não apenas a impressões pessoais; cuidar é atividade concreta e prolongada.",
+            "limit": "Não confunda mérito laboral com merecimento da graça salvadora."
+          },
+          {
+            "verse": 30,
+            "observation": "Jacó compara os rebanhos de antes e depois e atribui o crescimento ao Senhor.",
+            "interpretation": "Ele reconhece a providência no próprio trabalho e pergunta quando poderá atender sua família, unindo gratidão e responsabilidade.",
+            "limit": "Não decreta prosperidade financeira para todo trabalhador fiel."
+          },
+          {
+            "verse": 31,
+            "observation": "Jacó dispensa um salário convencional e oferece continuar sob uma condição.",
+            "interpretation": "A proposta preserva a atividade de pastor e procura vincular remuneração à distinção dos rebanhos, em vez de exigir pagamento fixo.",
+            "limit": "Não torna a ausência de salário uma obrigação cristã."
+          },
+          {
+            "verse": 32,
+            "observation": "Jacó propõe receber animais de certas cores e padrões como pagamento.",
+            "interpretation": "A aparência dos animais funciona como critério verificável de divisão da remuneração dentro da negociação descrita.",
+            "limit": "Não extraia daqui uma regra universal de remuneração."
+          },
+          {
+            "verse": 33,
+            "observation": "Jacó afirma que a distinção das marcas permitirá conferir sua honestidade.",
+            "interpretation": "A possibilidade de fiscalização é um elemento importante do acordo: a titularidade seria verificável por características visíveis.",
+            "limit": "A declaração de honestidade não resolve todos os dilemas das ações seguintes."
+          },
+          {
+            "verse": 34,
+            "observation": "Labão aceita o trato proposto por Jacó.",
+            "interpretation": "O diálogo chega a um compromisso explícito entre as partes, e a narrativa passa à execução que testará o compromisso.",
+            "limit": "Aceitação verbal não garante cumprimento justo."
+          },
+          {
+            "verse": 35,
+            "observation": "Labão retira animais com as características negociadas e entrega-os aos filhos.",
+            "interpretation": "A retirada imediata diminui a disponibilidade desses animais no rebanho confiado a Jacó; o texto registra a iniciativa de Labão.",
+            "limit": "Não afirme uma cláusula fraudada que o texto não especifica."
+          },
+          {
+            "verse": 36,
+            "observation": "Labão afasta os animais por três dias de viagem; Jacó cuida dos restantes.",
+            "interpretation": "A separação física restringe o contato entre os rebanhos, acentuando a dificuldade material para obter o pagamento proposto.",
+            "limit": "O texto não informa distância em quilômetros ou método exato de deslocamento."
+          },
+          {
+            "verse": 37,
+            "observation": "Jacó descasca parcialmente varas de três espécies de árvores.",
+            "interpretation": "O detalhe prepara o procedimento narrado na criação dos animais, mostrando uma estratégia humana situada no mundo antigo.",
+            "limit": "Não apresente essa técnica como ciência genética comprovada."
+          },
+          {
+            "verse": 38,
+            "observation": "Jacó coloca as varas junto aos bebedouros durante o período do cruzamento.",
+            "interpretation": "A disposição acompanha a rotina de água e acasalamento, conforme a prática de pastoreio relatada pelo narrador.",
+            "limit": "A proximidade das varas não prova mecanismo biológico causal."
+          },
+          {
+            "verse": 39,
+            "observation": "Os rebanhos acasalam diante das varas e produzem animais com marcas distintas.",
+            "interpretation": "O narrador associa temporalmente a estratégia ao resultado; Gênesis 31 acrescentará a interpretação de Jacó sobre a providência divina.",
+            "limit": "Não deduza que imagens vistas pelos animais alteram sua herança genética."
+          },
+          {
+            "verse": 40,
+            "observation": "Jacó aparta animais com marcas específicas e mantém seu rebanho distinto.",
+            "interpretation": "A separação operacional concretiza a distinção negociada anteriormente, criando unidades patrimoniais identificáveis no relato.",
+            "limit": "A descrição não permite reconstruir cada detalhe da reprodução."
+          },
+          {
+            "verse": 41,
+            "observation": "Jacó coloca as varas diante de fêmeas mais fortes nos períodos indicados.",
+            "interpretation": "A prática diferencia animais conforme vigor, mostrando interesse em constituir um rebanho robusto; há seleção de manejo no relato.",
+            "limit": "Não converta narrativa antiga em orientação veterinária ou genética."
+          },
+          {
+            "verse": 42,
+            "observation": "O procedimento não é aplicado às fêmeas fracas; ocorre divisão desigual de vigor.",
+            "interpretation": "O resultado favorece Jacó, mas o narrador não emite aprovação moral explícita sobre cada decisão aplicada na disputa.",
+            "limit": "Não use a vantagem obtida como licença para explorar parceiros."
+          },
+          {
+            "verse": 43,
+            "observation": "Jacó termina rico em rebanhos, animais de transporte e pessoas sob seu domínio.",
+            "interpretation": "A prosperidade prepara a saída de Jacó da casa de Labão; a continuidade da aliança convive com estruturas sociais que merecem avaliação ética.",
+            "limit": "Não equipare riqueza a santidade nem legitime escravidão."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 1,
+    "chapter_number": 31,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco tradicionalmente associado a Moisés; este capítulo não identifica o redator.",
+        "audience": "Israel recebe a história dos patriarcas como memória da fidelidade divina e das fragilidades humanas; a Igreja lê o relato dentro da história bíblica da redenção.",
+        "genre": "Narrativa patriarcal de retorno, confronto familiar e acordo de não agressão.",
+        "setting": "Após anos de serviço a Labão em Padã-Arã, Jacó segue para Canaã. A perseguição culmina em Gileade, onde as duas famílias negociam uma fronteira."
+      },
+      "exegesis": {
+        "structure": "1–16: ordem de retorno e consulta familiar; 17–24: fuga, perseguição e advertência; 25–35: acusações e busca; 36–43: defesa de Jacó e resposta de Labão; 44–55: pacto e despedida.",
+        "terms": [
+          {
+            "term": "Deus de Betel",
+            "explanation": "Identificação com o Senhor que havia prometido sua companhia e o retorno de Jacó, conforme Gênesis 28."
+          },
+          {
+            "term": "Ídolos domésticos",
+            "explanation": "Objetos cultuais da casa de Labão; o texto relata seu roubo, mas não explica por que Raquel os levou."
+          },
+          {
+            "term": "Temor de Isaque",
+            "explanation": "Designação solene de Deus no discurso e juramento de Jacó, associada à reverência e à relação com seus antepassados."
+          },
+          {
+            "term": "Galeede e Mispá",
+            "explanation": "Nomes relacionados no relato ao testemunho das pedras e à vigilância divina entre as partes separadas."
+          }
+        ]
+      },
+      "theology": "A fidelidade de Deus se manifesta no cumprimento da promessa, na atenção ao sofrimento e na contenção da violência. A resposta humana importa, mas não constitui mérito que obriga Deus a agir. A perspectiva arminiana reconhece a iniciativa da graça sem apagar a liberdade e a responsabilidade das pessoas.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 28,
+          "start": 13,
+          "end": 15,
+          "explanation": "A palavra de Betel promete presença e retorno à terra; Gênesis 31 retoma a mesma promessa."
+        },
+        {
+          "book_id": 1,
+          "chapter": 30,
+          "start": 29,
+          "end": 36,
+          "explanation": "O crescimento dos rebanhos e o acordo salarial anterior esclarecem o conflito econômico narrado por Jacó."
+        },
+        {
+          "book_id": 2,
+          "chapter": 3,
+          "start": 7,
+          "end": 10,
+          "explanation": "O Senhor conhece a opressão de Israel e chama Moisés para libertá-lo, ecoando o tema de ver a injustiça sem identificar os dois episódios."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "Paulo recomenda honestidade, paz na medida do possível e renúncia à vingança; o acordo em Gileade ilustra a possibilidade de estabelecer limites."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP sobre Gênesis 31, para estudar os costumes patriarcais, objetos domésticos e pactos testemunhados por monumentos."
+        }
+      ],
+      "reflection": "Avisos sobre injustiça e ameaça nem sempre exigem permanecer no ambiente que as produz. A obediência de Jacó à ordem de retornar não torna todas as estratégias familiares exemplares; Deus pode conduzir sua promessa e ainda chamar seu povo à verdade.",
+      "tension": "Deus manda Jacó retornar, mas o caminho passa por engano, acusação, bens roubados, medo e uma perseguição que põe a paz familiar em risco.",
+      "learning": "A paz pode exigir limites claros, verdade e proteção. A fidelidade divina não legitima o engano nem exige que pessoas vulneráveis retornem ao controle de quem lhes causa dano.",
+      "applications": [
+        "Examine seus compromissos econômicos e familiares: clareza e condições justas importam mais do que manter aparência de harmonia.",
+        "Diante de injustiça, procure ajuda responsável, documente fatos e evite retaliação; segurança deve preceder qualquer conversa com pessoa ameaçadora.",
+        "Recorde compromissos assumidos diante de Deus e escolha uma maneira concreta, honesta e prudente de cumpri-los."
+      ],
+      "prayer": "Senhor, tu conheces o sofrimento de quem trabalha e é tratado injustamente. Dá-nos discernimento para obedecer à tua palavra, reconhecer nossos erros, resistir ao engano e promover paz com limites justos. Guarda os vulneráveis e ensina-nos a confiar em tua presença.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:31",
+        "edition": "ONBV",
+        "thesis": "Deus conduz Jacó de volta à terra prometida, vê o sofrimento e contém a ameaça, sem endossar os enganos que acompanham a viagem.",
+        "summary": "A mudança de atitude de Labão coincide com a ordem divina de retorno. Jacó comunica a decisão a Raquel e Lia, que também denunciam o tratamento recebido do pai, e parte em segredo. Raquel leva os ídolos domésticos. Labão persegue o grupo, recebe uma advertência divina e confronta Jacó. A busca não revela o roubo oculto, mas o patriarca expõe os prejuízos de vinte anos de serviço. O acordo de Gileade estabelece uma fronteira contra a agressão; Labão se despede e os grupos seguem caminhos separados.",
+        "reading_method": "Compare as falas dos personagens com as informações do narrador, releia a promessa de Betel e acompanhe como o conflito se move de acusações e ameaças para limites concretos.",
+        "movements": [
+          {
+            "title": "Retorno e decisão familiar",
+            "start": 1,
+            "end": 16,
+            "explanation": "A promessa divina orienta o retorno e a decisão é comunicada a Raquel e Lia, que denunciam o tratamento paterno."
+          },
+          {
+            "title": "Partida e advertência",
+            "start": 17,
+            "end": 24,
+            "explanation": "A fuga secreta e o roubo criam uma crise; a intervenção divina limita a perseguição."
+          },
+          {
+            "title": "Confronto e busca",
+            "start": 25,
+            "end": 35,
+            "explanation": "Labão acusa Jacó e investiga os bens, enquanto o leitor conhece o roubo que Jacó ignora."
+          },
+          {
+            "title": "Testemunho do trabalhador",
+            "start": 36,
+            "end": 43,
+            "explanation": "Jacó descreve a dureza do serviço e atribui sua preservação a Deus; Labão ainda reivindica controle."
+          },
+          {
+            "title": "Acordo e separação",
+            "start": 44,
+            "end": 55,
+            "explanation": "A fronteira testemunhada, o compromisso e a despedida encerram a perseguição sem exigir plena intimidade."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "A ordem divina de retorno vem acompanhada da promessa de presença."
+          },
+          {
+            "verse": 19,
+            "insight": "O narrador identifica o roubo dos ídolos, mas não revela a motivação de Raquel."
+          },
+          {
+            "verse": 24,
+            "insight": "A advertência divina contém a ameaça antes do confronto entre os grupos."
+          },
+          {
+            "verse": 42,
+            "insight": "O Deus dos patriarcas é reconhecido como aquele que viu a aflição e o trabalho de Jacó."
+          },
+          {
+            "verse": 52,
+            "insight": "O compromisso testemunhado fixa um limite explícito contra a agressão mútua."
+          }
+        ],
+        "biblical_theology": "O Senhor de Betel permanece fiel ao que prometeu em Gênesis 28:13–15. A visão do sofrimento reaparece na história de Israel em Êxodo 3:7–10, embora as duas libertações não sejam idênticas. A tradição arminiana realça a iniciativa graciosa de Deus e a responsabilidade da resposta humana; o cumprimento da promessa não torna a mentira ou a apropriação virtuosas. Em Romanos 12:17–21, os discípulos são chamados a vencer o mal pelo bem e a buscar paz quanto possível. Em Cristo, a reconciliação tem fundamento na graça, mas não dispensa verdade, justiça nem proteção de quem sofre.",
+        "doctrines": [
+          {
+            "title": "Fidelidade e providência",
+            "verse": 3,
+            "teaching": "Deus reafirma a promessa de presença e orienta a história da aliança, mesmo diante de relações humanas deterioradas.",
+            "limit": "A promessa particular a Jacó não garante êxito financeiro ou proteção de toda perda material."
+          },
+          {
+            "title": "Justiça e dignidade do trabalhador",
+            "verse": 42,
+            "teaching": "O relato apresenta Deus atento ao sofrimento e ao esforço humano, denunciando implicitamente as relações de exploração.",
+            "limit": "Não promete pagamento imediato de toda dívida ou reparação de toda injustiça neste mundo."
+          },
+          {
+            "title": "Paz com limites",
+            "verse": 52,
+            "teaching": "A fronteira de não agressão demonstra que um acordo de paz pode estabelecer limites protetores sem pressupor convivência íntima.",
+            "limit": "Não se deve exigir contato físico ou reconciliação imediata de pessoas em situação de violência."
+          }
+        ],
+        "interpretive_care": "Separe a ordem divina de retornar das decisões enganosas dos personagens. Não deduza da riqueza de Jacó uma teologia da prosperidade; nem trate relações patriarcais de posse como normas cristãs. A motivação de Raquel e suas consequências futuras não são explicadas aqui. A paz não exige que uma vítima de ameaça se exponha a novo perigo.",
+        "questions": [
+          "Como a promessa de Betel ajuda a interpretar a ordem de retorno neste capítulo?",
+          "O que a narrativa revela sobre a diferença entre acusação, evidência e responsabilidade?",
+          "Que limites justos podem favorecer a paz sem obrigar uma pessoa a permanecer em situação de risco?"
+        ],
+        "exercise": "Faça uma tabela com as falas de Deus, Jacó, Raquel e Lia e Labão. Distinga ordem divina, testemunho, reivindicação e acordo; identifique o que a narrativa confirma e o que permanece desconhecido.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Os filhos de Labão acusam Jacó de enriquecer à custa do pai.",
+            "interpretation": "A prosperidade que antes beneficiava a casa agora desperta rivalidade e torna a convivência instável.",
+            "limit": "A acusação não é uma auditoria imparcial."
+          },
+          {
+            "verse": 2,
+            "observation": "Jacó percebe uma mudança na disposição de Labão para com ele.",
+            "interpretation": "O conflito deixa de ser simples comentário entre parentes: altera a relação de confiança entre trabalhador e patrão.",
+            "limit": "A observação não revela todos os sentimentos de Labão."
+          },
+          {
+            "verse": 3,
+            "observation": "O Senhor ordena o retorno à terra dos parentes e promete acompanhar Jacó.",
+            "interpretation": "A promessa de Betel volta a orientar a trajetória do patriarca, que deve responder concretamente à palavra divina.",
+            "limit": "A ordem específica não é mandado universal de mudança."
+          },
+          {
+            "verse": 4,
+            "observation": "Jacó convoca Raquel e Lia ao campo onde estão os rebanhos.",
+            "interpretation": "A conversa fora da casa de Labão prepara uma decisão familiar com participação das duas mulheres.",
+            "limit": "O texto não diz que ir ao campo foi uma instrução divina."
+          },
+          {
+            "verse": 5,
+            "observation": "Jacó contrasta a atitude do sogro com o cuidado do Deus de seu pai.",
+            "interpretation": "A mudança das relações humanas não anula a fidelidade do Senhor, que Jacó reconhece no caminho percorrido.",
+            "limit": "A presença de Deus não significa ausência de hostilidade."
+          },
+          {
+            "verse": 6,
+            "observation": "Jacó lembra às esposas o esforço com que serviu Labão.",
+            "interpretation": "Ele recorre à experiência compartilhada da família para explicar sua disposição de encerrar o serviço.",
+            "limit": "O trabalho diligente não compra o favor divino."
+          },
+          {
+            "verse": 7,
+            "observation": "Jacó acusa Labão de alterar repetidamente o salário e reconhece proteção divina.",
+            "interpretation": "A exploração econômica encontra um limite que o próprio trabalhador atribui ao cuidado de Deus.",
+            "limit": "Não promete compensação material imediata a todo explorado."
+          },
+          {
+            "verse": 8,
+            "observation": "Jacó recorda que os resultados dos rebanhos correspondiam às condições salariais variáveis.",
+            "interpretation": "O contraste entre as mudanças contratuais e os resultados favoráveis integra seu testemunho de providência.",
+            "limit": "Não é um método zootécnico garantido."
+          },
+          {
+            "verse": 9,
+            "observation": "Jacó atribui a Deus a transferência da riqueza dos rebanhos.",
+            "interpretation": "O benefício é interpretado como resposta à injustiça sofrida e não apenas como efeito de habilidade pessoal.",
+            "limit": "Não legitima apropriar bens de terceiros."
+          },
+          {
+            "verse": 10,
+            "observation": "Jacó descreve um sonho relacionado ao acasalamento dos animais.",
+            "interpretation": "O sonho integra a interpretação religiosa da experiência anterior com os rebanhos e prepara a explicação que segue.",
+            "limit": "Não fornece uma regra científica sobre genética."
+          },
+          {
+            "verse": 11,
+            "observation": "O Anjo de Deus chama Jacó pelo nome; ele responde com disponibilidade.",
+            "interpretation": "A iniciativa da comunicação pertence a Deus e a resposta pessoal demonstra atenção à mensagem recebida.",
+            "limit": "Não exige sonhos para toda decisão cristã."
+          },
+          {
+            "verse": 12,
+            "observation": "O mensageiro relaciona os animais marcados ao que Deus viu das ações de Labão.",
+            "interpretation": "O foco teológico recai sobre o conhecimento divino da injustiça, não sobre uma técnica humana secreta.",
+            "limit": "O texto não garante riqueza como prova de fidelidade."
+          },
+          {
+            "verse": 13,
+            "observation": "Deus se identifica com Betel, lembra a coluna e o voto e manda Jacó voltar.",
+            "interpretation": "A identidade daquele que chama vincula o presente à promessa feita no início da viagem e pede uma resposta de obediência.",
+            "limit": "Não transforma objetos ungidos em fontes de poder."
+          },
+          {
+            "verse": 14,
+            "observation": "Raquel e Lia perguntam que esperança ainda têm na casa paterna.",
+            "interpretation": "A reação revela relações familiares deterioradas e perda de confiança no tratamento que receberam.",
+            "limit": "Não prescreve afastamento de todos os pais."
+          },
+          {
+            "verse": 15,
+            "observation": "As irmãs descrevem alienação, venda e consumo dos bens a que se consideravam vinculadas.",
+            "interpretation": "Sua voz expõe a dimensão econômica da injustiça familiar, incluindo os prejuízos sofridos pelas mulheres.",
+            "limit": "Não valida a redução de pessoas a mercadorias."
+          },
+          {
+            "verse": 16,
+            "observation": "As irmãs reivindicam para si e seus filhos a riqueza e apoiam a ordem de Deus.",
+            "interpretation": "A adesão delas dá caráter familiar ao retorno e confirma que a partida não era apenas projeto individual de Jacó.",
+            "limit": "A fala não autoriza qualquer reivindicação patrimonial."
+          },
+          {
+            "verse": 17,
+            "observation": "Jacó prepara filhos e esposas para a viagem nos camelos.",
+            "interpretation": "A decisão passa da consulta à ação e envolve os dependentes que acompanharão a jornada de retorno.",
+            "limit": "Não fixa um modo normativo de viajar."
+          },
+          {
+            "verse": 18,
+            "observation": "Jacó conduz rebanhos e bens de Padã-Arã em direção à casa de Isaque.",
+            "interpretation": "A partida reorienta sua vida para a terra da promessa, preservando o patrimônio que havia reunido durante o serviço.",
+            "limit": "A viagem específica não transforma toda mudança em êxodo sagrado."
+          },
+          {
+            "verse": 19,
+            "observation": "Raquel rouba os ídolos domésticos durante a tosquia de Labão.",
+            "interpretation": "A ação de Raquel introduz um conflito oculto que a ordem de retorno não exigia e que Jacó desconhece.",
+            "limit": "O texto não explica conclusivamente sua motivação."
+          },
+          {
+            "verse": 20,
+            "observation": "Jacó engana Labão ao abandonar a casa sem avisar.",
+            "interpretation": "O narrador nomeia a clandestinidade como engano, distinguindo a ordem divina de retornar do modo escolhido por Jacó.",
+            "limit": "Não equipara toda saída de risco a desonestidade."
+          },
+          {
+            "verse": 21,
+            "observation": "Jacó atravessa o Eufrates e segue para a região montanhosa de Gileade.",
+            "interpretation": "A descrição geográfica situa a distância e o avanço em direção ao destino, preparando o encontro da família perseguida com Labão.",
+            "limit": "Não permite reconstruir cada trecho da rota."
+          },
+          {
+            "verse": 22,
+            "observation": "Labão toma conhecimento da fuga três dias depois.",
+            "interpretation": "A demora reforça o caráter secreto da saída e dá início à reação do chefe da casa.",
+            "limit": "O intervalo não estabelece uma regra de prudência."
+          },
+          {
+            "verse": 23,
+            "observation": "Labão reúne parentes e alcança Jacó após uma perseguição de vários dias.",
+            "interpretation": "O retorno de Jacó enfrenta uma ameaça concreta, na qual a distância percorrida não elimina a possibilidade de confronto.",
+            "limit": "Não caracteriza toda a comitiva como igualmente culpada."
+          },
+          {
+            "verse": 24,
+            "observation": "Deus adverte Labão em sonho para que tenha cuidado com Jacó.",
+            "interpretation": "A intervenção limita o confronto e demonstra que Deus pode conter a ação de alguém exterior à caminhada de fé de Jacó.",
+            "limit": "A fórmula não proíbe todo diálogo posterior."
+          },
+          {
+            "verse": 25,
+            "observation": "Labão e Jacó acampam na mesma região de Gileade.",
+            "interpretation": "O encontro aproxima grupos até então separados e cria o cenário público do confronto e da negociação.",
+            "limit": "Não é por si só uma reconciliação."
+          },
+          {
+            "verse": 26,
+            "observation": "Labão acusa Jacó de engano e de levar as filhas como cativas.",
+            "interpretation": "A versão de Labão disputa o sentido da fuga, mas deve ser ouvida à luz da decisão das próprias irmãs de partir.",
+            "limit": "A acusação não comprova rapto."
+          },
+          {
+            "verse": 27,
+            "observation": "Labão afirma que poderia ter oferecido uma despedida festiva.",
+            "interpretation": "A descrição de uma despedida possível contrasta com a ruptura de confiança que já havia sido exposta pela família.",
+            "limit": "Não demonstra que teria cumprido a promessa."
+          },
+          {
+            "verse": 28,
+            "observation": "Labão lamenta não ter beijado filhas e netos e censura Jacó.",
+            "interpretation": "A queixa evidencia a perda do convívio familiar e a tentativa de responsabilizar Jacó pela forma da partida.",
+            "limit": "Não permite medir a sinceridade de Labão."
+          },
+          {
+            "verse": 29,
+            "observation": "Labão declara ter poder de causar dano, mas relata a advertência divina.",
+            "interpretation": "A fala explicita a possibilidade de violência e reconhece um limite imposto por Deus à sua atuação.",
+            "limit": "Não autoriza intimidar pessoas com pretenso poder."
+          },
+          {
+            "verse": 30,
+            "observation": "Labão reconhece o desejo de retorno e pergunta pelos deuses roubados.",
+            "interpretation": "A acusação de roubo é factual, embora seja dirigida a Jacó, que ainda desconhece a responsabilidade de Raquel.",
+            "limit": "A fala não reconhece divindade real aos ídolos."
+          },
+          {
+            "verse": 31,
+            "observation": "Jacó explica que temia a retirada forçada de suas esposas.",
+            "interpretation": "A clandestinidade é situada em um contexto de medo, mostrando por que relações coercitivas dificultam uma despedida aberta.",
+            "limit": "O medo não justifica automaticamente qualquer ação."
+          },
+          {
+            "verse": 32,
+            "observation": "Jacó profere sentença precipitada contra quem estiver com os ídolos e permite a busca.",
+            "interpretation": "O leitor conhece uma informação que Jacó ignora, de modo que sua declaração severa mostra o risco de julgar sem conhecer os fatos.",
+            "limit": "Não é autorização para pena de morte."
+          },
+          {
+            "verse": 33,
+            "observation": "Labão examina as tendas e não encontra os objetos nos primeiros lugares.",
+            "interpretation": "A busca desloca a disputa verbal para uma investigação material, mas o resultado ainda não corresponde à verdade conhecida pelo leitor.",
+            "limit": "A ausência de achado não demonstra ausência de culpa."
+          },
+          {
+            "verse": 34,
+            "observation": "Raquel esconde os ídolos na sela e permanece sentada sobre eles.",
+            "interpretation": "A ironia narrativa mostra os objetos cultuais dependentes de ocultação humana e incapazes de impedir que sejam procurados.",
+            "limit": "Não atribui intenção religiosa específica a Raquel."
+          },
+          {
+            "verse": 35,
+            "observation": "Raquel alega estar menstruada e Labão termina a busca sem encontrar os ídolos.",
+            "interpretation": "A estratégia impede a descoberta e mantém Jacó ignorante sobre o ato que desencadeou a acusação.",
+            "limit": "Menstruação não constitui pecado ou inferioridade moral."
+          },
+          {
+            "verse": 36,
+            "observation": "Jacó, zangado, exige saber qual culpa motivou a perseguição.",
+            "interpretation": "A frustração acumulada explode diante de uma busca infrutífera, embora ele não disponha de toda a informação sobre o roubo.",
+            "limit": "Sua indignação não comprova inocência de todos."
+          },
+          {
+            "verse": 37,
+            "observation": "Jacó desafia Labão a demonstrar publicamente a propriedade de algum objeto.",
+            "interpretation": "Ele propõe que ambas as parentelas avaliem a disputa com base em evidências, em vez de depender de acusações privadas.",
+            "limit": "Não substitui procedimentos legais contemporâneos."
+          },
+          {
+            "verse": 38,
+            "observation": "Jacó lembra vinte anos de cuidado com os rebanhos e sua contenção no consumo.",
+            "interpretation": "Seu testemunho descreve uma longa prestação de serviço e reivindica responsabilidade na administração do patrimônio recebido.",
+            "limit": "Não idealiza todas as decisões do patriarca."
+          },
+          {
+            "verse": 39,
+            "observation": "Jacó afirma ter assumido perdas por ataques de feras e roubos.",
+            "interpretation": "A descrição revela o peso das condições de trabalho e a transferência de prejuízos para quem cuidava dos animais.",
+            "limit": "Não constitui modelo obrigatório de responsabilidade trabalhista."
+          },
+          {
+            "verse": 40,
+            "observation": "Jacó recorda calor, frio e noites de sono perdido durante o serviço.",
+            "interpretation": "O relato dá concretude ao custo humano de anos de trabalho e à dureza da relação econômica.",
+            "limit": "Não santifica jornadas de trabalho abusivas."
+          },
+          {
+            "verse": 41,
+            "observation": "Jacó calcula vinte anos, incluindo quatorze por casamento e seis pelos rebanhos.",
+            "interpretation": "A cronologia resume a longa duração das obrigações e se soma à denúncia de alterações reiteradas no salário.",
+            "limit": "Não torna o casamento uma transação ideal."
+          },
+          {
+            "verse": 42,
+            "observation": "Jacó invoca o Deus de Abraão e de Isaque, que viu seu sofrimento e seu trabalho.",
+            "interpretation": "O testemunho localiza a intervenção divina na justiça para o trabalhador vulnerável e no limite imposto ao perseguidor.",
+            "limit": "Não garante que toda exploração terminará nesta vida."
+          },
+          {
+            "verse": 43,
+            "observation": "Labão reivindica mulheres, descendentes e bens como se tudo ainda lhe pertencesse.",
+            "interpretation": "A fala revela uma pretensão de controle familiar e patrimonial, mesmo quando o confronto já encontra limites.",
+            "limit": "A pretensão do patriarca não define direitos sobre pessoas."
+          },
+          {
+            "verse": 44,
+            "observation": "Labão propõe que ambos estabeleçam um acordo testemunhado.",
+            "interpretation": "A negociação oferece uma alternativa concreta à continuidade da perseguição, sem pressupor que a confiança esteja restaurada.",
+            "limit": "Não exige acordos inseguros com agressores."
+          },
+          {
+            "verse": 45,
+            "observation": "Jacó levanta uma pedra para servir de coluna.",
+            "interpretation": "O monumento materializa um compromisso que será lembrado por ambos, dando visibilidade à negociação.",
+            "limit": "Pedras não são amuletos de proteção."
+          },
+          {
+            "verse": 46,
+            "observation": "Jacó pede aos parentes que reúnam pedras em um monte.",
+            "interpretation": "A ação coletiva incorpora testemunhas à formalização da fronteira e do compromisso mútuo.",
+            "limit": "Não torna sagrada qualquer pilha de pedras."
+          },
+          {
+            "verse": 47,
+            "observation": "Labão e Jacó designam o local por nomes diferentes.",
+            "interpretation": "As duas nomeações expressam tradições linguísticas distintas e convergem no sentido narrativo de memorial do testemunho.",
+            "limit": "Não demonstra rivalidade necessária entre línguas."
+          },
+          {
+            "verse": 48,
+            "observation": "Labão declara o monte de pedras testemunha do acordo, associado ao nome Galeede.",
+            "interpretation": "A nomeação fixa na memória o compromisso público, vinculando o lugar à responsabilidade de ambas as partes.",
+            "limit": "O monumento não fiscaliza literalmente as pessoas."
+          },
+          {
+            "verse": 49,
+            "observation": "Mispá é associada à vigilância divina enquanto estiverem separados.",
+            "interpretation": "O apelo a Deus funciona no contexto de um pacto entre partes desconfiadas e distantes uma da outra.",
+            "limit": "Não é originalmente uma fórmula romântica."
+          },
+          {
+            "verse": 50,
+            "observation": "Labão condiciona o acordo ao tratamento das filhas e à ausência de novas esposas.",
+            "interpretation": "A invocação de Deus como testemunha reconhece limites de conduta mesmo sem fiscalização humana permanente.",
+            "limit": "Não autoriza o controle possessivo de mulheres."
+          },
+          {
+            "verse": 51,
+            "observation": "Labão aponta o monte de pedras e a coluna erguidos no encontro.",
+            "interpretation": "O espaço comum passa a lembrar materialmente a obrigação assumida, ao invés de servir apenas de cenário da disputa.",
+            "limit": "A referência não resolve quem colocou cada pedra."
+          },
+          {
+            "verse": 52,
+            "observation": "O monte e a coluna testemunham que ninguém atravessará a linha para causar dano.",
+            "interpretation": "O pacto estabelece uma fronteira de não agressão, permitindo convivência pacífica sem exigir proximidade física.",
+            "limit": "Não veda todo trânsito ou contato futuro."
+          },
+          {
+            "verse": 53,
+            "observation": "Labão invoca a divindade ancestral para julgar; Jacó jura pelo Temor de Isaque.",
+            "interpretation": "As fórmulas distintas mantêm o foco narrativo na prestação de contas e na identidade do Deus invocado por Jacó.",
+            "limit": "Não exige identificar todas as crenças de Labão."
+          },
+          {
+            "verse": 54,
+            "observation": "Jacó oferece sacrifício, partilha pão e passa a noite com os parentes.",
+            "interpretation": "O gesto de culto e a refeição acompanham a transição do confronto para uma solução comunitária sem violência.",
+            "limit": "Não garante amizade ou confiança plenas."
+          },
+          {
+            "verse": 55,
+            "observation": "Labão se despede com beijos e bênçãos e retorna à sua casa.",
+            "interpretation": "O encerramento mostra uma separação sem agressão, após a advertência divina e o estabelecimento de limites mútuos.",
+            "limit": "Não confirma transformação moral permanente de Labão."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 17,
+    "study": {
+      "literary_context": {
+        "author": "A rubrica não numerada atribui esta oração a Davi; não identifica a ocasião.",
+        "audience": "Israel, comunidade que aprende a apresentar a injustiça diante do Senhor.",
+        "genre": "Lamento individual com súplica judicial e esperança de comunhão.",
+        "setting": "A voz poética se vê cercada por adversários. O texto não especifica quais acontecimentos históricos estão em vista."
+      },
+      "exegesis": {
+        "structure": "Versos 1–5: apelo à justiça e exame; 6–12: proteção em meio ao cerco; 13–15: pedido de livramento e desejo de contemplar Deus.",
+        "terms": [
+          {
+            "term": "Justiça",
+            "explanation": "O suplicante pede ao Senhor veredito imparcial diante de uma situação concreta."
+          },
+          {
+            "term": "Menina dos olhos",
+            "explanation": "Imagem de algo delicado e precioso que requer proteção atenta."
+          },
+          {
+            "term": "Sombra das asas",
+            "explanation": "Metáfora de abrigo e cuidado que recorda a proteção divina de Israel."
+          },
+          {
+            "term": "Face",
+            "explanation": "Imagem de acesso e comunhão com Deus, em contraste com a busca exclusiva por bens terrenos."
+          }
+        ]
+      },
+      "theology": "Deus ouve o aflito e julga com justiça. A integridade é uma resposta à palavra divina; a esperança finalmente repousa no próprio Senhor, não em possuir mais recursos que os adversários.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 139,
+          "start": 23,
+          "end": 24,
+          "explanation": "O pedido de exame interior complementa a confiança do orante de que Deus conhece o coração."
+        },
+        {
+          "book_id": 5,
+          "chapter": 32,
+          "start": 10,
+          "end": 12,
+          "explanation": "As figuras de pupila e asas recordam a proteção e direção exclusivas do Senhor sobre Israel."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 19,
+          "end": 21,
+          "explanation": "Paulo orienta os discípulos a entregar a vingança a Deus e vencer o mal pelo bem."
+        },
+        {
+          "book_id": 60,
+          "chapter": 1,
+          "start": 3,
+          "end": 5,
+          "explanation": "A esperança cristã na ressurreição e na herança futura amplia a expectativa de segurança em Deus."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para investigar o contexto literário e as práticas do mundo bíblico relacionadas ao capítulo."
+        }
+      ],
+      "reflection": "Quem sofre injustiça pode trazer ao Senhor tanto sua dor como seu desejo de reparação, pedindo também que examine suas motivações.",
+      "tension": "A pressão ameaça reduzir toda a esperança à derrota dos adversários; o final dirige o olhar do suplicante à presença divina.",
+      "learning": "A confiança não é negação do perigo: leva à oração honesta, à proteção responsável e à entrega da justiça a Deus.",
+      "applications": [
+        "Apresente a Deus uma situação de injustiça, distinguindo fatos de suspeitas e buscando ajuda segura.",
+        "Peça ao Senhor que examine suas palavras antes de responder a provocações.",
+        "Escolha uma prática de misericórdia que não comprometa a segurança de ninguém."
+      ],
+      "prayer": "Senhor justo, conhece meu coração e minha situação. Livra-me do mal, sustenta-me na verdade e impede que o desejo de vingança governe minhas ações. Que a tua presença seja meu maior bem.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:17",
+        "edition": "ONBV",
+        "thesis": "Em meio à ameaça, a confiança na justiça e proteção do Senhor culmina no desejo de estar diante dele.",
+        "summary": "O salmo apresenta uma pessoa que pede julgamento justo e afirma integridade diante do conflito. A seguir, invoca o amor protetor de Deus e descreve a crueldade dos inimigos por imagens de cerco e predadores. O pedido enérgico de livramento desemboca numa declaração de que a comunhão com Deus vale mais que a satisfação material.",
+        "reading_method": "Leia primeiro o apelo judicial, identifique as imagens de abrigo e cerco, depois compare o pedido de livramento com o desejo final de contemplação.",
+        "movements": [
+          {
+            "title": "Apelo à justiça",
+            "start": 1,
+            "end": 5,
+            "explanation": "O orante pede que o Senhor julgue e examina sua própria conduta diante da palavra."
+          },
+          {
+            "title": "Clamor por proteção",
+            "start": 6,
+            "end": 12,
+            "explanation": "A esperança de cuidado contrasta com adversários orgulhosos que cercam o suplicante."
+          },
+          {
+            "title": "Livramento e comunhão",
+            "start": 13,
+            "end": 15,
+            "explanation": "O pedido de intervenção culmina no valor superior de estar diante do Senhor."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "O exame divino alcança coração e palavras, não apenas atos externos."
+          },
+          {
+            "verse": 8,
+            "insight": "A mesma oração utiliza duas imagens de proteção cuidadosa."
+          },
+          {
+            "verse": 15,
+            "insight": "O desejo de ver a face de Deus excede a preocupação exclusiva com bens."
+          }
+        ],
+        "biblical_theology": "O cuidado de Deus pelo povo em Deuteronômio ilumina as imagens de proteção. Em Romanos 12 a justiça pertence ao Senhor e o cristão é chamado a não se vingar. A esperança dada pela ressurreição de Cristo em 1 Pedro aprofunda a confiança de que a presença divina é o bem definitivo.",
+        "doctrines": [
+          {
+            "title": "Justiça de Deus",
+            "verse": 2,
+            "teaching": "O Senhor conhece os fatos e pode julgar sem parcialidade; não se reduz à opinião do orante.",
+            "limit": "A alegação de justiça numa causa não equivale a declarar-se sem pecado."
+          },
+          {
+            "title": "Providência",
+            "verse": 8,
+            "teaching": "A oração confia no cuidado pessoal de Deus mesmo quando o perigo permanece real.",
+            "limit": "Não promete que um fiel jamais sofrerá dano ou perseguição."
+          },
+          {
+            "title": "Esperança",
+            "verse": 15,
+            "teaching": "A alegria da comunhão com Deus é apresentada como bem acima da acumulação material.",
+            "limit": "O verso não expõe sozinho toda a doutrina cristã da ressurreição."
+          }
+        ],
+        "interpretive_care": "Não deduza que adversários reais sejam sempre os que discordam de você. O lamento entrega a ação judicial ao Senhor; não autoriza violência privada. Procure proteção legítima e não exija reconciliação imediata de pessoas em risco.",
+        "questions": [
+          "Como o exame do coração muda nossa maneira de pedir justiça?",
+          "Por que o salmo utiliza figuras de ternura justamente em meio à ameaça?",
+          "O que significa desejar a presença de Deus mais que a vantagem material?"
+        ],
+        "exercise": "Escreva uma oração em três partes: descreva os fatos que o afligem, peça exame do coração e entregue a Deus o juízo, identificando uma atitude segura.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O orante pede audiência para uma causa que considera justa e declara sinceridade.",
+            "interpretation": "O pedido relaciona integridade das palavras à busca de socorro; ele se apresenta diante daquele que conhece a realidade da disputa.",
+            "limit": "Não é uma declaração de impecabilidade universal."
+          },
+          {
+            "verse": 2,
+            "observation": "Ele pede que o Senhor revele seu veredito imparcial.",
+            "interpretation": "A imagem judicial transfere a decisão final ao Deus que conhece a causa melhor que as testemunhas humanas.",
+            "limit": "Não transforma a opinião pessoal em sentença divina."
+          },
+          {
+            "verse": 3,
+            "observation": "O exame noturno alcança coração, motivações e disciplina da fala.",
+            "interpretation": "A confiança inclui a disposição de ser provado e purificado por Deus, não somente de provar a culpa alheia.",
+            "limit": "Não ensina que o salmista nunca cometeu pecado."
+          },
+          {
+            "verse": 4,
+            "observation": "Os mandamentos orientam o afastamento das práticas violentas.",
+            "interpretation": "A palavra de Deus serve de direção concreta, inclusive ao rejeitar hábitos destruidores dos outros.",
+            "limit": "Não exige isolar-se de todas as pessoas imperfeitas."
+          },
+          {
+            "verse": 5,
+            "observation": "A caminhada nos caminhos divinos é retratada com pés firmes.",
+            "interpretation": "A constância possui dimensão prática; o orante procura permanecer no caminho justo apesar das pressões.",
+            "limit": "Não promete uma vida sem quedas nem obstáculos."
+          },
+          {
+            "verse": 6,
+            "observation": "O suplicante ora convencido de que Deus o escuta.",
+            "interpretation": "A confiança pessoal fundamenta a petição insistente mesmo quando a resposta ainda não se tornou visível.",
+            "limit": "Não fixa prazo ou forma para a resposta de Deus."
+          },
+          {
+            "verse": 7,
+            "observation": "O pedido de livramento apela ao amor cuidadoso do Senhor.",
+            "interpretation": "A proteção é pedida com base no caráter amoroso de Deus, e não como recompensa controlada pelo orante.",
+            "limit": "Não garante a ausência de toda perda terrena."
+          },
+          {
+            "verse": 8,
+            "observation": "Pupila delicada e sombra de asas expressam necessidade de proteção.",
+            "interpretation": "As imagens atribuem ao Senhor um cuidado íntimo e atento, capaz de acolher aquele que se sente vulnerável.",
+            "limit": "São metáforas, não descrição corporal de Deus."
+          },
+          {
+            "verse": 9,
+            "observation": "O orante relata inimigos que o cercam querendo destruí-lo.",
+            "interpretation": "A oração reconhece que a ameaça tem consequências concretas e não esconde o medo diante do Senhor.",
+            "limit": "Não autoriza rotular todo opositor como maligno."
+          },
+          {
+            "verse": 10,
+            "observation": "O texto descreve insensibilidade e orgulho na fala adversária.",
+            "interpretation": "A dureza agrava o sofrimento e evidencia o contraste entre a busca de justiça e a arrogância destrutiva.",
+            "limit": "Não permite julgar intenções sem evidências."
+          },
+          {
+            "verse": 11,
+            "observation": "Os adversários estreitam o espaço de movimento e observam para derrubá-lo.",
+            "interpretation": "O cerco exprime vulnerabilidade extrema: a liberdade do orante está ameaçada e ele necessita de auxílio.",
+            "limit": "Não exige permanecer em ambientes de risco."
+          },
+          {
+            "verse": 12,
+            "observation": "Os perseguidores são comparados a leões famintos à espreita.",
+            "interpretation": "A figura do predador acentua a intensidade e a possibilidade de ataque inesperado, legitimando o clamor.",
+            "limit": "Não é instrução para imitar a violência."
+          },
+          {
+            "verse": 13,
+            "observation": "O orante pede intervenção divina contra perseguidores e pela própria vida.",
+            "interpretation": "A linguagem forte de combate apresenta à autoridade divina sua profunda indignação e necessidade de proteção.",
+            "limit": "Não autoriza executar vingança pessoal."
+          },
+          {
+            "verse": 14,
+            "observation": "O orante contrapõe homens presos a este mundo à provisão divina e à fartura familiar.",
+            "interpretation": "A passagem distingue a busca exclusiva de bens da esperança que se dirige a Deus; a provisão continua sob seu domínio.",
+            "limit": "Não condena toda riqueza nem promete prosperidade."
+          },
+          {
+            "verse": 15,
+            "observation": "O desejo final é ver a face do Senhor e alegrar-se ao despertar.",
+            "interpretation": "A presença divina é o tesouro que relativiza as demais satisfações; a esperança cristã pode ler aqui uma ressonância da comunhão futura.",
+            "limit": "O despertar admite leitura de renovação; não afirma sozinho uma cronologia escatológica."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 43,
+    "chapter_number": 17,
+    "study": {
+      "literary_context": {
+        "author": "O quarto Evangelho é tradicionalmente atribuído a João; o capítulo não apresenta assinatura pessoal.",
+        "audience": "Leitores chamados a crer em Jesus e a compreender a missão dos discípulos.",
+        "genre": "Oração de Jesus ao Pai, situada no discurso de despedida.",
+        "setting": "A oração encerra o ensino aos discípulos antes da prisão de Jesus, narrada no capítulo seguinte."
+      },
+      "exegesis": {
+        "structure": "Versos 1–5: glória e vida eterna; 6–19: guarda, santificação e envio dos primeiros discípulos; 20–26: unidade, missão e comunhão dos futuros crentes.",
+        "terms": [
+          {
+            "term": "Glória",
+            "explanation": "Manifestação da honra e do caráter divinos na missão do Filho, incluindo sua morte e exaltação."
+          },
+          {
+            "term": "Nome",
+            "explanation": "Expressa a identidade revelada do Pai e sua autoridade, não uma fórmula verbal de proteção."
+          },
+          {
+            "term": "Santificação",
+            "explanation": "Consagração e transformação dos discípulos para viverem na verdade e cumprirem a missão."
+          },
+          {
+            "term": "Unidade",
+            "explanation": "Comunhão dos discípulos que tem como referência a relação do Pai com o Filho, sem confundir Criador e criaturas."
+          }
+        ]
+      },
+      "theology": "Jesus ora ao Pai como Filho eterno, revela seu nome, intercede pelos discípulos e pede que a verdade, a comunhão e o amor sustentem seu testemunho. A iniciativa pertence a Deus, e a fé que recebe essa revelação responde à graça.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 34,
+          "start": 5,
+          "end": 7,
+          "explanation": "O Senhor revela seu nome e caráter a Moisés; o Filho revela o Pai aos discípulos."
+        },
+        {
+          "book_id": 43,
+          "chapter": 1,
+          "start": 1,
+          "end": 5,
+          "explanation": "O prólogo esclarece a preexistência divina da Palavra e a vida que nela reside."
+        },
+        {
+          "book_id": 49,
+          "chapter": 4,
+          "start": 1,
+          "end": 6,
+          "explanation": "A unidade concedida pelo Espírito convoca os discípulos à humildade, paciência e paz."
+        },
+        {
+          "book_id": 58,
+          "chapter": 10,
+          "start": 10,
+          "end": 14,
+          "explanation": "A consagração dos fiéis se liga à entrega singular e suficiente de Jesus."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para investigar o contexto literário e as práticas do mundo bíblico relacionadas ao capítulo."
+        }
+      ],
+      "reflection": "O Senhor não pede simplesmente que seus discípulos escapem de dificuldades; ora para que testemunhem no mundo com santidade e amor.",
+      "tension": "Há oposição real no mundo, mas isolamento e conformidade com o mal não são as únicas alternativas; Jesus envia discípulos protegidos e consagrados.",
+      "learning": "A vida eterna é conhecer Deus em Cristo e aprender a viver numa comunhão que testemunha a verdade.",
+      "applications": [
+        "Ore por uma pessoa que chegou à fé pelo testemunho de outros.",
+        "Pratique uma ação de reconciliação onde houver segurança e verdade, mantendo limites contra abuso.",
+        "Examine uma atividade cotidiana à luz da Palavra e identifique uma mudança coerente com a missão de Cristo."
+      ],
+      "prayer": "Pai santo, obrigado pelo Filho que nos revela teu amor. Guarda-nos do mal, santifica-nos pela verdade e faz de nossa comunhão um testemunho fiel. Ensina-nos a permanecer em Cristo e servir com humildade.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "43:17",
+        "edition": "ONBV",
+        "thesis": "O Filho glorifica o Pai e ora para que discípulos presentes e futuros vivam guardados, santificados, unidos e enviados em amor.",
+        "summary": "Jesus apresenta ao Pai a hora de sua missão e a glória compartilhada desde antes da criação. Intercede pelos discípulos imediatos, que receberam sua palavra e permanecem no mundo. Pede proteção do Maligno e santificação pela verdade, e então estende a oração aos futuros crentes, desejando unidade que testemunhe sua origem divina e comunhão definitiva com ele.",
+        "reading_method": "Identifique quem ora, a quem se dirige e por quem pede em cada seção. Note as repetições de nome, envio, glória, verdade, unidade e amor.",
+        "movements": [
+          {
+            "title": "Filho e Pai",
+            "start": 1,
+            "end": 5,
+            "explanation": "Jesus relaciona a hora de sua missão com a vida eterna e a glória anterior à criação."
+          },
+          {
+            "title": "Discípulos guardados",
+            "start": 6,
+            "end": 12,
+            "explanation": "A palavra recebida e o nome do Pai fundamentam a intercessão pela guarda e unidade."
+          },
+          {
+            "title": "Santificação e envio",
+            "start": 13,
+            "end": 19,
+            "explanation": "A proteção não significa retirada do mundo, mas testemunho consagrado na verdade."
+          },
+          {
+            "title": "Comunhão dos que creem",
+            "start": 20,
+            "end": 26,
+            "explanation": "O olhar alcança os futuros crentes e sua unidade, amor e esperança de contemplar a glória."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 5,
+            "insight": "A glória compartilhada antes da criação aponta para a preexistência do Filho."
+          },
+          {
+            "verse": 15,
+            "insight": "Jesus distingue proteção do mal de retirada do mundo."
+          },
+          {
+            "verse": 17,
+            "insight": "A santificação é pedida ao Pai e relacionada à verdade de sua palavra."
+          },
+          {
+            "verse": 20,
+            "insight": "A oração inclui explicitamente aqueles que crerão pelo testemunho apostólico."
+          },
+          {
+            "verse": 23,
+            "insight": "A unidade possui propósito missionário: tornar conhecido o envio e amor do Pai."
+          }
+        ],
+        "biblical_theology": "Êxodo 34 associa o nome revelado do Senhor à misericórdia e fidelidade; João 1 esclarece que o Filho preexiste e é Deus. Sua entrega consagra os fiéis, como explica Hebreus 10. Efésios 4 mostra que a unidade dada pelo Espírito se conserva em humildade e paz. O conhecimento de Deus em Cristo é relacional e transformador; a graça que chama, guarda e santifica não torna supérfluas a fé e a perseverança.",
+        "doctrines": [
+          {
+            "title": "Cristologia",
+            "verse": 5,
+            "teaching": "O Filho preexistente partilha a glória divina e ora ao Pai, distinguindo as pessoas sem dividir a divindade.",
+            "limit": "A glória pedida não indica que Jesus se tornou Deus depois de sua missão."
+          },
+          {
+            "title": "Santificação",
+            "verse": 17,
+            "teaching": "A ação santificadora de Deus alcança o discípulo pela verdade revelada e o prepara para o testemunho.",
+            "limit": "Não pressupõe que todo conhecimento bíblico se traduza automaticamente em maturidade."
+          },
+          {
+            "title": "Igreja e missão",
+            "verse": 21,
+            "teaching": "A unidade de discípulos distintos deve revelar o amor de Deus e dar credibilidade ao testemunho sobre Jesus.",
+            "limit": "Não exige uniformidade absoluta nem silenciamento de injustiças em nome da paz."
+          },
+          {
+            "title": "Esperança",
+            "verse": 24,
+            "teaching": "A comunhão definitiva inclui estar com Jesus e contemplar a glória do Filho amado desde a eternidade.",
+            "limit": "Não determina uma data para a consumação nem descreve toda sua ordem."
+          }
+        ],
+        "interpretive_care": "Distinga a unidade eterna do Pai e do Filho da unidade concedida aos discípulos. A tragédia da perdição de Judas não autoriza explicar toda desistência contemporânea como predestinação para o mal. Santidade não é isolamento nem cumplicidade com violência; unidade não exige suprimir consciência, verdade ou proteção.",
+        "questions": [
+          "O que a definição de vida eterna muda na nossa compreensão da salvação?",
+          "Como Jesus reúne proteção, santificação e envio sem pedir fuga do mundo?",
+          "Que atitudes tornam a unidade cristã um testemunho real sem encobrir injustiças?"
+        ],
+        "exercise": "Separe alguns minutos de oração em favor de quem ensina, de quem está começando a crer e de uma comunidade cristã com a qual você precisa cultivar humildade e verdade.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus ergue os olhos ao céu e declara chegada a hora, pedindo glória.",
+            "interpretation": "A hora decisiva do Evangelho aproxima cruz e exaltação como cumprimento da missão que revela o Pai.",
+            "limit": "Não é busca de fama independente do Pai."
+          },
+          {
+            "verse": 2,
+            "observation": "O Filho recebe autoridade sobre toda a humanidade para conceder vida eterna.",
+            "interpretation": "A autoridade universal de Jesus fundamenta seu poder salvador e sua relação com aqueles que o Pai lhe confia.",
+            "limit": "A frase não resolve isoladamente todos os debates sobre eleição."
+          },
+          {
+            "verse": 3,
+            "observation": "Vida eterna é descrita como conhecer o Deus verdadeiro e Jesus enviado.",
+            "interpretation": "A salvação é relação viva com o Pai mediante o Filho; transcende simples informação religiosa ou duração sem fim.",
+            "limit": "Não opõe a divindade do Pai à do Filho."
+          },
+          {
+            "verse": 4,
+            "observation": "Jesus declara ter glorificado o Pai realizando a obra recebida.",
+            "interpretation": "A fidelidade do Filho orienta a narrativa à conclusão de sua missão; a cruz ainda se aproxima na sequência do Evangelho.",
+            "limit": "Não implica que a morte já tenha ocorrido historicamente."
+          },
+          {
+            "verse": 5,
+            "observation": "Ele pede a glória compartilhada com o Pai antes da origem do mundo.",
+            "interpretation": "A preexistência pessoal e a comunhão eterna do Filho sustentam a confissão cristã de sua divindade.",
+            "limit": "Não ensina dois deuses nem criação tardia do Filho."
+          },
+          {
+            "verse": 6,
+            "observation": "O Filho revela quem é o Pai aos homens que lhe foram confiados.",
+            "interpretation": "A revelação e a iniciativa do Pai precedem a resposta obediente dos discípulos à palavra recebida.",
+            "limit": "Não reduz a revelação a um nome secreto."
+          },
+          {
+            "verse": 7,
+            "observation": "Os discípulos reconhecem que o Filho recebe tudo do Pai.",
+            "interpretation": "O conhecimento adquirido testemunha a origem divina da missão de Jesus e a fidelidade de sua mensagem.",
+            "limit": "Não significa que já compreendem cada aspecto da cruz."
+          },
+          {
+            "verse": 8,
+            "observation": "Eles receberam as palavras, reconhecendo que Jesus veio do Pai.",
+            "interpretation": "A fé responde à revelação transmitida pelo Filho, acolhendo sua origem e seu envio em confiança.",
+            "limit": "Não confunde fé com mero assentimento intelectual."
+          },
+          {
+            "verse": 9,
+            "observation": "Jesus dirige a intercessão especificamente aos discípulos que recebeu.",
+            "interpretation": "A oração focaliza aqueles que carregarão o testemunho em meio às dificuldades, sem negar o amor de Deus pelo mundo.",
+            "limit": "Não demonstra que Cristo seja indiferente a outros povos."
+          },
+          {
+            "verse": 10,
+            "observation": "Jesus afirma reciprocidade de tudo que pertence ao Pai e ao Filho.",
+            "interpretation": "A relação singular das pessoas divinas ilumina como o testemunho dos discípulos manifesta a honra do Filho.",
+            "limit": "Não torna os discípulos donos da essência divina."
+          },
+          {
+            "verse": 11,
+            "observation": "A partida motiva o pedido ao Pai santo de guarda e unidade.",
+            "interpretation": "Jesus entrega os seus ao cuidado do Pai, pedindo comunhão que reflita sua própria relação com ele.",
+            "limit": "Não iguala a unidade dos crentes à essência de Deus."
+          },
+          {
+            "verse": 12,
+            "observation": "A guarda durante a missão contrasta com a perda do filho da perdição.",
+            "interpretation": "O relato de Judas situa sua tragédia em relação às Escrituras, sem apagar a seriedade de sua infidelidade.",
+            "limit": "Não autoriza diagnosticar o destino eterno de outras pessoas."
+          },
+          {
+            "verse": 13,
+            "observation": "A partida de Jesus é acompanhada do propósito de alegria dos discípulos.",
+            "interpretation": "A palavra transmitida sustenta uma alegria que nasce da comunhão com Cristo mesmo em meio à despedida.",
+            "limit": "Não torna tristeza ou luto sinal de incredulidade."
+          },
+          {
+            "verse": 14,
+            "observation": "A palavra recebida provoca hostilidade do mundo que rejeita Jesus.",
+            "interpretation": "A identidade dos discípulos é orientada por sua relação com Cristo, o que pode contrariar padrões hostis a Deus.",
+            "limit": "Não prova que toda crítica recebida seja perseguição."
+          },
+          {
+            "verse": 15,
+            "observation": "Jesus pede proteção do Maligno em vez de retirada do mundo.",
+            "interpretation": "A intercessão une cuidado espiritual e presença missionária: a oposição não cancela o envio dos discípulos.",
+            "limit": "Não proíbe buscar abrigo contra violência real."
+          },
+          {
+            "verse": 16,
+            "observation": "Os discípulos não pertencem ao mundo tal como Jesus não pertence.",
+            "interpretation": "A fonte de sua identidade não é a ordem que resiste a Deus, embora continuem vivendo entre outras pessoas.",
+            "limit": "Não ensina desprezo pela criação ou humanidade."
+          },
+          {
+            "verse": 17,
+            "observation": "A petição relaciona santificação, verdade e palavra divina.",
+            "interpretation": "A Palavra revela a realidade de Deus e orienta a consagração do discípulo, que necessita da ação santificadora do Pai.",
+            "limit": "Não legitima impor interpretações humanas como infalíveis."
+          },
+          {
+            "verse": 18,
+            "observation": "O envio dos discípulos corresponde ao envio de Jesus pelo Pai.",
+            "interpretation": "A missão comunitária deriva da missão do Filho; o povo enviado testemunha aquele que o chamou.",
+            "limit": "Não concede a cada discípulo a autoridade única de Cristo."
+          },
+          {
+            "verse": 19,
+            "observation": "Jesus se consagra em favor dos discípulos para sua santificação.",
+            "interpretation": "No contexto da hora, a dedicação do Filho à obra do Pai fundamenta a consagração dos fiéis pela verdade.",
+            "limit": "Não sugere que Jesus precisasse purificar pecado próprio."
+          },
+          {
+            "verse": 20,
+            "observation": "A oração alcança futuros crentes pelo testemunho dos primeiros discípulos.",
+            "interpretation": "A continuidade da fé passa pela proclamação recebida de testemunhas; Jesus inclui gerações posteriores no horizonte da intercessão.",
+            "limit": "Não afirma que todo relato religioso seja apostólico."
+          },
+          {
+            "verse": 21,
+            "observation": "Jesus pede unidade em Deus para que o mundo creia no seu envio.",
+            "interpretation": "A comunhão dos fiéis deve refletir o amor do Pai e do Filho e tornar reconhecível a verdade proclamada.",
+            "limit": "Não exige que pessoas distintas se fundam na divindade."
+          },
+          {
+            "verse": 22,
+            "observation": "A glória dada aos discípulos se relaciona com a unidade pedida.",
+            "interpretation": "Participar da missão e comunhão do Filho proporciona honra recebida por graça, que deve aproximar os discípulos.",
+            "limit": "Não concede prerrogativas divinas autônomas aos crentes."
+          },
+          {
+            "verse": 23,
+            "observation": "A unidade completa torna conhecido o envio do Filho e o amor do Pai.",
+            "interpretation": "Cristo presente nos discípulos sustenta comunhão e testemunho; o amor divino não se limita à comunidade original.",
+            "limit": "Não transforma a unidade em sucesso missionário automático."
+          },
+          {
+            "verse": 24,
+            "observation": "Jesus quer os seus consigo para contemplarem a glória do Filho amado.",
+            "interpretation": "O amor anterior à criação fundamenta a promessa de comunhão e o futuro encontro dos discípulos com Cristo.",
+            "limit": "Não estipula calendário para a volta de Jesus."
+          },
+          {
+            "verse": 25,
+            "observation": "Jesus chama o Pai de justo e contrasta desconhecimento do mundo e fé dos discípulos.",
+            "interpretation": "O conhecimento singular que o Filho tem do Pai permite reconhecer sua origem mediante a revelação recebida.",
+            "limit": "Não justifica superioridade moral diante dos não crentes."
+          },
+          {
+            "verse": 26,
+            "observation": "Jesus encerra afirmando a revelação do nome, o amor do Pai e sua presença.",
+            "interpretation": "O conhecimento de Deus alcança a vida dos fiéis, para que o amor recebido e a presença de Cristo sustentem seu caminho.",
+            "limit": "Não promete ausência de conflitos nem autonomia espiritual."
+          }
+        ]
+      }
+    }
+  }
+]
