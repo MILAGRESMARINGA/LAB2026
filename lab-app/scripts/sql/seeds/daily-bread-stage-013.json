@@ -1,0 +1,1208 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 22,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco, tradicionalmente associado a Moisés; o livro não identifica aqui seu redator.",
+        "audience": "Israel recebe uma memória das origens da aliança que revela o caráter provedor do Senhor e a fé posta à prova; o leitor cristão a lê também à luz do testemunho apostólico.",
+        "genre": "Narrativa patriarcal de prova, provisão e reafirmação da aliança",
+        "setting": "Depois do nascimento de Isaque e da permanência em Berseba, Abraão é chamado à região de Moriá. O relato termina em Berseba e com notícias de sua parentela."
+      },
+      "exegesis": {
+        "structure": "1–8: prova e caminho; 9–14: interrupção, substituição e provisão; 15–19: juramento e retorno; 20–24: notícias da família de Naor.",
+        "terms": [
+          {
+            "term": "Prova",
+            "explanation": "O narrador esclarece desde o início a natureza do episódio: Deus prova Abraão; não o convida a praticar uma obra má como precedente religioso."
+          },
+          {
+            "term": "Filho único",
+            "explanation": "Isaque é o filho singular da promessa, amado por Abraão; Gênesis já havia narrado a existência de Ismael."
+          },
+          {
+            "term": "Oferta queimada",
+            "explanation": "Forma de culto na qual o animal era oferecido a Deus; o desfecho explicita que uma vida humana não será tomada e um carneiro ocupará o lugar."
+          },
+          {
+            "term": "Moriá",
+            "explanation": "Região indicada na narrativa; 2 Crônicas 3:1 associa o monte Moriá ao templo de Jerusalém."
+          },
+          {
+            "term": "O Senhor proverá",
+            "explanation": "Nome memorial que recorda a intervenção e a provisão divina, especialmente quando a situação parecia sem saída."
+          }
+        ]
+      },
+      "theology": "A fé de Abraão responde à iniciativa de Deus em meio a uma prova singular. O Senhor impede a morte do filho e oferece uma alternativa; seu juramento reafirma a promessa de bênção para as nações. A graça precede e sustenta a resposta obediente, não autoriza violência nem se adquire por mérito.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 21,
+          "start": 1,
+          "end": 7,
+          "explanation": "O nascimento de Isaque no tempo indicado dá o pano de fundo para a prova que envolve precisamente o filho prometido."
+        },
+        {
+          "book_id": 14,
+          "chapter": 3,
+          "start": 1,
+          "end": 1,
+          "explanation": "A construção do templo é situada no monte Moriá, conexão canônica posterior com o local de culto."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 17,
+          "end": 19,
+          "explanation": "Hebreus interpreta a disposição de Abraão à luz da confiança na promessa e do poder de Deus de ressuscitar, não como incentivo a imitar a ameaça."
+        },
+        {
+          "book_id": 59,
+          "chapter": 2,
+          "start": 21,
+          "end": 24,
+          "explanation": "Tiago destaca que a fé de Abraão se manifesta em ação; a passagem não exige reproduzir aquela ação singular nem contradiz a iniciativa graciosa de Deus."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada: consulte o comentário de contexto histórico IVP em Gênesis 22 sobre o ambiente antigo de sacrifícios, distinguindo costumes gerais do episódio singular e da proibição bíblica do sacrifício humano."
+        }
+      ],
+      "reflection": "A fé confia na fidelidade divina quando não compreendemos todos os caminhos. O desfecho ensina a reconhecer os limites incontornáveis da proteção da vida e a acolher a provisão, em vez de confundir fervor com risco imposto ao próximo.",
+      "tension": "A promessa parece ameaçada pelo próprio chamado; porém é Deus quem impede o dano, fornece o substituto e confirma o futuro de Isaque.",
+      "learning": "A obediência fiel não transforma a violência em virtude. O próprio Deus preserva a vida do menino; o cristão deve interpretar qualquer pretensão de revelação segundo a Escritura e cuidar dos vulneráveis.",
+      "applications": [
+        "Ore por sabedoria ao enfrentar uma decisão difícil e consulte pessoas maduras e responsáveis em vez de tomar riscos irreversíveis.",
+        "Recuse imediatamente qualquer suposta revelação que ordene ferir alguém; proteja a pessoa ameaçada e procure ajuda de emergência se houver risco.",
+        "Relembre uma ocasião em que recebeu auxílio inesperado e agradeça pela provisão divina sem exigir que toda situação tenha o mesmo desfecho."
+      ],
+      "prayer": "Senhor, ajuda-nos a confiar em tua fidelidade, a acolher tua provisão e a proteger cada vida. Dá-nos discernimento para não confundir nossos impulsos com tua voz e coragem para agir com amor.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:22",
+        "edition": "ONBV",
+        "thesis": "O Senhor prova a fé de Abraão, preserva Isaque, provê a oferta e reafirma a promessa de bênção.",
+        "summary": "Por iniciativa do Senhor, Abraão enfrenta uma prova que parece contradizer seu futuro prometido. Isaque participa da caminhada e pergunta pela oferta. Quando o perigo se torna iminente, o mensageiro do Senhor proíbe qualquer dano ao rapaz. Um carneiro substitui Isaque, o lugar recebe um nome que comemora a provisão e a aliança é reafirmada por juramento. A volta aos servos e as notícias da família de Naor mantêm a narrativa voltada para a continuidade da promessa.",
+        "reading_method": "Observe o comentário antecipado do narrador no verso 1, o diálogo entre pai e filho e o caráter decisivo da ordem protetiva nos versos 11–13; depois leia a interpretação apostólica em Hebreus 11.",
+        "movements": [
+          {
+            "title": "Chamado e jornada",
+            "start": 1,
+            "end": 8,
+            "explanation": "O narrador apresenta a prova e acompanha a caminhada até a pergunta de Isaque; Abraão declara que Deus proverá."
+          },
+          {
+            "title": "Intervenção e provisão",
+            "start": 9,
+            "end": 14,
+            "explanation": "Quando a ameaça chega ao ponto crítico, Deus interrompe a ação, preserva a vida de Isaque e dispõe de um substituto."
+          },
+          {
+            "title": "Confirmação da promessa",
+            "start": 15,
+            "end": 19,
+            "explanation": "O juramento retoma a bênção antiga e associa a resposta de Abraão ao caminho da promessa, seguido pelo retorno."
+          },
+          {
+            "title": "Notícias da parentela",
+            "start": 20,
+            "end": 24,
+            "explanation": "A notícia sobre os filhos de Naor prepara a continuidade da história familiar, especialmente por mencionar Rebeca."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "O leitor sabe que a situação é uma prova antes de acompanhar a reação de Abraão."
+          },
+          {
+            "verse": 8,
+            "insight": "Abraão transfere a expectativa de encontrar a oferta para a provisão de Deus."
+          },
+          {
+            "verse": 12,
+            "insight": "A ordem decisiva é impedir qualquer dano à vida de Isaque."
+          },
+          {
+            "verse": 13,
+            "insight": "O carneiro é explicitamente apresentado em lugar do filho, não junto dele."
+          },
+          {
+            "verse": 18,
+            "insight": "O juramento retoma o alcance internacional da promessa feita em Gênesis 12."
+          }
+        ],
+        "biblical_theology": "A promessa de Gênesis 12 e 17 antecede a prova; a resposta de fé não compra o favor divino. Hebreus 11 ilumina o conflito entre o chamado e a esperança da descendência. Leitores cristãos percebem uma analogia entre a provisão substitutiva e a obra redentora de Cristo, que entrega voluntariamente a própria vida; não se deve confundir os detalhes do relato com uma previsão direta ou equiparar a experiência de Isaque ao ato salvífico singular do Filho de Deus. Na perspectiva arminiana, a graça suscita uma resposta real de fé e obediência.",
+        "doctrines": [
+          {
+            "title": "Fidelidade divina",
+            "verse": 18,
+            "teaching": "O juramento vindica a continuidade da promessa de Deus, cuja finalidade ultrapassa a família imediata de Abraão.",
+            "limit": "Não autoriza o leitor a exigir riqueza ou conquista pessoal."
+          },
+          {
+            "title": "Provisão e proteção",
+            "verse": 12,
+            "teaching": "A intervenção do Senhor impede o dano e manifesta o rumo protetivo do desfecho da narrativa.",
+            "limit": "Qualquer reivindicação contemporânea de ordem divina para ferir alguém deve ser recusada."
+          },
+          {
+            "title": "Fé em ação",
+            "verse": 5,
+            "teaching": "Abraão age em meio à prova; Hebreus 11 interpreta sua fé pela confiança na promessa e no poder de Deus.",
+            "limit": "Não faz de nossas ações a causa meritória de nossa justificação."
+          }
+        ],
+        "interpretive_care": "O texto não autoriza o leitor a imitar a ameaça de Abraão nem a aceitar supostas ordens de Deus para ferir a si ou a terceiros. Não culpabilize pessoas em sofrimento como se toda perda fosse prova direta de Deus. Isaque não deve ser reduzido a objeto de uma lição: o desfecho preserva sua vida. Deuteronômio 12:31 rejeita queimar filhos e filhas no culto.",
+        "questions": [
+          "Como o comentário inicial do narrador orienta a compreensão da narrativa?",
+          "Por que a ordem de não ferir Isaque deve governar a aplicação pastoral do capítulo?",
+          "Como a promessa às nações integra a prova à história maior de Abraão?"
+        ],
+        "exercise": "Identifique no texto as palavras de Abraão, a pergunta de Isaque e as duas falas do mensageiro; escreva como cada intervenção contribui para o desfecho de proteção e provisão.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O narrador declara que Deus põe Abraão à prova; o patriarca responde ao chamado.",
+            "interpretation": "O esclarecimento do narrador permite identificar a prova como situação singular, não como prescrição de comportamento para outros.",
+            "limit": "Não atribua todo sofrimento a uma prova direta de Deus."
+          },
+          {
+            "verse": 2,
+            "observation": "Isaque é descrito como filho amado e singular, e Moriá é indicada como destino.",
+            "interpretation": "A tensão recai sobre o filho por meio do qual a promessa deveria prosseguir; o texto deve ser lido até a intervenção que impede o dano.",
+            "limit": "Nunca imite a ordem ameaçadora nem confunda fé com violência."
+          },
+          {
+            "verse": 3,
+            "observation": "Abraão inicia a jornada cedo com Isaque, servos e os preparativos da viagem.",
+            "interpretation": "A narrativa registra uma resposta imediata que carrega o peso do conflito entre o chamado e a promessa de futuro.",
+            "limit": "A prontidão narrada não legitima ordens humanas perigosas."
+          },
+          {
+            "verse": 4,
+            "observation": "Depois de três dias de caminhada, Abraão avista de longe o lugar indicado.",
+            "interpretation": "A indicação temporal destaca a duração da jornada e permite ao leitor sentir a gravidade da espera.",
+            "limit": "O número não determina prazo espiritual para nossas crises."
+          },
+          {
+            "verse": 5,
+            "observation": "Abraão pede que os servos esperem e declara que ele e Isaque voltarão.",
+            "interpretation": "A declaração plural se harmoniza com a esperança no poder de Deus que Hebreus 11 explicita retrospectivamente.",
+            "limit": "O texto não informa cada pensamento íntimo do patriarca."
+          },
+          {
+            "verse": 6,
+            "observation": "O pai e o filho seguem juntos, levando os materiais mencionados no relato.",
+            "interpretation": "O narrador destaca a proximidade entre pai e filho, tornando mais intensa a tensão sobre a vida de Isaque.",
+            "limit": "Não atribua consentimento informado ao rapaz."
+          },
+          {
+            "verse": 7,
+            "observation": "Isaque chama seu pai e pergunta pela oferta que está faltando.",
+            "interpretation": "Sua pergunta revela que ele reconhece os elementos do culto e que a ausência do animal é central para o conflito.",
+            "limit": "Sua idade e seu estado emocional preciso não são declarados."
+          },
+          {
+            "verse": 8,
+            "observation": "Abraão responde que Deus providenciará a oferta e segue caminhando com Isaque.",
+            "interpretation": "A fala desloca a expectativa para a ação divina que se concretizará com a providência do carneiro.",
+            "limit": "A provisão não é promessa de atendimento de qualquer desejo."
+          },
+          {
+            "verse": 9,
+            "observation": "A narrativa apresenta Isaque em situação de perigo no local indicado.",
+            "interpretation": "O relato chega a um momento de tensão extrema, tornando indispensável a leitura do desfecho protetivo nos versos seguintes.",
+            "limit": "Não dramatize o episódio de modo a ensinar ou reproduzir dano."
+          },
+          {
+            "verse": 10,
+            "observation": "O risco de morte se torna iminente na ação de Abraão.",
+            "interpretation": "Esse momento crítico precede a intervenção imediata do mensageiro, sem que a morte se realize.",
+            "limit": "A violência contemplada não deve ser executada nem simulada."
+          },
+          {
+            "verse": 11,
+            "observation": "O Anjo do Senhor chama Abraão duas vezes, e ele responde.",
+            "interpretation": "A repetição do nome assinala a urgência da interrupção divina e restaura o diálogo iniciado no primeiro verso.",
+            "limit": "Não identifique a natureza do mensageiro com certeza além do texto."
+          },
+          {
+            "verse": 12,
+            "observation": "O mensageiro proíbe explicitamente qualquer dano a Isaque e declara reconhecida a fidelidade de Abraão.",
+            "interpretation": "A prova não termina na morte do filho; o mandamento final preserva a vida e a resposta do patriarca é reconhecida.",
+            "limit": "A expressão sobre conhecer não resolve isoladamente a doutrina da onisciência."
+          },
+          {
+            "verse": 13,
+            "observation": "Abraão vê um carneiro e oferece o animal em lugar do filho.",
+            "interpretation": "A substituição realiza a expectativa expressa anteriormente: a provisão permite que Isaque permaneça vivo.",
+            "limit": "O episódio não estabelece uma teoria completa da expiação por si só."
+          },
+          {
+            "verse": 14,
+            "observation": "Abraão dá ao lugar um nome que comemora a provisão do Senhor.",
+            "interpretation": "O nome transforma a lembrança da intervenção divina em testemunho destinado à memória da comunidade.",
+            "limit": "Não é fórmula mágica de garantia financeira."
+          },
+          {
+            "verse": 15,
+            "observation": "O Anjo do Senhor chama Abraão novamente depois da oferta.",
+            "interpretation": "A intervenção protetiva é seguida por uma palavra que interpreta o acontecimento no horizonte da aliança.",
+            "limit": "Não atribua ao narrador uma descrição de outras aparições não mencionadas."
+          },
+          {
+            "verse": 16,
+            "observation": "O Senhor jura por seu nome e relaciona a palavra à obediência de Abraão.",
+            "interpretation": "O juramento confirma a seriedade da promessa; a obediência responde a uma graça já manifestada anteriormente.",
+            "limit": "Isso não significa que o ser humano compre a bênção de Deus."
+          },
+          {
+            "verse": 17,
+            "observation": "A promessa fala de descendência numerosa e de cidades dos inimigos.",
+            "interpretation": "As imagens de estrelas e areia expressam abundância no horizonte histórico dos descendentes; a promessa inclui sua sobrevivência diante da oposição.",
+            "limit": "Não legitima conquistas modernas ou perseguição a adversários."
+          },
+          {
+            "verse": 18,
+            "observation": "As nações são incluídas na bênção que alcançará os descendentes de Abraão.",
+            "interpretation": "A fidelidade da família é situada no projeto mais amplo de Deus, retomando a vocação internacional de Gênesis 12.",
+            "limit": "Não equipare a bênção de Deus à supremacia étnica."
+          },
+          {
+            "verse": 19,
+            "observation": "Abraão retorna aos servos e o grupo parte para Berseba.",
+            "interpretation": "O retorno encerra a jornada e restabelece a orientação ordinária da narrativa após o episódio singular.",
+            "limit": "O verso não descreve individualmente cada pessoa no retorno."
+          },
+          {
+            "verse": 20,
+            "observation": "Chegam notícias de Milca e dos filhos que teve com Naor.",
+            "interpretation": "A mudança para a parentela de Abraão prepara novas relações familiares na sequência da narrativa.",
+            "limit": "A genealogia não constitui mero apêndice descartável."
+          },
+          {
+            "verse": 21,
+            "observation": "Uz, Buz e Quemuel são apresentados entre os filhos de Naor.",
+            "interpretation": "A enumeração organiza vínculos e gerações da família extensa, preservando nomes para a memória de Israel.",
+            "limit": "Não identifique homônimos de outros livros sem evidência."
+          },
+          {
+            "verse": 22,
+            "observation": "A lista prossegue até Betuel, preservando outros nomes da descendência.",
+            "interpretation": "A inclusão de Betuel torna-se especialmente significativa quando o verso seguinte identifica sua filha.",
+            "limit": "Não atribua simbolismo espiritual a cada nome."
+          },
+          {
+            "verse": 23,
+            "observation": "O texto identifica Rebeca como filha de Betuel e resume os filhos de Milca.",
+            "interpretation": "Essa breve identificação prepara o leitor para a história da esposa de Isaque, desenvolvida em Gênesis 24.",
+            "limit": "A narrativa não descreve aqui o caráter de Rebeca."
+          },
+          {
+            "verse": 24,
+            "observation": "Reumá é mencionada com os filhos que teve com Naor.",
+            "interpretation": "O registro encerra a notícia familiar incluindo outro vínculo e sua descendência, sem desenvolver suas histórias.",
+            "limit": "A descrição de concubinato não constitui aprovação normativa."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 1,
+    "chapter_number": 23,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco, tradicionalmente associado a Moisés; o livro não identifica aqui seu redator.",
+        "audience": "Israel recebe a memória da morte de Sara e de uma posse funerária da família em Canaã, ligada à esperança da promessa em meio à condição de estrangeiro.",
+        "genre": "Narrativa patriarcal de luto, negociação pública e sepultamento",
+        "setting": "O capítulo passa da prova em Moriá para a morte de Sara em Hebrom, Canaã. Abraão negocia com os heteus uma propriedade de sepultamento, em uma sessão pública de testemunhas."
+      },
+      "exegesis": {
+        "structure": "1–4: morte, luto e pedido; 5–11: acolhimento e oferta inicial; 12–16: negociação e pagamento; 17–20: transferência e sepultamento.",
+        "terms": [
+          {
+            "term": "Estrangeiro",
+            "explanation": "Abraão se descreve como alguém que reside naquela terra sem o mesmo vínculo territorial dos habitantes, apesar da estima que recebe."
+          },
+          {
+            "term": "Macpela",
+            "explanation": "Caverna e campo perto de Manre, em Hebrom, negociados para sepultamento familiar."
+          },
+          {
+            "term": "Porta da cidade",
+            "explanation": "Local onde os habitantes estavam reunidos; no relato, permite que a negociação e a transferência sejam publicamente testemunhadas."
+          },
+          {
+            "term": "Prata pesada",
+            "explanation": "O pagamento corresponde à pesagem segundo o padrão aceito pelos comerciantes; a ONBV informa em nota cerca de 4,5 quilos de prata."
+          }
+        ]
+      },
+      "theology": "A esperança da promessa não elimina o luto nem dispensa a ética nas relações humanas. Abraão chora Sara, age como estrangeiro respeitoso e obtém uma propriedade por acordo público, mostrando que a confiança em Deus pode conviver com perda, humildade e responsabilidade prática.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 17,
+          "start": 8,
+          "end": 8,
+          "explanation": "A promessa de Canaã dá horizonte à condição de Abraão, que ainda negocia uma posse funerária concreta."
+        },
+        {
+          "book_id": 1,
+          "chapter": 49,
+          "start": 29,
+          "end": 33,
+          "explanation": "Jacó pede sepultamento na caverna adquirida por Abraão, confirmando seu papel na memória familiar."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 8,
+          "end": 10,
+          "explanation": "Abraão vive como estrangeiro na terra prometida; a fé olha para uma realidade permanente preparada por Deus."
+        },
+        {
+          "book_id": 52,
+          "chapter": 4,
+          "start": 13,
+          "end": 18,
+          "explanation": "Paulo consola os que perderam entes queridos com a esperança da ressurreição, sem condenar seu luto nem sua tristeza."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada: consulte o comentário de contexto IVP para Gênesis 23 sobre negociação diante da porta da cidade, propriedade e práticas funerárias; não trate costumes gerais como descrição exata de toda sociedade antiga."
+        }
+      ],
+      "reflection": "Chorar por quem amamos não se opõe à fé. Abraão enfrenta a morte de Sara com lágrimas, e também assume responsabilidades concretas, recorrendo à boa convivência e à negociação diante de testemunhas.",
+      "tension": "A família da promessa ainda precisa adquirir de outros habitantes uma sepultura. A esperança de alcançar o futuro prometido convive com a realidade presente da morte e da condição de estrangeiro.",
+      "learning": "A fé permite lamentar a perda sem renunciar à esperança. Agir com transparência e respeito pelo próximo é compatível com a confiança na ação futura de Deus.",
+      "applications": [
+        "Dê espaço ao luto de uma pessoa conhecida, oferecendo companhia e apoio prático sem impor prazo para sua recuperação.",
+        "Cultive transparência e respeito em um compromisso financeiro, explicitando as condições para evitar mal-entendidos.",
+        "Recorde em oração a esperança da ressurreição sem negar a tristeza real da perda."
+      ],
+      "prayer": "Senhor, acolhe as nossas lágrimas; dá-nos esperança em meio à perda, respeito nas relações com o próximo e sabedoria para cumprir nossas responsabilidades com dignidade.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:23",
+        "edition": "ONBV",
+        "thesis": "A morte de Sara mostra que a fé na promessa inclui luto, dignidade diante do outro e responsabilidade concreta.",
+        "summary": "Sara morre em Hebrom e Abraão lamenta a perda. Como estrangeiro residente, ele pede um espaço para sepultar a esposa. Os heteus reconhecem sua honra e Efrom oferece campo e caverna diante de testemunhas, mas Abraão pede que haja pagamento. O preço é declarado e a prata pesada publicamente; campo, caverna e arvoredo passam à sua propriedade. Sara é sepultada em Canaã, na mesma terra da promessa, e o relato reafirma que a propriedade tem finalidade funerária.",
+        "reading_method": "Siga a sequência das falas e das reverências, identifique quem testemunha o acordo e observe a repetição final que confirma o destino funerário em Canaã.",
+        "movements": [
+          {
+            "title": "Morte e necessidade",
+            "start": 1,
+            "end": 4,
+            "explanation": "Sara morre e Abraão lamenta, antes de solicitar uma propriedade para o sepultamento."
+          },
+          {
+            "title": "Respeito e oferta",
+            "start": 5,
+            "end": 11,
+            "explanation": "Os habitantes reconhecem a estima de Abraão e Efrom manifesta sua disposição diante das testemunhas."
+          },
+          {
+            "title": "Negociação pública",
+            "start": 12,
+            "end": 16,
+            "explanation": "Abraão insiste no pagamento, ouve o preço e realiza a pesagem pública da prata."
+          },
+          {
+            "title": "Posse e memória",
+            "start": 17,
+            "end": 20,
+            "explanation": "A transferência é descrita em detalhes e Sara é sepultada na caverna que se torna memória familiar."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "O texto menciona explicitamente que Abraão lamenta e chora a morte de Sara."
+          },
+          {
+            "verse": 4,
+            "insight": "Abraão se identifica como estrangeiro, embora a promessa esteja vinculada àquela terra."
+          },
+          {
+            "verse": 10,
+            "insight": "A resposta do proprietário ocorre diante dos habitantes reunidos na porta da cidade."
+          },
+          {
+            "verse": 16,
+            "insight": "O preço é pago conforme o padrão dos comerciantes e na presença das testemunhas."
+          },
+          {
+            "verse": 20,
+            "insight": "A conclusão repete a finalidade funerária e o caráter da aquisição."
+          }
+        ],
+        "biblical_theology": "A condição de estrangeiro em Canaã mostra que a família ainda espera o desdobramento da promessa de Gênesis 17. A sepultura adquirida não é domínio sobre a terra inteira, mas sinal concreto de permanência e memória. Hebreus 11 relembra a peregrinação de Abraão e a esperança da cidade preparada por Deus. Para a fé cristã, a esperança da ressurreição permite lamentar com consolo, sem desqualificar a dor; a graça sustenta também a vida comum e sua ética.",
+        "doctrines": [
+          {
+            "title": "Luto e esperança",
+            "verse": 2,
+            "teaching": "A dor de Abraão diante da morte de Sara está registrada sem repreensão, mostrando a compatibilidade da fé com o sofrimento.",
+            "limit": "Não exija de quem está enlutado uma atitude emocional padronizada."
+          },
+          {
+            "title": "Peregrinação e promessa",
+            "verse": 4,
+            "teaching": "O patriarca vive como estrangeiro na terra de Canaã e busca por meios concretos uma posse funerária.",
+            "limit": "Não transforma a promessa histórica em título pessoal de posse."
+          },
+          {
+            "title": "Justiça nas relações",
+            "verse": 16,
+            "teaching": "O pagamento público e o testemunho dos habitantes demonstram responsabilidade na aquisição da propriedade.",
+            "limit": "Não reproduz automaticamente regras antigas de direito imobiliário."
+          }
+        ],
+        "interpretive_care": "Não romantize o sofrimento de Abraão nem transforme o valor pago em padrão moderno de preços. O texto descreve uma aquisição em circunstâncias antigas, não oferece um procedimento jurídico aplicável hoje. A referência ao título honroso dado ao patriarca não permite inferir que os habitantes partilhavam integralmente sua fé.",
+        "questions": [
+          "Como o luto de Abraão desafia a ideia de que fé impede tristeza?",
+          "Por que a descrição da negociação e das testemunhas importa para a história?",
+          "De que maneira a condição de estrangeiro ilumina a esperança de Abraão?"
+        ],
+        "exercise": "Separe em três colunas os elementos de luto, respeito mútuo e formalização da aquisição; reflita sobre como a esperança cristã pode orientar uma atitude concreta diante da perda.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A narrativa registra a idade de Sara no momento de sua morte.",
+            "interpretation": "A identificação da idade marca o encerramento de sua trajetória, parte essencial da história da promessa realizada em Isaque.",
+            "limit": "O número não estabelece duração ideal da vida."
+          },
+          {
+            "verse": 2,
+            "observation": "Sara morre em Hebrom, e Abraão lamenta e chora por ela.",
+            "interpretation": "O luto é explicitamente reconhecido como parte da experiência de quem recebeu a promessa; confiança e lágrimas convivem.",
+            "limit": "Não use a fé para envergonhar pessoas enlutadas."
+          },
+          {
+            "verse": 3,
+            "observation": "Abraão se levanta e procura os heteus enquanto lida com a morte.",
+            "interpretation": "O movimento do luto para uma necessidade concreta mostra que a narrativa integra sentimento e responsabilidade.",
+            "limit": "Não impõe um prazo para começar a agir após uma perda."
+          },
+          {
+            "verse": 4,
+            "observation": "Ele se apresenta como estrangeiro e pede a venda de um terreno funerário.",
+            "interpretation": "Abraão distingue sua condição de residente do direito de posse que necessita adquirir para sepultar Sara.",
+            "limit": "Isso não define a condição jurídica de migrantes atuais."
+          },
+          {
+            "verse": 5,
+            "observation": "Os heteus respondem diretamente ao pedido de Abraão.",
+            "interpretation": "A negociação assume a forma de diálogo; o relato dá visibilidade à comunidade que terá papel no acordo.",
+            "limit": "Não indica ainda que o terreno esteja transferido."
+          },
+          {
+            "verse": 6,
+            "observation": "Os habitantes honram Abraão e oferecem acesso às melhores sepulturas.",
+            "interpretation": "A estima que expressam torna possível uma solução, embora ele ainda procure uma posse funerária específica para a família.",
+            "limit": "O título honroso não prova uma conversão religiosa coletiva."
+          },
+          {
+            "verse": 7,
+            "observation": "Abraão se curva perante os habitantes daquela terra.",
+            "interpretation": "A reverência manifesta reconhecimento e cortesia em uma relação social que não exige submissão espiritual a outra divindade.",
+            "limit": "Não transforme o gesto em rito obrigatório."
+          },
+          {
+            "verse": 8,
+            "observation": "O patriarca pede que os presentes intercedam junto a Efrom, filho de Zoar.",
+            "interpretation": "O pedido de mediação torna explícito que a aquisição depende de entendimento com o proprietário específico.",
+            "limit": "Não se deve concluir que mediação sempre seja indispensável."
+          },
+          {
+            "verse": 9,
+            "observation": "Abraão identifica a caverna de Macpela e pede preço justo.",
+            "interpretation": "O objetivo é uma propriedade concreta e definida para o sepultamento da família, não apenas uma permissão informal de uso.",
+            "limit": "O verso não determina preço justo em termos modernos."
+          },
+          {
+            "verse": 10,
+            "observation": "Efrom responde entre os heteus reunidos à porta da cidade.",
+            "interpretation": "A presença comunitária situa a negociação em uma instância pública testemunhada, reforçando sua clareza.",
+            "limit": "Não equivale a um registro imobiliário contemporâneo."
+          },
+          {
+            "verse": 11,
+            "observation": "O proprietário declara que dá o campo e a caverna diante dos seus.",
+            "interpretation": "Sua oferta amplia o objeto da conversa da caverna para o campo inteiro, dentro de uma negociação explícita.",
+            "limit": "O texto não revela com certeza toda intenção privada de Efrom."
+          },
+          {
+            "verse": 12,
+            "observation": "Abraão volta a inclinar-se diante dos habitantes reunidos.",
+            "interpretation": "Mesmo com sua necessidade urgente, mantém a linguagem pública de deferência que caracteriza o diálogo.",
+            "limit": "Não interprete cortesia como perda da dignidade pessoal."
+          },
+          {
+            "verse": 13,
+            "observation": "Abraão insiste diante de todos que deseja pagar o campo.",
+            "interpretation": "A proposta de pagamento busca estabelecer uma aquisição definida, em vez de depender somente da declaração anterior de oferta.",
+            "limit": "O relato não desqualifica presentes legítimos ou generosidade."
+          },
+          {
+            "verse": 14,
+            "observation": "Efrom responde à nova proposta de Abraão perante os presentes.",
+            "interpretation": "O narrador prepara a declaração do preço após a insistência explícita do comprador por uma transação onerosa.",
+            "limit": "Ainda não há pagamento descrito neste verso."
+          },
+          {
+            "verse": 15,
+            "observation": "Efrom declara o valor de quatrocentas moedas de prata e encoraja o enterro.",
+            "interpretation": "O montante torna explícita a condição financeira; a nota da ONBV informa o peso aproximado da prata correspondente.",
+            "limit": "Não afirme que o preço foi justo ou abusivo sem dados suficientes."
+          },
+          {
+            "verse": 16,
+            "observation": "Abraão aceita o preço e pesa a prata diante dos heteus, conforme a moeda corrente entre os mercadores.",
+            "interpretation": "O padrão aceito e a confirmação pública tornam a operação verificável entre as partes envolvidas.",
+            "limit": "A prática de pesagem não prescreve método de pagamento atual."
+          },
+          {
+            "verse": 17,
+            "observation": "O relato enumera campo, caverna e arvoredo nas divisas.",
+            "interpretation": "A descrição delimita o objeto material transferido e esclarece que a aquisição compreende mais que a caverna isolada.",
+            "limit": "Não permite reconstruir medidas exatas das divisas."
+          },
+          {
+            "verse": 18,
+            "observation": "A propriedade é transferida a Abraão diante da comunidade reunida.",
+            "interpretation": "A confirmação distingue o acordo consumado da oferta inicial, registrando a passagem da propriedade ao patriarca.",
+            "limit": "Não equivale a um modelo legal universal."
+          },
+          {
+            "verse": 19,
+            "observation": "Sara é sepultada na caverna adquirida em Hebrom, Canaã.",
+            "interpretation": "O enterro consuma a finalidade declarada no início da negociação e integra a memória de Sara à terra da promessa.",
+            "limit": "A esperança não depende de ser sepultado nesse lugar específico."
+          },
+          {
+            "verse": 20,
+            "observation": "O narrador repete que o campo e a caverna foram cedidos para sepultamento.",
+            "interpretation": "A reafirmação final fixa a existência e a finalidade da primeira aquisição de terra explicitamente narrada nesse ciclo patriarcal.",
+            "limit": "Não implica posse imediata de toda a terra de Canaã."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 13,
+    "study": {
+      "literary_context": {
+        "author": "O título musical não numerado na ONBV atribui o salmo a Davi, sem identificar uma ocasião específica da sua vida. A ameaça de inimigos é explícita, mas sua identidade permanece desconhecida.",
+        "audience": "O poema pessoal foi conservado para uso comunitário, conforme o título dirigido ao mestre de música. Ele oferece palavras de oração a pessoas que atravessam sofrimento prolongado e também ensina a assembleia a acolher o lamento.",
+        "genre": "Salmo individual de lamentação, súplica e confiança",
+        "setting": "A voz do salmista descreve uma situação prolongada de angústia pessoal, sensação de ausência divina e ameaça externa. Não há indicação suficiente para localizar o episódio em determinada guerra, perseguição ou enfermidade."
+      },
+      "exegesis": {
+        "structure": "Nos versos 1–2 a repetição de perguntas de duração expressa a angústia diante da aparente ausência de Deus, do conflito interior e do adversário. Os versos 3–4 transformam a queixa em pedidos concretos dirigidos ao Senhor. A mudança de direção no verso 5 inaugura a confissão de confiança que chega ao canto agradecido do verso 6. O poema não narra uma intervenção entre os pedidos e a confiança.",
+        "terms": [
+          {
+            "term": "Até quando",
+            "explanation": "As perguntas reiteradas fazem da duração do sofrimento um elemento central do lamento. Ao serem dirigidas a Deus, elas expressam relação com ele e expectativa de resposta, não uma medição objetiva do abandono divino."
+          },
+          {
+            "term": "Rosto",
+            "explanation": "A imagem de Deus esconder o rosto exprime a experiência de não perceber seu favor e sua ação. Trata-se da linguagem pessoal da oração, não de uma descrição física de Deus."
+          },
+          {
+            "term": "Luz",
+            "explanation": "No terceiro verso, a ONBV apresenta a luz em contraste com a escuridão que ameaça conduzir o orante à morte. A imagem envolve vitalidade e socorro, sem excluir dimensões espirituais nem reduzir o verso a uma técnica psicológica."
+          },
+          {
+            "term": "Amor cuidadoso",
+            "explanation": "No quinto verso, a ONBV comunica a confiança no amor fiel de Deus, termo frequentemente relacionado à lealdade de aliança na linguagem hebraica dos salmos. É o caráter de Deus, não a estabilidade emocional do suplicante, que sustenta a esperança."
+          },
+          {
+            "term": "Salvação",
+            "explanation": "No movimento do poema, aponta para o livramento esperado do perigo e para o motivo de gratidão. A leitura cristã reconhece nessa esperança uma ligação temática com a salvação em Cristo, sem confundir o socorro narrado ou desejado no salmo com uma exposição completa da redenção."
+          }
+        ]
+      },
+      "theology": "Deus é destinatário tanto do clamor sofrido como do louvor. Seu amor fiel não depende das sensações imediatas do orante, e a oração reconhece o perigo real em vez de o ocultar. Uma leitura cristã clássica encontra na oração perseverante uma resposta à graça divina. Na perspectiva pentecostal arminiana, a confiança é vivida na dependência do Espírito e na resposta pessoal à iniciativa amorosa de Deus, sem transformar a fé em mérito ou numa garantia de solução instantânea.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 22,
+          "start": 1,
+          "end": 5,
+          "explanation": "O Salmo 22 também articula o clamor pela aparente ausência de Deus e a lembrança da fidelidade manifestada aos antepassados. A comparação mostra como lamento e confissão de fé convivem na oração bíblica."
+        },
+        {
+          "book_id": 35,
+          "chapter": 3,
+          "start": 17,
+          "end": 19,
+          "explanation": "Habacuque confessa alegria no Deus da salvação mesmo diante da perda de recursos essenciais. O paralelo ilumina a confiança de Salmo 13 sem fazer da privação uma condição necessária para a maturidade espiritual."
+        },
+        {
+          "book_id": 41,
+          "chapter": 14,
+          "start": 32,
+          "end": 36,
+          "explanation": "Em Getsêmani, Jesus expressa angústia profunda e pede ao Pai que afaste o cálice, submetendo-se à sua vontade. A cena mostra que a expressão honesta da dor não é incompatível com fidelidade; a missão de Cristo, porém, é singular."
+        },
+        {
+          "book_id": 45,
+          "chapter": 8,
+          "start": 24,
+          "end": 27,
+          "explanation": "Paulo descreve a espera perseverante do que ainda não se vê e a ajuda do Espírito quando faltam palavras para orar. A passagem aprofunda a compreensão cristã da espera sem converter o salmo numa formulação direta sobre a obra do Espírito."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente para esta exposição: o comentário aos Salmos pode auxiliar no aprofundamento das formas de lamento, súplica e louvor e das imagens de perda de favor e socorro. O título atribui o poema a Davi, mas não identifica seus adversários nem uma data."
+        }
+      ],
+      "reflection": "A primeira palavra de uma oração sincera pode ser uma pergunta difícil, não uma declaração triunfante. Neste poema, o mesmo Deus a quem o salmista pede atenção é aquele em quem volta a confiar. O sofrimento não precisa ser apagado da nossa linguagem para que haja fé verdadeira. A esperança nasce quando podemos colocar a dor diante de quem nos ama, recordar sua fidelidade e pedir ajuda concreta, sem forçar emoções que ainda não conseguimos experimentar.",
+      "tension": "A ameaça e a tristeza parecem durar além do que o salmista suporta, mas o amor de Deus é o fundamento de sua confiança. O texto muda de tom sem registrar quando, ou de que modo, termina a aflição. Não devemos preencher esse silêncio narrativo com uma promessa de alívio instantâneo.",
+      "learning": "A oração pode unir queixa, pedido, confiança e gratidão. Sentir-se abandonado não demonstra que Deus realmente esqueceu alguém. A perseverança recebe força do amor divino e pode caminhar com descanso, acompanhamento pastoral, proteção contra ameaças e atendimento profissional quando necessário.",
+      "applications": [
+        "Ore com os versos 1–2 e escreva em suas próprias palavras uma questão que pesa sobre você. Não se obrigue a sentir alegria imediata; dê espaço à oração honesta.",
+        "Use os versos 3–4 para identificar de que socorro concreto você precisa. Converse com uma pessoa confiável e procure ajuda adequada, especialmente se houver sofrimento intenso ou ameaça à segurança.",
+        "Leia os versos 5–6 e recorde uma evidência da fidelidade de Deus. Se não conseguir encontrar uma lembrança pessoal agora, releia uma promessa bíblica e permita que a comunidade ore com você."
+      ],
+      "prayer": "Senhor, tu conheces o peso das perguntas que ainda não têm resposta. Acolhe minha tristeza e ilumina os caminhos que não consigo enxergar. Guarda-me do desespero e dá-me coragem para pedir ajuda. Sustenta minha confiança em teu amor fiel e ensina-me a reconhecer tua bondade durante a espera.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:13",
+        "edition": "ONBV",
+        "thesis": "A oração fiel não esconde a angústia da espera, mas a leva ao Senhor, cuja bondade fundamenta a confiança e a esperança de salvação.",
+        "summary": "O Salmo 13 concentra em seis versos o caminho da lamentação à confiança. A primeira parte exprime a sensação de não receber atenção divina, o sofrimento interior e a ameaça dos inimigos. A segunda parte faz pedidos específicos de socorro e proteção. Nos últimos versos, o salmista retorna à convicção de que o amor e a bondade do Senhor são dignos de confiança. O texto não registra quanto tempo dura a situação, nem descreve uma solução imediata; destaca a possibilidade de continuar em relação com Deus mesmo quando a resposta desejada parece tardar. A esperança do orante não nega a gravidade das perguntas iniciais.",
+        "reading_method": "Separe os versos 1–2, 3–4 e 5–6. Identifique no primeiro bloco as dimensões do sofrimento, no segundo os pedidos e no terceiro as razões para confiar. Note que o destinatário permanece o mesmo; não acrescente ao poema uma narrativa de solução que ele não fornece.",
+        "movements": [
+          {
+            "title": "Perguntas diante da demora",
+            "start": 1,
+            "end": 2,
+            "explanation": "A queixa articula sofrimento relacional diante de Deus, aflição interior e ameaça externa. O salmista nomeia sua dor sem abandonar a oração."
+          },
+          {
+            "title": "Pedidos de atenção e proteção",
+            "start": 3,
+            "end": 4,
+            "explanation": "A oração transforma a angústia em pedidos por vida e socorro e pela interrupção do triunfo dos adversários."
+          },
+          {
+            "title": "Confiança e canto agradecido",
+            "start": 5,
+            "end": 6,
+            "explanation": "O contraste introduzido no verso 5 conduz à esperança de salvação e ao louvor fundamentado no amor e na bondade do Senhor."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A pergunta sobre o rosto escondido expressa o drama de uma relação desejada, não uma pesquisa abstrata sobre a existência de Deus."
+          },
+          {
+            "verse": 2,
+            "insight": "A aflição tem dimensões internas e externas: dúvidas, tristeza e a ameaça do inimigo aparecem juntas."
+          },
+          {
+            "verse": 3,
+            "insight": "Chamar o Senhor de seu Deus enquanto pede atenção preserva o vínculo pessoal durante o sofrimento."
+          },
+          {
+            "verse": 5,
+            "insight": "O contraste marca a decisão de depositar esperança no amor do Senhor e não na possível vitória dos inimigos."
+          },
+          {
+            "verse": 6,
+            "insight": "O cântico é motivado pela bondade divina, e o poema não identifica um novo acontecimento que possa explicar sua mudança de tom."
+          }
+        ],
+        "biblical_theology": "O clamor de Salmo 13 pertence à mesma tradição bíblica da oração honesta encontrada em Salmo 22:1–5. Habacuque 3:17–19 mostra esperança de salvação na ausência de segurança econômica. Em Marcos 14:32–36, Jesus exprime sua angústia diante do Pai; no evangelho, o Filho enfrenta a morte segundo sua missão redentora singular. Romanos 8:24–27 mostra que a esperança cristã convive com a espera e que o Espírito ajuda os santos na fraqueza. Uma leitura pentecostal arminiana reconhece que a graça de Deus precede e sustenta a resposta humana de fé e perseverança. A formulação dessas doutrinas depende do testemunho bíblico mais amplo; não se deduz integralmente deste salmo.",
+        "doctrines": [
+          {
+            "title": "Bondade e fidelidade divinas",
+            "verse": 5,
+            "teaching": "A confissão de confiança repousa no amor de Deus, mesmo quando o orante não percebe o socorro pelo qual suplica. O caráter divino constitui fundamento para a esperança.",
+            "limit": "O salmo não permite estabelecer prazos para soluções nem declarar que a resposta esperada sempre virá da forma imaginada."
+          },
+          {
+            "title": "Oração e dependência de Deus",
+            "verse": 3,
+            "teaching": "O pedido direto por atenção e luz manifesta dependência e reconhecimento de que o orante necessita do Senhor, não confiança autossuficiente.",
+            "limit": "A dependência em oração não elimina a necessidade de decisões prudentes, auxílio comunitário ou cuidados profissionais."
+          },
+          {
+            "title": "Louvor como resposta à graça",
+            "verse": 6,
+            "teaching": "O canto é a resposta agradecida à bondade do Senhor, não um pagamento para conseguir livramento. A perspectiva cristã associa a gratidão ao reconhecimento da graça.",
+            "limit": "O verso não exige que pessoas feridas expressem louvor ou alegria em determinado ritmo emocional."
+          }
+        ],
+        "interpretive_care": "Não leia o lamento como falta de fé, nem o louvor como um procedimento para forçar Deus a agir. O salmista expressa sensação de abandono, não conclui que Deus deixou de ser fiel. Não transforme a ameaça de morte numa prova de doença específica ou de causa sobrenatural, nem as imagens de adversários em justificativa para hostilidade contra pessoas que sejam percebidas como obstáculos. Em situações de violência, sofrimento psíquico grave ou risco, buscar proteção e assistência é compatível com a oração. O poema não garante uma cura ou mudança imediata.",
+        "questions": [
+          "De que formas os versos 1–2 reconhecem as várias dimensões da dor humana sem romper a oração?",
+          "Como a súplica dos versos 3–4 difere da tentativa de controlar o momento ou a forma da resposta de Deus?",
+          "O que muda nos versos 5–6, e como cultivar confiança sem negar a dor própria ou a do próximo?"
+        ],
+        "exercise": "Em três colunas, escreva uma pergunta sincera, um pedido concreto e uma razão bíblica para confiar em Deus. Compartilhe apenas o que desejar em grupo, respeitando o direito dos outros de não expor sofrimentos pessoais. Termine orando pela necessidade de alguém, sem impor prazos ou diagnósticos.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O salmista pergunta pela duração daquilo que sente como esquecimento e ocultação do rosto do Senhor.",
+            "interpretation": "A longa espera parece ameaçar sua percepção de pertencimento e favor. Entretanto, a pergunta é feita ao próprio Senhor: o orante ainda o reconhece como interlocutor de quem espera atenção.",
+            "limit": "A experiência de não perceber Deus não demonstra esquecimento literal ou ruptura definitiva da relação divina."
+          },
+          {
+            "verse": 2,
+            "observation": "A repetição das perguntas vincula dúvidas, tristeza interior e a ameaça do inimigo.",
+            "interpretation": "O sofrimento afeta pensamentos, emoções e segurança concreta. Ao nomear essas dimensões diante de Deus, o salmista não é obrigado a apresentar uma versão idealizada de si mesmo.",
+            "limit": "O poema não diagnostica transtorno mental nem exige que todo sofrimento tenha uma origem única."
+          },
+          {
+            "verse": 3,
+            "observation": "O orante pede atenção e luz ao Senhor, relacionando a escuridão ao risco de morrer.",
+            "interpretation": "A súplica se volta para a preservação da vida e a intervenção divina. A imagem da luz contrasta com a condição ameaçadora, e a expressão pessoal de pertencimento revela confiança mesmo sob pressão.",
+            "limit": "O verso não garante proteção física incondicional nem torna dispensável a busca de auxílio concreto."
+          },
+          {
+            "verse": 4,
+            "observation": "O salmista pede que inimigos e adversários não celebrem vitória sobre sua queda.",
+            "interpretation": "Além da vida ameaçada, está em jogo a possibilidade de os adversários tratarem a destruição do orante como motivo de triunfo. O pedido entrega a situação ao Senhor, em vez de formular um programa de retaliar pessoalmente.",
+            "limit": "A rejeição da celebração da queda não autoriza vingança, perseguição ou hostilidade indiscriminada."
+          },
+          {
+            "verse": 5,
+            "observation": "O contraste introduz uma confissão de confiança no amor cuidadoso de Deus e a expectativa de cantar sua salvação.",
+            "interpretation": "A fonte da esperança não é a declaração de que os problemas já desapareceram, mas a continuidade do amor divino. O orante volta sua atenção para o livramento esperado e antecipa a alegria da gratidão.",
+            "limit": "O verso não torna obrigatório sentir alegria imediatamente nem estabelece uma técnica para conseguir livramento."
+          },
+          {
+            "verse": 6,
+            "observation": "O poema encerra com a disposição de cantar ao Senhor em razão da bondade que ele demonstrou.",
+            "interpretation": "A convicção de ter recebido bondade divina reorganiza a oração e dá lugar ao louvor. Não sabemos se o verso se refere a benefícios anteriores, a uma nova experiência de socorro ou à confiança celebrada na própria oração; o texto não especifica o acontecimento.",
+            "limit": "O canto final não invalida o sofrimento expresso no começo e não oferece uma cronologia verificável do livramento."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 43,
+    "chapter_number": 13,
+    "study": {
+      "literary_context": {
+        "author": "A tradição transmite este livro como Evangelho segundo João. O discípulo amado é apresentado como testemunha no relato, mas não é nomeado nesta cena.",
+        "audience": "A comunidade de leitores chamada a reconhecer Jesus, receber sua obra salvadora e testemunhar seu amor na vida compartilhada.",
+        "genre": "Narrativa da ceia, gesto simbólico de serviço e discurso de despedida",
+        "setting": "Nas proximidades da Páscoa e sob a sombra da traição, Jesus reúne-se à mesa com os discípulos, consciente da hora de voltar ao Pai. A lavagem introduz os ensinamentos de despedida antes da paixão."
+      },
+      "exegesis": {
+        "structure": "Os versos 1–11 narram o lava-pés e a resistência de Pedro; 12–20 explicam o exemplo e a missão; 21–30 narram a identificação e saída de Judas; 31–35 ligam glória e amor; 36–38 anunciam a negação de Pedro.",
+        "terms": [
+          {
+            "term": "Hora",
+            "explanation": "Designa a chegada do momento decisivo de Jesus deixar este mundo e ir ao Pai. A paixão não é acidente que anule sua missão, mas integra sua entrega."
+          },
+          {
+            "term": "Lavar",
+            "explanation": "O gesto de limpar os pés reúne um serviço concreto e o sentido de receber de Jesus a purificação necessária à comunhão. O sentido cristológico precede a imitação."
+          },
+          {
+            "term": "Mestre e Senhor",
+            "explanation": "Jesus confirma os títulos dos discípulos e justamente por sua autoridade assume serviço humilde. A liderança cristã é medida por seu caráter e não pelo privilégio."
+          },
+          {
+            "term": "Novo mandamento",
+            "explanation": "O amor já era exigido nas Escrituras de Israel; a novidade está ligada sobretudo ao modelo de Jesus e ao vínculo comunitário que sua entrega inaugura."
+          },
+          {
+            "term": "Glorificação",
+            "explanation": "Na passagem da traição à paixão, a honra divina manifesta-se na obra do Filho e na resposta do Pai, em contraste com a aparência de derrota."
+          }
+        ]
+      },
+      "theology": "Jesus, o Filho enviado pelo Pai, conhece sua origem, destino e autoridade sem deixar de assumir o lugar de quem serve. Ele purifica e chama à resposta de amor obediente. A leitura arminiana reconhece a iniciativa da graça que possibilita a resposta e a seriedade da resistência humana: a presença física entre discípulos não equivale automaticamente à comunhão salvadora. A cruz manifesta o amor de Deus e fundamenta o serviço que a comunidade é chamada a praticar.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 41,
+          "start": 9,
+          "end": 9,
+          "explanation": "O lamento da traição por alguém íntimo que compartilha a mesa ilumina a Escritura evocada por Jesus no verso 18. A correspondência não torna a escolha do traidor moralmente justa."
+        },
+        {
+          "book_id": 3,
+          "chapter": 19,
+          "start": 17,
+          "end": 18,
+          "explanation": "A lei chama à franqueza sem ódio, rejeita a vingança e ordena amor ao próximo. O mandamento de Jesus aprofunda esse horizonte no padrão de seu próprio amor."
+        },
+        {
+          "book_id": 50,
+          "chapter": 2,
+          "start": 5,
+          "end": 8,
+          "explanation": "Paulo chama a comunidade à atitude do Cristo que, sendo Deus, assume condição de servo e se humilha até a cruz; essa disposição ilumina a lavagem realizada pelo Mestre."
+        },
+        {
+          "book_id": 62,
+          "chapter": 3,
+          "start": 16,
+          "end": 18,
+          "explanation": "A carta mede o amor pelo ato salvador de Jesus e por ajuda concreta a irmãos necessitados. Explicita como a comunidade torna visível o mandamento da ceia."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: as notas de Craig S. Keener a João 13 podem auxiliar a investigação das práticas de hospitalidade, posição dos comensais e significado social de lavar os pés."
+        }
+      ],
+      "reflection": "Pedro deseja honrar seu Mestre, mas precisa aprender a receber humildemente o cuidado que ele mesmo não esperava. O amor de Jesus não se mede pela posição conquistada: ele inicia o serviço, e a comunidade é chamada a responder. O discipulado torna-se visível ao cuidar de pessoas reais, não apenas ao sustentar discursos sobre serviço.",
+      "tension": "O Senhor assume a tarefa humilde e lava os pés de seus discípulos enquanto a traição já se prepara. Pedro promete morrer por Jesus, mas sua autoconfiança será desmentida.",
+      "learning": "Receba de Cristo o amor que não se compra; em resposta, pratique um serviço concreto e voluntário. Reconheça limites humanos sem transformar a falha alheia em motivo para humilhação.",
+      "applications": [
+        "Escolha hoje uma tarefa de cuidado pouco reconhecida e ofereça ajuda de modo respeitoso, sem usar o gesto para exigir reciprocidade.",
+        "Peça a uma pessoa de confiança que lhe diga como você pode servir de modo mais útil; ouça sem se defender automaticamente.",
+        "Leia João 13:34–35 ao lado de 1 João 3:16–18 e planeje um ato de generosidade que preserve a segurança e a dignidade de quem recebe."
+      ],
+      "prayer": "Senhor Jesus, graças por teu amor que tomou a iniciativa e por tua entrega. Purifica-nos, livra-nos da autossuficiência e ensina-nos a servir com verdade, humildade e coragem. Que nosso amor mútuo dê testemunho de ti sem esconder injustiças nem buscar reconhecimento.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "43:13",
+        "edition": "ONBV",
+        "thesis": "Jesus, Senhor e Mestre, torna visível seu amor salvador no serviço da ceia e chama os discípulos purificados a uma comunidade reconhecível pelo amor mútuo.",
+        "summary": "Consciente de que sua hora havia chegado, Jesus levanta-se da mesa e lava os pés dos discípulos. Pedro resiste, mas Jesus explica a necessidade de receber sua lavagem para ter parte com ele. Após retomar o lugar à mesa, o Mestre apresenta seu gesto como exemplo de serviço. Anuncia a traição em relação às Escrituras, identifica Judas pelo pão e o discípulo sai na noite. Jesus então fala da glória do Filho e do Pai, de sua partida e do novo mandamento de amar segundo seu exemplo. Pedro deseja segui-lo imediatamente, mas Jesus antecipa sua tríplice negação.",
+        "reading_method": "Leia primeiramente a narrativa inteira, observando a relação entre saber e agir nos versos 1–5 e 12–17. Compare as respostas de Pedro nos versos 6–10 e 36–38. Em seguida, observe o contraste entre a saída de Judas e o amor ordenado aos discípulos.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 11,
+            "title": "O Senhor serve e purifica",
+            "explanation": "A consciência da autoridade e da hora de Jesus enquadra o gesto humilde; Pedro precisa recebê-lo, e o narrador distingue o caso do traidor."
+          },
+          {
+            "start": 12,
+            "end": 20,
+            "title": "O exemplo e a missão",
+            "explanation": "Jesus explica aos discípulos que os títulos de autoridade não o isentam do serviço; os enviados devem praticar o que aprenderam e representar seu Senhor."
+          },
+          {
+            "start": 21,
+            "end": 30,
+            "title": "A traição à mesa",
+            "explanation": "A tristeza de Jesus, a perplexidade dos discípulos e a indicação do traidor mostram a ruptura da comunhão que a narrativa associa à ação maligna."
+          },
+          {
+            "start": 31,
+            "end": 35,
+            "title": "A glória e o novo mandamento",
+            "explanation": "Após a saída de Judas, Jesus interpreta a hora da partida em termos da glória do Pai e do Filho, chamando a comunidade a reproduzir o amor que recebeu."
+          },
+          {
+            "start": 36,
+            "end": 38,
+            "title": "A promessa de Pedro e sua fragilidade",
+            "explanation": "Pedro quer acompanhar Jesus e promete fidelidade até a morte, mas o Senhor anuncia a negação, desfazendo a presunção de autossuficiência."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "A afirmação da autoridade recebida do Pai antecede imediatamente o gesto de assumir o serviço."
+          },
+          {
+            "verse": 8,
+            "insight": "A participação com Jesus está ligada a receber dele o lavar, antes de imitar o gesto."
+          },
+          {
+            "verse": 17,
+            "insight": "A felicidade do discípulo é relacionada à prática e não ao conhecimento isolado."
+          },
+          {
+            "verse": 31,
+            "insight": "A fala sobre glorificação começa logo após Judas sair, associando a glória à paixão próxima."
+          },
+          {
+            "verse": 34,
+            "insight": "A referência determinante para o mandamento de amor é o modo como Jesus amou os discípulos."
+          }
+        ],
+        "biblical_theology": "O lamento do Salmo 41 e a ordem de amar em Levítico 19 permitem ler a ceia na história das Escrituras. O amor devido ao próximo não começa no Novo Testamento; Jesus o apresenta no horizonte de sua entrega, que dá forma nova à comunhão dos discípulos. A humildade do Filho em Filipenses 2 esclarece que assumir o serviço não significa perder a divindade. A entrega de Cristo, evocada em 1 João 3, fundamenta ações de amor concreto. A purificação recebida de Jesus precede todo esforço de imitação. A traição não anula a missão divina nem torna a maldade necessária como regra da vida cristã; o Senhor conhece sua hora, enquanto os discípulos são chamados a confiar e perseverar.",
+        "doctrines": [
+          {
+            "verse": 3,
+            "title": "Cristologia e serviço",
+            "teaching": "A autoridade que o Filho recebeu do Pai e sua origem divina não são contraditas pelo gesto humilde; nele se revela o caráter do Senhor.",
+            "limit": "A humilhação voluntária não demonstra inferioridade essencial do Filho em relação ao Pai."
+          },
+          {
+            "verse": 8,
+            "title": "Graça e comunhão",
+            "teaching": "O discípulo necessita receber o que Jesus oferece para ter parte com ele. A graça precede e torna possível a resposta obediente.",
+            "limit": "O gesto não pode ser isolado como prova de que um ato físico automaticamente assegura a salvação."
+          },
+          {
+            "verse": 34,
+            "title": "Santificação e amor",
+            "teaching": "A resposta ao amor de Cristo toma forma no amor mútuo, evidência visível da identidade dos discípulos.",
+            "limit": "A prática do amor não compra a salvação nem exige consentimento silencioso diante do abuso."
+          },
+          {
+            "verse": 38,
+            "title": "Perseverança e dependência",
+            "teaching": "A predição da negação de Pedro expõe a fragilidade da coragem humana e convida a depender da graça em vez de promessas autossuficientes.",
+            "limit": "O anúncio da falha não esclarece sozinho todos os debates sobre perda da salvação ou predestinação."
+          }
+        ],
+        "interpretive_care": "Não reduza o lava-pés a um rito mágico, nem desqualifique tradições cristãs que o praticam de modo litúrgico. A humildade voluntária de Jesus não autoriza coerção, violência doméstica ou exploração de pessoas. O amor mútuo inclui verdade e proteção dos vulneráveis. Não generalize a responsabilidade de Judas ou dos opositores para um povo ou religião; tampouco leia a ação de Satanás como desculpa que retire a responsabilidade humana.",
+        "questions": [
+          "Por que João anuncia a autoridade de Jesus antes de narrar que ele deixa a mesa para servir?",
+          "Como o lavar recebido de Jesus e a ordem de servir se relacionam sem transformar as obras em moeda de salvação?",
+          "Que diferença existe entre o amor como testemunho e uma demonstração pública que busca reconhecimento pessoal?"
+        ],
+        "exercise": "Faça duas colunas: receber de Cristo e responder ao próximo. Anote uma descoberta de 13:1–11 e outra de 13:12–17 e 34–35. Registre um serviço concreto a realizar e como fazê-lo respeitando dignidade e consentimento.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus conhece a chegada de sua hora e o narrador destaca a continuidade de seu amor pelos seus.",
+            "interpretation": "A despedida não indica abandono: o amor sustenta a passagem para a entrega e volta ao Pai.",
+            "limit": "A expressão não significa que sofrimento seja prova necessária do amor humano."
+          },
+          {
+            "verse": 2,
+            "observation": "A ceia ocorre quando Judas já está envolvido no plano de trair Jesus, sob influência do diabo.",
+            "interpretation": "A proximidade exterior do traidor contrasta com a fidelidade amorosa do Mestre e mostra o conflito espiritual que atravessa a cena.",
+            "limit": "A influência maligna não desculpa a escolha humana."
+          },
+          {
+            "verse": 3,
+            "observation": "O narrador afirma que Jesus conhece a autoridade recebida, sua procedência de Deus e seu destino.",
+            "interpretation": "A lavagem nasce de uma consciência segura de identidade e missão, não da ausência de autoridade.",
+            "limit": "O texto não implica que o Filho seja inferior em essência."
+          },
+          {
+            "verse": 4,
+            "observation": "Jesus deixa a mesa, retira a capa e prepara a toalha para trabalhar.",
+            "interpretation": "A sequência concreta torna perceptível a decisão voluntária do Mestre de aproximar-se dos discípulos de modo humilde.",
+            "limit": "Não se pode deduzir uma norma de vestuário litúrgico desses gestos."
+          },
+          {
+            "verse": 5,
+            "observation": "Jesus prepara água, lava os pés e enxuga cada um com a toalha.",
+            "interpretation": "Seu serviço tem forma material e pessoal: amor não é apenas declaração, mas ação que alcança a necessidade de quem está à mesa.",
+            "limit": "O gesto não obriga alguém a tolerar exploração."
+          },
+          {
+            "verse": 6,
+            "observation": "Pedro pergunta, admirado, se o próprio Senhor lavará seus pés.",
+            "interpretation": "A reação revela dificuldade em conciliar a posição do Mestre com o lugar de quem serve; Pedro precisa aprender a acolher esse amor.",
+            "limit": "A pergunta não prova que Pedro rejeitasse Jesus como Senhor."
+          },
+          {
+            "verse": 7,
+            "observation": "Jesus distingue a incompreensão presente de Pedro da compreensão futura.",
+            "interpretation": "O significado do gesto se esclarece no processo da revelação do Filho, não depende de captar tudo imediatamente.",
+            "limit": "Não é promessa de conhecimento completo de todos os mistérios."
+          },
+          {
+            "verse": 8,
+            "observation": "Pedro recusa o gesto; Jesus associa a lavagem feita por ele à participação do discípulo consigo.",
+            "interpretation": "A comunhão depende primariamente de receber a ação do Senhor e não da autossuficiência ou da pretensão de merecer cuidado.",
+            "limit": "Não demonstra que o rito por si salve."
+          },
+          {
+            "verse": 9,
+            "observation": "Pedro passa a pedir lavagem mais extensa, incluindo cabeça e mãos.",
+            "interpretation": "O zelo por pertencer a Jesus é real, mas Pedro ainda tenta definir a medida da ação do próprio Mestre.",
+            "limit": "O pedido não institui uma segunda cerimônia obrigatória."
+          },
+          {
+            "verse": 10,
+            "observation": "Jesus distingue banho completo de lavagem dos pés e declara que nem todos estão limpos.",
+            "interpretation": "A distinção aponta para a necessidade de comunhão purificada com Cristo; a exceção mostra que convivência externa não garante integridade espiritual.",
+            "limit": "Evite identificar cada tipo de lavagem com uma etapa sacramental dogmática."
+          },
+          {
+            "verse": 11,
+            "observation": "O narrador explica a exceção pela ciência que Jesus tinha da traição.",
+            "interpretation": "A advertência não é um comentário sobre higiene corporal, mas sinaliza a ruptura de fidelidade dentro do círculo íntimo.",
+            "limit": "Não autoriza presumir culpa de alguém pela aparência."
+          },
+          {
+            "verse": 12,
+            "observation": "Depois de servir, Jesus volta a ocupar a mesa e pergunta se compreenderam o ato.",
+            "interpretation": "O gesto pede interpretação oferecida pelo próprio agente; reconhecer o símbolo é parte da formação dos discípulos.",
+            "limit": "Evite inventar falas ou respostas que o versículo não relata."
+          },
+          {
+            "verse": 13,
+            "observation": "Jesus confirma que é corretamente chamado Mestre e Senhor pelos discípulos.",
+            "interpretation": "Sua posição não desaparece quando serve. O que muda é a compreensão de como a legítima autoridade age.",
+            "limit": "Serviço não significa negar a dignidade ou a identidade do servidor."
+          },
+          {
+            "verse": 14,
+            "observation": "O Senhor deduz de sua lavagem o dever de os discípulos servirem uns aos outros.",
+            "interpretation": "A obrigação é mútua, não um privilégio dos fortes de receber trabalho dos mais frágeis. A comunidade aprende o padrão de Cristo.",
+            "limit": "Não justifica impor serviço corporal sem consentimento."
+          },
+          {
+            "verse": 15,
+            "observation": "Jesus identifica o que fez como exemplo a ser seguido.",
+            "interpretation": "A imitação recebe orientação concreta da iniciativa do Mestre e exige disposição prática para cuidar dos outros.",
+            "limit": "Não deve substituir o fundamento salvador da entrega de Jesus."
+          },
+          {
+            "verse": 16,
+            "observation": "Jesus compara a posição do servo e do mensageiro com a de quem tem autoridade sobre eles.",
+            "interpretation": "O enviado não se põe acima da lição dada por seu Senhor; a missão impede orgulho que despreze tarefas humildes.",
+            "limit": "O provérbio não legitima escravidão, exploração ou violência."
+          },
+          {
+            "verse": 17,
+            "observation": "Jesus associa felicidade à prática daquilo que os discípulos já conhecem.",
+            "interpretation": "A aprendizagem não está completa sem obediência concreta; saber sobre o serviço não equivale a servir.",
+            "limit": "Não se trata de garantia automática de conforto ou sucesso."
+          },
+          {
+            "verse": 18,
+            "observation": "Jesus afirma conhecer sua escolha e evoca a Escritura sobre a traição de um companheiro de mesa.",
+            "interpretation": "A dor da deslealdade ganha enquadramento nas Escrituras sem que a pessoa que trai seja inocentada ou a intimidade desprezada.",
+            "limit": "Não use a profecia para culpar coletivamente os judeus."
+          },
+          {
+            "verse": 19,
+            "observation": "Jesus anuncia previamente o acontecimento com a finalidade de fortalecer a fé posterior.",
+            "interpretation": "A traição não surpreende o Senhor nem destrói sua identidade; o anúncio prepara os discípulos para interpretar a crise.",
+            "limit": "Conhecimento prévio não é, por si, determinação coercitiva."
+          },
+          {
+            "verse": 20,
+            "observation": "Jesus liga receber seus enviados a receber a ele e ao Pai que o enviou.",
+            "interpretation": "A missão comunica a mensagem e a presença representativa do Senhor, não os interesses particulares de um líder.",
+            "limit": "Tal representação não torna nenhum mensageiro humano infalível."
+          },
+          {
+            "verse": 21,
+            "observation": "Jesus manifesta tristeza profunda e anuncia a traição por um dos discípulos.",
+            "interpretation": "Conhecimento divino da missão e dor humana verdadeira convivem no Filho encarnado; a deslealdade não se torna emocionalmente indiferente.",
+            "limit": "Tristeza não constitui evidência de fé deficiente."
+          },
+          {
+            "verse": 22,
+            "observation": "Os discípulos trocam olhares, sem saber a quem Jesus se refere.",
+            "interpretation": "A perplexidade mostra que a traição não era conhecida pelo grupo como um fato óbvio; o discernimento deles é limitado.",
+            "limit": "Não é autorização para suspeitar de todos os membros de uma comunidade."
+          },
+          {
+            "verse": 23,
+            "observation": "O narrador identifica um discípulo amado junto de Jesus à mesa.",
+            "interpretation": "A descrição introduz uma testemunha próxima, capaz de perguntar ao Mestre no curso da cena íntima.",
+            "limit": "Este verso isolado não nomeia esse discípulo."
+          },
+          {
+            "verse": 24,
+            "observation": "Pedro sinaliza ao discípulo próximo para fazer a pergunta.",
+            "interpretation": "O acesso à conversa não se dá por disputa de posição; Pedro recorre ao companheiro para compreender uma fala difícil.",
+            "limit": "Não imponha uma hierarquia espiritual a partir desse arranjo à mesa."
+          },
+          {
+            "verse": 25,
+            "observation": "O discípulo amado aproxima-se e pergunta a Jesus quem é o traidor.",
+            "interpretation": "A pergunta nasce da advertência do Senhor e mantém o foco no que ele pode esclarecer, sem fornecer acusação própria.",
+            "limit": "Não autoriza investigação invasiva da vida de outros."
+          },
+          {
+            "verse": 26,
+            "observation": "Jesus anuncia o sinal do alimento molhado e o entrega a Judas Iscariotes.",
+            "interpretation": "O gesto na mesa identifica uma pessoa específica em contraste com a incerteza dos demais; a traição vem do círculo íntimo.",
+            "limit": "Não atribua ao pedaço de pão poder de causar traição."
+          },
+          {
+            "verse": 27,
+            "observation": "O narrador associa a entrada de Satanás à ação de Judas e Jesus ordena que faça depressa o que fará.",
+            "interpretation": "A oposição malignamente orientada entra em sua fase decisiva; apesar disso, Jesus permanece consciente da paixão que se aproxima.",
+            "limit": "O imperativo não é aprovação moral da traição."
+          },
+          {
+            "verse": 28,
+            "observation": "Os outros comensais não entendem o sentido da fala dirigida a Judas.",
+            "interpretation": "A confusão dos discípulos explica por que não reagem como se a traição estivesse publicamente esclarecida para todos.",
+            "limit": "O texto não permite acusá-los de cumplicidade consciente."
+          },
+          {
+            "verse": 29,
+            "observation": "Alguns imaginam tarefas de compra ou auxílio a pobres devido à responsabilidade financeira de Judas.",
+            "interpretation": "O detalhe evidencia uma interpretação cotidiana plausível para a saída, enquanto a intenção real permanece escondida do grupo.",
+            "limit": "Não afirma que Judas estivesse efetivamente prestando auxílio."
+          },
+          {
+            "verse": 30,
+            "observation": "Judas recebe o pão, sai e desaparece na noite.",
+            "interpretation": "A indicação temporal acompanha a ruptura dramática da comunhão da mesa e prepara a transição para a paixão; pode sugerir, literariamente, o contraste com a luz.",
+            "limit": "Não conclua que todo acontecimento noturno simbolize mal."
+          },
+          {
+            "verse": 31,
+            "observation": "Depois da saída, Jesus declara chegada a hora da glória do Filho do Homem e de Deus nele.",
+            "interpretation": "A sequência narrativa associa a glória à entrega que se aproxima, em vez de tratar a traição como derrota definitiva da missão.",
+            "limit": "Dor ou violência humana não se tornam gloriosas por si mesmas."
+          },
+          {
+            "verse": 32,
+            "observation": "Jesus afirma a glorificação recíproca de Deus e do Filho e sua proximidade.",
+            "interpretation": "A relação revela unidade de propósito entre Pai e Filho na obra salvadora; a honra divina não é competição entre eles.",
+            "limit": "O texto não confunde as pessoas divinas nem fixa um calendário detalhado."
+          },
+          {
+            "verse": 33,
+            "observation": "Jesus fala afetuosamente aos discípulos da breve presença restante e do lugar ainda inacessível a eles.",
+            "interpretation": "Sua partida cria uma situação nova para a comunidade; a obra que está prestes a cumprir não pode ser substituída pela iniciativa imediata deles.",
+            "limit": "Não constitui uma proibição permanente de segui-lo."
+          },
+          {
+            "verse": 34,
+            "observation": "Jesus ordena amar uns aos outros segundo a forma como ele os amou.",
+            "interpretation": "O amor anterior de Cristo estabelece a medida e a motivação da comunhão que subsiste após sua partida; a exigência é mais profunda que mera cordialidade.",
+            "limit": "Não ensina que a comunidade deva silenciar denúncias de abuso."
+          },
+          {
+            "verse": 35,
+            "observation": "O amor mútuo é apresentado como sinal reconhecível do discipulado diante do mundo.",
+            "interpretation": "A identidade professada de discípulo encontra uma expressão comunitária observável, que serve de testemunho ao caráter de Jesus.",
+            "limit": "Não reduz salvação a reputação social ou a demonstrações públicas."
+          },
+          {
+            "verse": 36,
+            "observation": "Pedro pergunta para onde Jesus vai e recebe a promessa de segui-lo mais tarde.",
+            "interpretation": "A sequência distingue a missão singular do Senhor naquela hora da futura trajetória do discípulo; seu desejo de acompanhamento não determina o momento.",
+            "limit": "Não indica por si o modo ou a data da morte de Pedro."
+          },
+          {
+            "verse": 37,
+            "observation": "Pedro insiste em acompanhar Jesus agora e declara-se disposto a morrer por ele.",
+            "interpretation": "A sinceridade da intenção contrasta com a fragilidade que ainda desconhece; fervor declarado não é garantia de fidelidade futura.",
+            "limit": "Não devemos afirmar que toda dedicação verbal seja necessariamente falsa."
+          },
+          {
+            "verse": 38,
+            "observation": "Jesus responde à promessa de Pedro antecipando três negações antes do canto do galo.",
+            "interpretation": "O Senhor conhece o discípulo melhor que este conhece a si próprio; a advertência desarma confiança exclusiva em capacidade pessoal.",
+            "limit": "Não autoriza concluir, deste anúncio isolado, que toda falha seja definitiva."
+          }
+        ]
+      }
+    }
+  }
+]
