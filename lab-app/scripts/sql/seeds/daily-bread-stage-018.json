@@ -1,0 +1,1528 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 32,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco, tradicionalmente associado a Moisés; o narrador não se identifica neste capítulo.",
+        "audience": "Israel guarda a memória da trajetória de seu ancestral; a Igreja lê essa história no conjunto das promessas bíblicas.",
+        "genre": "Narrativa patriarcal de retorno, oração e encontro misterioso",
+        "setting": "Após separar-se de Labão, Jacó aproxima-se do irmão cuja ira motivara sua fuga. O caminho inclui Maanaim e a passagem do Jaboque, antes do encontro com Esaú."
+      },
+      "exegesis": {
+        "structure": "1–2: anjos e acampamento; 3–8: notícias e medo; 9–12: oração; 13–23: presentes e travessia; 24–32: luta, bênção e transformação.",
+        "terms": [
+          {
+            "term": "Maanaim",
+            "explanation": "Nome associado ao reconhecimento do acampamento de Deus, em contraste com a vulnerabilidade do grupo de Jacó."
+          },
+          {
+            "term": "Bondade e fidelidade",
+            "explanation": "Na oração, Jacó admite que o cuidado divino recebido não resulta de merecimento pessoal."
+          },
+          {
+            "term": "Israel",
+            "explanation": "Novo nome relacionado pelo relato à luta de Jacó com Deus e os homens; marca sua identidade na história da família."
+          },
+          {
+            "term": "Peniel",
+            "explanation": "Nome explicado por Jacó como lugar de encontro com Deus face a face, do qual saiu vivo."
+          }
+        ]
+      },
+      "theology": "A fidelidade do Senhor antecede a resposta de Jacó. O patriarca ora, age e suplica a bênção, mas não controla o Deus que o encontra. A graça chama a uma resposta humilde e perseverante; a fraqueza não invalida a promessa divina.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 28,
+          "start": 13,
+          "end": 15,
+          "explanation": "A promessa de presença e retorno em Betel fundamenta a oração de Jacó."
+        },
+        {
+          "book_id": 28,
+          "chapter": 12,
+          "start": 3,
+          "end": 5,
+          "explanation": "O profeta retoma a luta e a súplica pela bênção, destacando a identidade do Senhor."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 21,
+          "end": 21,
+          "explanation": "A fé de Jacó na velhice continua expressa em bênção e adoração."
+        },
+        {
+          "book_id": 47,
+          "chapter": 12,
+          "start": 7,
+          "end": 10,
+          "explanation": "A experiência de Paulo oferece analogia da dependência da graça na fraqueza, sem identificar as duas feridas."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário IVP de contexto histórico em Gênesis 32, para investigar costumes de viagem, presentes e relações entre famílias no antigo Oriente Próximo."
+        }
+      ],
+      "reflection": "Antes de enfrentar o irmão, Jacó reconhece sua necessidade de Deus. Uma fé madura não esconde o medo nem substitui os passos responsáveis por palavras de segurança.",
+      "tension": "O homem que alcançou bênçãos mediante engano no passado agora suplica por favor que não merece. O encontro termina com bênção e uma marca de fragilidade.",
+      "learning": "A promessa divina não anula responsabilidade humana. Na perspectiva arminiana, a graça antecedente possibilita confiança e resposta, sem converter oração em poder sobre Deus.",
+      "applications": [
+        "Nomeie diante do Senhor um temor real e busque apoio prudente, sem confundir ansiedade com falta de fé.",
+        "Se houver um conflito pelo qual você tem responsabilidade, prepare uma reparação honesta, respeitando a liberdade e a segurança da outra pessoa.",
+        "Lembre-se de uma ocasião em que recebeu cuidado não merecido e agradeça sem transformar a experiência em exigência para outros."
+      ],
+      "prayer": "Senhor, dá-nos humildade para reconhecer tua bondade e coragem para enfrentar responsabilidades. Sustenta-nos quando sentimos medo e ensina-nos a depender de ti sem pretender controlar tua vontade.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:32",
+        "edition": "ONBV",
+        "thesis": "O Senhor acompanha Jacó no retorno e o encontra em sua vulnerabilidade, tornando a bênção ocasião de uma identidade transformada.",
+        "summary": "Jacó vê mensageiros celestiais e envia seus próprios mensageiros a Esaú. A chegada de quatrocentos homens o assusta; ele divide a caravana, faz uma oração de dependência e prepara presentes. À noite, após a travessia, luta sozinho com um personagem misterioso. Recebe o nome Israel, é abençoado e sai mancando, reconhecendo a gravidade do encontro com Deus.",
+        "reading_method": "Compare o que Jacó diz sobre os próprios recursos com o que confessa na oração; observe a luta, o pedido de bênção e as consequências, sem apagar o mistério do relato.",
+        "movements": [
+          {
+            "title": "Deus no caminho",
+            "start": 1,
+            "end": 2,
+            "explanation": "A aparição dos anjos precede a notícia ameaçadora e atesta que Jacó não está abandonado."
+          },
+          {
+            "title": "A aproximação de Esaú",
+            "start": 3,
+            "end": 8,
+            "explanation": "Os mensageiros informam a aproximação do irmão e Jacó reage com temor e medidas de proteção."
+          },
+          {
+            "title": "Oração e preparação",
+            "start": 9,
+            "end": 21,
+            "explanation": "Jacó recorda a promessa e admite sua indignidade; depois envia presentes cuidadosamente organizados."
+          },
+          {
+            "title": "A noite decisiva",
+            "start": 22,
+            "end": 32,
+            "explanation": "O patriarca fica só após a travessia, luta, recebe bênção e um novo nome, e conserva a marca física do encontro."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "O acampamento divino é reconhecido antes de o perigo ser comunicado."
+          },
+          {
+            "verse": 10,
+            "insight": "Jacó contrasta o cajado da partida com as caravanas do retorno e atribui o cuidado ao Senhor."
+          },
+          {
+            "verse": 25,
+            "insight": "O toque na articulação mostra que a força do personagem não se reduz à luta corporal ordinária."
+          },
+          {
+            "verse": 28,
+            "insight": "O novo nome inscreve a experiência na identidade de Jacó."
+          },
+          {
+            "verse": 31,
+            "insight": "A bênção não elimina a fragilidade física com que Jacó continua a viagem."
+          }
+        ],
+        "biblical_theology": "Gênesis 28 apresenta a promessa que sustenta a oração. Oseias 12 revisita o encontro com linguagem de luta e súplica. Hebreus 11 inclui Jacó entre as testemunhas da fé; a graça na fraqueza, ensinada em 2 Coríntios 12, oferece uma analogia espiritual, não equivalência física.",
+        "doctrines": [
+          {
+            "title": "Graça",
+            "verse": 10,
+            "teaching": "A bondade e a fidelidade de Deus são confessadas por Jacó como favor imerecido, que antecede sua resposta.",
+            "limit": "Não significa que todo patrimônio seja sinal infalível de aprovação divina."
+          },
+          {
+            "title": "Perseverança",
+            "verse": 26,
+            "teaching": "Jacó não abandona o pedido de bênção embora esteja ferido, expressando dependência do doador.",
+            "limit": "A oração não obriga Deus a agir de acordo com as expectativas humanas."
+          },
+          {
+            "title": "Identidade",
+            "verse": 28,
+            "teaching": "O nome Israel liga a história do ancestral à experiência singular da luta e da bênção divina.",
+            "limit": "Não torna automaticamente todo encontro difícil uma mudança de nome ou vocação."
+          }
+        ],
+        "interpretive_care": "O relato conserva mistério quanto à identidade e ao modo da luta. Jacó a entende como encontro com Deus e Oseias menciona o Anjo; não é preciso determinar uma identificação cristológica conclusiva. Não use o deslocamento da coxa para legitimar violência, automutilação ou condenação de pessoas com deficiência.",
+        "questions": [
+          "Como o reconhecimento da graça em 32:10 transforma a maneira de pedir ajuda?",
+          "De que forma oração e prudência aparecem juntas no retorno de Jacó?",
+          "O que significa receber bênção e continuar mancando no caminho?"
+        ],
+        "exercise": "Escreva uma oração que recorde uma promessa bíblica em seu contexto, nomeie uma necessidade real e aponte um passo responsável que você pode tomar hoje.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jacó prossegue e encontra anjos de Deus.",
+            "interpretation": "A companhia celestial surge no caminho concreto da obediência, antes de Jacó saber o que enfrentará.",
+            "limit": "Não promete aparições visíveis aos viajantes."
+          },
+          {
+            "verse": 2,
+            "observation": "Jacó reconhece a presença divina e nomeia Maanaim.",
+            "interpretation": "A memória do lugar passa a testemunhar que o patriarca não depende apenas de sua caravana para estar acompanhado.",
+            "limit": "Não confere poder mágico ao lugar."
+          },
+          {
+            "verse": 3,
+            "observation": "Mensageiros de Jacó vão ao território de Seir.",
+            "interpretation": "Ele procura o irmão antes de chegar, buscando contato em uma situação de conflito antigo que ainda o afeta.",
+            "limit": "Não exige contato inseguro com agressores."
+          },
+          {
+            "verse": 4,
+            "observation": "A mensagem recorda a permanência junto de Labão.",
+            "interpretation": "A expressão de serviço e a notícia da peregrinação apresentam Jacó sem reivindicação imediata de autoridade sobre Esaú.",
+            "limit": "Não apaga a história do engano."
+          },
+          {
+            "verse": 5,
+            "observation": "Jacó informa seus bens e pede acolhida amistosa.",
+            "interpretation": "O patrimônio é apresentado no contexto de um pedido de boa recepção, não como reivindicação de superioridade pela bênção paterna.",
+            "limit": "Riqueza não prova reconciliação."
+          },
+          {
+            "verse": 6,
+            "observation": "A resposta informa quatrocentos homens com Esaú.",
+            "interpretation": "O número intensifica o suspense, pois Jacó desconhece a intenção atual do irmão ofendido e teme sua força.",
+            "limit": "Não declara ataque já decidido."
+          },
+          {
+            "verse": 7,
+            "observation": "Jacó sente medo e divide pessoas e rebanhos.",
+            "interpretation": "O narrador mostra uma reação humana realista diante de perigo possível; o medo coexiste com a lembrança da promessa divina.",
+            "limit": "Não qualifica temor como abandono da fé."
+          },
+          {
+            "verse": 8,
+            "observation": "Jacó deseja preservar ao menos um grupo.",
+            "interpretation": "O plano revela que ele não domina o futuro e tenta limitar perdas caso o encontro resulte em agressão.",
+            "limit": "Não recomenda sacrificar um grupo pelo outro."
+          },
+          {
+            "verse": 9,
+            "observation": "Jacó invoca o Deus de seus antepassados.",
+            "interpretation": "Sua oração se ancora na palavra do próprio Senhor acerca do retorno, ligando necessidade presente à história da aliança.",
+            "limit": "Não autoriza promessas fora do contexto."
+          },
+          {
+            "verse": 10,
+            "observation": "Jacó confessa que não merece tamanha bondade.",
+            "interpretation": "A memória do cajado e das duas caravanas evidencia a distância entre seus méritos e a fidelidade que recebeu de Deus.",
+            "limit": "Prosperidade não é prêmio universal."
+          },
+          {
+            "verse": 11,
+            "observation": "Jacó pede livramento para si e sua família.",
+            "interpretation": "Ele apresenta explicitamente o medo em vez de escondê-lo, e considera a vulnerabilidade das mulheres e crianças.",
+            "limit": "Não obriga vítimas a enfrentar riscos."
+          },
+          {
+            "verse": 12,
+            "observation": "A oração volta à promessa de descendência.",
+            "interpretation": "Jacó apresenta a palavra divina como fundamento da esperança quando sua própria capacidade parece insuficiente para o retorno.",
+            "limit": "Não transforma promessa em coerção."
+          },
+          {
+            "verse": 13,
+            "observation": "Jacó prepara um presente durante a noite.",
+            "interpretation": "A oração é seguida de ação concreta em favor de uma possível aproximação com o irmão prejudicado no passado.",
+            "limit": "Não compra perdão obrigatório."
+          },
+          {
+            "verse": 14,
+            "observation": "Cabras, bodes, ovelhas e carneiros compõem a dádiva.",
+            "interpretation": "A quantidade mostra que a tentativa de apaziguamento envolve custo real para aquele que acumulou bens no exterior.",
+            "limit": "Não prescreve valores para reparação."
+          },
+          {
+            "verse": 15,
+            "observation": "Camelos, bovinos e jumentos ampliam o presente.",
+            "interpretation": "A diversidade de animais revela a expressão material da disposição de Jacó em tornar possível uma recepção favorável.",
+            "limit": "Não define preço para a paz."
+          },
+          {
+            "verse": 16,
+            "observation": "Servos conduzem rebanhos com intervalos.",
+            "interpretation": "A organização do percurso mostra que Jacó elabora uma estratégia humana para enfrentar a incerteza que reconheceu em oração.",
+            "limit": "Não é método espiritual infalível."
+          },
+          {
+            "verse": 17,
+            "observation": "O primeiro guia recebe instruções para responder.",
+            "interpretation": "Jacó antecipa perguntas sobre destino e propriedade, buscando transmitir uma mensagem inteligível na chegada ao irmão.",
+            "limit": "Não aprova manipular pessoas."
+          },
+          {
+            "verse": 18,
+            "observation": "A resposta identifica Jacó como servo e Esaú como senhor.",
+            "interpretation": "Os termos de respeito procuram reduzir a tensão de uma relação marcada pela disputa de precedência entre irmãos.",
+            "limit": "Não exige submissão abusiva."
+          },
+          {
+            "verse": 19,
+            "observation": "Todos os guias recebem a mesma orientação.",
+            "interpretation": "A mensagem repetida dá unidade à tentativa de aproximação e não deixa cada enviado improvisar o sentido do presente.",
+            "limit": "Não torna coerção legítima."
+          },
+          {
+            "verse": 20,
+            "observation": "Jacó espera acalmar Esaú antes de encontrá-lo.",
+            "interpretation": "A expressão de possibilidade mostra que ele não tem garantia de sucesso: presentes podem abrir caminho, mas não decidir o coração alheio.",
+            "limit": "Não confunde favor com compra."
+          },
+          {
+            "verse": 21,
+            "observation": "Os presentes seguem e Jacó fica no acampamento.",
+            "interpretation": "A separação entre a caravana enviada e o patriarca prepara a noite em que sua própria fragilidade ficará evidente.",
+            "limit": "Não impõe isolamento como ritual."
+          },
+          {
+            "verse": 22,
+            "observation": "Jacó conduz sua família pela passagem Jaboque.",
+            "interpretation": "A travessia noturna desloca o foco para a proteção e deslocamento dos seus antes do encontro solitário relatado a seguir.",
+            "limit": "Não redefine a geografia do rio."
+          },
+          {
+            "verse": 23,
+            "observation": "Pessoas e bens já atravessaram o ribeiro.",
+            "interpretation": "Depois de providenciar a passagem do que possuía, Jacó permanece sem o apoio imediato de sua comitiva.",
+            "limit": "Não idealiza privação deliberada."
+          },
+          {
+            "verse": 24,
+            "observation": "Sozinho, Jacó luta com um homem até o amanhecer.",
+            "interpretation": "A figura é apresentada sem identificação inicial, fazendo o leitor acompanhar o mistério que o próprio Jacó experimenta.",
+            "limit": "Não define toda luta como sobrenatural."
+          },
+          {
+            "verse": 25,
+            "observation": "O homem toca a coxa de Jacó e a desloca.",
+            "interpretation": "A lesão por um toque evidencia que a vitória de Jacó não pode ser entendida como domínio autônomo da força divina.",
+            "limit": "Não prova impotência de Deus."
+          },
+          {
+            "verse": 26,
+            "observation": "Jacó recusa despedir-se sem receber bênção.",
+            "interpretation": "Mesmo ferido, sua perseverança se volta ao favor daquele com quem luta, não à mera superioridade física.",
+            "limit": "Não ensina a forçar Deus."
+          },
+          {
+            "verse": 27,
+            "observation": "O homem pergunta o nome e Jacó responde.",
+            "interpretation": "O reconhecimento da identidade prepara o novo nome, deslocando a cena da resistência corporal para aquilo que Jacó se torna.",
+            "limit": "Não pressupõe ignorância divina."
+          },
+          {
+            "verse": 28,
+            "observation": "O nome Israel é anunciado em lugar de Jacó.",
+            "interpretation": "A interpretação do nome no próprio relato associa sua identidade à luta com Deus e homens e à experiência de prevalecer.",
+            "limit": "Não encerra todo conflito futuro."
+          },
+          {
+            "verse": 29,
+            "observation": "Jacó pergunta o nome do homem e recebe bênção.",
+            "interpretation": "A resposta em forma de pergunta preserva o mistério do encontro e a bênção é concedida sem satisfazer toda curiosidade.",
+            "limit": "Não legitima especulação sem base."
+          },
+          {
+            "verse": 30,
+            "observation": "Jacó chama o lugar Peniel por ter sobrevivido.",
+            "interpretation": "Sua própria interpretação reconhece no encontro a presença de Deus e considera a preservação da vida motivo de espanto.",
+            "limit": "Não afirma visão exaustiva de Deus."
+          },
+          {
+            "verse": 31,
+            "observation": "O sol nasce e Jacó segue mancando.",
+            "interpretation": "A alvorada reúne recomeço e vulnerabilidade; receber bênção não significa sair ileso ou plenamente autossuficiente da experiência.",
+            "limit": "Deficiência não indica culpa."
+          },
+          {
+            "verse": 32,
+            "observation": "O costume alimentar é relacionado à ferida de Jacó.",
+            "interpretation": "A explicação liga uma prática conhecida dos israelitas à memória corporal do encontro de seu ancestral no caminho.",
+            "limit": "Não impõe regra alimentar à Igreja."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 1,
+    "chapter_number": 33,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco, tradicionalmente associado a Moisés; o narrador não se nomeia neste capítulo.",
+        "audience": "Israel recebe a memória do reencontro entre seus ancestrais; leitores cristãos reconhecem a importância da paz e da gratidão.",
+        "genre": "Narrativa patriarcal de reencontro, negociação e estabelecimento",
+        "setting": "Depois da luta noturna e do recebimento do nome Israel, Jacó se aproxima de Esaú, cuja antiga ameaça havia causado sua partida. A família chega depois a Sucote e Siquém."
+      },
+      "exegesis": {
+        "structure": "1–7: aproximação e abraço; 8–11: aceitação do presente; 12–17: caminhos distintos; 18–20: chegada, compra e altar.",
+        "terms": [
+          {
+            "term": "Inclinação",
+            "explanation": "Gestos corporais de respeito repetidos por Jacó antes do reencontro com seu irmão."
+          },
+          {
+            "term": "Presente",
+            "explanation": "A dádiva previamente enviada é aceita por Esaú depois da insistência de Jacó, indicando acolhimento naquele momento."
+          },
+          {
+            "term": "Face",
+            "explanation": "Jacó compara a recepção favorável do irmão a contemplar a face de Deus, evocando o encontro anterior."
+          },
+          {
+            "term": "El Elohe Israel",
+            "explanation": "Nome dado ao altar no campo adquirido em Siquém; exprime vínculo entre o Deus adorado e Israel."
+          }
+        ]
+      },
+      "theology": "A graça de Deus acompanha o retorno de Jacó e se deixa reconhecer no acolhimento inesperado. A reconciliação envolve iniciativas de humildade e liberdade real entre as pessoas; não é resultado mecânico da riqueza ou da força.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 27,
+          "start": 41,
+          "end": 45,
+          "explanation": "A ameaça de Esaú explica a expectativa de violência diante do reencontro."
+        },
+        {
+          "book_id": 1,
+          "chapter": 32,
+          "start": 9,
+          "end": 12,
+          "explanation": "A oração de Jacó prepara o leitor para reconhecer o livramento no capítulo seguinte."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "A orientação apostólica associa a busca da paz à renúncia da vingança e à prática do bem."
+        },
+        {
+          "book_id": 49,
+          "chapter": 4,
+          "start": 31,
+          "end": 32,
+          "explanation": "O perdão cristão tem seu fundamento na bondade de Deus em Cristo e não em vantagens materiais."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário IVP de contexto histórico em Gênesis 33, para investigar costumes de viagem, presentes e relações entre famílias no antigo Oriente Próximo."
+        }
+      ],
+      "reflection": "Os irmãos que haviam vivido uma separação dolorosa agora choram juntos. A paz pode ser recebida com gratidão sem negar o passado; caminhos distintos podem permanecer após um reencontro favorável.",
+      "tension": "Jacó preparou-se para um possível ataque, mas Esaú o abraça. O risco anterior torna a recepção surpreendente, enquanto o relato evita declarar resolvidos todos os conflitos futuros.",
+      "learning": "A graça chama para a humildade e a responsabilidade. A busca da paz, na tradição arminiana, é uma resposta ao amor de Deus, não um mecanismo que determine a decisão de outras pessoas.",
+      "applications": [
+        "Se for seguro, reconheça um dano que você causou e ofereça reparação sem exigir perdão imediato.",
+        "Respeite o ritmo dos mais vulneráveis em decisões coletivas, em vez de forçar que acompanhem sua velocidade.",
+        "Agradeça a Deus por uma ocasião de acolhimento inesperado e preserve limites saudáveis onde ainda sejam necessários."
+      ],
+      "prayer": "Senhor, ensina-nos a agir com humildade e a não retribuir o mal com o mal. Dá-nos sabedoria para buscar a paz, respeitar os limites do próximo e reconhecer tua graça em nossas relações.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:33",
+        "edition": "ONBV",
+        "thesis": "O reencontro dos irmãos transforma a expectativa de violência em acolhimento e permite a Jacó prosseguir com sua família em gratidão a Deus.",
+        "summary": "Jacó organiza sua família e aproxima-se de Esaú com repetidos gestos de respeito. Em vez de atacar, Esaú o abraça e ambos choram. O presente oferecido é aceito depois de uma conversa. Jacó declina a companhia e segue em ritmo próprio, estabelecendo-se primeiro em Sucote e depois junto a Siquém, onde adquire um campo e constrói um altar.",
+        "reading_method": "Leia junto com Gênesis 27 e 32. Observe a oposição entre a ameaça antiga e o abraço presente, o diálogo sobre o presente e a decisão de seguir por caminhos distintos.",
+        "movements": [
+          {
+            "title": "O reencontro",
+            "start": 1,
+            "end": 7,
+            "explanation": "A aproximação organizada por Jacó termina em abraço inesperado e apresentação de seus familiares."
+          },
+          {
+            "title": "Dádiva e aceitação",
+            "start": 8,
+            "end": 11,
+            "explanation": "Esaú pergunta a intenção dos presentes; a conversa termina com a aceitação da dádiva."
+          },
+          {
+            "title": "Ritmos e destinos",
+            "start": 12,
+            "end": 17,
+            "explanation": "Os irmãos propõem formas de continuar a viagem e acabam seguindo por itinerários distintos."
+          },
+          {
+            "title": "Chegada e altar",
+            "start": 18,
+            "end": 20,
+            "explanation": "Jacó chega a Canaã, adquire mediante pagamento o campo de seu acampamento e dedica um altar."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "Jacó vai à frente da família e assume a aproximação do irmão."
+          },
+          {
+            "verse": 4,
+            "insight": "O abraço de Esaú contrasta diretamente com a ameaça antiga e o medo de Jacó."
+          },
+          {
+            "verse": 10,
+            "insight": "A comparação com a face de Deus evoca Peniel sem igualar Esaú ao Senhor."
+          },
+          {
+            "verse": 13,
+            "insight": "O ritmo das crianças e dos animais é apresentado como razão para não acompanhar Esaú."
+          },
+          {
+            "verse": 20,
+            "insight": "A jornada de volta culmina no reconhecimento cultual do Deus de Israel."
+          }
+        ],
+        "biblical_theology": "A antiga ameaça de Gênesis 27 e a oração de Gênesis 32 conferem relevo ao abraço. Romanos 12 ensina a renúncia da vingança e busca da paz quando possível; Efésios 4 fundamenta o perdão no que Deus fez em Cristo. Essas conexões não exigem proximidade física com quem continua oferecendo perigo.",
+        "doctrines": [
+          {
+            "title": "Providência",
+            "verse": 4,
+            "teaching": "O acolhimento inesperado oferece a Jacó um desfecho favorável ao livramento que solicitara em oração.",
+            "limit": "Não promete que todo conflito terminará de modo semelhante."
+          },
+          {
+            "title": "Reconciliação",
+            "verse": 11,
+            "teaching": "O diálogo e o presente aceito testemunham abertura à convivência pacífica depois da hostilidade anterior.",
+            "limit": "Reparação não compra a liberdade alheia nem elimina consequências."
+          },
+          {
+            "title": "Gratidão",
+            "verse": 20,
+            "teaching": "O altar identifica o Deus adorado como Deus de Israel e relaciona a chegada ao reconhecimento da fidelidade divina.",
+            "limit": "Não transforma aquisição de terras ou objetos em prova de fé."
+          }
+        ],
+        "interpretive_care": "O abraço é uma reconciliação narrada neste episódio, não certificado de segurança para toda relação. Perdão não exige restaurar confiança sem evidências nem abandonar responsabilidades legais e limites. O relato da composição familiar não aprova favoritismo, poligamia ou servidão.",
+        "questions": [
+          "Como o abraço de Esaú modifica as expectativas do leitor após o capítulo anterior?",
+          "Qual é a diferença entre oferecer reparação e tentar comprar acolhimento?",
+          "Como respeitar a vulnerabilidade dos outros pode contribuir para a paz nas relações?"
+        ],
+        "exercise": "Leia Romanos 12:17–21 e identifique uma maneira de praticar o bem sem negar injustiças. Se houver risco no contato, busque orientação e estabeleça limites responsáveis.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jacó vê Esaú e os quatrocentos homens.",
+            "interpretation": "O suspense do capítulo anterior chega ao encontro concreto, quando a família é organizada diante da aproximação do irmão.",
+            "limit": "O número não demonstra intenção hostil."
+          },
+          {
+            "verse": 2,
+            "observation": "Jacó ordena os grupos da família em sequência.",
+            "interpretation": "A diferença de posição evidencia uma hierarquia familiar que pode refletir prioridades desiguais, sem que o narrador justifique o arranjo.",
+            "limit": "Não legitima favoritismo entre filhos."
+          },
+          {
+            "verse": 3,
+            "observation": "Jacó vai à frente e inclina-se sete vezes.",
+            "interpretation": "Ao se apresentar primeiro, Jacó assume a abordagem pessoal do irmão e expressa respeito pela repetição dos gestos.",
+            "limit": "Não prescreve número ritual obrigatório."
+          },
+          {
+            "verse": 4,
+            "observation": "Esaú corre, abraça e beija Jacó.",
+            "interpretation": "A resposta afetuosa inverte a expectativa de violência; o choro compartilhado dá expressão humana ao reencontro dos irmãos.",
+            "limit": "Não prova reconciliação universal."
+          },
+          {
+            "verse": 5,
+            "observation": "Esaú pergunta pelas mulheres e crianças.",
+            "interpretation": "Jacó identifica os filhos como resultado da bondade de Deus e apresenta sua família em vez de apenas seus bens.",
+            "limit": "Fertilidade não mede valor pessoal."
+          },
+          {
+            "verse": 6,
+            "observation": "Servas e filhos aproximam-se e se inclinam.",
+            "interpretation": "A família participa da recepção, e o relato inclui pessoas de posições sociais distintas na apresentação a Esaú.",
+            "limit": "Não aprova o sistema de servidão."
+          },
+          {
+            "verse": 7,
+            "observation": "Lia, filhos, Raquel e José se apresentam.",
+            "interpretation": "A aproximação completa a apresentação da família na ordem definida antes do reencontro e inclui os demais grupos no gesto de respeito.",
+            "limit": "Não estabelece modelo familiar normativo."
+          },
+          {
+            "verse": 8,
+            "observation": "Esaú pergunta a intenção dos rebanhos.",
+            "interpretation": "A explicação de Jacó torna explícito o objetivo do presente: obter recepção favorável em meio à tensão anteriormente temida.",
+            "limit": "Não obriga o outro a perdoar."
+          },
+          {
+            "verse": 9,
+            "observation": "Esaú recusa inicialmente os bens oferecidos.",
+            "interpretation": "Ao dizer que possui riquezas suficientes, Esaú dirige-se a Jacó como irmão, mostrando que sua recepção não depende da necessidade material.",
+            "limit": "Não torna riqueza condição de paz."
+          },
+          {
+            "verse": 10,
+            "observation": "Jacó compara o rosto de Esaú à face de Deus.",
+            "interpretation": "A comparação valoriza a acolhida inesperada e evoca o encontro de Peniel, sem atribuir natureza divina ao irmão.",
+            "limit": "Não identifica Esaú com Deus."
+          },
+          {
+            "verse": 11,
+            "observation": "Jacó insiste na aceitação da dádiva.",
+            "interpretation": "A generosidade divina confessada por Jacó fundamenta sua disposição de compartilhar, e Esaú finalmente aceita o gesto de aproximação.",
+            "limit": "Presentes não compram liberdade alheia."
+          },
+          {
+            "verse": 12,
+            "observation": "Esaú propõe seguir viagem com Jacó.",
+            "interpretation": "A oferta de companhia amplia a expressão de acolhimento e permite que Jacó considere o ritmo e as necessidades da comitiva.",
+            "limit": "Não torna companhia obrigatória."
+          },
+          {
+            "verse": 13,
+            "observation": "Jacó ressalta crianças frágeis e animais lactantes.",
+            "interpretation": "A preocupação com a capacidade dos mais vulneráveis apresenta um critério concreto para recusar a pressa em favor do cuidado.",
+            "limit": "Não exige trabalho excessivo."
+          },
+          {
+            "verse": 14,
+            "observation": "Jacó propõe viagem mais lenta rumo a Seir.",
+            "interpretation": "Ele apresenta seu ritmo como dependente das crianças e rebanhos; a sequência narrará destino diferente, sem explicitar os motivos.",
+            "limit": "Não confirma encontro posterior em Seir."
+          },
+          {
+            "verse": 15,
+            "observation": "Esaú oferece deixar alguns homens com Jacó.",
+            "interpretation": "A recusa indica que a boa recepção já satisfaz a necessidade declarada por Jacó, sem exigir proteção adicional do irmão.",
+            "limit": "Não condena a aceitação de ajuda."
+          },
+          {
+            "verse": 16,
+            "observation": "Esaú inicia a viagem de volta para Seir.",
+            "interpretation": "O reencontro termina com caminhos separados, mostrando que proximidade obrigatória não é condição para a paz daquele momento.",
+            "limit": "Não prova novo rompimento."
+          },
+          {
+            "verse": 17,
+            "observation": "Jacó vai a Sucote e constrói abrigos.",
+            "interpretation": "A pausa para casa e animais mostra a necessidade prática de repouso e instalação durante o retorno da família.",
+            "limit": "Não determina duração da estadia."
+          },
+          {
+            "verse": 18,
+            "observation": "Jacó chega são e salvo a Siquém em Canaã.",
+            "interpretation": "A chegada retoma o tema do retorno prometido e permite perceber o livramento em relação ao temor do encontro anterior.",
+            "limit": "Não promete viagens sempre seguras."
+          },
+          {
+            "verse": 19,
+            "observation": "Jacó compra o campo dos filhos de Hamor.",
+            "interpretation": "A aquisição por pagamento registra uma forma concreta de estabelecer seu acampamento sem tomar a propriedade gratuitamente dos habitantes.",
+            "limit": "Não fornece equivalência monetária atual."
+          },
+          {
+            "verse": 20,
+            "observation": "Jacó constrói um altar e lhe dá um nome.",
+            "interpretation": "A dedicação liga o estabelecimento em Canaã ao reconhecimento do Deus de Israel, colocando a gratidão no centro do desfecho.",
+            "limit": "Não torna posse material sinal infalível."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 18,
+    "study": {
+      "literary_context": {
+        "author": "A rubrica não numerada na ONBV atribui a Davi, servo do Senhor, este cântico de livramento dos inimigos e de Saul.",
+        "audience": "Israel, comunidade que recorda no culto o livramento do rei e a fidelidade da aliança.",
+        "genre": "Cântico real de ação de graças, com imagens de teofania e vitória.",
+        "setting": "A rubrica situa o louvor retrospectivo após livramentos de Davi; o poema possui paralelo em 2 Samuel 22, sem indicar a data exata da composição."
+      },
+      "exegesis": {
+        "structure": "1–6: confissão e clamor; 7–19: manifestação e resgate; 20–31: justiça, humildade e confiança; 32–45: auxílio na vitória real; 46–50: louvor entre os povos e fidelidade ao ungido.",
+        "terms": [
+          {
+            "term": "Rocha",
+            "explanation": "Metáfora de segurança e estabilidade cujo referente é o próprio Senhor."
+          },
+          {
+            "term": "Teofania",
+            "explanation": "Manifestação divina retratada poeticamente em imagens da criação agitada, sem descrever a essência física de Deus."
+          },
+          {
+            "term": "Justiça",
+            "explanation": "Integridade afirmada diante da causa e da relação de aliança, não impecabilidade absoluta."
+          },
+          {
+            "term": "Ungido",
+            "explanation": "Rei consagrado para exercer sua vocação sob a aliança divina; a leitura cristã reconhece seu cumprimento maior em Jesus."
+          }
+        ]
+      },
+      "theology": "Deus toma a iniciativa de ouvir, socorrer e sustentar; Davi responde com fidelidade e louvor. A vitória real aponta para a esperança messiânica, mas não autoriza violência pessoal ou nacionalismo religioso.",
+      "connections": [
+        {
+          "book_id": 10,
+          "chapter": 22,
+          "start": 1,
+          "end": 7,
+          "explanation": "O paralelo em Samuel conserva a memória do cântico davídico, suas imagens de refúgio e seu clamor atendido."
+        },
+        {
+          "book_id": 2,
+          "chapter": 15,
+          "start": 1,
+          "end": 6,
+          "explanation": "O cântico do êxodo partilha as imagens de salvação, águas e poder divino que fundamentam o louvor."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "A ética apostólica entrega a vingança ao Senhor e ordena superar o mal pelo bem, limitando aplicações privadas da poesia bélica."
+        },
+        {
+          "book_id": 45,
+          "chapter": 15,
+          "start": 8,
+          "end": 12,
+          "explanation": "Paulo retoma o louvor entre os povos do verso 49 e o relaciona à misericórdia concedida aos gentios por Cristo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para investigar poesia real, imagens de tempestade e a função do rei no antigo Israel."
+        }
+      ],
+      "reflection": "Recordar o cuidado de Deus reorienta a leitura das próprias vitórias: não somos autossuficientes. A esperança permanece válida também quando a adversidade ainda não terminou.",
+      "tension": "A gratidão pela justiça e pelo auxílio divino convive com imagens de conquista militar que precisam ser lidas em seu contexto histórico, não como ordens universais.",
+      "learning": "A graça precede e fortalece a resposta fiel; entregar a justiça a Deus permite agradecer livramentos sem converter inimigos pessoais em alvos de vingança.",
+      "applications": [
+        "Recorde um momento em que recebeu auxílio e ore agradecendo a Deus e reconhecendo o apoio humano recebido.",
+        "Examine sua conduta numa disputa, buscando justiça por meios legítimos e recusando represálias.",
+        "Inclua no louvor pessoas de outras origens e ore pela unidade da comunidade em Cristo."
+      ],
+      "prayer": "Senhor, nossa rocha e refúgio, obrigado por ouvir a aflição e sustentar nossa caminhada. Purifica nossa conduta, livra-nos da soberba e ensina-nos a entregar a justiça a ti, seguindo a misericórdia de Cristo.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:18",
+        "edition": "ONBV",
+        "thesis": "O livramento do rei manifesta a fidelidade do Senhor, fonte da força, da justiça e do louvor que alcança as nações.",
+        "summary": "Davi abre o salmo confessando seu amor pelo Senhor e recorda um clamor em perigo mortal. Segue-se uma descrição poética da intervenção divina em imagens de tempestade e resgate das águas. O rei relaciona sua causa à fidelidade, descreve o auxílio recebido para vencer conflitos e conclui exaltando Deus diante dos povos, confiado na continuidade da bondade prometida à sua descendência.",
+        "reading_method": "Leia a rubrica e acompanhe os movimentos do cântico, distinguindo metáforas, relato de livramento, afirmações de integridade e linguagem da realeza. Compare a conclusão com Romanos 15.",
+        "movements": [
+          {
+            "title": "Refúgio e clamor",
+            "start": 1,
+            "end": 6,
+            "explanation": "A confissão de amor ao Senhor é fundamentada na memória do perigo e no clamor que chegou diante de Deus."
+          },
+          {
+            "title": "Manifestação e resgate",
+            "start": 7,
+            "end": 19,
+            "explanation": "O poder do Criador é figurado numa tempestade majestosa, culminando no gesto pessoal de retirar o rei do perigo."
+          },
+          {
+            "title": "Justiça e confiança",
+            "start": 20,
+            "end": 31,
+            "explanation": "O rei afirma integridade, contrasta humildade e soberba e reconhece o Senhor como único fundamento de sua segurança."
+          },
+          {
+            "title": "Auxílio na vitória real",
+            "start": 32,
+            "end": 45,
+            "explanation": "A força, os caminhos e as vitórias do rei são atribuídos ao Senhor no contexto particular dos conflitos de Israel."
+          },
+          {
+            "title": "Louvor ao Deus vivo",
+            "start": 46,
+            "end": 50,
+            "explanation": "O cântico retorna à imagem da rocha e se abre ao louvor entre os povos e à bondade para com a linhagem real."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 6,
+            "insight": "A oração precede a descrição da intervenção poderosa; o clamor é ouvido no santuário."
+          },
+          {
+            "verse": 19,
+            "insight": "A imagem de espaço aberto contrasta com a prisão e o cerco dos primeiros versos."
+          },
+          {
+            "verse": 27,
+            "insight": "A humildade contrasta com o orgulho, recusando a autossuficiência do vencedor."
+          },
+          {
+            "verse": 49,
+            "insight": "O agradecimento ultrapassa o âmbito de Israel e é retomado na argumentação de Romanos 15."
+          }
+        ],
+        "biblical_theology": "O cântico de Êxodo 15 oferece um horizonte de salvação que reaparece na poesia davídica. A bondade ao ungido e à descendência converge, na leitura canônica cristã, para Jesus, o Rei definitivo. Romanos 15:8–12 inclui as nações no louvor pela misericórdia; Romanos 12:17–21 impede que a justiça divina seja tomada como autorização de vingança particular. A graça habilita a fidelidade humana, não é adquirida por mérito.",
+        "doctrines": [
+          {
+            "title": "Providência",
+            "verse": 16,
+            "teaching": "O socorro divino é retratado como iniciativa de Deus que retira o vulnerável de um perigo superior às suas forças.",
+            "limit": "Não estabelece que a proteção divina sempre impeça perdas ou sofrimentos terrenos."
+          },
+          {
+            "title": "Graça e resposta",
+            "verse": 20,
+            "teaching": "A integridade na causa expressa uma resposta responsável à fidelidade do Senhor, que já é confessado como Salvador.",
+            "limit": "O verso não ensina salvação conquistada por obras nem impecabilidade do rei."
+          },
+          {
+            "title": "Esperança messiânica",
+            "verse": 50,
+            "teaching": "A confiança na bondade divina para com o ungido e sua linhagem encontra na leitura cristã plenitude no reinado de Jesus.",
+            "limit": "Não identifica toda liderança terrena como herdeira das promessas reais davídicas."
+          }
+        ],
+        "interpretive_care": "A poesia real descreve conflitos históricos e usa hipérboles bélicas. Não transfira automaticamente suas vitórias a disputas pessoais ou políticas, nem associe derrotas e traumas à falta de fé. O rei não é impecável e seu louvor não dispensa arrependimento. A justiça cristã recorre a meios legítimos de proteção, sem vingança privada.",
+        "questions": [
+          "Como as imagens de rocha e águas expressam a diferença entre força divina e fraqueza humana?",
+          "Por que a afirmação de integridade não elimina nossa necessidade de graça e de exame do coração?",
+          "Como Romanos 15 orienta o louvor ao Senhor entre povos diferentes?"
+        ],
+        "exercise": "Organize uma oração retrospectiva: reconheça um perigo, agradeça um auxílio recebido e identifique uma resposta concreta de humildade, justiça e misericórdia para hoje.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O cântico começa declarando amor e reconhecendo Deus como força.",
+            "interpretation": "Antes de narrar feitos, o rei reconhece sua dependência daquele que o sustenta.",
+            "limit": "Amor não se mede pela ausência de aflição."
+          },
+          {
+            "verse": 2,
+            "observation": "Diversas imagens de refúgio e defesa descrevem o Senhor.",
+            "interpretation": "A proteção é pessoal: o salmista repousa no próprio Deus, não somente em recursos disponíveis.",
+            "limit": "As metáforas não descrevem um corpo divino."
+          },
+          {
+            "verse": 3,
+            "observation": "Invocação, livramento e louvor estão associados.",
+            "interpretation": "A lembrança de socorros anteriores dá fundamento à confiança agradecida e à adoração.",
+            "limit": "Não fixa prazo para respostas à oração."
+          },
+          {
+            "verse": 4,
+            "observation": "A morte e a destruição são figuradas como forças que cercam e submergem.",
+            "interpretation": "O cântico não omite o medo; reconhece que a ameaça ultrapassava o poder do rei.",
+            "limit": "Medo não significa necessariamente ausência de fé."
+          },
+          {
+            "verse": 5,
+            "observation": "Os laços do mundo dos mortos surpreendem e prendem o salmista.",
+            "interpretation": "A figura da armadilha exprime a perda de controle diante de risco mortal.",
+            "limit": "O verso não detalha o estado dos mortos."
+          },
+          {
+            "verse": 6,
+            "observation": "O aflito clama, e Deus escuta desde seu templo.",
+            "interpretation": "O contraste entre clamor terrestre e escuta divina apresenta o Senhor acessível ao necessitado.",
+            "limit": "Não exige uma intensidade vocal para ser ouvido."
+          },
+          {
+            "verse": 7,
+            "observation": "A terra e os montes tremem diante da ira divina.",
+            "interpretation": "A criação abalada comunica que a injustiça enfrentada não é indiferente ao soberano Juiz.",
+            "limit": "Não identifica cada terremoto como punição."
+          },
+          {
+            "verse": 8,
+            "observation": "Fogo e fumaça figuram a intensidade da ira.",
+            "interpretation": "A linguagem corporal e cósmica procura exprimir o poder do julgamento divino.",
+            "limit": "Não descreve literalmente a anatomia de Deus."
+          },
+          {
+            "verse": 9,
+            "observation": "O céu desce figurado por nuvens escuras.",
+            "interpretation": "A tempestade anuncia poeticamente a aproximação do Senhor para intervir na história.",
+            "limit": "Não ensina que Deus esteja limitado pelo espaço."
+          },
+          {
+            "verse": 10,
+            "observation": "Um querubim e as asas do vento representam a aproximação veloz.",
+            "interpretation": "A imagem de trono e serviço celeste destaca a majestade e liberdade da intervenção divina.",
+            "limit": "Não é instrução para invocar anjos."
+          },
+          {
+            "verse": 11,
+            "observation": "Trevas e nuvens carregadas envolvem a presença divina.",
+            "interpretation": "O ocultamento poético combina mistério e poder; Deus não é objeto de domínio humano.",
+            "limit": "Escuridão física não comprova ausência de Deus."
+          },
+          {
+            "verse": 12,
+            "observation": "A glória é descrita rompendo nuvens com relâmpagos e granizo.",
+            "interpretation": "O contraste visual entre ocultamento e brilho comunica o poder extraordinário do socorro.",
+            "limit": "Não oferece método de prever fenômenos naturais."
+          },
+          {
+            "verse": 13,
+            "observation": "O trovão e a queda de pedras e fogo acompanham a voz divina.",
+            "interpretation": "A palavra do Altíssimo é figurada como força diante da qual a criação estremece.",
+            "limit": "Não torna cada tempestade uma revelação específica."
+          },
+          {
+            "verse": 14,
+            "observation": "Relâmpagos aparecem como armas divinas e confundem os inimigos.",
+            "interpretation": "A figura desloca a segurança do poder adversário para o domínio do Criador sobre as forças naturais.",
+            "limit": "Não é licença para imitar a violência."
+          },
+          {
+            "verse": 15,
+            "observation": "Os mares recuam e o fundo aparece diante do sopro divino.",
+            "interpretation": "A imagem evoca tradições de livramento pelas águas e exibe a autoridade divina sobre o caos.",
+            "limit": "Não exige identificar um único evento natural."
+          },
+          {
+            "verse": 16,
+            "observation": "Deus estende a mão e retira o orante das águas agitadas.",
+            "interpretation": "O grande quadro cósmico converge no socorro pessoal de alguém incapaz de vencer sozinho.",
+            "limit": "A imagem não promete todo resgate imediato."
+          },
+          {
+            "verse": 17,
+            "observation": "O inimigo é reconhecido como poderoso demais para o salmista.",
+            "interpretation": "O testemunho recusa a fantasia de autossuficiência e atribui a sobrevivência ao livramento recebido.",
+            "limit": "Não desvaloriza a busca de auxílio humano."
+          },
+          {
+            "verse": 18,
+            "observation": "O ataque chega em momento de fraqueza e tristeza.",
+            "interpretation": "O Senhor é confessado como sustentação quando o orante não dispõe de forças suficientes.",
+            "limit": "Não exige suportar sozinho situação perigosa."
+          },
+          {
+            "verse": 19,
+            "observation": "O espaço amplo substitui a situação ameaçadora.",
+            "interpretation": "O contraste com o cerco inicial representa liberdade recuperada e favor divino reconhecido pelo rei.",
+            "limit": "Não promete prosperidade material a todos."
+          },
+          {
+            "verse": 20,
+            "observation": "O salmista relaciona o trato divino à justiça de sua conduta.",
+            "interpretation": "A integridade na disputa importa diante de Deus e acompanha a vida de aliança; não compra o socorro divino.",
+            "limit": "Não é afirmação de ausência total de pecado."
+          },
+          {
+            "verse": 21,
+            "observation": "O rei declara ter seguido os caminhos do Senhor.",
+            "interpretation": "O testemunho evidencia que fidelidade inclui escolhas praticadas, não apenas palavras religiosas.",
+            "limit": "Não significa que Davi jamais tenha errado."
+          },
+          {
+            "verse": 22,
+            "observation": "A memória dos mandamentos orienta a conduta relatada.",
+            "interpretation": "A palavra divina fornece critério para avaliar a justiça, inclusive das próprias decisões.",
+            "limit": "Não exige memorizar tudo para receber graça."
+          },
+          {
+            "verse": 23,
+            "observation": "A sinceridade diante de Deus inclui guardar-se do mal.",
+            "interpretation": "A integridade reivindicada é uma disposição prática de evitar ações destrutivas na causa apresentada.",
+            "limit": "Não dispensa exame e arrependimento."
+          },
+          {
+            "verse": 24,
+            "observation": "A pureza das mãos figura a conduta diante do Senhor.",
+            "interpretation": "O verso retoma a afirmação de justiça, reconhecendo que Deus julga ações e motivos.",
+            "limit": "Não transforma boas ações em preço da salvação."
+          },
+          {
+            "verse": 25,
+            "observation": "A fidelidade de Deus é relacionada à resposta fiel do adorador.",
+            "interpretation": "A aliança une constância divina e responsabilidade humana, sem que uma virtude humana controle Deus.",
+            "limit": "Não estabelece recompensa automática em bens."
+          },
+          {
+            "verse": 26,
+            "observation": "Pureza e perversão dos mandamentos recebem respostas distintas.",
+            "interpretation": "O caráter santo de Deus permanece constante; sua justiça se revela de modo diferente diante do fiel e do perverso.",
+            "limit": "Não significa que Deus se torne perverso."
+          },
+          {
+            "verse": 27,
+            "observation": "Humildade e orgulho são contrastados na ação divina.",
+            "interpretation": "O livramento não é monopólio do mais forte; o Senhor julga a autossuficiência arrogante.",
+            "limit": "Não permite culpar quem ainda sofre."
+          },
+          {
+            "verse": 28,
+            "observation": "A lâmpada acesa contrasta com trevas transformadas em luz.",
+            "interpretation": "A figura comunica renovação de segurança e esperança pela intervenção do Senhor.",
+            "limit": "Não garante ausência de períodos de tristeza."
+          },
+          {
+            "verse": 29,
+            "observation": "O rei atribui capacidade de superar grandes obstáculos ao Senhor.",
+            "interpretation": "A lembrança da força recebida destaca dependência mesmo quando a ação exige coragem humana.",
+            "limit": "Não promete invencibilidade em todo projeto."
+          },
+          {
+            "verse": 30,
+            "observation": "O caminho divino, suas promessas e o escudo são ligados.",
+            "interpretation": "A confiabilidade da palavra fundamenta a busca de refúgio, acima da confiança em recursos mutáveis.",
+            "limit": "Não confirma toda promessa atribuída por pessoas."
+          },
+          {
+            "verse": 31,
+            "observation": "A pergunta retórica identifica o Senhor como Deus único e rocha.",
+            "interpretation": "O louvor rejeita concorrentes à confiança fundamental de Israel, afirmando a singularidade divina.",
+            "limit": "Não autoriza hostilidade a outras religiões."
+          },
+          {
+            "verse": 32,
+            "observation": "Força e direção são recebidas do Senhor.",
+            "interpretation": "A capacidade para agir não diminui a necessidade de orientação; ambas são confessadas como dádivas.",
+            "limit": "Não torna toda decisão humana infalível."
+          },
+          {
+            "verse": 33,
+            "observation": "Pés firmes em rochedos são comparados aos de cabras montesas.",
+            "interpretation": "A estabilidade em terreno difícil representa auxílio prático diante dos riscos enfrentados.",
+            "limit": "Não recomenda expor-se deliberadamente ao perigo."
+          },
+          {
+            "verse": 34,
+            "observation": "O preparo e a força para a guerra são atribuídos a Deus.",
+            "interpretation": "O rei recorda recursos recebidos no contexto militar de sua vocação histórica.",
+            "limit": "Não é ordem cristã de combate particular."
+          },
+          {
+            "verse": 35,
+            "observation": "Escudo, mão sustentadora e paciência divinas engrandecem o rei.",
+            "interpretation": "A grandeza relatada depende do amparo e da condescendência de Deus, não apenas de aptidão pessoal.",
+            "limit": "Não usa prestígio como prova de santidade."
+          },
+          {
+            "verse": 36,
+            "observation": "Um caminho alargado favorece a firmeza dos passos.",
+            "interpretation": "A imagem do espaço seguro retoma o livramento e indica possibilidades abertas pela providência.",
+            "limit": "Não promete facilidade em todo percurso."
+          },
+          {
+            "verse": 37,
+            "observation": "O rei recorda a perseguição e a derrota de adversários.",
+            "interpretation": "A linguagem de vitória total pertence ao cântico militar e expressa o fim do conflito narrado.",
+            "limit": "Não se aplica como ordem a disputas pessoais."
+          },
+          {
+            "verse": 38,
+            "observation": "Os inimigos abatidos são figurados sob os pés do rei.",
+            "interpretation": "A imagem antiga de sujeição proclama a mudança de posição do perseguido para o vencedor.",
+            "limit": "Não autoriza desumanizar adversários."
+          },
+          {
+            "verse": 39,
+            "observation": "O Senhor é reconhecido como fonte da força e da vitória.",
+            "interpretation": "A agência divina é destacada mesmo diante da participação humana no conflito real.",
+            "limit": "Não santifica toda causa militar humana."
+          },
+          {
+            "verse": 40,
+            "observation": "A retirada dos inimigos e sua derrota aparecem juntas.",
+            "interpretation": "O salmista louva a reversão de forças no relato de livramento e vitória do reino.",
+            "limit": "Não é garantia de vitória política."
+          },
+          {
+            "verse": 41,
+            "observation": "Os inimigos clamam sem obter a resposta desejada.",
+            "interpretation": "O contraste com o verso 6 expressa o juízo no conflito narrado, não uma regra sobre todo suplicante.",
+            "limit": "Não conclui que Deus rejeita todo arrependido."
+          },
+          {
+            "verse": 42,
+            "observation": "Os derrotados são figurados como pó e lama.",
+            "interpretation": "A hipérbole de dispersão descreve perda completa de poder no horizonte do poema de vitória.",
+            "limit": "Não legitima crueldade contra vencidos."
+          },
+          {
+            "verse": 43,
+            "observation": "O livramento da revolta acompanha o governo sobre outros povos.",
+            "interpretation": "O cântico passa à dimensão pública da realeza, atribuindo sua estabilidade ao auxílio divino.",
+            "limit": "Não fundamenta domínio contemporâneo sobre povos."
+          },
+          {
+            "verse": 44,
+            "observation": "Estrangeiros se sujeitam e obedecem ao rei.",
+            "interpretation": "A linguagem de autoridade ressalta o reconhecimento externo alcançado pelo governo davídico.",
+            "limit": "Não é chamado à conversão forçada."
+          },
+          {
+            "verse": 45,
+            "observation": "O medo leva adversários a abandonar fortalezas.",
+            "interpretation": "O poema descreve a desestabilização de antigas resistências no contexto da vitória real.",
+            "limit": "Não incentiva intimidar pessoas."
+          },
+          {
+            "verse": 46,
+            "observation": "O salmista retorna ao louvor do Deus vivo e Salvador.",
+            "interpretation": "A conclusão retoma a rocha inicial, mostrando que o centro do cântico é o Senhor, não o êxito humano.",
+            "limit": "Não limita a adoração aos momentos felizes."
+          },
+          {
+            "verse": 47,
+            "observation": "O rei atribui a Deus a retribuição e o domínio alcançado.",
+            "interpretation": "O juízo pertence ao Senhor no horizonte histórico da realeza; o cristão confia a ele a vingança.",
+            "limit": "Não autoriza retaliação pessoal."
+          },
+          {
+            "verse": 48,
+            "observation": "A salvação inclui proteção contra adversários violentos.",
+            "interpretation": "O testemunho valoriza a preservação da vida e reconhece Deus como fonte do livramento.",
+            "limit": "Não exige permanecer exposto à violência."
+          },
+          {
+            "verse": 49,
+            "observation": "O louvor ao nome divino estende-se entre as nações.",
+            "interpretation": "A gratidão se torna testemunho público; Paulo retoma esse horizonte ao falar da misericórdia aos gentios.",
+            "limit": "Não transforma proclamação em coerção religiosa."
+          },
+          {
+            "verse": 50,
+            "observation": "O cântico termina na vitória do rei e na bondade ao ungido e seus descendentes.",
+            "interpretation": "A esperança de continuidade da fidelidade real abre-se canonicamente ao reinado definitivo do Messias.",
+            "limit": "Não garante perpetuidade a toda dinastia terrena."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 43,
+    "chapter_number": 18,
+    "study": {
+      "literary_context": {
+        "author": "O quarto Evangelho é tradicionalmente atribuído a João, embora este capítulo não nomeie seu autor.",
+        "audience": "Leitores chamados a reconhecer Jesus como o Cristo e a compreender sua morte à luz da missão recebida do Pai.",
+        "genre": "Narrativa da paixão: prisão, interrogatórios e negações.",
+        "setting": "Após a oração de despedida, Jesus atravessa o Cedrom e é preso; passa pela investigação das autoridades sacerdotais e chega ao governador romano Pilatos, no período da Páscoa."
+      },
+      "exegesis": {
+        "structure": "1–11: encontro e entrega; 12–27: interrogatório e negações; 28–40: acusação e diálogo sobre o Reino diante de Pilatos.",
+        "terms": [
+          {
+            "term": "Cálice",
+            "explanation": "Figura da missão de sofrimento aceita pelo Filho em obediência ao Pai."
+          },
+          {
+            "term": "Reino",
+            "explanation": "Reinado cuja origem e exercício não dependem da violência ou da conquista de poder pelos seguidores."
+          },
+          {
+            "term": "Testemunho",
+            "explanation": "A exposição da verdade mediante palavras e atos verificáveis; Jesus revela a verdade e chama à escuta."
+          },
+          {
+            "term": "Negação",
+            "explanation": "A recusa pública de Pedro em reconhecer seu vínculo com Jesus, apesar da confiança anterior em si mesmo."
+          }
+        ]
+      },
+      "theology": "O Filho entrega-se conscientemente, protege os discípulos e manifesta um Reino de origem divina. Sua obediência não santifica as injustiças cometidas contra ele; a graça chama à fé e ao testemunho, não à coerção.",
+      "connections": [
+        {
+          "book_id": 23,
+          "chapter": 53,
+          "start": 7,
+          "end": 9,
+          "explanation": "O Servo sofre injustamente e sem engano; a leitura cristã reconhece na paixão de Jesus esse padrão de sofrimento inocente."
+        },
+        {
+          "book_id": 43,
+          "chapter": 10,
+          "start": 17,
+          "end": 18,
+          "explanation": "Jesus já relacionara sua entrega voluntária e sua autoridade de retomar a vida à ordem recebida do Pai."
+        },
+        {
+          "book_id": 43,
+          "chapter": 13,
+          "start": 36,
+          "end": 38,
+          "explanation": "A previsão das três negações de Pedro encontra seu cumprimento na cena da fogueira."
+        },
+        {
+          "book_id": 60,
+          "chapter": 2,
+          "start": 21,
+          "end": 24,
+          "explanation": "Pedro apresenta o sofrimento sem retaliação do Cristo inocente e sua entrega pelos pecados como fundamento da vida santa."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para investigar as autoridades sacerdotais, a administração romana e o contexto da Páscoa."
+        }
+      ],
+      "reflection": "Jesus assume sua identidade diante de ameaças; Pedro tenta apagar o vínculo que antes afirmara. O contraste convida à honestidade humilde, fundada na graça, não na autossuficiência.",
+      "tension": "Aquele que declara a verdade é preso e interrogado, enquanto o discípulo que prometera morrer por ele recua. O poder político parece prevalecer, mas não define a realeza de Cristo.",
+      "learning": "A fidelidade cristã não depende da força para impor crenças nem de confiança ilimitada na coragem pessoal; nasce da escuta de Cristo e de sua graça.",
+      "applications": [
+        "Identifique uma ocasião em que teme assumir uma convicção; procure uma forma prudente e verdadeira de expressá-la.",
+        "Quando presenciar injustiça, busque testemunho verificável e vias seguras de proteção, sem revidar com violência.",
+        "Ore por quem enfrenta ameaça e ofereça apoio concreto, evitando julgar sua reação sob pressão."
+      ],
+      "prayer": "Senhor Jesus, obrigado por tua entrega e pela verdade que revelas. Dá-nos coragem humilde, sabedoria para resistir à injustiça sem violência e confiança na graça que restaura os que falham.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "43:18",
+        "edition": "ONBV",
+        "thesis": "Jesus entrega-se em obediência ao Pai e testemunha a verdade de seu Reino enquanto a violência e a negação expõem a fragilidade humana.",
+        "summary": "Jesus vai ao encontro dos que o procuram, protege seus discípulos e recusa a reação armada de Pedro. Levado às autoridades sacerdotais, defende a publicidade de seu ensino e questiona a agressão sofrida, enquanto Pedro o nega por três vezes. Diante de Pilatos, Jesus afirma uma realeza que não nasce dos poderes deste mundo e testemunha a verdade. Apesar da inocência declarada pelo governador, os presentes pedem a libertação de Barrabás.",
+        "reading_method": "Acompanhe as mudanças de cenário e compare o modo como Jesus se identifica com as negações de Pedro. Observe as perguntas sobre identidade, testemunho, culpa e verdade.",
+        "movements": [
+          {
+            "title": "A entrega consciente",
+            "start": 1,
+            "end": 11,
+            "explanation": "Jesus identifica-se, protege seus seguidores e rejeita a defesa armada diante dos que vieram prendê-lo."
+          },
+          {
+            "title": "Prisão e primeira negação",
+            "start": 12,
+            "end": 18,
+            "explanation": "O percurso sacerdotal alterna com a tentativa de Pedro de ocultar sua identidade no pátio."
+          },
+          {
+            "title": "Testemunho e negações",
+            "start": 19,
+            "end": 27,
+            "explanation": "Jesus oferece uma defesa baseada em testemunhas, sofre agressão e Pedro nega novamente o vínculo."
+          },
+          {
+            "title": "Acusação e jurisdição",
+            "start": 28,
+            "end": 32,
+            "explanation": "A transferência para Pilatos coloca o caso no contexto do poder romano e da execução pretendida."
+          },
+          {
+            "title": "Reino e verdade",
+            "start": 33,
+            "end": 40,
+            "explanation": "O interrogatório sobre realeza evidencia a natureza do Reino; o inocente declarado é rejeitado em favor de Barrabás."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 8,
+            "insight": "Jesus identifica a si mesmo como o alvo e pede liberdade para os discípulos."
+          },
+          {
+            "verse": 11,
+            "insight": "O cálice recebido do Pai explica sua rejeição da espada de Pedro."
+          },
+          {
+            "verse": 23,
+            "insight": "A não retaliação de Jesus é acompanhada de uma pergunta que denuncia a agressão."
+          },
+          {
+            "verse": 27,
+            "insight": "O canto do galo confirma o aviso anterior de Jesus sobre Pedro."
+          },
+          {
+            "verse": 36,
+            "insight": "A origem do Reino é distinguida da lógica de defesa armada dos poderes terrenos."
+          }
+        ],
+        "biblical_theology": "Isaías 53 apresenta o Servo injustamente julgado e inocente; João 10 esclarece a liberdade da entrega de Jesus. O aviso de João 13 antecipa a queda de Pedro, revelando a necessidade da graça. Em 1 Pedro 2, a paixão de Cristo fundamenta tanto o perdão dos pecados quanto uma resposta ética sem retaliação. A cruz será o lugar da entrega salvadora do Rei que chama pessoas à verdade pela fé.",
+        "doctrines": [
+          {
+            "title": "Entrega do Filho",
+            "verse": 11,
+            "teaching": "Jesus aceita a missão recebida do Pai, demonstrando obediência pessoal e liberdade em meio à coerção.",
+            "limit": "Não confunde a vontade divina salvadora com aprovação moral da violência praticada."
+          },
+          {
+            "title": "Realeza de Cristo",
+            "verse": 36,
+            "teaching": "O Reino de Jesus não procede da força política ou militar, mas da autoridade divina manifestada no testemunho da verdade.",
+            "limit": "Não exige afastamento completo da vida pública nem corrige a injustiça pela coerção religiosa."
+          },
+          {
+            "title": "Verdade e discipulado",
+            "verse": 37,
+            "teaching": "A voz do Filho chama à escuta e à resposta de fé, de modo que o testemunho cristão decorre de sua verdade.",
+            "limit": "Não equivale a pretensão de infalibilidade pessoal de quem confessa a fé."
+          },
+          {
+            "title": "Graça e perseverança",
+            "verse": 27,
+            "teaching": "O fracasso de Pedro evidencia que a coragem prometida não substitui dependência perseverante da graça.",
+            "limit": "Não conclui por este episódio o destino eterno do discípulo nem de quem atravessa crise de fé."
+          }
+        ],
+        "interpretive_care": "Identifique os atores concretos do relato: Jesus, Pedro e os primeiros discípulos também são judeus. Não atribua culpa coletiva aos judeus, nem use o relato para desqualificar sua religião. A entrega de Cristo é singular; a mansidão não impede denúncia ou busca de proteção contra violência. Distinguir palavra profética e responsabilidade humana evita confundir cumprimento com aprovação de injustiça.",
+        "questions": [
+          "Que contraste existe entre a identificação pública de Jesus e as respostas de Pedro?",
+          "Como Jesus distingue seu Reino das formas violentas de exercer poder?",
+          "Que diferença há entre não revidar uma injustiça e permanecer silencioso diante dela?"
+        ],
+        "exercise": "Compare João 18:11,23,36 e 37. Registre uma atitude de integridade e não retaliação que possa praticar de forma segura numa situação concreta, buscando ajuda se necessário.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus atravessa o Cedrom com os discípulos e entra num bosque.",
+            "interpretation": "A passagem da oração à caminhada situa a entrega de Jesus na continuidade de sua missão; ele não abandona os seus.",
+            "limit": "O lugar não é fonte autônoma de santidade."
+          },
+          {
+            "verse": 2,
+            "observation": "Judas conhece o lugar porque Jesus o frequentava com os discípulos.",
+            "interpretation": "A familiaridade recebida na convivência torna possível a traição, mostrando a gravidade da ruptura de confiança.",
+            "limit": "Conhecimento religioso não garante fidelidade."
+          },
+          {
+            "verse": 3,
+            "observation": "Judas chega acompanhado de soldados e guardas equipados.",
+            "interpretation": "A prisão reúne forças vinculadas às autoridades; a ameaça manifesta a oposição que o Evangelho vinha descrevendo.",
+            "limit": "Não atribua a ação a todo o povo judeu."
+          },
+          {
+            "verse": 4,
+            "observation": "Jesus conhece o que ocorrerá e vai ao encontro da comitiva.",
+            "interpretation": "O narrador enfatiza que a entrega não surpreende Jesus; ele enfrenta a hora da missão conscientemente.",
+            "limit": "Presciência não torna os agressores inocentes."
+          },
+          {
+            "verse": 5,
+            "observation": "Os homens procuram Jesus de Nazaré, que se identifica diante de Judas.",
+            "interpretation": "A identificação franca contrasta com a traição; Jesus não se esconde nem transfere a perseguição a seus seguidores.",
+            "limit": "A expressão isolada não encerra toda a discussão cristológica."
+          },
+          {
+            "verse": 6,
+            "observation": "Os homens recuam e caem quando Jesus se identifica.",
+            "interpretation": "A cena inverte por um instante a aparência de poder: os que vieram capturar Jesus recuam perante sua palavra.",
+            "limit": "O narrador não especifica o mecanismo da queda."
+          },
+          {
+            "verse": 7,
+            "observation": "Jesus repete a pergunta e recebe a mesma identificação.",
+            "interpretation": "A repetição delimita publicamente quem é procurado e prepara a proteção dos companheiros.",
+            "limit": "Não estabelece uma fórmula ritual de proteção."
+          },
+          {
+            "verse": 8,
+            "observation": "Jesus pede que os demais sejam deixados livres.",
+            "interpretation": "O cuidado do pastor concretiza-se na defesa dos discípulos enquanto ele próprio aceita ser preso.",
+            "limit": "Não garante que os discípulos nunca sofrerão perseguição."
+          },
+          {
+            "verse": 9,
+            "observation": "O narrador relaciona a proteção à palavra anterior de Jesus.",
+            "interpretation": "A preservação dos discípulos naquela hora manifesta a fidelidade do Filho à tarefa que recebeu do Pai.",
+            "limit": "Não resolve sozinho todos os debates sobre perseverança."
+          },
+          {
+            "verse": 10,
+            "observation": "Pedro fere Malco, servo do sumo sacerdote, com a espada.",
+            "interpretation": "A reação impulsiva de Pedro contrasta com a entrega consciente de Jesus; o ferimento identifica uma vítima concreta.",
+            "limit": "O zelo religioso não justifica agressão."
+          },
+          {
+            "verse": 11,
+            "observation": "Jesus manda guardar a espada e menciona o cálice recebido do Pai.",
+            "interpretation": "O cálice figura a missão de sofrimento que Jesus aceita em obediência filial, sem depender da violência do discípulo.",
+            "limit": "Não exige que vítimas contemporâneas aceitem abuso."
+          },
+          {
+            "verse": 12,
+            "observation": "Soldados e guardas prendem Jesus e o amarram.",
+            "interpretation": "O contraste entre a autoridade manifestada antes e a prisão presente evidencia a entrega voluntária sem negar a coerção real.",
+            "limit": "A vontade salvadora não absolve quem pratica injustiça."
+          },
+          {
+            "verse": 13,
+            "observation": "Jesus é levado primeiro a Anás, sogro de Caifás.",
+            "interpretation": "As relações entre as autoridades explicam o percurso inicial do interrogatório, antes da apresentação ao governador.",
+            "limit": "A passagem não descreve todo o processo judicial."
+          },
+          {
+            "verse": 14,
+            "observation": "O narrador recorda o conselho anterior de Caifás.",
+            "interpretation": "João retoma a ironia de uma proposta política de eliminar um homem, cujo sentido salvador excede o cálculo de Caifás.",
+            "limit": "Não legitima sacrificar inocentes em nome do coletivo."
+          },
+          {
+            "verse": 15,
+            "observation": "Pedro e outro discípulo seguem Jesus; o segundo entra no pátio.",
+            "interpretation": "A proximidade do lugar do interrogatório expõe os discípulos a situações em que serão confrontados com sua identidade.",
+            "limit": "O texto não identifica nominalmente o outro discípulo."
+          },
+          {
+            "verse": 16,
+            "observation": "Pedro entra após a intervenção do discípulo conhecido da casa.",
+            "interpretation": "O acesso facilitado coloca Pedro no ambiente em que a fidelidade de suas declarações será testada.",
+            "limit": "A entrada não evidencia coragem irrestrita."
+          },
+          {
+            "verse": 17,
+            "observation": "A porteira pergunta pela condição de discípulo, e Pedro a nega.",
+            "interpretation": "A negação inaugura o contraste entre a identificação aberta de Jesus e a tentativa de Pedro de ocultar o vínculo.",
+            "limit": "Não autoriza desprezar quem teme ameaças."
+          },
+          {
+            "verse": 18,
+            "observation": "Pedro aquece-se junto aos guardas e servos ao redor da fogueira.",
+            "interpretation": "A cena ordinária de frio e convívio situa a crise de Pedro no interior de um ambiente hostil a Jesus.",
+            "limit": "Não condena o cuidado legítimo com o corpo."
+          },
+          {
+            "verse": 19,
+            "observation": "O sumo sacerdote interroga Jesus sobre discípulos e ensinamentos.",
+            "interpretation": "O interrogatório põe sob investigação tanto a mensagem pública quanto o grupo que a recebeu.",
+            "limit": "Não representa toda forma de pergunta religiosa."
+          },
+          {
+            "verse": 20,
+            "observation": "Jesus recorda que ensinou abertamente na sinagoga e no templo.",
+            "interpretation": "A publicidade da mensagem contrasta com a suspeita de uma atividade clandestina; sua defesa apela ao que ouvintes podem verificar.",
+            "limit": "Não nega que também tenha instruído discípulos em particular."
+          },
+          {
+            "verse": 21,
+            "observation": "Jesus pede que seus ouvintes sejam consultados.",
+            "interpretation": "O pedido desloca a questão da suspeita para o testemunho de pessoas capazes de confirmar o ensino divulgado.",
+            "limit": "Não dispensa o exame cuidadoso dos testemunhos."
+          },
+          {
+            "verse": 22,
+            "observation": "Um guarda agride Jesus e questiona a forma de sua resposta.",
+            "interpretation": "A violência interrompe o confronto de argumentos e evidencia o desequilíbrio de poder entre acusado e interrogadores.",
+            "limit": "Autoridade religiosa não legitima violência."
+          },
+          {
+            "verse": 23,
+            "observation": "Jesus pede prova do erro ou razão para o golpe recebido.",
+            "interpretation": "A reação combina ausência de retaliação com denúncia da injustiça, demonstrando que mansidão não equivale a concordância com abuso.",
+            "limit": "Não exige silêncio de vítimas diante de agressão."
+          },
+          {
+            "verse": 24,
+            "observation": "Anás envia Jesus ainda amarrado a Caifás.",
+            "interpretation": "A transferência prossegue no ambiente das autoridades e conserva a condição coercitiva do acusado.",
+            "limit": "O verso não registra os detalhes de toda audiência."
+          },
+          {
+            "verse": 25,
+            "observation": "Pedro nega novamente ser discípulo enquanto se aquece.",
+            "interpretation": "A repetição mostra que a dificuldade de assumir o vínculo com Jesus não foi um episódio momentâneo sem continuidade.",
+            "limit": "Não define Pedro definitivamente por esse fracasso."
+          },
+          {
+            "verse": 26,
+            "observation": "Um parente de Malco confronta Pedro com sua presença no bosque.",
+            "interpretation": "A pergunta aproxima a identificação de Pedro de uma testemunha concreta; seu ato violento anterior reaparece no contexto da negação.",
+            "limit": "Não informa todas as intenções do interrogador."
+          },
+          {
+            "verse": 27,
+            "observation": "Pedro nega pela terceira vez e o galo canta.",
+            "interpretation": "O sinal recorda a palavra de Jesus em João 13 e desmascara a autoconfiança do discípulo diante da provação.",
+            "limit": "João não narra aqui todas as etapas de sua restauração."
+          },
+          {
+            "verse": 28,
+            "observation": "Jesus é levado de manhã ao governador; acusadores evitam entrar.",
+            "interpretation": "O cuidado com pureza ritual contrasta narrativamente com a entrega daquele em quem Pilatos declarará não encontrar culpa; é uma crítica à incoerência.",
+            "limit": "Não condena a Páscoa ou a tradição judaica em si."
+          },
+          {
+            "verse": 29,
+            "observation": "Pilatos sai e solicita a acusação contra Jesus.",
+            "interpretation": "A pergunta inicia a fase romana e evidencia a necessidade de uma imputação perante o representante imperial.",
+            "limit": "Não assegura que todo o processo tenha sido justo."
+          },
+          {
+            "verse": 30,
+            "observation": "Os acusadores alegam que só entregariam um criminoso.",
+            "interpretation": "A resposta procura fazer valer o fato da prisão como sinal de culpa, sem explicitar ainda atos comprovados.",
+            "limit": "Prisão ou denúncia não constitui prova de culpa."
+          },
+          {
+            "verse": 31,
+            "observation": "Pilatos sugere julgamento próprio; os acusadores mencionam limite de execução.",
+            "interpretation": "O diálogo situa a condenação pretendida na relação entre autoridades locais e o poder romano naquele caso.",
+            "limit": "Não resolve todas as questões históricas da jurisdição judaica."
+          },
+          {
+            "verse": 32,
+            "observation": "O narrador relaciona o percurso à palavra sobre o modo da morte de Jesus.",
+            "interpretation": "A narrativa lê a futura execução em relação à própria previsão de Jesus, indicando que a cruz está no horizonte da missão.",
+            "limit": "Cumprimento não justifica os procedimentos injustos."
+          },
+          {
+            "verse": 33,
+            "observation": "Pilatos pergunta se Jesus é o Rei dos Judeus.",
+            "interpretation": "O título introduz uma questão política ao interrogatório e prepara a explicação do tipo de reinado que Jesus reivindica.",
+            "limit": "Não implica que Jesus tenha liderado uma insurreição armada."
+          },
+          {
+            "verse": 34,
+            "observation": "Jesus pergunta se a questão de Pilatos é própria ou recebida.",
+            "interpretation": "A resposta expõe a origem possível da acusação e convida o interrogador a reconhecer o que realmente está perguntando.",
+            "limit": "Não é uma rejeição genérica a toda autoridade civil."
+          },
+          {
+            "verse": 35,
+            "observation": "Pilatos menciona a entrega pelas autoridades e pergunta o que Jesus fez.",
+            "interpretation": "A fala de Pilatos expressa seu distanciamento do conflito, mas não o exime de decidir diante das evidências.",
+            "limit": "Não transforma a fala em condenação coletiva dos judeus."
+          },
+          {
+            "verse": 36,
+            "observation": "Jesus afirma que seu Reino não procede deste mundo e não é defendido pela luta dos seus.",
+            "interpretation": "A origem e o modo de ação do Reino distinguem a autoridade de Jesus de poderes conquistados por violência; ele não depende de exércitos.",
+            "limit": "Não implica indiferença cristã à justiça no mundo."
+          },
+          {
+            "verse": 37,
+            "observation": "Jesus relaciona seu nascimento e missão ao testemunho da verdade.",
+            "interpretation": "Sua realeza manifesta-se no chamado à escuta da verdade revelada; o reconhecimento do Rei envolve resposta pessoal à sua voz.",
+            "limit": "Não reduz a verdade à opinião de uma comunidade."
+          },
+          {
+            "verse": 38,
+            "observation": "Pilatos pergunta pela verdade e declara não encontrar culpa em Jesus.",
+            "interpretation": "O contraste entre o testemunho do acusado e a atitude do governador ressalta a inocência de Jesus antes da decisão política.",
+            "limit": "A passagem não revela toda motivação íntima de Pilatos."
+          },
+          {
+            "verse": 39,
+            "observation": "Pilatos oferece libertar o chamado Rei dos Judeus segundo o costume pascal.",
+            "interpretation": "A proposta desloca a decisão pública para uma escolha entre prisioneiros, embora o governador tenha declarado não encontrar culpa.",
+            "limit": "O costume não constitui norma para o perdão cristão."
+          },
+          {
+            "verse": 40,
+            "observation": "A multidão ali reunida pede Barrabás em vez de Jesus.",
+            "interpretation": "A preferência pelo assaltante, após a declaração de inocência de Jesus, conclui a cena com uma inversão moral que antecipa a paixão.",
+            "limit": "Não estende culpa à população judaica de outras épocas."
+          }
+        ]
+      }
+    }
+  }
+]
