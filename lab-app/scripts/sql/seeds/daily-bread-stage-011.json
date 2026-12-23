@@ -1,0 +1,1498 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 18,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco, tradicionalmente associado a Moisés; a narrativa não declara sua autoria individual.",
+        "audience": "Israel recebe este relato de suas origens como testemunho do Deus fiel e justo, que chama uma família para abençoar outras nações.",
+        "genre": "Narrativa patriarcal de visita divina, promessa e intercessão",
+        "setting": "Junto aos carvalhos de Manre, Abraão recebe visitantes depois da ratificação da aliança em Gênesis 17. A visita se torna anúncio do nascimento e diálogo sobre a crise em Sodoma."
+      },
+      "exegesis": {
+        "structure": "Os versos 1–8 descrevem a acolhida; 9–15 tratam da promessa e da reação de Sara; 16–22 apresentam a justiça que Deus investigará; 23–33 narram a intercessão de Abraão.",
+        "terms": [
+          {
+            "term": "Acolhida",
+            "explanation": "Lavar pés, oferecer sombra e uma refeição substancial são gestos concretos de hospitalidade no cenário do relato."
+          },
+          {
+            "term": "Promessa",
+            "explanation": "A palavra divina determina para Sara um horizonte específico: o retorno no ano seguinte e o nascimento do filho anunciado em Gênesis 17."
+          },
+          {
+            "term": "Justiça e bondade",
+            "explanation": "O chamado de Abraão inclui transmitir aos descendentes o caminho do Senhor, com responsabilidade para sua vida e para a sociedade."
+          },
+          {
+            "term": "Clamor",
+            "explanation": "O grave clamor contra Sodoma e Gomorra não fica sem resposta: a narrativa descreve Deus como juiz que investiga antes de julgar."
+          },
+          {
+            "term": "Intercessão",
+            "explanation": "Abraão fala diante do Senhor em favor da cidade, fundamentando seu apelo na justiça divina. Não se trata de comprar misericórdia."
+          }
+        ]
+      },
+      "theology": "A fidelidade do Senhor não depende da capacidade natural de Sara, e sua eleição de Abraão visa uma obediência que favoreça todas as famílias. O Deus que anuncia vida também ouve o clamor da injustiça; seu juízo não é arbitrário, e a intercessão humilde faz parte da resposta humana à graça.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 17,
+          "start": 15,
+          "end": 21,
+          "explanation": "A promessa de um filho por Sara, nomeado Isaque, antecede e explica o novo anúncio na visita."
+        },
+        {
+          "book_id": 1,
+          "chapter": 21,
+          "start": 1,
+          "end": 7,
+          "explanation": "O nascimento no tempo indicado converte o riso de dúvida de Sara em alegria compartilhada."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 11,
+          "end": 12,
+          "explanation": "Hebreus apresenta a fé dos patriarcas em relação à confiabilidade de quem prometeu, sem apagar a dificuldade inicial."
+        },
+        {
+          "book_id": 42,
+          "chapter": 18,
+          "start": 1,
+          "end": 8,
+          "explanation": "A parábola da viúva incentiva perseverar na oração, confiando no Deus justo, em contraste com o juiz desonesto."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada: consulte o comentário de contexto do IVP para Gênesis 18 sobre hospitalidade, visão divina e vida patriarcal; compare suas hipóteses culturais com a narrativa sem tratá-las como provas de detalhes não declarados."
+        }
+      ],
+      "reflection": "É possível orar com ousadia e humildade, pois a oração se apoia na justiça de Deus, não em nossa posição. A promessa particular a Sara também ensina a dar espaço às dificuldades reais das pessoas que esperam.",
+      "tension": "A mesma narrativa acolhe uma possibilidade de vida humanamente inesperada e uma investigação diante de graves males coletivos. O futuro prometido a Abraão não pode dispensá-lo de interceder pelo próximo.",
+      "learning": "A fé responde à palavra fiel de Deus com hospitalidade, formação em justiça e oração pelos outros; não troca humildade por passividade nem transforma a promessa bíblica em garantia pessoal de milagres idênticos.",
+      "applications": [
+        "Separe tempo e recursos para acolher uma pessoa vulnerável, sem expor sua intimidade ou exigir reciprocidade.",
+        "Ore por uma comunidade diante de injustiça real e acompanhe a oração com passos concretos e seguros de proteção e responsabilidade.",
+        "Em uma conversa familiar, ensine a diferença entre confiar no caráter de Deus e presumir que toda expectativa sua foi prometida por ele."
+      ],
+      "prayer": "Senhor, dá-nos a hospitalidade de quem reconhece teu cuidado, honestidade diante de nossas dúvidas e coragem para interceder pelos que sofrem. Forma em nossa casa uma vida justa e bondosa, confiada em tua fidelidade.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:18",
+        "edition": "ONBV",
+        "thesis": "O Senhor visita Abraão, reafirma a promessa a Sara e abre espaço para a intercessão fundamentada na justiça de Deus.",
+        "summary": "Uma visita inesperada nos carvalhos de Manre é recebida com generoso serviço por Abraão. O filho de Sara volta a ser anunciado, desta vez diante de sua reação íntima de surpresa e medo. O Senhor dirige o diálogo para sua própria fidelidade e para a vocação de Abraão de educar os descendentes no caminho da justiça. A grave queixa contra Sodoma e Gomorra provoca uma conversa em que Abraão, consciente de sua fragilidade, pede repetidamente que a cidade seja poupada se houver justos nela. A fé na promessa e a responsabilidade pelo próximo aparecem unidas.",
+        "reading_method": "Leia distinguindo as falas de Abraão, dos visitantes, de Sara e do Senhor; observe a mudança do cenário da tenda para a intercessão e a relação entre os versos 19 e 25.",
+        "movements": [
+          {
+            "title": "Serviço à porta da tenda",
+            "start": 1,
+            "end": 8,
+            "explanation": "A aparição é narrada junto da chegada de três visitantes, a quem Abraão recebe com prontidão e alimento."
+          },
+          {
+            "title": "A promessa e o riso",
+            "start": 9,
+            "end": 15,
+            "explanation": "A palavra sobre o nascimento alcança Sara e confronta sua dificuldade de acreditar sem diminuir sua importância na história."
+          },
+          {
+            "title": "A vocação e o clamor das cidades",
+            "start": 16,
+            "end": 22,
+            "explanation": "O narrador vincula a escolha de Abraão à transmissão da justiça e apresenta a gravidade da queixa que motiva a investigação."
+          },
+          {
+            "title": "O apelo ao Juiz de toda a terra",
+            "start": 23,
+            "end": 33,
+            "explanation": "A sucessão de pedidos mostra Abraão agindo como intercessor e confiando que o Senhor julga com justiça."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "O narrador identifica a visita como aparição do Senhor antes que o relato descreva a reação de Abraão."
+          },
+          {
+            "verse": 14,
+            "insight": "A pergunta divina confronta a aparente impossibilidade com a palavra particular dada a Sara."
+          },
+          {
+            "verse": 19,
+            "insight": "A eleição é ligada ao ensino de justiça e bondade às gerações seguintes."
+          },
+          {
+            "verse": 25,
+            "insight": "O fundamento da intercessão é o caráter do Juiz, não um mérito atribuído a Abraão."
+          },
+          {
+            "verse": 32,
+            "insight": "O pedido final mencionado trata de dez justos, sem revelar a razão exata de Abraão parar ali."
+          }
+        ],
+        "biblical_theology": "A promessa de descendência dada à família de Abraão deve ser lida na história da aliança, de Gênesis 12 a 21. Na leitura cristã, a bênção que alcança as nações aponta para a obra de Cristo; a graça recebida suscita fé, oração e responsabilidade comunitária. A intercessão não anula a justiça divina, assim como a graça que gera resposta não se confunde com imposição irresistível nem com negociação de favores.",
+        "doctrines": [
+          {
+            "title": "Fidelidade de Deus",
+            "verse": 14,
+            "teaching": "A palavra do Senhor a Sara não é limitada pela incapacidade descrita na narrativa. Ele pode agir livremente em favor de sua promessa.",
+            "limit": "O versículo não promete a cada pessoa que enfrenta infertilidade uma gestação como resultado de sua fé."
+          },
+          {
+            "title": "Vocação e santidade",
+            "verse": 19,
+            "teaching": "A escolha de Abraão está relacionada com a responsabilidade de ensinar o caminho do Senhor e praticar aquilo que é justo e bom.",
+            "limit": "A justiça prática responde à aliança; não é uma técnica de obter salvação por mérito."
+          },
+          {
+            "title": "Oração intercessória",
+            "verse": 25,
+            "teaching": "Aquele que ora pode recorrer reverentemente à justiça e à misericórdia do Senhor em favor de pessoas ameaçadas.",
+            "limit": "A narrativa não converte determinadas palavras ou números em fórmulas para mudar Deus."
+          }
+        ],
+        "interpretive_care": "A aparição do Senhor e os três homens não constituem uma demonstração isolada da formulação trinitária: dois serão chamados anjos em 19:1. A tradição cristã pode perceber analogias, mas a doutrina da Trindade se apoia no conjunto das Escrituras. O riso de Sara não deve ser usado para culpabilizar pessoas com infertilidade.",
+        "questions": [
+          "Como a hospitalidade de Abraão expressa uma atitude que vai além da mera etiqueta?",
+          "Qual é a relação entre a promessa de bênção e o chamado à justiça do verso 19?",
+          "O que diferencia a intercessão reverente de uma tentativa de negociar com Deus?"
+        ],
+        "exercise": "Em duas colunas, registre a palavra divina sobre Sara e as respostas humanas a ela; depois anote os seis pedidos de Abraão e escreva sua própria oração breve em favor de uma situação de injustiça, sem expor dados de vítimas.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor aparece junto aos carvalhos de Manre, no calor do dia.",
+            "interpretation": "A iniciativa da visita pertence a Deus, que se aproxima no cenário ordinário da vida na tenda.",
+            "limit": "O local não estabelece um lugar obrigatório para aparições."
+          },
+          {
+            "verse": 2,
+            "observation": "Abraão vê três homens, corre para recebê-los e se prostra.",
+            "interpretation": "Sua reação mostra respeito e prontidão; o leitor já recebeu a informação divina do verso anterior.",
+            "limit": "Não se deve identificar os três homens como as três pessoas da Trindade com base apenas no número."
+          },
+          {
+            "verse": 3,
+            "observation": "Abraão oferece descanso e pede que o visitante permaneça.",
+            "interpretation": "A fala de acolhimento expressa deferência e uma posição de serviço diante de quem chegou inesperadamente.",
+            "limit": "A expressão de cortesia não equivale aqui a compra de favor divino."
+          },
+          {
+            "verse": 4,
+            "observation": "Água para os pés e sombra são oferecidas aos viajantes.",
+            "interpretation": "O cuidado se faz concreto diante da poeira e do calor, atendendo necessidades físicas antes de qualquer exigência.",
+            "limit": "O costume não cria um ritual cristão obrigatório para visitas."
+          },
+          {
+            "verse": 5,
+            "observation": "Abraão promete alimento e liberdade para concluírem a viagem.",
+            "interpretation": "A alimentação oferecida é serviço genuíno, que fortalece o hóspede sem exigir que permaneça.",
+            "limit": "O consentimento dos visitantes não cria dívida espiritual com Abraão."
+          },
+          {
+            "verse": 6,
+            "observation": "Sara é convocada a preparar pães com a melhor farinha.",
+            "interpretation": "A quantidade e a qualidade do alimento revelam empenho de toda a casa em acolher com generosidade.",
+            "limit": "Não é uma regra sobre qual pessoa da família deve cozinhar."
+          },
+          {
+            "verse": 7,
+            "observation": "Abraão escolhe um novilho e pede ao servo para prepará-lo.",
+            "interpretation": "O anfitrião emprega seus recursos e envolve colaboradores na refeição; não oferece apenas palavras amáveis.",
+            "limit": "O relato não estabelece que toda hospitalidade deve ser luxuosa."
+          },
+          {
+            "verse": 8,
+            "observation": "Coalhada, leite e carne compõem a refeição, enquanto Abraão permanece presente.",
+            "interpretation": "A hospitalidade inclui tanto bens materiais quanto atenção ao visitante, e o Senhor se revela em cenário de convivência.",
+            "limit": "A refeição não é apresentada como sacrifício ou instituição sacramental."
+          },
+          {
+            "verse": 9,
+            "observation": "Os visitantes perguntam onde Sara está e Abraão responde que está na tenda.",
+            "interpretation": "A narrativa desloca o foco do anfitrião para Sara, diretamente implicada na promessa anunciada anteriormente.",
+            "limit": "A posição de Sara não determina uma norma de segregação das mulheres."
+          },
+          {
+            "verse": 10,
+            "observation": "Um visitante anuncia o retorno no ano seguinte e o nascimento do filho.",
+            "interpretation": "A palavra retoma a promessa de Gênesis 17 e fornece um prazo específico, que Sara ouve pessoalmente.",
+            "limit": "Esse prazo não é transferível às esperas de todo leitor."
+          },
+          {
+            "verse": 11,
+            "observation": "O narrador destaca a idade avançada de ambos e a condição física de Sara.",
+            "interpretation": "A situação humana é apresentada com clareza para que o cumprimento seja entendido como ação da fidelidade divina.",
+            "limit": "O texto não autoriza desprezar acompanhamento médico ou culpar infertilidade."
+          },
+          {
+            "verse": 12,
+            "observation": "Sara ri interiormente, ponderando o que sua velhice tornava improvável.",
+            "interpretation": "Sua reação expõe a distância entre a experiência acumulada e a palavra inesperada, sem ocultar sua humanidade.",
+            "limit": "Não sabemos tudo o que Sara sentiu além do que é relatado."
+          },
+          {
+            "verse": 13,
+            "observation": "O Senhor pergunta a Abraão por que Sara riu com aquele pensamento.",
+            "interpretation": "O narrador mostra que a reação íntima de Sara é conhecida por Deus, que a traz ao diálogo.",
+            "limit": "O verso não autoriza pessoas a reivindicar conhecimento dos pensamentos de outras."
+          },
+          {
+            "verse": 14,
+            "observation": "O Senhor indaga se algo lhe é demasiado difícil e repete a promessa datada.",
+            "interpretation": "A segurança do anúncio está em quem falou; o contraste é entre a aparente impossibilidade e o poder divino que cumpre sua palavra.",
+            "limit": "O poder de Deus não transforma qualquer desejo humano em promessa revelada."
+          },
+          {
+            "verse": 15,
+            "observation": "Sara nega o riso por medo, e o Senhor a confronta com a verdade.",
+            "interpretation": "A presença divina não abandona a promessa, mas convida à honestidade diante do medo e da incredulidade.",
+            "limit": "Não se deve reduzir toda dúvida sincera à mentira narrada neste verso."
+          },
+          {
+            "verse": 16,
+            "observation": "Os visitantes seguem na direção de Sodoma, acompanhados por Abraão durante parte do caminho.",
+            "interpretation": "A mudança de cenário prepara a conversa que passará da bênção doméstica à responsabilidade diante das cidades.",
+            "limit": "O verso não determina com precisão a rota ou distância percorrida."
+          },
+          {
+            "verse": 17,
+            "observation": "O Senhor pergunta se deve esconder seu plano de Abraão.",
+            "interpretation": "A pergunta prepara a participação de Abraão no conhecimento do que ocorrerá e na intercessão subsequente.",
+            "limit": "Não implica que Deus dependa de conselhos humanos para adquirir conhecimento."
+          },
+          {
+            "verse": 18,
+            "observation": "Abraão é apresentado como origem de uma nação e instrumento de bênção às demais.",
+            "interpretation": "O alcance universal da promessa evita reduzir a eleição a um privilégio familiar fechado aos outros povos.",
+            "limit": "O verso não legitima domínio político irrestrito de uma nação sobre outras."
+          },
+          {
+            "verse": 19,
+            "observation": "A escolha de Abraão é vinculada ao ensino do caminho justo do Senhor.",
+            "interpretation": "A vida da aliança inclui transmitir práticas de retidão e justiça; graça e responsabilidade se relacionam sem se confundir.",
+            "limit": "Não se ensina que pais possam garantir a fé dos filhos pela força."
+          },
+          {
+            "verse": 20,
+            "observation": "O Senhor fala das acusações graves contra Sodoma e Gomorra.",
+            "interpretation": "A injustiça coletiva não é ignorada; a linguagem de clamor indica a seriedade moral que precede o juízo.",
+            "limit": "Ainda não é fornecido neste verso um inventário completo dos pecados das cidades."
+          },
+          {
+            "verse": 21,
+            "observation": "Deus anuncia que irá examinar se as acusações correspondem aos fatos.",
+            "interpretation": "A descrição comunica o cuidado do juiz, que não age por rumor nem arbitrariamente, e dirige a leitura ao capítulo seguinte.",
+            "limit": "A linguagem de descer não deve ser lida como negação da onisciência divina."
+          },
+          {
+            "verse": 22,
+            "observation": "Dois homens partem para Sodoma, e o Senhor permanece com Abraão.",
+            "interpretation": "O enredo separa a missão dos visitantes do diálogo de Abraão com o Senhor antes da resolução da crise.",
+            "limit": "Não explica a natureza de todas as manifestações divinas possíveis."
+          },
+          {
+            "verse": 23,
+            "observation": "Abraão se aproxima e pergunta se os justos serão mortos com os maus.",
+            "interpretation": "A questão formula o problema moral do juízo coletivo e introduz a responsabilidade de interceder por terceiros.",
+            "limit": "Não é uma declaração de que pessoas justas nunca sofram calamidades comuns."
+          },
+          {
+            "verse": 24,
+            "observation": "O primeiro pedido considera a existência de cinquenta justos na cidade.",
+            "interpretation": "Abraão pede que a preservação de um grupo seja estendida à cidade inteira, uma súplica por misericórdia além do interesse pessoal.",
+            "limit": "O número não constitui uma regra universal para salvar cidades."
+          },
+          {
+            "verse": 25,
+            "observation": "Abraão recorre à justiça do Juiz de toda a terra.",
+            "interpretation": "Sua confiança na retidão divina dá fundamento à ousadia de formular uma questão difícil diante do Senhor.",
+            "limit": "O discurso do patriarca não concede autorização para julgar presunçosamente outros destinos."
+          },
+          {
+            "verse": 26,
+            "observation": "O Senhor responde que poupará Sodoma se encontrar cinquenta justos.",
+            "interpretation": "A resposta mostra abertura à misericórdia no próprio processo de juízo e acolhe o apelo apresentado.",
+            "limit": "A condição narrada não informa ainda o total de pessoas justas existentes."
+          },
+          {
+            "verse": 27,
+            "observation": "Abraão reconhece que é pó e cinza enquanto continua a falar.",
+            "interpretation": "A consciência da fragilidade humana acompanha a oração corajosa; humildade não exige silêncio diante de todo mal.",
+            "limit": "A expressão não ordena que a pessoa negue sua dignidade criada por Deus."
+          },
+          {
+            "verse": 28,
+            "observation": "A hipótese diminui o número de cinquenta para quarenta e cinco.",
+            "interpretation": "Ao considerar os cinco que faltariam, Abraão busca compreender a extensão da misericórdia e recebe nova resposta.",
+            "limit": "Não há mecanismo matemático de barganha aplicável a outras orações."
+          },
+          {
+            "verse": 29,
+            "observation": "O terceiro pedido considera quarenta justos e recebe resposta favorável.",
+            "interpretation": "A repetição evidencia perseverança, e a disposição anunciada do Senhor permanece atenta ao bem dos justos.",
+            "limit": "A resposta é específica ao diálogo e não promete ausência de todo juízo."
+          },
+          {
+            "verse": 30,
+            "observation": "Abraão pede paciência e pergunta a respeito de trinta justos.",
+            "interpretation": "Ele mantém reverência enquanto insiste por uma cidade cuja crise não lhe é indiferente.",
+            "limit": "Pedir com humildade não significa que a persistência obrigue Deus a conceder tudo."
+          },
+          {
+            "verse": 31,
+            "observation": "O patriarca se reconhece ousado ao propor vinte pessoas justas.",
+            "interpretation": "A confiança de Abraão permite ampliar a súplica sem reivindicar autoridade sobre o juízo divino.",
+            "limit": "O relato não ensina que a quantidade de tentativas determine o resultado."
+          },
+          {
+            "verse": 32,
+            "observation": "A última hipótese é dez justos e o Senhor promete poupar a cidade nessa condição.",
+            "interpretation": "O diálogo termina com uma disposição concreta de misericórdia, que torna ainda mais significativa a resolução do capítulo seguinte.",
+            "limit": "Não se informa por que Abraão não propôs um número menor."
+          },
+          {
+            "verse": 33,
+            "observation": "Depois de falar com Abraão, o Senhor se retira, e Abraão volta para casa.",
+            "interpretation": "A cena encerra a intercessão e deixa o desfecho para a história em Sodoma; a oração confia a decisão ao caráter divino.",
+            "limit": "O encerramento não constitui um modelo obrigatório de duração da oração."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 1,
+    "chapter_number": 19,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco, ligado tradicionalmente a Moisés, mas a narrativa não nomeia o redator dos acontecimentos.",
+        "audience": "Israel lê a história de Ló no conjunto da vocação de Abraão, como advertência sobre violência, apego e abuso, e como testemunho da misericórdia divina.",
+        "genre": "Narrativa de juízo, resgate e origem de povos vizinhos",
+        "setting": "Ao anoitecer daquele mesmo dia de Abraão, os dois anjos chegam a Sodoma; depois do juízo, Ló e as filhas enfrentam uma nova crise familiar."
+      },
+      "exegesis": {
+        "structure": "Os versos 1–11 apresentam a acolhida e a ameaça coletiva; 12–22 narram o aviso, resgate e refúgio; 23–29 tratam do juízo e da lembrança de Abraão; 30–38 descrevem o episódio na caverna e a origem dos moabitas e amonitas.",
+        "terms": [
+          {
+            "term": "Porta da cidade",
+            "explanation": "Ponto de entrada e lugar de interação social: é onde Ló encontra os visitantes. Estar ali não prova por si só um cargo oficial."
+          },
+          {
+            "term": "Queixas",
+            "explanation": "A violência descrita dá substância ao clamor apresentado em Gênesis 18; outras passagens associam Sodoma também à soberba, negligência e imoralidade."
+          },
+          {
+            "term": "Misericórdia",
+            "explanation": "O narrador atribui a retirada da família diretamente à compaixão do Senhor, apesar da demora de Ló."
+          },
+          {
+            "term": "Zoar",
+            "explanation": "O nome está associado à ideia de uma localidade pequena, conforme a nota da ONBV; é o refúgio pedido por Ló."
+          },
+          {
+            "term": "Moabe e Ben-Ami",
+            "explanation": "Os filhos da história final explicam, na narrativa de Gênesis, a origem de dois povos vizinhos de Israel, sem justificar o ato cometido contra Ló."
+          }
+        ]
+      },
+      "theology": "O juízo contra Sodoma responde a um grave mal coletivo; o resgate de Ló e de sua família é atribuído à misericórdia de Deus e à lembrança de Abraão. A narrativa não encobre as decisões moralmente graves de familiares ou cidadãos. A graça que socorre não legitima violência, e o Senhor distingue justiça de crueldade.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 18,
+          "start": 20,
+          "end": 26,
+          "explanation": "O clamor contra as cidades e a intercessão de Abraão preparam a narrativa de juízo e resgate."
+        },
+        {
+          "book_id": 26,
+          "chapter": 16,
+          "start": 49,
+          "end": 50,
+          "explanation": "Ezequiel denuncia a soberba, o abandono dos necessitados e a imoralidade de Sodoma, mostrando um quadro amplo de maldade."
+        },
+        {
+          "book_id": 42,
+          "chapter": 17,
+          "start": 28,
+          "end": 33,
+          "explanation": "Jesus retoma Sodoma e a mulher de Ló para advertir contra a falsa segurança e o apego quando o Filho do Homem se manifestar."
+        },
+        {
+          "book_id": 61,
+          "chapter": 2,
+          "start": 6,
+          "end": 9,
+          "explanation": "A carta distingue juízo sobre os ímpios e livramento de Ló; chamar Ló de justo não absolve todos os seus atos."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada: consulte o comentário de contexto do IVP em Gênesis 19 sobre porta urbana, hospitalidade e povos vizinhos. Não converta costumes antigos descritos na história em padrões morais, nem trate hipóteses arqueológicas como certezas."
+        }
+      ],
+      "reflection": "O capítulo exige uma escuta séria do clamor provocado por violência e uma leitura cuidadosa da misericórdia, que não implica aprovação de todas as escolhas de quem é socorrido.",
+      "tension": "A cidade deseja violar hóspedes; Ló tenta protegê-los oferecendo as filhas, e depois é vítima de atos sexuais sem consentimento. A saída da família antecede o juízo sobre a cidade, mas não torna as relações familiares automaticamente justas.",
+      "learning": "Uma comunidade fiel recusa a violência coletiva e a lógica de sacrificar vulneráveis para proteger terceiros. Receber misericórdia chama à responsabilidade, ao arrependimento e ao cuidado efetivo, não à justificação de abusos.",
+      "applications": [
+        "Ao receber uma notícia de violência, priorize a segurança e a escuta da vítima, encaminhando a situação aos serviços competentes e à liderança capacitada, sem exigir exposição pública.",
+        "Reveja se sua prática de acolhimento protege também mulheres, crianças, estrangeiros e pessoas em posição de menor poder.",
+        "Ore por proteção e justiça diante de situações de abuso e pratique limites seguros; não pressione uma pessoa ferida a retomar convivência perigosa."
+      ],
+      "prayer": "Deus de justiça e misericórdia, ouve o clamor daqueles que sofrem. Dá-nos coragem para recusar a violência, sabedoria para proteger os vulneráveis e humildade para receber tua graça sem encobrir o pecado.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:19",
+        "edition": "ONBV",
+        "thesis": "O juízo de Sodoma e a saída de Ló mostram que o Senhor ouve o clamor da violência, socorre por misericórdia e não legitima abusos.",
+        "summary": "Os visitantes de Ló são ameaçados por uma multidão que cerca sua casa e exige relações sexuais coercitivas. Ló protesta, mas oferece suas filhas, proposta que não recebe autorização divina. Os anjos impedem o ataque e anunciam a destruição. Apesar da hesitação, a família é conduzida para fora por misericórdia; Ló alcança Zoar, mas sua esposa olha para trás. Abraão observa as consequências, e o narrador relaciona o resgate à lembrança dele por Deus. Na caverna, duas filhas que temem perder a descendência praticam incesto mediante embriaguez do pai, que não percebe os atos. O relato termina com a origem dos moabitas e amonitas.",
+        "reading_method": "Acompanhe quem age em cada cena, distinguindo ações divinas, ordens dos anjos, decisões humanas e suas consequências. Observe especialmente os versos 8, 16, 29 e 33–35, sem ler o relato de abuso como autorização.",
+        "movements": [
+          {
+            "title": "Acolhida diante da violência coletiva",
+            "start": 1,
+            "end": 11,
+            "explanation": "A visita que Ló acolhe se torna ocasião de hostilidade da cidade e revela também a grave injustiça de sua proposta às filhas."
+          },
+          {
+            "title": "Aviso, hesitação e misericórdia",
+            "start": 12,
+            "end": 22,
+            "explanation": "Os anjos oferecem oportunidade de saída, conduzem a família e aceitam o pedido de refúgio na pequena Zoar."
+          },
+          {
+            "title": "Juízo e memória de Abraão",
+            "start": 23,
+            "end": 29,
+            "explanation": "A chegada de Ló coincide com o juízo das cidades; a lembrança de Abraão explica o resgate sem apagar as consequências."
+          },
+          {
+            "title": "A crise familiar e a origem de povos",
+            "start": 30,
+            "end": 38,
+            "explanation": "A família refugiada tenta garantir descendência pela embriaguez e por atos sexuais incestuosos contra Ló; o narrador registra os filhos resultantes."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 5,
+            "insight": "A exigência da multidão ocorre sob cerco e ameaça; a cena é de tentativa de violência sexual, não de relacionamento consentido."
+          },
+          {
+            "verse": 8,
+            "insight": "A proposta de oferecer as filhas pertence a Ló, não a uma ordem divina, e não deve ser defendida como hospitalidade."
+          },
+          {
+            "verse": 16,
+            "insight": "A expressão de misericórdia explica por que os anjos agem mesmo diante da demora de Ló."
+          },
+          {
+            "verse": 29,
+            "insight": "Deus lembra Abraão no momento do resgate de Ló, ligando a história à intercessão do capítulo anterior."
+          },
+          {
+            "verse": 35,
+            "insight": "O narrador assinala ausência de percepção de Ló e, portanto, não há base para presumir o consentimento dele."
+          }
+        ],
+        "biblical_theology": "Gênesis 19 responde ao clamor do capítulo anterior e mostra que juízo e misericórdia não são opostos no caráter divino. Jesus e a Segunda Carta de Pedro retomam os acontecimentos como advertência escatológica e testemunho da capacidade divina de livrar. Na tradição cristã, a graça antecede e possibilita a resposta humana; o socorro particular oferecido a Ló não resolve isoladamente debates sobre soteriologia nem dispensa a obediência. O juízo específico do relato não pode ser projetado automaticamente sobre desastres contemporâneos.",
+        "doctrines": [
+          {
+            "title": "Justiça divina",
+            "verse": 13,
+            "teaching": "A destruição é apresentada como missão recebida do Senhor em resposta à gravidade das acusações e à corrupção demonstrada no relato.",
+            "limit": "A narrativa não concede a seres humanos autorização para executar juízos coletivos em nome de Deus."
+          },
+          {
+            "title": "Misericórdia",
+            "verse": 16,
+            "teaching": "O resgate da família parte da iniciativa compassiva de Deus antes que Ló consiga agir prontamente diante do perigo.",
+            "limit": "Este resgate temporal não determina, sozinho, a relação entre graça e liberdade na salvação eterna."
+          },
+          {
+            "title": "Responsabilidade e dignidade",
+            "verse": 8,
+            "teaching": "O cuidado com hóspedes não pode ser praticado mediante exposição de outras pessoas à violência sexual. Todas as pessoas merecem proteção.",
+            "limit": "Costumes de proteção do hóspede não justificam o sacrifício da segurança ou do consentimento de terceiros."
+          },
+          {
+            "title": "Vigilância e desapego",
+            "verse": 26,
+            "teaching": "Jesus retoma a mulher de Ló para advertir seus ouvintes sobre falsa segurança e apego no momento de sua manifestação.",
+            "limit": "Não é legítimo converter todo sofrimento em castigo por apego nem inventar o motivo interior da mulher."
+          }
+        ],
+        "interpretive_care": "O capítulo contém ameaça de estupro, oferta de filhas à violência e incesto com pessoa embriagada incapaz de consentir. Não confunda registro narrativo com aprovação; não atribua culpa a vítimas, não trate a violência de Sodoma como retrato de toda pessoa LGBTQ+, e não generalize a origem dos povos para depreciar seus descendentes. Se o texto despertar lembranças difíceis, permita pausa e busca de apoio seguro.",
+        "questions": [
+          "Que elementos tornam a ameaça contra os hóspedes uma violência coletiva e não hospitalidade apenas deficiente?",
+          "Em que o resgate de Ló mostra iniciativa de misericórdia mesmo quando a resposta humana é falha?",
+          "Como distinguir a autoridade divina para julgar da responsabilidade cristã de proteger pessoas vítimas de abuso?"
+        ],
+        "exercise": "Trace uma tabela com quatro cenas: ameaça, saída, juízo e caverna. Em cada uma identifique quem age, quem está em risco e o que a narrativa atribui a Deus. Em grupo, não peça relatos pessoais de abuso; concentre a conversa em medidas de proteção e discernimento do texto.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Os dois anjos chegam à porta de Sodoma ao anoitecer, e Ló os recebe.",
+            "interpretation": "A identificação dos visitantes como anjos esclarece sua missão no movimento que começou em Manre.",
+            "limit": "Não se pode concluir apenas pela posição de Ló que ele exercia certo cargo."
+          },
+          {
+            "verse": 2,
+            "observation": "Ló oferece hospedagem e cuidado, mas os visitantes inicialmente preferem a praça.",
+            "interpretation": "O contraste entre casa e espaço público prepara a questão da segurança dos estrangeiros na cidade.",
+            "limit": "Não se informa o motivo exato da recusa inicial dos anjos."
+          },
+          {
+            "verse": 3,
+            "observation": "Os visitantes aceitam a insistência de Ló e comem o banquete preparado.",
+            "interpretation": "A acolhida compartilha o cenário doméstico de Gênesis 18, mas será posta à prova pela hostilidade da cidade.",
+            "limit": "A refeição com pães sem fermento não institui a Páscoa neste contexto."
+          },
+          {
+            "verse": 4,
+            "observation": "Homens da cidade, jovens e velhos, cercam a casa antes do repouso.",
+            "interpretation": "A descrição ressalta a dimensão coletiva da ameaça, envolvendo gerações na intimidação dos hóspedes.",
+            "limit": "O texto não permite calcular números exatos nem a participação individual de toda a população."
+          },
+          {
+            "verse": 5,
+            "observation": "A multidão exige que Ló entregue seus hóspedes para relações sexuais.",
+            "interpretation": "Cerco e exigência evidenciam uma tentativa de coerção e violência sexual, não um encontro livre e consentido.",
+            "limit": "Não generalize essa ação criminosa a grupos humanos por orientação sexual."
+          },
+          {
+            "verse": 6,
+            "observation": "Ló sai para o lado de fora e fecha a porta atrás de si.",
+            "interpretation": "A separação física marca uma tentativa de interpor-se entre a multidão e os hóspedes ameaçados.",
+            "limit": "Sair para confrontar agressões não é regra de segurança para todas as situações."
+          },
+          {
+            "verse": 7,
+            "observation": "Ló chama os homens de irmãos e pede que não cometam a maldade.",
+            "interpretation": "A linguagem de apelo busca deter a ação criminosa; a identificação moral da ameaça não permite relativizá-la.",
+            "limit": "Não revela uma mudança de intenção dos homens nem parentesco literal com Ló."
+          },
+          {
+            "verse": 8,
+            "observation": "Ló oferece as duas filhas para serem entregues à multidão em lugar dos visitantes.",
+            "interpretation": "A alternativa proposta é igualmente violenta e nega a dignidade das filhas; ela pertence ao personagem, não ao mandamento de Deus.",
+            "limit": "Nenhum dever de hospitalidade justifica oferecer outra pessoa para abuso."
+          },
+          {
+            "verse": 9,
+            "observation": "A multidão despreza Ló por ser estrangeiro e ameaça agredi-lo pior.",
+            "interpretation": "A hostilidade une ameaça sexual, agressão física e rejeição da autoridade moral de um residente considerado de fora.",
+            "limit": "Não se deve atribuir a todos os conflitos migratórios a mesma história."
+          },
+          {
+            "verse": 10,
+            "observation": "Os hóspedes puxam Ló para dentro e fecham a porta.",
+            "interpretation": "A intervenção interrompe o avanço dos agressores e protege quem se encontrava exposto do lado de fora.",
+            "limit": "Não ensina que ajuda sobrenatural dispensa medidas concretas de segurança."
+          },
+          {
+            "verse": 11,
+            "observation": "Os agressores são cegados e não conseguem localizar a porta.",
+            "interpretation": "O poder dos enviados impede a invasão; os atacantes encontram um limite efetivo para sua violência.",
+            "limit": "O relato não permite tratar deficiência visual em geral como punição moral."
+          },
+          {
+            "verse": 12,
+            "observation": "Os hóspedes perguntam por outros parentes a serem retirados da cidade.",
+            "interpretation": "O aviso oferece possibilidade de resgate além das pessoas já reunidas na casa de Ló.",
+            "limit": "A pergunta não confirma que todos os parentes mencionados existiam."
+          },
+          {
+            "verse": 13,
+            "observation": "Os anjos anunciam a destruição devido à gravidade das acusações e à ordem divina.",
+            "interpretation": "O juízo anunciado se conecta à investigação de Gênesis 18, não a uma vingança independente dos mensageiros.",
+            "limit": "Não constitui autorização humana para atacar cidades consideradas injustas."
+          },
+          {
+            "verse": 14,
+            "observation": "Ló avisa os futuros genros, que entendem suas palavras como brincadeira.",
+            "interpretation": "A resposta dos jovens exemplifica a recusa em levar a sério uma advertência que exige ação urgente.",
+            "limit": "Não se afirma por que eles interpretaram a fala daquela maneira."
+          },
+          {
+            "verse": 15,
+            "observation": "Ao amanhecer, os anjos insistem para que a família saia logo.",
+            "interpretation": "A proximidade do perigo confere urgência ao aviso misericordioso, ainda dirigido aos que podem deixar a cidade.",
+            "limit": "Não oferece uma fórmula para identificar datas de juízos futuros."
+          },
+          {
+            "verse": 16,
+            "observation": "Ló demora, e os anjos conduzem Ló, sua mulher e duas filhas pelas mãos para fora.",
+            "interpretation": "O narrador atribui a intervenção à misericórdia do Senhor e não à prontidão perfeita de Ló.",
+            "limit": "O socorro circunstancial não prova sozinho uma doutrina sobre graça irresistível."
+          },
+          {
+            "verse": 17,
+            "observation": "Os fugitivos recebem ordem de correr às montanhas sem olhar para trás.",
+            "interpretation": "A direção e a proibição expressam a urgência do livramento daquela área ameaçada pela destruição.",
+            "limit": "Não institui um tabu universal contra olhar fisicamente para trás."
+          },
+          {
+            "verse": 18,
+            "observation": "Ló contrapõe um pedido à direção que acabara de receber.",
+            "interpretation": "Sua resposta revela hesitação diante das instruções e abre o diálogo sobre outro lugar de segurança.",
+            "limit": "Não é modelo para recusar automaticamente orientações claras de Deus."
+          },
+          {
+            "verse": 19,
+            "observation": "Ló reconhece a bondade recebida e expressa temor de morrer nas montanhas.",
+            "interpretation": "O reconhecimento do resgate coexiste com o medo do perigo que ele imagina na fuga proposta.",
+            "limit": "O temor não significa que já conhecesse todos os riscos do caminho."
+          },
+          {
+            "verse": 20,
+            "observation": "Ló pede abrigo numa pequena cidade próxima que considera alcançável.",
+            "interpretation": "O pedido de uma alternativa concreta nasce de sua fragilidade percebida e do desejo de sobreviver.",
+            "limit": "Não há indicação de que cidades pequenas sejam naturalmente justas."
+          },
+          {
+            "verse": 21,
+            "observation": "O anjo aceita o pedido e anuncia que aquela cidade será poupada.",
+            "interpretation": "A resposta ajusta o itinerário e manifesta misericórdia para além da família, sem negar a seriedade do juízo.",
+            "limit": "O livramento de Zoar não equivale a atestado moral de todos os seus habitantes."
+          },
+          {
+            "verse": 22,
+            "observation": "O anjo exige pressa e vincula sua ação à chegada de Ló a Zoar.",
+            "interpretation": "O prazo do juízo é narrativamente ligado à proteção prometida; o nome Zoar remete à pequenez mencionada.",
+            "limit": "A fala não estabelece que Deus seja incapaz por natureza antes do deslocamento humano."
+          },
+          {
+            "verse": 23,
+            "observation": "Ló chega a Zoar enquanto o sol aparece no horizonte.",
+            "interpretation": "A referência à manhã faz a transição entre a retirada bem-sucedida e o início da destruição.",
+            "limit": "O horário não permite localizar com precisão arqueológica a cidade."
+          },
+          {
+            "verse": 24,
+            "observation": "O Senhor faz cair fogo e enxofre sobre Sodoma e Gomorra.",
+            "interpretation": "O narrador atribui o juízo específico ao Senhor, concluindo a advertência iniciada no capítulo anterior.",
+            "limit": "Não se oferece explicação científica conclusiva para o acontecimento."
+          },
+          {
+            "verse": 25,
+            "observation": "Cidades, habitantes e vegetação da planície são atingidos pelo juízo.",
+            "interpretation": "O alcance descrito apresenta a devastação coletiva como desfecho grave da crise moral e da decisão divina.",
+            "limit": "Não autoriza classificar toda catástrofe posterior como juízo divino específico."
+          },
+          {
+            "verse": 26,
+            "observation": "A mulher de Ló olha para trás e se torna uma estátua de sal.",
+            "interpretation": "O acontecimento é ligado à proibição anterior; Jesus o retoma como advertência escatológica sobre apego e falsa segurança.",
+            "limit": "Não conhecemos os motivos íntimos da mulher nem devemos inventar sua biografia."
+          },
+          {
+            "verse": 27,
+            "observation": "Abraão retorna cedo ao lugar em que estivera diante do Senhor.",
+            "interpretation": "O retorno liga a consequência visível da crise ao lugar da intercessão ocorrida no capítulo anterior.",
+            "limit": "Não indica ainda que Abraão soubesse o destino de cada familiar."
+          },
+          {
+            "verse": 28,
+            "observation": "Abraão vê a fumaça que sobe sobre a região devastada.",
+            "interpretation": "A experiência do intercessor é marcada pela visão da devastação, sem que seu pedido tenha garantido a preservação inteira da cidade.",
+            "limit": "O verso não descreve o juízo como motivo de celebração de Abraão."
+          },
+          {
+            "verse": 29,
+            "observation": "O narrador atribui o resgate de Ló à lembrança de Abraão por Deus.",
+            "interpretation": "A conexão com o intercessor mostra que a misericórdia dispensada a Ló se insere na história da aliança.",
+            "limit": "Lembrar não significa que Deus tivesse esquecido Abraão anteriormente."
+          },
+          {
+            "verse": 30,
+            "observation": "Ló deixa Zoar por medo e passa a viver com as filhas numa caverna.",
+            "interpretation": "A fuga continua a produzir consequências de isolamento e insegurança percebida, apesar do livramento anterior.",
+            "limit": "Não é possível diagnosticar clinicamente os três personagens pelo relato."
+          },
+          {
+            "verse": 31,
+            "observation": "A filha mais velha afirma não haver homens com quem se casar na região.",
+            "interpretation": "A preocupação com a continuidade da família move sua fala; trata-se de perspectiva relatada da personagem.",
+            "limit": "Não se conclui que todos os homens da terra estivessem mortos."
+          },
+          {
+            "verse": 32,
+            "observation": "A filha mais velha propõe embriagar Ló para obter descendência.",
+            "interpretation": "O projeto converte o anseio por descendentes em violação da integridade e do consentimento do próprio pai.",
+            "limit": "Um objetivo de sobrevivência familiar não torna aceitável o incesto coercitivo."
+          },
+          {
+            "verse": 33,
+            "observation": "A filha mais velha pratica o ato depois que Ló é embriagado e não percebe.",
+            "interpretation": "A ausência de percepção é explícita; a cena descreve um ato sexual sem consentimento, que não recebe aprovação divina.",
+            "limit": "Não se deve culpar a pessoa incapacitada por não ter conseguido impedir a violência."
+          },
+          {
+            "verse": 34,
+            "observation": "A filha mais velha relata o ato e instrui a irmã a repeti-lo.",
+            "interpretation": "O planejamento deliberado prolonga a violência sob a justificativa da preservação da linhagem.",
+            "limit": "Não há base textual para assumir que as filhas receberam ordem divina."
+          },
+          {
+            "verse": 35,
+            "observation": "A filha mais nova repete o ato após nova embriaguez do pai, novamente sem percepção.",
+            "interpretation": "A repetição confirma o padrão de incapacitação e abuso, não duas relações voluntárias.",
+            "limit": "O parentesco ou a intoxicação não equivalem a consentimento sexual."
+          },
+          {
+            "verse": 36,
+            "observation": "O narrador registra a gravidez das duas filhas por meio do próprio pai.",
+            "interpretation": "O resultado biológico surge da violência descrita e introduz a explicação narrativa das linhagens subsequentes.",
+            "limit": "A existência de descendentes não torna legítimo o modo como foram concebidos."
+          },
+          {
+            "verse": 37,
+            "observation": "A filha mais velha nomeia seu filho Moabe, associado à origem dos moabitas.",
+            "interpretation": "O relato etiológico conecta a história familiar aos povos conhecidos pelos leitores posteriores de Israel.",
+            "limit": "A origem narrada não atribui culpa moral hereditária a todos os moabitas."
+          },
+          {
+            "verse": 38,
+            "observation": "A filha mais nova chama seu filho Ben-Ami, associado aos amonitas.",
+            "interpretation": "A segunda genealogia encerra a história de Ló relacionando-a a outro povo vizinho na memória de Israel.",
+            "limit": "O texto não legitima desprezo ou violência contra os descendentes desse povo."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 11,
+    "study": {
+      "literary_context": {
+        "author": "O título musical da ONBV atribui o poema a Davi. A voz do orante poderia ser compreendida à luz das perseguições narradas sobre Davi em Samuel, mas o salmo não identifica a ocasião em que foi composto.",
+        "audience": "A oração individual foi preservada para a comunidade que canta e ora. O título dirigido ao mestre de música indica uso comunitário, embora o primeiro verso se desenvolva na forma de um diálogo pessoal.",
+        "genre": "Salmo de confiança em contexto de ameaça e injustiça",
+        "setting": "A imagem dos inimigos que atuam escondidos e dos alicerces sociais destruídos situa a oração num ambiente em que a integridade já não parece suficiente para proteger alguém. A questão não é ausência de perigo, mas em quem depositar a esperança quando os mecanismos humanos de justiça falham."
+      },
+      "exegesis": {
+        "structure": "O verso 1 abre com a declaração de refúgio e a pergunta indignada diante do conselho de fuga. Os versos 2–3 descrevem uma ameaça concreta e o colapso das condições que sustentam uma sociedade justa. A partir do verso 4, o adversativo introduz o contraponto: o governo divino permanece. Nos versos 5–6, o olhar divino se revela como discernimento moral e juízo contra a violência; o verso 7 fundamenta a confiança no próprio caráter justo do Senhor e na esperança da sua presença.",
+        "terms": [
+          {
+            "term": "Lugar seguro",
+            "explanation": "O salmista começa confessando onde repousa sua confiança. A imagem que o interlocutor oferece, um pássaro refugiado na montanha, contrasta com esse refúgio anterior. Não é necessário entender que todo afastamento físico contradiga a fé; a questão do poema é o lugar último da segurança."
+          },
+          {
+            "term": "Alicerces",
+            "explanation": "A ONBV explicita a metáfora dos fundamentos com a lei e a justiça que sustentam a sociedade. O poema parte da hipótese do colapso desses fundamentos e pergunta como o justo pode agir. A imagem não deve ser reduzida a uma situação partidária ou a uma crise específica."
+          },
+          {
+            "term": "Templo e trono",
+            "explanation": "As duas imagens expressam a santidade e a soberania do Senhor. O espaço de culto e a linguagem do governo celeste respondem ao aparente vazio de autoridade entre os homens. O verso não depende de identificar um templo terrestre de determinada época."
+          },
+          {
+            "term": "Pôr à prova",
+            "explanation": "O olhar divino não é indiferente: examina a conduta tanto de quem obedece quanto de quem rejeita o Senhor. A distinção é moral, porque Deus abomina a violência e ama a justiça. A provação não equivale a condenação, nem permite atribuir cada sofrimento a uma prova especialmente enviada."
+          },
+          {
+            "term": "Viver na presença de Deus",
+            "explanation": "O encerramento contrapõe o destino de quem cultiva a violência à esperança de comunhão com o Senhor. A linguagem tradicional de contemplar a face divina exprime acolhimento e relação, não domínio humano sobre o mistério de Deus."
+          }
+        ]
+      },
+      "theology": "A justiça não depende das circunstâncias que os homens conseguem controlar, pois seu fundamento último é o caráter de Deus. O salmo afirma que o Senhor conhece o coração, examina a todos e não trata a violência como moralmente neutra. O orante responde com confiança e integridade. Na leitura cristã, essa confiança é inseparável da graça: não compramos a presença de Deus por mérito, mas somos chamados a responder com fé obediente e perseverante ao Deus que nos acolhe em Cristo.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 19,
+          "start": 24,
+          "end": 29,
+          "explanation": "A chuva de fogo e enxofre no relato de Sodoma oferece um paralelo bíblico à imagem poética do Salmo 11:6. Gênesis também distingue a destruição da cidade do socorro concedido a Ló. O paralelo não transforma toda calamidade atual em prova de juízo divino."
+        },
+        {
+          "book_id": 19,
+          "chapter": 33,
+          "start": 13,
+          "end": 15,
+          "explanation": "O Senhor observa toda a humanidade e conhece cada coração. A passagem ajuda a compreender o olhar do Rei celeste em Salmo 11:4 como conhecimento que ultrapassa as aparências."
+        },
+        {
+          "book_id": 40,
+          "chapter": 5,
+          "start": 8,
+          "end": 12,
+          "explanation": "Jesus promete que os puros de coração verão a Deus e declara felizes os perseguidos por causa da justiça. A comunhão divina e a fidelidade em meio à oposição se unem, sem promessa de ausência imediata de sofrimento."
+        },
+        {
+          "book_id": 60,
+          "chapter": 3,
+          "start": 12,
+          "end": 17,
+          "explanation": "Pedro retoma em 3:12 a linguagem do Salmo 34 sobre o olhar atento do Senhor, e desenvolve a esperança de fazer o bem mesmo quando isso traz sofrimento. É uma aproximação temática a Salmo 11, não uma citação direta deste salmo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente para esta exposição: o comentário aos Salmos pode ampliar o estudo das imagens de refúgio, dos fundamentos e do santuário enquanto linguagem de confiança e governo. A circunstância histórica deve permanecer aberta ao exame da evidência, pois o poema não identifica os perseguidores."
+        }
+      ],
+      "reflection": "O salmo não começa pedindo que o mundo pare de ser perigoso. Começa confessando que Deus é digno de confiança, e depois dá nome à insegurança real. Essa ordem não diminui a gravidade da violência; impede que a violência tenha a última palavra sobre nossa identidade e nossas escolhas. Quando os fundamentos públicos falham, a esperança cristã pode inspirar ações prudentes e corajosas, não resignação.",
+      "tension": "Os que atuam na sombra podem escapar do olhar humano, e a justiça social parece vulnerável. Ainda assim, o Senhor vê, examina e ama a retidão. O salmo não descreve o momento em que a ameaça termina, mas sustenta a possibilidade de continuar fiel enquanto ela existe.",
+      "learning": "Deus não é indiferente à violência nem limitado pelo colapso das instituições. Fé e prudência podem caminhar juntas: buscar refúgio no Senhor permite reconhecer o perigo, proteger quem sofre e agir com integridade sem recorrer ao desespero ou à vingança.",
+      "applications": [
+        "Nomeie uma circunstância em que a pressão ou a injustiça tornam difícil agir corretamente. Ore a partir do verso 4, lembrando que Deus vê o que ninguém mais percebe, e planeje uma resposta responsável.",
+        "Se alguém sofrer intimidação ou abuso, escute-o com respeito e colabore para encontrar proteção e apoio adequado. Não sugira que buscar segurança demonstre incredulidade.",
+        "Examine uma decisão cotidiana em que seria vantajoso agir de maneira desonesta. Escolha a integridade por amor a Deus e ao próximo, não para conquistar recompensa ou reconhecimento."
+      ],
+      "prayer": "Senhor justo, quando a violência e o medo parecem destruir os fundamentos da minha confiança, lembra-me que teu governo permanece. Ensina-me a confiar em ti, reconhecer o perigo com prudência, amparar quem sofre e resistir ao mal sem me tornar semelhante a ele. Sustenta minha esperança em tua presença.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:11",
+        "edition": "ONBV",
+        "thesis": "Quando a violência ameaça os justos e os fundamentos sociais parecem ruir, o Senhor continua reinando, discernindo o coração e sustentando a esperança dos que amam a justiça.",
+        "summary": "O Salmo 11 coloca lado a lado duas leituras da mesma crise. A primeira destaca o perigo, a necessidade de fugir e a aparente impotência diante de uma sociedade desestruturada. O salmista não responde negando as ameaças: volta-se para o Senhor, cujo trono não foi abalado por elas. Os adversários agem nas sombras, mas nada pode esconder-se completamente do olhar divino. O exame de Deus distingue a retidão da violência, e o poema anuncia que o mal não permanecerá impune indefinidamente. A conclusão desloca a atenção do conflito para a esperança de viver na presença daquele que é justo. A passagem não conta como a crise termina; ensina uma postura fiel diante dela.",
+        "reading_method": "Leia os versos 1–3 anotando o que ameaça a segurança do justo. Em seguida, observe a mudança introduzida por ‘mas’ no verso 4 e liste as ações atribuídas ao Senhor em 4–7. Compare a segurança proposta no início com a esperança de comunhão do final, sem confundir a descrição poética do perigo com instruções sobre como lidar com cada situação.",
+        "movements": [
+          {
+            "title": "Refúgio e fundamentos ameaçados",
+            "start": 1,
+            "end": 3,
+            "explanation": "A declaração de confiança enfrenta o conselho de fuga, a hostilidade escondida e a pergunta angustiante sobre o que resta ao justo quando a estrutura social falha."
+          },
+          {
+            "title": "O governo que permanece",
+            "start": 4,
+            "end": 5,
+            "explanation": "O Senhor não perde seu lugar de governo diante da desordem humana. Sua atenção não é mera vigilância: examina a vida moral e rejeita a violência."
+          },
+          {
+            "title": "O juízo e a presença",
+            "start": 6,
+            "end": 7,
+            "explanation": "O poema contrapõe o castigo da maldade à esperança dos que amam a retidão. Seu fundamento é o caráter justo do Senhor, que não se identifica com a violência dos homens."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A confissão do Senhor como refúgio aparece antes do conselho de fugir; ela organiza toda a resposta do orante."
+          },
+          {
+            "verse": 3,
+            "insight": "A pergunta não descreve apenas medo pessoal: a destruição dos fundamentos aponta para uma crise mais ampla de justiça."
+          },
+          {
+            "verse": 4,
+            "insight": "O ‘mas’ estabelece o centro do argumento: a fragilidade da sociedade não significa que o trono de Deus esteja vazio."
+          },
+          {
+            "verse": 7,
+            "insight": "A justiça amada pelo Senhor está fundada em quem ele é, e o poema termina com esperança de comunhão, não de superioridade pessoal."
+          }
+        ],
+        "biblical_theology": "A imagem do fogo em 11:6 remete ao repertório bíblico de juízo, do qual Gênesis 19:24–29 é um exemplo, mas a linguagem poética não autoriza identificar qualquer desastre com uma punição divina. O conhecimento dos corações em 11:4 encontra paralelo em Salmo 33:13–15. No horizonte cristão, as bem-aventuranças de Mateus 5:8–12 articulam a esperança de ver Deus e a realidade de sofrer pela justiça. Uma leitura pentecostal arminiana acolhe essa esperança como dom da graça, ao qual se responde com confiança, santidade e perseverança dependentes do Espírito. O salmo, porém, não expõe sozinho todos os detalhes da justificação, da segurança da salvação ou da manifestação final do juízo.",
+        "doctrines": [
+          {
+            "title": "Soberania e conhecimento de Deus",
+            "verse": 4,
+            "teaching": "O Senhor permanece soberano e conhece aquilo que a sociedade não consegue enxergar. Sua santidade é a base da confiança, especialmente diante da impunidade aparente.",
+            "limit": "A providência divina não implica que Deus aprove toda decisão humana nem que possamos explicar seus propósitos em cada sofrimento."
+          },
+          {
+            "title": "Santidade e justiça divina",
+            "verse": 5,
+            "teaching": "Deus distingue moralmente a integridade da violência, e seu exame alcança a todos. Seu amor pela justiça impede tratarmos a opressão como um problema insignificante.",
+            "limit": "A reprovação divina da violência não dá aos leitores autoridade para punir arbitrariamente outras pessoas."
+          },
+          {
+            "title": "Integridade como resposta à graça",
+            "verse": 7,
+            "teaching": "A esperança da presença de Deus está relacionada à retidão de coração. À luz do evangelho, a obediência não é preço de aceitação, mas resposta viva à graça do Deus que chama e sustenta seu povo.",
+            "limit": "O verso não apresenta uma fórmula completa de justificação nem equipara comunhão com Deus a desempenho religioso."
+          }
+        ],
+        "interpretive_care": "O salmista recusa uma segurança fundada apenas na fuga e no medo; isso não institui proibição de se afastar de uma ameaça verdadeira. Não use o texto para constranger vítimas de abuso ou perseguição a permanecer no perigo. O título dá uma atribuição davídica, não uma data nem um episódio comprovado de sua vida. O fogo e o enxofre pertencem à linguagem bíblica do juízo divino e não são autorização de vingança ou explicação de toda calamidade. A confiança e a obediência do justo não significam impecabilidade, garantia de imunidade física ou salvação conquistada por obras.",
+        "questions": [
+          "Como a declaração de confiança do primeiro verso orienta a leitura da ameaça e do colapso social nos versos seguintes?",
+          "Que diferença o olhar atento de Deus faz para nossa compreensão da injustiça oculta ou da impunidade?",
+          "Como podemos buscar refúgio em Deus e, ao mesmo tempo, tomar decisões prudentes e proteger pessoas ameaçadas?"
+        ],
+        "exercise": "Faça duas colunas: na primeira, escreva duas circunstâncias que você não controla; na segunda, anote duas ações de integridade ou cuidado que pode realizar com segurança. Ore lendo o verso 4 e escolha uma dessas ações para esta semana, sem assumir que deve resolver sozinho uma injustiça sistêmica.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O orante declara que se abriga no Senhor e questiona a proposta de encontrar segurança nas montanhas, como um pássaro em fuga.",
+            "interpretation": "O início estabelece o lugar da confiança antes de discutir a ameaça. A imagem da montanha dramatiza o conselho recebido, mas não pode substituir a relação de dependência do Senhor. O texto confronta uma decisão movida apenas pelo medo, não todo ato prudente de procurar abrigo físico.",
+            "limit": "Buscar proteção material ou sair de um ambiente violento não significa abandonar a confiança em Deus."
+          },
+          {
+            "verse": 2,
+            "observation": "Os que não temem o Senhor são descritos preparando ataques escondidos contra pessoas honestas e justas.",
+            "interpretation": "O justo pode sofrer justamente porque sua integridade provoca oposição. A ameaça na sombra antecipa o contraste com o verso 4, em que Deus vê o interior das pessoas. O segredo protege os agressores do olhar humano, mas não os torna invisíveis ao Juiz.",
+            "limit": "Não trate toda discordância como perseguição nem use o salmo para identificar indiscriminadamente inimigos atuais."
+          },
+          {
+            "verse": 3,
+            "observation": "A crise é apresentada como destruição dos alicerces da sociedade, explicitados na ONBV como lei e justiça.",
+            "interpretation": "A pergunta sobre o que resta ao justo expressa uma situação em que a virtude pessoal e os recursos disponíveis parecem insuficientes. A responsabilidade de viver de modo íntegro não desaparece porque as instituições falharam, mas o poema também reconhece o limite da agência individual.",
+            "limit": "Não conclua que instituições e leis são inúteis ou que o justo deve vencer sozinho toda injustiça."
+          },
+          {
+            "verse": 4,
+            "observation": "O Senhor permanece no seu santo templo, reina nos céus e observa atentamente o interior de cada pessoa.",
+            "interpretation": "O trono celeste responde à crise dos fundamentos, enquanto o olhar divino responde à ação nas sombras. O governo de Deus é estável quando a ordem humana se desorganiza, e seu conhecimento dos corações ultrapassa aquilo que testemunhas e tribunais terrenos podem perceber.",
+            "limit": "O texto não identifica um templo terrestre específico nem promete que toda injustiça será reparada no nosso prazo."
+          },
+          {
+            "verse": 5,
+            "observation": "O Senhor examina tanto os que lhe obedecem quanto os que o ignoram, e se opõe a quem vive da violência.",
+            "interpretation": "O conhecimento divino conduz ao discernimento moral; não se trata de um olhar indiferente à opressão. Também quem se identifica com o justo está sob o exame do Senhor. A justiça divina impede que a confiança se transforme em presunção de superioridade.",
+            "limit": "Não diagnostique toda dor como castigo, prova divina particular ou evidência de insuficiência espiritual."
+          },
+          {
+            "verse": 6,
+            "observation": "O poeta emprega as imagens da chuva de fogo e enxofre e de um vento ardente para anunciar o castigo do mal.",
+            "interpretation": "O juízo poético revela a gravidade da violência aos olhos de Deus e a precariedade da posição do agressor que parecia intocável. Imagens semelhantes aparecem em Gênesis 19, mas o salmo não descreve um acontecimento exato nem determina quando o Senhor julgará cada injustiça.",
+            "limit": "Não interprete cada catástrofe como punição identificável nem aplique as imagens de juízo como licença para vingança."
+          },
+          {
+            "verse": 7,
+            "observation": "O último verso afirma que o Senhor ama a justiça porque é justo e promete sua presença aos que obedecem de coração.",
+            "interpretation": "O argumento culmina no caráter de Deus, e não na capacidade do orante de vencer seus adversários. A esperança de viver na sua presença responde de forma mais profunda à insegurança inicial: a integridade encontra seu sentido na comunhão com o Senhor, não na vantagem produzida por ela.",
+            "limit": "Não converta a obediência em moeda para comprar salvação ou em garantia de que o justo jamais sofrerá."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 43,
+    "chapter_number": 11,
+    "study": {
+      "literary_context": {
+        "author": "A tradição transmite este livro como Evangelho segundo João. O narrador fornece esclarecimentos sobre os episódios, mas não identifica aqui seu nome.",
+        "audience": "Leitores convidados a crer que Jesus é o Cristo e a compreender sua identidade diante da morte, do sofrimento e da oposição religiosa.",
+        "genre": "Narrativa de sinal, diálogos de fé e transição para a paixão",
+        "setting": "Entre o fim de João 10 e a aproximação da Páscoa, Jesus é chamado a Betânia, perto de Jerusalém, onde encontra Marta, Maria e os visitantes no contexto do luto por Lázaro."
+      },
+      "exegesis": {
+        "structure": "Em 1–16, o pedido das irmãs e a demora antecedem o retorno à Judeia. Em 17–27, Jesus conversa com Marta; em 28–37, encontra Maria e os visitantes. Em 38–44, chama Lázaro para fora. Em 45–54, o sinal provoca fé e oposição; 55–57 situa a tensão às vésperas da Páscoa.",
+        "terms": [
+          {
+            "term": "Ressurreição",
+            "explanation": "A esperança do último dia, confessada por Marta, está ligada à identidade do próprio Jesus. A volta de Lázaro à vida é sinal de sua autoridade, não ainda a consumação da ressurreição final."
+          },
+          {
+            "term": "Glória",
+            "explanation": "O episódio manifesta a atuação do Pai e do Filho, mas o sinal também encaminha Jesus à sua própria entrega; a glória não é identificada com facilidade ou prestígio político."
+          },
+          {
+            "term": "Crer",
+            "explanation": "O capítulo liga a fé à confiança pessoal em Jesus como enviado de Deus. Seu convite é graça anterior à resposta e a fé não exerce controle sobre os resultados do sofrimento."
+          },
+          {
+            "term": "Reunir",
+            "explanation": "A interpretação da morte de Jesus no verso 52 amplia sua obra além de uma única nação, formando um povo que não depende de identidade étnica ou conveniência política."
+          }
+        ]
+      },
+      "theology": "Jesus, plenamente divino e plenamente humano, manifesta autoridade singular sobre a morte e chora com os enlutados. A esperança da ressurreição tem sua fonte nele. O Pai envia o Filho, cuja entrega alcança além de Israel. Na leitura cristã arminiana, a graça vem primeiro, chama a fé pessoal e não faz dessa resposta uma conquista nem garantia automática de toda cura nesta vida.",
+      "connections": [
+        {
+          "book_id": 27,
+          "chapter": 12,
+          "start": 2,
+          "end": 3,
+          "explanation": "Daniel apresenta a ressurreição e destinos definitivos; oferece um horizonte anterior à confissão de Marta sobre o último dia."
+        },
+        {
+          "book_id": 23,
+          "chapter": 25,
+          "start": 6,
+          "end": 9,
+          "explanation": "A promessa em Sião descreve a vitória divina sobre a morte e a tristeza; o sinal de João aponta para essa esperança, embora ainda não a consume."
+        },
+        {
+          "book_id": 43,
+          "chapter": 10,
+          "start": 17,
+          "end": 18,
+          "explanation": "No discurso anterior, Jesus fala da liberdade de entregar sua vida e retomá-la pela autoridade recebida do Pai. João 11 encaminha narrativamente essa entrega."
+        },
+        {
+          "book_id": 46,
+          "chapter": 15,
+          "start": 20,
+          "end": 23,
+          "explanation": "Paulo apresenta Cristo como as primícias da ressurreição definitiva e anuncia a futura ressurreição do seu povo na volta do Senhor; isso ajuda a distinguir o sinal de Lázaro da consumação."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: as notas de Craig S. Keener a João 11 podem auxiliar a investigar costumes de luto, sepultamento, Sinédrio e o contexto romano."
+        }
+      ],
+      "reflection": "Marta e Maria falam com Jesus sem esconder perplexidade. Ele não despreza suas lágrimas, revela sua própria identidade e age além do que poderiam realizar. A esperança cristã não exige que a dor seja disfarçada; pode perseverar em Jesus enquanto espera a consumação da vida prometida.",
+      "tension": "O amigo amado morre enquanto Jesus demora; depois que o Filho manifesta publicamente sua autoridade sobre a morte, líderes decidem matá-lo. A narrativa encaminha a esperança do povo para a entrega de Cristo.",
+      "learning": "Não confunda fé com negação do sofrimento. Reconheça Jesus como fonte da esperança, console quem sofre e resista à tentação de sacrificar inocentes em nome da conveniência.",
+      "applications": [
+        "Faça companhia a uma pessoa enlutada e ofereça uma ajuda prática, sem tentar explicar por que a perda aconteceu.",
+        "Em oração, expresse com honestidade uma pergunta difícil e confesse a esperança em Cristo sem determinar qual resposta imediata ele deve dar.",
+        "Leia João 11:25–27 ao lado de 1 Coríntios 15:20–23 e escreva como a promessa futura orienta um ato concreto de cuidado hoje."
+      ],
+      "prayer": "Senhor Jesus, ressurreição e vida, recebe nossa dor e nossas perguntas. Ensina-nos a confiar em tua palavra, a consolar os que choram e a viver com esperança enquanto esperamos a consumação de tua vitória sobre a morte. Que nossa comunhão testemunhe teu amor.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "43:11",
+        "edition": "ONBV",
+        "thesis": "Jesus é a fonte pessoal da ressurreição e da vida: o sinal em Betânia revela sua autoridade, seu amor e prepara sua entrega salvadora.",
+        "summary": "Lázaro adoece e as irmãs chamam Jesus. Amando a família, ele permanece mais dois dias antes de retornar à Judeia, apesar do perigo lembrado pelos discípulos. Ao chegar, Jesus encontra Marta, que confessa a esperança do último dia, e ele se apresenta como a própria ressurreição e vida. Maria e os visitantes choram; Jesus também chora. Diante do túmulo, agradece ao Pai e chama Lázaro, que sai vivo. Muitos creem; outros levam o ocorrido às autoridades. Caifás propõe a morte de Jesus por razões políticas, mas o narrador lê suas palavras como profecia da morte do Filho pela nação e pela reunião dos filhos de Deus dispersos. A decisão de matá-lo conduz à retirada de Jesus e à expectativa da Páscoa.",
+        "reading_method": "Marque as declarações de amor, as perguntas sobre fé e os contrastes entre a morte e a vida. Compare 11:4, 25–27 e 41–42. Observe como 11:50–52 distingue a intenção de Caifás da interpretação do narrador.",
+        "movements": [
+          {
+            "title": "A doença e a decisão de retornar",
+            "start": 1,
+            "end": 16,
+            "explanation": "O pedido chega a Jesus, que anuncia a finalidade do sinal, demora e decide voltar à Judeia apesar do perigo. Os discípulos precisam aprender outra perspectiva sobre a morte."
+          },
+          {
+            "title": "Marta e a esperança da ressurreição",
+            "start": 17,
+            "end": 27,
+            "explanation": "A realidade do luto abre a conversa sobre o último dia. Jesus identifica a esperança da ressurreição consigo mesmo e recebe a confissão de Marta."
+          },
+          {
+            "title": "Maria e a dor compartilhada",
+            "start": 28,
+            "end": 37,
+            "explanation": "Maria vem ao encontro de Jesus acompanhada por visitantes; ela chora, Jesus se comove e chora, e os observadores expressam amor percebido e perplexidade."
+          },
+          {
+            "title": "A palavra de vida no túmulo",
+            "start": 38,
+            "end": 44,
+            "explanation": "Diante da sepultura, Jesus ordena a retirada da pedra, aponta para a glória de Deus, agradece ao Pai e chama Lázaro publicamente para a vida."
+          },
+          {
+            "title": "A fé, o conselho e a conspiração",
+            "start": 45,
+            "end": 54,
+            "explanation": "O sinal produz respostas distintas. Os líderes temem a intervenção romana, Caifás propõe a morte de Jesus, o narrador interpreta sua palavra e Jesus se retira."
+          },
+          {
+            "title": "A aproximação da Páscoa",
+            "start": 55,
+            "end": 57,
+            "explanation": "Os peregrinos chegam para a festa; a expectativa sobre Jesus contrasta com a ordem das autoridades para obter informações e prendê-lo."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 5,
+            "insight": "A afirmação de amor aparece imediatamente antes da informação sobre a demora de Jesus."
+          },
+          {
+            "verse": 25,
+            "insight": "Jesus desloca o centro do diálogo de uma data escatológica para sua própria identidade."
+          },
+          {
+            "verse": 35,
+            "insight": "A narração das lágrimas antecede o sinal, impedindo que se confunda poder espiritual com invulnerabilidade emocional."
+          },
+          {
+            "verse": 42,
+            "insight": "Jesus expressa antes do milagre sua finalidade de despertar fé na missão recebida do Pai."
+          },
+          {
+            "verse": 52,
+            "insight": "O narrador distingue o cálculo nacional de Caifás do alcance salvador da morte de Cristo."
+          }
+        ],
+        "biblical_theology": "A promessa de ressurreição em Daniel 12 e a esperança do fim da morte em Isaías 25 dão horizonte à cena de Betânia. Jesus não se apresenta apenas como mensageiro dessa promessa, mas como sua fonte. O retorno de Lázaro manifesta sua autoridade e não substitui a ressurreição gloriosa de Cristo nem a futura ressurreição do povo de Deus, conforme 1 Coríntios 15. A salvação que reúne os dispersos é paradoxalmente realizada pela entrega voluntária do Filho, não pelo cálculo de poder institucional. A comunhão com Cristo sustenta esperança real em meio à dor, sem prometer a ausência de luto agora.",
+        "doctrines": [
+          {
+            "title": "Cristologia: ressurreição e vida",
+            "verse": 25,
+            "teaching": "A esperança de vida definitiva está vinculada à própria pessoa do Filho, não a um recurso humano para dominar a morte. Jesus manifesta sua autoridade no sinal de Betânia.",
+            "limit": "O retorno de Lázaro não equivale à ressurreição gloriosa e definitiva que se espera na consumação."
+          },
+          {
+            "title": "Graça e resposta de fé",
+            "verse": 26,
+            "teaching": "Jesus toma a iniciativa de revelar-se e pede uma resposta pessoal. A fé recebe a vida oferecida de graça, em consonância com a leitura arminiana da resposta humana assistida pela graça.",
+            "limit": "A afirmação não reduz a doutrina da segurança eterna ou da perseverança a este versículo, nem promete evitar toda morte corporal."
+          },
+          {
+            "title": "A humanidade de Jesus",
+            "verse": 35,
+            "teaching": "O Filho encarnado participa genuinamente da dor dos que ama, conciliando sua autoridade sobre a morte com solidariedade real aos enlutados.",
+            "limit": "Chorar não é evidência de fé insuficiente nem prova de que Cristo desconheça sua missão."
+          },
+          {
+            "title": "Morte salvadora do Filho",
+            "verse": 52,
+            "teaching": "O narrador atribui à morte de Jesus sentido redentor que ultrapassa os interesses da nação e reúne um povo além das fronteiras nacionais.",
+            "limit": "A providência divina não torna legítima a violência dos conspiradores nem elimina a necessidade da resposta de fé."
+          }
+        ],
+        "interpretive_care": "Não use a fala sobre o propósito da doença de Lázaro como explicação universal do sofrimento, não culpabilize pessoas cujo ente amado morreu ou prometa cura mediante intensidade de fé. Não especule sobre o estado da alma a partir da metáfora do sono nem sobre ritos não descritos. A oposição envolve autoridades particulares, enquanto muitos judeus creem e outros consolam a família; não generalize culpa étnica ou religiosa.",
+        "questions": [
+          "O que muda quando se lê a demora de Jesus à luz da declaração do seu amor no verso 5?",
+          "De que modo a confissão de Marta e as lágrimas de Jesus mostram esperança e dor convivendo?",
+          "Como a interpretação de 11:51–52 amplia o sentido que Caifás pretendia dar à sua proposta?"
+        ],
+        "exercise": "Divida uma folha em três colunas: o sofrimento observado, a revelação de Jesus e a resposta das testemunhas. Preencha-as com 11:17–27, 32–37 e 38–52; termine escrevendo uma ação de consolo que preserve a dignidade de quem sofre.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O narrador apresenta Lázaro doente, morador de Betânia, e identifica suas duas irmãs.",
+            "interpretation": "O sinal surgirá em ambiente familiar; a doença de alguém conhecido não é mero cenário para uma disputa religiosa, mas necessidade concreta de pessoas amadas.",
+            "limit": "Não identifique este Lázaro automaticamente com o personagem de Lucas 16."
+          },
+          {
+            "verse": 2,
+            "observation": "Maria é identificada pela unção dos pés de Jesus com perfume e pelos cabelos usados para enxugá-los.",
+            "interpretation": "O narrador antecipa a cena que contará em João 12, unindo a memória dessa família ao caminho de Jesus para a morte.",
+            "limit": "O versículo não confunde Maria de Betânia com Maria Madalena."
+          },
+          {
+            "verse": 3,
+            "observation": "As irmãs enviam uma mensagem que apela ao amor de Jesus pelo amigo enfermo.",
+            "interpretation": "O pedido nasce da relação já existente, sem reivindicar mérito ou impor um modo de agir ao Mestre.",
+            "limit": "A mensagem não prescreve um tratamento ou horário de chegada."
+          },
+          {
+            "verse": 4,
+            "observation": "Jesus anuncia que o propósito da doença é a glória de Deus e do Filho, não a morte.",
+            "interpretation": "A morte ocorrerá, mas não constituirá o desfecho definitivo deste sinal; o sofrimento não terá a última palavra sobre o amigo.",
+            "limit": "A declaração particular não explica a causa ou o propósito de toda enfermidade."
+          },
+          {
+            "verse": 5,
+            "observation": "O narrador afirma explicitamente que Jesus amava os três irmãos.",
+            "interpretation": "Essa informação orienta a leitura da demora: o aparente silêncio deve ser interpretado junto ao amor que a história já confirmou.",
+            "limit": "A ausência momentânea de resposta não permite concluir que Deus deixou de amar alguém."
+          },
+          {
+            "verse": 6,
+            "observation": "Depois da notícia, Jesus permanece dois dias onde estava antes de partir.",
+            "interpretation": "O atraso cria tensão entre expectativa humana e a ação que o Filho realizará, sem revogar a declaração de seu amor no verso anterior.",
+            "limit": "A demora não autoriza negligenciar pacientes ou adiar assistência disponível."
+          },
+          {
+            "verse": 7,
+            "observation": "Jesus então indica aos discípulos que retornarão à Judeia.",
+            "interpretation": "O Mestre toma a iniciativa de voltar ao lugar perigoso; sua missão não se reduz à busca de segurança para si mesmo.",
+            "limit": "O destino não é ocasião para recomendar riscos indiscriminados."
+          },
+          {
+            "verse": 8,
+            "observation": "Os discípulos lembram a tentativa recente de apedrejamento por líderes judaicos.",
+            "interpretation": "O medo tem razões narrativas concretas e mostra o custo da decisão de acompanhar Jesus até a família necessitada.",
+            "limit": "Não atribua essa hostilidade a todos os judeus, pois o capítulo mostra respostas distintas."
+          },
+          {
+            "verse": 9,
+            "observation": "Jesus recorre à imagem das doze horas diurnas em que a luz permite caminhar.",
+            "interpretation": "A metáfora relaciona a ação presente ao tempo disponível e à orientação luminosa, motivo recorrente do Evangelho de João.",
+            "limit": "As doze horas dizem respeito à medida comum do período claro, não a uma fórmula infalível de segurança física."
+          },
+          {
+            "verse": 10,
+            "observation": "O Mestre contrasta a caminhada à luz do dia com o tropeço na escuridão.",
+            "interpretation": "A imagem ilumina o contraste entre orientar-se pela luz e caminhar sem ela; a decisão deve considerar a missão de Jesus e não apenas o temor dos discípulos.",
+            "limit": "O texto não acusa de pecado quem sofre acidente à noite."
+          },
+          {
+            "verse": 11,
+            "observation": "Jesus chama Lázaro de amigo, fala de seu sono e anuncia que irá despertá-lo.",
+            "interpretation": "Na voz do Filho, a metáfora do sono aponta para o poder que pode reverter a morte neste sinal.",
+            "limit": "O verbo metafórico não resolve por si só a questão do estado intermediário dos mortos."
+          },
+          {
+            "verse": 12,
+            "observation": "Os discípulos tomam o sono como indício de melhora da saúde de Lázaro.",
+            "interpretation": "A interpretação literal expõe o contraste entre o conhecimento dos discípulos e o que Jesus vê além da aparência do repouso.",
+            "limit": "A fala dos discípulos não confirma uma melhora clínica."
+          },
+          {
+            "verse": 13,
+            "observation": "O narrador explica que Jesus se referia à morte, enquanto os discípulos entendiam repouso.",
+            "interpretation": "A própria história fornece a chave da metáfora e ensina o leitor a distinguir o sentido narrativo da primeira compreensão dos personagens.",
+            "limit": "A explicação não deve ser usada isoladamente para construir uma doutrina da alma."
+          },
+          {
+            "verse": 14,
+            "observation": "Jesus abandona a linguagem figurada e declara claramente a morte de Lázaro.",
+            "interpretation": "O reconhecimento franco do fato impede que a história confunda esperança com negação da realidade dolorosa.",
+            "limit": "A morte é real na narrativa; não se trata de um simples desmaio."
+          },
+          {
+            "verse": 15,
+            "observation": "Jesus explica que a ausência anterior será oportunidade para os discípulos crerem e convida-os a ir.",
+            "interpretation": "Sua alegria se refere à possibilidade de fé diante do sinal, não ao sofrimento do amigo ou das mulheres enlutadas.",
+            "limit": "O versículo não recomenda celebrar a morte alheia como instrumento didático."
+          },
+          {
+            "verse": 16,
+            "observation": "Tomé, chamado Dídimo, propõe que os outros acompanhem o Mestre mesmo diante da perspectiva da própria morte.",
+            "interpretation": "A fala reúne compromisso e percepção do perigo, oferecendo uma imagem de discipulado ainda marcada pela incerteza sobre o que acontecerá.",
+            "limit": "Não se pode estabelecer se Tomé falou com coragem, resignação ou ironia em sentido exclusivo."
+          },
+          {
+            "verse": 17,
+            "observation": "Ao chegarem, recebem a informação de que Lázaro está sepultado há quatro dias.",
+            "interpretation": "A duração ressalta a gravidade da situação e distancia o acontecimento da expectativa comum de recuperação de um enfermo.",
+            "limit": "Não dependa de uma tradição extrabíblica sobre a alma no túmulo para explicar o numeral."
+          },
+          {
+            "verse": 18,
+            "observation": "O narrador situa Betânia a cerca de três quilômetros de Jerusalém.",
+            "interpretation": "A proximidade explica narrativamente a presença de visitantes e a repercussão pública do fato nas autoridades da cidade.",
+            "limit": "A distância é aproximada e a narrativa não fornece o itinerário exato."
+          },
+          {
+            "verse": 19,
+            "observation": "Muitas pessoas visitam Maria e Marta para consolá-las pela perda do irmão.",
+            "interpretation": "O luto tem dimensão comunitária; a solidariedade desses visitantes faz parte do ambiente onde Jesus revelará sua obra.",
+            "limit": "Não se devem presumir ritos específicos que o versículo não descreve."
+          },
+          {
+            "verse": 20,
+            "observation": "Marta vai ao encontro de Jesus, enquanto Maria inicialmente permanece em casa.",
+            "interpretation": "As irmãs se aproximam do Mestre em momentos diferentes, e ambas encontrarão lugar na narrativa da fé e da dor.",
+            "limit": "Não classifique o valor espiritual das duas mulheres por essa diferença isolada."
+          },
+          {
+            "verse": 21,
+            "observation": "Marta lamenta que, se Jesus estivesse presente, seu irmão não teria morrido.",
+            "interpretation": "Sua fala une confiança no poder de Jesus à dor produzida pela ausência; ela expõe a ele a perda sem ocultá-la.",
+            "limit": "Não transforme esse lamento em culpa contra alguém que não conseguiu evitar uma morte."
+          },
+          {
+            "verse": 22,
+            "observation": "Mesmo diante da perda, Marta diz saber que Deus atenderá o que Jesus pedir.",
+            "interpretation": "A confissão mantém aberta a esperança no relacionamento singular de Jesus com Deus, sem que Marta explique como a situação será resolvida.",
+            "limit": "Não é certo que ela já espere o retorno imediato de Lázaro, especialmente diante de sua reação no verso 39."
+          },
+          {
+            "verse": 23,
+            "observation": "Jesus responde diretamente a Marta com a promessa de que seu irmão ressuscitará.",
+            "interpretation": "A promessa desloca a conversa do passado irreversível para o futuro que o Senhor pode abrir, preparando uma revelação maior sobre sua pessoa.",
+            "limit": "A fala dirigida a Marta não é promessa de ressurreição imediata de todo falecido."
+          },
+          {
+            "verse": 24,
+            "observation": "Marta entende a promessa como a ressurreição do último dia.",
+            "interpretation": "Seu entendimento demonstra que a esperança futura já ocupa lugar em sua fé; Jesus aprofundará essa esperança ao apresentar-se como sua fonte.",
+            "limit": "A fala não prova que todo grupo judaico do período sustentava a mesma doutrina."
+          },
+          {
+            "verse": 25,
+            "observation": "Jesus identifica a si mesmo com ressurreição e vida e vincula a esperança de viver à fé nele.",
+            "interpretation": "A vida futura não aparece como técnica ou poder independente, mas está ligada ao próprio Cristo, que ultrapassa o domínio da morte.",
+            "limit": "A promessa não significa que os crentes deixarão de enfrentar morte corporal nesta era."
+          },
+          {
+            "verse": 26,
+            "observation": "Jesus afirma a vida definitiva daquele que crê e pergunta pessoalmente se Marta crê nisso.",
+            "interpretation": "A proclamação culmina num convite à resposta: a fé recebe a vida oferecida, sem produzi-la ou merecê-la.",
+            "limit": "A expressão sobre não morrer eternamente não nega a realidade do sepulcro nem substitui toda a doutrina da perseverança."
+          },
+          {
+            "verse": 27,
+            "observation": "Marta confessa Jesus como Cristo e Filho de Deus, aquele que devia vir ao mundo.",
+            "interpretation": "A resposta reconhece a identidade do Senhor para além da circunstância de seu irmão; aproxima-se da finalidade explícita do Evangelho em João 20:31.",
+            "limit": "A confissão não exige de Marta conhecimento já completo de todos os acontecimentos da paixão."
+          },
+          {
+            "verse": 28,
+            "observation": "Marta retorna e comunica discretamente a Maria que o Mestre está presente e quer falar com ela.",
+            "interpretation": "O encontro com Jesus não fica restrito à própria irmã; ela comunica o convite para Maria encontrar pessoalmente o Mestre.",
+            "limit": "Não há descrição de uma ordem pública para manter o encontro secreto."
+          },
+          {
+            "verse": 29,
+            "observation": "Maria se levanta imediatamente e vai ao encontro de Jesus depois da mensagem.",
+            "interpretation": "Sua prontidão registra outra resposta ao convite, embora permaneça enlutada e ainda não conheça o que Jesus fará.",
+            "limit": "O versículo não estabelece prazo normativo para distinguir quem tem ou não fé."
+          },
+          {
+            "verse": 30,
+            "observation": "Jesus permanece fora do povoado no mesmo lugar onde encontrara Marta.",
+            "interpretation": "O narrador conserva a continuidade espacial dos dois encontros antes de conduzir o leitor ao sepulcro.",
+            "limit": "O texto não explica a razão exata de Jesus ter esperado naquele lugar."
+          },
+          {
+            "verse": 31,
+            "observation": "Os visitantes que consolavam Maria a seguem, pensando que ela iria chorar junto ao túmulo.",
+            "interpretation": "O gesto de acompanhamento cria ocasião para que mais pessoas presenciem o encontro com Jesus e, depois, o sinal.",
+            "limit": "A suposição dos visitantes não estabelece qual era a intenção de Maria."
+          },
+          {
+            "verse": 32,
+            "observation": "Maria se prostra aos pés de Jesus e repete o lamento que Marta havia apresentado.",
+            "interpretation": "A postura e a repetição permitem ouvir a mesma perplexidade em outra voz, sem negar a confiança que ela deposita no Mestre.",
+            "limit": "O sofrimento não é prova de incredulidade nem razão para comparar a fé das irmãs."
+          },
+          {
+            "verse": 33,
+            "observation": "Ao ver Maria e os visitantes chorarem, Jesus se perturba e se comove profundamente.",
+            "interpretation": "A reação revela que aquele que possui autoridade sobre a morte participa realmente da dor humana; o poder divino não implica indiferença.",
+            "limit": "A ONBV não especifica uma única causa psicológica para essa profunda perturbação."
+          },
+          {
+            "verse": 34,
+            "observation": "Jesus pergunta onde Lázaro está sepultado e recebe o convite para ir ver.",
+            "interpretation": "O diálogo conduz fisicamente Jesus e as testemunhas ao lugar da perda, aproximando a palavra de esperança da realidade do túmulo.",
+            "limit": "Sua pergunta narrativa não resolve isoladamente a doutrina de seu conhecimento divino e humano."
+          },
+          {
+            "verse": 35,
+            "observation": "O texto registra de maneira concisa que Jesus chorou.",
+            "interpretation": "Essa expressão de tristeza dá densidade à verdadeira humanidade de Cristo; esperança de ressurreição e lágrimas não são incompatíveis.",
+            "limit": "Não deduza que o choro prove impotência ou ausência de fé."
+          },
+          {
+            "verse": 36,
+            "observation": "Os presentes reconhecem o amor de Jesus pelo amigo ao presenciarem suas lágrimas.",
+            "interpretation": "A observação deles converge com a afirmação do narrador no verso 5, reforçando que o vínculo de amor atravessa o episódio inteiro.",
+            "limit": "A fala não mostra por si só que todos os observadores já confessassem o Filho."
+          },
+          {
+            "verse": 37,
+            "observation": "Alguns relacionam a cura do cego à pergunta por que Jesus não evitou a morte do amigo.",
+            "interpretation": "O sinal anterior torna mais aguda a dificuldade de compreender a demora e prepara o contraste entre prevenir a morte e vencê-la neste caso.",
+            "limit": "O narrador registra uma pergunta, não confirma que fosse impossível Jesus impedir a morte."
+          },
+          {
+            "verse": 38,
+            "observation": "Novamente comovido, Jesus chega ao sepulcro numa gruta fechada por pedra pesada.",
+            "interpretation": "A descrição concreta põe a almejada vida diante de uma barreira real e da irreversibilidade humana do sepultamento.",
+            "limit": "A arquitetura da sepultura não deve ser imposta a todos os túmulos daquela época."
+          },
+          {
+            "verse": 39,
+            "observation": "Jesus pede que tirem a pedra; Marta adverte que o mau cheiro seria terrível, pois Lázaro estava morto havia quatro dias.",
+            "interpretation": "Sua reação realista evidencia que a confissão anterior não implicava compreensão plena do sinal prestes a ocorrer.",
+            "limit": "Não ridicularize a preocupação de Marta, nem trate a ação como procedimento a reproduzir em funerais."
+          },
+          {
+            "verse": 40,
+            "observation": "Jesus recorda a promessa de que a fé verá a glória de Deus.",
+            "interpretation": "O chamado convida Marta a confiar na palavra do Filho além daquilo que as circunstâncias parecem permitir; a glória permanece obra divina.",
+            "limit": "A fé não é condição que dê ao crente controle sobre todos os resultados médicos."
+          },
+          {
+            "verse": 41,
+            "observation": "Tirada a pedra, Jesus ergue os olhos ao céu e agradece ao Pai porque foi ouvido.",
+            "interpretation": "Sua oração expressa a comunhão do Filho com o Pai e interpreta o que está para acontecer como ação em perfeita unidade.",
+            "limit": "Ela não é fórmula em que palavras ou postura obriguem Deus a operar um milagre."
+          },
+          {
+            "verse": 42,
+            "observation": "Jesus explica que disse isso diante dos presentes para que creiam que o Pai o enviou.",
+            "interpretation": "A oração tem finalidade testemunhal: o sinal deve revelar sua missão e gerar fé, não apenas despertar admiração por um acontecimento extraordinário.",
+            "limit": "O texto não afirma que todos os ouvintes necessariamente crerão."
+          },
+          {
+            "verse": 43,
+            "observation": "Em voz alta, Jesus chama Lázaro para que venha para fora do túmulo.",
+            "interpretation": "A palavra pessoal do Filho alcança aquele que os homens não podiam trazer de volta, manifestando sua autoridade singular sobre a morte.",
+            "limit": "A intensidade da voz não é apresentada como fonte de eficácia do milagre."
+          },
+          {
+            "verse": 44,
+            "observation": "Lázaro sai ainda envolto em faixas e pano; Jesus manda que os presentes o libertem.",
+            "interpretation": "A vida restaurada manifesta-se publicamente, e tarefas humanas simples acompanham o ato que só o Senhor realiza: retirar as faixas e permitir que ele caminhe.",
+            "limit": "As faixas não provam que Lázaro recebeu já o corpo glorificado da ressurreição final."
+          },
+          {
+            "verse": 45,
+            "observation": "Muitos dos judeus que acompanhavam Maria veem o acontecimento e passam a crer em Jesus.",
+            "interpretation": "O resultado testemunha a finalidade de 11:42 e mostra que a fé surge também entre visitantes judeus que acompanham a família.",
+            "limit": "O verso diz muitos, não todos; não identifique etnia com uma resposta espiritual uniforme."
+          },
+          {
+            "verse": 46,
+            "observation": "Alguns dos presentes vão aos fariseus e relatam o que Jesus havia realizado.",
+            "interpretation": "O mesmo acontecimento segue caminhos diferentes entre as testemunhas e chega aos centros de deliberação religiosa.",
+            "limit": "O texto não esclarece a motivação interior de cada informante."
+          },
+          {
+            "verse": 47,
+            "observation": "Sacerdotes principais e fariseus reúnem o Sinédrio e reconhecem que Jesus faz muitos sinais.",
+            "interpretation": "O problema levantado não é a falta de acontecimentos extraordinários, mas como o conselho reagirá diante deles e de seu impacto.",
+            "limit": "O reconhecimento narrado não equivale à confissão de fé por parte de todos os conselheiros."
+          },
+          {
+            "verse": 48,
+            "observation": "Os participantes temem que a adesão a Jesus provoque intervenção militar romana contra seu lugar e sua nação.",
+            "interpretation": "O temor de consequências políticas torna-se fundamento para uma reação que pretende conservar segurança e poder por meio da contenção de Jesus.",
+            "limit": "O texto relata receios dos personagens, não previsões que o leitor deva aceitar como inevitáveis."
+          },
+          {
+            "verse": 49,
+            "observation": "Caifás, identificado como sumo sacerdote daquele ano, censura os demais por sua falta de entendimento.",
+            "interpretation": "A autoridade de sua posição introduz uma proposta decisiva, sem tornar moralmente correta toda decisão feita em nome da função religiosa.",
+            "limit": "Naquele ano não significa que o cargo tivesse necessariamente mandato de apenas um ano."
+          },
+          {
+            "verse": 50,
+            "observation": "Caifás propõe a morte de um homem como preço para evitar a destruição da nação.",
+            "interpretation": "Sua lógica política sacrifica Jesus em nome da conveniência coletiva; o narrador dará às mesmas palavras um alcance que supera a intenção do conselheiro.",
+            "limit": "A fala não legitima sacrificar inocentes para preservar instituições."
+          },
+          {
+            "verse": 51,
+            "observation": "O narrador interpreta a declaração de Caifás como profecia de que Jesus morreria pela nação.",
+            "interpretation": "Deus pode fazer a palavra assumir sentido salvífico além do cálculo do falante sem justificar a intenção violenta deste.",
+            "limit": "A ação providencial não torna Caifás inocente nem garante que todo pronunciamento de um líder seja profético."
+          },
+          {
+            "verse": 52,
+            "observation": "O narrador estende o alcance dessa morte à reunião dos filhos de Deus dispersos num só povo.",
+            "interpretation": "A obra do Filho supera fronteiras nacionais e aponta para uma comunidade reunida pela salvação, não por coerção política ou pertencimento étnico.",
+            "limit": "O versículo não ensina salvação automática de todos, independentemente da resposta à graça."
+          },
+          {
+            "verse": 53,
+            "observation": "A partir daquele dia, os líderes passam a planejar a morte de Jesus.",
+            "interpretation": "O sinal que devolve a vida ao amigo precipita o plano para tirar a vida do Filho; essa ironia estrutura a aproximação da paixão.",
+            "limit": "A culpa na narrativa recai sobre atores que conspiram, não coletivamente sobre todo um povo."
+          },
+          {
+            "verse": 54,
+            "observation": "Jesus deixa o ministério público naquela região e se retira para Efraim, próximo ao deserto, com seus discípulos.",
+            "interpretation": "Sua retirada mostra uma mudança estratégica no movimento narrativo antes da Páscoa; coragem não exige exposição permanente ao perigo.",
+            "limit": "A localização moderna exata de Efraim não é necessária à interpretação."
+          },
+          {
+            "verse": 55,
+            "observation": "Antes da Páscoa, peregrinos chegam a Jerusalém para a purificação relacionada à festa.",
+            "interpretation": "O ambiente festivo situa o drama que se aproxima no calendário de Israel, com suas preocupações de preparação e culto.",
+            "limit": "O texto não detalha todos os procedimentos de purificação nem autoriza desprezo pela festa judaica."
+          },
+          {
+            "verse": 56,
+            "observation": "No templo, os presentes procuram Jesus e discutem se ele comparecerá à Páscoa.",
+            "interpretation": "A expectativa pública mantém em tensão a retirada do Mestre e sua futura entrada em Jerusalém; a narrativa prepara o próximo capítulo.",
+            "limit": "A pergunta da multidão não revela unanimidade de motivos ou fé."
+          },
+          {
+            "verse": 57,
+            "observation": "Sacerdotes principais e fariseus ordenam que informações sobre o paradeiro de Jesus sejam comunicadas para sua prisão.",
+            "interpretation": "O capítulo termina com ameaça institucional concreta, realizando a passagem do sinal de vida para o conflito que conduzirá à paixão.",
+            "limit": "A ordem histórica narrada não autoriza perseguição religiosa contemporânea."
+          }
+        ]
+      }
+    }
+  }
+]
