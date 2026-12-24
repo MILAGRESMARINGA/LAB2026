@@ -1,0 +1,1378 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 48,
+    "study": {
+      "literary_context": {
+        "author": "A tradição atribui o Pentateuco a Moisés; o capítulo não identifica nominalmente seu narrador.",
+        "audience": "Israel recorda a origem dos ramos familiares de José e a continuidade da promessa patriarcal; leitores cristãos refletem sobre a transmissão da fé.",
+        "genre": "Narrativa patriarcal de despedida, adoção familiar e bênção",
+        "setting": "No Egito, Jacó está perto da morte. José traz seus filhos nascidos ali. A família conserva a memória de Canaã e de Betel, apesar da distância e de sua residência estrangeira."
+      },
+      "exegesis": {
+        "structure": "1–7: visita e memória da promessa; 8–16: acolhimento e bênção; 17–20: precedência inesperada; 21–22: esperança de retorno e herança.",
+        "terms": [
+          {
+            "term": "Luz",
+            "explanation": "Nome anterior de Betel, local da renovação da promessa de Deus a Jacó."
+          },
+          {
+            "term": "Efraim e Manassés",
+            "explanation": "Filhos de José acolhidos pelo patriarca como seus próprios filhos na organização da herança de Israel."
+          },
+          {
+            "term": "Mão direita",
+            "explanation": "Gesto narrativo que expressa precedência na bênção, deliberadamente conferida ao mais novo."
+          },
+          {
+            "term": "Anjo que me tem livrado",
+            "explanation": "Expressão que recorda a proteção divina na história de Jacó, sem explicar aqui a identidade ontológica do mensageiro."
+          }
+        ]
+      },
+      "theology": "A iniciativa de Deus na promessa precede a ação do patriarca. Jacó testemunha o cuidado recebido e ora pelo futuro de seus descendentes. A bênção expressa dependência da fidelidade divina, não domínio humano sobre Deus. A escolha inesperada de Efraim revela liberdade divina em relação às expectativas sociais; não determina o destino eterno individual dos dois irmãos.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 35,
+          "start": 9,
+          "end": 15,
+          "explanation": "Em Betel Deus reafirma a identidade de Israel, a multiplicação e a terra; Jacó retoma essa memória diante de José."
+        },
+        {
+          "book_id": 1,
+          "chapter": 41,
+          "start": 50,
+          "end": 52,
+          "explanation": "Os nomes dos dois filhos recordam a experiência de José no Egito; agora os rapazes são incorporados à herança da família patriarcal."
+        },
+        {
+          "book_id": 1,
+          "chapter": 50,
+          "start": 24,
+          "end": 26,
+          "explanation": "A esperança do retorno da família a Canaã é reiterada pelo próprio José junto à sua morte."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 21,
+          "end": 21,
+          "explanation": "Hebreus recorda expressamente a bênção dos dois filhos de José como expressão da fé e da adoração de Jacó."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura complementar indicada, não consultada nesta redação: comentário IVP de contexto histórico do Antigo Testamento para ampliar a compreensão do ambiente cultural do capítulo."
+        }
+      ],
+      "reflection": "Jacó não apresenta sua vida como trajetória sem perdas: menciona a morte de Raquel e a surpresa de reencontrar José e seus filhos. Seu testemunho une gratidão e esperança. Quando nossos recursos diminuem, ainda podemos transmitir às novas gerações fé, memória e cuidado.",
+      "tension": "Como confiar na promessa feita em Canaã quando a morte se aproxima no Egito? O patriarca não controla o futuro, mas confessa a presença de Deus e abençoa os filhos de José.",
+      "learning": "A família da aliança não se mantém por automatismos, privilégios naturais ou rituais manipuladores. O cuidado divino convida à fé, à oração e à responsabilidade entre gerações.",
+      "applications": [
+        "Converse com alguém mais jovem sobre uma experiência de cuidado de Deus, sem esconder as dificuldades vividas.",
+        "Ore pelas próximas gerações sem prometer resultados materiais ou vocações específicas em nome de Deus.",
+        "Honre familiares sem reproduzir favoritismos, comparações destrutivas ou disputas por posição."
+      ],
+      "prayer": "Senhor, ensina-nos a confiar na tua fidelidade quando já não podemos decidir o futuro. Que nossas palavras sejam instrumentos de encorajamento e que nosso cuidado com as próximas gerações reflita tua graça.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:48",
+        "edition": "ONBV",
+        "thesis": "Jacó transmite a memória da aliança e abençoa Efraim e Manassés, confessando que a presença de Deus sustenta o futuro além de sua morte.",
+        "summary": "José visita o pai doente com os filhos. Jacó recorda a promessa recebida em Betel, incorpora os netos à sua família e menciona a perda de Raquel. Na bênção, cruza as mãos sobre os meninos e confere precedência a Efraim contra a expectativa de José. Manassés também recebe promessa de grande descendência. O patriarca entrega o futuro a Deus, anuncia o retorno a Canaã e declara uma porção adicional para José.",
+        "reading_method": "Observe primeiro como a promessa divina dos versículos 3–4 fundamenta as declarações posteriores. Compare as palavras de bênção dos versículos 15–16 com Hebreus 11:21 e examine a reação de José em 17–20.",
+        "movements": [
+          {
+            "title": "Memória e herança",
+            "start": 1,
+            "end": 7,
+            "explanation": "A enfermidade aproxima as gerações; a promessa de Betel e a recordação da perda de Raquel estão dentro da história familiar."
+          },
+          {
+            "title": "Bênção dos filhos de José",
+            "start": 8,
+            "end": 16,
+            "explanation": "O encontro afetuoso transforma-se em bênção pela qual Jacó invoca o cuidado do Deus que o sustentou durante a vida."
+          },
+          {
+            "title": "Precedência inesperada",
+            "start": 17,
+            "end": 20,
+            "explanation": "José procura corrigir a posição da mão, mas Jacó confirma que reconhece a idade dos meninos e estabelece a precedência de Efraim."
+          },
+          {
+            "title": "Esperança que ultrapassa a morte",
+            "start": 21,
+            "end": 22,
+            "explanation": "Jacó distingue sua morte próxima da presença continuada de Deus e da esperança futura da família em Canaã."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "O futuro da família começa com a palavra de Deus recordada pelo patriarca."
+          },
+          {
+            "verse": 14,
+            "insight": "A inversão das mãos é deliberada e não decorre simplesmente da visão enfraquecida."
+          },
+          {
+            "verse": 16,
+            "insight": "Os dois meninos são destinatários da oração pela continuidade da família."
+          },
+          {
+            "verse": 21,
+            "insight": "A presença divina é a razão da esperança quando a vida de Jacó chega ao fim."
+          }
+        ],
+        "biblical_theology": "A promessa a Abraão e Isaque é reafirmada a Jacó e transmitida à geração egípcia, preparando a história das tribos de Israel. O êxodo será a etapa posterior da libertação e do retorno. Hebreus destaca a fé do patriarca, que espera mesmo sem ver em vida a realização completa da promessa. O cristão aprende a esperar pela fidelidade de Deus sem transpor automaticamente a herança territorial de Israel a sua própria vida.",
+        "doctrines": [
+          {
+            "title": "Fidelidade da aliança",
+            "verse": 4,
+            "teaching": "A promessa de descendência e terra procede de Deus e sustenta a confiança diante da morte do patriarca.",
+            "limit": "Não garante aquisição de propriedade ou riqueza a qualquer leitor individual."
+          },
+          {
+            "title": "Graça e precedência",
+            "verse": 19,
+            "teaching": "A promessa a ambos os filhos e a precedência concedida ao mais novo mostram que Deus não está preso à hierarquia esperada da idade.",
+            "limit": "O capítulo não resolve por si debates sobre predestinação individual ou salvação eterna."
+          },
+          {
+            "title": "Oração e transmissão da fé",
+            "verse": 16,
+            "teaching": "Jacó suplica pelo futuro dos meninos, invocando o Deus que o sustentou e o livrou ao longo da vida.",
+            "limit": "A imposição das mãos não é técnica mágica nem garante prosperidade ou proteção contra todo sofrimento."
+          }
+        ],
+        "interpretive_care": "A bênção patriarcal é situada na história da aliança; não transformar a precedência de Efraim em regra para distribuir afeto. A menção do Anjo em 16 não resolve sozinha questões acerca de sua identidade. A aquisição mencionada em 22 não é descrita com detalhes suficientes para reconstruir a batalha ou o título de propriedade.",
+        "questions": [
+          "Como a lembrança de Betel ajuda Jacó a enfrentar o futuro de sua família?",
+          "Por que a inversão das mãos não permite concluir que Manassés perdeu toda bênção?",
+          "Que diferença existe entre orar pelo futuro de filhos e tentar controlar seu destino?"
+        ],
+        "exercise": "Organize as ações de Deus lembradas por Jacó e seus pedidos para a próxima geração em duas colunas. Escreva uma oração que reconheça a graça recebida sem exigir um futuro particular para outra pessoa.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "José recebe a notícia da enfermidade do pai e leva seus dois filhos.",
+            "interpretation": "A visita aproxima três gerações antes da morte do patriarca e prepara o reconhecimento público da nova geração.",
+            "limit": "Não supor que toda visita a enfermos tenha propósito sucessório."
+          },
+          {
+            "verse": 2,
+            "observation": "Israel se senta na cama com grande esforço ao saber da chegada de José.",
+            "interpretation": "A fragilidade física do patriarca não impede que ele participe conscientemente do encontro e transmita sua memória.",
+            "limit": "A dignidade do idoso não depende de demonstrar força."
+          },
+          {
+            "verse": 3,
+            "observation": "Jacó recorda a aparição do Deus Todo-poderoso em Luz.",
+            "interpretation": "A palavra divina recebida na terra de Canaã fundamenta a esperança que ele transmite agora no Egito.",
+            "limit": "Não exigir que toda experiência de fé inclua uma aparição."
+          },
+          {
+            "verse": 4,
+            "observation": "Jacó relata a promessa de descendência numerosa e de posse da terra.",
+            "interpretation": "O horizonte da aliança ultrapassa sua vida individual e envolve o futuro coletivo dos descendentes.",
+            "limit": "Não confundir a promessa histórica com direito individual a riqueza."
+          },
+          {
+            "verse": 5,
+            "observation": "Efraim e Manassés são acolhidos como filhos do próprio Jacó.",
+            "interpretation": "O ato incorpora os filhos nascidos no Egito à estrutura familiar e os equipara aos filhos mais velhos de Jacó.",
+            "limit": "Não presumir que qualquer declaração verbal substitua normas de adoção."
+          },
+          {
+            "verse": 6,
+            "observation": "Jacó distingue a herança dos dois netos da de outros possíveis filhos de José.",
+            "interpretation": "O arranjo estabelece como futuros membros da família seriam reconhecidos na distribuição da herança.",
+            "limit": "O texto não exige afirmar que José teve outros filhos."
+          },
+          {
+            "verse": 7,
+            "observation": "Jacó relembra a morte e o sepultamento de Raquel no caminho para Efrata.",
+            "interpretation": "A memória da perda materna de José associa a bênção à história de uma família que sofreu separações e luto.",
+            "limit": "Não apresentar a bênção como compensação obrigatória de perdas."
+          },
+          {
+            "verse": 8,
+            "observation": "Israel percebe a presença dos filhos de José e pergunta quem são.",
+            "interpretation": "A pergunta prepara a apresentação formal dos meninos e deve ser lida junto da dificuldade visual mencionada depois.",
+            "limit": "Não concluir sem evidência que nunca os tivesse conhecido."
+          },
+          {
+            "verse": 9,
+            "observation": "José reconhece os filhos como presentes de Deus, e Jacó pede sua aproximação.",
+            "interpretation": "A origem egípcia dos meninos não os impede de receber acolhimento no âmbito da promessa familiar.",
+            "limit": "Filhos não constituem recompensa automática por fidelidade."
+          },
+          {
+            "verse": 10,
+            "observation": "A visão enfraquecida exige que os netos se aproximem do avô.",
+            "interpretation": "Beijos e abraços dão dimensão afetiva à cena de transmissão de uma herança familiar.",
+            "limit": "A capacidade espiritual não pode ser medida pela saúde visual."
+          },
+          {
+            "verse": 11,
+            "observation": "Israel expressa sua surpresa ao reencontrar José e ver também seus filhos.",
+            "interpretation": "A gratidão nasce do contraste entre a esperança perdida e o reencontro que atribui à ação divina.",
+            "limit": "Não prometer que toda separação será desfeita nesta vida."
+          },
+          {
+            "verse": 12,
+            "observation": "José afasta os filhos e se inclina diante do pai.",
+            "interpretation": "O governante egípcio assume postura de respeito filial no encontro com o patriarca enfermo.",
+            "limit": "O respeito não exige submissão irrestrita a familiares."
+          },
+          {
+            "verse": 13,
+            "observation": "José posiciona os meninos diante de Israel segundo a idade.",
+            "interpretation": "A disposição física revela a expectativa convencional de que Manassés receba a mão direita.",
+            "limit": "A convenção narrada não estabelece hierarquia de dignidade."
+          },
+          {
+            "verse": 14,
+            "observation": "Israel cruza os braços, colocando a direita sobre Efraim.",
+            "interpretation": "A bênção do caçula contraria a ordem esperada e antecipa o esclarecimento explícito de Jacó.",
+            "limit": "Não fazer do gesto uma receita ritual ou preferência universal."
+          },
+          {
+            "verse": 15,
+            "observation": "Jacó abençoa José e invoca o Deus de seus pais e de sua vida.",
+            "interpretation": "A oração enraíza a bênção na continuidade da aliança e reconhece Deus como sustentador, não o poder do patriarca.",
+            "limit": "A fidelidade de Deus não significa ausência de adversidades."
+          },
+          {
+            "verse": 16,
+            "observation": "Jacó pede proteção e crescimento para os dois filhos de José.",
+            "interpretation": "A evocação do Anjo que o livrou associa sua própria história ao cuidado divino que deseja às novas gerações.",
+            "limit": "O versículo não define exaustivamente a identidade do Anjo."
+          },
+          {
+            "verse": 17,
+            "observation": "José se desagrada ao perceber onde o pai pôs a mão direita.",
+            "interpretation": "Seu esforço de deslocar a mão explicita a diferença entre sua expectativa de precedência e a intenção de Jacó.",
+            "limit": "A reação não torna José inimigo de Deus."
+          },
+          {
+            "verse": 18,
+            "observation": "José explica que Manassés é o filho mais velho.",
+            "interpretation": "Sua objeção decorre da precedência atribuída à idade no arranjo familiar, não de uma acusação contra Efraim.",
+            "limit": "A primogenitura não determina superioridade moral."
+          },
+          {
+            "verse": 19,
+            "observation": "Jacó afirma saber qual menino é o mais velho e anuncia grandeza para ambos.",
+            "interpretation": "A recusa consciente distingue a precedência de Efraim de uma rejeição de Manassés, que também é abençoado.",
+            "limit": "Não inferir favoritismo parental legítimo ou destino eterno individual."
+          },
+          {
+            "verse": 20,
+            "observation": "Jacó declara os dois meninos um exemplo futuro de bênção em Israel.",
+            "interpretation": "A fórmula recorda a esperança de crescimento de ambos, ao mesmo tempo em que preserva a precedência de Efraim.",
+            "limit": "Repetir palavras não obriga Deus a conceder prosperidade."
+          },
+          {
+            "verse": 21,
+            "observation": "Israel anuncia a morte próxima e confessa a presença futura de Deus.",
+            "interpretation": "A promessa de retorno não depende da sobrevivência de Jacó; Deus permanece fiel além da geração patriarcal.",
+            "limit": "Não aplicar automaticamente o retorno territorial a toda migração."
+          },
+          {
+            "verse": 22,
+            "observation": "Jacó declara a entrega de uma porção adicional de terra a José.",
+            "interpretation": "A declaração fornece mais um elemento do destino familiar em Canaã, além da incorporação de Efraim e Manassés.",
+            "limit": "Não reconstruir uma batalha específica que o relato não detalha."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 1,
+    "chapter_number": 49,
+    "study": {
+      "literary_context": {
+        "author": "O Pentateuco é tradicionalmente associado a Moisés; o narrador da despedida de Jacó não se identifica nominalmente.",
+        "audience": "Israel encontra nesta memória poética a diversidade de suas tribos e a continuidade familiar; leitores cristãos acompanham a esperança régia em Judá.",
+        "genre": "Despedida patriarcal em poesia tribal, seguida de narrativa funerária",
+        "setting": "No Egito, já próximo da morte, Jacó reúne seus doze filhos. A família cresceu fora da terra prometida; as palavras do pai olham para o futuro de Israel e suas ordens finais retornam à sepultura familiar em Canaã."
+      },
+      "exegesis": {
+        "structure": "1–2 convocação; 3–7 Rúben, Simeão e Levi; 8–12 Judá; 13–21 Zebulom a Naftali; 22–27 José e Benjamim; 28–33 síntese e morte do patriarca.",
+        "terms": [
+          {
+            "term": "Primogenitura",
+            "explanation": "Posição familiar de honra reconhecida no caso de Rúben, cuja preeminência é contestada pelo próprio Jacó."
+          },
+          {
+            "term": "Cetro",
+            "explanation": "Símbolo de governo; a nota de tradução em 49:10 registra a alternativa Siló, recomendando cuidado quanto à expressão."
+          },
+          {
+            "term": "Pastor e Rocha",
+            "explanation": "Imagens que reconhecem no Deus de Israel a fonte de firmeza, direção e proteção de José."
+          },
+          {
+            "term": "Macpela",
+            "explanation": "Caverna funerária da família patriarcal, situada perto de Manre e adquirida por Abraão."
+          }
+        ]
+      },
+      "theology": "A fidelidade de Deus atravessa a fragilidade moral da família. A bênção não invalida responsabilidade humana: Rúben perde honras e a ira de Simeão e Levi é denunciada. A esperança régia de Judá será retomada canonicamente em Cristo; a fé espera no Senhor, não em superioridade racial ou poder humano.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 34,
+          "start": 25,
+          "end": 31,
+          "explanation": "A violência de Simeão e Levi em Siquém explica a reprovação da fúria que aparece na despedida."
+        },
+        {
+          "book_id": 1,
+          "chapter": 35,
+          "start": 22,
+          "end": 26,
+          "explanation": "O pecado de Rúben e a lista de doze filhos fornecem antecedentes familiares à poesia de Gênesis 49."
+        },
+        {
+          "book_id": 66,
+          "chapter": 5,
+          "start": 5,
+          "end": 7,
+          "explanation": "Apocalipse retoma o Leão de Judá e o apresenta na visão como Cordeiro sacrificado e vencedor, conferindo releitura cristológica à expectativa régia."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 21,
+          "end": 22,
+          "explanation": "Hebreus relembra a bênção dos filhos de José e a esperança de José na saída do Egito, situando o encerramento patriarcal na história da fé."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário IVP de contexto do Antigo Testamento para estudar formas antigas de bênção patriarcal, poesia e símbolos de governo."
+        }
+      ],
+      "reflection": "Uma família pode carregar amor, injustiças e promessas ao mesmo tempo. Jacó não encobre a violência nem despreza o futuro dos filhos. O leitor é chamado a reconhecer a graça de Deus sem confundi-la com imunidade às consequências da própria conduta.",
+      "tension": "A mesma fala recebe o título de bênção e contém advertências severas. A esperança de um futuro para Israel não apaga suas feridas; a linguagem de vitória e domínio também deve ser distinguida da ética de violência ou superioridade.",
+      "learning": "A graça sustenta o povo de Deus e convoca pessoas responsáveis. Reconheça o caráter poético das imagens e a esperança messiânica no restante do cânon, sem transformar falas tribais em definições fixas sobre indivíduos.",
+      "applications": [
+        "Examine uma responsabilidade que recebeu e procure uma maneira concreta de exercê-la com integridade.",
+        "Rejeite formas de retaliação desproporcional e busque justiça que reconheça a dignidade de vítimas e de terceiros.",
+        "Ore por sua família, sem controlar o destino dos outros, e converse sobre compromissos de cuidado que possam continuar depois de você."
+      ],
+      "prayer": "Senhor, ajuda-nos a esperar em tua salvação, exercer autoridade com humildade e não esconder nossas faltas. Ensina-nos a cuidar da família e a buscar justiça sem crueldade. Sustenta nossa esperança em Cristo, mesmo quando a vida chega ao fim.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:49",
+        "edition": "ONBV",
+        "thesis": "Jacó abençoa os filhos e antecipa o futuro tribal de Israel, unindo responsabilidade moral, esperança de liderança e confiança na promessa divina.",
+        "summary": "O patriarca chama os filhos e pronuncia sobre eles uma série poética. Ele questiona a preeminência de Rúben, denuncia a fúria de Simeão e Levi, anuncia autoridade para Judá, descreve os outros irmãos em imagens variadas e invoca a salvação do Senhor. José recebe uma bênção de fecundidade e sustento. O narrador identifica os doze com Israel, e Jacó pede que seja sepultado na caverna familiar antes de morrer.",
+        "reading_method": "Leia a poesia em seus próprios movimentos, identificando imagens animais, agrícolas e de governo, e retome os antecedentes narrativos de Rúben, Simeão, Levi e José. Observe a oração do verso 18 e diferencie leitura canônica cristã de previsão de datas e fronteiras.",
+        "movements": [
+          {
+            "title": "Convocação familiar",
+            "start": 1,
+            "end": 2,
+            "explanation": "Jacó reúne os filhos e introduz a orientação poética para o futuro da família."
+          },
+          {
+            "title": "Honra, pecado e violência",
+            "start": 3,
+            "end": 7,
+            "explanation": "A posição de Rúben e a conduta de Simeão e Levi são avaliadas em relação a episódios anteriores."
+          },
+          {
+            "title": "Autoridade e abundância de Judá",
+            "start": 8,
+            "end": 12,
+            "explanation": "O leão, o cetro e as imagens agrícolas exprimem reconhecimento de liderança e prosperidade."
+          },
+          {
+            "title": "Vocação e vulnerabilidade tribal",
+            "start": 13,
+            "end": 21,
+            "explanation": "As imagens de seis filhos mostram vínculos com terra, trabalho, juízo e defesa, entremeados pela súplica do patriarca."
+          },
+          {
+            "title": "José e Benjamim",
+            "start": 22,
+            "end": 27,
+            "explanation": "A fertilidade e a firmeza de José aparecem ligadas ao Deus de Israel, seguidas pela imagem guerreira de Benjamim."
+          },
+          {
+            "title": "Conclusão da despedida",
+            "start": 28,
+            "end": 33,
+            "explanation": "O narrador reúne as bênçãos das doze tribos, e Jacó especifica sua sepultura familiar antes de morrer."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "A honra do primogênito não é preservada incondicionalmente diante de sua conduta."
+          },
+          {
+            "verse": 7,
+            "insight": "O objeto explícito da maldição é a fúria cruel dos irmãos."
+          },
+          {
+            "verse": 10,
+            "insight": "O símbolo do cetro e a alternativa de tradução exigem atenção à natureza da poesia."
+          },
+          {
+            "verse": 18,
+            "insight": "A invocação da salvação do Senhor interrompe as descrições tribais."
+          },
+          {
+            "verse": 30,
+            "insight": "A memória da compra de Macpela vincula a despedida à história patriarcal."
+          }
+        ],
+        "biblical_theology": "Gênesis 34:25–31 e 35:22–26 recuperam episódios e identidades da família. O cetro e o leão de Judá apontam para esperança régia que, na leitura cristã do cânon, ressoa explicitamente em Apocalipse 5:5–7, onde o vencedor é o Cordeiro sacrificado. Hebreus 11:21–22 reconhece a fé dos patriarcas diante da morte. Deus é fiel às suas promessas; a resposta humana continua moralmente responsável.",
+        "doctrines": [
+          {
+            "title": "Graça e responsabilidade",
+            "verse": 4,
+            "teaching": "A eleição e a bênção da família não fazem do pecado uma conduta indiferente: a graça chama as pessoas a uma resposta de fé e integridade.",
+            "limit": "A perda de honra familiar não é uma declaração de condenação eterna."
+          },
+          {
+            "title": "Esperança messiânica",
+            "verse": 10,
+            "teaching": "A imagem da liderança em Judá recebe desenvolvimento na esperança régia de Israel e na identificação de Jesus como Leão de Judá em Apocalipse.",
+            "limit": "Não determinar por este verso sozinho uma data ou cada detalhe da missão de Cristo."
+          },
+          {
+            "title": "Providência na adversidade",
+            "verse": 24,
+            "teaching": "A firmeza de José é atribuída ao Deus de Israel, mesmo quando a poesia recorda os ataques suportados por ele.",
+            "limit": "Não transformar essa confiança em promessa de ausência de sofrimento."
+          }
+        ],
+        "interpretive_care": "As metáforas tribais não definem traços hereditários ou valor moral de etnias atuais. Não use os conflitos descritos como mandamentos de violência; não faça da fecundidade medida de fé. Reconheça a dificuldade de tradução do verso 10 e a diferença entre sentido literário e leitura messiânica canônica; não imponha a imagem de um mapa moderno.",
+        "questions": [
+          "De que maneira as palavras sobre Rúben e os irmãos violentos mostram a diferença entre bênção e complacência moral?",
+          "Como a esperança de Judá ganha novo sentido quando Apocalipse apresenta o Leão como Cordeiro sacrificado?",
+          "Que compromissos familiares podem expressar esperança e responsabilidade sem controlar o futuro das outras pessoas?"
+        ],
+        "exercise": "Trace duas colunas: privilégios e responsabilidades. Leia os versos 3–7, 10, 18 e 22–26; registre como o texto relaciona cada tema a Deus e à conduta humana. Em seguida, leia Apocalipse 5:5–7 e escreva uma aplicação sobre autoridade que serve, em lugar de dominar.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jacó reúne os filhos para comunicar o que está por vir.",
+            "interpretation": "A despedida do patriarca tem alcance coletivo: cada filho comparece como membro da família que dará origem a Israel.",
+            "limit": "O anúncio não oferece uma tabela de datas do futuro."
+          },
+          {
+            "verse": 2,
+            "observation": "O pai chama os filhos pelo nome familiar e pelo nome Israel.",
+            "interpretation": "A mudança de nome do próprio patriarca ressoa na identidade coletiva que suas palavras antecipam.",
+            "limit": "Não confundir os filhos individuais com todos os seus descendentes em cada detalhe."
+          },
+          {
+            "verse": 3,
+            "observation": "Rúben recebe o reconhecimento solene de sua primogenitura.",
+            "interpretation": "A posição de primeiro filho trazia honra e autoridade; a poesia reconhece esses privilégios antes de confrontar sua conduta.",
+            "limit": "Privilégio familiar não garante maturidade moral."
+          },
+          {
+            "verse": 4,
+            "observation": "Rúben perde a preeminência após desonrar o leito paterno.",
+            "interpretation": "A imagem da água agitada expressa falta de domínio; Gênesis 35:22 fornece o antecedente da falta.",
+            "limit": "Não conclua que a graça de Deus esteja vedada ao pecador arrependido."
+          },
+          {
+            "verse": 5,
+            "observation": "Simeão e Levi são associados pelo uso violento das espadas.",
+            "interpretation": "A poesia recorda a solidariedade destrutiva dos irmãos na vingança contra Siquém.",
+            "limit": "Não atribuir violência inata à descendência dos dois."
+          },
+          {
+            "verse": 6,
+            "observation": "Jacó se recusa a participar dos planos e da fúria dos irmãos.",
+            "interpretation": "Ele demarca a própria posição diante de uma vingança que ultrapassou a resposta ao agravo sofrido pela irmã.",
+            "limit": "Rejeitar a retaliação não implica minimizar a violência contra Diná."
+          },
+          {
+            "verse": 7,
+            "observation": "Jacó condena a fúria cruel e anuncia dispersão em Israel.",
+            "interpretation": "A denúncia recai explicitamente sobre a ira; as consequências coletivas dão ao oráculo dimensão tribal.",
+            "limit": "Não usar a dispersão como licença para discriminação."
+          },
+          {
+            "verse": 8,
+            "observation": "Judá recebe louvor dos irmãos, vitória e reconhecimento de autoridade.",
+            "interpretation": "A posição anunciada contrasta com a perda de preeminência de Rúben e encaminha a esperança de liderança em Israel.",
+            "limit": "Não legitima toda guerra empreendida por líderes religiosos."
+          },
+          {
+            "verse": 9,
+            "observation": "O leão figura a força e a segurança de Judá após a vitória.",
+            "interpretation": "A poesia recorre à imagem animal para exprimir poder respeitado; Apocalipse retomará o leão de Judá.",
+            "limit": "Não atribuir temperamento animal literal a uma etnia."
+          },
+          {
+            "verse": 10,
+            "observation": "O cetro de Judá é ligado à chegada daquele a quem pertence.",
+            "interpretation": "A afirmação de autoridade possui relevância régia; a nota ONBV registra a leitura alternativa Siló e recomenda cautela.",
+            "limit": "Não transformar uma expressão debatida em cronologia messiânica exata."
+          },
+          {
+            "verse": 11,
+            "observation": "Videiras e vinho aparecem em imagens de abundância extraordinária.",
+            "interpretation": "A roupa lavada em vinho evoca uma terra tão produtiva que um bem precioso se torna profuso.",
+            "limit": "Não ler essa poesia como garantia de riqueza a cada fiel."
+          },
+          {
+            "verse": 12,
+            "observation": "Olhos, vinho, dentes e leite completam o quadro de vigor.",
+            "interpretation": "Imagens corporais e alimentares reforçam a prosperidade poética associada à bênção de Judá.",
+            "limit": "Não converter descrição literária em padrão de beleza."
+          },
+          {
+            "verse": 13,
+            "observation": "Zebulom é ligado ao litoral, aos navios e à região de Sidom.",
+            "interpretation": "A linguagem antecipa vínculos com circulação e comércio marítimos; seu caráter poético merece consideração na comparação com mapas posteriores.",
+            "limit": "Não determinar fronteiras modernas a partir deste verso."
+          },
+          {
+            "verse": 14,
+            "observation": "Issacar recebe a figura de um jumento forte em repouso.",
+            "interpretation": "A imagem associa capacidade de trabalho e descanso; a ONBV registra alternativas para a localização do animal.",
+            "limit": "Não tomar metáfora como juízo sobre inteligência ou dignidade."
+          },
+          {
+            "verse": 15,
+            "observation": "Issacar vê a terra agradável e aceita o fardo do trabalho servil.",
+            "interpretation": "A imagem combina desfrute da terra com sujeição onerosa, sem dizer que a servidão seja um bem universal.",
+            "limit": "Não prescrever trabalho escravo ou submissão forçada."
+          },
+          {
+            "verse": 16,
+            "observation": "Dã aparece na função de julgar seu próprio povo.",
+            "interpretation": "A associação do nome com o juízo destaca a participação da tribo na vida coletiva de Israel.",
+            "limit": "Não inferir que todas as decisões de seus membros sejam justas."
+          },
+          {
+            "verse": 17,
+            "observation": "Uma serpente junto ao caminho derruba o cavaleiro ao atacar o cavalo.",
+            "interpretation": "A imagem figura a eficácia da surpresa diante de superioridade aparente, não um mandamento tático.",
+            "limit": "Não igualar Dã ao mal personificado ou legitimar emboscadas atuais."
+          },
+          {
+            "verse": 18,
+            "observation": "Jacó interrompe a série e expressa esperança na salvação do Senhor.",
+            "interpretation": "A súplica recorda que a segurança definitiva de Israel não repousa apenas nas capacidades descritas para as tribos.",
+            "limit": "Não fazer da oração um cálculo de proteção material."
+          },
+          {
+            "verse": 19,
+            "observation": "Gade sofre ataque e é descrito revidando pela retaguarda.",
+            "interpretation": "O jogo poético entre ataque e reação apresenta resistência em meio à instabilidade enfrentada pelo grupo.",
+            "limit": "Não tratar a reação armada narrada como autorização geral."
+          },
+          {
+            "verse": 20,
+            "observation": "Aser é associado a alimentos abundantes e próprios de um rei.",
+            "interpretation": "A bênção celebra a produtividade agrícola mediante a imagem concreta de uma mesa provida.",
+            "limit": "Não prometer fartura a todos os seus descendentes."
+          },
+          {
+            "verse": 21,
+            "observation": "Naftali é comparado a uma gazela livre e recebe outra imagem favorável.",
+            "interpretation": "As notas ONBV registram alternativas de tradução, entre fala formosa, filhos e festa; convém reconhecer a incerteza.",
+            "limit": "Não fundar uma doutrina na escolha entre traduções debatidas."
+          },
+          {
+            "verse": 22,
+            "observation": "José é figurado como ramo fértil junto a uma fonte, cujos galhos ultrapassam o muro.",
+            "interpretation": "A fertilidade da imagem destaca provisão e expansão, coerentes com a sobrevivência familiar em terra estrangeira.",
+            "limit": "Não medir a aprovação divina pela prosperidade econômica."
+          },
+          {
+            "verse": 23,
+            "observation": "A poesia retrata arqueiros atacando José com hostilidade e amargura.",
+            "interpretation": "A imagem de adversários preserva a memória de oposição na trajetória de alguém abençoado, sem identificá-los precisamente.",
+            "limit": "Não atribuir cada flecha a uma pessoa específica."
+          },
+          {
+            "verse": 24,
+            "observation": "A firmeza de José provém do Poderoso de Jacó, Pastor e Rocha de Israel.",
+            "interpretation": "A poesia identifica Deus como fonte de sustento em meio à oposição, não como mero reforço da habilidade humana.",
+            "limit": "Não prometer imunidade física ao sofredor."
+          },
+          {
+            "verse": 25,
+            "observation": "Deus é nomeado ajudador e Todo-poderoso, doador das bênçãos da criação e da fertilidade.",
+            "interpretation": "A diversidade das imagens abrange condições necessárias à continuidade familiar e ao sustento comunitário.",
+            "limit": "Não culpabilizar quem enfrenta infertilidade ou privação."
+          },
+          {
+            "verse": 26,
+            "observation": "Jacó reúne as bênçãos e as dirige à cabeça de José, separado entre irmãos.",
+            "interpretation": "A abundância anunciada culmina na posição distinta de José dentro da família, marcada por sua história.",
+            "limit": "Não interpretar distinção como superioridade humana essencial."
+          },
+          {
+            "verse": 27,
+            "observation": "Benjamim é figurado como lobo que devora e reparte a presa.",
+            "interpretation": "A imagem de vigor predatório compõe o quadro tribal com uma linguagem poética de conflito e despojo.",
+            "limit": "Não tomar violência como virtude intrínseca da tribo."
+          },
+          {
+            "verse": 28,
+            "observation": "O narrador identifica os filhos como as doze tribos e resume as palavras como bênçãos.",
+            "interpretation": "O fecho confere unidade às falas diferentes, inclusive as que advertiram e anunciaram consequências difíceis.",
+            "limit": "Não considerar bênção sinônimo de elogio irrestrito."
+          },
+          {
+            "verse": 29,
+            "observation": "Jacó prevê sua morte e pede sepultamento junto de seus antepassados.",
+            "interpretation": "O pedido reconecta a família instalada no Egito à memória de sua origem e de sua esperança em Canaã.",
+            "limit": "O lugar do túmulo não é condição da salvação."
+          },
+          {
+            "verse": 30,
+            "observation": "A caverna de Macpela é descrita como propriedade adquirida por Abraão.",
+            "interpretation": "A referência à compra antiga apresenta a sepultura como vínculo concreto da família com a terra prometida.",
+            "limit": "Não converter o texto em título para disputas territoriais atuais."
+          },
+          {
+            "verse": 31,
+            "observation": "Jacó enumera os antepassados sepultados ali e recorda Lia.",
+            "interpretation": "A memória familiar inclui mulheres e homens cuja história pertence à mesma tradição patriarcal.",
+            "limit": "O capítulo não analisa o destino eterno de cada pessoa."
+          },
+          {
+            "verse": 32,
+            "observation": "O patriarca reafirma que o campo e a caverna foram comprados dos heteus.",
+            "interpretation": "O detalhe confirma a procedência da propriedade e torna específico o encargo de sepultamento dado aos filhos.",
+            "limit": "Não extrapolar a transação para toda a terra de Canaã."
+          },
+          {
+            "verse": 33,
+            "observation": "Jacó termina as ordens, recolhe os pés e morre, reunido aos antepassados.",
+            "interpretation": "A narrativa encerra sua vida com linguagem de continuidade familiar, seguida no próximo capítulo pelas ações dos filhos.",
+            "limit": "A expressão não define sozinha todos os detalhes do estado dos mortos."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 26,
+    "study": {
+      "literary_context": {
+        "author": "O cabeçalho da ONBV associa este salmo a Davi, sem informar um episódio biográfico específico.",
+        "audience": "A comunidade adoradora de Israel ouve a oração de alguém que busca julgamento justo e comunhão com Deus; leitores cristãos são convidados ao exame sincero.",
+        "genre": "Oração poética de vindicação, confiança e louvor",
+        "setting": "O orante evoca o altar, a casa do Senhor e sua comunidade. A composição combina pedido por justiça, protesto contra a perversidade e súplica por misericórdia."
+      },
+      "exegesis": {
+        "structure": "1–3: pedido de exame e confiança; 4–7: integridade e adoração; 8–10: amor à presença de Deus e pedido de livramento; 11–12: súplica por compaixão e louvor.",
+        "terms": [
+          {
+            "term": "Integridade",
+            "explanation": "Coerência entre confiança professada e conduta, apresentada ao exame de Deus, não reivindicação de impecabilidade."
+          },
+          {
+            "term": "Lavar as mãos",
+            "explanation": "Imagem de inocência e consciência limpa no contexto do altar."
+          },
+          {
+            "term": "Casa do Senhor",
+            "explanation": "Espaço de manifestação reverenciada da presença divina na vida comunitária de Israel."
+          },
+          {
+            "term": "Suborno",
+            "explanation": "Prática que corrompe o julgamento e ameaça a justiça dos vulneráveis."
+          }
+        ]
+      },
+      "theology": "O salmista não pede para ser ouvido independentemente da verdade: convida Deus a examinar seus pensamentos e conduta. O amor constante do Senhor fundamenta seu modo de viver e a invocação de compaixão impede transformar a integridade em mérito autossuficiente. A graça chama à santidade e à responsabilidade, sem justificar desprezo por outras pessoas.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 139,
+          "start": 23,
+          "end": 24,
+          "explanation": "A outra oração pelo exame do coração pede que Deus identifique caminhos maus e conduza o orante."
+        },
+        {
+          "book_id": 19,
+          "chapter": 15,
+          "start": 1,
+          "end": 5,
+          "explanation": "O salmo relaciona comunhão no santuário à sinceridade, justiça e resistência ao suborno."
+        },
+        {
+          "book_id": 33,
+          "chapter": 6,
+          "start": 6,
+          "end": 8,
+          "explanation": "Miqueias contrapõe a tentativa de garantir favor por sacrifícios excessivos à prática da justiça, da fidelidade e da humildade."
+        },
+        {
+          "book_id": 62,
+          "chapter": 1,
+          "start": 8,
+          "end": 9,
+          "explanation": "João rejeita a pretensão de nunca pecar e aponta a confissão e o perdão, esclarecendo o limite da declaração de inocência."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura complementar indicada, não consultada nesta redação: comentário IVP de contexto histórico do Antigo Testamento para ampliar a compreensão do ambiente cultural do capítulo."
+        }
+      ],
+      "reflection": "É possível buscar um julgamento justo sem se declarar perfeito. O salmista convida Deus a examinar até seus pensamentos e pede compaixão. Uma consciência responsável não se contenta com aparência religiosa, nem precisa aceitar acusações falsas por medo de parecer orgulhosa.",
+      "tension": "Como pedir vindicação sem transformar a vida de oração em autopromoção? O texto une sinceridade, confiança na verdade de Deus, oposição ao mal e necessidade de misericórdia.",
+      "learning": "O Senhor conhece intenções e práticas. A integridade que nasce da confiança se manifesta em relações honestas, resistência ao suborno e culto agradecido.",
+      "applications": [
+        "Ore pedindo que Deus revele intenções egoístas e tome uma medida concreta de correção quando necessário.",
+        "Identifique uma situação em que seria fácil obter vantagem por mentira ou favorecimento e escolha agir com transparência.",
+        "Participe do culto com gratidão, procurando reconciliar suas palavras com a maneira de tratar o próximo."
+      ],
+      "prayer": "Senhor, examina meu coração com tua verdade e teu amor. Dá-me coragem para abandonar a mentira, defender a justiça e confessar minhas falhas. Sustenta meus passos e ensina-me a louvar-te em comunidade.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:26",
+        "edition": "ONBV",
+        "thesis": "O orante apela ao julgamento de Deus com integridade de coração, rejeita a corrupção e busca compaixão para louvá-lo entre seu povo.",
+        "summary": "O salmista pede vindicação e exame profundo, confessa que o amor de Deus orienta seu caminho e se distancia de alianças com pessoas perversas. A imagem de lavar as mãos introduz a adoração agradecida. O amor à casa do Senhor contrasta com a violência e o suborno daqueles cuja condenação ele deseja evitar. A conclusão combina afirmação de integridade, pedido de livramento e louvor público.",
+        "reading_method": "Leia os pedidos dos versículos 1–2 e 11 em conjunto, observando como a confiança e a compaixão emolduram o protesto de inocência. Depois, compare a atribuição da firmeza dos passos a Deus com 1 João 1:8–9.",
+        "movements": [
+          {
+            "title": "Confiança e exame",
+            "start": 1,
+            "end": 3,
+            "explanation": "O pedido de vindicação parte da confiança no Senhor e inclui a disposição para que suas motivações sejam examinadas."
+          },
+          {
+            "title": "Conduta e culto",
+            "start": 4,
+            "end": 7,
+            "explanation": "A recusa de práticas enganosas é associada à adoração de consciência limpa e ao anúncio das obras divinas."
+          },
+          {
+            "title": "Presença e justiça",
+            "start": 8,
+            "end": 10,
+            "explanation": "O orante ama a casa do Senhor e não deseja ser identificado no juízo com os agentes da violência e do suborno."
+          },
+          {
+            "title": "Compaixão e louvor",
+            "start": 11,
+            "end": 12,
+            "explanation": "O pedido final de livramento reconhece dependência do Senhor, a quem o orante atribui a firmeza de seus passos."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "O pedido de exame alcança desejos e pensamentos, não apenas a reputação externa."
+          },
+          {
+            "verse": 6,
+            "insight": "O gesto de lavar as mãos introduz a imagem de adoração com consciência limpa."
+          },
+          {
+            "verse": 11,
+            "insight": "A integridade declarada é acompanhada por uma súplica explícita por compaixão."
+          }
+        ],
+        "biblical_theology": "Os Salmos relacionam a adoração no santuário à fidelidade, à sinceridade e à justiça. Os profetas também rejeitam o culto separado da conduta. Na leitura cristã, o perdão e a purificação recebidos de Deus tornam possível confessar pecados honestamente, praticar o bem e buscar justiça sem reivindicar inocência absoluta diante do Senhor.",
+        "doctrines": [
+          {
+            "title": "Exame do coração",
+            "verse": 2,
+            "teaching": "O orante reconhece a competência de Deus para verificar os pensamentos e os desejos que normalmente permanecem ocultos.",
+            "limit": "Não confundir exame com escrúpulo incessante ou condenação sem fundamento."
+          },
+          {
+            "title": "Santidade na vida comunitária",
+            "verse": 10,
+            "teaching": "A recusa da violência e do suborno concretiza a ética da confiança professada no culto e na esfera pública.",
+            "limit": "O salmo não autoriza hostilidade contra grupos ou pessoas."
+          },
+          {
+            "title": "Dependência da compaixão",
+            "verse": 11,
+            "teaching": "A integridade do orante não elimina a necessidade de suplicar pela misericórdia e pelo livramento divinos.",
+            "limit": "A sinceridade não compra o favor de Deus nem garante ausência de sofrimento."
+          }
+        ],
+        "interpretive_care": "Leia a afirmação de inocência em seu gênero de oração por vindicação, sem projetar impecabilidade absoluta. A rejeição de assembleias perversas é oposição à prática do mal e não licença para desumanizar pessoas. A casa do Senhor remete ao cenário de culto do salmo; não presumir um templo ou ocasião histórica específica.",
+        "questions": [
+          "Qual é a relação entre pedir justiça e permitir que Deus examine nossas próprias intenções?",
+          "Como podemos rejeitar práticas corruptas sem tratar pessoas com desprezo?",
+          "Por que o pedido de compaixão é importante para compreender a integridade do salmista?"
+        ],
+        "exercise": "Anote três atitudes que o salmista recusa e três que deseja praticar. Relacione cada uma a uma situação concreta sua e finalize com uma breve oração pedindo orientação e misericórdia.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O salmista solicita que Deus reconheça sua inocência e confiança.",
+            "interpretation": "O apelo apresenta sua conduta à justiça divina, em vez de fundamentar a vindicação somente na reputação pública.",
+            "limit": "Não concluir que o orante reivindica ausência absoluta de pecado."
+          },
+          {
+            "verse": 2,
+            "observation": "O orante pede exame de seus desejos e pensamentos.",
+            "interpretation": "O pedido admite que a verdade moral ultrapassa comportamentos visíveis e deve alcançar a disposição interior.",
+            "limit": "Não alimentar autoacusação obsessiva sob aparência de exame."
+          },
+          {
+            "verse": 3,
+            "observation": "A verdade e o amor constante de Deus orientam seu caminho.",
+            "interpretation": "O orante atribui o sentido de sua conduta ao caráter divino, fazendo da fidelidade do Senhor a referência de sua vida.",
+            "limit": "Não interpretar seu ideal como toda ambição pessoal aprovada."
+          },
+          {
+            "verse": 4,
+            "observation": "O salmista se distancia da companhia de fingidos e mentirosos.",
+            "interpretation": "A recusa de cumplicidade com o engano expressa um compromisso que também se verifica nas relações sociais.",
+            "limit": "Não proibir todo contato compassivo com quem erra."
+          },
+          {
+            "verse": 5,
+            "observation": "O orante declara rejeição ao ajuntamento daqueles que praticam o mal.",
+            "interpretation": "A linguagem intensa expressa repúdio à aliança deliberada com a perversidade, em contraste com a comunidade de culto.",
+            "limit": "Não autoriza perseguição, agressão ou ódio por identidade."
+          },
+          {
+            "verse": 6,
+            "observation": "O salmista descreve mãos lavadas e consciência limpa diante do altar.",
+            "interpretation": "O gesto simboliza a coerência desejada entre o comportamento do adorador e sua participação no culto.",
+            "limit": "Lavagem ritual não substitui arrependimento nem perdão."
+          },
+          {
+            "verse": 7,
+            "observation": "A adoração do salmista inclui louvor pelas maravilhas divinas.",
+            "interpretation": "O culto não é centrado na honra pessoal do orante, mas na divulgação agradecida das obras do Senhor.",
+            "limit": "Não exigir uma expressão musical específica de todo adorador."
+          },
+          {
+            "verse": 8,
+            "observation": "O salmista declara amor pela casa em que Deus manifesta sua glória.",
+            "interpretation": "Seu desejo é pertencer ao ambiente de adoração e de presença divina em vez de se associar à perversidade.",
+            "limit": "Não reduzir a presença de Deus a um edifício."
+          },
+          {
+            "verse": 9,
+            "observation": "O orante pede que seu destino não seja igual ao dos violentos.",
+            "interpretation": "O pedido dirige a Deus o julgamento e expressa o desejo de não participar das consequências da opressão.",
+            "limit": "Não afirmar que pessoas justas nunca compartilham sofrimentos sociais."
+          },
+          {
+            "verse": 10,
+            "observation": "O salmista identifica violência e suborno entre as práticas denunciadas.",
+            "interpretation": "A imagem das mãos ensanguentadas contrasta com as mãos limpas e torna concreta a denúncia da corrupção.",
+            "limit": "Não usar o versículo para declarar culpas sem evidência."
+          },
+          {
+            "verse": 11,
+            "observation": "O salmista afirma integridade enquanto suplica livramento e compaixão.",
+            "interpretation": "A oração revela que o compromisso moral e a dependência da misericórdia não são contraditórios na vida de fé.",
+            "limit": "Não tratar a obediência como mérito suficiente para salvar."
+          },
+          {
+            "verse": 12,
+            "observation": "O salmista promete louvar na comunidade pela firmeza de seus passos.",
+            "interpretation": "A conclusão devolve a Deus o crédito pela sustentação e faz do testemunho um ato público de gratidão.",
+            "limit": "Não prometer que a confiança evitará toda queda ou dificuldade."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 40,
+    "chapter_number": 5,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído a Mateus; o texto narrativo não apresenta assinatura autoral.",
+        "audience": "Discípulos e multidões ouvem Jesus; leitores do Evangelho são convidados a viver seu ensino no horizonte das Escrituras de Israel.",
+        "genre": "Discurso evangélico: bem-aventuranças, metáforas, exposição de mandamentos e exemplos éticos.",
+        "setting": "Após o início da missão na Galileia, Jesus sobe ao monte e ensina. O cenário introduz o discurso que se estende até Mateus 7."
+      },
+      "exegesis": {
+        "structure": "1–12: O Mestre e as bem-aventuranças; 13–16: sal e luz; 17–20: cumprimento da Lei; 21–48: justiça interior nas relações",
+        "terms": [
+          {
+            "term": "Bem-aventurança",
+            "explanation": "Declaração de felicidade e favor do Reino, cujo fundamento não depende de circunstâncias confortáveis."
+          },
+          {
+            "term": "Cumprir",
+            "explanation": "Realizar o propósito das Escrituras na pessoa, missão e ensino de Cristo, sem descartá-las."
+          },
+          {
+            "term": "Justiça",
+            "explanation": "Conduta e disposição integradas à vontade de Deus; a justiça do Reino não se reduz à conformidade ritual."
+          },
+          {
+            "term": "Perfeito",
+            "explanation": "No contexto do amor aos inimigos, aponta para inteireza e maturidade segundo a generosidade do Pai."
+          }
+        ]
+      },
+      "theology": "O Reino é dom da graça, e Jesus apresenta sua autoridade messiânica como cumprimento das Escrituras. A santidade inclui o interior humano, a fidelidade, a verdade e o amor a quem não nos retribui. A graça capacita uma resposta livre e responsável de fé e obediência; o Espírito Santo atua na santificação. Boas obras não compram o Reino, antes testemunham o caráter do Pai. A esperança escatológica não dispensa justiça, proteção e cuidado no presente.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 20,
+          "start": 12,
+          "end": 17,
+          "explanation": "Mandamentos sobre homicídio, adultério e cobiça iluminam as exigências do coração no ensino de Jesus."
+        },
+        {
+          "book_id": 3,
+          "chapter": 19,
+          "start": 15,
+          "end": 18,
+          "explanation": "Justiça imparcial, recusa da difamação e da vingança e amor ao próximo já pertencem à Lei; Jesus exige amor também ao inimigo."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "Paulo retoma a recusa da vingança e o esforço de paz, ensinando ações de cuidado até em favor de inimigos."
+        },
+        {
+          "book_id": 59,
+          "chapter": 3,
+          "start": 13,
+          "end": 18,
+          "explanation": "A sabedoria do alto é pura, misericordiosa e pacificadora; seus frutos correspondem à justiça interior do sermão."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para aprofundar o ambiente judaico e romano do discurso e suas imagens sociais."
+        }
+      ],
+      "reflection": "Em que relação sua justiça ainda busca apenas ter razão ou vencer, em vez de manifestar a verdade, a misericórdia e o amor do Pai?",
+      "tension": "O Reino proclama felizes pessoas que o mundo considera derrotadas e pede respostas de amor que desafiam a lógica da vingança; não confunde mansidão com omissão diante de injustiça.",
+      "learning": "A fidelidade a Cristo transforma motivações e atitudes, não apenas práticas externas. O discípulo recebe graça e aprende a amar para além de seu próprio círculo.",
+      "applications": [
+        "Escolha uma situação em que suas palavras feriram alguém e proponha reparação segura, sem pressionar a outra pessoa.",
+        "Examine uma decisão e busque coerência entre a intenção interior, a palavra empenhada e a ação.",
+        "Ore por alguém difícil e encontre uma maneira prudente de praticar o bem, preservando limites e segurança."
+      ],
+      "prayer": "Pai, concede-nos graça para viver o ensino de Jesus, praticar justiça com misericórdia, permanecer firmes na verdade e amar sem vingança, protegendo quem sofre.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "40:5",
+        "edition": "ONBV",
+        "thesis": "Jesus anuncia a felicidade do Reino e chama seus discípulos à justiça integral que reflete o amor do Pai.",
+        "summary": "O primeiro capítulo do Sermão do Monte apresenta o Reino por meio de promessas que invertem critérios humanos de sucesso. Jesus fala de sal e luz, esclarece que cumpre a Lei e os Profetas e exige uma justiça que alcança a ira, a sexualidade e a fidelidade matrimonial, a verdade da palavra e a maneira de responder às ofensas. O discurso culmina no amor ao inimigo, fundamentado na generosidade do Pai. A graça chama à obediência concreta, sem legitimar violências ou confundir a santidade com mérito de salvação.",
+        "reading_method": "Leia a sequência inteira antes de isolar máximas. Observe como as bem-aventuranças anunciam promessas, e as imagens e exemplos posteriores revelam o caráter da vida no Reino.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 2,
+            "title": "O Mestre no monte",
+            "explanation": "Jesus reúne seus ouvintes diante de um ensino que dá forma concreta ao seguimento do Reino."
+          },
+          {
+            "start": 3,
+            "end": 12,
+            "title": "A felicidade do Reino",
+            "explanation": "As promessas dirigem esperança e fidelidade aos humildes, sofridos, justos, misericordiosos, pacificadores e perseguidos."
+          },
+          {
+            "start": 13,
+            "end": 16,
+            "title": "Sal e luz",
+            "explanation": "A vida transformada adquire função pública: as boas obras apontam para a glória do Pai, não para o mérito de quem as pratica."
+          },
+          {
+            "start": 17,
+            "end": 20,
+            "title": "Lei e cumprimento",
+            "explanation": "Jesus explicita sua relação com as Escrituras e exige justiça que não se limita à conformidade exterior."
+          },
+          {
+            "start": 21,
+            "end": 26,
+            "title": "Ira e reconciliação",
+            "explanation": "A proibição de matar ganha profundidade relacional: tratar ira e desprezo e buscar reparação enquanto há oportunidade."
+          },
+          {
+            "start": 27,
+            "end": 32,
+            "title": "Desejo e fidelidade",
+            "explanation": "A santidade do coração e o compromisso matrimonial requerem fidelidade que supera o formalismo e o desejo de possuir pessoas."
+          },
+          {
+            "start": 33,
+            "end": 37,
+            "title": "A palavra verdadeira",
+            "explanation": "O falar confiável decorre de responsabilidade diante de Deus, sem depender de juramentos destinados a manipular."
+          },
+          {
+            "start": 38,
+            "end": 42,
+            "title": "Renúncia à retaliação",
+            "explanation": "Jesus apresenta respostas não vingativas e generosas à ofensa e à imposição; não justifica violência ou explorações."
+          },
+          {
+            "start": 43,
+            "end": 48,
+            "title": "Amor integral",
+            "explanation": "O amor do Pai inspira benevolência até para com adversários; a maturidade desse amor ultrapassa a reciprocidade imediata."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "A humildade está ligada ao acesso gratuito ao Reino, não a um reconhecimento social."
+          },
+          {
+            "verse": 16,
+            "insight": "O propósito das obras visíveis é o louvor ao Pai, e não a exaltação do discípulo."
+          },
+          {
+            "verse": 17,
+            "insight": "A afirmação de cumprimento impede contrapor Jesus às Escrituras de Israel como se fossem inimigas."
+          },
+          {
+            "verse": 45,
+            "insight": "A bondade divina que alcança inimigos fundamenta a ética do amor ensinada por Jesus."
+          }
+        ],
+        "biblical_theology": "O Deus da aliança chama seu povo à santidade e ao cuidado do próximo. Jesus cumpre as Escrituras e manifesta o governo divino, expondo a conexão entre coração, palavras e obras. A promessa do Reino orienta a esperança de consolo e justiça plena, enquanto a imitação do Pai molda a resposta atual dos discípulos. A graça divina precede e sustenta a obediência, e a santificação é vivida na dependência do Espírito, sem anular a responsabilidade humana.",
+        "doctrines": [
+          {
+            "title": "Reino e graça",
+            "verse": 3,
+            "teaching": "A entrada e a felicidade do Reino são dádivas de Deus aos que recebem sua graça em humildade; obediência constitui fruto, não preço.",
+            "limit": "Não reduzir a salvação a uma lista de deveres ou mérito humano."
+          },
+          {
+            "title": "Cumprimento das Escrituras",
+            "verse": 17,
+            "teaching": "Cristo é a chave do cumprimento da Lei e dos Profetas; o ensino do Reino revela a profundidade ética da vontade de Deus.",
+            "limit": "Não abolir o Antigo Testamento nem aplicar indistintamente toda norma civil de Israel."
+          },
+          {
+            "title": "Santificação e amor",
+            "verse": 48,
+            "teaching": "A vida cristã é chamada à maturidade crescente do amor segundo o Pai; pela graça, a resposta de fé se torna prática de santidade.",
+            "limit": "Não confundir maturidade do amor com onipotência ou impecabilidade absoluta."
+          }
+        ],
+        "interpretive_care": "As imagens de arrancar olho, cortar mão e oferecer a outra face não autorizam automutilação ou tolerância passiva de abuso. Busque proteção e assistência diante de violência; a discussão sobre divórcio merece cuidado pastoral e jurídico, sem impor reconciliação insegura. Não generalize as críticas de Jesus para todos os judeus ou grupos religiosos.",
+        "questions": [
+          "Como as bem-aventuranças mudam nossa noção de uma vida feliz?",
+          "Que exemplo do discurso revela uma diferença entre a conformidade externa e a justiça do coração?",
+          "Como praticar amor por adversários sem aceitar violência ou ignorar a justiça?"
+        ],
+        "exercise": "Durante uma semana, registre uma atitude diária de verdade, misericórdia ou generosidade praticada sem busca de reconhecimento. Ao final, ore e reflita sobre o que precisa mudar em suas motivações e em seus relacionamentos.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus sobe ao monte com os discípulos diante das multidões reunidas.",
+            "interpretation": "A localização e o gesto de subir marcam a transição da missão pública para o ensino do Reino, com discípulos e ouvintes mais amplos.",
+            "limit": "O local exato do monte não é identificado."
+          },
+          {
+            "verse": 2,
+            "observation": "Jesus se assenta e começa a ensinar todos os presentes.",
+            "interpretation": "A posição sentada introduz uma instrução deliberada; as palavras seguintes revelam a autoridade do Mestre sobre a vida dos seguidores.",
+            "limit": "Não é uma fórmula litúrgica obrigatória."
+          },
+          {
+            "verse": 3,
+            "observation": "O Reino é dado aos humildes, chamados pobres de espírito em nota.",
+            "interpretation": "A felicidade anunciada não é autossuficiência, mas a condição de quem reconhece necessidade de Deus e recebe graciosamente seu governo.",
+            "limit": "Não confundir humildade com autodesprezo ou miséria inevitável."
+          },
+          {
+            "verse": 4,
+            "observation": "Jesus promete consolo aos que choram.",
+            "interpretation": "O Reino confronta a dor e o luto com esperança de consolo divino, sem exigir que a pessoa esconda suas lágrimas.",
+            "limit": "Não estabelece quando todo sofrimento terminará nesta vida."
+          },
+          {
+            "verse": 5,
+            "observation": "Os mansos recebem a terra como herança.",
+            "interpretation": "A mansidão contrasta com conquistar território pela violência: a herança é dádiva, em continuidade com a linguagem do Salmo 37.",
+            "limit": "Não promete enriquecimento ou posse imediata de imóveis."
+          },
+          {
+            "verse": 6,
+            "observation": "Quem tem fome e sede de justiça será satisfeito.",
+            "interpretation": "A imagem de necessidades vitais descreve um desejo intenso de justiça diante de Deus, que inclui relações transformadas e espera pelo Reino.",
+            "limit": "Não reduz justiça a uma agenda partidária ou satisfação imediata."
+          },
+          {
+            "verse": 7,
+            "observation": "Jesus anuncia misericórdia divina a quem age misericordiosamente.",
+            "interpretation": "O perdão recebido de Deus encontra expressão no cuidado pelo próximo; a misericórdia vivida revela a transformação do coração pela graça.",
+            "limit": "Não indica que obras comprem o perdão de Deus."
+          },
+          {
+            "verse": 8,
+            "observation": "Pessoas de coração puro são declaradas felizes.",
+            "interpretation": "A pureza envolve sinceridade e integridade interior dirigidas a Deus, não apenas aparência religiosa, e a visão de Deus é sua esperança.",
+            "limit": "Não ensina impecabilidade humana nesta vida."
+          },
+          {
+            "verse": 9,
+            "observation": "Os promotores da paz são chamados filhos de Deus.",
+            "interpretation": "A filiação encontra expressão no esforço ativo de restaurar relações justas, sem simplesmente silenciar tensões ou negar conflitos.",
+            "limit": "Não exige conciliação insegura com agressores."
+          },
+          {
+            "verse": 10,
+            "observation": "O Reino pertence aos perseguidos por serem justos.",
+            "interpretation": "A perseguição por fidelidade a Deus não invalida a promessa do Reino; Jesus reverte o julgamento social sobre seus seguidores.",
+            "limit": "Nem toda oposição sofrida constitui perseguição por justiça."
+          },
+          {
+            "verse": 11,
+            "observation": "Jesus passa à segunda pessoa e menciona calúnias por segui-lo.",
+            "interpretation": "A bem-aventurança se torna um chamado pessoal: desaprovação injusta por causa de Cristo não equivale ao abandono divino.",
+            "limit": "Não legitima ofender outros para provocar perseguição."
+          },
+          {
+            "verse": 12,
+            "observation": "Jesus liga a alegria à recompensa e aos profetas perseguidos.",
+            "interpretation": "Os discípulos são inseridos na história da fidelidade profética; a esperança sustenta perseverança mesmo quando circunstâncias não provocam alegria espontânea.",
+            "limit": "A ordem não proíbe tristeza, luto ou busca de proteção."
+          },
+          {
+            "verse": 13,
+            "observation": "Jesus compara os discípulos ao sal que pode perder sua função.",
+            "interpretation": "A identidade do discípulo implica uma responsabilidade efetiva no mundo; perder a função figurada do sal é advertência contra uma fé sem testemunho.",
+            "limit": "Não oferece explicação científica sobre a composição do sal."
+          },
+          {
+            "verse": 14,
+            "observation": "Os discípulos são luz e cidade visível sobre o monte.",
+            "interpretation": "A fé comunitária se torna perceptível nas relações e ações públicas, em vez de permanecer inteiramente privada e invisível.",
+            "limit": "Visibilidade não é licença para ostentação ou coerção religiosa."
+          },
+          {
+            "verse": 15,
+            "observation": "A lamparina deve ser posta onde ilumine a todos.",
+            "interpretation": "A finalidade da iluminação guia o uso dos recursos: seguidores de Cristo devem colocar seus dons a serviço de quem deles precisa.",
+            "limit": "Não determina um modelo único de comunicação religiosa."
+          },
+          {
+            "verse": 16,
+            "observation": "As boas obras levam os observadores a louvar o Pai.",
+            "interpretation": "Jesus define o destino do testemunho: não a fama dos discípulos, mas o reconhecimento do caráter de Deus mediante o bem praticado.",
+            "limit": "Não exige divulgar todas as ações de serviço."
+          },
+          {
+            "verse": 17,
+            "observation": "Jesus afirma que veio cumprir, e não abolir, Lei e Profetas.",
+            "interpretation": "O Messias realiza o propósito das Escrituras de Israel, ensinando a lê-las à luz de sua pessoa e da obra do Reino.",
+            "limit": "Não equiparar todos os preceitos da antiga aliança às obrigações cristãs atuais."
+          },
+          {
+            "verse": 18,
+            "observation": "A menor letra ou traço da Lei permanece até seu objetivo.",
+            "interpretation": "A linguagem reforça a confiabilidade da revelação divina e a seriedade do cumprimento, não uma liberdade de descartar partes incômodas.",
+            "limit": "Não resolve sozinho como cada preceito se realiza em Cristo."
+          },
+          {
+            "verse": 19,
+            "observation": "Praticar e ensinar os mandamentos recebe destaque no Reino.",
+            "interpretation": "Jesus une ensino e prática, denunciando o relaxamento das exigências de Deus quando ensinado a outros por exemplo ou instrução.",
+            "limit": "Não transforma o Reino em competição de mérito."
+          },
+          {
+            "verse": 20,
+            "observation": "Jesus exige justiça superior à de fariseus e mestres da lei.",
+            "interpretation": "A justiça exigida não se limita a cumprir formalidades: a sequência do discurso expõe motivações, integridade e cuidado para com o próximo.",
+            "limit": "Não autoriza desprezo por judeus nem caricatura de todo fariseu."
+          },
+          {
+            "verse": 21,
+            "observation": "Jesus recorda a proibição do homicídio e sua sujeição a juízo.",
+            "interpretation": "A referência ao mandamento mosaico prepara uma ampliação moral que alcança as raízes interiores da violência e das relações destruídas.",
+            "limit": "Não contesta a proteção jurídica contra homicídio."
+          },
+          {
+            "verse": 22,
+            "observation": "Jesus associa ira e palavras de desprezo a juízo severo.",
+            "interpretation": "O Mestre confronta a desumanização que se instala antes da agressão física; a fala ofensiva e a ira cultivada demandam arrependimento.",
+            "limit": "Nem toda reação emocional involuntária equivale ao homicídio."
+          },
+          {
+            "verse": 23,
+            "observation": "O ofertante lembra no altar que o irmão tem algo contra ele.",
+            "interpretation": "Jesus põe a responsabilidade relacional no centro da vida de culto: não basta realizar um rito ignorando o dano que se causou.",
+            "limit": "Não atribui automaticamente culpa a quem recebe uma acusação."
+          },
+          {
+            "verse": 24,
+            "observation": "Jesus orienta buscar as pazes antes de retornar à oferta.",
+            "interpretation": "O culto ao Pai é inseparável da disposição de reparar relações; a iniciativa concreta de reconciliação tem prioridade sobre o ritual.",
+            "limit": "Não obriga encontro presencial com alguém perigoso."
+          },
+          {
+            "verse": 25,
+            "observation": "Jesus recomenda acordo antes que o adversário chegue ao tribunal.",
+            "interpretation": "A imagem de um processo e uma prisão ilustra a urgência de resolver responsabilidades enquanto a oportunidade existe.",
+            "limit": "Não exige acordo injusto nem renunciar à defesa legítima."
+          },
+          {
+            "verse": 26,
+            "observation": "A prisão do devedor dura até o pagamento integral.",
+            "interpretation": "O final da pequena cena intensifica a advertência sobre consequências reais da falta de resolução e impede tratar a reconciliação como irrelevante.",
+            "limit": "Não estabelece uma doutrina completa do estado após a morte."
+          },
+          {
+            "verse": 27,
+            "observation": "Jesus cita a proibição de cometer adultério.",
+            "interpretation": "O mandamento protege a fidelidade matrimonial; a continuação desloca a atenção para a intenção que corrompe o modo de olhar o outro.",
+            "limit": "Não restringe a responsabilidade de fidelidade a apenas um sexo."
+          },
+          {
+            "verse": 28,
+            "observation": "Jesus denuncia o olhar que deseja possuir uma mulher.",
+            "interpretation": "A intenção cultivada de apropriação sexual revela adultério no coração e reduz o próximo a objeto, mesmo sem consumar o ato.",
+            "limit": "Não identifica atração involuntária com desejo deliberadamente alimentado."
+          },
+          {
+            "verse": 29,
+            "observation": "Jesus usa a imagem extrema de arrancar o olho que leva ao pecado.",
+            "interpretation": "A hipérbole manifesta a urgência de remover ocasiões de pecado e hábitos prejudiciais, confrontando o autoengano com seriedade espiritual.",
+            "limit": "Não é instrução de automutilação ou dano corporal."
+          },
+          {
+            "verse": 30,
+            "observation": "A imagem de cortar a mão intensifica a advertência de juízo.",
+            "interpretation": "Até aquilo que parece indispensável deve ceder diante da fidelidade a Deus; ações e ambientes precisam ser reorientados sem destruir o corpo.",
+            "limit": "Não autoriza violência contra si ou contra terceiros."
+          },
+          {
+            "verse": 31,
+            "observation": "Jesus menciona a concessão de documento de divórcio.",
+            "interpretation": "A regra citada coloca em foco a prática de dissolver alianças matrimoniais; a resposta seguinte trata da fidelidade que não se resume ao papel.",
+            "limit": "Não afirma que uma formalidade legal resolva a questão moral."
+          },
+          {
+            "verse": 32,
+            "observation": "Jesus adverte contra repudiar a esposa, ressalvando a infidelidade.",
+            "interpretation": "O ensino confronta a dissolução irresponsável do casamento e protege a fidelidade; a ressalva é traduzida também como imoralidade sexual na nota.",
+            "limit": "Não impõe permanência sob abuso; proteção e aconselhamento são necessários."
+          },
+          {
+            "verse": 33,
+            "observation": "Jesus recorda a exigência da Lei de cumprir juramentos.",
+            "interpretation": "A referência prepara a denúncia de práticas em que a obrigação de veracidade parecia depender de uma fórmula religiosa específica.",
+            "limit": "Não sugere que compromissos assumidos sejam irrelevantes."
+          },
+          {
+            "verse": 34,
+            "observation": "Jesus proíbe jurar e lembra que o céu é trono de Deus.",
+            "interpretation": "Recorrer ao céu como garantia não retira do Senhor a autoridade sobre a fala; a palavra do discípulo deve ser digna de confiança.",
+            "limit": "Cristãos divergem sobre a aplicação a juramentos civis."
+          },
+          {
+            "verse": 35,
+            "observation": "A terra e Jerusalém também são vinculadas ao governo divino.",
+            "interpretation": "Não existem áreas da criação independentes de Deus que sirvam de escape para promessas manipuladoras ou distinções artificiais.",
+            "limit": "Não transforma a cidade em garantia de interesses políticos."
+          },
+          {
+            "verse": 36,
+            "observation": "Jesus lembra que o ser humano não controla a cor de seu cabelo.",
+            "interpretation": "A imagem do próprio corpo evidencia os limites da soberania humana; um juramento não dá ao falante controle sobre o futuro.",
+            "limit": "Não é uma proibição de cuidados estéticos."
+          },
+          {
+            "verse": 37,
+            "observation": "O discípulo deve oferecer um sim ou não confiável.",
+            "interpretation": "A veracidade habitual elimina a necessidade de reforçar promessas com fórmulas que encobrem intenções desonestas; o mal distorce essa relação.",
+            "limit": "Não dispensa registros formais ou explicações úteis."
+          },
+          {
+            "verse": 38,
+            "observation": "Jesus cita a retribuição equivalente de olho e dente.",
+            "interpretation": "A norma mosaica estabelece proporcionalidade na resposta à ofensa; o argumento seguinte chama os discípulos a abandonar a vingança pessoal.",
+            "limit": "Não confundir limite judicial com autorização de revanche privada."
+          },
+          {
+            "verse": 39,
+            "observation": "Jesus orienta oferecer a outra face diante de uma agressão.",
+            "interpretation": "A imagem confronta a lógica da devolução retaliatória do mal e propõe firmeza não vingativa diante da humilhação sofrida.",
+            "limit": "Não exige permanecer em violência nem proíbe pedir socorro."
+          },
+          {
+            "verse": 40,
+            "observation": "Quem perde a túnica no tribunal é instado a oferecer a capa.",
+            "interpretation": "A resposta surpreendente quebra a disputa centrada em retribuir e guardar direitos a qualquer custo, ilustrando liberdade perante a ofensa.",
+            "limit": "Não legitima expropriação coerciva nem enfraquece proteção jurídica."
+          },
+          {
+            "verse": 41,
+            "observation": "Jesus manda ir além da distância imposta pelo soldado.",
+            "interpretation": "A ação voluntária além da exigência retratada manifesta liberdade interior em situação de imposição, sem reproduzir a lógica do opressor.",
+            "limit": "Não exige obedecer ordens ilícitas ou exploradoras."
+          },
+          {
+            "verse": 42,
+            "observation": "Jesus orienta dar e não fugir de quem pede empréstimo.",
+            "interpretation": "A generosidade desafia a indiferença calculada diante da necessidade alheia, convocando o discípulo a partilhar com discernimento.",
+            "limit": "Não impõe endividamento irresponsável ou adesão a fraude."
+          },
+          {
+            "verse": 43,
+            "observation": "Jesus cita o ditado de amar o próximo e odiar inimigos.",
+            "interpretation": "O mandamento de amor ao próximo é bíblico, mas o ódio ao inimigo citado não corresponde à ordem de Levítico 19:18.",
+            "limit": "Não caricaturar a ética inteira do Antigo Testamento."
+          },
+          {
+            "verse": 44,
+            "observation": "Jesus ordena amar inimigos e orar pelos perseguidores.",
+            "interpretation": "O amor do Reino não depende da simpatia ou da reciprocidade do outro; oração e ação benevolente recusam a vingança pessoal.",
+            "limit": "Não equivale a confiança automática ou exposição ao abuso."
+          },
+          {
+            "verse": 45,
+            "observation": "Sol e chuva alcançam justos e injustos pela ação do Pai.",
+            "interpretation": "A generosidade divina para com pessoas de condutas diferentes fundamenta a imitação do Pai pelos discípulos através do amor aos inimigos.",
+            "limit": "Não significa aprovação moral de toda conduta."
+          },
+          {
+            "verse": 46,
+            "observation": "Jesus compara amor apenas recíproco ao dos cobradores de impostos.",
+            "interpretation": "A pergunta expõe que amar exclusivamente quem nos favorece não ultrapassa a reciprocidade comum; o discípulo é chamado a ir além.",
+            "limit": "Não afirma que todo cobrador de impostos seja desonesto."
+          },
+          {
+            "verse": 47,
+            "observation": "A amizade restrita ao próprio círculo é questionada por Jesus.",
+            "interpretation": "O testemunho do Reino requer abertura para além da própria comunidade e superação das fronteiras de afinidade e conveniência.",
+            "limit": "Não exige intimidade com todos nem anula limites de segurança."
+          },
+          {
+            "verse": 48,
+            "observation": "Jesus encerra chamando à perfeição conforme o Pai celestial.",
+            "interpretation": "No contexto imediato, a perfeição aponta para amor integral que não seleciona destinatários por merecimento; é alvo real da santificação pela graça.",
+            "limit": "Não estabelece que os discípulos alcancem impecabilidade absoluta agora."
+          }
+        ]
+      }
+    }
+  }
+]
