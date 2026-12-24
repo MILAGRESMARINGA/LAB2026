@@ -1,0 +1,1262 @@
+[
+  {
+    "book_id": 2,
+    "chapter_number": 3,
+    "study": {
+      "literary_context": {
+        "author": "O livro de Êxodo pertence ao Pentateuco, tradicionalmente associado a Moisés; a narrativa se apresenta em terceira pessoa e não identifica aqui seu narrador.",
+        "audience": "Israel recorda como o Deus dos patriarcas iniciou sua libertação; comunidades cristãs recebem o relato como testemunho do Deus santo que vê, chama e salva.",
+        "genre": "Narrativa de vocação profética, com teofania, diálogo e anúncio de libertação.",
+        "setting": "Após fugir do Egito e constituir família em Midiã, Moisés cuida do rebanho do sogro. O capítulo anterior encerra com o clamor dos israelitas e a atenção de Deus à aliança. Em Horebe, essa atenção se traduz no envio de Moisés; o texto não data nem identifica o faraó por nome."
+      },
+      "exegesis": {
+        "structure": "1–6 encontro e revelação no monte; 7–12 sofrimento, missão e promessa da presença; 13–15 nome de Deus; 16–18 anúncio aos líderes e demanda diante do rei; 19–22 resistência, sinais e provisão na saída.",
+        "terms": [
+          {
+            "term": "Horebe",
+            "explanation": "É chamado monte de Deus no relato e será lugar de culto após a libertação. Atos 7 menciona Sinai ao recordar esse encontro."
+          },
+          {
+            "term": "Sarça",
+            "explanation": "A nota ONBV descreve um tipo de espinheiro; o sinal narrado é a chama que não o consome."
+          },
+          {
+            "term": "Terra santa",
+            "explanation": "O solo é tratado como santo pela presença de Deus; Moisés recebe uma instrução concreta de reverência."
+          },
+          {
+            "term": "Eu Sou o que Sou",
+            "explanation": "Deus responde à pergunta de Moisés sobre seu nome. A expressão deve ser lida em relação à promessa da presença e à identidade do Deus dos patriarcas."
+          },
+          {
+            "term": "SENHOR",
+            "explanation": "A nota ONBV de 3:15 identifica YHWH, indica Javé como uma possível pronúncia em português e reconhece sua semelhança com a expressão Eu Sou."
+          }
+        ]
+      },
+      "theology": "O Senhor se revela por iniciativa graciosa e está comprometido com a promessa da aliança. Sua transcendência santa não implica distância indiferente: ele ouve o clamor, conhece a aflição e envia um ser humano para participar da libertação. A promessa de sua presença fundamenta a missão e convida Moisés a responder. Na leitura cristã clássica, o Deus que se revela permanece fiel a si mesmo e seu nome aponta à identidade divina confessada em Cristo, sem fundir retrospectivamente todos os personagens da narrativa.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 2,
+          "start": 23,
+          "end": 25,
+          "explanation": "O clamor dos israelitas e a atenção divina à aliança preparam as declarações do Senhor na sarça."
+        },
+        {
+          "book_id": 1,
+          "chapter": 46,
+          "start": 1,
+          "end": 4,
+          "explanation": "A promessa dada a Jacó, de presença no Egito e retorno, fornece o horizonte da libertação anunciada a Moisés."
+        },
+        {
+          "book_id": 44,
+          "chapter": 7,
+          "start": 30,
+          "end": 34,
+          "explanation": "Estêvão recorda a sarça, a santidade do lugar e o envio de Moisés em seu discurso sobre a história de Israel."
+        },
+        {
+          "book_id": 43,
+          "chapter": 8,
+          "start": 54,
+          "end": 59,
+          "explanation": "Jesus declara sua existência anterior a Abraão com Eu Sou; a nota ONBV de João 8:58 remete a Êxodo 3:14. A leitura canônica cristã reconhece a relevância da expressão para a identidade de Cristo, sem identificar automaticamente o mensageiro da sarça."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário IVP para situar o pastoreio em Midiã, a linguagem do monte e o contexto antigo do pedido dirigido ao faraó; a narrativa não fornece identificação arqueológica certa."
+        }
+      ],
+      "reflection": "Moisés se espanta diante da sarça, mas a palavra que recebe o devolve à realidade do sofrimento de Israel. O sagrado não é fuga da dor humana. Deus o chama à reverência e a uma missão que ele considera maior do que suas possibilidades. A resposta do Senhor não é uma lista de qualificações de Moisés, mas a promessa de sua presença. A fé que escuta pode aprender a agir com humildade, respeitando a verdade e buscando o bem do próximo.",
+      "tension": "Como o Deus santo e eterno pode envolver uma pessoa marcada por medo e insuficiência em sua ação libertadora? A narrativa mantém juntos o poder que pertence a Deus, a oposição que ainda virá e a participação concreta de Moisés.",
+      "learning": "Conhecer a Deus exige reverência, atenção à palavra e uma resposta responsável à graça. O chamado não nasce da autossuficiência. Podemos apresentar nossos limites e, com discernimento, avançar em serviço, sem atribuir infalibilidade a experiências particulares ou projetos humanos.",
+      "applications": [
+        "Identifique uma necessidade de alguém que sofre e uma forma segura e responsável de ouvir, acolher ou encaminhar ajuda.",
+        "Ore sobre uma responsabilidade diante da qual sente insuficiência e procure conselho maduro antes de decidir o próximo passo.",
+        "Separe um momento da rotina para leitura e oração reverentes, sem buscar fenômenos como prova da presença divina."
+      ],
+      "prayer": "Senhor santo, Deus fiel da aliança, ensina-nos a ouvir tua palavra com reverência e a perceber a aflição de quem sofre. Dá-nos humildade diante de nossos limites e coragem para servir com responsabilidade, confiando em tua graça e presença. Em nome de Jesus, amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:3",
+        "edition": "ONBV",
+        "thesis": "O Deus santo da aliança vê a opressão, revela seu nome e chama Moisés a participar da libertação sustentado pela promessa de sua presença.",
+        "summary": "Moisés chega a Horebe enquanto pastoreia e vê uma sarça que arde sem ser consumida. O Senhor o chama pelo nome, define o lugar como santo e se identifica como Deus dos patriarcas. Ele declara conhecer a aflição de Israel, promete libertá-lo e envia Moisés, cuja objeção recebe a resposta da presença divina. Deus comunica seu nome e orienta o anúncio aos líderes e ao faraó; prevê a resistência, a intervenção em juízo e a saída com provisões.",
+        "reading_method": "Observe como o narrador alterna a descrição do sinal com o diálogo. Compare as declarações de Deus nos versos 7–10 e 16–17, a promessa de presença no verso 12 e a autodeclaração dos versos 14–15. Distinga o conteúdo da missão específica das aplicações cristãs.",
+        "movements": [
+          {
+            "title": "A presença santa",
+            "start": 1,
+            "end": 6,
+            "explanation": "O pastoreio cotidiano é interrompido por um sinal cuja interpretação vem da voz divina que chama Moisés."
+          },
+          {
+            "title": "Deus vê, envia e acompanha",
+            "start": 7,
+            "end": 12,
+            "explanation": "O clamor do povo conduz ao anúncio da libertação e à comissão de Moisés, acompanhada pela promessa de presença."
+          },
+          {
+            "title": "O nome revelado",
+            "start": 13,
+            "end": 15,
+            "explanation": "A pergunta de Moisés acerca da identidade do remetente recebe a autodeclaração e a identificação com o Deus dos antepassados."
+          },
+          {
+            "title": "A mensagem aos líderes e ao rei",
+            "start": 16,
+            "end": 18,
+            "explanation": "O envio ganha uma forma comunitária: reunir líderes, anunciar a promessa e apresentar a demanda diante do faraó."
+          },
+          {
+            "title": "O desfecho anunciado",
+            "start": 19,
+            "end": 22,
+            "explanation": "A palavra divina antecipa resistência do rei, sinais de juízo e provisões para o povo quando deixar o Egito."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "O relato apresenta o Anjo do Senhor na chama, mas passa à fala do Senhor e de Deus nos versos 4 e 5."
+          },
+          {
+            "verse": 7,
+            "insight": "A declaração de atenção à opressão retoma diretamente o encerramento do capítulo anterior."
+          },
+          {
+            "verse": 12,
+            "insight": "O sinal prometido inclui um ato futuro de adoração coletiva no mesmo monte, após a saída do Egito."
+          },
+          {
+            "verse": 15,
+            "insight": "A identidade divina é ligada à história dos patriarcas e à responsabilidade de preservar essa memória."
+          },
+          {
+            "verse": 19,
+            "insight": "A resistência do faraó é anunciada antes mesmo da apresentação da demanda, preparando o conflito seguinte."
+          }
+        ],
+        "biblical_theology": "O encontro em Horebe conecta a promessa patriarcal à libertação de Israel e prepara o culto no monte. O Deus que se revela não é produzido pela experiência de Moisés: sua palavra precede a resposta humana. Estêvão recorda esse episódio ao narrar a história de Israel, e João associa a declaração de Jesus à expressão Eu Sou. A leitura cristã confessa a plena divindade de Cristo, mantendo a distinção entre a revelação progressiva das Escrituras e uma identificação pessoal do mensageiro que Êxodo 3 não explicita.",
+        "doctrines": [
+          {
+            "title": "Santidade",
+            "verse": 5,
+            "teaching": "Deus é santo e estabelece as condições do encontro; a reverência é resposta à sua presença e não uma técnica que a produz.",
+            "limit": "A instrução dada a Moisés não constitui ritual obrigatório de todo culto cristão."
+          },
+          {
+            "title": "Graça e vocação",
+            "verse": 12,
+            "teaching": "A presença prometida pelo Senhor sustenta o enviado em sua insuficiência e convida à participação responsável; a missão depende primeiro de Deus, não de mérito humano.",
+            "limit": "Não pressupor que toda iniciativa pessoal seja missão divina ou que não encontrará oposição."
+          },
+          {
+            "title": "Revelação e fidelidade",
+            "verse": 15,
+            "teaching": "O Senhor se identifica como aquele que esteve em relação com os patriarcas, preservando sua identidade e fidelidade através das gerações.",
+            "limit": "A linguagem do nome não concede controle mágico sobre Deus nem resolve toda questão de tradução."
+          }
+        ],
+        "interpretive_care": "Não identificar o faraó, data ou local exato do monte como certezas que o capítulo não apresenta. Distinguir a manifestação narrada da especulação sobre o Anjo do Senhor; a leitura canônica não exige identificar sua pessoa por antecipação. A situação histórica da libertação não fornece licença para violência, promessa individual de riqueza ou reivindicação territorial presente.",
+        "questions": [
+          "Que ligação existe entre o clamor de Israel e a vocação de Moisés neste capítulo?",
+          "O que a resposta de Deus à insuficiência de Moisés ensina sobre a origem e a sustentação de uma missão?",
+          "Como cultivar reverência diante de Deus sem perder a atenção às pessoas que sofrem?"
+        ],
+        "exercise": "Divida uma página em duas colunas: declarações de Deus e respostas de Moisés. Leia os versos 7–15 e observe a ordem da iniciativa divina e da resposta humana. Depois registre uma ação concreta de serviço que respeite seus limites e a necessidade de discernimento.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Moisés pastoreia o rebanho de Jetro e chega a Horebe.",
+            "interpretation": "A vocação emerge no cotidiano de um fugitivo acolhido em Midiã; o lugar de trabalho torna-se espaço de encontro por iniciativa divina.",
+            "limit": "O texto não localiza Horebe com coordenadas modernas."
+          },
+          {
+            "verse": 2,
+            "observation": "O Anjo do Senhor aparece numa chama que não consome a sarça.",
+            "interpretation": "O sinal extraordinário introduz uma presença santa que chama a atenção e será identificada, pelo diálogo seguinte, com a ação do próprio Senhor.",
+            "limit": "O narrador não explicita a identidade pessoal do mensageiro em termos trinitários."
+          },
+          {
+            "verse": 3,
+            "observation": "Moisés decide examinar de perto a sarça em chamas.",
+            "interpretation": "O espanto que interrompe sua rotina abre caminho ao chamado; observar o fenômeno não equivale a conhecer ainda o propósito de Deus.",
+            "limit": "Nem todo fenômeno incomum constitui revelação divina."
+          },
+          {
+            "verse": 4,
+            "observation": "O Senhor vê sua aproximação e chama Moisés duas vezes pelo nome.",
+            "interpretation": "A narrativa passa da curiosidade humana à iniciativa pessoal de Deus, à qual Moisés responde mostrando disponibilidade.",
+            "limit": "O vocativo repetido não estabelece uma técnica de discernimento."
+          },
+          {
+            "verse": 5,
+            "observation": "Deus ordena que Moisés pare e tire suas sandálias.",
+            "interpretation": "A presença do Senhor define a santidade do lugar; o encontro requer reverência, e não curiosidade que ignore os limites postos por Deus.",
+            "limit": "Não é regra universal entrar descalço em lugares de culto."
+          },
+          {
+            "verse": 6,
+            "observation": "Deus se identifica com os patriarcas; Moisés cobre o rosto.",
+            "interpretation": "O Deus que chamou Abraão, Isaque e Jacó é quem agora fala a Moisés; o temor reverente reconhece a grandeza daquele que se revela.",
+            "limit": "Não confundir reverência com terror religioso produzido por pessoas."
+          },
+          {
+            "verse": 7,
+            "observation": "O Senhor declara ter visto a opressão e ouvido o clamor.",
+            "interpretation": "O relato liga o conhecimento divino à aflição real de seu povo; a escravidão não é invisível para o Deus da aliança.",
+            "limit": "A demora do socorro não prova falta de fé do sofredor."
+          },
+          {
+            "verse": 8,
+            "observation": "Deus anuncia libertação e destino numa terra fértil habitada por povos.",
+            "interpretation": "O resgate não termina na fuga do Egito, mas visa uma existência coletiva na terra prometida, no horizonte histórico da história de Israel.",
+            "limit": "A promessa específica não legitima apropriação violenta contemporânea."
+          },
+          {
+            "verse": 9,
+            "observation": "O Senhor reafirma ter ouvido Israel e visto a opressão egípcia.",
+            "interpretation": "A repetição dá peso à denúncia da violência sistêmica que antecede a missão de Moisés; não se trata de uma crise meramente interior.",
+            "limit": "Não estender a culpa a todos os egípcios de todas as épocas."
+          },
+          {
+            "verse": 10,
+            "observation": "Deus envia Moisés ao faraó para retirar Israel do Egito.",
+            "interpretation": "Aquele que prometeu agir incorpora a resposta humana à sua obra; Moisés recebe uma tarefa cujo propósito pertence ao Senhor.",
+            "limit": "O envio específico não autoriza usurpar funções ou impor revelações."
+          },
+          {
+            "verse": 11,
+            "observation": "Moisés pergunta quem é para cumprir uma tarefa dessa grandeza.",
+            "interpretation": "A objeção expõe sua percepção de insuficiência diante do poder faraônico, em contraste com a segurança da promessa divina.",
+            "limit": "Reconhecer limites pessoais não é sempre falta de fé."
+          },
+          {
+            "verse": 12,
+            "observation": "Deus promete estar com Moisés e anuncia culto futuro no monte.",
+            "interpretation": "A segurança da missão está na presença divina, e o sinal prometido será reconhecido após a saída, quando a libertação conduzir à adoração.",
+            "limit": "O sinal particular não promete sucesso imediato em toda vocação."
+          },
+          {
+            "verse": 13,
+            "observation": "Moisés pergunta como identificará o Deus que o envia.",
+            "interpretation": "A questão liga a credibilidade da missão à identidade do Deus dos antepassados; Israel precisa saber quem promete sua libertação.",
+            "limit": "O relato não informa que Israel desconhecesse totalmente o nome divino."
+          },
+          {
+            "verse": 14,
+            "observation": "Deus responde com a expressão Eu Sou o que Sou.",
+            "interpretation": "O nome é autodeclaração divina, relacionado à presença prometida no verso 12; Deus não depende da autorização do faraó para ser quem é e cumprir sua palavra.",
+            "limit": "A frase não esgota por si só toda a doutrina de Deus."
+          },
+          {
+            "verse": 15,
+            "observation": "O Senhor apresenta seu nome eterno, ligado à memória de sucessivas gerações.",
+            "interpretation": "A nota ONBV aproxima YHWH da expressão anterior; o Deus que se nomeia é o mesmo que estabeleceu a relação de aliança com os patriarcas.",
+            "limit": "A nota apresenta Javé como pronúncia possível, não conclusão única."
+          },
+          {
+            "verse": 16,
+            "observation": "Moisés deve reunir os líderes e transmitir o que Deus viu.",
+            "interpretation": "A comunicação começa com os representantes de Israel: a palavra da missão anuncia que Deus acompanha pessoas concretas submetidas à opressão.",
+            "limit": "A liderança comunitária não substitui responsabilidade nem escuta individual."
+          },
+          {
+            "verse": 17,
+            "observation": "Deus reafirma a promessa de retirar Israel e conduzi-lo à terra.",
+            "interpretation": "O conteúdo do anúncio repete a libertação e o destino descritos no verso 8, mostrando que a missão tem direção dada por Deus.",
+            "limit": "Não transformar a terra prometida em promessa de bens para cada leitor."
+          },
+          {
+            "verse": 18,
+            "observation": "Os líderes ouvirão Moisés e irão com ele apresentar o pedido ao rei.",
+            "interpretation": "A missão exige participação comunitária e apresentação pública da demanda por liberdade de prestar culto ao Deus dos hebreus.",
+            "limit": "O pedido relativo ao deserto não prescreve duração de viagem religiosa."
+          },
+          {
+            "verse": 19,
+            "observation": "Deus anuncia que o rei resistirá até sofrer poderosa intervenção.",
+            "interpretation": "O conhecimento antecipado da resistência do governante prepara Moisés para a oposição; o texto não absolve o rei pela sua decisão.",
+            "limit": "Não definir uma teoria completa de predestinação a partir deste verso."
+          },
+          {
+            "verse": 20,
+            "observation": "O Senhor promete agir com sinais até que o rei permita a saída.",
+            "interpretation": "O desfecho da resistência dependerá da intervenção divina em juízo, não do poder pessoal de Moisés; o anúncio prepara as cenas posteriores.",
+            "limit": "Não invocar os sinais como autorização para manipular ou punir pessoas."
+          },
+          {
+            "verse": 21,
+            "observation": "Deus promete que os egípcios favorecerão o povo na partida.",
+            "interpretation": "A palavra anuncia que o povo anteriormente explorado não partirá sem recursos, e que o relacionamento com os egípcios não será descrito apenas pela hostilidade.",
+            "limit": "Não é garantia de riqueza material a todos os fiéis."
+          },
+          {
+            "verse": 22,
+            "observation": "Mulheres pedirão ornamentos e roupas às vizinhas e hóspedes.",
+            "interpretation": "O fechamento apresenta uma reversão material da condição de escravos e inclui as mulheres como agentes no processo de saída descrito pelo Senhor.",
+            "limit": "A ordem histórica específica não autoriza saque nem fraude hoje."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 2,
+    "chapter_number": 4,
+    "study": {
+      "literary_context": {
+        "author": "O livro de Êxodo integra o Pentateuco tradicionalmente associado a Moisés; nesta cena, o narrador não se identifica pelo nome.",
+        "audience": "As gerações de Israel reconhecem a origem de sua libertação; os cristãos leem a passagem em seu contexto da aliança e à luz do testemunho canônico.",
+        "genre": "Narrativa de vocação profética, sinais, retorno e recepção da mensagem.",
+        "setting": "A conversa iniciada na sarça em Êxodo 3 continua. Moisés vive em Midiã e enfrenta o retorno ao Egito, onde antes fugiu por temor de morte. A família acompanha sua partida, e Arão se torna cooperador. Israel ainda está sob opressão."
+      },
+      "exegesis": {
+        "structure": "1–9 sinais para autenticar a missão; 10–17 objeções, presença divina e Arão; 18–23 retorno e anúncio ao faraó; 24–26 crise noturna; 27–31 reencontro, anúncio e adoração.",
+        "terms": [
+          {
+            "term": "Sinais",
+            "explanation": "Ações extraordinárias concedidas por Deus para autenticar a mensagem de Moisés diante de Israel e, no desenrolar posterior, confrontar Faraó."
+          },
+          {
+            "term": "Endurecer o coração",
+            "explanation": "Imagem de resistência à palavra divina; o anúncio do juízo sobre o faraó deve ser lido ao lado da resistência voluntária do próprio governante relatada nos capítulos seguintes."
+          },
+          {
+            "term": "Primogênito",
+            "explanation": "O filho mais velho, imagem de uma relação coletiva pela qual o Senhor reivindica Israel para si e para o culto."
+          },
+          {
+            "term": "Circuncisão",
+            "explanation": "Sinal corporal da aliança abraâmica em Gênesis 17. A breve narrativa de Zípora remete a esse contexto, mas mantém detalhes obscuros."
+          }
+        ]
+      },
+      "theology": "Deus toma a iniciativa na libertação, chama e capacita Moisés sem negar sua obrigação de responder. Em uma leitura arminiana clássica, a ação soberana de Deus não dissolve a responsabilidade humana, inclusive a do faraó; o endurecimento anunciado é juízo, não desculpa para o mal. A fidelidade à aliança e a presença divina sustentam a missão.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 3,
+          "start": 16,
+          "end": 20,
+          "explanation": "O Senhor já havia prometido que os líderes aceitariam a palavra de Moisés, distinguindo sua recepção da resistência do rei egípcio."
+        },
+        {
+          "book_id": 1,
+          "chapter": 17,
+          "start": 9,
+          "end": 14,
+          "explanation": "A aliança com Abraão explica a circuncisão como sinal e obrigação dessa comunidade, oferecendo contexto para o episódio enigmático de Zípora."
+        },
+        {
+          "book_id": 2,
+          "chapter": 8,
+          "start": 15,
+          "end": 19,
+          "explanation": "O relato posterior atribui ao próprio faraó o endurecimento diante do alívio e mostra sua persistência mesmo perante o reconhecimento dos mágicos."
+        },
+        {
+          "book_id": 44,
+          "chapter": 7,
+          "start": 35,
+          "end": 38,
+          "explanation": "Estêvão recorda o chamado daquele que antes fora desprezado e a mediação de Moisés, associando os sinais à libertação do povo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário IVP de contexto do Antigo Testamento para investigar práticas e contextos da circuncisão na antiguidade e do ambiente egípcio."
+        }
+      ],
+      "reflection": "Quem tem medo de servir pode imaginar que a falta de capacidade encerra qualquer possibilidade. Moisés tinha razões humanas para hesitar, mas suas objeções acabaram se tornando resistência à comissão recebida. Deus o corrige, coloca um irmão ao seu lado e conduz o povo à esperança.",
+      "tension": "Como lidar com a combinação de fragilidade, obediência e responsabilidade? A mesma narrativa que promete presença e ajuda também apresenta resistência humana, a ira divina e uma crise na família de Moisés. Ela não permite reduzir o chamado a uma experiência sentimental nem a um teste de desempenho.",
+      "learning": "A fé não exige desprezar limitações nem provar poder por meio de perigos. Ela pede disposição para responder à graça de Deus, aprender com a correção e reconhecer parceiros na missão. O chamado à liberdade e ao culto não autoriza nos tornarmos agentes de coerção contra os vulneráveis.",
+      "applications": [
+        "Identifique uma limitação real e procure auxílio confiável para realizar uma responsabilidade concreta, sem usar a dificuldade como motivo automático para desistir.",
+        "Examine uma resistência persistente à correção e procure responder com humildade, sem confundir conselhos humanos com ordens divinas infalíveis.",
+        "Ore por pessoas oprimidas e escolha uma ação segura de solidariedade possível esta semana."
+      ],
+      "prayer": "Senhor, tu conheces nossas fraquezas e nosso medo. Livra-nos de endurecer o coração, dá-nos discernimento para receber auxílio e coragem para responder ao teu chamado. Ensina-nos a servir sem dominar, a confiar sem presunção e a adorar ao reconhecer teu cuidado. Em Jesus, amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:4",
+        "edition": "ONBV",
+        "thesis": "O Deus da aliança sustenta a missão de libertação com sua presença, corrige a resistência e oferece auxílio, sem retirar a responsabilidade dos participantes.",
+        "summary": "As objeções de Moisés recebem três sinais e a promessa da presença do Senhor. Quando pede substituição, Deus se ira e designa Arão como porta-voz. Moisés obtém a permissão do sogro e retorna ao Egito com a família. Recebe advertências sobre o endurecimento do faraó e a condição de Israel como filho primogênito. Segue-se a crise noturna envolvendo Zípora e a circuncisão do filho. Arão encontra Moisés; juntos apresentam a mensagem e os sinais aos líderes, e o povo crê e adora.",
+        "reading_method": "Compare o temor inicial de Moisés no verso 1 com a resposta de Israel no verso 31. Observe também a passagem da promessa de ajuda à cooperação concreta entre os irmãos e distinga anúncio de juízo de decisão humana.",
+        "movements": [
+          {
+            "title": "Sinais e confirmação",
+            "start": 1,
+            "end": 9,
+            "explanation": "A preocupação com a recepção da palavra recebe respostas extraordinárias que remetem à identidade do Deus dos patriarcas."
+          },
+          {
+            "title": "Objeção e auxílio",
+            "start": 10,
+            "end": 17,
+            "explanation": "A resistência revela a necessidade de confiar na presença divina; Arão recebe a tarefa de falar ao povo."
+          },
+          {
+            "title": "Regresso e advertência",
+            "start": 18,
+            "end": 23,
+            "explanation": "Moisés parte e recebe instruções sobre o confronto com a autoridade que mantém Israel em escravidão."
+          },
+          {
+            "title": "Crise da aliança",
+            "start": 24,
+            "end": 26,
+            "explanation": "O incidente noturno termina após a atuação de Zípora; o narrador associa a resolução à circuncisão."
+          },
+          {
+            "title": "Cooperação e adoração",
+            "start": 27,
+            "end": 31,
+            "explanation": "Os irmãos se encontram, transmitem a mensagem e o povo responde ao anúncio do cuidado de Deus."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "O temor de Moisés contradiz a recepção prometida pelo Senhor em Êxodo 3:18."
+          },
+          {
+            "verse": 14,
+            "insight": "A ira divina é acompanhada de uma concessão concreta, não da revogação da missão."
+          },
+          {
+            "verse": 21,
+            "insight": "O anúncio do endurecimento antecede a resistência do rei no desenvolvimento da narrativa."
+          },
+          {
+            "verse": 26,
+            "insight": "A resolução está ligada à circuncisão; os detalhes não são todos esclarecidos pelo narrador."
+          },
+          {
+            "verse": 31,
+            "insight": "A narrativa fecha com fé e adoração do povo, invertendo a expectativa descrita no verso 1."
+          }
+        ],
+        "biblical_theology": "A iniciativa de libertar Israel procede do Deus da aliança patriarcal. O mediador é enviado apesar de sua fragilidade, e a recepção agradecida reconhece que o Senhor viu a aflição. O testemunho posterior de Estêvão em Atos 7 relembra essa vocação e seus sinais, e o Novo Testamento situa Moisés dentro da história mais ampla da salvação, sem apagar a especificidade da aliança com Israel.",
+        "doctrines": [
+          {
+            "title": "Vocação",
+            "verse": 12,
+            "teaching": "A presença de Deus capacita o enviado a cumprir uma responsabilidade que não se explica apenas por seu talento natural.",
+            "limit": "Não significa que toda ideia de missão pessoal seja palavra divina."
+          },
+          {
+            "title": "Soberania e responsabilidade",
+            "verse": 21,
+            "teaching": "O Senhor anuncia seu juízo sobre a resistência do faraó; o restante da narrativa atribui também ao rei decisões concretas de oposição. Reconhecer a soberania não cancela a culpabilidade do opressor.",
+            "limit": "Não identificar todo sofrimento com um endurecimento divino nem negar a responsabilidade moral."
+          },
+          {
+            "title": "Aliança",
+            "verse": 25,
+            "teaching": "O gesto de Zípora remete ao sinal da aliança abraâmica e à seriedade da pertença ao povo de Deus, mesmo na casa do mensageiro.",
+            "limit": "A passagem não institui prática ritual obrigatória para cristãos."
+          }
+        ],
+        "interpretive_care": "A narrativa autêntica de sinais não é manual de demonstrações de poder. A ONBV explicita Moisés em 4:24–26, mas os pronomes do texto hebraico e a expressão sobre o sangue têm interpretações discutidas. Não definir culpabilidade, nome do filho, causa completa ou identidade do faraó sem evidência suficiente.",
+        "questions": [
+          "Que diferença existe entre reconhecer uma limitação e recusar uma responsabilidade que se pode assumir com auxílio?",
+          "Como a reação dos israelitas no final responde ao medo expresso por Moisés no começo?",
+          "Por que é necessário distinguir o juízo divino da decisão e responsabilidade do faraó?"
+        ],
+        "exercise": "Leia novamente 1, 12, 14–16 e 31. Registre em quatro linhas o temor expresso, a promessa recebida, a ajuda oferecida e o resultado da mensagem. Identifique uma forma responsável de cooperar com alguém sem exigir que faça tudo sozinho.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Moisés antecipa que Israel rejeitará seu testemunho.",
+            "interpretation": "O temor da incredulidade contrasta com a palavra anterior de Deus sobre a acolhida dos líderes; a dificuldade de confiar não decorre de uma falta de instruções.",
+            "limit": "Não presume que toda hesitação seja rebeldia deliberada."
+          },
+          {
+            "verse": 2,
+            "observation": "Deus pergunta o que Moisés tem em mãos; ele identifica a vara.",
+            "interpretation": "A resposta divina começa com um instrumento já presente no cotidiano do pastor e o vincula à missão recebida, não à capacidade de criar milagres.",
+            "limit": "Não atribuir propriedades sagradas a objetos comuns."
+          },
+          {
+            "verse": 3,
+            "observation": "Lançada ao chão, a vara se torna serpente; Moisés foge.",
+            "interpretation": "O próprio enviado é surpreendido pelo sinal, o que põe a iniciativa sobrenatural no Senhor e desfaz a ideia de que Moisés domina autonomamente o ocorrido.",
+            "limit": "Não imitar a ação com serpentes reais."
+          },
+          {
+            "verse": 4,
+            "observation": "Deus ordena que Moisés pegue a serpente e ela volta a ser vara.",
+            "interpretation": "A reversão acontece em resposta a uma ordem particular; a confiança de Moisés se expressa numa ação obediente dentro daquele encontro.",
+            "limit": "Não usar esse episódio para incentivar a exposição a perigos."
+          },
+          {
+            "verse": 5,
+            "observation": "O Senhor relaciona o sinal à sua aparição como Deus dos patriarcas.",
+            "interpretation": "O propósito do sinal é autenticar a mensagem da continuidade da aliança, reconhecendo o mesmo Deus que se revelou à família de Abraão.",
+            "limit": "Não tomar todo fenômeno incomum por certificação divina."
+          },
+          {
+            "verse": 6,
+            "observation": "A mão de Moisés apresenta uma alteração na pele.",
+            "interpretation": "O sinal atinge o corpo do enviado, de modo que a fragilidade humana também entra no testemunho da autoridade de Deus sobre a enfermidade.",
+            "limit": "A nota ONBV amplia o termo; não identificar necessariamente hanseníase."
+          },
+          {
+            "verse": 7,
+            "observation": "Ao repetir o gesto ordenado, Moisés vê a mão restaurada.",
+            "interpretation": "A restauração imediata integra um sinal concedido para aquela missão e manifesta que o poder sobre a alteração não pertence ao mensageiro.",
+            "limit": "Não promete cura imediata de todas as enfermidades."
+          },
+          {
+            "verse": 8,
+            "observation": "Deus prevê a possibilidade de rejeição do primeiro sinal.",
+            "interpretation": "A provisão paciente de outro testemunho indica que a missão terá confirmação diante dos ouvintes, e que o primeiro sinal não elimina a necessidade da resposta humana.",
+            "limit": "Não impor todos esses sinais como teste de fé."
+          },
+          {
+            "verse": 9,
+            "observation": "Um terceiro sinal é anunciado com água do Nilo transformada em sangue.",
+            "interpretation": "O recurso vital do Egito é incorporado à confirmação antecipada da missão, preparando o leitor para o confronto que se desenvolverá mais adiante.",
+            "limit": "O sinal ainda não é a execução das pragas narradas depois."
+          },
+          {
+            "verse": 10,
+            "observation": "Moisés insiste em sua dificuldade para falar e expressar-se.",
+            "interpretation": "Sua avaliação da própria capacidade permanece mesmo depois da revelação; o narrador mostra o conflito entre a ordem recebida e a percepção pessoal de insuficiência.",
+            "limit": "Não diagnosticar um transtorno de fala a partir dessa descrição."
+          },
+          {
+            "verse": 11,
+            "observation": "Deus responde lembrando sua autoridade sobre as capacidades humanas.",
+            "interpretation": "O argumento desloca a confiança das aptidões do enviado para o Criador; a vocação não se reduz à desenvoltura natural de quem serve.",
+            "limit": "Não afirmar que toda deficiência é punição ou sinal de pouca fé."
+          },
+          {
+            "verse": 12,
+            "observation": "O Senhor manda Moisés partir e promete ajudá-lo com as palavras.",
+            "interpretation": "A presença divina vem junto à exigência de agir: a suficiência prometida não implica que Moisés fique passivo nem que a missão seja isenta de dificuldades.",
+            "limit": "Não equiparar impressões pessoais a revelação infalível."
+          },
+          {
+            "verse": 13,
+            "observation": "Moisés pede que Deus envie outra pessoa em seu lugar.",
+            "interpretation": "A objeção agora se torna um pedido explícito de substituição, revelando a vontade de escapar do encargo apesar das garantias oferecidas.",
+            "limit": "Não confundir a recusa específica com todo reconhecimento de limites."
+          },
+          {
+            "verse": 14,
+            "observation": "Deus se ira e apresenta Arão, irmão de Moisés, como auxílio.",
+            "interpretation": "A ira divina confronta a resistência, mas a concessão de um cooperador revela que a correção pode vir acompanhada de provisão e oportunidade de obedecer.",
+            "limit": "Não legitimar líderes que usam a ira para controlar pessoas."
+          },
+          {
+            "verse": 15,
+            "observation": "Moisés transmitirá a mensagem a Arão, com auxílio divino a ambos.",
+            "interpretation": "A distribuição das tarefas responde à fragilidade de Moisés sem cancelar sua responsabilidade; a palavra que os dirige procede do Senhor.",
+            "limit": "Não implica superioridade espiritual de quem fala mais."
+          },
+          {
+            "verse": 16,
+            "observation": "Arão será a voz de Moisés diante do povo, em relação representativa.",
+            "interpretation": "A comparação de Moisés com Deus descreve a mediação da mensagem perante Arão, não uma mudança da natureza de Moisés nem sua divinização.",
+            "limit": "Não concede poder absoluto a ministros religiosos."
+          },
+          {
+            "verse": 17,
+            "observation": "Deus manda levar a vara que será usada nos sinais.",
+            "interpretation": "A vara continua como instrumento ligado à missão recebida, e sua associação com os sinais depende da ordem divina concreta.",
+            "limit": "Não transforma a vara em amuleto nem receita de poder."
+          },
+          {
+            "verse": 18,
+            "observation": "Moisés pede autorização a Jetro para retornar ao Egito e recebe apoio.",
+            "interpretation": "A vocação começa a produzir ações concretas na vida familiar; Moisés dialoga com o sogro e parte sem que o texto diga que lhe revelou toda a missão.",
+            "limit": "Não deduzir que vocação exige romper abruptamente com familiares."
+          },
+          {
+            "verse": 19,
+            "observation": "Em Midiã, Deus informa que os antigos perseguidores morreram.",
+            "interpretation": "A nova informação responde ao risco ligado à fuga anterior e mostra que o retorno tem agora uma circunstância distinta da que precipitou sua saída.",
+            "limit": "Não garante que nenhum perigo novo aparecerá no caminho."
+          },
+          {
+            "verse": 20,
+            "observation": "Moisés leva esposa, filhos e a vara na viagem de retorno.",
+            "interpretation": "O antigo fugitivo volta ao lugar da opressão conduzindo sua família e a vara agora descrita como pertencente a Deus pela missão que recebeu.",
+            "limit": "Não impõe um único modelo de deslocamento familiar."
+          },
+          {
+            "verse": 21,
+            "observation": "Deus reafirma os sinais e anuncia o endurecimento do coração do faraó.",
+            "interpretation": "A resistência do rei está prevista dentro do juízo divino; a leitura do restante do relato mostra também atos em que o próprio faraó endurece o coração, mantendo sua responsabilidade.",
+            "limit": "Não concluir que Deus torna inocente o opressor ou é autor do pecado."
+          },
+          {
+            "verse": 22,
+            "observation": "Israel é apresentado ao faraó como filho primogênito do Senhor.",
+            "interpretation": "A metáfora de filiação nomeia a relação coletiva de aliança e a reivindicação divina sobre um povo que o poder político mantinha escravizado.",
+            "limit": "Não autoriza superioridade étnica nem desprezo de outros povos."
+          },
+          {
+            "verse": 23,
+            "observation": "O Senhor exige a libertação para o culto e adverte sobre o primogênito do rei.",
+            "interpretation": "A advertência coloca a decisão do faraó diante de consequência grave: ele retém aquele que Deus chama de filho e será confrontado no próprio âmbito familiar.",
+            "limit": "Não aplicar esse juízo singular como ameaça pessoal contra crianças."
+          },
+          {
+            "verse": 24,
+            "observation": "Na parada noturna, o relato descreve uma ameaça divina de morte.",
+            "interpretation": "A narrativa interrompe abruptamente a missão e põe a casa do mensageiro diante da seriedade da aliança; a ONBV explicita Moisés como o ameaçado.",
+            "limit": "O hebraico tem pronomes cuja referência é discutida; não inventar detalhes."
+          },
+          {
+            "verse": 25,
+            "observation": "Zípora circuncida o filho e pronuncia uma expressão ligada ao sangue.",
+            "interpretation": "Sua atuação é decisiva para o desenlace; a circuncisão evoca o sinal da aliança abraâmica, embora o relato não explique integralmente a expressão matrimonial.",
+            "limit": "Não inferir com certeza qual filho, nem transformar o ato em instrução prática."
+          },
+          {
+            "verse": 26,
+            "observation": "A ameaça cessa e o narrador relaciona a fala de Zípora à circuncisão.",
+            "interpretation": "A resolução vincula o episódio ao sinal da aliança, sem esclarecer todos os vínculos entre os participantes, a expressão de Zípora e a ameaça anterior.",
+            "limit": "Não usar a passagem para legitimar violência familiar ou ritual compulsório."
+          },
+          {
+            "verse": 27,
+            "observation": "Arão obedece à ordem de Deus e reencontra Moisés no Horebe.",
+            "interpretation": "O encontro cumpre a provisão do cooperador anunciada no diálogo anterior, e o gesto de saudação marca o acolhimento fraterno no reencontro.",
+            "limit": "Não identifica com precisão a geografia moderna do monte."
+          },
+          {
+            "verse": 28,
+            "observation": "Moisés comunica a Arão a mensagem recebida e os sinais.",
+            "interpretation": "A cooperação requer compartilhar o conteúdo da comissão divina, distinguindo o papel do porta-voz da origem da palavra anunciada.",
+            "limit": "Não converte essa mediação histórica em hierarquia eclesial universal."
+          },
+          {
+            "verse": 29,
+            "observation": "Os irmãos chegam ao Egito e reúnem os líderes de Israel.",
+            "interpretation": "A tarefa começa pela comunidade a que se destina o anúncio, seguindo a ordem dada na sarça antes da confrontação pública com o rei.",
+            "limit": "Não equiparar automaticamente todos os líderes religiosos aos anciãos de Israel."
+          },
+          {
+            "verse": 30,
+            "observation": "Arão transmite a mensagem e Moisés realiza os sinais diante dos presentes.",
+            "interpretation": "A narrativa mostra o funcionamento da divisão de tarefas previamente estabelecida: fala e testemunho convergem para a mesma mensagem.",
+            "limit": "Não confundir sinais e eloquência com garantia de autoridade em todo contexto."
+          },
+          {
+            "verse": 31,
+            "observation": "Israel crê na comissão e responde com adoração ao saber que Deus viu sua aflição.",
+            "interpretation": "A reação final inverte a expectativa inicial de Moisés; a esperança não está simplesmente nos milagres, mas na intervenção do Deus que se importa com o sofrimento do povo.",
+            "limit": "Não supõe que a fé inicial eliminará todas as dificuldades subsequentes."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 29,
+    "study": {
+      "literary_context": {
+        "author": "O título não numerado associa o poema a Davi, sem especificar uma ocasião histórica.",
+        "audience": "Israel e os participantes da assembleia cultual são convidados a reconhecer o senhorio divino.",
+        "genre": "Hino de louvor ao Rei da criação.",
+        "setting": "O poema usa a experiência de uma tempestade, com imagens do Líbano, Siriom e Cades, para proclamar o poder do Senhor. Não fornece um itinerário meteorológico verificável."
+      },
+      "exegesis": {
+        "structure": "1–2: Convocação à adoração; 3–9: A voz sobre a criação; 10–11: Reinado e bênção",
+        "terms": [
+          {
+            "term": "Glória",
+            "explanation": "Honra que se reconhece como própria do Senhor, e não como conquista do adorador."
+          },
+          {
+            "term": "Voz",
+            "explanation": "Imagem poética que associa os fenômenos da tempestade à presença e majestade de Deus."
+          },
+          {
+            "term": "Rei",
+            "explanation": "Figura da autoridade soberana e permanente de Deus sobre o mundo."
+          },
+          {
+            "term": "Paz",
+            "explanation": "Bênção divina que aponta para o bem-estar do povo sob o cuidado do Senhor."
+          }
+        ]
+      },
+      "theology": "O salmo celebra a soberania do Criador, cuja autoridade supera as forças da natureza. O Deus majestoso não é apresentado como força impessoal: ele abençoa seu povo. A leitura cristã reconhece em Jesus a autoridade divina sobre a tempestade e encontra no Espírito a força para adorar e perseverar. A confiança responde à iniciativa de Deus, sem pretender dominar os fenômenos naturais nem presumir proteção contra todo perigo.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 93,
+          "start": 1,
+          "end": 5,
+          "explanation": "O Senhor reina eternamente e é mais poderoso que as ondas; seu poder está ligado à santidade e ao testemunho de suas leis."
+        },
+        {
+          "book_id": 18,
+          "chapter": 38,
+          "start": 22,
+          "end": 29,
+          "explanation": "As perguntas divinas sobre tempestade e chuva humilham a pretensão humana de governar a criação."
+        },
+        {
+          "book_id": 40,
+          "chapter": 8,
+          "start": 23,
+          "end": 27,
+          "explanation": "A autoridade de Jesus sobre o vento e o mar suscita a pergunta dos discípulos acerca de sua identidade."
+        },
+        {
+          "book_id": 50,
+          "chapter": 4,
+          "start": 6,
+          "end": 7,
+          "explanation": "Paulo convida a apresentar necessidades a Deus e descreve sua paz guardando coração e mente em Cristo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para aprofundar o contexto literário e cultural da passagem."
+        }
+      ],
+      "reflection": "O poder de Deus não precisa despertar pânico servil no adorador; a própria voz que o poema associa à tempestade encerra a cena com uma bênção de paz.",
+      "tension": "O salmo reúne imagens aterradoras e uma bênção de paz, deslocando o foco do fenômeno para o caráter daquele que reina.",
+      "learning": "A adoração reconhece a majestade de Deus e recebe sua força para viver com confiança responsável.",
+      "applications": [
+        "Ao perceber a grandeza da natureza, agradeça ao Criador sem tratar acidentes como mensagens particulares.",
+        "Em uma crise, ore por paz e busque medidas concretas de proteção e assistência.",
+        "Ore junto a alguém em dificuldade sem presumir que o sofrimento revela falta de fé."
+      ],
+      "prayer": "Senhor da criação, reconhecemos tua glória. Dá-nos força e paz para atravessar as dificuldades, sabedoria para agir e humildade para adorar-te sem presumir controle sobre o futuro. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:29",
+        "edition": "ONBV",
+        "thesis": "O Rei eterno, cuja voz manifesta majestade sobre a criação, sustenta seu povo com força e paz.",
+        "summary": "O poema começa convocando os seres celestiais à adoração, percorre uma série de imagens sonoras e visuais que evocam uma tempestade e termina confessando a realeza permanente do Senhor. O louvor no templo responde à sua majestade. O desfecho dirige o poder celebrado à bênção do povo, unindo transcendência e cuidado.",
+        "reading_method": "Observe a repetição da expressão voz do Senhor e o contraste entre a movimentação da criação e a estabilidade do reinado divino nos últimos versos.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 2,
+            "title": "Convocação à adoração",
+            "explanation": "A abertura convoca os seres celestiais a atribuir ao Senhor a glória que lhe pertence."
+          },
+          {
+            "start": 3,
+            "end": 9,
+            "title": "A voz sobre a criação",
+            "explanation": "As imagens de trovões, fogo, águas e árvores revelam a fragilidade das forças criadas diante da majestade divina."
+          },
+          {
+            "start": 10,
+            "end": 11,
+            "title": "Reinado e bênção",
+            "explanation": "A realeza permanente do Senhor fundamenta a bênção final de força e paz para seu povo."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A nota da ONBV apresenta alternativas para a expressão seres celestiais."
+          },
+          {
+            "verse": 3,
+            "insight": "A primeira cena da voz divina é descrita mediante águas e trovões."
+          },
+          {
+            "verse": 9,
+            "insight": "A sequência de imagens da natureza culmina na aclamação no templo."
+          },
+          {
+            "verse": 11,
+            "insight": "A força que pertence ao Senhor torna-se uma dádiva para seu povo."
+          }
+        ],
+        "biblical_theology": "Na Bíblia, a criação testemunha a grandeza de Deus sem se confundir com ele. O salmo liga majestade a cuidado e, em leitura canônica, a autoridade de Jesus sobre o mar ilumina a unidade entre poder divino e socorro compassivo. A paz do Espírito não depende de circunstâncias sempre tranquilas.",
+        "doctrines": [
+          {
+            "title": "Soberania",
+            "verse": 10,
+            "teaching": "O Senhor reina sobre a criação, inclusive sobre poderes que escapam à capacidade humana.",
+            "limit": "Não se pode inferir que todo desastre seja castigo por pecado específico."
+          },
+          {
+            "title": "Bênção",
+            "verse": 11,
+            "teaching": "A força e a paz são dons do Deus pessoal e soberano, recebidos com confiança.",
+            "limit": "Não se promete imunidade contra enfermidades, perdas ou calamidades."
+          }
+        ],
+        "interpretive_care": "O poema utiliza metáforas e linguagem litúrgica, não um tratado de física ou um relatório de percurso de tempestade. Não identifique automaticamente acontecimentos climáticos específicos com mensagens ou punições divinas.",
+        "questions": [
+          "Como a repetição da voz do Senhor reorganiza nossa compreensão do poder da natureza?",
+          "Que diferença existe entre reconhecer a soberania divina e presumir conhecer a causa de um desastre?",
+          "Como a bênção final orienta sua oração em meio ao medo?"
+        ],
+        "exercise": "Leia novamente o verso 11 e anote uma preocupação real. Ore por força e paz e identifique uma ação responsável que você pode realizar hoje.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O poema convoca os seres celestiais a prestar honra ao Senhor.",
+            "interpretation": "A adoração começa reconhecendo que nem mesmo os poderes celestes são rivais da majestade divina.",
+            "limit": "Não é um convite a prestar culto aos seres celestiais."
+          },
+          {
+            "verse": 2,
+            "observation": "O convite ao louvor associa a glória de Deus à sua santidade.",
+            "interpretation": "A adoração corresponde ao caráter do Senhor, não à capacidade humana de gerar sua glória.",
+            "limit": "Não reduz a santidade a aparência ou vestuário."
+          },
+          {
+            "verse": 3,
+            "observation": "O trovão e as águas ilustram a potência da voz do Senhor.",
+            "interpretation": "A imagem da tempestade proclama o senhorio divino sobre forças que excedem a capacidade humana.",
+            "limit": "Não torna cada trovão uma palavra particular de Deus."
+          },
+          {
+            "verse": 4,
+            "observation": "A repetição da voz do Senhor realça poder e majestade.",
+            "interpretation": "O paralelismo poético mantém o olhar no autor da criação em vez de divinizar o fenômeno.",
+            "limit": "Não exige que Deus sempre fale por som audível."
+          },
+          {
+            "verse": 5,
+            "observation": "Os cedros do Líbano aparecem quebrados diante da ação divina.",
+            "interpretation": "Árvores de grande porte e resistência se tornam imagens da fragilidade daquilo que parece invencível.",
+            "limit": "Não glorifica a destruição irresponsável da natureza."
+          },
+          {
+            "verse": 6,
+            "observation": "Montanhas e regiões são figuradas saltando como animais jovens.",
+            "interpretation": "A comparação comunica dinamismo e pequenez das paisagens monumentais diante do Senhor.",
+            "limit": "Não estabelece uma localização inequívoca de Siriom pela tradução."
+          },
+          {
+            "verse": 7,
+            "observation": "Raios de fogo figuram a manifestação da palavra divina.",
+            "interpretation": "O brilho súbito da tempestade participa do retrato sensorial da majestade do Criador.",
+            "limit": "Não ensina a utilizar fenômenos para adivinhação."
+          },
+          {
+            "verse": 8,
+            "observation": "A mesma voz sacode o deserto, incluindo a região de Cades.",
+            "interpretation": "O alcance das imagens ultrapassa as florestas e inclui regiões áridas sob o governo divino.",
+            "limit": "Não demonstra um percurso geográfico exato."
+          },
+          {
+            "verse": 9,
+            "observation": "Animais assustados e árvores atingidas dão lugar à aclamação no templo.",
+            "interpretation": "O contraste entre a agitação natural e o louvor cultual apresenta a criação dependente de seu Rei.",
+            "limit": "Não obriga quem sofre um desastre a esconder seu lamento."
+          },
+          {
+            "verse": 10,
+            "observation": "O dilúvio e o reinado permanente aparecem juntos no louvor.",
+            "interpretation": "A autoridade do Senhor não se limita à crise descrita; o poema confessa que seu reinado ultrapassa os tempos.",
+            "limit": "Não usa o dilúvio para prever datas de novas catástrofes."
+          },
+          {
+            "verse": 11,
+            "observation": "A conclusão anuncia força e paz concedidas pelo Senhor ao povo.",
+            "interpretation": "A majestade celebrada encontra seu desfecho pastoral na bondade daquele que socorre e fortalece.",
+            "limit": "Não promete ausência de perigo ou dor na vida presente."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 40,
+    "chapter_number": 8,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído a Mateus; o texto do capítulo não identifica seu autor nominalmente.",
+        "audience": "Discípulos e leitores são chamados a reconhecer a identidade e a autoridade de Jesus, acolhendo também pessoas de fora de Israel.",
+        "genre": "Narrativa evangélica de curas, encontros, discipulado e sinais de autoridade.",
+        "setting": "Após o Sermão do Monte, Jesus desce, passa por Cafarnaum e atravessa o lago. O capítulo menciona a legislação de pureza, um oficial romano e a região dos gadarenos."
+      },
+      "exegesis": {
+        "structure": "1–4: Purificação e testemunho; 5–13: A fé do oficial; 14–17: Cuidado e cumprimento; 18–22: O custo de seguir; 23–27: Autoridade sobre a tempestade; 28–34: Autoridade sobre o mal",
+        "terms": [
+          {
+            "term": "Purificação",
+            "explanation": "Restauração associada à cura e à condição ritual reconhecida no contexto da lei de Moisés."
+          },
+          {
+            "term": "Autoridade",
+            "explanation": "Capacidade de agir e ordenar eficazmente, reconhecida no ministério de Jesus."
+          },
+          {
+            "term": "Fé",
+            "explanation": "Confiança pessoal no senhorio de Jesus, expressa no pedido humilde do oficial."
+          },
+          {
+            "term": "Filho do Homem",
+            "explanation": "Autodesignação de Jesus no contexto do custo de segui-lo."
+          }
+        ]
+      },
+      "theology": "Jesus manifesta o Reino com autoridade compassiva sobre doença, forças da natureza e poderes malignos. Mateus apresenta seus sinais em relação às Escrituras de Israel, enquanto o encontro com um gentio antecipa a inclusão dos povos. A graça convida à fé e ao discipulado, não a um direito de controlar resultados. Orar por cura é compatível com procurar assistência médica e acolher quem ainda sofre.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 14,
+          "start": 1,
+          "end": 7,
+          "explanation": "A legislação de Moisés descreve o exame pelo sacerdote e o reconhecimento da purificação que Jesus manda observar."
+        },
+        {
+          "book_id": 23,
+          "chapter": 53,
+          "start": 4,
+          "end": 6,
+          "explanation": "A passagem de Isaías fala do servo que carrega enfermidades e pecados; Mateus cita o verso 4 para interpretar o ministério de cura."
+        },
+        {
+          "book_id": 19,
+          "chapter": 107,
+          "start": 23,
+          "end": 30,
+          "explanation": "O salmo apresenta o Senhor acalmando o mar após o clamor dos navegantes; o relato evangélico evoca essa autoridade."
+        },
+        {
+          "book_id": 40,
+          "chapter": 28,
+          "start": 18,
+          "end": 20,
+          "explanation": "A autoridade universal do Ressuscitado fundamenta o envio de discípulos a todos os povos."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para aprofundar o contexto literário e cultural da passagem."
+        }
+      ],
+      "reflection": "Quem segue Jesus encontra compaixão e autoridade, mas também um chamado que não se confunde com segurança material ou êxito garantido.",
+      "tension": "A multidão procura socorro e presencia sinais; ao mesmo tempo, Jesus chama à renúncia, e os moradores no fim preferem que ele se retire.",
+      "learning": "A fé confia em Jesus e responde ao chamado com misericórdia, coragem e obediência, sem converter milagres em técnica.",
+      "applications": [
+        "Ore com respeito por alguém enfermo e ofereça ajuda prática ou apoio para procurar atendimento.",
+        "Reflita sobre uma escolha em que seguir Jesus custa conveniência, sem agir de modo imprudente.",
+        "Pratique a hospitalidade com alguém socialmente distante, sem reduzir a pessoa à origem ou condição."
+      ],
+      "prayer": "Senhor Jesus, reconhecemos tua autoridade e teu cuidado. Ensina-nos a confiar sem presumir direitos, acolher quem sofre e seguir-te com perseverança e responsabilidade. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "40:8",
+        "edition": "ONBV",
+        "thesis": "Jesus manifesta o Reino em compaixão e autoridade, chama pessoas à fé e ao seguimento mesmo em meio a custos e perigos.",
+        "summary": "As ações de Jesus após o Sermão do Monte concretizam sua autoridade. Um homem impuro é tocado e restaurado; a fé de um oficial romano amplia a expectativa do Reino; curas e libertações são lidas à luz de Isaías. Seguem palavras exigentes sobre discipulado, uma travessia ameaçadora e um encontro na região dos gadarenos. A resposta dos ouvintes varia, mostrando que presenciar o poder de Jesus não equivale automaticamente a segui-lo.",
+        "reading_method": "Leia os encontros em sequência, observando quem se aproxima, o que Jesus faz e como cada pessoa reage. Compare o clamor humilde dos que necessitam de ajuda com a rejeição final.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 4,
+            "title": "Purificação e testemunho",
+            "explanation": "Jesus acolhe um homem afetado pela lepra, cura-o e orienta o reconhecimento previsto pela lei."
+          },
+          {
+            "start": 5,
+            "end": 13,
+            "title": "A fé do oficial",
+            "explanation": "A confiança do oficial romano revela autoridade de Jesus e antecipa a inclusão de povos no Reino."
+          },
+          {
+            "start": 14,
+            "end": 17,
+            "title": "Cuidado e cumprimento",
+            "explanation": "Jesus toca uma mulher enferma e atende outras necessidades; Mateus relaciona sua ação com Isaías."
+          },
+          {
+            "start": 18,
+            "end": 22,
+            "title": "O custo de seguir",
+            "explanation": "Diante das promessas e pedidos dos ouvintes, Jesus esclarece a urgência e a exigência do discipulado."
+          },
+          {
+            "start": 23,
+            "end": 27,
+            "title": "Autoridade sobre a tempestade",
+            "explanation": "O perigo e o medo dos discípulos tornam-se ocasião para revelar a autoridade de Jesus sobre o mar."
+          },
+          {
+            "start": 28,
+            "end": 34,
+            "title": "Autoridade sobre o mal",
+            "explanation": "Dois homens são libertados do domínio demoníaco e a reação dos moradores evidencia que o encontro com Jesus não produz acolhimento automático."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "A súplica reconhece a capacidade de Jesus e deixa a decisão à sua vontade."
+          },
+          {
+            "verse": 10,
+            "insight": "A fé elogiada pertence a um gentio, desafiando expectativas de pertença ao Reino."
+          },
+          {
+            "verse": 17,
+            "insight": "A própria narrativa identifica a conexão textual com Isaías 53:4."
+          },
+          {
+            "verse": 27,
+            "insight": "A pergunta sobre a identidade de Jesus emerge diante da obediência do vento e das águas."
+          },
+          {
+            "verse": 34,
+            "insight": "Os moradores pedem que Jesus se retire, diferentemente de quem se aproxima para pedir ajuda."
+          }
+        ],
+        "biblical_theology": "O capítulo liga a promessa bíblica ao ministério compassivo do Messias. A autoridade sobre a criação remete ao senhorio confessado nos salmos; a cura e o cuidado manifestam o Reino e prenunciam sua restauração plena. A morte e ressurreição de Jesus fundamentam a esperança cristã sem converter sinais particulares em garantias de resultados imediatos. O Espírito Santo fortalece a Igreja para servir, orar e testemunhar com discernimento.",
+        "doctrines": [
+          {
+            "title": "Cristologia",
+            "verse": 27,
+            "teaching": "A narrativa mostra Jesus exercendo autoridade sobre o mar, suscitando uma pergunta que o Evangelho desenvolve ao revelar sua identidade e missão.",
+            "limit": "Não confere aos discípulos poder autônomo e irrestrito sobre o clima."
+          },
+          {
+            "title": "Fé e graça",
+            "verse": 13,
+            "teaching": "O oficial reconhece a autoridade de Jesus e recebe sua resposta graciosa; a fé não é poder mágico independente do Senhor.",
+            "limit": "Não atribuir a ausência de cura à falta de fé de quem sofre."
+          },
+          {
+            "title": "Discipulado",
+            "verse": 20,
+            "teaching": "Seguir Jesus pode exigir renúncia a segurança e privilégios; sua convocação é concreta e urgente.",
+            "limit": "Não exige abandono irresponsável de família, trabalho ou cuidados necessários."
+          }
+        ],
+        "interpretive_care": "Distinga as categorias bíblicas de pureza ritual, enfermidade e opressão demoníaca. Não diagnostique pessoas contemporâneas a partir desses relatos, não substitua cuidado médico por rito e não tome a linguagem de conflito espiritual como autorização de agressão.",
+        "questions": [
+          "O que o encontro com o oficial revela sobre fé e pertencimento ao Reino?",
+          "Como a autoridade de Jesus se relaciona com seu cuidado por pessoas vulneráveis?",
+          "Como seguir Jesus com prioridade sem negligenciar as responsabilidades legítimas?"
+        ],
+        "exercise": "Compare os versos 2, 8 e 25. Anote como cada pedido reconhece uma necessidade, ore por alguém e planeje uma forma concreta de cuidado.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus desce do monte acompanhado por grandes multidões.",
+            "interpretation": "A narrativa passa do ensino à prática e mostra a autoridade do mestre no encontro com necessidades concretas.",
+            "limit": "Não afirma que toda a multidão tenha assumido compromisso de discípulo."
+          },
+          {
+            "verse": 2,
+            "observation": "Um homem afetado pela lepra se prostra e pede cura.",
+            "interpretation": "A súplica reconhece a autoridade de Jesus e confia a ele a decisão de agir, sem exigir um resultado.",
+            "limit": "Não associa a condição da pessoa a pecado ou inferioridade."
+          },
+          {
+            "verse": 3,
+            "observation": "Jesus toca o homem e sua enfermidade desaparece imediatamente.",
+            "interpretation": "O gesto aproxima Jesus de alguém vulnerável e mostra a eficácia de sua palavra restauradora.",
+            "limit": "Não assegura a cura imediata de toda enfermidade."
+          },
+          {
+            "verse": 4,
+            "observation": "Jesus orienta o homem a procurar o sacerdote e realizar a oferta prescrita.",
+            "interpretation": "A ordem respeita o contexto da lei e permite o reconhecimento público da restauração.",
+            "limit": "Não transforma esse rito antigo em obrigação sanitária cristã."
+          },
+          {
+            "verse": 5,
+            "observation": "Um oficial romano aproxima-se de Jesus em Cafarnaum e pede auxílio.",
+            "interpretation": "A iniciativa atravessa fronteiras sociais e políticas, apresentando um gentio que busca socorro no mestre israelita.",
+            "limit": "Não legitima toda a dominação imperial romana."
+          },
+          {
+            "verse": 6,
+            "observation": "O oficial descreve a paralisia e o sofrimento intenso de seu servo.",
+            "interpretation": "A necessidade de outra pessoa move a súplica, destacando responsabilidade e atenção à dor alheia.",
+            "limit": "Não justifica instituições de servidão."
+          },
+          {
+            "verse": 7,
+            "observation": "Jesus anuncia sua disposição de curar o servo enfermo.",
+            "interpretation": "A disponibilidade evidencia que a compaixão messiânica alcança quem não pertence ao círculo imediato dos seguidores.",
+            "limit": "Não converte essa resposta particular em promessa universal de cura."
+          },
+          {
+            "verse": 8,
+            "observation": "O oficial considera-se indigno da visita e confia na palavra de Jesus.",
+            "interpretation": "A humildade do pedido acompanha o reconhecimento de que a autoridade de Jesus não depende da proximidade física.",
+            "limit": "Não ensina que toda pessoa deva depreciar sua dignidade."
+          },
+          {
+            "verse": 9,
+            "observation": "O oficial recorre à experiência de receber e transmitir ordens.",
+            "interpretation": "A analogia militar expressa confiança na eficácia do comando de Jesus sem identificar seu Reino com um exército humano.",
+            "limit": "Não confere ao cristão licença para comandar doenças como se fossem subordinados."
+          },
+          {
+            "verse": 10,
+            "observation": "Jesus se admira e elogia a fé encontrada fora de Israel.",
+            "interpretation": "A surpresa narrativa desloca critérios de confiança baseados somente em origem étnica ou posição religiosa.",
+            "limit": "Não permite generalizar uma censura a todos os judeus."
+          },
+          {
+            "verse": 11,
+            "observation": "Jesus anuncia pessoas de diversas regiões à mesa com os patriarcas.",
+            "interpretation": "A imagem do banquete inclui povos distantes na esperança do Reino e preserva a ligação com a promessa de Israel.",
+            "limit": "Não apaga a história nem a identidade dos patriarcas."
+          },
+          {
+            "verse": 12,
+            "observation": "Jesus adverte que muitos israelitas ficarão fora do banquete.",
+            "interpretation": "A advertência questiona a segurança automática baseada em descendência e chama à resposta pessoal de fé.",
+            "limit": "Não justifica antissemitismo nem exclusão étnica."
+          },
+          {
+            "verse": 13,
+            "observation": "O oficial recebe a resposta e seu servo é curado naquela hora.",
+            "interpretation": "O resultado confirma, nessa narrativa, que a confiança do oficial na autoridade de Jesus não foi frustrada.",
+            "limit": "Não torna a fé uma fórmula para exigir cura de outras pessoas."
+          },
+          {
+            "verse": 14,
+            "observation": "Jesus encontra a sogra de Pedro deitada com febre.",
+            "interpretation": "A narrativa traz a compaixão para o ambiente doméstico, onde necessidades ordinárias também merecem atenção.",
+            "limit": "Não identifica a causa médica dessa febre."
+          },
+          {
+            "verse": 15,
+            "observation": "Jesus segura sua mão; a mulher recupera-se, levanta-se e serve.",
+            "interpretation": "Sua ação após a cura mostra restauração da capacidade de participar da vida doméstica.",
+            "limit": "Não impõe serviço imediato a quem permanece doente ou convalescente."
+          },
+          {
+            "verse": 16,
+            "observation": "Pessoas enfermas e dominadas por demônios são trazidas naquela tarde.",
+            "interpretation": "A eficácia da palavra de Jesus reúne cura e libertação, sem igualar todas as doenças à ação demoníaca.",
+            "limit": "Não autoriza diagnóstico espiritual de enfermidades atuais."
+          },
+          {
+            "verse": 17,
+            "observation": "Mateus relaciona a ação de Jesus à profecia de Isaías.",
+            "interpretation": "A citação situa a compaixão do Messias no horizonte do servo que assume o sofrimento humano.",
+            "limit": "Não promete que todos os cristãos terão saúde perfeita nesta vida."
+          },
+          {
+            "verse": 18,
+            "observation": "Jesus ordena a travessia diante da multidão ao seu redor.",
+            "interpretation": "O deslocamento mostra que o ministério não se limita à aprovação popular ou à permanência em um único lugar.",
+            "limit": "Não estabelece abandono de multidões como norma pastoral."
+          },
+          {
+            "verse": 19,
+            "observation": "Um mestre da lei declara disposição de seguir Jesus em qualquer lugar.",
+            "interpretation": "O entusiasmo verbal abre espaço para avaliar o compromisso à luz da realidade concreta do seguimento.",
+            "limit": "Não permite presumir que a declaração tenha sido insincera."
+          },
+          {
+            "verse": 20,
+            "observation": "Jesus contrasta seu repouso incerto com as moradas dos animais.",
+            "interpretation": "O Filho do Homem não oferece conforto material como condição do discipulado e prepara o ouvinte para o custo do caminho.",
+            "limit": "Não romantiza a situação de pessoas sem moradia."
+          },
+          {
+            "verse": 21,
+            "observation": "Outro discípulo pede tempo para sepultar o próprio pai.",
+            "interpretation": "A solicitação introduz uma tensão entre a urgência do chamado de Jesus e uma obrigação familiar importante.",
+            "limit": "O texto não esclarece todas as circunstâncias ou o momento da morte."
+          },
+          {
+            "verse": 22,
+            "observation": "Jesus responde com uma convocação imediata e uma expressão sobre os mortos.",
+            "interpretation": "A linguagem provocativa radicaliza a prioridade do Reino, exigindo que o chamado não seja adiado indefinidamente.",
+            "limit": "Não proíbe funerais nem legitima negligência familiar."
+          },
+          {
+            "verse": 23,
+            "observation": "Jesus começa a travessia do mar acompanhado dos discípulos.",
+            "interpretation": "A presença do mestre não elimina a possibilidade de o caminho dos seguidores atravessar perigo real.",
+            "limit": "Não é uma instrução para sair ao mar sem segurança."
+          },
+          {
+            "verse": 24,
+            "observation": "Uma tempestade inunda o barco enquanto Jesus dorme.",
+            "interpretation": "O contraste entre perigo e repouso prepara a revelação da autoridade de Jesus, que parece ausente aos discípulos assustados.",
+            "limit": "Não implica que toda tempestade tenha a mesma finalidade espiritual."
+          },
+          {
+            "verse": 25,
+            "observation": "Os discípulos despertam Jesus com um grito de socorro.",
+            "interpretation": "O clamor mostra a dependência dos seguidores em uma situação que eles já não conseguem controlar por si.",
+            "limit": "Não condena a busca de auxílio em emergências."
+          },
+          {
+            "verse": 26,
+            "observation": "Jesus questiona o medo e repreende vento e ondas, que se acalmam.",
+            "interpretation": "O sinal manifesta a autoridade de Jesus e confronta a desconfiança dos discípulos em sua presença.",
+            "limit": "Não responsabiliza vítimas de desastres por falta de fé."
+          },
+          {
+            "verse": 27,
+            "observation": "Os discípulos admiram-se e perguntam quem é aquele que o mar obedece.",
+            "interpretation": "O relato conduz do espanto pelo sinal à investigação da identidade de Jesus e de sua autoridade singular.",
+            "limit": "Não apresenta os discípulos como já plenamente esclarecidos."
+          },
+          {
+            "verse": 28,
+            "observation": "Na região dos gadarenos, dois homens saem do cemitério ao encontro de Jesus.",
+            "interpretation": "A narrativa destaca pessoas isoladas e submetidas a forças destrutivas que também ameaçavam outros habitantes.",
+            "limit": "Não usa condição mental ou isolamento como prova de possessão."
+          },
+          {
+            "verse": 29,
+            "observation": "Os homens gritam dirigindo-se a Jesus como Filho de Deus.",
+            "interpretation": "A reação revela conflito com uma autoridade que os poderes malignos reconhecem e temem antes do juízo.",
+            "limit": "Não confunde reconhecimento verbal com fé salvadora."
+          },
+          {
+            "verse": 30,
+            "observation": "O narrador informa que uma manada de porcos pastava à distância.",
+            "interpretation": "O detalhe prepara a cena seguinte e situa o encontro em um ambiente em que havia criação desses animais.",
+            "limit": "Não comprova a origem étnica de todos os moradores."
+          },
+          {
+            "verse": 31,
+            "observation": "Os demônios pedem permissão para passar à manada de porcos.",
+            "interpretation": "O pedido ressalta que a ação dos poderes malignos permanece subordinada à autoridade de Jesus.",
+            "limit": "Não ensina métodos de negociação com espíritos."
+          },
+          {
+            "verse": 32,
+            "observation": "Jesus permite a saída dos homens e a manada perece no mar.",
+            "interpretation": "A libertação e a destruição contrastam a restauração humana com o caráter devastador do mal retratado.",
+            "limit": "Não autoriza maltratar animais nem reproduzir esse episódio."
+          },
+          {
+            "verse": 33,
+            "observation": "Os cuidadores da manada correm à cidade e relatam o ocorrido.",
+            "interpretation": "A notícia torna público o acontecimento, preparando uma reação comunitária à presença de Jesus.",
+            "limit": "Não identifica os motivos privados dos cuidadores."
+          },
+          {
+            "verse": 34,
+            "observation": "Os moradores vão ao encontro de Jesus e pedem sua retirada.",
+            "interpretation": "O desfecho mostra que presenciar a autoridade de Jesus não garante uma resposta de acolhimento e seguimento.",
+            "limit": "Não permite afirmar uma motivação econômica exclusiva que Mateus não explicita."
+          }
+        ]
+      }
+    }
+  }
+]
