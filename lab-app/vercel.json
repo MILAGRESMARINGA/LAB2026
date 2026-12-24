@@ -1,6 +1,7 @@
 {
   "framework": "vite",
   "rewrites": [
+    {"source":"/previa-dot", "destination":"/dot-preview.html"},
     {
       "source": "/((?!api/|bible/onbv/).*)",
       "destination": "/index.html"
