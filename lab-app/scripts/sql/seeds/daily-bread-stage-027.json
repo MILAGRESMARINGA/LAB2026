@@ -1,0 +1,947 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 50,
+    "study": {
+      "literary_context": {
+        "author": "O Pentateuco é tradicionalmente associado a Moisés; a narrativa de José se apresenta em terceira pessoa, sem identificar o narrador por nome.",
+        "audience": "Israel recorda as origens de sua presença no Egito; a Igreja lê esse testemunho à luz da fidelidade de Deus e da vocação ao perdão.",
+        "genre": "Narrativa patriarcal de sepultamento, reconciliação familiar e despedida profética.",
+        "setting": "Após abençoar os filhos, Jacó morre e é levado de volta a Canaã para o sepultamento. José e seus irmãos permanecem no Egito, onde a lembrança da violência familiar e a esperança de retorno reaparecem. A narrativa termina na geração que antecede o cenário do Êxodo."
+      },
+      "exegesis": {
+        "structure": "1–6 luto, embalsamamento e autorização; 7–14 cortejo, sepultamento e regresso; 15–21 temor dos irmãos, resposta de José e cuidado; 22–26 descendência, promessa de regresso e morte de José.",
+        "terms": [
+          {
+            "term": "Abel-Mizraim",
+            "explanation": "O próprio relato associa o nome do local à impressão dos cananeus diante do luto; a nota ONBV explica seu sentido como choro dos egípcios."
+          },
+          {
+            "term": "Macpela",
+            "explanation": "Caverna adquirida por Abraão no campo de Efrom, destinada ao sepultamento da família em Canaã."
+          },
+          {
+            "term": "Planejar o mal",
+            "explanation": "Designa a intenção culpável dos irmãos, em contraste com a ação divina que converte o resultado da história em preservação da vida."
+          },
+          {
+            "term": "Visitação de Deus",
+            "explanation": "Confiança de José de que Deus agirá a favor de Israel e o conduzirá da terra egípcia à terra prometida."
+          }
+        ]
+      },
+      "theology": "A providência de Deus pode transformar consequências do pecado sem tornar boa a intenção de quem pratica o mal. A soberania divina não anula a agência humana nem a sua responsabilidade; a graça move José a renunciar à vingança e a exercer misericórdia concreta. Sua esperança permanece ligada à promessa de Deus, ainda que ele próprio não veja a libertação de Israel.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 45,
+          "start": 4,
+          "end": 8,
+          "explanation": "No reencontro, José identifica a venda pelos irmãos e interpreta o seu caminho como preservação da vida pela ação de Deus; a tensão já aparece antes do luto por Jacó."
+        },
+        {
+          "book_id": 2,
+          "chapter": 13,
+          "start": 17,
+          "end": 19,
+          "explanation": "A saída do Egito concretiza a esperança do patriarca; Moisés leva os ossos de José em cumprimento do juramento."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 21,
+          "end": 22,
+          "explanation": "Hebreus interpreta os últimos atos de Jacó e José como expressões de fé que alcança o futuro da promessa."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "Paulo ensina a renunciar à retaliação, deixar a retribuição a Deus e vencer o mal com a prática do bem, ecoando a postura de José."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário IVP de contexto do Antigo Testamento, para investigar as práticas funerárias egípcias descritas e a função dos lugares de sepultamento patriarcais."
+        }
+      ],
+      "reflection": "A morte de Jacó reabre um temor antigo: a família imagina que o pai era a única proteção contra a vingança. José não precisa negar o passado para oferecer um futuro diferente. Ele chama a intenção dos irmãos de mal e, ao mesmo tempo, reconhece o bem que Deus fez emergir daquela história. A confiança se torna pão para famílias e esperança para gerações posteriores.",
+      "tension": "A família participa de um sepultamento honroso e continua marcada pelo passado de violência. É possível reconhecer o livramento divino sem transformar a violência em instrumento moralmente legítimo? A resposta de José distingue intenção humana e obra de Deus, e não aceita escravidão como pagamento da culpa.",
+      "learning": "A fé cristã não exige chamar de bem o dano vivido. Ela convida à entrega da vingança a Deus, à verdade, à proteção responsável e ao cuidado possível. Também nos ensina a orientar nossos compromissos presentes pelas promessas do Senhor, ainda que o seu cumprimento ultrapasse nossa vida.",
+      "applications": [
+        "Em uma conversa difícil, nomeie honestamente a injustiça sem procurar humilhar ou retaliar; busque apoio seguro quando houver risco.",
+        "Identifique uma forma responsável de interromper a repetição de um dano e agir pelo bem, respeitando os limites necessários.",
+        "Registre uma promessa bíblica que sustenta a esperança e uma ação concreta de fidelidade que poderá beneficiar a geração seguinte."
+      ],
+      "prayer": "Pai fiel, acolhe nossa dor e livra-nos da vingança. Dá-nos coragem para reconhecer o mal e sabedoria para procurar justiça sem reproduzi-lo. Que a tua graça nos forme para o cuidado, a reparação possível e a esperança que atravessa gerações. Em nome de Jesus, amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:50",
+        "edition": "ONBV",
+        "thesis": "A fidelidade de Deus preserva a vida através da história ferida, chama à misericórdia responsável e sustenta a esperança da libertação futura.",
+        "summary": "A morte de Jacó provoca um amplo período de luto e um cortejo do Egito até a sepultura familiar em Canaã. Depois do regresso, os irmãos de José temem que ele se vingue, confessam sua maldade e pedem perdão. José recusa ocupar o lugar de Deus, reconhece a diferença entre o mal intencionado e o bem realizado por Deus e promete sustentar a família. Ao morrer, deixa o compromisso do transporte dos seus ossos, mantendo Israel voltado à promessa da terra.",
+        "reading_method": "Observe as duas despedidas e os dois juramentos funerários nos versos 5 e 25. Leia especialmente a sequência 15–21: temor, reconhecimento da culpa, recusa da vingança e promessa de sustento. Distinga o que a narrativa relata daquilo que pode ser aplicado como princípio cristão.",
+        "movements": [
+          {
+            "title": "Luto e compromisso",
+            "start": 1,
+            "end": 6,
+            "explanation": "José lamenta a perda e obtém permissão para cumprir o compromisso de sepultar Jacó na terra de Canaã."
+          },
+          {
+            "title": "Viagem e sepultamento",
+            "start": 7,
+            "end": 14,
+            "explanation": "Uma grande comitiva acompanha o corpo até a sepultura familiar, e os sobreviventes retornam ao Egito."
+          },
+          {
+            "title": "Da culpa ao cuidado",
+            "start": 15,
+            "end": 21,
+            "explanation": "A morte do pai reabre o temor dos irmãos; José distingue a culpa humana da providência divina e reafirma a misericórdia."
+          },
+          {
+            "title": "Esperança além da morte",
+            "start": 22,
+            "end": 26,
+            "explanation": "José alcança novas gerações e morre confiando que Deus conduzirá Israel de volta à terra dos antepassados."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "O relato começa com uma manifestação física e afetiva da dor de José."
+          },
+          {
+            "verse": 13,
+            "insight": "O sepultamento liga a geração de Jacó à propriedade funerária adquirida por Abraão."
+          },
+          {
+            "verse": 15,
+            "insight": "O medo de represália retorna mesmo depois da reunião familiar anterior."
+          },
+          {
+            "verse": 20,
+            "insight": "A mesma história reúne duas intenções moralmente distintas e um resultado de preservação da vida."
+          },
+          {
+            "verse": 25,
+            "insight": "O pedido de José vincula o destino de seus restos mortais ao futuro socorro de Deus a Israel."
+          }
+        ],
+        "biblical_theology": "O encerramento de Gênesis reúne luto, promessa e providência. A presença divina na vida de José não cancelou a maldade praticada por seus irmãos nem impediu sofrimento, mas preservou a família da promessa. O pedido sobre seus ossos aponta para Êxodo 13, e Hebreus 11 reconhece nele a confiança na palavra de Deus. À luz da revelação cristã, a misericórdia e a esperança de José oferecem um exemplo de resposta à graça, sem confundi-lo com a obra redentora única de Cristo.",
+        "doctrines": [
+          {
+            "title": "Providência",
+            "verse": 20,
+            "teaching": "O propósito divino de preservar vidas não se confunde com a intenção má dos irmãos. Deus governa a história sem ser moralmente autor do pecado humano.",
+            "limit": "Não atribuir automaticamente a cada abuso uma finalidade divina específica que se possa identificar."
+          },
+          {
+            "title": "Misericórdia e responsabilidade",
+            "verse": 19,
+            "teaching": "José reconhece que a retribuição final pertence a Deus e não usa sua autoridade para escravizar aqueles que o feriram. Renunciar à retaliação permite agir responsavelmente pelo bem.",
+            "limit": "Perdoar não exige eliminar consequências legais, dispensar proteção ou restaurar intimidade automaticamente."
+          },
+          {
+            "title": "Fé nas promessas",
+            "verse": 25,
+            "teaching": "A confiança de José na ação futura de Deus aparece em um compromisso que outras gerações deveriam cumprir. A fé pode orientar decisões mesmo sem realização imediata da promessa.",
+            "limit": "A promessa particular a Israel não equivale a garantia de posse de terra ou sucesso individual para todo cristão."
+          }
+        ],
+        "interpretive_care": "Não transforme o sucesso de José em receita de prosperidade nem a narrativa de luto em prescrição ritual. O texto é claro quanto à responsabilidade dos irmãos e não força vítimas a retornar à convivência perigosa. O discurso de José interpreta este acontecimento particular; não fornece uma explicação total de todos os males que os leitores sofrem.",
+        "questions": [
+          "Como a reação de José à morte do pai ensina a acolher o luto sem vergonha?",
+          "Em que sentido o verso 20 conserva a responsabilidade dos irmãos mesmo afirmando a providência divina?",
+          "Que escolhas concretas de esperança podem servir às gerações que virão depois de nós?"
+        ],
+        "exercise": "Escreva duas colunas: o que os irmãos planejaram e o que Deus realizou na história de José. Depois anote uma atitude de cuidado e uma medida de proteção ou reparação que expresse o bem sem negar a verdade.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "José se lança sobre o pai morto, chora e o beija.",
+            "interpretation": "O narrador termina a vida de Jacó com a expressão de afeto de um filho, antes de registrar o protocolo funerário.",
+            "limit": "O exercício da fé não torna o luto um sinal de fraqueza."
+          },
+          {
+            "verse": 2,
+            "observation": "José encarrega médicos de embalsamar o corpo de Israel.",
+            "interpretation": "A preparação do corpo emprega serviços disponíveis no Egito e antecede a viagem à sepultura familiar em Canaã.",
+            "limit": "O texto não estabelece embalsamamento obrigatório para os fiéis."
+          },
+          {
+            "verse": 3,
+            "observation": "O embalsamamento ocupa quarenta dias e o luto egípcio dura setenta dias.",
+            "interpretation": "A narrativa ressalta a duração dos preparativos e a expressão coletiva de pesar diante da morte de Jacó.",
+            "limit": "Não se deve fixar um prazo universal para que alguém encerre seu luto."
+          },
+          {
+            "verse": 4,
+            "observation": "Encerrado o luto, José pede à alta corte que interceda junto ao faraó.",
+            "interpretation": "Embora exerça grande autoridade, José apresenta seu pedido de viagem por intermédio da corte, dentro da estrutura do governo.",
+            "limit": "O relato não identifica por que José utiliza intermediários."
+          },
+          {
+            "verse": 5,
+            "observation": "José fundamenta o pedido no juramento ao pai e anuncia que voltará.",
+            "interpretation": "O compromisso funerário vincula a viagem à memória familiar em Canaã e distingue esse deslocamento de uma saída definitiva do Egito.",
+            "limit": "Não equivale ainda ao cumprimento do Êxodo."
+          },
+          {
+            "verse": 6,
+            "observation": "O faraó autoriza José a sepultar o pai conforme o juramento.",
+            "interpretation": "A resposta real permite que uma obrigação familiar seja honrada, apesar da inserção de José no governo estrangeiro.",
+            "limit": "A aprovação não revela necessariamente a fé pessoal do faraó."
+          },
+          {
+            "verse": 7,
+            "observation": "José parte acompanhado de autoridades egípcias e membros importantes da casa do rei.",
+            "interpretation": "O acompanhamento público evidencia a consideração institucional que cerca a despedida de Jacó e o cargo ocupado por José.",
+            "limit": "A dignidade de um falecido não depende da importância de seu cortejo."
+          },
+          {
+            "verse": 8,
+            "observation": "A família participa da viagem, deixando crianças, rebanhos e gado em Gósen.",
+            "interpretation": "A composição da comitiva evidencia o caráter temporário da viagem, pois parte da casa e dos meios de sustento permanece no Egito.",
+            "limit": "O relato não descreve essa permanência como tomada de reféns."
+          },
+          {
+            "verse": 9,
+            "observation": "Cavaleiros e carruagens fazem parte do cortejo, que é muito grande.",
+            "interpretation": "A presença de recursos egípcios reforça a solenidade do deslocamento e a visibilidade do evento para os moradores da região.",
+            "limit": "Não é possível concluir que tenha ocorrido uma operação militar."
+          },
+          {
+            "verse": 10,
+            "observation": "Em Atade há grande lamento, e José chora sete dias pelo pai.",
+            "interpretation": "O narrador distingue o período de luto anterior no Egito da manifestação de pesar durante a viagem em direção a Canaã.",
+            "limit": "O período não constitui medida da intensidade do amor filial."
+          },
+          {
+            "verse": 11,
+            "observation": "Moradores cananeus observam o luto e associam o lugar ao choro egípcio.",
+            "interpretation": "A impressão dos habitantes torna-se explicação narrativa do nome Abel-Mizraim, recordando uma despedida percebida como egípcia.",
+            "limit": "A identificação exata do sítio não deve ser afirmada sem evidência adicional."
+          },
+          {
+            "verse": 12,
+            "observation": "Os filhos de Jacó cumprem o que o pai lhes ordenara.",
+            "interpretation": "O narrador reconhece a ação conjunta dos filhos na realização do pedido funerário, apesar da história de conflitos familiares.",
+            "limit": "O cumprimento deste pedido não implica obediência irrestrita a qualquer ordem familiar."
+          },
+          {
+            "verse": 13,
+            "observation": "Jacó é sepultado na caverna de Macpela, adquirida por Abraão de Efrom.",
+            "interpretation": "A sepultura liga Jacó à história dos ancestrais e à memória material de Canaã, mesmo quando a família vive no Egito.",
+            "limit": "A aquisição do campo não significa posse plena da terra prometida."
+          },
+          {
+            "verse": 14,
+            "observation": "Depois do sepultamento, José, os irmãos e acompanhantes retornam ao Egito.",
+            "interpretation": "A volta confirma a natureza limitada da viagem e deixa em aberto o retorno coletivo e duradouro à terra prometida.",
+            "limit": "Não confundir o funeral de Jacó com a libertação de Israel."
+          },
+          {
+            "verse": 15,
+            "observation": "Os irmãos temem que, sem o pai, José se vingue do mal praticado.",
+            "interpretation": "O medo mostra que o reencontro anterior não apagou imediatamente a insegurança produzida pela culpa e pela desigualdade de poder.",
+            "limit": "O texto não afirma que José tenha ameaçado os irmãos."
+          },
+          {
+            "verse": 16,
+            "observation": "Os irmãos enviam um recado atribuído ao pai falecido.",
+            "interpretation": "A referência à autoridade de Jacó procura dar peso ao pedido de perdão e revela a fragilidade da relação percebida pelos irmãos.",
+            "limit": "O narrador não confirma de modo independente a origem do recado."
+          },
+          {
+            "verse": 17,
+            "observation": "O recado pede perdão pela maldade, e José chora ao ouvi-lo.",
+            "interpretation": "A súplica nomeia a ofensa como pecado e situa os irmãos sob a referência ao Deus de Jacó, em vez de tratar sua ação como simples engano.",
+            "limit": "O choro não permite concluir exatamente todos os sentimentos de José."
+          },
+          {
+            "verse": 18,
+            "observation": "Os irmãos se apresentam pessoalmente e oferecem sua própria escravidão.",
+            "interpretation": "A disposição de se sujeitarem revela o temor do poder disponível a José, mas a narrativa prossegue para uma resposta de misericórdia.",
+            "limit": "A servidão não é apresentada como condição para receber perdão."
+          },
+          {
+            "verse": 19,
+            "observation": "José tranquiliza os irmãos e pergunta se ocupa o lugar de Deus.",
+            "interpretation": "A interrogação limita o poder de José: apesar da posição de governo, ele não se atribui o direito de exercer vingança definitiva.",
+            "limit": "Renunciar à vingança não significa impedir a justiça legítima."
+          },
+          {
+            "verse": 20,
+            "observation": "José reconhece a intenção má dos irmãos e o bem realizado por Deus.",
+            "interpretation": "A contraposição conserva a culpabilidade humana e a bondade do propósito divino de preservar muitas vidas; a providência não torna a violência moralmente legítima.",
+            "limit": "Não deduzir que todo sofrimento deva receber uma explicação imediata."
+          },
+          {
+            "verse": 21,
+            "observation": "José promete sustentar os irmãos e seus filhos e lhes fala amavelmente.",
+            "interpretation": "A resposta ultrapassa a suspensão de uma possível retaliação: traduz-se em compromisso concreto com o sustento de pessoas vulneráveis à sua autoridade.",
+            "limit": "A misericórdia de José não obriga vítimas a financiar seus agressores."
+          },
+          {
+            "verse": 22,
+            "observation": "José permanece no Egito com a família e vive cento e dez anos.",
+            "interpretation": "A duração de sua vida fecha o arco biográfico de José e mostra que seu futuro terreno ainda se desenrola fora de Canaã.",
+            "limit": "Longevidade não constitui prova universal de aprovação divina."
+          },
+          {
+            "verse": 23,
+            "observation": "José conhece descendentes de Efraim e de Manassés, tomando no colo os filhos de Maquir.",
+            "interpretation": "A memória das gerações enfatiza a continuidade familiar que a preservação durante a fome permitiu, antes da multiplicação coletiva narrada em Êxodo.",
+            "limit": "O gesto não fundamenta uma regra de adoção para todos os casos."
+          },
+          {
+            "verse": 24,
+            "observation": "José anuncia sua morte e afirma que Deus fará os irmãos voltarem à terra prometida.",
+            "interpretation": "O patriarca distingue o fim de sua vida pessoal da continuidade da promessa divina feita a Abraão, Isaque e Jacó.",
+            "limit": "Não especifica a data em que a saída do Egito ocorrerá."
+          },
+          {
+            "verse": 25,
+            "observation": "José faz os filhos de Israel jurarem levar seus ossos quando Deus agir.",
+            "interpretation": "O pedido converte sua expectativa em um encargo transmitido aos descendentes e torna a memória funerária sinal de esperança futura.",
+            "limit": "Não atribui poder espiritual aos ossos do patriarca."
+          },
+          {
+            "verse": 26,
+            "observation": "José morre com cento e dez anos, é embalsamado e posto num caixão no Egito.",
+            "interpretation": "O livro termina antes da libertação esperada; o caixão no Egito conserva a tensão entre a morte de José e a fidelidade futura de Deus.",
+            "limit": "Não afirma que o corpo tenha sido então levado a Canaã."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 27,
+    "study": {
+      "literary_context": {
+        "author": "O título não numerado associa o salmo a Davi; o texto não identifica a circunstância exata da composição.",
+        "audience": "A oração pessoal de um israelita torna-se expressão de confiança e súplica para a comunidade que adora ao Senhor.",
+        "genre": "Salmo de confiança e súplica individual.",
+        "setting": "O poema pressupõe ameaças de inimigos e o desejo de encontrar Deus no âmbito do santuário de Israel. As imagens de refúgio, batalha e culto não identificam um conflito histórico específico."
+      },
+      "exegesis": {
+        "structure": "1–3: Confiança diante do perigo; 4–6: O desejo da presença divina; 7–12: Clamor por socorro e direção; 13–14: Esperança perseverante",
+        "terms": [
+          {
+            "term": "Luz",
+            "explanation": "Imagem da orientação e da segurança que a presença salvadora de Deus proporciona em oposição à ameaça."
+          },
+          {
+            "term": "Refúgio",
+            "explanation": "Imagem de proteção que identifica o Senhor como o amparo decisivo, não como meio de eliminar todas as tribulações."
+          },
+          {
+            "term": "Face",
+            "explanation": "Imagem relacional que expressa o desejo de favor, comunhão e atenção do Senhor, sem exigir visão física."
+          },
+          {
+            "term": "Esperar",
+            "explanation": "Atitude de confiança perseverante enquanto a ação de Deus ainda é aguardada; não implica inércia."
+          }
+        ]
+      },
+      "theology": "O Senhor é o amparo de seu povo. O salmista confessa sua confiança, mas também clama por misericórdia, receando a rejeição. A esperança se firma no caráter do Senhor, não na perfeição emocional de quem ora. Na leitura cristã, a mediação de Jesus sustenta nossa aproximação confiante de Deus, e a atuação consoladora do Espírito Santo fortalece a perseverança da fé mesmo em meio a aflições.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 23,
+          "start": 4,
+          "end": 6,
+          "explanation": "O Senhor acompanha o adorador inclusive no vale escuro; a presença do perigo não anula a confiança nem o acolhimento."
+        },
+        {
+          "book_id": 19,
+          "chapter": 13,
+          "start": 1,
+          "end": 6,
+          "explanation": "O desolado pergunta pela face divina, clama por socorro e afirma sua confiança: fé e lamento coexistem."
+        },
+        {
+          "book_id": 45,
+          "chapter": 8,
+          "start": 35,
+          "end": 39,
+          "explanation": "Paulo afirma a firmeza do amor de Deus em Cristo e inclui o sofrimento e a própria morte entre as circunstâncias que não podem derrotar esse amor."
+        },
+        {
+          "book_id": 58,
+          "chapter": 4,
+          "start": 14,
+          "end": 16,
+          "explanation": "A mediação de Jesus permite aproximar-se de Deus buscando misericórdia e graça no momento da necessidade."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP do Antigo Testamento, para ampliar a compreensão das imagens de santuário, sacrifício e proteção."
+        }
+      ],
+      "reflection": "É possível entregar ao Senhor tanto a coragem quanto o temor presente no coração. A fé não precisa esconder a dor para buscar a Deus.",
+      "tension": "O adorador começa seguro diante de um exército, mas depois pede que Deus responda e não o abandone; a tensão mostra confiança em meio a ameaças ainda não resolvidas.",
+      "learning": "A esperança amadurece quando buscamos a presença do Senhor, oramos sinceramente e perseveramos com coragem enquanto aguardamos sua ação.",
+      "applications": [
+        "Reserve um momento de oração sincera: nomeie seu medo e recorde o caráter do Senhor sem esconder a dificuldade.",
+        "Busque orientação nas Escrituras e conselho de pessoas maduras antes de agir sob pressão.",
+        "Acolha uma pessoa que sofre; ofereça escuta, oração e auxílio concreto sem prometer solução imediata."
+      ],
+      "prayer": "Senhor, és nossa luz e nosso refúgio. Ensina-nos teus caminhos e fortalece nossa esperança. Recebe nossos clamores com misericórdia e dá-nos coragem para agir com justiça enquanto esperamos em ti. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:27",
+        "edition": "ONBV",
+        "thesis": "A presença do Senhor sustenta a coragem, acolhe o clamor sincero e fundamenta a espera perseverante.",
+        "summary": "O salmista afirma que o Senhor é sua luz, salvação e refúgio diante das ameaças. Seu maior desejo não é simplesmente vencer os inimigos, mas permanecer na presença de Deus e conhecê-lo. O poema passa da celebração antecipada à súplica por atenção, acolhimento e direção. Mesmo cercado de inimigos e acusações falsas, o adorador afirma a esperança de ver a bondade divina e termina exortando à coragem e à espera confiante.",
+        "reading_method": "Leia os versos 1–6 e 7–12 sem tratá-los como experiências incompatíveis. Observe como o desejo da presença divina conecta confiança, clamor e esperança.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 3,
+            "title": "Confiança diante do perigo",
+            "explanation": "O salmista reconhece no Senhor sua segurança mesmo diante da possibilidade de uma batalha."
+          },
+          {
+            "start": 4,
+            "end": 6,
+            "title": "O desejo da presença divina",
+            "explanation": "O anseio pela comunhão com Deus conecta proteção, contemplação de sua bondade e gratidão no culto."
+          },
+          {
+            "start": 7,
+            "end": 12,
+            "title": "Clamor por socorro e direção",
+            "explanation": "Os pedidos explicitam vulnerabilidade e busca de cuidado, orientação e livramento da injustiça."
+          },
+          {
+            "start": 13,
+            "end": 14,
+            "title": "Esperança perseverante",
+            "explanation": "O fechamento une convicção e exortação à coragem enquanto o fiel aguarda a ação do Senhor."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "O perigo pode ser numericamente superior, mas não determina por si só a esperança do salmista."
+          },
+          {
+            "verse": 4,
+            "insight": "O desejo central envolve permanecer com Deus, conhecer sua bondade e receber orientação."
+          },
+          {
+            "verse": 8,
+            "insight": "O convite divino à busca de sua face encontra a resposta decidida do adorador."
+          },
+          {
+            "verse": 14,
+            "insight": "A espera aparece no começo e no fim da exortação, envolvendo o chamado à coragem."
+          }
+        ],
+        "biblical_theology": "O Deus da aliança é conhecido como libertador e acolhedor do adorador que clama. A confiança de Israel em sua presença encontra continuidade na oração cristã: Jesus oferece acesso a Deus como sumo sacerdote e o amor divino sustenta os discípulos em meio ao sofrimento. A esperança cristã inclui o cuidado no presente e a consumação futura, sem exigir que toda adversidade termine antes dela.",
+        "doctrines": [
+          {
+            "title": "Graça e resposta de fé",
+            "verse": 8,
+            "teaching": "O convite à comunhão parte do próprio Senhor e é acolhido por uma resposta pessoal e perseverante de fé.",
+            "limit": "O texto não ensina uma técnica para obrigar Deus a manifestar sua presença."
+          },
+          {
+            "title": "Oração e confiança",
+            "verse": 7,
+            "teaching": "A fé pode manifestar-se em súplica sincera porque depende do amor do Senhor, não da ausência de angústia.",
+            "limit": "O silêncio percebido não comprova que Deus abandonou a pessoa aflita."
+          }
+        ],
+        "interpretive_care": "As promessas expressas na poesia não devem converter-se em garantia universal de imunidade física, sucesso militar ou resposta imediata à oração. A busca da presença de Deus não exclui ajuda de terceiros, medidas de proteção ou ação responsável diante de injustiça.",
+        "questions": [
+          "Como a busca da presença divina transforma nossa reação diante do medo?",
+          "Por que a confiança dos primeiros versos não impede o clamor dos versos seguintes?",
+          "Que atitudes responsáveis podem acompanhar a espera confiante pelo Senhor?"
+        ],
+        "exercise": "Leia o verso 4 e depois os versos 7–12. Escreva um desejo de comunhão com Deus, uma necessidade concreta de auxílio e uma atitude prudente que você pode tomar ainda hoje.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O adorador apresenta o Senhor como luz, salvação e refúgio, formulando duas perguntas retóricas sobre o medo.",
+            "interpretation": "A confiança começa na identidade de Deus, antes de considerar o poder das circunstâncias.",
+            "limit": "Não afirma que todo fiel jamais sentirá medo."
+          },
+          {
+            "verse": 2,
+            "observation": "Os adversários são apresentados tropeçando e caindo quando investem contra o salmista.",
+            "interpretation": "O poema dá voz à confiança de que a violência injusta não precisa ter a última palavra sobre o adorador.",
+            "limit": "Não autoriza alegrar-se com o sofrimento alheio nem procurar vingança."
+          },
+          {
+            "verse": 3,
+            "observation": "O salmista imagina a possibilidade de enfrentar um grande exército e declara que confiará no Senhor.",
+            "interpretation": "A segurança interior do adorador não depende de superioridade militar; ela repousa em Deus mesmo na batalha.",
+            "limit": "Não justifica exposição imprudente ao perigo."
+          },
+          {
+            "verse": 4,
+            "observation": "O desejo declarado é viver na presença do Senhor, conhecer sua bondade e buscar sua direção.",
+            "interpretation": "A comunhão com Deus é apresentada como bem maior do que apenas obter vantagens em uma crise.",
+            "limit": "Não exige residência física permanente em um templo."
+          },
+          {
+            "verse": 5,
+            "observation": "As imagens da casa divina e de uma rocha firme expressam proteção em dificuldades.",
+            "interpretation": "O salmista espera abrigo e firmeza providos por Deus, cujo cuidado é figurado pelo santuário e pelo terreno elevado.",
+            "limit": "Não garante imunidade física durante toda adversidade."
+          },
+          {
+            "verse": 6,
+            "observation": "O adorador antecipa a segurança e responde com sacrifícios de gratidão, canto e louvor.",
+            "interpretation": "O livramento esperado conduz à adoração agradecida, não à glorificação do próprio poder.",
+            "limit": "Não ensina que ofertas compram proteção divina."
+          },
+          {
+            "verse": 7,
+            "observation": "A declaração de confiança dá lugar a um clamor por atenção, amor e resposta.",
+            "interpretation": "A súplica evidencia que a fé já confessada não dispensa a dependência contínua e o pedido de socorro.",
+            "limit": "Não proíbe a expressão honesta do sofrimento."
+          },
+          {
+            "verse": 8,
+            "observation": "O salmista acolhe interiormente o convite de buscar a face do Senhor.",
+            "interpretation": "A iniciativa divina suscita uma resposta ativa de comunhão, expressa na decisão de buscá-lo.",
+            "limit": "Não exige que a direção de Deus seja sempre ouvida de modo audível."
+          },
+          {
+            "verse": 9,
+            "observation": "O orante recorda os livramentos do Senhor e pede que ele não o rejeite nem o abandone.",
+            "interpretation": "A memória do auxílio passado fundamenta a busca de misericórdia no momento de temor presente.",
+            "limit": "O pedido não demonstra que o Senhor já o tenha abandonado."
+          },
+          {
+            "verse": 10,
+            "observation": "A hipótese extrema de abandono dos pais é contrastada com o acolhimento do Senhor.",
+            "interpretation": "A imagem amplia a esperança de quem teme perder os vínculos humanos mais fundamentais.",
+            "limit": "Não afirma que os pais de Davi efetivamente o abandonaram."
+          },
+          {
+            "verse": 11,
+            "observation": "O salmista pede ensino e direção correta por causa dos inimigos.",
+            "interpretation": "A preocupação com o perigo leva à busca de uma conduta orientada por Deus, não apenas de uma saída estratégica.",
+            "limit": "Não promete revelação detalhada e infalível para cada decisão."
+          },
+          {
+            "verse": 12,
+            "observation": "O clamor menciona ódio mortal, acusações falsas e a ameaça de ser entregue aos inimigos.",
+            "interpretation": "Pedir proteção é uma resposta legítima à injustiça, sem conceder aos adversários o direito de definir o destino do fiel.",
+            "limit": "Não exige que a vítima permaneça passiva diante de abuso."
+          },
+          {
+            "verse": 13,
+            "observation": "O adorador afirma sua convicção de que verá a bondade do Senhor triunfar nesta terra.",
+            "interpretation": "A esperança contempla a ação divina no horizonte concreto da vida, em contraste com a ameaça dos inimigos.",
+            "limit": "Não fixa data nem forma para o livramento de cada pessoa."
+          },
+          {
+            "verse": 14,
+            "observation": "A conclusão repete a exortação à espera e convida à coragem do coração.",
+            "interpretation": "A perseverança da fé inclui reconhecer que a ação desejada ainda não chegou, sem desistir de confiar no Senhor.",
+            "limit": "Esperar não significa recusar medidas prudentes ou ajuda necessária."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 40,
+    "chapter_number": 6,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído a Mateus, embora seu corpo narrativo não contenha assinatura explícita.",
+        "audience": "Discípulos e leitores chamados a conhecer o Messias e aprender a justiça do Reino, em contraste com a piedade de aparência.",
+        "genre": "Discurso de ensino com advertências, instruções, oração-modelo, contrastes figurados e argumentos a partir da criação.",
+        "setting": "O ensino continua o Sermão do Monte iniciado no capítulo cinco; Jesus passa da prática da justiça à motivação do coração e à confiança no Pai."
+      },
+      "exegesis": {
+        "structure": "1–4: Generosidade discreta; 5–15: Oração e perdão; 16–18: Jejum sincero; 19–24: Tesouro e lealdade; 25–34: Confiança no cuidado do Pai.",
+        "terms": [
+          {
+            "term": "Hipócritas",
+            "explanation": "Pessoas que fazem da aparência religiosa um instrumento para obter reconhecimento, em contraste com a intenção orientada ao Pai."
+          },
+          {
+            "term": "Santificar",
+            "explanation": "Reconhecer e honrar a santidade de Deus, desejando que seu nome seja reverenciado entre as pessoas."
+          },
+          {
+            "term": "Reino",
+            "explanation": "Governo de Deus anunciado por Jesus, ao qual o discípulo submete vontade, valores e prática da justiça."
+          },
+          {
+            "term": "Mamom",
+            "explanation": "Termo anotado pela ONBV no verso 24; riqueza que, tratada como senhor, disputa a lealdade devida a Deus."
+          },
+          {
+            "term": "Tesouro",
+            "explanation": "Imagem das prioridades e afeições que o discípulo cultiva; Jesus contrasta a fragilidade da acumulação terrena com o valor duradouro do Reino."
+          }
+        ]
+      },
+      "theology": "Jesus ensina que o Pai conhece o coração e as necessidades dos discípulos, por isso a justiça do Reino não se reduz à aparência. A graça divina precede e sustenta a resposta de fé, generosidade, oração, perdão e confiança. Obras não compram salvação: são expressão concreta do relacionamento com Deus que chama pessoas a uma entrega sincera.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 16,
+          "start": 13,
+          "end": 20,
+          "explanation": "O maná dado diariamente a Israel ilumina o pedido de alimento de hoje e a dependência concreta da provisão de Deus."
+        },
+        {
+          "book_id": 23,
+          "chapter": 58,
+          "start": 5,
+          "end": 9,
+          "explanation": "Isaías denuncia a aparência de jejum dissociada de justiça e ajuda ao próximo, em diálogo com a advertência de Jesus sobre práticas de piedade."
+        },
+        {
+          "book_id": 40,
+          "chapter": 5,
+          "start": 13,
+          "end": 16,
+          "explanation": "As boas obras podem ser vistas para que o Pai seja glorificado; o contraste com Mateus 6 é a finalidade da ação, não a mera visibilidade."
+        },
+        {
+          "book_id": 50,
+          "chapter": 4,
+          "start": 6,
+          "end": 7,
+          "explanation": "Paulo convida a apresentar necessidades em oração agradecida, na confiança de que a paz de Deus guarda coração e mente em Cristo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura complementar indicada, não consultada diretamente: o comentário histórico-cultural IVP do Novo Testamento pode ampliar o contexto das práticas de esmola, jejum e oração."
+        }
+      ],
+      "reflection": "Quais práticas de fé permaneço disposto a cultivar quando ninguém me observa? Que preocupação legítima posso apresentar hoje ao Pai sem tratá-la como senhor da minha vida?",
+      "tension": "Jesus confronta tanto o desejo de ser reconhecido pelas práticas religiosas quanto a busca de segurança absoluta nos bens e no controle do futuro.",
+      "learning": "A graça do Pai, que vê o secreto e conhece as necessidades humanas, habilita uma resposta sincera de obediência, partilha e confiança diária.",
+      "applications": [
+        "Reserve um tempo para oração usando as prioridades do Pai Nosso, incluindo necessidades do próximo.",
+        "Pratique um gesto discreto de generosidade, com cuidado e responsabilidade, sem buscar publicidade desnecessária.",
+        "Identifique uma responsabilidade de hoje, planeje o que for prudente e procure apoio pastoral ou profissional se a ansiedade estiver dificultando sua vida."
+      ],
+      "prayer": "Pai nosso, que teu nome seja honrado em nós. Dá-nos o necessário para viver, ajuda-nos a receber e praticar teu perdão e ensina-nos a confiar em ti, servindo ao teu Reino em sinceridade.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "40:6",
+        "edition": "ONBV",
+        "thesis": "Jesus chama seus discípulos a buscar primeiro o Reino, viver diante do Pai com sinceridade e confiar em seu cuidado diário.",
+        "summary": "O capítulo desenvolve a justiça ensinada no Sermão do Monte em duas grandes direções. Primeiro, Jesus corrige o uso de esmolas, orações e jejuns para obtenção de aplausos e apresenta a oração que ordena as necessidades humanas à vontade de Deus. Em seguida, confronta a acumulação de tesouros, a lealdade dividida e a preocupação com a segurança material. O Pai que vê o secreto é o mesmo que conhece nossas necessidades e nos chama à confiança ativa.",
+        "reading_method": "Observe a repetição do contraste entre admiração humana e conhecimento do Pai. Leia cada pedido da oração-modelo à luz dessa relação. Depois acompanhe a ligação entre tesouro, coração, lealdade, ansiedade e a prioridade do Reino.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 4,
+            "title": "Generosidade sem espetáculo",
+            "explanation": "O discípulo ajuda por amor diante do Pai, sem instrumentalizar o próximo para obter prestígio."
+          },
+          {
+            "start": 5,
+            "end": 15,
+            "title": "Oração e perdão",
+            "explanation": "O Pai conhece as necessidades; a oração-modelo orienta toda a vida para sua vontade e misericórdia."
+          },
+          {
+            "start": 16,
+            "end": 18,
+            "title": "Jejum sincero",
+            "explanation": "A disciplina espiritual dispensa sinais fabricados de sofrimento para reconhecimento público."
+          },
+          {
+            "start": 19,
+            "end": 24,
+            "title": "Tesouro e lealdade",
+            "explanation": "O coração se orienta pelas riquezas valorizadas, e Jesus exige a lealdade exclusiva ao Pai."
+          },
+          {
+            "start": 25,
+            "end": 34,
+            "title": "Confiança cotidiana",
+            "explanation": "A providência do Pai fundamenta a confiança diante das necessidades reais e dos limites humanos, com prioridade para o Reino."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A advertência inicial especifica a motivação de ser admirado pelas boas obras."
+          },
+          {
+            "verse": 9,
+            "insight": "A oração proposta inicia pela santificação do nome do Pai, antes de pedir o pão."
+          },
+          {
+            "verse": 13,
+            "insight": "A nota da ONBV informa que alguns manuscritos antigos acrescentam uma doxologia; o corpo do texto termina com Amém."
+          },
+          {
+            "verse": 24,
+            "insight": "A impossibilidade de servir a dois senhores culmina no contraste entre Deus e dinheiro."
+          },
+          {
+            "verse": 34,
+            "insight": "O versículo reconhece a carga de cada dia em vez de negá-la."
+          }
+        ],
+        "biblical_theology": "A dependência diária ecoa a provisão de Deus para Israel no deserto. Os profetas já denunciavam o culto desvinculado da misericórdia. Jesus reúne essas linhas na vida do Reino: a confiança no Pai produz justiça, amor ao próximo e lealdade exclusiva. A graça recebida não elimina a responsabilidade da resposta humana, mas constitui sua base.",
+        "doctrines": [
+          {
+            "title": "Providência e relação filial",
+            "verse": 8,
+            "teaching": "O Pai conhece as necessidades dos seus filhos, e a oração expressa comunhão confiante em sua sabedoria e cuidado.",
+            "limit": "Não pressupõe que cada pedido receba resposta conforme o desejo humano."
+          },
+          {
+            "title": "Graça e perdão",
+            "verse": 14,
+            "teaching": "O discípulo dependente da misericórdia divina é chamado a perdoar; a advertência de Jesus exige que a disposição de acolher e praticar a graça seja levada a sério.",
+            "limit": "Não é compra da salvação nem obrigação de reconciliar-se imediatamente com o agressor."
+          },
+          {
+            "title": "Adoração e senhorio",
+            "verse": 24,
+            "teaching": "O senhorio de Deus abrange as decisões financeiras e as afeições, não apenas a participação em práticas religiosas.",
+            "limit": "O dinheiro administrado com justiça não é por si só um senhor rival."
+          },
+          {
+            "title": "Reino e justiça",
+            "verse": 33,
+            "teaching": "A prioridade do Reino e da justiça do Pai orienta a resposta do discípulo às necessidades concretas, com confiança e responsabilidade comunitária.",
+            "limit": "Não promete ausência de crises, nem condena a busca de auxílio e tratamento."
+          }
+        ],
+        "interpretive_care": "Não use a advertência sobre a hipocrisia para condenar toda oração ou caridade públicas. O perdão não equivale a esquecer injustiças ou renunciar a proteção legal. Jejum é disciplina voluntária compatível com limites de saúde. As palavras de Jesus sobre preocupação não são diagnóstico de transtorno de ansiedade, não substituem assistência adequada nem prometem prosperidade.",
+        "questions": [
+          "Como distinguir a boa obra que glorifica a Deus daquela que busca admiração?",
+          "De que maneira a oração-modelo une o pedido por necessidades concretas ao desejo do Reino?",
+          "Que decisões de hoje refletem confiança no Pai sem abandonar responsabilidades e cuidado com o próximo?"
+        ],
+        "exercise": "Leia Mateus 5:13–16 junto de Mateus 6:1–4. Escreva a diferença entre o propósito de tornar uma boa obra visível e o propósito de ser admirado por ela. Escolha um gesto de serviço adequado à sua realidade.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus adverte contra boas obras feitas para receber admiração.",
+            "interpretation": "A intenção distingue o testemunho que glorifica o Pai da piedade usada para elevar o próprio nome.",
+            "limit": "Não contradiz o testemunho público de Mateus 5:16."
+          },
+          {
+            "verse": 2,
+            "observation": "Os hipócritas transformam a esmola em espetáculo para obter aplausos.",
+            "interpretation": "A publicidade procurada converte a necessidade alheia em instrumento de prestígio; a recompensa humana já esgota esse propósito.",
+            "limit": "Não presume que toda ação pública de caridade seja hipócrita."
+          },
+          {
+            "verse": 3,
+            "observation": "Jesus emprega a imagem das mãos que não sabem o que a outra faz.",
+            "interpretation": "A linguagem figurada recomenda tamanha discrição que o discípulo não cultive nem mesmo a autocongratulação pela ajuda prestada.",
+            "limit": "Não proíbe prestação de contas que proteja doadores e beneficiários."
+          },
+          {
+            "verse": 4,
+            "observation": "A ajuda discreta permanece conhecida pelo Pai que vê o secreto.",
+            "interpretation": "O valor de um gesto de amor não depende da visibilidade social, mas da avaliação de Deus, que conhece as motivações.",
+            "limit": "Não promete retorno financeiro proporcional à contribuição."
+          },
+          {
+            "verse": 5,
+            "observation": "Os hipócritas oram nas esquinas e sinagogas buscando ser vistos.",
+            "interpretation": "A crítica se concentra no desejo de ser visto, que transforma a conversa com Deus numa exibição religiosa.",
+            "limit": "Não condena a oração comunitária ou em espaços públicos."
+          },
+          {
+            "verse": 6,
+            "observation": "Jesus orienta o discípulo a orar ao Pai com a porta fechada.",
+            "interpretation": "A intimidade com Deus não necessita de espectadores; o Pai recebe o clamor pessoal mesmo quando ninguém mais o conhece.",
+            "limit": "Não exige quarto exclusivo de quem mora em espaço compartilhado."
+          },
+          {
+            "verse": 7,
+            "observation": "A advertência critica a ideia de que repetir palavras torna a oração eficaz.",
+            "interpretation": "Jesus desconstrói a pretensão de controlar a resposta divina pela quantidade ou pelo mecanismo da fala, em vez de confiar no Pai.",
+            "limit": "Não proíbe oração perseverante nem fórmulas recitadas com sinceridade."
+          },
+          {
+            "verse": 8,
+            "observation": "O Pai conhece as necessidades humanas antes mesmo do pedido.",
+            "interpretation": "A oração não informa um Deus ignorante; é resposta relacional de confiança que apresenta a ele a necessidade já conhecida.",
+            "limit": "Não torna pedidos e intercessão desnecessários."
+          },
+          {
+            "verse": 9,
+            "observation": "A oração-modelo começa invocando o Pai e pedindo que seu nome seja santificado.",
+            "interpretation": "O plural estabelece horizonte comunitário e a santificação do nome expressa reverência, antes de qualquer pedido de provisão pessoal.",
+            "limit": "Não implica que Deus dependa da oração para adquirir santidade."
+          },
+          {
+            "verse": 10,
+            "observation": "Jesus ensina a pedir o Reino e a vontade de Deus na terra.",
+            "interpretation": "A petição submete projetos humanos ao governo divino e deseja que a obediência à vontade do Pai se manifeste no mundo.",
+            "limit": "Não legitima dominação religiosa pela força."
+          },
+          {
+            "verse": 11,
+            "observation": "O pão pedido na oração corresponde ao sustento de hoje.",
+            "interpretation": "A dependência diária reconhece os recursos necessários como dádivas, enquanto o plural lembra que o pão é questão também do próximo.",
+            "limit": "Não prescreve recusar planejamento ou poupança responsáveis."
+          },
+          {
+            "verse": 12,
+            "observation": "O discípulo pede perdão reconhecendo a necessidade de perdoar o outro.",
+            "interpretation": "Quem recebe misericórdia é chamado a praticá-la, levando a sério a coerência entre graça recebida e graça oferecida.",
+            "limit": "Não transforma o perdão em pagamento para comprar salvação."
+          },
+          {
+            "verse": 13,
+            "observation": "O último pedido clama por proteção na tentação e livramento do Maligno.",
+            "interpretation": "Jesus ensina que a fidelidade não se sustenta por autoconfiança: o discípulo depende da ação protetora de Deus para resistir ao mal.",
+            "limit": "Não apresenta Deus como autor moral da tentação."
+          },
+          {
+            "verse": 14,
+            "observation": "Jesus afirma a relação direta entre perdão divino e perdão praticado.",
+            "interpretation": "O ensino confronta uma espiritualidade que deseja misericórdia para si enquanto a nega deliberadamente ao outro; a graça chama à resposta concreta.",
+            "limit": "Não obriga a vítima a abandonar medidas justas de proteção."
+          },
+          {
+            "verse": 15,
+            "observation": "A recusa de perdoar é acompanhada por uma advertência severa.",
+            "interpretation": "A dureza persistente contra o próximo contradiz a disposição daquele que se volta a Deus pedindo clemência; o alerta não deve ser diluído.",
+            "limit": "Não confunde processo doloroso de perdão com recusa deliberada."
+          },
+          {
+            "verse": 16,
+            "observation": "Os hipócritas procuram aparentar abatimento quando estão jejuando.",
+            "interpretation": "A renúncia alimentar perde sua orientação espiritual quando o objetivo passa a ser atrair olhares para o próprio sacrifício.",
+            "limit": "Não reprova sinais involuntários de fome ou fraqueza."
+          },
+          {
+            "verse": 17,
+            "observation": "Jesus orienta a manter o cuidado habitual da aparência durante o jejum.",
+            "interpretation": "O contraste recusa sinais fabricados de sofrimento: a disciplina cristã deve estar voltada a Deus, não à prova de superioridade religiosa.",
+            "limit": "Não prescreve ignorar sintomas ou riscos físicos."
+          },
+          {
+            "verse": 18,
+            "observation": "O Pai conhece o jejum que não foi anunciado aos demais.",
+            "interpretation": "O reconhecimento divino dispensa a competição religiosa; a prática encontra sentido na relação com o Pai, e não na intensidade ostentada da privação.",
+            "limit": "Não legitima jejum prolongado, compulsório ou medicamente inseguro."
+          },
+          {
+            "verse": 19,
+            "observation": "Riquezas terrenas podem se deteriorar ou ser roubadas.",
+            "interpretation": "A fragilidade dos bens expõe a ilusão de tornar a segurança material a finalidade suprema da existência.",
+            "limit": "Não condena toda posse ou reserva prudente."
+          },
+          {
+            "verse": 20,
+            "observation": "Jesus contrapõe o tesouro celeste às riquezas vulneráveis.",
+            "interpretation": "A fidelidade ao Reino orienta as ações e valores para aquilo que tem significado diante de Deus além da perda material.",
+            "limit": "Não institui um sistema de crédito espiritual comprado por doações."
+          },
+          {
+            "verse": 21,
+            "observation": "O lugar das riquezas revela a direção do coração.",
+            "interpretation": "O apego dos afetos e das decisões acompanha as prioridades a que se entrega tempo, trabalho e recursos.",
+            "limit": "Não permite avaliar toda a fé de alguém pelo patrimônio."
+          },
+          {
+            "verse": 22,
+            "observation": "Os olhos são apresentados como luz que alcança o corpo.",
+            "interpretation": "Entre o ensino sobre tesouro e o dos dois senhores, a imagem convida a uma percepção íntegra e limpa que governe as escolhas.",
+            "limit": "Não identifica deficiência visual com pecado ou falta de fé."
+          },
+          {
+            "verse": 23,
+            "observation": "Olhos maus são associados à escuridão espiritual que toma o corpo.",
+            "interpretation": "Um modo de olhar corrompido pode desorientar toda a pessoa; o contexto permite relacioná-lo à cobiça e à lealdade dividida.",
+            "limit": "Não diagnostica condição espiritual pela saúde ocular."
+          },
+          {
+            "verse": 24,
+            "observation": "Jesus afirma que não se pode servir simultaneamente a Deus e ao dinheiro.",
+            "interpretation": "Mamom, como a nota da ONBV identifica o termo, aparece no contraste como riqueza que disputa a lealdade devida somente a Deus.",
+            "limit": "Não confunde ter renda com adorar o dinheiro."
+          },
+          {
+            "verse": 25,
+            "observation": "A advertência passa da riqueza à preocupação com alimento e vestuário.",
+            "interpretation": "O portanto une os temas: servir ao Pai liberta da pretensão de encontrar segurança absoluta nas coisas necessárias à existência.",
+            "limit": "Não acusa doenças de ansiedade de serem falta de fé."
+          },
+          {
+            "verse": 26,
+            "observation": "As aves ilustram o cuidado do Pai e o valor dos discípulos.",
+            "interpretation": "A imagem desloca a confiança da acumulação para a providência divina; o argumento parte do cuidado menor para o maior.",
+            "limit": "Não proíbe trabalhar, cultivar ou guardar alimento responsavelmente."
+          },
+          {
+            "verse": 27,
+            "observation": "Jesus pergunta se a preocupação consegue prolongar a vida.",
+            "interpretation": "A pergunta retórica mostra os limites do controle humano e desautoriza a fantasia de que o excesso de apreensão garante segurança.",
+            "limit": "Não promete que interromper a ansiedade seja simples ou imediato."
+          },
+          {
+            "verse": 28,
+            "observation": "Os lírios do campo ilustram beleza sem esforço de tecelagem.",
+            "interpretation": "A criação oferece um sinal de cuidado que confronta a ansiedade em torno da aparência e das necessidades do corpo.",
+            "limit": "Não recomenda descuidar da alimentação, higiene e vestuário."
+          },
+          {
+            "verse": 29,
+            "observation": "Salomão em sua glória é comparado às flores do campo.",
+            "interpretation": "A beleza recebida na criação excede o brilho da riqueza real, relativizando a ostentação como medida de valor e segurança.",
+            "limit": "Não conclui que roupas bonitas ou arte sejam pecaminosas."
+          },
+          {
+            "verse": 30,
+            "observation": "A brevidade das flores reforça o argumento do cuidado divino.",
+            "interpretation": "Se Deus cuida até do que logo desaparece, há razão para o discípulo voltar a confiar nele; a expressão pequena fé convoca, não humilha.",
+            "limit": "Não promete imunidade à pobreza, ao luto ou à doença."
+          },
+          {
+            "verse": 31,
+            "observation": "Jesus retoma as necessidades de comida, bebida e vestuário.",
+            "interpretation": "A repetição mostra que não se trata de necessidades irreais, mas de não entregar a elas toda a atenção e lealdade.",
+            "limit": "Não exige que a pessoa faminta ignore a própria fome."
+          },
+          {
+            "verse": 32,
+            "observation": "O intenso interesse dos pagãos é contrastado com o conhecimento do Pai.",
+            "interpretation": "A identidade dos discípulos transforma sua procura de segurança: o Pai conhece as necessidades antes da busca de seus filhos.",
+            "limit": "Não autoriza desprezo por pessoas de outras crenças."
+          },
+          {
+            "verse": 33,
+            "observation": "Jesus faz do Reino e da justiça de Deus a primeira prioridade.",
+            "interpretation": "A promessa de cuidado deve ser lida em relação às necessidades do contexto, e a justiça do Reino orienta também a partilha com os necessitados.",
+            "limit": "Não garante enriquecimento, cura ou ausência de privações."
+          },
+          {
+            "verse": 34,
+            "observation": "O ensino conclui distinguindo os encargos de hoje e os de amanhã.",
+            "interpretation": "A confiança diária recebe as responsabilidades do presente sem pretender carregar antecipadamente todo o futuro, cujo governo pertence a Deus.",
+            "limit": "Não proíbe prever riscos ou procurar tratamento para ansiedade."
+          }
+        ]
+      }
+    }
+  }
+]
