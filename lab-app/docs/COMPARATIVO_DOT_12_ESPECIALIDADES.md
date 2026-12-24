@@ -111,8 +111,8 @@ Não há promessa de conclusão em quatro dias. A próxima etapa depende dos gat
 | Imagem social | PNG visualmente conferido; 1200×630, 8-bit; aproximadamente 47 KB. |
 | Cânon | Especialidade 10 conferiu programaticamente os 365 dias/1.189 capítulos e marcos; inspeção visual do PDF limitada às páginas identificadas. |
 | Suíte final do checkout | `npm run verify:all` aprovado nesta rodada: 466 testes Vitest; 164 testes de engenharia aprovados e um ignorado; TypeScript e build aprovados. Aviso existente de chunks grandes permanece. |
-| CI do commit final | A registrar após consulta ao GitHub Actions. Não inferir aprovação de CI a partir de testes locais. |
-| Prévia hospedada / commit final | A registrar após confirmar o deployment correto. Um arquivo no checkout não comprova publicação. |
+| CI do commit final | A execução 51568501008 revelou fixture antiga de `church_accept` que esperava entrada automática. Corrigido apenas `scripts/tests/cup-smoke.sql` para exigir pedido único pendente e aprovação. O estado atualizado do CI está no PR #157; não inferir sua aprovação pelos testes locais. |
+| Prévia hospedada / commit final | Deployment `dpl_3Pntsk5yBEtgyAuu5KnfqJxhBqe7` do commit `2304561` confirmado READY. `/previa-dot` e `/guia-do-lider` conferidos no navegador: leitura carregada, fonte ajustável, tema Dia/Noite, pedido e aprovação de inscrição. Publicação isolada, sem promoção oficial. A versão mais recente acompanha o PR #157. |
 | Testes físicos Android/iPhone | Não comprovados nesta rodada. |
 | Competição autenticada no servidor | Não comprovada por esta prévia. |
 | Produção e dados reais | Nenhuma migração, reset ou ativação competitiva é autorizada por este relatório. |

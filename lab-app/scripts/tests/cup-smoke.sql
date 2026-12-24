@@ -134,9 +134,13 @@ begin
  perform set_config('request.jwt.claim.sub',d::text,true);
  perform lab_cup.church('church_accept',testlink);
  perform lab_cup.church('church_accept',testlink);
- if not exists(select 1 from public.reading_group_members where group_id=group_a and user_id=d and role='member')
- or exists(select 1 from lab_cup.memberships where user_id=d) then raise exception 'Entrada por link incorreta'; end if;
+ if exists(select 1 from public.reading_group_members where group_id=group_a and user_id=d)
+ or (select count(*) from lab_cup.reading_group_requests where group_id=group_a and user_id=d and state='pending')<>1
+ or exists(select 1 from lab_cup.memberships where user_id=d) then raise exception 'Pedido por link incorreto ou duplicado'; end if;
  perform set_config('request.jwt.claim.sub',a::text,true);
+ perform public.lab_reading_community('review',jsonb_build_object('group',group_a,'reader',d,'approve',true));
+ if not exists(select 1 from public.reading_group_members where group_id=group_a and user_id=d and role='member')
+ or exists(select 1 from lab_cup.memberships where user_id=d) then raise exception 'Entrada após aprovação incorreta'; end if;
  perform lab_cup.church('church_revoke',jsonb_build_object('group',group_a));
  perform set_config('request.jwt.claim.sub',e::text,true);
  denied:=false;
@@ -663,8 +667,13 @@ begin
  insert into lab_cup.teams(group_id,church_id) values(second_group,church_id);
  invite:=(public.lab_cup('church_invite',jsonb_build_object('group',primary_group))->>'token')::uuid;
  perform set_config('request.jwt.claim.sub',guest_id::text,true);
- perform public.lab_cup('church_accept',jsonb_build_object('token',invite));
+ result:=public.lab_cup('church_accept',jsonb_build_object('token',invite));
+ if result->>'request_state' is distinct from 'pending'
+ or (select count(*) from public.reading_group_members where user_id=guest_id)<>2 then raise exception 'Convite não aguardou aprovação'; end if;
  if exists(select 1 from lab_cup.memberships where user_id=guest_id) then raise exception 'Convite atribuiu igreja ao convidado'; end if;
+ perform set_config('request.jwt.claim.sub',pastor_id::text,true);
+ perform public.lab_reading_community('review',jsonb_build_object('group',primary_group,'reader',guest_id,'approve',true));
+ perform set_config('request.jwt.claim.sub',guest_id::text,true);
  if (select count(*) from public.reading_group_members where user_id=guest_id)<>3 then raise exception 'Grupo vinculado e independentes'; end if;
  begin
   insert into public.reading_group_members(group_id,user_id,role) values(second_group,guest_id,'member');
@@ -673,8 +682,11 @@ begin
   if sqlerrm<>'Você já participa de um grupo de igreja. Saia dele antes de entrar em outro.' then raise; end if;
  end;
  perform set_config('request.jwt.claim.sub',member_id::text,true);
- perform public.lab_cup('church_accept',jsonb_build_object('token',invite));
+ result:=public.lab_cup('church_accept',jsonb_build_object('token',invite));
+ if result->>'request_state' is distinct from 'pending'
+ or exists(select 1 from public.reading_group_members where group_id=primary_group and user_id=member_id) then raise exception 'Futuro colíder entrou sem aprovação'; end if;
  perform set_config('request.jwt.claim.sub',pastor_id::text,true);
+ perform public.lab_reading_community('review',jsonb_build_object('group',primary_group,'reader',member_id,'approve',true));
  perform public.lab_cup('church_coleader',jsonb_build_object('group',primary_group,'target',leader_handle));
  perform set_config('request.jwt.claim.sub',member_id::text,true);
  if not lab_cup.is_group_coleader(primary_group,member_id) then raise exception 'Co-liderança ausente'; end if;
