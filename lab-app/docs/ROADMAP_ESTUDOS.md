@@ -58,7 +58,9 @@ Encontros completos incluídos nesta versão da biblioteca:
 - [x] Dia 17: Gênesis 30–31, Salmo 17 e João 17 publicados; 139 comentários conferidos na ONBV. Total: 17 dias, 65 capítulos e 1.849 comentários.
 - [x] Dia 18: Gênesis 32–33, Salmo 18 e João 18 publicados; 142 comentários conferidos na ONBV. Total: 18 dias, 69 capítulos e 1.991 comentários.
 - [x] Dia 19: Gênesis 34–35, Salmo 19 e João 19 publicados; 116 comentários conferidos na ONBV. Total: 19 dias, 73 capítulos e 2.107 comentários.
-- [ ] Dia 20: Gênesis 36–37, Salmo 20 e João 20.
+- [x] Dia 20: Gênesis 36–37, Salmo 20 e João 20 publicados; 119 comentários conferidos na ONBV. Total: 20 dias, 77 capítulos e 2.226 comentários.
+- [x] Dia 21: Gênesis 38–39, Salmo 21 e João 21 publicados; 91 comentários conferidos na ONBV. Total: 21 dias, 81 capítulos e 2.317 comentários. Evangelho de João completo.
+- [ ] Dia 22: Gênesis 40–41, Salmo 22 e Mateus 1.
 - [ ] Etapas seguintes: avançar pela ordem da Jornada Histórica, mantendo as ferramentas por versículo separadas dos encontros de formação.
 - [ ] Avaliar busca assistida apenas com conteúdo próprio ou material com direitos confirmados; revisão editorial continua obrigatória.
 
