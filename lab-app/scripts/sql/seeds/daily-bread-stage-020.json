@@ -1,0 +1,1382 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 36,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis faz parte do Pentateuco, tradicionalmente associado a Moisés; esta lista não nomeia seu compilador.",
+        "audience": "Israel recebe a memória das origens dos povos aparentados; a Igreja a lê à luz da história da criação, aliança e redenção.",
+        "genre": "Genealogia, registro de chefias e sucessão monárquica.",
+        "setting": "O capítulo segue a morte de Isaque e antecede o ciclo de José. A descendência de Esaú é situada em Seir, com registros de famílias edomitas, horeus da região e governantes."
+      },
+      "exegesis": {
+        "structure": "1–8: família de Esaú e mudança; 9–19: descendência e chefias; 20–30: genealogia horeia; 31–39: reis; 40–43: chefias regionais.",
+        "terms": [
+          {
+            "term": "Edom",
+            "explanation": "Nome associado a Esaú e a seus descendentes, repetido para ligar ancestral e povo."
+          },
+          {
+            "term": "Seir",
+            "explanation": "Região montanhosa associada à morada de Esaú e à história dos horeus."
+          },
+          {
+            "term": "Chefes",
+            "explanation": "Lideranças ligadas aos grupos de famílias ou regiões, distintas na lista da sequência dos reis."
+          },
+          {
+            "term": "Genealogia",
+            "explanation": "Registro de parentesco e memória coletiva; pode organizar-se por linhagens, lugares ou funções."
+          }
+        ]
+      },
+      "theology": "Na história patriarcal a promessa de Deus tem um curso específico por Jacó, sem apagar a dignidade nem a existência de Esaú e seus descendentes. A dádiva e a responsabilidade não se confundem: receber terra ou bens não comprova salvação pessoal. A leitura cristã arminiana reconhece a iniciativa da graça e a responsabilidade humana, evitando transformar origem nacional em sentença eterna.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 25,
+          "start": 23,
+          "end": 26,
+          "explanation": "As duas nações anunciadas antes do nascimento dos gêmeos aparecem aqui na forma de uma genealogia própria de Esaú."
+        },
+        {
+          "book_id": 1,
+          "chapter": 13,
+          "start": 5,
+          "end": 9,
+          "explanation": "Abrão e Ló também separam seus rebanhos em razão da insuficiência de espaço, um paralelo para a decisão de Esaú."
+        },
+        {
+          "book_id": 5,
+          "chapter": 2,
+          "start": 4,
+          "end": 6,
+          "explanation": "Deus ordena a Israel respeitar a herança dada aos edomitas, seus parentes, e pagar pelo alimento e pela água."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "Paulo convoca os discípulos a procurar a paz, rejeitar a vingança e agir com bondade, uma aplicação que impede uso hostil da memória de outros povos."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP sobre Gênesis 36, para estudar genealogias, chefias, territórios e realeza no antigo Oriente Próximo."
+        }
+      ],
+      "reflection": "Nomes que quase nunca recebem atenção podem preservar a memória de famílias inteiras. A Bíblia não registra apenas indivíduos destacados na linha da promessa. Reconhecer a história alheia ensina uma humildade que não depende de reduzir os outros para afirmar nossa identidade.",
+      "tension": "A linhagem de Jacó carrega a promessa específica, mas Esaú tem história, família e território. A organização material de Edom não substitui o propósito da aliança, nem autoriza desprezar seus habitantes.",
+      "learning": "É possível respeitar histórias e limites de outras pessoas sem abandonar a fidelidade a Deus. A genealogia testemunha a importância da memória e não serve de teste de mérito espiritual.",
+      "applications": [
+        "Leia os nomes com atenção, identificando os ramos familiares em vez de tentar descobrir significados secretos para cada nome.",
+        "Ao lidar com um conflito por recursos, procure um acordo justo que reconheça as necessidades e os limites reais de cada parte.",
+        "Acolha a história de pessoas de outras origens, sem generalizar sua conduta a partir da ancestralidade ou do lugar onde nasceram."
+      ],
+      "prayer": "Senhor, ensina-nos a reconhecer teu cuidado e a respeitar a dignidade do próximo. Dá-nos sabedoria para lidar com diferenças, buscar a paz e conservar a memória sem orgulho. Guarda-nos de usar tua Palavra para desprezar pessoas.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:36",
+        "edition": "ONBV",
+        "thesis": "A genealogia de Esaú preserva a memória de Edom como povo com história própria, respeitando sua relação com Israel sem confundir parentesco, poder político e promessa divina.",
+        "summary": "O narrador organiza os filhos e netos de Esaú segundo suas mães e relata sua mudança para Seir, motivada pela dificuldade de sustentar os rebanhos junto aos de Jacó. Registra as chefias edomitas, os ramos dos horeus moradores da região e a sucessão dos reis anterior à monarquia de Israel. A lista final vincula chefes, famílias e lugares, reconhecendo a existência histórica de um povo aparentado.",
+        "reading_method": "Leia por blocos, observando a mudança de nomes de pessoas para chefias familiares e depois reis. Retorne a Gênesis 25 para contextualizar as duas nações e compare Deuteronômio 2 para entender a instrução posterior dada a Israel.",
+        "movements": [
+          {
+            "title": "Família e separação",
+            "start": 1,
+            "end": 8,
+            "explanation": "O registro dos filhos situa os laços familiares e explica por que Esaú se estabelece em outra região."
+          },
+          {
+            "title": "Descendência edomita",
+            "start": 9,
+            "end": 19,
+            "explanation": "A ramificação dos descendentes é acompanhada da enumeração das respectivas chefias."
+          },
+          {
+            "title": "Horeus em Seir",
+            "start": 20,
+            "end": 30,
+            "explanation": "A genealogia menciona outros habitantes da região e registra suas próprias chefias familiares."
+          },
+          {
+            "title": "Sucessão dos reis",
+            "start": 31,
+            "end": 39,
+            "explanation": "A série de reinados é organizada pelas sucessões e suas indicações de origem ou cidade."
+          },
+          {
+            "title": "Chefias regionais",
+            "start": 40,
+            "end": 43,
+            "explanation": "A última lista associa famílias, nomes e lugares, concluindo a memória do povo de Edom."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 7,
+            "insight": "A razão dada para o afastamento é a insuficiência de recursos para os grandes rebanhos."
+          },
+          {
+            "verse": 20,
+            "insight": "A inclusão dos horeus mostra que o território já possui uma memória de outros habitantes."
+          },
+          {
+            "verse": 31,
+            "insight": "A comparação com Israel situa a realeza edomita sem indicar datas de cada reinado."
+          },
+          {
+            "verse": 43,
+            "insight": "O encerramento reúne a memória do ancestral com a distribuição das chefias no território."
+          }
+        ],
+        "biblical_theology": "As duas nações de Gênesis 25:23–26 dão contexto à genealogia. A separação por recursos ecoa Gênesis 13:5–9. Deuteronômio 2:4–6 reconhece os edomitas como parentes e a terra de Seir como herança concedida a Esaú. O cristão lê essas memórias reconhecendo que a história específica da aliança não legitima superioridade de nascimento. Romanos 12:17–21 orienta a prática da paz e do bem até diante de conflitos; a iniciativa divina não se torna privilégio para violentar o outro.",
+        "doctrines": [
+          {
+            "title": "Providência e limites",
+            "verse": 7,
+            "teaching": "A administração responsável dos recursos pode exigir decisões concretas de convivência, e a terra concedida a Esaú é reconhecida posteriormente como dádiva divina.",
+            "limit": "Não se deduz que toda prosperidade seja sinal de fé ou que todo conflito exija separação."
+          },
+          {
+            "title": "Dignidade humana e memória",
+            "verse": 20,
+            "teaching": "A preservação da história dos horeus e edomitas impede reduzir a narrativa bíblica exclusivamente aos nomes que aparecem na linhagem da aliança.",
+            "limit": "O registro não equivale a justificar todas as práticas ou governos desses povos."
+          },
+          {
+            "title": "Distinção entre aliança e salvação pessoal",
+            "verse": 19,
+            "teaching": "A história peculiar dos descendentes de Esaú pode ser reconhecida sem confundir o propósito histórico da promessa com o destino eterno de cada pessoa.",
+            "limit": "A genealogia não declara a condição espiritual individual dos membros de Edom."
+          }
+        ],
+        "interpretive_care": "Genealogias podem selecionar nomes, agrupar clãs e preservar formas diferentes de parentesco. Não invente datas, fronteiras atuais ou equivalências com povos modernos. Não transforme a memória de Amaleque ou dos edomitas em hostilidade étnica, nem use as relações de concubinato, poligamia ou servidão descritas como normas.",
+        "questions": [
+          "Por que o narrador dedica espaço à história de Esaú antes de retornar à família de Jacó?",
+          "Quais aspectos das listas distinguem parentesco de organização política?",
+          "Como a instrução dada em Deuteronômio 2 ajuda a pensar respeito aos limites do próximo?"
+        ],
+        "exercise": "Desenhe cinco quadros com os títulos dos blocos do capítulo e anote alguns nomes e vínculos que aparecem em cada um. Marque as repetições e as dúvidas sem preencher lacunas com suposições.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O narrador apresenta a descendência de Esaú e seu nome Edom.",
+            "interpretation": "A fórmula genealógica introduz uma história própria ligada ao irmão de Jacó; a narrativa sai do núcleo de Israel para reconhecer a formação de outro povo.",
+            "limit": "O nome não permite identificar povos modernos por simples associação sonora."
+          },
+          {
+            "verse": 2,
+            "observation": "São registradas Ada, filha de Elom, e Oolibama, descendente de Zibeão.",
+            "interpretation": "As conexões familiares com Canaã situam a descendência de Esaú em relações de parentesco anteriores à organização territorial de Edom.",
+            "limit": "A menção de casamentos não prescreve poligamia nem exclusão étnica."
+          },
+          {
+            "verse": 3,
+            "observation": "Basemate é apresentada como filha de Ismael e irmã de Nebaiote.",
+            "interpretation": "A genealogia aproxima duas ramificações da família abraâmica e conserva a identidade da mãe para situar seus descendentes.",
+            "limit": "Os nomes das esposas em outros relatos exigem cuidado; o verso não resolve todas as correspondências."
+          },
+          {
+            "verse": 4,
+            "observation": "Elifaz nasce de Ada e Reuel de Basemate; cada filho é identificado por sua mãe.",
+            "interpretation": "A organização pelos vínculos maternos permite acompanhar os grupos que reaparecem nas listas seguintes.",
+            "limit": "Não deduza distinções morais entre filhos a partir da origem materna."
+          },
+          {
+            "verse": 5,
+            "observation": "Oolibama tem Jeús, Jalão e Corá; os filhos de Esaú nasceram em Canaã.",
+            "interpretation": "A indicação geográfica estabelece o ponto de partida da família, antes do deslocamento para Seir.",
+            "limit": "A lista não informa a data de cada nascimento."
+          },
+          {
+            "verse": 6,
+            "observation": "Esaú reúne família, pessoas da casa, animais e bens e parte para outra região.",
+            "interpretation": "O deslocamento envolve uma unidade doméstica ampla, cuja subsistência e identidade não desaparecem com a separação dos irmãos.",
+            "limit": "A relação entre os integrantes da casa não deve ser idealizada como igualdade jurídica moderna."
+          },
+          {
+            "verse": 7,
+            "observation": "A abundância de animais impede que os dois irmãos sejam sustentados pela mesma região.",
+            "interpretation": "A pressão sobre recursos explica a separação, em paralelo com Abrão e Ló; limites materiais podem exigir espaço e organização distintos.",
+            "limit": "O relato não ensina que riqueza mede o favor divino."
+          },
+          {
+            "verse": 8,
+            "observation": "Esaú se estabelece no monte Seir e é novamente identificado como Edom.",
+            "interpretation": "O território dá nova moldura à genealogia, associando o ancestral ao povo que ali se forma.",
+            "limit": "Não autoriza reivindicar qualquer território contemporâneo pela genealogia."
+          },
+          {
+            "verse": 9,
+            "observation": "A lista recomeça com Esaú identificado como ancestral dos edomitas em Seir.",
+            "interpretation": "O marcador reorganiza a narrativa em torno do povo instalado naquele lugar; segue uma apresentação geracional mais detalhada.",
+            "limit": "Não informa quantas gerações transcorreram até cada grupo."
+          },
+          {
+            "verse": 10,
+            "observation": "Elifaz e Reuel são novamente identificados com suas respectivas mães.",
+            "interpretation": "A repetição serve de chave de organização para as listas de descendentes que se seguem.",
+            "limit": "A repetição não significa novos nascimentos."
+          },
+          {
+            "verse": 11,
+            "observation": "Cinco filhos de Elifaz são nomeados: Temã, Omar, Zefô, Gaetã e Quenaz.",
+            "interpretation": "A enumeração mostra a ramificação de uma família, preparando a passagem de nomes pessoais para chefias familiares.",
+            "limit": "Não há base aqui para definir caráter ou feitos de cada pessoa."
+          },
+          {
+            "verse": 12,
+            "observation": "Timna, concubina de Elifaz, é mãe de Amaleque, incluído na linhagem de Ada.",
+            "interpretation": "A recordação de Timna impede reduzir a origem de Amaleque apenas à figura paterna e registra uma relação familiar socialmente desigual.",
+            "limit": "O texto não informa seu consentimento nem legitima a condição de concubina."
+          },
+          {
+            "verse": 13,
+            "observation": "Quatro descendentes de Reuel são listados como pertencentes à linha de Basemate.",
+            "interpretation": "O ramo de Reuel é apresentado ao lado do de Elifaz, compondo a imagem plural da descendência de Esaú.",
+            "limit": "Não atribua status inferior a um ramo por ser mencionado depois."
+          },
+          {
+            "verse": 14,
+            "observation": "Os três filhos de Oolibama aparecem com a identificação de sua ancestralidade.",
+            "interpretation": "A descrição de Aná e Zibeão remete aos vínculos familiares que voltam nas listas de Seir.",
+            "limit": "A expressão filho ou neto traduz uma questão de parentesco; não fixa toda a cadeia cronológica."
+          },
+          {
+            "verse": 15,
+            "observation": "A enumeração passa dos filhos de Elifaz às chefias de grupos familiares.",
+            "interpretation": "Os nomes antes apresentados em relação de descendência passam a ter papel na descrição da organização social edomita.",
+            "limit": "Chefia familiar antiga não equivale necessariamente a cargo público moderno."
+          },
+          {
+            "verse": 16,
+            "observation": "Corá, Gaetã e Amaleque completam a relação de chefes ligados a Elifaz.",
+            "interpretation": "A lista preserva inclusive Corá, que não aparece entre os cinco nomes do verso 11; isso exige reconhecer a forma própria de cada enumeração.",
+            "limit": "Não resolva a repetição de Corá por conjectura apresentada como fato."
+          },
+          {
+            "verse": 17,
+            "observation": "Naate, Zaerá, Samá e Mizá são apresentados entre os grupos ligados a Reuel.",
+            "interpretation": "A linhagem de Basemate torna-se parte da memória coletiva de Edom, com nomes recuperados do verso 13.",
+            "limit": "A variação de grafia entre Zerá e Zaerá não basta para datar as listas."
+          },
+          {
+            "verse": 18,
+            "observation": "Jeús, Jalão e Corá são identificados como chefes ligados a Oolibama.",
+            "interpretation": "A chefia não aparece apenas na linhagem do primogênito Elifaz; o capítulo mantém os demais vínculos familiares.",
+            "limit": "Não confunda homônimos sem outra evidência textual."
+          },
+          {
+            "verse": 19,
+            "observation": "A primeira sequência termina com a identificação dos descendentes de Esaú e suas chefias.",
+            "interpretation": "O fechamento reafirma a unidade da genealogia, embora a descendência se distribua em vários grupos.",
+            "limit": "Não transforma todas as pessoas de Edom em um grupo social homogêneo."
+          },
+          {
+            "verse": 20,
+            "observation": "A lista passa a Seir, o horeu, e registra moradores daquela terra.",
+            "interpretation": "A mudança amplia o quadro: a história da região inclui habitantes identificados separadamente de Esaú.",
+            "limit": "O texto não descreve aqui todas as relações políticas entre os grupos."
+          },
+          {
+            "verse": 21,
+            "observation": "Disom, Ézer e Disã completam a lista de chefes horeus.",
+            "interpretation": "Sua inclusão reconhece a existência de uma organização própria na terra que o capítulo chama Edom.",
+            "limit": "Não conclua que todo chefe tenha exercido a mesma função."
+          },
+          {
+            "verse": 22,
+            "observation": "Lotã tem os filhos Hori e Hemã, e sua irmã Timna é lembrada.",
+            "interpretation": "A referência a uma mulher dentro da lista permite perceber vínculos familiares que transcendem a sucessão masculina.",
+            "limit": "O verso não narra os acontecimentos da vida de Timna."
+          },
+          {
+            "verse": 23,
+            "observation": "Cinco filhos de Sobal são registrados na genealogia dos horeus.",
+            "interpretation": "Cada ramo contribui para a memória de uma população que o texto não reduz aos descendentes diretos de Esaú.",
+            "limit": "Não converta os nomes em códigos espirituais ocultos."
+          },
+          {
+            "verse": 24,
+            "observation": "Aná é lembrado por uma descoberta enquanto cuidava dos jumentos de Zibeão.",
+            "interpretation": "A nota singular insere o trabalho cotidiano numa genealogia, conservando uma recordação que não se restringe a títulos de governo.",
+            "limit": "A ONBV menciona fontes quentes; não determine o local ou sentido original com certeza indevida."
+          },
+          {
+            "verse": 25,
+            "observation": "Disom e Oolibama aparecem como filhos de Aná, sendo ela expressamente identificada como filha.",
+            "interpretation": "A presença de Oolibama ao lado de Disom ilumina as redes de parentesco que a narrativa já começou a registrar.",
+            "limit": "Nomes repetidos devem ser cotejados antes de identificar pessoas."
+          },
+          {
+            "verse": 26,
+            "observation": "Quatro filhos de Disom são nomeados na lista da descendência de Seir.",
+            "interpretation": "A enumeração continua em escala familiar, preservando a identidade de um dos ramos dos horeus.",
+            "limit": "A lista não fornece detalhes biográficos desses filhos."
+          },
+          {
+            "verse": 27,
+            "observation": "Bilã, Zaavã e Acã são os filhos de Ézer mencionados.",
+            "interpretation": "O ramo de Ézer ocupa um lugar próprio entre as descendências de Seir, sem avaliação moral dos indivíduos.",
+            "limit": "Não extraia profecias particulares das semelhanças entre nomes."
+          },
+          {
+            "verse": 28,
+            "observation": "Disã é identificado como pai de Uz e Arã.",
+            "interpretation": "O registro fecha a sequência de descendências horeias com dois nomes, antes da lista resumida de chefias.",
+            "limit": "Os nomes não estabelecem por si sós localização de outras narrativas bíblicas."
+          },
+          {
+            "verse": 29,
+            "observation": "Quatro chefes horeus são novamente nomeados: Lotã, Sobal, Zibeão e Aná.",
+            "interpretation": "A passagem da genealogia detalhada ao resumo de chefes destaca o modo de agrupar a população regional.",
+            "limit": "Não presuma que a lista anterior se esgote nessa função."
+          },
+          {
+            "verse": 30,
+            "observation": "Disom, Ézer e Disã completam as chefias de Seir segundo a divisão tribal.",
+            "interpretation": "O encerramento retoma os sete nomes da abertura da seção, ligando grupos familiares a uma região concreta.",
+            "limit": "O termo tribo descreve a organização antiga, não uma teoria de raça."
+          },
+          {
+            "verse": 31,
+            "observation": "O texto passa a listar reis de Edom anteriores à realeza israelita.",
+            "interpretation": "A comparação indica que a monarquia edomita antecedeu a israelita; não confunde posição política temporal com eleição espiritual.",
+            "limit": "O verso não fornece data absoluta para os reinados nem comprova a data de redação sozinho."
+          },
+          {
+            "verse": 32,
+            "observation": "Belá, filho de Beor, é o primeiro rei enumerado, associado à cidade de Dinabá.",
+            "interpretation": "A pessoa do rei é registrada junto a uma cidade, trazendo a geografia política para o relato.",
+            "limit": "Primeiro da lista não significa certamente primeiro rei de toda a história."
+          },
+          {
+            "verse": 33,
+            "observation": "Depois da morte de Belá, Jobabe de Bozra ocupa seu lugar.",
+            "interpretation": "A fórmula de sucessão passa a organizar a seção por reinados, e não simplesmente por filiação como nas listas anteriores.",
+            "limit": "Não esclarece o mecanismo pelo qual Jobabe chegou ao poder."
+          },
+          {
+            "verse": 34,
+            "observation": "Husã da terra dos temanitas sucede Jobabe após sua morte.",
+            "interpretation": "A diversidade de origens dos governantes indicadas no registro amplia o mapa interno de Edom.",
+            "limit": "Não há afirmação de que Husã tenha sido filho de Jobabe."
+          },
+          {
+            "verse": 35,
+            "observation": "Hadade, de Avite, é apresentado como sucessor e associado a um confronto com os midianitas em Moabe.",
+            "interpretation": "O comentário histórico insere o rei em relações entre povos vizinhos, dando uma indicação do alcance regional do reino.",
+            "limit": "O relato da vitória não constitui aprovação divina da violência nem manual de ação."
+          },
+          {
+            "verse": 36,
+            "observation": "Samlá de Masreca assume depois da morte de Hadade.",
+            "interpretation": "Ao retornar à fórmula breve de sucessão, a lista preserva a transição sem descrever o governo de Samlá.",
+            "limit": "Não se pode avaliar seu reinado pelo silêncio do texto."
+          },
+          {
+            "verse": 37,
+            "observation": "Saul, de Reobote próxima ao Eufrates na ONBV, sucede Samlá.",
+            "interpretation": "O registro associa outro rei a uma referência geográfica, mostrando a importância dos lugares na memória dessa sucessão.",
+            "limit": "Não o confunda com o rei Saul de Israel nem determine fronteiras por essa indicação isolada."
+          },
+          {
+            "verse": 38,
+            "observation": "Baal-Hanã, filho de Acbor, passa a reinar depois de Saul.",
+            "interpretation": "A identificação pelo nome paterno distingue esse rei na sequência, sem atribuir ao nome uma avaliação religiosa explícita.",
+            "limit": "Não deduza sua crença ou conduta de seu nome."
+          },
+          {
+            "verse": 39,
+            "observation": "Hadar sucede Baal-Hanã; Meetabel, sua mulher, também tem sua ascendência registrada.",
+            "interpretation": "A nota sobre Meetabel preserva informação familiar dentro da seção régia e amplia a memória para além dos governantes masculinos.",
+            "limit": "A lista não fornece duração do reinado ou circunstâncias da união."
+          },
+          {
+            "verse": 40,
+            "observation": "A última relação organiza chefes de Esaú por famílias, lugares e nomes.",
+            "interpretation": "O capítulo retorna da sucessão régia à estrutura local, reunindo pessoas ou grupos com a memória de seus lugares.",
+            "limit": "Não se sabe, em cada caso, se o nome designa apenas pessoa, clã ou local."
+          },
+          {
+            "verse": 41,
+            "observation": "Oolibama, Elá e Pinom continuam a lista dos chefes.",
+            "interpretation": "Os nomes contribuem para um inventário da organização edomita, inclusive com nome já encontrado em outras relações.",
+            "limit": "A recorrência de Oolibama não prova identidade individual aqui."
+          },
+          {
+            "verse": 42,
+            "observation": "Quenaz, Temã e Mibzar são enumerados na parte final da lista.",
+            "interpretation": "Quenaz e Temã retomam nomes anteriores e Mibzar acrescenta outro à enumeração; a repetição conecta níveis da memória regional sem explicá-los inteiramente.",
+            "limit": "Não reconstrua linhagens ausentes com base apenas nos nomes."
+          },
+          {
+            "verse": 43,
+            "observation": "Magdiel e Irã encerram os chefes distribuídos na terra ocupada pelos edomitas.",
+            "interpretation": "O fechamento reúne descendência e território: a família de Esaú aparece como povo organizado, completando a apresentação que antecede a história de José.",
+            "limit": "Não converta o registro ancestral em autorização para hostilidade entre povos atuais."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 1,
+    "chapter_number": 37,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco tradicionalmente associado a Moisés; este capítulo não identifica seu redator.",
+        "audience": "Israel recebe a memória da formação de sua família e de sua ligação posterior com o Egito; a Igreja lê o episódio no conjunto da história da redenção.",
+        "genre": "Narrativa patriarcal de crise familiar, sonhos e deslocamento forçado.",
+        "setting": "A família de Jacó habita Canaã. O pastoreio leva os irmãos a Siquém e Dotã, e a passagem de uma caravana desloca José para o Egito. A tensão doméstica assume consequências intergeracionais."
+      },
+      "exegesis": {
+        "structure": "1–4: família e favoritismo; 5–11: sonhos e inveja; 12–17: missão de José; 18–30: agressão e venda; 31–36: engano, luto e chegada ao Egito.",
+        "terms": [
+          {
+            "term": "Túnica",
+            "explanation": "Presente distintivo que a ONBV descreve como longo e colorido; sua função narrativa é tornar visível o favoritismo e, depois, servir de falsa evidência."
+          },
+          {
+            "term": "Sonhos",
+            "explanation": "Imagens simbólicas cuja interpretação surge no diálogo familiar e cujo alcance depende da continuação do relato."
+          },
+          {
+            "term": "Dotã",
+            "explanation": "Destino de pastoreio indicado pelo informante a José, onde ocorre a crise decisiva da viagem."
+          },
+          {
+            "term": "Ismaelitas e Midiã",
+            "explanation": "Designações presentes na narrativa da venda e revenda de José (versos 28 e 36). O capítulo não explica em detalhe sua relação comercial, e a ONBV identifica os irmãos como vendedores no verso 28."
+          }
+        ]
+      },
+      "theology": "A soberania de Deus não converte o pecado humano em obediência. A continuação do relato reconhecerá um propósito de preservação da vida em meio ao mal praticado pelos irmãos. Na perspectiva arminiana, a providência graciosa coexiste com a responsabilidade real das pessoas, não exigindo que se atribua a Deus sua maldade.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 45,
+          "start": 4,
+          "end": 8,
+          "explanation": "José identifica explicitamente a venda pelos irmãos e interpreta sua presença no Egito como meio divino de preservar vidas na fome."
+        },
+        {
+          "book_id": 1,
+          "chapter": 50,
+          "start": 15,
+          "end": 21,
+          "explanation": "José distingue a intenção má dos irmãos da ação benéfica de Deus e renuncia à vingança; o relato confirma o pecado cometido."
+        },
+        {
+          "book_id": 44,
+          "chapter": 7,
+          "start": 9,
+          "end": 10,
+          "explanation": "Estêvão recorda a inveja e a escravização de José em contraste com a presença e o auxílio de Deus."
+        },
+        {
+          "book_id": 59,
+          "chapter": 3,
+          "start": 14,
+          "end": 18,
+          "explanation": "Tiago distingue inveja e ambição egoísta da sabedoria divina, misericordiosa e orientada para a paz."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP sobre Gênesis 37 para aprofundar costumes familiares, luto, pastoreio e comércio no antigo Oriente Próximo."
+        }
+      ],
+      "reflection": "Uma família pode conservar aparências enquanto tolera preferências, rivalidades, mentiras e agressões. O relato exige levar a dor de José e de Jacó a sério. A esperança de redenção é distinta de justificar a violência ou esperar passivamente por transformação.",
+      "tension": "Os sonhos sugerem uma inversão futura, mas José perde sua liberdade e Jacó acredita que ele morreu. A leitura precisa acolher essa tensão sem antecipar o bem futuro como desculpa para o mal presente.",
+      "learning": "A inveja precisa ser enfrentada antes que se converta em ação contra o próximo. A graça de Deus não dispensa responsabilidade, proteção das vítimas, busca da verdade e reparação das injustiças.",
+      "applications": [
+        "Examine se há preferências ou comparações que alimentam competição em sua família, e procure cultivar respeito concreto por cada pessoa.",
+        "Quando houver violência ou ameaça, priorize a segurança, procure apoio confiável e autoridades competentes; não imponha silêncio ou contato com o agressor.",
+        "Em situação de luto, ofereça escuta paciente e ajuda prática sem exigir que a pessoa explique sua perda ou demonstre alegria."
+      ],
+      "prayer": "Deus justo e misericordioso, liberta-nos da inveja, da mentira e da indiferença. Dá-nos coragem para proteger quem sofre, reconhecer nossos erros e agir com verdade. Sustenta quem enfrenta perdas e ensina-nos a confiar em ti sem minimizar nenhuma injustiça.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:37",
+        "edition": "ONBV",
+        "thesis": "O relato da venda de José expõe as consequências da inveja e da violência familiar, lançando as bases para compreender a providência divina sem confundi-la com a maldade humana.",
+        "summary": "José, filho favorecido de Jacó, relata sonhos que intensificam a rivalidade familiar. Enviado para visitar os irmãos, ele os encontra perto de Dotã, onde estes planejam matá-lo. Rúben tenta impedir a morte; por sugestão de Judá, José acaba vendido e levado para o Egito. Os irmãos usam a túnica para enganar Jacó, que vive um luto intenso. O capítulo termina revelando ao leitor que José continua vivo, agora vendido a Potifar.",
+        "reading_method": "Leia cuidadosamente as reações de Jacó e dos irmãos, distinguindo acontecimentos, intenções declaradas e interpretações dos sonhos. Observe o contraste de informação entre Jacó e o leitor no final.",
+        "movements": [
+          {
+            "title": "Favoritismo e tensão",
+            "start": 1,
+            "end": 4,
+            "explanation": "A família de Jacó é apresentada com a desigualdade de tratamento que alimenta conflitos entre os filhos."
+          },
+          {
+            "title": "Sonhos e inveja",
+            "start": 5,
+            "end": 11,
+            "explanation": "Os dois sonhos e as diferentes reações familiares anunciam uma tensão que será desenvolvida ao longo da história."
+          },
+          {
+            "title": "A busca pelos irmãos",
+            "start": 12,
+            "end": 17,
+            "explanation": "A missão de José passa de Hebrom a Siquém e Dotã, onde ele finalmente encontra os irmãos."
+          },
+          {
+            "title": "Violência e venda",
+            "start": 18,
+            "end": 30,
+            "explanation": "O plano de homicídio dá lugar à agressão, à prisão no poço e à venda, enquanto Rúben não consegue efetivar seu resgate."
+          },
+          {
+            "title": "Engano e luto",
+            "start": 31,
+            "end": 36,
+            "explanation": "A túnica manchada oculta a verdade de Jacó, enquanto o leitor sabe que José foi levado ao Egito."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "O ódio dos irmãos é anterior aos sonhos e surge no contexto da preferência paterna."
+          },
+          {
+            "verse": 11,
+            "insight": "Jacó e os filhos respondem de maneira diferente ao significado ainda incerto dos sonhos."
+          },
+          {
+            "verse": 22,
+            "insight": "O narrador revela a intenção de Rúben, mas não diz que sua estratégia oferecia segurança ao jovem."
+          },
+          {
+            "verse": 27,
+            "insight": "A linguagem do parentesco em Judá não impede a objetificação violenta de José."
+          },
+          {
+            "verse": 36,
+            "insight": "A informação sobre José vivo contrasta com a convicção equivocada de Jacó."
+          }
+        ],
+        "biblical_theology": "Gênesis 45:4–8 e 50:15–21 permitirão interpretar a presença de José no Egito como ocasião de preservação da vida, sem apagar a autoria humana da injustiça. Atos 7:9–10 recorda essa tensão entre inveja e presença divina. A teologia cristã clássica distingue providência e responsabilidade, e a leitura pentecostal arminiana enfatiza que a resposta humana à graça é real. Tiago 3:14–18 aponta para a sabedoria pacífica em oposição à rivalidade egoísta.",
+        "doctrines": [
+          {
+            "title": "Responsabilidade humana",
+            "verse": 18,
+            "teaching": "O ódio não determina fatalmente o homicídio: a deliberação dos irmãos revela sua responsabilidade moral pelas escolhas que praticam.",
+            "limit": "Não se atribui culpa à vítima por provocar a violência sofrida."
+          },
+          {
+            "title": "Providência",
+            "verse": 36,
+            "teaching": "A chegada de José ao Egito abre a continuação de uma história na qual Deus agirá para preservar vidas, apesar da intenção má dos irmãos.",
+            "limit": "Não se promete que toda violência produzirá benefício visível nem se exime o agressor."
+          },
+          {
+            "title": "Verdade e misericórdia",
+            "verse": 32,
+            "teaching": "A cumplicidade na mentira agrava o dano à família; amar o próximo requer verdade, proteção e reconhecimento da injustiça.",
+            "limit": "Perdão não exige reconciliação imediata ou abandono da busca de justiça."
+          }
+        ],
+        "interpretive_care": "Os sonhos não são receita de ascensão pessoal; o significado depende da narrativa. A referência à mãe no verso 10 é parte da pergunta de Jacó, embora Gênesis 35 já tenha narrado a morte de Raquel. A identificação dos comerciantes tem nuances entre versões, sem modificar a responsabilidade explicitada na ONBV. Não use providência para culpabilizar a vítima, justificar comércio de pessoas ou impor convivência insegura.",
+        "questions": [
+          "Em que momentos a família poderia ter interrompido a hostilidade antes da violência?",
+          "Como o capítulo mostra a diferença entre intenção declarada, ação efetiva e suas consequências?",
+          "Como distinguimos confiança na providência de aceitação passiva de uma injustiça?"
+        ],
+        "exercise": "Faça duas colunas: o que cada personagem sabia e o que somente o leitor sabe. Depois identifique uma atitude concreta que favoreça verdade e segurança em suas relações, sem expor situações pessoais de terceiros.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jacó habita Canaã, terra onde Isaque viveu como estrangeiro.",
+            "interpretation": "O cenário retoma a promessa territorial, embora a família ainda não exerça domínio sobre a terra.",
+            "limit": "A referência não legitima disputas territoriais modernas."
+          },
+          {
+            "verse": 2,
+            "observation": "O relato familiar passa a José, jovem pastor de dezessete anos, que relata ao pai notícias negativas dos irmãos.",
+            "interpretation": "A narrativa situa o jovem na convivência cotidiana de uma família complexa, sem esclarecer todos os motivos dos relatos.",
+            "limit": "Não sabemos se José exagerou ou se apenas informou fatos."
+          },
+          {
+            "verse": 3,
+            "observation": "Israel favorece José e oferece a ele uma túnica singular.",
+            "interpretation": "O presente torna visível uma distinção afetiva que compromete as relações entre os filhos.",
+            "limit": "O texto descreve o favoritismo sem instituí-lo como virtude."
+          },
+          {
+            "verse": 4,
+            "observation": "Os irmãos percebem a preferência do pai, odeiam José e perdem a cordialidade.",
+            "interpretation": "A hostilidade passa do sentimento à incapacidade de manter relações pacíficas; o favoritismo não justifica a resposta dos irmãos.",
+            "limit": "Não se deve responsabilizar José pelo ódio que sofre."
+          },
+          {
+            "verse": 5,
+            "observation": "O primeiro sonho narrado torna ainda maior a aversão dos irmãos.",
+            "interpretation": "A comunicação do sonho coloca em evidência uma tensão que já existia antes dessa experiência.",
+            "limit": "Não se pode inferir que todo sonho seja mensagem divina."
+          },
+          {
+            "verse": 6,
+            "observation": "José pede aos irmãos que escutem o sonho que teve.",
+            "interpretation": "O pedido introduz uma narrativa simbólica que será interpretada pelos próprios ouvintes.",
+            "limit": "O texto não revela em detalhe o tom empregado por José."
+          },
+          {
+            "verse": 7,
+            "observation": "O sonho reúne feixes de trigo que se curvam diante do feixe de José.",
+            "interpretation": "Uma imagem da economia familiar anuncia inversão de posição, cujos contornos somente a história posterior esclarecerá.",
+            "limit": "Não é autorização para buscar posição superior a outros."
+          },
+          {
+            "verse": 8,
+            "observation": "Os irmãos interpretam o sonho como anúncio de governo e passam a odiá-lo mais.",
+            "interpretation": "A reação expõe sua resistência à possibilidade de perder precedência diante do irmão mais novo.",
+            "limit": "A interpretação dos ouvintes não lhes dá razão para odiar."
+          },
+          {
+            "verse": 9,
+            "observation": "José conta novo sonho, agora com astros inclinados diante dele.",
+            "interpretation": "A repetição amplia o campo simbólico da subordinação para a esfera familiar, tornando a tensão mais aguda.",
+            "limit": "Não cabe usar o episódio como técnica de prever o futuro."
+          },
+          {
+            "verse": 10,
+            "observation": "Jacó repreende José e pergunta se toda a família se inclinaria diante dele.",
+            "interpretation": "O espanto paterno mostra a estranheza do símbolo; nem mesmo o favorito recebe aprovação imediata.",
+            "limit": "A menção da mãe exige cautela, pois Raquel já morreu na narrativa."
+          },
+          {
+            "verse": 11,
+            "observation": "Os irmãos invejam José, enquanto Jacó conserva a questão em reflexão.",
+            "interpretation": "A diferença de reações contrasta a rivalidade destrutiva com a disposição de considerar algo ainda não compreendido.",
+            "limit": "Meditar no sonho não equivale a confirmar seu significado."
+          },
+          {
+            "verse": 12,
+            "observation": "Os irmãos levam os rebanhos a uma região próxima de Siquém.",
+            "interpretation": "O deslocamento liga a nova crise à geografia familiar e cria distância da proteção imediata do pai.",
+            "limit": "A viagem por si só não indica intenção criminosa."
+          },
+          {
+            "verse": 13,
+            "observation": "Israel manda José encontrar os irmãos e recebe prontidão na resposta.",
+            "interpretation": "O jovem se dispõe a cumprir uma tarefa familiar, apesar da hostilidade já descrita na narrativa.",
+            "limit": "Obediência não exige exposição consciente ao risco de abuso."
+          },
+          {
+            "verse": 14,
+            "observation": "O pai solicita informações sobre filhos e rebanhos; José segue de Hebrom a Siquém.",
+            "interpretation": "A missão busca verificar o bem-estar da família e dos animais, não executar um plano de ascensão pessoal.",
+            "limit": "O texto não permite supor que o pai soubesse da trama dos irmãos ou pudesse prevê-la."
+          },
+          {
+            "verse": 15,
+            "observation": "Um homem encontra José desorientado nos campos e pergunta o que procura.",
+            "interpretation": "A ajuda de um estranho permite a continuidade de uma missão que poderia ter terminado ali.",
+            "limit": "O narrador não identifica o homem como anjo."
+          },
+          {
+            "verse": 16,
+            "observation": "José explica que procura os irmãos e pede orientação sobre o local do pastoreio.",
+            "interpretation": "Seu objetivo declarado é encontrar a família; a pergunta mostra dependência de informação alheia.",
+            "limit": "A intenção não autoriza inferir que José conhecia o perigo."
+          },
+          {
+            "verse": 17,
+            "observation": "O homem indica Dotã, e José segue até encontrar os irmãos.",
+            "interpretation": "A transição geográfica conduz a uma reunião cujo desfecho contrasta com o propósito original da viagem.",
+            "limit": "Não se afirma que o informante conhecesse a trama."
+          },
+          {
+            "verse": 18,
+            "observation": "Os irmãos veem José à distância e planejam sua morte antes da chegada.",
+            "interpretation": "A hostilidade acumulada converte-se em decisão compartilhada de violência premeditada, ainda sem ação da vítima.",
+            "limit": "Nenhum conflito familiar torna legítima essa decisão."
+          },
+          {
+            "verse": 19,
+            "observation": "Os irmãos designam José de modo depreciativo como o sonhador.",
+            "interpretation": "A alcunha reduz a pessoa a algo que desperta ressentimento e prepara o discurso coletivo de agressão.",
+            "limit": "Um apelido isolado não prova intenção violenta em todo contexto."
+          },
+          {
+            "verse": 20,
+            "observation": "O plano prevê matar José, ocultar o corpo e inventar ataque de animal.",
+            "interpretation": "A trama pretende destruir tanto a vida do jovem quanto a possibilidade anunciada pelos sonhos, associando violência e mentira.",
+            "limit": "O relato denuncia o mal, sem oferecer um modelo de conduta."
+          },
+          {
+            "verse": 21,
+            "observation": "Rúben ouve a proposta e procura impedir a morte do irmão.",
+            "interpretation": "A oposição rompe a unanimidade aparente, revelando que ainda havia possibilidade concreta de agir de outra forma.",
+            "limit": "Sua intervenção inicial não demonstra que já houvesse proteção suficiente."
+          },
+          {
+            "verse": 22,
+            "observation": "Rúben propõe que não matem o jovem, pretendendo devolvê-lo depois ao pai.",
+            "interpretation": "O narrador explicita sua intenção de salvar José, embora sua estratégia deixe o rapaz em situação vulnerável.",
+            "limit": "Boa intenção não transforma confinamento violento em cuidado adequado."
+          },
+          {
+            "verse": 23,
+            "observation": "Os irmãos arrancam de José a túnica que distinguia sua posição.",
+            "interpretation": "O gesto atinge sua dignidade e o sinal material do favoritismo, sem resolver de modo justo o problema familiar.",
+            "limit": "A roupa e a preferência paterna não justificam a agressão."
+          },
+          {
+            "verse": 24,
+            "observation": "José é agarrado e lançado em um poço sem água.",
+            "interpretation": "A narrativa passa da ameaça à violência efetiva, colocando José em situação de desamparo físico e social.",
+            "limit": "O sofrimento não é prova de culpa pessoal nem método legítimo de educação."
+          },
+          {
+            "verse": 25,
+            "observation": "Enquanto comem, os irmãos avistam uma caravana que segue para o Egito.",
+            "interpretation": "O contraste entre a refeição e o abandono revela indiferença; a rota comercial prepara a mudança do destino de José.",
+            "limit": "A atividade comercial mencionada não torna legítimo comercializar pessoas."
+          },
+          {
+            "verse": 26,
+            "observation": "Judá questiona a vantagem de matar o irmão e ocultar sua morte.",
+            "interpretation": "Seu argumento desloca a decisão coletiva em relação ao homicídio, sem ainda reconhecer plenamente o direito de José à liberdade.",
+            "limit": "Evitar uma morte não torna justo qualquer procedimento alternativo."
+          },
+          {
+            "verse": 27,
+            "observation": "Judá sugere a venda do irmão, e os demais concordam.",
+            "interpretation": "A invocação do parentesco contrasta com a transformação do próprio irmão em mercadoria, revelando grave incoerência moral.",
+            "limit": "A venda de pessoas não é gesto de misericórdia."
+          },
+          {
+            "verse": 28,
+            "observation": "José é retirado do poço, vendido por vinte moedas e levado rumo ao Egito.",
+            "interpretation": "O relato da ONBV atribui aos irmãos a venda, consumando a perda forçada da liberdade de José.",
+            "limit": "Não se deve justificar tráfico humano por resultados posteriores."
+          },
+          {
+            "verse": 29,
+            "observation": "Rúben retorna, descobre o poço vazio e rasga as roupas em aflição.",
+            "interpretation": "O gesto expressa consternação diante do fracasso de seu plano de resgate, cujo cumprimento dependia de voltar ao local.",
+            "limit": "O texto não especifica tudo o que ocorreu durante sua ausência."
+          },
+          {
+            "verse": 30,
+            "observation": "Rúben comunica a ausência de José e pergunta para onde poderá ir.",
+            "interpretation": "Sua crise manifesta a gravidade das consequências pessoais e familiares da ação dos irmãos.",
+            "limit": "O verso não informa todas as medidas que ele tomou depois."
+          },
+          {
+            "verse": 31,
+            "observation": "Os irmãos mancham a túnica de José com sangue de bode.",
+            "interpretation": "O objeto ligado à preferência paterna converte-se em instrumento de engano para ocultar a violência cometida.",
+            "limit": "O artifício é descrito, não aprovado como expediente moral."
+          },
+          {
+            "verse": 32,
+            "observation": "A túnica ensanguentada chega ao pai acompanhada de uma pergunta sobre sua identidade.",
+            "interpretation": "A comunicação manipula a percepção de Jacó sem declarar diretamente o que realmente ocorreu com o filho.",
+            "limit": "Uma mentira por implicação não se torna honesta por evitar afirmação direta."
+          },
+          {
+            "verse": 33,
+            "observation": "Jacó reconhece a túnica e conclui que o filho foi morto por animal.",
+            "interpretation": "A conclusão decorre de evidência deliberadamente enganosa, produzindo uma dor profunda fundada em informação falsa.",
+            "limit": "Seu equívoco não demonstra falta de discernimento espiritual."
+          },
+          {
+            "verse": 34,
+            "observation": "Jacó rasga suas roupas, veste pano de saco e lamenta por muitos dias.",
+            "interpretation": "Os gestos externalizam o luto real de quem acredita ter perdido um filho, mesmo sem conhecer os fatos.",
+            "limit": "O sofrimento não deve ser medido pela duração ou intensidade dos ritos."
+          },
+          {
+            "verse": 35,
+            "observation": "O pai rejeita o consolo da família e declara que chorará até morrer.",
+            "interpretation": "O relato preserva a intensidade de sua dor, agravada pelo segredo dos envolvidos, sem apressar sua recuperação.",
+            "limit": "Não cabe transformar o lamento em diagnóstico ou censura espiritual."
+          },
+          {
+            "verse": 36,
+            "observation": "José é vendido no Egito a Potifar, oficial do faraó.",
+            "interpretation": "O leitor recebe uma informação que Jacó desconhece: José permanece vivo e sua história prosseguirá sob novas circunstâncias.",
+            "limit": "O novo cenário não torna justa a perda de liberdade."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 20,
+    "study": {
+      "literary_context": {
+        "author": "O título não numerado da ONBV atribui o poema a Davi; não identifica a batalha nem a data.",
+        "audience": "Israel, reunido em intercessão pelo rei, em perspectiva comunitária.",
+        "genre": "Salmo real de súplica e confiança.",
+        "setting": "A menção ao rei, a Sião, aos sacrifícios e aos carros situa o poema na experiência do culto e da ameaça militar israelita."
+      },
+      "exegesis": {
+        "structure": "1–5: pedidos em favor do rei; 6–8: certeza de socorro e contraste entre confianças; 9: súplica final.",
+        "terms": [
+          {
+            "term": "Nome",
+            "explanation": "A identidade e a autoridade do Senhor fundamentam a confiança da comunidade, não a pronúncia de uma fórmula."
+          },
+          {
+            "term": "Escolhido",
+            "explanation": "O rei é mencionado como escolhido do Senhor, numa relação de responsabilidade diante da aliança."
+          },
+          {
+            "term": "Carros e cavalos",
+            "explanation": "Recursos militares que ilustram o contraste entre capacidade humana e dependência de Deus."
+          }
+        ]
+      },
+      "theology": "O povo ora por seu rei, confessa a autoridade do Senhor e espera socorro divino. A fé não transforma o poder humano em garantia final. Na leitura cristã, o reino do Messias ilumina a esperança sem tornar todo governante um escolhido equivalente.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 2,
+          "start": 6,
+          "end": 8,
+          "explanation": "O Rei estabelecido em Sião no Salmo 2 oferece contexto para a linguagem da eleição real e sua leitura messiânica."
+        },
+        {
+          "book_id": 9,
+          "chapter": 17,
+          "start": 45,
+          "end": 47,
+          "explanation": "Davi atribui o livramento de Israel ao Senhor, não à superioridade de armamentos."
+        },
+        {
+          "book_id": 45,
+          "chapter": 8,
+          "start": 31,
+          "end": 34,
+          "explanation": "A confiança cristã se apoia no amor de Deus revelado na morte, ressurreição e intercessão de Cristo."
+        },
+        {
+          "book_id": 47,
+          "chapter": 10,
+          "start": 3,
+          "end": 5,
+          "explanation": "Paulo descreve a natureza não carnal da batalha ligada ao conhecimento e à obediência a Cristo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente: o comentário histórico-cultural oferece subsídios para investigar os costumes e as imagens deste capítulo."
+        }
+      ],
+      "reflection": "A oração coletiva pode deslocar nossa confiança do prestígio e das capacidades pessoais para o Senhor. Isso não elimina a responsabilidade de planejar ou proteger aqueles que sofrem.",
+      "tension": "O salmo é confiante e ainda termina pedindo ajuda. A expectativa de livramento não torna a oração desnecessária.",
+      "learning": "Interceder por quem assume responsabilidades é exercício de confiança; não equivale a declarar infalível quem lidera.",
+      "applications": [
+        "Ore por uma liderança responsável, pedindo justiça, humildade e proteção para os vulneráveis.",
+        "Reconheça um recurso que ajuda você, mas que não deve ocupar o lugar de Deus.",
+        "Ao enfrentar dificuldade, busque oração comunitária e providências responsáveis."
+      ],
+      "prayer": "Senhor, ensina-nos a confiar em teu nome, interceder com humildade e agir com sabedoria. Que nossa esperança permaneça em ti mesmo quando nossos planos não se realizam.",
+      "exposition": {
+        "thesis": "A comunidade intercede pelo rei e situa sua esperança última na fidelidade do Senhor, acima da força militar.",
+        "summary": "O Salmo 20 passa dos pedidos de socorro e aceitação das ofertas à certeza de que Deus responde ao rei escolhido. Carros e cavalos simbolizam recursos que não garantem vitória. O povo encerra com novo pedido, unindo expectativa e dependência. Na leitura cristã, o Reino de Cristo orienta a esperança sem legitimar pretensões de domínio humano.",
+        "reading_method": "Identifique como as vozes alternam pedidos ao rei, declaração pessoal de confiança e súplica comunitária. Compare o contraste do verso 7 com a confissão de Romanos 8:31–34.",
+        "movements": [
+          {
+            "title": "Intercessão coletiva",
+            "start": 1,
+            "end": 5,
+            "explanation": "A comunidade apresenta diante de Deus as necessidades e os planos do rei."
+          },
+          {
+            "title": "Confiança e contraste",
+            "start": 6,
+            "end": 8,
+            "explanation": "A certeza de socorro contrapõe confiança no Senhor e dependência de poder militar."
+          },
+          {
+            "title": "Súplica renovada",
+            "start": 9,
+            "end": 9,
+            "explanation": "A declaração de confiança não dispensa o povo de pedir novamente a ajuda divina."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "O sofrimento é o cenário concreto da intercessão e não um sinal de ausência de fé."
+          },
+          {
+            "verse": 6,
+            "insight": "O escolhido recebe resposta do Senhor, cuja capacidade de socorrer supera a força humana."
+          },
+          {
+            "verse": 7,
+            "insight": "A confiança em Deus é distinguida dos recursos militares."
+          },
+          {
+            "verse": 9,
+            "insight": "A última súplica conserva a dependência mesmo após a certeza confessada."
+          }
+        ],
+        "biblical_theology": "O Salmo 2 apresenta a eleição do rei em Sião, e 1 Samuel 17 atribui a vitória ao Senhor. Romanos 8 concentra a segurança cristã no Filho entregue e ressuscitado; 2 Coríntios 10 distingue a batalha do discipulado do recurso à violência. A fé responde à iniciativa divina, não à força de uma posição política.",
+        "doctrines": [
+          {
+            "title": "Intercessão",
+            "verse": 1,
+            "teaching": "Deus chama seu povo a colocar as necessidades de outros diante dele, reconhecendo a vulnerabilidade humana.",
+            "limit": "Interceder por governantes não exige concordar com todas as suas decisões."
+          },
+          {
+            "title": "Dependência",
+            "verse": 7,
+            "teaching": "Os meios materiais podem servir a responsabilidades concretas, mas não são o fundamento último da esperança.",
+            "limit": "Não condena planejamento, assistência técnica ou recursos de segurança legítimos."
+          },
+          {
+            "title": "Reinado",
+            "verse": 9,
+            "teaching": "A oração pelo rei israelita conduz à esperança cristã no reinado justo do Messias.",
+            "limit": "O salmo não confere autoridade divina irrestrita a líderes contemporâneos."
+          }
+        ],
+        "interpretive_care": "Distinga contexto de guerra israelita e aplicação cristã. Não use a linguagem de vitória para justificar agressão, prometer resultados financeiros ou culpar quem passa por perdas. O cuidado com pessoas em risco inclui ações práticas.",
+        "questions": [
+          "Por que a comunidade continua pedindo depois de confessar segurança?",
+          "Como distinguir confiança em Deus de confiança absoluta em recursos?",
+          "De que maneira interceder por líderes sem atribuir a eles infalibilidade?"
+        ],
+        "exercise": "Escreva uma oração curta pela liderança de sua comunidade e uma atitude concreta que ajude alguém vulnerável, independentemente do resultado que deseja.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O povo deseja que o Senhor sustente o rei em meio ao sofrimento.",
+            "interpretation": "O nome do Deus de Jacó recorda a relação de aliança que fundamenta a súplica por proteção.",
+            "limit": "Não promete ausência de dificuldades ao fiel."
+          },
+          {
+            "verse": 2,
+            "observation": "O socorro esperado procede do santuário de Sião.",
+            "interpretation": "A imagem do lugar de culto expressa proximidade e governo de Deus na vida comunitária.",
+            "limit": "Não restringe a atuação divina a edifícios religiosos."
+          },
+          {
+            "verse": 3,
+            "observation": "A oração menciona ofertas de gratidão e sacrifícios.",
+            "interpretation": "As ofertas situam a súplica no culto de Israel, como expressão concreta de devoção diante do Senhor.",
+            "limit": "Não são pagamento que obriga Deus a responder."
+          },
+          {
+            "verse": 4,
+            "observation": "O salmista pede a realização dos desejos e planos do rei.",
+            "interpretation": "A comunidade submete os projetos do governante à ação divina, assumindo sua dependência.",
+            "limit": "Não garante aprovação de qualquer projeto pessoal."
+          },
+          {
+            "verse": 5,
+            "observation": "A vitória esperada é celebrada antecipadamente em nome de Deus.",
+            "interpretation": "O júbilo pretendido não isola o sucesso do rei, mas o associa à gratidão comunitária.",
+            "limit": "Não obriga alegria performática em meio ao sofrimento."
+          },
+          {
+            "verse": 6,
+            "observation": "O orante confessa segurança na resposta do Senhor ao escolhido.",
+            "interpretation": "A certeza se baseia na capacidade divina de socorrer, não no mérito ou prestígio pessoal do rei.",
+            "limit": "Não declara toda liderança humana infalível."
+          },
+          {
+            "verse": 7,
+            "observation": "O verso contrasta carros e cavalos com o nome do Senhor.",
+            "interpretation": "A força militar de outras nações é relativizada pela confiança na identidade e autoridade de Deus.",
+            "limit": "Não torna prudência ou proteção responsável pecaminosas."
+          },
+          {
+            "verse": 8,
+            "observation": "A queda dos adversários é contrastada com a firmeza do povo.",
+            "interpretation": "A imagem de permanecer em pé expressa esperança de que o socorro divino sustente a comunidade.",
+            "limit": "Não ensina desprezo ou perseguição de quem diverge."
+          },
+          {
+            "verse": 9,
+            "observation": "A súplica final reúne rei e povo no pedido de auxílio.",
+            "interpretation": "A confiança confessada encontra expressão em nova oração; depender de Deus continua necessário.",
+            "limit": "Não transforma a vitória de um povo em promessa universal."
+          }
+        ],
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:20",
+        "edition": "ONBV"
+      }
+    }
+  },
+  {
+    "book_id": 43,
+    "chapter_number": 20,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho atribui seu testemunho ao discípulo amado; a tradição o associa a João, sem nomeá-lo aqui.",
+        "audience": "Leitores chamados a crer em Jesus como Cristo e Filho de Deus.",
+        "genre": "Narrativa evangélica de ressurreição e testemunho.",
+        "setting": "O capítulo situa a descoberta do sepulcro vazio no primeiro dia da semana, seguido de encontros de Jesus com Maria, os discípulos e Tomé."
+      },
+      "exegesis": {
+        "structure": "1–10: sepulcro vazio; 11–18: encontro com Maria; 19–23: aparição, missão e Espírito; 24–29: Tomé; 30–31: propósito dos sinais.",
+        "terms": [
+          {
+            "term": "Ressurreição",
+            "explanation": "Jesus vive corporalmente depois de sua morte; as marcas identificam o ressuscitado com o crucificado."
+          },
+          {
+            "term": "Paz",
+            "explanation": "A saudação repetida de Jesus comunica reconciliação e segurança no encontro com ele, fundamento da missão."
+          },
+          {
+            "term": "Rabôni",
+            "explanation": "Vocativo aramaico que o próprio narrador explica como Mestre."
+          },
+          {
+            "term": "Crer",
+            "explanation": "Confiar em Jesus à luz do testemunho dos sinais, reconhecendo sua identidade de Cristo e Filho de Deus."
+          }
+        ]
+      },
+      "theology": "A ressurreição confirma a identidade de Jesus e abre a missão dos discípulos no Espírito. O chamado a crer manifesta a iniciativa graciosa de Deus e solicita resposta pessoal, sem exigir que todos experimentem as mesmas manifestações visíveis.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 2,
+          "start": 7,
+          "end": 7,
+          "explanation": "O sopro criador em Gênesis oferece um eco da linguagem de vida e sopro em João 20:22, sem identidade de episódios."
+        },
+        {
+          "book_id": 19,
+          "chapter": 16,
+          "start": 9,
+          "end": 11,
+          "explanation": "O salmo expressa esperança diante da sepultura e fornece uma conexão canônica com a proclamação apostólica da ressurreição."
+        },
+        {
+          "book_id": 43,
+          "chapter": 14,
+          "start": 25,
+          "end": 27,
+          "explanation": "A promessa do Consolador e da paz prepara a missão e a palavra de Jesus no encontro com os discípulos."
+        },
+        {
+          "book_id": 46,
+          "chapter": 15,
+          "start": 3,
+          "end": 8,
+          "explanation": "Paulo registra morte, sepultamento, ressurreição e aparições como núcleo do anúncio recebido."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada diretamente: o comentário histórico-cultural oferece subsídios para investigar os costumes e as imagens deste capítulo."
+        }
+      ],
+      "reflection": "Maria encontra o Senhor em meio ao choro; os discípulos recebem paz no medo; Tomé é confrontado com uma oportunidade de crer. A fé cristã não exige fingir que dúvidas e luto não existem.",
+      "tension": "O sepulcro vazio inicialmente suscita perguntas; os encontros e a compreensão das Escrituras encaminham os discípulos ao reconhecimento do Senhor vivo.",
+      "learning": "O testemunho escrito dirige os leitores a confiar em Cristo ressuscitado, mesmo não estando presentes fisicamente nos encontros narrados.",
+      "applications": [
+        "Leia o testemunho de Maria e procure ouvir com respeito alguém cuja dor ainda não encontrou resposta.",
+        "Apresente suas dúvidas a Deus e busque estudar as Escrituras na companhia de pessoas confiáveis.",
+        "Pratique a paz recebida de Cristo oferecendo reconciliação responsável, sem ocultar injustiça."
+      ],
+      "prayer": "Jesus ressuscitado, fortalece nossa confiança em ti. Dá-nos coragem pelo Espírito Santo para testemunhar tua vida, acolher os que sofrem e praticar a paz sem fechar os olhos para a injustiça.",
+      "exposition": {
+        "thesis": "O Cristo crucificado e ressuscitado se dá a conhecer, concede paz e envia seus seguidores, chamando os leitores à fé e à vida.",
+        "summary": "Maria encontra o túmulo aberto e anuncia o que acredita ter ocorrido. Os discípulos observam os sinais do sepultamento, e Jesus se revela a Maria. Depois aparece ao grupo, comunica paz e envia seus seguidores com o Espírito. Tomé encontra o Senhor e o confessa como Deus. A conclusão situa o propósito dos sinais escritos na fé em Jesus e na vida em seu nome.",
+        "reading_method": "Observe as mudanças no conhecimento e na reação dos personagens. Leia o verso 31 como a chave do capítulo e compare a promessa de paz e Espírito em João 14:25–27 com o envio dos discípulos.",
+        "movements": [
+          {
+            "title": "Sepulcro aberto",
+            "start": 1,
+            "end": 10,
+            "explanation": "O relato acompanha Maria e os dois discípulos enquanto percebem os primeiros sinais da ressurreição."
+          },
+          {
+            "title": "Maria reconhece Jesus",
+            "start": 11,
+            "end": 18,
+            "explanation": "O encontro pessoal transforma o lamento de Maria em testemunho confiado a ela pelo Ressuscitado."
+          },
+          {
+            "title": "Paz e envio",
+            "start": 19,
+            "end": 23,
+            "explanation": "Jesus se revela aos discípulos reunidos, concede paz e associa o envio à recepção do Espírito."
+          },
+          {
+            "title": "Confissão de Tomé",
+            "start": 24,
+            "end": 29,
+            "explanation": "O encontro do discípulo com Jesus conduz à confissão e amplia o chamado à fé aos que não o viram."
+          },
+          {
+            "title": "Propósito do testemunho",
+            "start": 30,
+            "end": 31,
+            "explanation": "O narrador explicita que a seleção dos sinais visa a fé em Jesus e a vida."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 8,
+            "insight": "O ato de crer é relatado antes da plena compreensão das Escrituras."
+          },
+          {
+            "verse": 16,
+            "insight": "A palavra pessoal de Jesus conduz Maria ao reconhecimento."
+          },
+          {
+            "verse": 20,
+            "insight": "As mãos e o lado relacionam Jesus ressuscitado com aquele que morreu na cruz."
+          },
+          {
+            "verse": 28,
+            "insight": "Tomé dirige ao próprio Jesus a confissão de Senhor e Deus."
+          },
+          {
+            "verse": 31,
+            "insight": "A finalidade do testemunho é fé e vida em Jesus, e não mera acumulação de informação."
+          }
+        ],
+        "biblical_theology": "Gênesis 2:7 associa sopro divino e vida, imagem evocada na missão em João. Salmo 16:9–11 fornece linguagem de esperança diante da morte. A paz e o Espírito prometidos em João 14 reaparecem no encontro pascal. 1 Coríntios 15 vincula ressurreição e testemunhas ao evangelho. A iniciativa de Cristo e a possibilidade de responder pela fé são coerentes com a teologia arminiana, sem reduzir a ressurreição a uma experiência subjetiva.",
+        "doctrines": [
+          {
+            "title": "Ressurreição corporal",
+            "verse": 20,
+            "teaching": "O Ressuscitado é identificado com o Crucificado e a narrativa insiste na realidade de sua presença viva.",
+            "limit": "O texto não explica a física de seu corpo glorificado."
+          },
+          {
+            "title": "Missão trinitária",
+            "verse": 21,
+            "teaching": "O Filho enviado pelo Pai envia os discípulos; o Espírito capacita essa missão de testemunho.",
+            "limit": "O envio não confere autoridade absoluta ou imunidade à correção."
+          },
+          {
+            "title": "Confissão cristológica",
+            "verse": 28,
+            "teaching": "Jesus recebe a confissão de Senhor e Deus, coerente com sua identidade divina no Evangelho.",
+            "limit": "Isso não identifica Jesus com o Pai como se fossem a mesma pessoa."
+          },
+          {
+            "title": "Fé e vida",
+            "verse": 31,
+            "teaching": "O testemunho chama à confiança em Jesus como Messias e Filho de Deus, nele encontrando vida.",
+            "limit": "Fé não equivale a conquistar salvação por mérito intelectual."
+          }
+        ],
+        "interpretive_care": "Não atribua culpa coletiva ao povo judeu pelo temor dos discípulos. Distinga a ressurreição narrada de experiências modernas. Não use a autoridade relativa ao perdão para ocultar abuso nem exigir reconciliação sem proteção. O relato do Espírito admite diferentes leituras em relação a Pentecostes, sem negar a ação do Espírito.",
+        "questions": [
+          "Como o encontro com Jesus transforma Maria e os discípulos sem negar suas emoções?",
+          "O que as marcas do crucificado ajudam a entender sobre o Ressuscitado?",
+          "Como o propósito dos sinais nos convida a crer mesmo sem ter visto Jesus fisicamente?"
+        ],
+        "exercise": "Escreva três frases: um fato testemunhado no relato, a identidade de Jesus que ele revela e uma resposta de fé e serviço que você pode praticar nesta semana.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Maria encontra a pedra removida ao amanhecer do primeiro dia.",
+            "interpretation": "A abertura inesperada inicia a investigação narrativa antes de Maria compreender o que aconteceu.",
+            "limit": "Não afirma que Maria viu o instante da ressurreição."
+          },
+          {
+            "verse": 2,
+            "observation": "Maria procura Pedro e o discípulo amado, supondo retirada do corpo.",
+            "interpretation": "Sua primeira interpretação mostra a distância entre descobrir o sepulcro aberto e reconhecer a ressurreição.",
+            "limit": "O relato não confirma a suposição de roubo."
+          },
+          {
+            "verse": 3,
+            "observation": "Os dois discípulos saem correndo para verificar o sepulcro.",
+            "interpretation": "A reação ao testemunho de Maria conduz a uma verificação concreta das circunstâncias do sepultamento.",
+            "limit": "Não descreve todos os sentimentos que os moviam."
+          },
+          {
+            "verse": 4,
+            "observation": "O discípulo amado chega antes de Pedro ao sepulcro.",
+            "interpretation": "O narrador diferencia as ações das testemunhas sem converter a corrida em disputa de autoridade.",
+            "limit": "A rapidez não mede maturidade espiritual."
+          },
+          {
+            "verse": 5,
+            "observation": "O discípulo inclina-se e observa o linho sem entrar.",
+            "interpretation": "A visão das faixas prepara um reconhecimento gradual dos sinais que o sepulcro contém.",
+            "limit": "A hesitação não comprova medo ou falta de fé."
+          },
+          {
+            "verse": 6,
+            "observation": "Pedro chega, entra e também encontra ali as faixas.",
+            "interpretation": "A entrada física de Pedro amplia a observação iniciada do lado de fora pelo outro discípulo.",
+            "limit": "Não determina hierarquia espiritual entre ambos."
+          },
+          {
+            "verse": 7,
+            "observation": "O pano da cabeça está enrolado e separado das faixas.",
+            "interpretation": "O detalhe distingue elementos concretos do sepultamento e contribui para a descrição do cenário encontrado.",
+            "limit": "Não sustenta códigos secretos de etiqueta ou promessa de retorno."
+          },
+          {
+            "verse": 8,
+            "observation": "O discípulo amado entra, vê e crê diante dos sinais.",
+            "interpretation": "A narrativa apresenta o começo de um reconhecimento pela fé em ligação com o que ele observou.",
+            "limit": "O conteúdo exato da fé naquele instante não é detalhado."
+          },
+          {
+            "verse": 9,
+            "observation": "Os discípulos ainda não haviam compreendido a necessidade bíblica da ressurreição.",
+            "interpretation": "A experiência do sepulcro pertence a um processo de entendimento iluminado pelas Escrituras.",
+            "limit": "O verso não identifica uma única passagem específica."
+          },
+          {
+            "verse": 10,
+            "observation": "Os discípulos deixam o sepulcro e voltam para casa.",
+            "interpretation": "O retorno encerra essa etapa da investigação, enquanto o relato muda o foco novamente para Maria.",
+            "limit": "O retorno não implica indiferença comprovada."
+          },
+          {
+            "verse": 11,
+            "observation": "Maria fica chorando e olha para dentro do sepulcro.",
+            "interpretation": "A narrativa preserva a realidade do luto antes de apresentar a alegria do encontro pascal.",
+            "limit": "O choro não é sinal de incredulidade culpável."
+          },
+          {
+            "verse": 12,
+            "observation": "Maria vê dois anjos no lugar onde Jesus fora colocado.",
+            "interpretation": "A posição dos mensageiros ressalta precisamente o lugar agora vazio do corpo sepultado.",
+            "limit": "Não prescreve modo de invocar ou buscar anjos."
+          },
+          {
+            "verse": 13,
+            "observation": "Os anjos perguntam por que Maria chora, e ela explica sua perda.",
+            "interpretation": "Maria verbaliza a preocupação ainda centrada no desaparecimento do corpo de seu Senhor.",
+            "limit": "A pergunta não condena a expressão da dor."
+          },
+          {
+            "verse": 14,
+            "observation": "Maria percebe a presença de Jesus sem reconhecê-lo.",
+            "interpretation": "A diferença entre ver e reconhecer mantém a iniciativa do encontro com o Ressuscitado.",
+            "limit": "O motivo exato da falta de reconhecimento não é explicado."
+          },
+          {
+            "verse": 15,
+            "observation": "Jesus pergunta por sua busca; Maria o confunde com o guarda do jardim.",
+            "interpretation": "O diálogo mostra que ela ainda procura um corpo, sem compreender a realidade daquele que lhe fala.",
+            "limit": "Não ironiza a inteligência de Maria."
+          },
+          {
+            "verse": 16,
+            "observation": "Jesus chama Maria pelo nome, e ela o reconhece como Mestre.",
+            "interpretation": "A palavra pessoal de Jesus conduz ao reconhecimento que a simples percepção visual não produzira.",
+            "limit": "Não promete revelação audível idêntica a todo discípulo."
+          },
+          {
+            "verse": 17,
+            "observation": "Jesus orienta Maria a procurar os irmãos e anunciar sua subida ao Pai.",
+            "interpretation": "O encontro aponta para a nova etapa da missão, com a relação filial singular de Jesus abrindo comunhão aos discípulos.",
+            "limit": "Não ensina que tocar um corpo ressuscitado seja sempre proibido."
+          },
+          {
+            "verse": 18,
+            "observation": "Maria anuncia ter visto o Senhor e transmite o recado recebido.",
+            "interpretation": "A mulher que antes relatara o desaparecimento torna-se testemunha do encontro com Jesus vivo.",
+            "limit": "O texto não reduz seu testemunho ao de outras pessoas."
+          },
+          {
+            "verse": 19,
+            "observation": "Jesus aparece aos discípulos de portas fechadas e lhes comunica paz.",
+            "interpretation": "A presença do Ressuscitado alcança o grupo amedrontado e inicia o encontro com uma palavra reconciliadora.",
+            "limit": "Não atribui hostilidade a todos os judeus."
+          },
+          {
+            "verse": 20,
+            "observation": "Jesus apresenta mãos e lado, despertando alegria nos discípulos.",
+            "interpretation": "As marcas identificam aquele que está vivo com o crucificado, preservando a continuidade de sua identidade.",
+            "limit": "Não transforma sofrimento ou feridas em ideal espiritual."
+          },
+          {
+            "verse": 21,
+            "observation": "Jesus repete a paz e associa o envio dos discípulos ao envio pelo Pai.",
+            "interpretation": "A paz recebida precede a missão, que deriva da iniciativa do Filho vindo do Pai.",
+            "limit": "Os enviados não ocupam o lugar redentor exclusivo de Cristo."
+          },
+          {
+            "verse": 22,
+            "observation": "Jesus sopra sobre os discípulos e lhes comunica o Espírito Santo.",
+            "interpretation": "O gesto relaciona a nova missão à ação vivificadora e capacitadora do Espírito, não apenas ao esforço humano.",
+            "limit": "Não define sozinho todas as etapas relacionadas a Pentecostes."
+          },
+          {
+            "verse": 23,
+            "observation": "Jesus relaciona perdão e retenção de pecados à missão dos discípulos.",
+            "interpretation": "A missão anuncia o perdão de Deus em Cristo e leva a sério a resposta ao evangelho; há leituras eclesiais distintas da autoridade conferida.",
+            "limit": "Não autoriza negar arbitrariamente o perdão ou encobrir abuso."
+          },
+          {
+            "verse": 24,
+            "observation": "Tomé estava ausente na ocasião da primeira aparição ao grupo.",
+            "interpretation": "Sua ausência explica por que recebe o relato inicialmente de outras testemunhas, preparando a cena seguinte.",
+            "limit": "Ausência não constitui abandono definitivo da comunidade."
+          },
+          {
+            "verse": 25,
+            "observation": "Tomé exige ver e tocar as marcas para aceitar o testemunho.",
+            "interpretation": "A exigência explicita a dificuldade de aceitar o anúncio sem uma experiência direta do corpo crucificado.",
+            "limit": "Não justifica humilhar quem enfrenta dúvidas honestas."
+          },
+          {
+            "verse": 26,
+            "observation": "O grupo reúne-se novamente com Tomé; Jesus lhes deseja paz.",
+            "interpretation": "A segunda aparição oferece ao discípulo uma oportunidade de encontro no convívio com os demais.",
+            "limit": "Não estabelece uma periodicidade obrigatória de aparições."
+          },
+          {
+            "verse": 27,
+            "observation": "Jesus convida Tomé a examinar as marcas e o chama a crer.",
+            "interpretation": "A resposta de Jesus enfrenta diretamente a exigência de Tomé, conduzindo-o além da condição que havia formulado.",
+            "limit": "O narrador não afirma que Tomé efetivamente tocou as marcas."
+          },
+          {
+            "verse": 28,
+            "observation": "Tomé dirige a Jesus a confissão de Senhor e Deus.",
+            "interpretation": "A afirmação é um ponto culminante do Evangelho: a fé reconhece no Ressuscitado a identidade divina e soberana.",
+            "limit": "Não dissolve a distinção entre Pai e Filho."
+          },
+          {
+            "verse": 29,
+            "observation": "Jesus chama felizes os que creem sem o terem visto.",
+            "interpretation": "O relato abre espaço para a fé dos leitores posteriores, que recebem o testemunho sem participar das aparições.",
+            "limit": "Não recomenda credulidade sem discernimento."
+          },
+          {
+            "verse": 30,
+            "observation": "O narrador reconhece a existência de outros sinais não escritos.",
+            "interpretation": "A seleção do Evangelho é deliberada e não pretende registrar exaustivamente todas as ações de Jesus.",
+            "limit": "Não permite inventar sinais adicionais como fatos comprovados."
+          },
+          {
+            "verse": 31,
+            "observation": "Os sinais escritos visam fé em Jesus e vida em seu nome.",
+            "interpretation": "O propósito reúne sua identidade messiânica e filial à resposta de confiança pessoal, pela qual os leitores recebem vida.",
+            "limit": "Não reduz salvação a conhecimento de informações."
+          }
+        ],
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "43:20",
+        "edition": "ONBV"
+      }
+    }
+  }
+]
