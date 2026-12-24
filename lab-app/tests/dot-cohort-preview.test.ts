@@ -23,10 +23,10 @@ describe('Prévia isolada das turmas',()=>{
  it('aprova entrada tardia no Dia 1 e 0 XP sem alterar agregado original ou XP pessoal',()=>{
   const original=createPreviewState(),next=enrolled();
   expect(next.cohorts[0].members[2]).toMatchObject({late:true,completedDays:0,xp:0});
-  expect(next.people).toEqual(original.people);expect(previewCohortTotals(next.cohorts[0]).xp).toBe(820);
+  expect(next.people).toEqual(original.people);expect(previewCohortTotals(next.cohorts[0]).xp).toBe(900);
   const earned=confirmPreviewDay(next,group,demoReaderId);
   expect(earned.people[2].personalXp).toBe(710);expect(earned.cohorts[0].members[2].xp).toBe(30);
-  expect(previewCohortTotals(earned.cohorts[0]).xp).toBe(820);
+  expect(previewCohortTotals(earned.cohorts[0]).xp).toBe(900);
  });
  it('impede antecipar o próximo dia ou confirmar o mesmo dia duas vezes',()=>{
   const first=confirmPreviewDay(enrolled(),group,demoReaderId);
@@ -96,4 +96,24 @@ it('encerra com histórico quando todos os elegíveis saem',()=>{
  const left=leavePreviewCohort(leavePreviewCohort(original,group,demoLeaderId),group,'demo-bruno');
  expect(left.cohorts[0].status).toBe('ended');expect(left.cohorts[0].members).toHaveLength(2);
  expect(left.people).toEqual(original.people);
+});
+it('confirmação tardia nunca retrocede a etapa individual',()=>{
+ const before=enrolled(),after=confirmPreviewDay(before,group,demoReaderId);
+ expect(after.people[2].individualDay).toBeGreaterThanOrEqual(before.people[2].individualDay);
+});
+it('tardio continua a leitura após encerramento competitivo sem afetar o resultado',()=>{
+ let state=enrolled();state=leavePreviewCohort(state,group,'demo-bruno');
+ state.cohorts[0].members[0].completedDays=364;state.date='2027-12-31';
+ state=confirmPreviewDay(state,group,demoLeaderId);
+ const collective=previewCohortTotals(state.cohorts[0]).xp;
+ const after=confirmPreviewDay(state,group,demoReaderId);
+ expect(after.cohorts[0].members[2].completedDays).toBe(1);
+ expect(previewCohortTotals(after.cohorts[0]).xp).toBe(collective);
+ expect(after.people[2].personalXp).toBe(710);
+});
+it('não debita vida antes da abertura da turma ou do ingresso',()=>{
+ let state=createPreviewCohort(createPreviewState(),'leader','Fevereiro','2027-02-01');
+ const id=state.cohorts[0].id;state=requestPreviewEntry(state,id,demoReaderId);state=reviewPreviewEntry(state,'leader',id,demoReaderId,true);
+ expect(()=>recordPreviewIncident(state,id,demoReaderId,'antes-abertura')).toThrow('não iniciou');
+ const late=enrolled();expect(()=>recordPreviewIncident(late,group,demoReaderId,'antes-ingresso','2027-01-02')).toThrow('não iniciou');
 });

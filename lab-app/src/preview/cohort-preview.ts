@@ -2,8 +2,8 @@
 import {historicalChapters,historicalPlan} from '../domain/historical-plan';
 export type PreviewRole='leader'|'reader';
 export type Person={id:string;name:string;personalXp:number;individualDay:number;lifeIncidents:{id:string;month:string}[]};
-export type Enrollment={personId:string;status:'active'|'completed'|'eliminated'|'left';late:boolean;completedDays:number;xp:number;nextOpen:string};
-export type Cohort={id:string;title:string;start:string;accepting:boolean;status:'scheduled'|'active'|'ended';members:Enrollment[];requests:string[]};
+export type Enrollment={personId:string;joinedOn:string;status:'active'|'completed'|'eliminated'|'left';late:boolean;completedDays:number;xp:number;nextOpen:string};
+export type Cohort={id:string;title:string;start:string;accepting:boolean;status:'scheduled'|'active'|'ended';closedBecause?:'originals_finished'|'manual';members:Enrollment[];requests:string[]};
 export type PreviewState={date:string;serial:number;people:Person[];cohorts:Cohort[];awards:string[]};
 export const demoReaderId='demo-reader';
 export const demoLeaderId='demo-leader';
@@ -24,8 +24,8 @@ export function createPreviewState():PreviewState{
   {id:'demo-bruno',name:'Bruno Costa',personalXp:970,individualDay:13,lifeIncidents:[]},
   {id:demoReaderId,name:'Clara Oliveira',personalXp:680,individualDay:8,lifeIncidents:[]},
  ],cohorts:[{id:'demo-2027',title:'Uma Bíblia, um novo ano',start:'2027-01-01',accepting:true,status:'active',requests:[],members:[
-  {personId:demoLeaderId,status:'active',late:false,completedDays:12,xp:410,nextOpen:'2027-01-13'},
-  {personId:'demo-bruno',status:'active',late:false,completedDays:12,xp:410,nextOpen:'2027-01-13'},
+  {personId:demoLeaderId,joinedOn:'2027-01-01',status:'active',late:false,completedDays:12,xp:historicalPlan.slice(0,12).reduce((sum,stage)=>sum+historicalChapters(stage).length*10,0),nextOpen:'2027-01-13'},
+  {personId:'demo-bruno',joinedOn:'2027-01-01',status:'active',late:false,completedDays:12,xp:historicalPlan.slice(0,12).reduce((sum,stage)=>sum+historicalChapters(stage).length*10,0),nextOpen:'2027-01-13'},
  ]}]};
 }
 const clone=(state:PreviewState):PreviewState=>structuredClone(state);
@@ -55,19 +55,20 @@ export function reviewPreviewEntry(state:PreviewState,role:PreviewRole,id:string
  if(approve){
   if(cohort.members.some(m=>m.personId===personId))throw Error('Inscrição anterior preservada.');
   if(next.cohorts.some(c=>c.status!=='ended'&&c.members.some(m=>m.personId===personId&&m.status==='active')))throw Error('O leitor já tem uma turma em andamento.');
-  cohort.members.push({personId,status:'active',late:next.date>cohort.start,completedDays:0,xp:0,nextOpen:next.date>cohort.start?next.date:cohort.start});
+  cohort.members.push({personId,joinedOn:next.date,status:'active',late:next.date>cohort.start,completedDays:0,xp:0,nextOpen:next.date>cohort.start?next.date:cohort.start});
  }
  cohort.requests=cohort.requests.filter(p=>p!==personId);return next;
 }
 function closeFinishedCompetition(cohort:Cohort){
  const original=cohort.members.filter(member=>!member.late);
  if(cohort.members.length>0&&!cohort.members.some(member=>member.status==='active'&&(!member.late||original.length===0))){
-  cohort.status='ended';cohort.accepting=false;cohort.requests=[];
+  cohort.status='ended';cohort.closedBecause='originals_finished';cohort.accepting=false;cohort.requests=[];
  }
 }
+export const mayContinuePreviewReading=(cohort:Cohort,member:Enrollment)=>member.status==='active'&&(cohort.status!=='ended'||(cohort.closedBecause==='originals_finished'&&member.late));
 export function confirmPreviewDay(state:PreviewState,id:string,personId:string){
  const next=clone(state),cohort=cohortById(next,id),member=cohort.members.find(m=>m.personId===personId),person=next.people.find(p=>p.id===personId);
- if(cohort.status==='ended'||!member||member.status!=='active'||!person)throw Error('Esta inscrição não permite confirmar leitura.');
+ if(!member||!person||!mayContinuePreviewReading(cohort,member))throw Error('Esta inscrição não permite confirmar leitura.');
  if(next.date<member.nextOpen)throw Error('A próxima etapa ainda não abriu.');
  const day=member.completedDays+1;
  if(day>365)throw Error('Jornada concluída.');
@@ -75,7 +76,7 @@ export function confirmPreviewDay(state:PreviewState,id:string,personId:string){
  if(next.awards.includes(eventKey))return state;
  next.awards.push(eventKey);
  const xp=historicalChapters(historicalPlan[day-1]).length*10;
- member.completedDays++;member.xp+=xp;person.personalXp+=xp;person.individualDay=member.completedDays+1;
+ member.completedDays++;member.xp+=xp;person.personalXp+=xp;person.individualDay=Math.min(365,person.individualDay+1);
  member.nextOpen=shiftDate(next.date,1);
  if(member.completedDays===365){member.status='completed';person.individualDay=365;}
  closeFinishedCompetition(cohort);return next;
@@ -84,7 +85,8 @@ export function confirmPreviewDay(state:PreviewState,id:string,personId:string){
 export function recordPreviewIncident(state:PreviewState,id:string,personId:string,incidentId:string,incidentDate=state.date){
  if(!validCivilDate(incidentDate)||incidentDate>state.date||!incidentId.trim())throw Error('Incidente inválido.');
  const next=clone(state),cohort=cohortById(next,id),person=next.people.find(p=>p.id===personId),member=cohort.members.find(m=>m.personId===personId);
- if(!person||!member||member.status!=='active'||cohort.status==='ended')throw Error('Inscrição inativa.');
+ if(!person||!member||!mayContinuePreviewReading(cohort,member))throw Error('Inscrição inativa.');
+ if(incidentDate<cohort.start||incidentDate<member.joinedOn||cohort.status==='scheduled')throw Error('A turma ou a inscrição ainda não iniciou.');
  if(person.lifeIncidents.some(i=>i.id===incidentId))return state;
  person.lifeIncidents.push({id:incidentId,month:monthOf(incidentDate)});next.serial++;
  if(person.lifeIncidents.filter(i=>i.month===monthOf(incidentDate)).length>3){member.status='eliminated';person.individualDay=1;}
@@ -92,11 +94,11 @@ export function recordPreviewIncident(state:PreviewState,id:string,personId:stri
 }
 export function leavePreviewCohort(state:PreviewState,id:string,personId:string){
  const next=clone(state),cohort=cohortById(next,id),member=cohort.members.find(m=>m.personId===personId);
- if(!member||member.status!=='active'||cohort.status==='ended')throw Error('Inscrição inativa.');
+ if(!member||!mayContinuePreviewReading(cohort,member))throw Error('Inscrição inativa.');
  member.status='left';closeFinishedCompetition(cohort);return next;
 }
 export function endPreviewCohort(state:PreviewState,role:PreviewRole,id:string){
- requireLeader(role);const next=clone(state),cohort=cohortById(next,id);cohort.status='ended';cohort.accepting=false;cohort.requests=[];return next;
+ requireLeader(role);const next=clone(state),cohort=cohortById(next,id);cohort.status='ended';cohort.closedBecause='manual';cohort.accepting=false;cohort.requests=[];return next;
 }
 export function advancePreviewClock(state:PreviewState,date:string){
  if(!validCivilDate(date)||date<state.date)throw Error('O relógio não pode voltar.');

@@ -201,6 +201,7 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
    <GroupStatus official={report?.official??Boolean(group.official)} formed={(report?.member_count??group.member_count)>=3}/>
   </header>
   <CohortDraftButton key={group.id} group={group}/>
+  <a className="community-back" href="/guia-do-lider" target="_blank" rel="noopener noreferrer">Guia da liderança</a>
   <div className="group-area-nav" role="group" aria-label="Áreas do grupo">
    <button type="button" aria-pressed={area==="participants"} onClick={()=>select("participants")}><Users aria-hidden="true"/>Participantes</button>
    <button type="button" aria-pressed={area==="dashboard"} onClick={()=>select("dashboard")}><BarChart3 aria-hidden="true"/>Dashboard</button>
