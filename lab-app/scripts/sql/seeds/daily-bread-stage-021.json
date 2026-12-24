@@ -1,0 +1,1186 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 38,
+    "study": {
+      "literary_context": {
+        "author": "O Pentateuco é tradicionalmente associado a Moisés; este episódio não identifica seu narrador individual.",
+        "audience": "Israel recebe uma memória crítica da linhagem de Judá; leitores cristãos reconhecem a inclusão de Tamar na genealogia do Messias.",
+        "genre": "Narrativa patriarcal de conflito familiar, reconhecimento e descendência",
+        "setting": "Entre a venda de José e a narrativa de sua vida no Egito, o relato acompanha Judá em Canaã, envolvendo Adulão, Quezibe, Timna e Enaim. A vulnerabilidade da viúva sem descendentes explica a disputa por responsabilidade familiar."
+      },
+      "exegesis": {
+        "structure": "1–6: formação da família de Judá; 7–11: mortes e compromisso não cumprido; 12–19: iniciativa de Tamar e garantias; 20–26: busca, acusação e reconhecimento; 27–30: nascimento dos gêmeos.",
+        "terms": [
+          {
+            "term": "Obrigação de cunhado",
+            "explanation": "Dever familiar de preservar a descendência do irmão falecido, posteriormente regulado em Deuteronômio 25. O episódio patriarcal antecede a legislação mosaica."
+          },
+          {
+            "term": "Viuvez",
+            "explanation": "Condição que Tamar permanece obrigada a representar publicamente pela instrução de Judá, embora ele não assegure a união prometida."
+          },
+          {
+            "term": "Selo de identificação",
+            "explanation": "Objeto pessoal que, com seu cordão e cajado, permite reconhecer o dono e comprovar a conexão de Judá com a gravidez."
+          },
+          {
+            "term": "Mais correta",
+            "explanation": "Juízo comparativo de Judá que admite sua responsabilidade por não ter entregue Selá à união prometida; não é aprovação universal de todos os meios da narrativa."
+          }
+        ]
+      },
+      "theology": "Deus confronta a maldade e a injustiça, sem tornar os defeitos dos patriarcas modelos de fé. O reconhecimento da culpa abre espaço para a verdade. A providência graciosa preserva a linhagem messiânica inclusive em contextos de falha humana, sem anular decisões, responsabilidades ou a necessidade de justiça.",
+      "connections": [
+        {
+          "book_id": 5,
+          "chapter": 25,
+          "start": 5,
+          "end": 10,
+          "explanation": "A lei posterior explica a finalidade de preservar o nome do falecido e inclui procedimento público diante de recusa, sem ser necessariamente a regra já vigente entre os patriarcas."
+        },
+        {
+          "book_id": 8,
+          "chapter": 4,
+          "start": 11,
+          "end": 12,
+          "explanation": "As testemunhas do casamento de Rute recordam expressamente Perez, filho de Judá e Tamar, como parte da memória de Israel."
+        },
+        {
+          "book_id": 40,
+          "chapter": 1,
+          "start": 1,
+          "end": 3,
+          "explanation": "Mateus inclui Tamar e seus filhos na genealogia de Jesus Cristo, integrando esta história difícil à linhagem messiânica."
+        },
+        {
+          "book_id": 42,
+          "chapter": 18,
+          "start": 1,
+          "end": 8,
+          "explanation": "A parábola da viúva e do juiz ensina perseverança na oração e justiça divina, lembrando a vulnerabilidade de quem precisa reivindicar seus direitos."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário IVP de contexto histórico sobre Gênesis 38, para aprofundar a situação social da viúva, os deveres de parentesco e os objetos usados como garantia."
+        }
+      ],
+      "reflection": "A reputação de Judá parece mais importante para ele que o cumprimento de uma responsabilidade. Tamar, porém, enfrenta a privação de uma promessa concreta. Sua reivindicação revela a incoerência de um julgamento que desconsiderava a participação do próprio acusador.",
+      "tension": "Quem detinha poder familiar deixou Tamar em espera e depois se apresentou como juiz. A narrativa confronta essa assimetria sem recomendar o disfarce ou estabelecer uma norma sexual moderna a partir de Onã.",
+      "learning": "A fé exige assumir compromissos, ouvir quem foi prejudicado e reconhecer a própria responsabilidade antes de condenar outras pessoas. A graça de Deus não transforma uma herança familiar em privilégio para encobrir injustiças.",
+      "applications": [
+        "Revise uma promessa feita a alguém que dependia de sua palavra e tome uma medida correta para cumprir ou reparar o compromisso.",
+        "Quando houver acusação, evite decisões precipitadas e proteja a dignidade das pessoas; busque fatos e apoio responsável.",
+        "Escute quem vive uma situação de dependência familiar sem impor escolhas afetivas, sexuais ou matrimoniais."
+      ],
+      "prayer": "Senhor, ensina-nos a reconhecer nossas faltas e a agir com justiça. Guarda as pessoas vulneráveis de abusos e acusações injustas; dá-nos coragem para reparar o dano que causamos e viver com integridade sob tua graça.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:38",
+        "edition": "ONBV",
+        "thesis": "A história de Tamar revela a responsabilidade de Judá, denuncia sua incoerência e mostra que a continuidade da promessa divina não santifica falhas humanas.",
+        "summary": "Judá forma família e providencia casamento para Er, que morre por sua maldade. Onã recusa a finalidade do dever de cunhado, e também morre. Judá mantém Tamar viúva, prometendo aguardar Selá, mas não concretiza a união. Ela se disfarça e obtém objetos pessoais de Judá como garantia. Quando a gravidez é denunciada, Judá ordena sua morte; diante das provas, reconhece sua responsabilidade. Nascem Perez e Zerá, e o relato passa a integrar a memória da descendência de Judá.",
+        "reading_method": "Leia a instrução de Judá nos versos 8 e 11, compare-a com a motivação de Tamar no verso 14 e com a confissão do verso 26. Observe o reconhecimento dos objetos antes de avaliar os personagens; diferencie descrição histórica de prescrição ética.",
+        "movements": [
+          {
+            "title": "A família de Judá",
+            "start": 1,
+            "end": 6,
+            "explanation": "O narrador apresenta os três filhos de Judá e sua decisão de providenciar casamento para Er com Tamar."
+          },
+          {
+            "title": "Morte e obrigação familiar",
+            "start": 7,
+            "end": 11,
+            "explanation": "As mortes de Er e Onã deixam Tamar viúva e dependente de uma promessa que Judá adia por temor."
+          },
+          {
+            "title": "Uma reivindicação arriscada",
+            "start": 12,
+            "end": 19,
+            "explanation": "Após a morte da esposa de Judá, Tamar percebe que a união prometida continua sem encaminhamento e obtém garantias de identidade."
+          },
+          {
+            "title": "Acusação e reconhecimento",
+            "start": 20,
+            "end": 26,
+            "explanation": "As tentativas de recuperar os objetos fracassam, e depois a acusação contra Tamar é confrontada pelas provas que expõem a responsabilidade de Judá."
+          },
+          {
+            "title": "O nascimento dos gêmeos",
+            "start": 27,
+            "end": 30,
+            "explanation": "O nascimento inesperado de Perez antes de Zerá introduz nomes que reaparecem no registro da descendência."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 9,
+            "insight": "O texto explicita a intenção de Onã: impedir a descendência do irmão, apesar das relações com Tamar."
+          },
+          {
+            "verse": 14,
+            "insight": "O narrador expressamente liga a ação de Tamar à ausência de encaminhamento de seu casamento com Selá."
+          },
+          {
+            "verse": 23,
+            "insight": "Judá prefere perder seus objetos pessoais a correr o risco de ser ridicularizado."
+          },
+          {
+            "verse": 26,
+            "insight": "Judá reconhece que não cumpriu a responsabilidade familiar, revertendo sua acusação inicial."
+          },
+          {
+            "verse": 29,
+            "insight": "A ordem de nascimento surpreende a parteira, apesar do sinal usado para identificar o primeiro menino."
+          }
+        ],
+        "biblical_theology": "Deuteronômio 25:5–10 apresenta o dever de preservar o nome de um irmão morto e o procedimento público de recusa, em legislação posterior. Rute 4:11–12 recorda Perez na bênção matrimonial, e Mateus 1:1–3 inclui explicitamente Tamar na genealogia de Jesus. Lucas 18:1–8 vincula o clamor por justiça à perseverança na oração. A graça, em perspectiva arminiana, não elimina a cooperação responsável nem transforma atos humanos reprováveis em mandamentos divinos.",
+        "doctrines": [
+          {
+            "title": "Justiça e responsabilidade",
+            "verse": 10,
+            "teaching": "A reprovação divina da conduta de Onã mostra que a exploração do outro e a recusa deliberada da responsabilidade não são moralmente indiferentes.",
+            "limit": "Não se pode deduzir deste julgamento uma regra universal sobre masturbação, contracepção ou a causa da morte de pessoas hoje."
+          },
+          {
+            "title": "Confissão de culpa",
+            "verse": 26,
+            "teaching": "A admissão de Judá expõe a incoerência de acusar Tamar sem considerar sua própria omissão, e reconhece a necessidade de verdade nas relações humanas.",
+            "limit": "A narrativa não afirma que toda consequência foi reparada nem detalha o arrependimento futuro de Judá."
+          },
+          {
+            "title": "Providência e graça",
+            "verse": 29,
+            "teaching": "O nascimento de Perez ganha importância na história bíblica porque a linhagem messiânica prossegue mesmo em meio às falhas da família.",
+            "limit": "A inclusão na genealogia de Cristo não legitima o pecado nem torna necessários os meios utilizados pelos personagens."
+          }
+        ],
+        "interpretive_care": "O dever de parentesco daquele contexto não autoriza coação sexual ou matrimonial. O texto explicita o propósito de Onã, não uma regra geral sobre práticas sexuais. Não trate Tamar como estereótipo de prostituta; ela age ante a promessa não cumprida. A ordem de Judá para queimá-la não é mandamento divino e não deve ser legitimada. Não exija testemunhos íntimos ou exposição de vítimas.",
+        "questions": [
+          "De que maneira as palavras de Judá nos versos 11 e 26 revelam o compromisso que faltou cumprir?",
+          "Como reconhecer a vulnerabilidade de Tamar sem transformar sua iniciativa em regra para todas as situações?",
+          "O que a inclusão de Tamar em Mateus 1 ensina sobre a graça de Deus e a responsabilidade humana?"
+        ],
+        "exercise": "Faça um quadro com três colunas: compromisso, ação e consequência. Preencha com os versos 8–11, 14 e 26. Identifique uma responsabilidade que você pode assumir de forma justa nesta semana.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Judá se afasta da casa e passa a viver com Hira, em Adulão.",
+            "interpretation": "O deslocamento muda o foco narrativo da história dos irmãos de José para o ambiente familiar próprio de Judá.",
+            "limit": "Não se informa a razão íntima dessa separação."
+          },
+          {
+            "verse": 2,
+            "observation": "Judá conhece e se casa com uma mulher filha de Sua, um cananeu.",
+            "interpretation": "A formação dessa família introduz os vínculos em que se desenvolverá o conflito por descendência.",
+            "limit": "A origem étnica da esposa não constitui condenação moral."
+          },
+          {
+            "verse": 3,
+            "observation": "O primeiro filho do casal recebe de Judá o nome de Er.",
+            "interpretation": "A ordem dos nascimentos estabelece a posição do filho mais velho e prepara o vínculo genealógico depois ameaçado.",
+            "limit": "Não é possível inferir o futuro moral de Er de seu nome."
+          },
+          {
+            "verse": 4,
+            "observation": "A esposa de Judá tem outro filho e lhe dá o nome de Onã.",
+            "interpretation": "O segundo filho entra na mesma linha familiar e ficará diante da responsabilidade de preservar o nome do irmão.",
+            "limit": "Não há caracterização moral de Onã neste verso."
+          },
+          {
+            "verse": 5,
+            "observation": "O terceiro filho recebe o nome de Selá quando a família vive em Quezibe.",
+            "interpretation": "A terceira posição de Selá terá importância diante das mortes dos filhos mais velhos e da espera de Tamar.",
+            "limit": "Não reconstruir detalhes não informados da infância de Selá."
+          },
+          {
+            "verse": 6,
+            "observation": "Judá providencia o casamento de Er com uma mulher chamada Tamar.",
+            "interpretation": "O verso situa Tamar dentro da família, sob uma estrutura matrimonial organizada pelo chefe familiar.",
+            "limit": "O relato não detalha os sentimentos ou o consentimento dos envolvidos."
+          },
+          {
+            "verse": 7,
+            "observation": "A vida de Er é descrita como perversa; o Senhor o faz morrer.",
+            "interpretation": "A morte é apresentada como julgamento divino da conduta de Er, abrindo a crise familiar da viúva.",
+            "limit": "Não atribuir a toda morte uma causa de pecado pessoal."
+          },
+          {
+            "verse": 8,
+            "observation": "Judá orienta Onã a casar com Tamar e preservar a descendência do irmão.",
+            "interpretation": "A finalidade explicitamente familiar distingue o dever de cunhado de uma união voltada apenas aos interesses de Onã.",
+            "limit": "O costume narrado não autoriza relações sem consentimento."
+          },
+          {
+            "verse": 9,
+            "observation": "Onã mantém relações, mas deliberadamente impede descendência para o irmão.",
+            "interpretation": "A repetição da conduta manifesta a recusa da responsabilidade que lhe havia sido confiada, enquanto se beneficia da união.",
+            "limit": "Não derivar desse caso condenação geral de masturbação ou contracepção."
+          },
+          {
+            "verse": 10,
+            "observation": "O Senhor reprova a atitude de Onã e provoca sua morte.",
+            "interpretation": "O narrador vincula o julgamento à ação descrita e oferece uma avaliação moral inequívoca da conduta daquele personagem.",
+            "limit": "Não aplicar automaticamente o mesmo juízo a outros casos."
+          },
+          {
+            "verse": 11,
+            "observation": "Judá manda Tamar voltar à casa dos pais e aguardar o crescimento de Selá.",
+            "interpretation": "Seu temor pela vida do filho mais novo resulta em uma espera que transfere à viúva o peso da decisão familiar.",
+            "limit": "O medo de Judá não demonstra que Tamar causou as mortes."
+          },
+          {
+            "verse": 12,
+            "observation": "A esposa de Judá morre; terminado o luto, ele viaja com Hira.",
+            "interpretation": "O transcurso dos acontecimentos situa a visita aos tosquiadores como ocasião posterior ao período de luto.",
+            "limit": "Não julgar o modo como outras pessoas vivem seu luto."
+          },
+          {
+            "verse": 13,
+            "observation": "Tamar recebe informação da ida de seu sogro a Timna.",
+            "interpretation": "A notícia abre uma oportunidade de iniciativa para uma pessoa que até então permanecia em situação de espera.",
+            "limit": "O relato não ordena vigiar familiares."
+          },
+          {
+            "verse": 14,
+            "observation": "Tamar troca o traje de viúva e se disfarça, pois a união com Selá não foi encaminhada.",
+            "interpretation": "A motivação é explicada pela injustiça da promessa não cumprida; sua ação expõe a desigualdade de poder daquele contexto.",
+            "limit": "O disfarce não é oferecido como método geral para obter justiça."
+          },
+          {
+            "verse": 15,
+            "observation": "Judá interpreta a mulher velada como prostituta sem identificá-la.",
+            "interpretation": "O contraste entre o conhecimento do leitor e a percepção de Judá prepara a reversão da acusação posterior.",
+            "limit": "Não se pode generalizar o uso de véus a partir dessa associação."
+          },
+          {
+            "verse": 16,
+            "observation": "Judá propõe relações e Tamar pergunta pelo pagamento, sem ele saber sua identidade.",
+            "interpretation": "A conversa revela que a iniciativa sexual de Judá coincide com o plano de Tamar, mas ele desconhece a relação familiar.",
+            "limit": "A descrição da troca não constitui recomendação ética de relações por pagamento."
+          },
+          {
+            "verse": 17,
+            "observation": "Judá promete um cabrito e Tamar solicita garantias do futuro pagamento.",
+            "interpretation": "O pedido será decisivo para que a palavra de Tamar possa ser corroborada por elementos que identifiquem Judá.",
+            "limit": "Não tomar a negociação como orientação comercial ou sexual."
+          },
+          {
+            "verse": 18,
+            "observation": "Tamar recebe o selo, o cordão e o cajado; Judá se relaciona com ela, que engravida.",
+            "interpretation": "Os objetos permitem ligar a gravidez a uma pessoa concreta e posteriormente contestar a acusação desigual.",
+            "limit": "O narrador registra fatos sem aprovar toda estratégia empregada."
+          },
+          {
+            "verse": 19,
+            "observation": "Tamar volta a vestir as roupas que identificavam sua condição de viúva.",
+            "interpretation": "O retorno ao vestuário anterior preserva a tensão entre seu estado público e aquilo que Judá ainda desconhece.",
+            "limit": "A roupa de uma mulher não determina sua dignidade."
+          },
+          {
+            "verse": 20,
+            "observation": "Hira procura a mulher para entregar o cabrito e recuperar os objetos de Judá.",
+            "interpretation": "A missão confirma o compromisso de pagamento, mas seu fracasso deixa as garantias em poder de Tamar.",
+            "limit": "Não inferir a intenção moral de Hira além do que se informa."
+          },
+          {
+            "verse": 21,
+            "observation": "Os moradores dizem nunca ter visto a prostituta a quem Hira procura.",
+            "interpretation": "A resposta acentua o desconhecimento de quem procura a mulher e prepara a revelação de sua identidade.",
+            "limit": "Não estabelecer uma regra sobre o ofício ou as mulheres de Enaim."
+          },
+          {
+            "verse": 22,
+            "observation": "Hira retorna sem encontrar a mulher e transmite a resposta dos moradores.",
+            "interpretation": "A informação comprova os limites da busca, mantendo Judá sem acesso aos bens que o identificarão.",
+            "limit": "Não supor que os moradores tenham mentido."
+          },
+          {
+            "verse": 23,
+            "observation": "Judá aceita deixar seus objetos para evitar que zombem dele.",
+            "interpretation": "A preocupação declarada com a reputação contrasta com sua posterior disposição de condenar Tamar publicamente.",
+            "limit": "Evitar ridículo não justifica abandonar responsabilidades."
+          },
+          {
+            "verse": 24,
+            "observation": "Noticiada a gravidez de Tamar, Judá ordena que seja queimada.",
+            "interpretation": "A acusação desencadeia uma sentença desproporcional que revela a desigualdade entre quem acusa e quem é julgada.",
+            "limit": "A sentença de Judá não é uma ordem divina nem modelo de justiça."
+          },
+          {
+            "verse": 25,
+            "observation": "Tamar envia os objetos e pede que Judá reconheça a quem pertencem.",
+            "interpretation": "A apresentação de elementos verificáveis demonstra a ligação de Judá com o fato que ele pretende punir.",
+            "limit": "A busca de provas não deve colocar vítimas em risco."
+          },
+          {
+            "verse": 26,
+            "observation": "Judá reconhece a responsabilidade por não ter entregue Selá e não volta a ter relações com Tamar.",
+            "interpretation": "O reconhecimento comparativo reverte o juízo anterior e permite que a omissão do acusador seja explicitamente nomeada.",
+            "limit": "Não significa aprovação universal de todos os atos nem reparação completa."
+          },
+          {
+            "verse": 27,
+            "observation": "Ao chegar o tempo do parto, Tamar tem gêmeos em seu ventre.",
+            "interpretation": "A descendência antes ameaçada reaparece no desfecho, mudando o ponto de atenção do conflito para o nascimento.",
+            "limit": "Não fazer promessa de fertilidade para quem passa por infertilidade."
+          },
+          {
+            "verse": 28,
+            "observation": "A parteira amarra um fio vermelho no pulso do menino cuja mão aparece primeiro.",
+            "interpretation": "O marcador pretende registrar a ordem de nascimento, importante no horizonte genealógico que o capítulo desenvolve.",
+            "limit": "Não atribuir ao fio poder espiritual ou proteção sobrenatural."
+          },
+          {
+            "verse": 29,
+            "observation": "O primeiro a nascer por completo é Perez, depois que o irmão recolhe a mão.",
+            "interpretation": "O nome de Perez está ligado à surpresa da parteira e introduz uma figura que ganhará relevância na genealogia bíblica.",
+            "limit": "Não converter as circunstâncias do parto em profecia pessoal."
+          },
+          {
+            "verse": 30,
+            "observation": "Zerá nasce em seguida, identificado pelo fio que traz no pulso.",
+            "interpretation": "O verso encerra o capítulo reconhecendo ambos os filhos e preservando a distinção entre seus nomes.",
+            "limit": "Não atribuir menor dignidade a Zerá pela ordem de nascimento."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 1,
+    "chapter_number": 39,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco tradicionalmente associado a Moisés; este episódio não identifica seu redator.",
+        "audience": "Israel recebe a narrativa de José como memória da origem de sua permanência no Egito; a Igreja a lê à luz da fidelidade de Deus em toda a história da redenção.",
+        "genre": "Narrativa patriarcal de escravização, serviço sob domínio estrangeiro, assédio e injustiça.",
+        "setting": "Após ser vendido por seus irmãos, José passa da condição de escravo doméstico na casa de um oficial do faraó à prisão destinada aos presos do rei. O capítulo não fornece data absoluta nem identifica o faraó."
+      },
+      "exegesis": {
+        "structure": "1–6: José na casa de Potifar; 7–12: assédio persistente e fuga; 13–20: acusação falsa e prisão; 21–23: presença e bondade de Deus na prisão.",
+        "terms": [
+          {
+            "term": "O Senhor estava com José",
+            "explanation": "Fórmula que emoldura a ascensão doméstica e o encarceramento; a presença divina continua mesmo quando muda a condição social do servo."
+          },
+          {
+            "term": "Administrador",
+            "explanation": "José recebe responsabilidade delegada sobre bens domésticos, mas permanece sujeito à autoridade de Potifar; administração não equivale a liberdade pessoal."
+          },
+          {
+            "term": "Pecar contra Deus",
+            "explanation": "A recusa de José associa lealdade humana e responsabilidade diante do Senhor; não reduz a santidade à reputação pública."
+          },
+          {
+            "term": "Bondade do Senhor",
+            "explanation": "A ação divina em favor de José alcança a própria prisão; não depende de uma resolução imediata de seu injusto encarceramento."
+          }
+        ]
+      },
+      "theology": "A presença graciosa de Deus precede e acompanha a resposta fiel de José. O trabalho responsável e a recusa ao pecado não são moedas para comprar proteção, e a escravização e a prisão continuam sendo injustiças. Na leitura pentecostal arminiana, a iniciativa providencial de Deus não torna a maldade dos agentes necessária nem desculpável; sua graça possibilita uma resposta real e responsável, mesmo quando outras pessoas abusam de seu poder.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 37,
+          "start": 36,
+          "end": 36,
+          "explanation": "O final do capítulo 37 já associa a venda de José ao oficial egípcio Potifar; o capítulo 39 retoma essa história e acompanha sua vida doméstica."
+        },
+        {
+          "book_id": 1,
+          "chapter": 40,
+          "start": 14,
+          "end": 15,
+          "explanation": "José pede ajuda para sair da prisão e declara a injustiça de sua situação; a providência não torna dispensável buscar reparação."
+        },
+        {
+          "book_id": 44,
+          "chapter": 7,
+          "start": 9,
+          "end": 10,
+          "explanation": "Estêvão resume a inveja dos patriarcas, a venda do irmão e a presença de Deus que o conduz posteriormente à responsabilidade no Egito."
+        },
+        {
+          "book_id": 60,
+          "chapter": 2,
+          "start": 19,
+          "end": 23,
+          "explanation": "Pedro situa o sofrimento injusto diante do exemplo de Cristo e do juízo justo de Deus; a conexão esclarece integridade sob injustiça, não uma ordem de permanecer exposto à violência."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP sobre o antigo Egito para investigar organização doméstica, administração e prisões no contexto de Gênesis 39."
+        }
+      ],
+      "reflection": "A fidelidade não torna uma pessoa invulnerável ao abuso ou à acusação falsa. José não perde o cuidado divino por ser vítima de violência e sofrer prisão. A comunidade cristã deve acolher quem sofre, promover justiça e não substituir proteção prática por conselhos de mera resignação.",
+      "tension": "Os bens de Potifar prosperam e José age responsavelmente; entretanto, sua integridade é seguida por uma acusação falsa e perda de segurança. A narrativa preserva a tensão entre favor divino e injustiça humana.",
+      "learning": "A graça convida à fidelidade e à proteção da dignidade humana; Deus permanece presente mesmo quando as consequências de agir corretamente são dolorosas. Não se deve confundir adaptação a um ambiente injusto com sua aprovação moral.",
+      "applications": [
+        "Examine limites nas relações de trabalho e autoridade; quando houver abuso ou assédio, procure apoio seguro, recursos de proteção e orientação adequada, sem se culpar pelo comportamento do agressor.",
+        "Use responsabilidades recebidas para servir com integridade, sem converter confiança em licença para controlar ou explorar outras pessoas.",
+        "Pratique escuta respeitosa diante de denúncias e favoreça apuração responsável, proteção e justiça, sem generalizar a acusação falsa desta narrativa."
+      ],
+      "prayer": "Senhor, sustenta os que enfrentam opressão e injustiça. Dá-nos coragem para agir em verdade, sabedoria para procurar proteção e disposição para defender quem está vulnerável. Que tua bondade nos ensine a servir sem explorar e a esperar sem negar a dor.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:39",
+        "edition": "ONBV",
+        "thesis": "A presença de Deus acompanha José em condições de opressão e injustiça e sustenta seu serviço fiel, sem aprovar os abusos cometidos contra ele.",
+        "summary": "José é vendido no Egito e passa a administrar os bens de Potifar. A mulher de seu senhor o pressiona sexualmente em repetidas ocasiões; José recusa e foge quando ela o agarra. Ela usa a capa deixada por ele para sustentar uma história falsa perante os empregados e o marido. Potifar se ira e envia José à prisão. O Senhor continua com José, e o carcereiro passa a lhe confiar responsabilidades.",
+        "reading_method": "Compare as referências à presença do Senhor nos versos 2–5 e 21–23. Distinga o que o narrador informa das palavras pronunciadas pelos personagens, sobretudo a acusação dos versos 14–18. Observe a diferença entre posição administrativa e liberdade pessoal.",
+        "movements": [
+          {
+            "title": "Serviço sob domínio",
+            "start": 1,
+            "end": 6,
+            "explanation": "José chega ao Egito como escravo, mas recebe responsabilidades domésticas, e o narrador atribui a bênção à presença de Deus."
+          },
+          {
+            "title": "Limites e fuga",
+            "start": 7,
+            "end": 12,
+            "explanation": "José rejeita os pedidos persistentes da mulher de Potifar em nome da lealdade e da responsabilidade diante de Deus e foge da coerção física."
+          },
+          {
+            "title": "Acusação e cárcere",
+            "start": 13,
+            "end": 20,
+            "explanation": "A mulher inverte o sentido da fuga de José ao narrá-la aos empregados e ao marido; o oficial reage enviando José à prisão."
+          },
+          {
+            "title": "Bondade na prisão",
+            "start": 21,
+            "end": 23,
+            "explanation": "A presença divina permanece na situação de encarceramento e José recebe tarefas sob a supervisão do carcereiro."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "O narrador afirma a presença do Senhor precisamente quando José está sob domínio de um senhor estrangeiro."
+          },
+          {
+            "verse": 9,
+            "insight": "A argumentação de José articula confiança recebida, relação matrimonial e responsabilidade diante de Deus."
+          },
+          {
+            "verse": 10,
+            "insight": "A recusa repetida não encerra o assédio; a responsabilidade pela insistência pertence à pessoa que pressiona."
+          },
+          {
+            "verse": 14,
+            "insight": "O discurso da mulher incorpora a origem hebraica de José à versão falsa de sua experiência."
+          },
+          {
+            "verse": 21,
+            "insight": "A prisão não encerra a presença divina; a conjunção adversativa destaca a continuidade de sua bondade."
+          }
+        ],
+        "biblical_theology": "Gênesis 39 integra a história da família de Jacó no caminho rumo ao Egito. Estêvão (Atos 7:9–10) destaca a inveja dos irmãos e a presença divina sem absolver os responsáveis pela venda. José pede ajuda para sair da prisão em Gênesis 40:14–15. A leitura cristã reconhece no sofrimento injusto um tema que encontra expressão culminante no sofrimento sem pecado de Cristo (1 Pedro 2:19–23), sem fazer de José um substituto redentor. A abordagem pentecostal arminiana preserva a distinção entre a ação providencial de Deus e as escolhas culpáveis de pessoas que resistem ao bem.",
+        "doctrines": [
+          {
+            "title": "Providência na adversidade",
+            "verse": 21,
+            "teaching": "A bondade divina permanece acessível no ambiente de sofrimento, mesmo antes de ocorrer qualquer mudança na situação institucional de José.",
+            "limit": "Não se pode prometer a toda vítima ascensão profissional, libertação imediata ou ausência de trauma."
+          },
+          {
+            "title": "Santidade e responsabilidade",
+            "verse": 9,
+            "teaching": "José entende que a violação da confiança e do vínculo matrimonial também constitui pecado contra Deus. A fidelidade envolve decisões concretas.",
+            "limit": "Não se deve responsabilizar vítimas pelo assédio, por não conseguirem escapar ou por suas respostas involuntárias à violência."
+          },
+          {
+            "title": "Justiça e verdade",
+            "verse": 14,
+            "teaching": "A história distingue a realidade conhecida pelo narrador da versão acusatória usada contra José e recorda a importância da verdade nas relações de poder.",
+            "limit": "Um relato bíblico de acusação falsa não prova que denúncias contemporâneas sejam geralmente falsas, nem substitui investigação responsável."
+          }
+        ],
+        "interpretive_care": "Não transforme a resistência de José em padrão obrigatório de reação para quem sofre abuso. O escravizado tem sua liberdade restringida, mesmo quando exerce administração. A aparência física jamais torna uma pessoa responsável por ser assediada. A narrativa informa que esta acusação específica é falsa; não justifica suspeita generalizada contra mulheres ou denunciantes. A segurança da vítima e a busca de assistência e justiça são compatíveis com a fé.",
+        "questions": [
+          "Como a repetição da presença do Senhor no início e no fim do capítulo modifica sua compreensão da bênção?",
+          "Quais responsabilidades José reconhece na recusa e quais desigualdades de poder limitam suas possibilidades?",
+          "Como uma comunidade pode acolher denúncias, proteger pessoas vulneráveis e favorecer uma apuração justa?"
+        ],
+        "exercise": "Compare os versos 2 e 21 e registre o que permanece apesar da mudança social. Depois, identifique uma medida concreta que sua comunidade pode adotar para proteger pessoas vulneráveis e favorecer atendimento seguro a quem sofre assédio.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "José chega ao Egito vendido a Potifar, oficial ligado à guarda do faraó.",
+            "interpretation": "A narrativa retoma o comércio humano que separou José da família e situa sua história sob a autoridade de uma casa egípcia.",
+            "limit": "A compra de pessoas é relatada, não autorizada moralmente."
+          },
+          {
+            "verse": 2,
+            "observation": "O Senhor está com José, que passa a viver na casa do senhor egípcio.",
+            "interpretation": "A bênção é apresentada como iniciativa divina em um contexto de perda da liberdade, não como resultado da escravização.",
+            "limit": "A presença divina não transforma escravidão em condição desejável."
+          },
+          {
+            "verse": 3,
+            "observation": "Potifar percebe a companhia do Senhor e a bênção no trabalho de José.",
+            "interpretation": "O narrador relaciona o desempenho de José à ação de Deus, reconhecida inclusive pelo proprietário estrangeiro.",
+            "limit": "A percepção de Potifar não comprova sua conversão ou sua justiça."
+          },
+          {
+            "verse": 4,
+            "observation": "O senhor confia a José a administração da casa e de seus bens.",
+            "interpretation": "A confiança recebida amplia a atuação administrativa de José, sem abolir a desigualdade social e jurídica entre ambos.",
+            "limit": "Responsabilidade delegada não equivale a libertação da escravidão."
+          },
+          {
+            "verse": 5,
+            "observation": "A bênção alcança casa e campo de Potifar por causa de José.",
+            "interpretation": "A ação divina em favor de José produz efeitos para além de sua própria pessoa, tema coerente com a vocação patriarcal de bênção.",
+            "limit": "Não é garantia de lucro para todo empregador de um cristão."
+          },
+          {
+            "verse": 6,
+            "observation": "Potifar delega seus bens, reserva a própria alimentação e o narrador destaca a aparência de José.",
+            "interpretation": "O fechamento da unidade administrativa introduz o dado físico que prepara literariamente a mudança de foco no verso seguinte.",
+            "limit": "A beleza de José jamais o torna responsável pelo assédio."
+          },
+          {
+            "verse": 7,
+            "observation": "A mulher de Potifar cobiça José e solicita relação sexual.",
+            "interpretation": "O pedido parte de uma pessoa situada na casa que detém poder sobre José, circunstância que torna a relação especialmente desigual.",
+            "limit": "Desejo de uma autoridade não cria obrigação ou consentimento."
+          },
+          {
+            "verse": 8,
+            "observation": "José recusa o pedido e recorda a confiança depositada nele por Potifar.",
+            "interpretation": "Ele identifica seu dever de integridade no exercício de uma responsabilidade que não lhe concede direito irrestrito.",
+            "limit": "Nenhuma recusa precisa de justificativa para ser respeitada."
+          },
+          {
+            "verse": 9,
+            "observation": "José reconhece o vínculo matrimonial e caracteriza a ação proposta como pecado contra Deus.",
+            "interpretation": "Sua compreensão de lealdade alcança tanto relações humanas quanto sua consciência diante do Senhor, mesmo sem fiscalização externa.",
+            "limit": "A mulher é pessoa, não propriedade; o contexto não legitima domínio conjugal."
+          },
+          {
+            "verse": 10,
+            "observation": "Ela insiste diariamente, e José continua recusando e evitando sua proximidade.",
+            "interpretation": "A sequência registra pressão repetida após negativa clara; a persistência da mulher agrava sua responsabilidade.",
+            "limit": "Não culpe quem, por medo ou dependência, não consiga afastar-se."
+          },
+          {
+            "verse": 11,
+            "observation": "José vai à casa para trabalhar quando não há outros empregados presentes.",
+            "interpretation": "A ausência de testemunhas modifica as condições da cena, tornando possível o abuso de poder descrito no próximo verso.",
+            "limit": "Ir ao local de trabalho não constitui convite sexual."
+          },
+          {
+            "verse": 12,
+            "observation": "A mulher agarra a capa de José e ele foge, deixando-a nas mãos dela.",
+            "interpretation": "A narrativa informa a passagem da pressão verbal ao ato físico de agarrar; José procura interromper a situação mediante fuga.",
+            "limit": "Reações diante de coerção variam; fugir não é condição para ser vítima."
+          },
+          {
+            "verse": 13,
+            "observation": "A mulher vê que José fugiu e que tem a capa dele.",
+            "interpretation": "O objeto deixado na fuga torna-se ponto de ligação entre o acontecimento e a versão que ela apresentará posteriormente.",
+            "limit": "Um objeto isolado não permite reconstruir todos os fatos."
+          },
+          {
+            "verse": 14,
+            "observation": "Ela convoca os empregados, descreve José como hebreu trazido pelo marido e inverte os papéis da cena.",
+            "interpretation": "O narrador permite ao leitor comparar essa versão com a fuga descrita antes; a referência étnica funciona como agravante retórico.",
+            "limit": "Esta acusação falsa não autoriza preconceito étnico nem suspeita geral contra denunciantes."
+          },
+          {
+            "verse": 15,
+            "observation": "A mulher alega que gritou e que José fugiu deixando a capa.",
+            "interpretation": "Ela incorpora um acontecimento verdadeiro, a fuga, à explicação que altera as circunstâncias da agressão.",
+            "limit": "Indícios precisam ser avaliados no conjunto, sem prejulgar denúncias."
+          },
+          {
+            "verse": 16,
+            "observation": "A capa fica guardada até que Potifar retorne.",
+            "interpretation": "A mulher conserva o elemento material para sustentar sua narrativa perante quem detém poder sobre José.",
+            "limit": "Posse de um objeto não equivale à prova conclusiva de culpa."
+          },
+          {
+            "verse": 17,
+            "observation": "Ela apresenta ao marido a acusação contra o escravo hebreu que ele trouxera.",
+            "interpretation": "A versão mantém a inversão das ações e associa a situação à decisão de Potifar de trazer José à casa.",
+            "limit": "Não generalize o caráter desta personagem para mulheres ou vítimas."
+          },
+          {
+            "verse": 18,
+            "observation": "A mulher repete que gritou e que José saiu deixando a capa.",
+            "interpretation": "A repetição encerra o relato acusatório, contrastando com a iniciativa física dela já conhecida pelo leitor.",
+            "limit": "A investigação do presente exige proteção e exame responsável dos fatos."
+          },
+          {
+            "verse": 19,
+            "observation": "Potifar ouve a história contada pela esposa e reage com ira.",
+            "interpretation": "A narrativa informa a emoção do oficial diante da acusação, preparando a reação punitiva do verso seguinte.",
+            "limit": "Não afirma explicitamente o alvo de sua ira nem descreve investigação."
+          },
+          {
+            "verse": 20,
+            "observation": "Potifar manda lançar José na prisão onde se encontravam presos do rei.",
+            "interpretation": "A posição de confiança anterior não protege José de sofrer encarceramento pelo poder de seu senhor.",
+            "limit": "O texto não registra julgamento formal nem torna a punição legítima."
+          },
+          {
+            "verse": 21,
+            "observation": "O Senhor continua com José e lhe demonstra bondade, favorecendo-o diante do carcereiro.",
+            "interpretation": "A declaração retoma o início da história e impede identificar a prisão com abandono por Deus.",
+            "limit": "Não promete que toda situação de prisão injusta será rapidamente resolvida."
+          },
+          {
+            "verse": 22,
+            "observation": "O carcereiro atribui a José responsabilidade pelo cuidado dos presos e por tarefas da prisão.",
+            "interpretation": "A nova função evidencia continuidade de serviço em circunstâncias distintas, sem desfazer por si mesma o encarceramento.",
+            "limit": "Responsabilidade não transfere a José a culpa pelo sistema prisional."
+          },
+          {
+            "verse": 23,
+            "observation": "O carcereiro confia a José as tarefas, e o Senhor o abençoa em suas atividades.",
+            "interpretation": "O final repete a dinâmica da casa de Potifar e deixa em aberto o desfecho social, sublinhando a fidelidade divina.",
+            "limit": "Prosperidade no serviço não prova a justiça da prisão nem promete sucesso material universal."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 21,
+    "study": {
+      "literary_context": {
+        "author": "O título não numerado atribui o salmo a Davi, sem informar sua ocasião exata.",
+        "audience": "Israel, comunidade que celebra o cuidado de Deus com seu rei.",
+        "genre": "Salmo real de ação de graças e confiança.",
+        "setting": "A vitória concedida ao rei enseja louvor público e expectativa de justiça; o capítulo não identifica uma campanha específica."
+      },
+      "exegesis": {
+        "structure": "1–7: Gratidão do rei; 8–12: Expectativa de justiça; 13–13: Louvor comunitário",
+        "terms": [
+          {
+            "term": "Coroa",
+            "explanation": "Símbolo de dignidade real cuja origem é atribuída à bondade divina."
+          },
+          {
+            "term": "Altíssimo",
+            "explanation": "Título que destaca a supremacia de Deus sobre os poderes humanos."
+          },
+          {
+            "term": "Mão direita",
+            "explanation": "Figura do poder eficaz do Senhor em enfrentar o mal."
+          },
+          {
+            "term": "Fonte de bênçãos",
+            "explanation": "A dignidade concedida ao rei alcança outras pessoas, não termina nele."
+          }
+        ]
+      },
+      "theology": "O domínio humano é subordinado à soberania de Deus. O salmo agradece pela preservação real e espera que Deus julgue o mal. No horizonte cristão, Cristo é o Rei definitivo cuja vitória inclui a cruz e a ressurreição; o discípulo responde em confiança e misericórdia, não por domínio violento.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 20,
+          "start": 4,
+          "end": 8,
+          "explanation": "O salmo anterior pede auxílio ao rei e contrasta confiança em Deus com confiança na força militar."
+        },
+        {
+          "book_id": 19,
+          "chapter": 72,
+          "start": 1,
+          "end": 4,
+          "explanation": "O rei ideal exerce justiça em favor dos necessitados, mostrando o propósito social da autoridade."
+        },
+        {
+          "book_id": 42,
+          "chapter": 1,
+          "start": 32,
+          "end": 33,
+          "explanation": "O anúncio do nascimento de Jesus liga seu reinado permanente à promessa davídica."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 19,
+          "end": 21,
+          "explanation": "Paulo entrega a vingança ao Senhor e chama os fiéis a vencer o mal com o bem."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para aprofundar o contexto da passagem."
+        }
+      ],
+      "reflection": "É possível agradecer por uma vitória sem transformar adversários em pessoas descartáveis. A oração real devolve o mérito ao Senhor e convida a exercer influência a serviço de outros.",
+      "tension": "A gratidão pela vitória convive com imagens fortes de julgamento. Devemos distinguir o horizonte da monarquia antiga da vocação cristã diante dos inimigos.",
+      "learning": "A confiança no Senhor sustenta a gratidão e a responsabilidade. A justiça divina não autoriza vingança privada.",
+      "applications": [
+        "Identifique um benefício recebido e agradeça sem atribuí-lo exclusivamente ao próprio esforço.",
+        "Use uma posição de influência para proteger uma pessoa vulnerável.",
+        "Quando ferido, busque justiça por meios responsáveis e resista à retaliação."
+      ],
+      "prayer": "Senhor, recebe nosso louvor por tua bondade. Ensina-nos a usar toda influência para servir e a entregar a ti o julgamento, sem abandonar a proteção dos vulneráveis.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:21",
+        "edition": "ONBV",
+        "thesis": "A vitória e a estabilidade do rei dependem da bondade do Senhor, cuja força é celebrada pela comunidade.",
+        "summary": "O salmo começa com gratidão pela alegria, pela vida e pela honra do rei. Em seguida, destaca a confiança dele no amor do Altíssimo. A segunda parte usa imagens militares de julgamento contra inimigos, encerrando com um convite comunitário ao louvor.",
+        "reading_method": "Observe a quem o poema atribui os benefícios do rei. Leia os versos de julgamento no contexto real de Israel e confronte sua aplicação contemporânea com Romanos 12:19–21.",
+        "movements": [
+          {
+            "title": "Gratidão do rei",
+            "start": 1,
+            "end": 7,
+            "explanation": "A oração atendida e as honras concedidas expressam a bondade do Senhor."
+          },
+          {
+            "title": "Expectativa de justiça",
+            "start": 8,
+            "end": 12,
+            "explanation": "Imagens intensas afirmam a derrota dos planos adversários."
+          },
+          {
+            "title": "Louvor comunitário",
+            "start": 13,
+            "end": 13,
+            "explanation": "A comunidade reconhece a força divina em oração e canto."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "A coroa surge como presente de Deus, não como conquista autônoma."
+          },
+          {
+            "verse": 7,
+            "insight": "A estabilidade tem como fundamento o amor do Altíssimo."
+          },
+          {
+            "verse": 13,
+            "insight": "O louvor final é coletivo, dirigido ao Senhor."
+          }
+        ],
+        "biblical_theology": "O domínio humano é subordinado à soberania de Deus. O salmo agradece pela preservação real e espera que Deus julgue o mal. No horizonte cristão, Cristo é o Rei definitivo cuja vitória inclui a cruz e a ressurreição; o discípulo responde em confiança e misericórdia, não por domínio violento. O salmo anterior pede auxílio ao rei e contrasta confiança em Deus com confiança na força militar. O rei ideal exerce justiça em favor dos necessitados, mostrando o propósito social da autoridade. O anúncio do nascimento de Jesus liga seu reinado permanente à promessa davídica. Paulo entrega a vingança ao Senhor e chama os fiéis a vencer o mal com o bem.",
+        "doctrines": [
+          {
+            "title": "Providência",
+            "verse": 2,
+            "teaching": "O fiel reconhece a benevolência de Deus ao receber respostas à oração.",
+            "limit": "O testemunho real não promete que todo pedido será atendido conforme o desejo."
+          },
+          {
+            "title": "Reinado",
+            "verse": 4,
+            "teaching": "A esperança de duração do rei encontra horizonte definitivo no reinado eterno de Cristo.",
+            "limit": "Não ensina que reis históricos sejam imortais."
+          },
+          {
+            "title": "Justiça divina",
+            "verse": 9,
+            "teaching": "Deus não ignora o mal nem os projetos destrutivos; sua justiça sustenta a esperança dos que sofrem.",
+            "limit": "Não fornece autorização para violência religiosa, vingança privada ou punição coletiva."
+          }
+        ],
+        "interpretive_care": "Não identifique automaticamente adversários pessoais ou políticos com inimigos de Deus. As imagens bélicas do salmo real não são instruções de conduta moderna. A justiça deve preservar a dignidade humana, inclusive de quem sofre injustiça.",
+        "questions": [
+          "Como a coroa recebida modifica nossa compreensão de liderança?",
+          "Qual diferença existe entre confiar na justiça divina e exigir vingança?",
+          "De que maneira Cristo redefine nossa compreensão de vitória?"
+        ],
+        "exercise": "Escreva uma oração de gratidão incluindo um compromisso de serviço, e uma situação em que você precisa buscar justiça sem retaliação.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O rei celebra a força divina e as vitórias que recebe.",
+            "interpretation": "A alegria real encontra seu fundamento em Deus, não na superioridade pessoal.",
+            "limit": "Nem toda vitória política representa aprovação divina."
+          },
+          {
+            "verse": 2,
+            "observation": "O Senhor atende aos desejos e orações do rei.",
+            "interpretation": "A comunidade reconhece o resultado como dádiva e motivo de gratidão.",
+            "limit": "Não é promessa universal de realização de desejos."
+          },
+          {
+            "verse": 3,
+            "observation": "Deus concede bênçãos e uma coroa de ouro.",
+            "interpretation": "A dignidade da função real é recebida e implica responsabilidade perante quem a concede.",
+            "limit": "O metal precioso não é medida da fidelidade do governante."
+          },
+          {
+            "verse": 4,
+            "observation": "O rei pede vida e recebe a promessa poética de longa duração.",
+            "interpretation": "A linguagem real celebra preservação e continuidade; o cristão encontra no Messias a plenitude da esperança de vida permanente.",
+            "limit": "Não atribui imortalidade física aos reis históricos."
+          },
+          {
+            "verse": 5,
+            "observation": "Vitórias trazem honra e majestade concedidas pelo Senhor.",
+            "interpretation": "O louvor desloca a honra do homem para a origem divina dos benefícios.",
+            "limit": "Reputação não demonstra caráter justo."
+          },
+          {
+            "verse": 6,
+            "observation": "O rei é constituído fonte de bênçãos e se alegra com a presença divina.",
+            "interpretation": "A capacidade de servir outros e a alegria da comunhão são mais centrais que o prestígio.",
+            "limit": "Não depende de riqueza ou posição pública."
+          },
+          {
+            "verse": 7,
+            "observation": "A confiança do rei está no Senhor e no cuidado do Altíssimo.",
+            "interpretation": "A estabilidade decorre da fidelidade divina, não de uma pretensa autossuficiência.",
+            "limit": "Não garante ausência de quedas, crises ou sofrimento."
+          },
+          {
+            "verse": 8,
+            "observation": "A imagem da mão divina alcança os opositores.",
+            "interpretation": "O poema afirma que a resistência à justiça de Deus não escapa indefinidamente de seu alcance.",
+            "limit": "Não autoriza identificar todo crítico como inimigo do Senhor."
+          },
+          {
+            "verse": 9,
+            "observation": "A ira e o fogo figuram o juízo contra os inimigos.",
+            "interpretation": "A severidade poética apresenta a justiça divina como capaz de interromper projetos maus.",
+            "limit": "Não autoriza atos de violência religiosa."
+          },
+          {
+            "verse": 10,
+            "observation": "O poema descreve a extinção da geração inimiga.",
+            "interpretation": "A imagem de derrota total pertence à linguagem de conflito real e à expectativa de encerramento da ameaça.",
+            "limit": "Não legitima punição coletiva nem hostilidade contra descendentes."
+          },
+          {
+            "verse": 11,
+            "observation": "Planos contra o Senhor não alcançam êxito.",
+            "interpretation": "A soberania divina oferece esperança de que o mal não terá a palavra definitiva.",
+            "limit": "Não promete êxito imediato a projetos humanos supostamente religiosos."
+          },
+          {
+            "verse": 12,
+            "observation": "Os adversários fogem diante da imagem do arco.",
+            "interpretation": "A figura transmite a reversão do poder dos inimigos e a segurança esperada em Deus.",
+            "limit": "Não prescreve técnicas de guerra ou retaliação."
+          },
+          {
+            "verse": 13,
+            "observation": "O povo pede manifestação do poder divino e promete louvor.",
+            "interpretation": "O término atribui a vitória a Deus e transforma a experiência em adoração comunitária.",
+            "limit": "Não faz da celebração uma glorificação da violência."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 43,
+    "chapter_number": 21,
+    "study": {
+      "literary_context": {
+        "author": "A conclusão associa o relato ao discípulo amado, testemunha dos fatos; a tradição cristã o identifica com João.",
+        "audience": "Leitores chamados a crer no Cristo ressuscitado e segui-lo.",
+        "genre": "Narrativa conclusiva de aparição, restauração e testemunho.",
+        "setting": "Após as aparições em Jerusalém, a narrativa retorna ao mar da Galileia e à vocação dos discípulos."
+      },
+      "exegesis": {
+        "structure": "1–14: Pesca e reconhecimento; 15–19: Restauração e vocação; 20–25: Seguimento e testemunho",
+        "terms": [
+          {
+            "term": "Mar de Tiberíades",
+            "explanation": "Outro nome para o mar da Galileia, cenário da pesca e refeição."
+          },
+          {
+            "term": "Pastorear",
+            "explanation": "Imagem de cuidar, alimentar e conduzir o povo pertencente a Jesus."
+          },
+          {
+            "term": "Amor e amizade",
+            "explanation": "O grego alterna agapao e phileo no diálogo; a variação pode ter nuance, mas não sustenta por si só uma hierarquia fixa de amor."
+          },
+          {
+            "term": "Testemunho",
+            "explanation": "Relato que fundamenta a confiança dos leitores no acontecimento narrado."
+          }
+        ]
+      },
+      "theology": "O Cristo ressuscitado toma a iniciativa, sustenta seus discípulos, restaura Pedro e o chama ao serviço. A graça precede a resposta pessoal de amor e perseverança, sem apagar responsabilidade. O testemunho final sustenta a fé no Senhor vivo.",
+      "connections": [
+        {
+          "book_id": 42,
+          "chapter": 5,
+          "start": 4,
+          "end": 11,
+          "explanation": "Uma pesca abundante acompanha o chamado inicial de Pedro, formando paralelo literário com a cena de João."
+        },
+        {
+          "book_id": 43,
+          "chapter": 18,
+          "start": 15,
+          "end": 18,
+          "explanation": "A negação de Pedro junto ao fogo contextualiza a conversa restauradora posterior."
+        },
+        {
+          "book_id": 26,
+          "chapter": 34,
+          "start": 11,
+          "end": 16,
+          "explanation": "O Senhor assume a busca e o cuidado de suas ovelhas, contexto profético para a responsabilidade pastoral confiada a Pedro."
+        },
+        {
+          "book_id": 60,
+          "chapter": 5,
+          "start": 2,
+          "end": 4,
+          "explanation": "A exortação de Pedro aos líderes enfatiza cuidado voluntário, exemplo e rejeição à dominação."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para aprofundar o contexto da passagem."
+        }
+      ],
+      "reflection": "Fracassos não precisam definir definitivamente um discípulo. Jesus oferece presença, chama à verdade e devolve responsabilidade; seu convite pessoal não exige comparação com outras trajetórias.",
+      "tension": "Pedro recebe nova missão, mas também ouve que o caminho será custoso. A restauração não significa uma vida sem perdas.",
+      "learning": "A graça do Ressuscitado acolhe e habilita resposta de fé; o cuidado de outros requer amor, responsabilidade e fidelidade, não comparação.",
+      "applications": [
+        "Reconheça um erro concreto e, quando possível e seguro, pratique reparação.",
+        "Sirva alguém de modo respeitoso sem usar autoridade para controlar.",
+        "Identifique uma comparação improdutiva e volte sua atenção ao próximo passo de fidelidade."
+      ],
+      "prayer": "Jesus ressuscitado, obrigado por tua presença fiel. Restaura-nos com verdade e graça, ensina-nos a cuidar de pessoas sem dominar e a seguir-te mesmo quando o caminho é difícil.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "43:21",
+        "edition": "ONBV",
+        "thesis": "Jesus ressuscitado acolhe os discípulos, restaura Pedro para cuidar de seu povo e reafirma o chamado pessoal ao seguimento.",
+        "summary": "Sete discípulos pescam sem resultado até receber orientação de Jesus. Reconhecem o Senhor e partilham uma refeição. A conversa seguinte restaura Pedro mediante três perguntas e três encargos de cuidado. Jesus anuncia o custo de seu discipulado e corrige a comparação com outro discípulo. O evangelho termina confirmando o testemunho e reconhecendo que a obra de Cristo excede o que foi escrito.",
+        "reading_method": "Compare a refeição e a tríplice pergunta com o contexto de João 18. Observe a iniciativa de Jesus, as respostas de Pedro, o chamado repetido e a diferença entre a palavra condicional de Jesus e o rumor dos discípulos.",
+        "movements": [
+          {
+            "title": "Pesca e reconhecimento",
+            "start": 1,
+            "end": 14,
+            "explanation": "Jesus orienta a pesca, provê alimento e é reconhecido como Ressuscitado."
+          },
+          {
+            "title": "Restauração e vocação",
+            "start": 15,
+            "end": 19,
+            "explanation": "O diálogo restaura o discípulo e atribui-lhe responsabilidade pastoral com custo."
+          },
+          {
+            "title": "Seguimento e testemunho",
+            "start": 20,
+            "end": 25,
+            "explanation": "Jesus redireciona a comparação, enquanto a conclusão corrige o rumor e confirma o testemunho."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 6,
+            "insight": "A pesca abundante acontece após orientação de Jesus."
+          },
+          {
+            "verse": 17,
+            "insight": "A tristeza diante da terceira pergunta vem acompanhada de uma nova comissão."
+          },
+          {
+            "verse": 23,
+            "insight": "O narrador distingue explicitamente a hipótese de Jesus da conclusão do rumor."
+          }
+        ],
+        "biblical_theology": "O Cristo ressuscitado toma a iniciativa, sustenta seus discípulos, restaura Pedro e o chama ao serviço. A graça precede a resposta pessoal de amor e perseverança, sem apagar responsabilidade. O testemunho final sustenta a fé no Senhor vivo. Uma pesca abundante acompanha o chamado inicial de Pedro, formando paralelo literário com a cena de João. A negação de Pedro junto ao fogo contextualiza a conversa restauradora posterior. O Senhor assume a busca e o cuidado de suas ovelhas, contexto profético para a responsabilidade pastoral confiada a Pedro. A exortação de Pedro aos líderes enfatiza cuidado voluntário, exemplo e rejeição à dominação.",
+        "doctrines": [
+          {
+            "title": "Ressurreição",
+            "verse": 14,
+            "teaching": "A aparição e a refeição integram o testemunho de Jesus realmente ressuscitado.",
+            "limit": "Não reduza o episódio a uma metáfora de prosperidade."
+          },
+          {
+            "title": "Restauração",
+            "verse": 17,
+            "teaching": "A iniciativa de Jesus abre espaço para resposta sincera e renovação de serviço.",
+            "limit": "Não institui retorno automático à liderança após abuso: responsabilidade, segurança e avaliação permanecem necessárias."
+          },
+          {
+            "title": "Discipulado",
+            "verse": 19,
+            "teaching": "O chamado ao seguimento persiste inclusive diante do sofrimento e da perspectiva da morte.",
+            "limit": "Não exige procurar sofrimento, aceitar violência ou impedir proteção."
+          }
+        ],
+        "interpretive_care": "Não use os verbos gregos agapao e phileo como prova isolada de graus espirituais. O número de peixes não recebe interpretação simbólica no texto. A referência ao discípulo amado não autoriza doutrinas sobre imortalidade física. Restauração espiritual não é desculpa para ignorar danos ou reintegrar líderes sem critérios.",
+        "questions": [
+          "Como a refeição revela a iniciativa e o cuidado do Ressuscitado?",
+          "O que o diálogo ensina sobre amor e responsabilidade pastoral?",
+          "Como o final corrige a tendência de medir nossa vocação pela trajetória de outra pessoa?"
+        ],
+        "exercise": "Leia 15–22, escreva um passo concreto para cuidar de alguém e uma comparação que precisa abandonar. Ore e execute o serviço com consentimento e respeito.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus volta a aparecer junto ao mar da Galileia.",
+            "interpretation": "A localização e a repetição situam a manifestação na continuidade da ressurreição, com discípulos em circunstâncias comuns.",
+            "limit": "Não promete aparições físicas semelhantes a todos."
+          },
+          {
+            "verse": 2,
+            "observation": "Sete discípulos estão reunidos, alguns identificados pelo nome.",
+            "interpretation": "A narrativa concretiza a comunidade que recebe Jesus, incluindo diferentes trajetórias de fé.",
+            "limit": "Não atribui simbolismo obrigatório ao número sete."
+          },
+          {
+            "verse": 3,
+            "observation": "Pedro e os demais saem a pescar sem resultado durante a noite.",
+            "interpretation": "A experiência de trabalho frustrado prepara o contraste narrativo com a iniciativa de Jesus.",
+            "limit": "A ausência de resultado não prova desobediência espiritual."
+          },
+          {
+            "verse": 4,
+            "observation": "Jesus aparece ao amanhecer sem ser logo reconhecido.",
+            "interpretation": "A iniciativa do Ressuscitado antecede a percepção dos seguidores.",
+            "limit": "Não explica a razão fisiológica da demora em reconhecê-lo."
+          },
+          {
+            "verse": 5,
+            "observation": "Jesus pergunta se têm peixe e eles respondem negativamente.",
+            "interpretation": "O diálogo acolhe a necessidade concreta dos discípulos antes da orientação seguinte.",
+            "limit": "Não torna toda privação um teste sobrenatural."
+          },
+          {
+            "verse": 6,
+            "observation": "Jesus orienta o lançamento da rede à direita, e ela se enche.",
+            "interpretation": "O sinal manifesta sua autoridade e generosidade em uma situação específica.",
+            "limit": "Não garante lucro nem ensina método de pesca universal."
+          },
+          {
+            "verse": 7,
+            "observation": "O discípulo amado reconhece Jesus, e Pedro se lança à água.",
+            "interpretation": "Os gestos diferentes convergem na alegria de reencontrar o Senhor.",
+            "limit": "Não estabelece competição de fervor espiritual."
+          },
+          {
+            "verse": 8,
+            "observation": "Os demais aproximam o barco e arrastam a rede.",
+            "interpretation": "A narrativa inclui a contribuição cooperativa dos discípulos, além da reação de Pedro.",
+            "limit": "Não converte o detalhe da distância em código profético."
+          },
+          {
+            "verse": 9,
+            "observation": "Na praia há fogo, peixe e pão.",
+            "interpretation": "Jesus já oferece provisão antes de receber a pesca dos discípulos, concretizando hospitalidade.",
+            "limit": "Não assegura a cada crente provisão material sem dificuldade."
+          },
+          {
+            "verse": 10,
+            "observation": "Jesus pede parte dos peixes recém-pescados.",
+            "interpretation": "Seu cuidado acolhe a participação dos discípulos na refeição compartilhada.",
+            "limit": "Não implica que a graça dependa de pagamento humano."
+          },
+          {
+            "verse": 11,
+            "observation": "Pedro traz a rede intacta com 153 peixes.",
+            "interpretation": "O número concreto reforça o caráter do relato da pesca extraordinária.",
+            "limit": "O texto não explica um significado numerológico obrigatório."
+          },
+          {
+            "verse": 12,
+            "observation": "Jesus convida à refeição, e os seguidores sabem que é ele.",
+            "interpretation": "O encontro sustenta o reconhecimento do Ressuscitado e a comunhão restaurada.",
+            "limit": "Não prescreve uma cerimônia litúrgica específica."
+          },
+          {
+            "verse": 13,
+            "observation": "Jesus distribui pão e peixe.",
+            "interpretation": "O gesto de servir manifesta o cuidado pessoal do Senhor vivo.",
+            "limit": "Não identifica explicitamente a refeição com a Ceia eucarística."
+          },
+          {
+            "verse": 14,
+            "observation": "O narrador conta esta como a terceira manifestação aos discípulos após ressuscitar.",
+            "interpretation": "A sucessão de manifestações fortalece o testemunho comunitário.",
+            "limit": "Não exclui aparições a outras pessoas."
+          },
+          {
+            "verse": 15,
+            "observation": "Jesus pergunta pelo amor de Pedro e confia-lhe os cordeiros.",
+            "interpretation": "A relação com Cristo se expressa em cuidado do rebanho que pertence ao próprio Senhor.",
+            "limit": "Não é possível definir com certeza o referente de estes outros nem deduzir graus fixos de amor dos verbos gregos."
+          },
+          {
+            "verse": 16,
+            "observation": "Jesus repete a pergunta e ordena cuidar das ovelhas.",
+            "interpretation": "O chamado pastoral é reafirmado, mostrando que a resposta de amor envolve ação concreta.",
+            "limit": "Não confere autoridade para dominar ou explorar."
+          },
+          {
+            "verse": 17,
+            "observation": "A terceira pergunta entristece Pedro e novamente resulta em encargo pastoral.",
+            "interpretation": "O diálogo recorda a tríplice negação e oferece restauração baseada no conhecimento de Jesus.",
+            "limit": "Não exige repetir confissões de modo humilhante ou culpar a vítima."
+          },
+          {
+            "verse": 18,
+            "observation": "Jesus contrasta a liberdade da juventude de Pedro com sua vulnerabilidade futura.",
+            "interpretation": "A vocação pode envolver limites que não dependem da escolha do discípulo.",
+            "limit": "Não torna a velhice ou dependência uma punição espiritual."
+          },
+          {
+            "verse": 19,
+            "observation": "O narrador associa a previsão à morte de Pedro, e Jesus o chama a segui-lo.",
+            "interpretation": "O seguimento permanece central diante da perspectiva de perda e sofrimento.",
+            "limit": "Não manda procurar martírio ou consentir com abuso."
+          },
+          {
+            "verse": 20,
+            "observation": "Pedro percebe o discípulo amado que estivera próximo de Jesus na ceia.",
+            "interpretation": "O retorno a essa figura conecta a cena final ao testemunho anterior do evangelho.",
+            "limit": "Não exige identificação de todos os discípulos não nomeados."
+          },
+          {
+            "verse": 21,
+            "observation": "Pedro pergunta pelo destino do outro discípulo.",
+            "interpretation": "A pergunta abre espaço para Jesus distinguir caminhos pessoais de fidelidade.",
+            "limit": "Não permite inferir inveja ou motivação que o texto não declara."
+          },
+          {
+            "verse": 22,
+            "observation": "Jesus formula hipótese sobre o outro e redireciona Pedro ao seguimento.",
+            "interpretation": "A soberania do Senhor sobre as trajetórias impede fazer da comparação o centro da vocação.",
+            "limit": "Não afirma que o discípulo permaneceria fisicamente vivo até a volta de Cristo."
+          },
+          {
+            "verse": 23,
+            "observation": "O narrador corrige o rumor de que o discípulo não morreria.",
+            "interpretation": "A distinção entre hipótese e afirmação é fundamental para interpretar fielmente as palavras de Jesus.",
+            "limit": "Não autoriza marcar datas da volta de Cristo."
+          },
+          {
+            "verse": 24,
+            "observation": "O relato atribui testemunho e registro ao discípulo amado e reafirma sua veracidade.",
+            "interpretation": "A conclusão sustenta a confiança do leitor em testemunhas dos acontecimentos.",
+            "limit": "Não resolve sozinho todas as questões modernas de autoria e composição."
+          },
+          {
+            "verse": 25,
+            "observation": "O evangelho encerra afirmando que há muitos outros feitos de Jesus.",
+            "interpretation": "A hipérbole celebra a grandeza do Senhor e a seleção dos acontecimentos escritos.",
+            "limit": "Não é cálculo físico de livros nem licença para inventar relatos sobre Jesus."
+          }
+        ]
+      }
+    }
+  }
+]
