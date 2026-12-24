@@ -66,7 +66,7 @@ async function enter(page,address){
  await page.getByLabel("CPF ou e-mail",{exact:true}).fill(address);
  await page.getByLabel("Senha",{exact:true}).fill(password);
  await page.getByRole("button",{name:"Entrar no LABGAME"}).click();
- if(!seenChurchIntro.has(address)){await page.getByRole("heading",{name:"Você frequenta ou é membro de uma igreja?"}).waitFor();await page.getByRole("button",{name:"Não",exact:true}).click();seenChurchIntro.add(address)}
+ if(!seenChurchIntro.has(address)){await page.getByRole("heading",{name:"Você frequenta ou é membro de uma igreja?"}).waitFor();await page.getByRole("button",{name:"Continuar sem vincular",exact:true}).click();seenChurchIntro.add(address)}
  await page.getByText(address,{exact:true}).waitFor();
 }
 async function checkPublicRanking(page){
