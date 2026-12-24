@@ -1,0 +1,1266 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 42,
+    "study": {
+      "literary_context": {
+        "author": "O Pentateuco é tradicionalmente relacionado a Moisés; a narrativa de José não identifica seu narrador individual.",
+        "audience": "A memória de Israel acompanha a família de Jacó até a crise que antecede sua mudança ao Egito; a comunidade cristã lê a história à luz da revelação bíblica mais ampla.",
+        "genre": "Narrativa patriarcal de reconhecimento, culpa e sobrevivência familiar",
+        "setting": "A fome atinge Canaã e leva dez filhos de Jacó a comprar cereal no Egito, onde José administra o abastecimento. A identidade egípcia pública de José e a presença de um intérprete contribuem para que os irmãos não o reconheçam."
+      },
+      "exegesis": {
+        "structure": "1–5: partida dos irmãos; 6–17: reconhecimento, acusação e prisão; 18–24: mudança das condições e recordação do pecado; 25–28: provisão e dinheiro devolvido; 29–35: relato e descoberta em Canaã; 36–38: temor de Jacó e recusa.",
+        "terms": [
+          {
+            "term": "Temor de Deus",
+            "explanation": "José invoca sua reverência a Deus ao modificar as condições da prova e permitir que a maioria volte para socorrer as famílias famintas."
+          },
+          {
+            "term": "Homens honestos",
+            "explanation": "A defesa contra a acusação de espionagem é verdadeira nesse aspecto, mas a pretensão de plena integridade contrasta com o crime antigo contra José."
+          },
+          {
+            "term": "Prestar contas do sangue",
+            "explanation": "Rúben reconhece a gravidade da violência e a responsabilidade que permanece, embora os irmãos não saibam o destino de José."
+          },
+          {
+            "term": "Reconhecimento",
+            "explanation": "José identifica seus irmãos; eles desconhecem sua identidade. A desigualdade de conhecimento produz a tensão e prepara a revelação posterior."
+          }
+        ]
+      },
+      "theology": "A providência divina opera na história sem converter a maldade humana em virtude. O encontro reabre a memória da ofensa e a necessidade da verdade. Reverência a Deus, responsabilidade moral e misericórdia são compatíveis com o exercício de autoridade, mas a narrativa não apresenta cada estratégia de José como norma universal. A graça chama o ser humano a uma resposta responsável, não a uma confissão meramente motivada por medo.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 37,
+          "start": 5,
+          "end": 10,
+          "explanation": "Os sonhos de José incluíam a imagem de seus irmãos inclinando-se diante dele, retomada quando os dez se prostram perante o governador."
+        },
+        {
+          "book_id": 1,
+          "chapter": 45,
+          "start": 4,
+          "end": 8,
+          "explanation": "Mais adiante José revela a identidade e interpreta sua trajetória como preservação de vidas. Essa interpretação não apaga a afirmação de que os irmãos o venderam."
+        },
+        {
+          "book_id": 20,
+          "chapter": 28,
+          "start": 13,
+          "end": 13,
+          "explanation": "O provérbio distingue ocultação de pecado da confissão acompanhada de abandono da conduta e misericórdia."
+        },
+        {
+          "book_id": 47,
+          "chapter": 7,
+          "start": 9,
+          "end": 11,
+          "explanation": "Paulo distingue a tristeza que conduz ao arrependimento daquela que não produz mudança. O medo inicial dos irmãos não basta para demonstrar conversão plena."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário IVP de contexto do Antigo Testamento, para aprofundar o comércio de grãos, a autoridade do governador e as práticas de viagem e custódia na narrativa de Gênesis 42."
+        }
+      ],
+      "reflection": "O passado reaparece numa situação em que os irmãos dependem da pessoa que outrora trataram como descartável. José escuta uma confissão que não lhe é dirigida e chora. A história ainda não chegou à reconciliação; abre espaço para que a família encare sua verdade sem negar as dores de cada pessoa.",
+      "tension": "Os irmãos precisam alimentar a família, mas a exigência de trazer Benjamim põe em risco aquilo que Jacó mais teme perder. José detém autoridade e informação que os demais não possuem; sua atitude mistura rigor, compaixão e reserva, sem que todos os seus motivos sejam explicitados.",
+      "learning": "Arrependimento responsável envolve mais que receio das consequências. A fé encoraja a verdade, o cuidado dos vulneráveis e a reparação possível. O sofrimento não prova por si só que alguém esteja sendo punido por Deus.",
+      "applications": [
+        "Identifique uma responsabilidade que você evita reconhecer e procure um meio seguro e concreto de reparação, sem exigir reconciliação imediata de quem foi ferido.",
+        "Se tiver autoridade, examine se as suas decisões também protegem pessoas dependentes e vulneráveis, evitando intimidação desnecessária.",
+        "Ao ouvir alguém em luto, não atribua sua dor a pecados ocultos. Ofereça presença, escuta e apoio prático."
+      ],
+      "prayer": "Senhor, conduz-nos à verdade com tua misericórdia. Dá-nos coragem para reconhecer e abandonar o pecado, sabedoria para cuidar dos vulneráveis e paciência para não apressar a reconciliação. Sustenta quem sofre e ensina-nos a agir com justiça.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:42",
+        "edition": "ONBV",
+        "thesis": "O primeiro reencontro de José com seus irmãos põe a culpa escondida diante da necessidade de sobreviver e prepara uma reconciliação que ainda exige verdade e responsabilidade.",
+        "summary": "Jacó envia dez filhos ao Egito por causa da fome, mantendo Benjamim consigo. Os irmãos se inclinam diante de José sem reconhecê-lo. José lembra os sonhos e os acusa de espionagem, exigindo a presença do caçula. Após três dias de prisão, ele permite que nove voltem com mantimentos e deixa Simeão detido. Os irmãos recordam sua violência contra José; o governador escuta e chora em segredo. O cereal e o dinheiro devolvido assustam a família. Jacó lamenta as perdas e se recusa a enviar Benjamim.",
+        "reading_method": "Compare a prostração no verso 6 com os sonhos de Gênesis 37. Leia a primeira exigência nos versos 15–17 e a alteração nos versos 18–20. Depois, examine a confissão dos irmãos e a reação de Jacó, distinguindo as falas dos personagens das conclusões do narrador.",
+        "movements": [
+          {
+            "title": "A fome e a viagem",
+            "start": 1,
+            "end": 5,
+            "explanation": "Jacó procura uma saída concreta para a escassez e mantém Benjamim em Canaã enquanto envia os outros dez filhos."
+          },
+          {
+            "title": "O governador reconhece os irmãos",
+            "start": 6,
+            "end": 17,
+            "explanation": "Os irmãos se prostram diante de José, que recorda seus sonhos e mantém em segredo sua identidade enquanto os põe à prova."
+          },
+          {
+            "title": "Condições alteradas e culpa reconhecida",
+            "start": 18,
+            "end": 24,
+            "explanation": "José permite o retorno da maioria com alimento e escuta a confissão dos irmãos, antes de manter Simeão preso."
+          },
+          {
+            "title": "Alimento e dinheiro devolvido",
+            "start": 25,
+            "end": 28,
+            "explanation": "A ordem de José garante provisão e restitui o preço do cereal, mas a descoberta produz medo entre os viajantes."
+          },
+          {
+            "title": "Relato em Canaã",
+            "start": 29,
+            "end": 35,
+            "explanation": "Os filhos relatam as condições do governador, e a descoberta de todo o dinheiro amplia a inquietação familiar."
+          },
+          {
+            "title": "O temor de Jacó",
+            "start": 36,
+            "end": 38,
+            "explanation": "A promessa extrema de Rúben não vence a tristeza nem o receio do pai diante de uma nova perda."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 6,
+            "insight": "Os dez irmãos se inclinam diante de José, mas somente ele conhece a identidade de todos."
+          },
+          {
+            "verse": 18,
+            "insight": "A expressão do temor de Deus antecede a alteração das condições para preservar a vida."
+          },
+          {
+            "verse": 21,
+            "insight": "Os irmãos recordam a angústia de José e a recusa de ouvir suas súplicas."
+          },
+          {
+            "verse": 24,
+            "insight": "O narrador revela as lágrimas de José enquanto os irmãos continuam ignorando sua identidade."
+          },
+          {
+            "verse": 35,
+            "insight": "A descoberta de todos os pagamentos devolvidos intensifica o temor de Jacó e seus filhos."
+          }
+        ],
+        "biblical_theology": "Em Gênesis 37:5–10, os sonhos provocam hostilidade; em 42:6–9, a prostração e a lembrança retomam esse fio. Gênesis 45:4–8 explicitará posteriormente a preservação divina da vida. Provérbios 28:13 ensina que confessar e abandonar o pecado são inseparáveis; 2 Coríntios 7:9–11 distingue a tristeza que conduz ao arrependimento daquela que produz morte. A tradição arminiana reconhece a ação graciosa de Deus que chama pessoas à responsabilidade sem atribuir a Deus a intenção má dos agentes humanos.",
+        "doctrines": [
+          {
+            "title": "Providência sem fatalismo",
+            "verse": 9,
+            "teaching": "O reencontro recorda os sonhos e abre caminho para a preservação futura da família. A soberania divina não torna justa a violência que os irmãos praticaram.",
+            "limit": "Os sonhos não autorizam qualquer leitor a presumir que ocupará posição de domínio sobre seus adversários."
+          },
+          {
+            "title": "Autoridade e reverência",
+            "verse": 18,
+            "teaching": "José liga a oportunidade de preservar vidas ao temor de Deus. A responsabilidade de quem governa inclui considerar as pessoas que dependem de suas decisões.",
+            "limit": "Nem a prisão nem a acusação de José constituem mandamento para líderes religiosos, familiares ou civis reproduzirem."
+          },
+          {
+            "title": "Culpa e arrependimento",
+            "verse": 21,
+            "teaching": "Os irmãos reconhecem que agiram com insensibilidade contra José. A memória da vítima começa a romper o silêncio, mas o arrependimento deve manifestar-se também em mudança de conduta.",
+            "limit": "O medo dos irmãos não prova que toda aflição seja castigo divino ou que a reconciliação já tenha ocorrido."
+          }
+        ],
+        "interpretive_care": "Não transforme o uso de disfarce, acusação, cárcere ou retenção de um irmão em autorização para manipulação. Não atribua causalmente toda tragédia a pecados anteriores; a conclusão dos irmãos no verso 21 é sua própria interpretação. Não espere que uma vítima confronte ou retome contato com seu agressor sem segurança e consentimento. Respeite o sofrimento de Jacó, sem presumir diagnóstico psicológico.",
+        "questions": [
+          "Que diferença existe entre a alegação de honestidade e a lembrança da violência nos versos 11 e 21?",
+          "Como a mudança das condições nos versos 18–20 revela a importância de preservar a vida diante da necessidade?",
+          "Que diferença há entre sentir medo das consequências e assumir responsabilidade pela reparação de uma ofensa?"
+        ],
+        "exercise": "Faça um quadro das perspectivas de José, dos irmãos e de Jacó. Anote o que cada parte sabe, ignora e teme. Leia os versos 9, 21–24 e 36–38 e identifique uma atitude responsável a tomar sem julgar a dor alheia.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jacó sabe da existência de alimento no Egito e questiona a inércia dos filhos.",
+            "interpretation": "A fome exige iniciativa; a pergunta rompe a paralisia e introduz a viagem que unirá novamente a família.",
+            "limit": "A passagem não afirma que a espera inicial fosse pecado."
+          },
+          {
+            "verse": 2,
+            "observation": "O pai manda os filhos comprarem trigo para que a família sobreviva.",
+            "interpretation": "A finalidade é concreta: evitar a morte. A providência se manifesta aqui por meios comuns de comércio e deslocamento.",
+            "limit": "Não é promessa de que todo recurso material esteja imediatamente disponível."
+          },
+          {
+            "verse": 3,
+            "observation": "Dez irmãos de José partem para adquirir cereal no Egito.",
+            "interpretation": "O número reduzido prepara o contraste entre a presença dos dez irmãos e a ausência de Benjamim.",
+            "limit": "O verso não informa a duração da viagem."
+          },
+          {
+            "verse": 4,
+            "observation": "Jacó retém Benjamim por medo de que ele sofra algum mal.",
+            "interpretation": "A perda anterior de José ajuda a compreender a proteção especial do filho da mesma mãe.",
+            "limit": "Não é diagnóstico clínico do luto de Jacó."
+          },
+          {
+            "verse": 5,
+            "observation": "Os filhos de Israel viajam juntamente com outros afetados pela fome em Canaã.",
+            "interpretation": "A crise ultrapassa a família patriarcal e coloca essa família dentro de uma necessidade regional compartilhada.",
+            "limit": "O texto não calcula a população atingida."
+          },
+          {
+            "verse": 6,
+            "observation": "Os irmãos se inclinam diante de José, governador responsável pelo abastecimento.",
+            "interpretation": "A prostração diante daquele que haviam rejeitado retoma o tema dos sonhos em Gênesis 37, sem reconhecimento mútuo.",
+            "limit": "Não confundir gesto diante de autoridade com adoração divina."
+          },
+          {
+            "verse": 7,
+            "observation": "José reconhece os irmãos, oculta sua identidade e os interroga asperamente.",
+            "interpretation": "A desigualdade de conhecimento permite que José conduza o reencontro enquanto os irmãos ignoram quem os recebe.",
+            "limit": "A narrativa não determina todos os motivos de sua aspereza."
+          },
+          {
+            "verse": 8,
+            "observation": "José sabe quem são os irmãos; eles não sabem quem ele é.",
+            "interpretation": "O narrador destaca a assimetria que sustenta a tensão da cena e impede uma reconciliação imediata.",
+            "limit": "Não são explicitadas todas as razões do não reconhecimento."
+          },
+          {
+            "verse": 9,
+            "observation": "José lembra seus sonhos e acusa os irmãos de espionagem.",
+            "interpretation": "A recordação conecta o presente à narrativa anterior e a acusação inaugura uma prova de credibilidade.",
+            "limit": "Não há demonstração de que eles realmente fossem espiões."
+          },
+          {
+            "verse": 10,
+            "observation": "Os irmãos negam a acusação e declaram o propósito da compra.",
+            "interpretation": "A defesa é coerente com a tarefa de sobrevivência dada por Jacó, embora não revele seu passado violento.",
+            "limit": "A intenção comercial não prova integridade em toda a vida."
+          },
+          {
+            "verse": 11,
+            "observation": "Eles se apresentam como filhos do mesmo pai e homens honestos.",
+            "interpretation": "A alegação invoca o vínculo familiar e contrasta com a posterior recordação da crueldade praticada contra um irmão.",
+            "limit": "Não se deve confundir a negação de espionagem com falsa declaração de todos os fatos."
+          },
+          {
+            "verse": 12,
+            "observation": "José insiste que os irmãos querem descobrir fragilidades do país.",
+            "interpretation": "A repetição mantém sua autoridade e força os viajantes a explicar a composição da família.",
+            "limit": "Não se trata de comprovação de investigação legítima."
+          },
+          {
+            "verse": 13,
+            "observation": "Os irmãos falam de doze filhos; um está em casa e outro já não existe.",
+            "interpretation": "Ao mencionar a ausência de José sem identificá-lo, os irmãos falam de seu próprio passado diante da pessoa envolvida.",
+            "limit": "A expressão não prova que conhecessem sua morte."
+          },
+          {
+            "verse": 14,
+            "observation": "José repete a acusação, sem revelar sua identidade aos visitantes.",
+            "interpretation": "O impasse serve à progressão do relato e prepara as condições exigidas para verificar a história apresentada.",
+            "limit": "O narrador não declara a acusação verdadeira."
+          },
+          {
+            "verse": 15,
+            "observation": "José jura pela vida do faraó e exige a apresentação de Benjamim.",
+            "interpretation": "O juramento corresponde à posição pública de José no Egito, e a presença do caçula torna-se a condição da prova.",
+            "limit": "Não é autorização para usar juramentos como forma de coação."
+          },
+          {
+            "verse": 16,
+            "observation": "A primeira ordem prevê que apenas um busque o caçula e os demais fiquem detidos.",
+            "interpretation": "O teste proposto submete o relato dos irmãos a uma verificação que afeta diretamente seus familiares.",
+            "limit": "Não se afirma que a detenção seja juízo justo de Deus."
+          },
+          {
+            "verse": 17,
+            "observation": "Os irmãos ficam encarcerados por três dias.",
+            "interpretation": "A prisão prolonga a incerteza e separa o primeiro plano de José das condições mais brandas que virão.",
+            "limit": "Não é necessário impor simbolismo profético ao número três."
+          },
+          {
+            "verse": 18,
+            "observation": "Depois dos três dias, José oferece oportunidade de vida e afirma temer a Deus.",
+            "interpretation": "Sua declaração de reverência precede uma mudança prática que permite o socorro da família faminta.",
+            "limit": "O temor a Deus não legitima automaticamente todos os métodos usados."
+          },
+          {
+            "verse": 19,
+            "observation": "José permite que um irmão fique preso e que os outros levem alimento.",
+            "interpretation": "A nova condição reduz a retenção coletiva e considera pessoas em Canaã que dependem do abastecimento.",
+            "limit": "Não se deve reproduzir a retenção de reféns como prática pastoral."
+          },
+          {
+            "verse": 20,
+            "observation": "O retorno com Benjamim é exigido para confirmar a história, e os irmãos concordam.",
+            "interpretation": "A sobrevivência e a verificação tornam-se parte de um compromisso que dependerá da decisão de Jacó.",
+            "limit": "A concordância sob pressão não equivale a uma reconciliação."
+          },
+          {
+            "verse": 21,
+            "observation": "Os irmãos admitem culpa pela recusa de ouvir José quando ele suplicava.",
+            "interpretation": "A lembrança da aflição da vítima revela consciência moral que ultrapassa a dificuldade presente.",
+            "limit": "Sua própria atribuição do sofrimento não é uma regra universal sobre punição divina."
+          },
+          {
+            "verse": 22,
+            "observation": "Rúben recorda sua advertência e teme a prestação de contas pelo sangue.",
+            "interpretation": "A tentativa anterior de impedir a violência ressurge na sua fala, juntamente com a percepção de responsabilidade grave.",
+            "limit": "Sua declaração não elimina toda responsabilidade pessoal."
+          },
+          {
+            "verse": 23,
+            "observation": "O intérprete faz os irmãos suporem que José não compreende sua conversa.",
+            "interpretation": "A barreira linguística aparente possibilita uma conversa espontânea que revela a memória da ofensa.",
+            "limit": "Não se deduz qual idioma preciso foi utilizado."
+          },
+          {
+            "verse": 24,
+            "observation": "José chora longe deles e depois volta para algemar Simeão.",
+            "interpretation": "As lágrimas expõem envolvimento pessoal por trás da postura pública, mesmo enquanto mantém a condição estabelecida.",
+            "limit": "O capítulo não explica por que escolheu Simeão."
+          },
+          {
+            "verse": 25,
+            "observation": "José ordena cereal, restituição do pagamento e mantimentos para a viagem.",
+            "interpretation": "A provisão beneficia quem o havia maltratado e sustenta as famílias, apesar da identidade ainda oculta.",
+            "limit": "A razão exata para devolver o dinheiro não é explicitada."
+          },
+          {
+            "verse": 26,
+            "observation": "Os irmãos carregam o cereal em jumentos e saem do Egito.",
+            "interpretation": "A partida realiza a nova condição e desloca o conflito da audiência pública para a viagem de retorno.",
+            "limit": "O verso não descreve o itinerário completo."
+          },
+          {
+            "verse": 27,
+            "observation": "Na parada noturna, um irmão abre o saco para alimentar o jumento e encontra dinheiro.",
+            "interpretation": "Uma ação cotidiana revela inesperadamente a restituição secreta ordenada por José.",
+            "limit": "O texto não identifica qual irmão fez a descoberta."
+          },
+          {
+            "verse": 28,
+            "observation": "A descoberta é compartilhada, e o grupo se alarma diante do dinheiro devolvido.",
+            "interpretation": "A pergunta sobre a ação de Deus mostra como culpa, surpresa e medo moldam a interpretação da experiência.",
+            "limit": "Não prova que José tenha pretendido exatamente esse medo."
+          },
+          {
+            "verse": 29,
+            "observation": "Em Canaã, os filhos regressam à casa de Jacó e contam o acontecido.",
+            "interpretation": "O relato passa à perspectiva do pai, cuja decisão será indispensável para a próxima viagem.",
+            "limit": "A notícia ainda não revela a identidade do governador."
+          },
+          {
+            "verse": 30,
+            "observation": "Eles relatam a fala dura e a acusação de espionagem.",
+            "interpretation": "A descrição transmite a tensão da audiência tal como foi percebida pelos próprios irmãos.",
+            "limit": "A alegação não prova que houve espionagem."
+          },
+          {
+            "verse": 31,
+            "observation": "Os irmãos repetem ao pai que afirmaram ser honestos e não espiões.",
+            "interpretation": "A repetição destaca sua defesa pública, mas não inclui a confissão de culpa ouvida em segredo por José.",
+            "limit": "Não se pode concluir todos os detalhes do que foi omitido deliberadamente."
+          },
+          {
+            "verse": 32,
+            "observation": "A composição dos doze irmãos e a ausência de dois são relatadas novamente.",
+            "interpretation": "A versão mantém a narrativa familiar, sem reconhecer que o ausente é justamente a autoridade que os interroga.",
+            "limit": "A expressão sobre José não estabelece que ele estivesse morto."
+          },
+          {
+            "verse": 33,
+            "observation": "Os irmãos explicam que um permaneceria preso enquanto os demais levariam mantimento.",
+            "interpretation": "A condição de José combina prova e sustento das famílias, mas impõe uma nova perda temporária a Jacó.",
+            "limit": "A narrativa descreve a exigência sem aprová-la universalmente."
+          },
+          {
+            "verse": 34,
+            "observation": "A apresentação do caçula permitiria comprovação, libertação e possibilidade de negociar.",
+            "interpretation": "A promessa de libertar Simeão e obter acesso ao comércio vincula a próxima viagem à presença de Benjamim.",
+            "limit": "Não há garantia independente de que os irmãos conheçam todos os planos do governador."
+          },
+          {
+            "verse": 35,
+            "observation": "Ao esvaziar os sacos, todos descobrem o respectivo pagamento e sentem medo com Jacó.",
+            "interpretation": "A restituição generalizada, antes conhecida em apenas um saco, aumenta a incerteza da família.",
+            "limit": "Não está registrada acusação efetiva de furto por esse dinheiro neste capítulo."
+          },
+          {
+            "verse": 36,
+            "observation": "Jacó lamenta a ausência de José e Simeão e teme perder também Benjamim.",
+            "interpretation": "A experiência acumulada de perda informa sua interpretação da exigência como mais uma ameaça dolorosa.",
+            "limit": "O lamento não é uma avaliação onisciente da providência de Deus."
+          },
+          {
+            "verse": 37,
+            "observation": "Rúben oferece a vida de seus dois filhos como garantia da volta de Benjamim.",
+            "interpretation": "A promessa extrema revela o esforço de persuadir o pai, mas transfere a garantia a pessoas inocentes.",
+            "limit": "A oferta não legitima violência contra crianças nem constitui sacrifício ordenado."
+          },
+          {
+            "verse": 38,
+            "observation": "Jacó recusa a viagem de Benjamim, temendo morrer de tristeza diante de novo infortúnio.",
+            "interpretation": "A recusa encerra o episódio sem resolver a detenção de Simeão nem a necessidade de alimento futura.",
+            "limit": "A expressão sobre o único filho restante refere-se ao contexto de suas perdas, não à ausência dos demais filhos."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 1,
+    "chapter_number": 43,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco tradicionalmente associado a Moisés; o capítulo não identifica diretamente quem o redigiu.",
+        "audience": "Israel encontra nesta história a memória da preservação da família patriarcal no Egito; a Igreja a recebe no contexto de toda a revelação bíblica.",
+        "genre": "Narrativa patriarcal, com diálogos familiares, viagem e hospitalidade em ambiente de crise.",
+        "setting": "A fome continua em Canaã depois da primeira viagem dos irmãos ao Egito. Simeão permanece detido, José ainda não revelou sua identidade e Jacó teme perder Benjamim. A data absoluta e o faraó não são identificados."
+      },
+      "exegesis": {
+        "structure": "1–10: a fome e a responsabilidade assumida por Judá; 11–15: a partida autorizada por Israel; 16–25: o convite e o acolhimento; 26–34: encontro, lágrimas e refeição.",
+        "terms": [
+          {
+            "term": "Israel",
+            "explanation": "Nome de Jacó utilizado nesta passagem, que mantém em foco a família patriarcal de cuja história surgirá o povo de Israel."
+          },
+          {
+            "term": "Responsável",
+            "explanation": "Judá assume pessoalmente diante de seu pai a obrigação de trazer Benjamim de volta, em contraste com sua participação na venda de José."
+          },
+          {
+            "term": "Todo-poderoso",
+            "explanation": "Invocação do Deus capaz de conceder misericórdia quando a família necessita de proteção que não pode assegurar por seus próprios recursos."
+          },
+          {
+            "term": "Paz",
+            "explanation": "A palavra do administrador tranquiliza os irmãos, que esperavam acusação e escravização; o acolhimento contrasta com sua expectativa."
+          }
+        ]
+      },
+      "theology": "A providência de Deus opera no contexto da fome e de uma família ferida, sem tornar suas escolhas irresponsáveis. Judá passa a assumir pessoalmente o cuidado do irmão, Jacó pede misericórdia e José oferece alimento àqueles que antes o venderam. A misericórdia e a iniciativa divina precedem a resposta humana; na compreensão arminiana, a graça possibilita a responsabilidade, sem determinar necessariamente as escolhas pecaminosas nem absolver a culpa.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 37,
+          "start": 26,
+          "end": 28,
+          "explanation": "Judá havia proposto vender José; sua garantia pessoal em favor de Benjamim mostra mudança de atitude diante da responsabilidade fraterna."
+        },
+        {
+          "book_id": 1,
+          "chapter": 42,
+          "start": 36,
+          "end": 38,
+          "explanation": "A recusa inicial de Jacó, profundamente ferido pela aparente perda de José e pela ausência de Simeão, explica a resistência que persiste neste capítulo."
+        },
+        {
+          "book_id": 1,
+          "chapter": 44,
+          "start": 32,
+          "end": 34,
+          "explanation": "Judá retomará a garantia dada aqui e oferecerá ficar no lugar de Benjamim, tornando concreta sua responsabilidade pelo irmão."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "Paulo exorta à honestidade, à paz possível e à prática do bem diante do mal. A refeição oferecida por José ilustra uma aproximação com essa ética, sem equivaler à resolução completa do conflito."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP do Antigo Testamento, para aprofundar costumes de hospitalidade e relações sociais no Egito narrado em Gênesis."
+        }
+      ],
+      "reflection": "Em meio à fome, os irmãos são obrigados a enfrentar escolhas que a família vinha evitando. Judá assume seu compromisso, Jacó cede sem deixar de sentir medo e José não ignora sua própria emoção. Uma aproximação responsável combina misericórdia, verdade e cuidado, sem exigir que feridas antigas desapareçam antes do tempo.",
+      "tension": "A necessidade de alimento exige que Benjamim viaje, mas seu pai teme perdê-lo. No Egito, os irmãos esperam violência e encontram hospitalidade, embora a identidade de José e o conflito passado ainda permaneçam ocultos.",
+      "learning": "A fé não exclui planejamento, prestação de contas e cuidado com os vulneráveis. A graça favorece uma resposta moral responsável, e a reconciliação pode requerer tempo, verdade e mudanças verificáveis.",
+      "applications": [
+        "Reflita sobre um compromisso de cuidado que você pode assumir de modo responsável, sem prometer segurança absoluta nem transferir o risco a outras pessoas.",
+        "Se houver dívida ou erro legítimo de sua parte, busque esclarecimento e reparação por meios seguros; não confunda honestidade com obrigação de se expor a abuso.",
+        "Ao acolher alguém, combine generosidade com respeito aos limites emocionais e à segurança de cada pessoa."
+      ],
+      "prayer": "Deus todo-poderoso, concede-nos misericórdia em tempos de escassez e medo. Ensina-nos a cuidar de nossos irmãos, agir com honestidade e responder à tua graça com responsabilidade. Sustenta famílias feridas e ajuda-nos a buscar a paz com verdade, proteção e paciência.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "edition": "ONBV",
+        "chapter_id": "1:43",
+        "thesis": "Em uma família marcada por perdas, a providência de Deus favorece a preservação da vida e abre espaço à responsabilidade, à hospitalidade e à restauração ainda incompleta.",
+        "summary": "A fome se intensifica e a família precisa voltar ao Egito. Judá recorda as condições impostas pelo governante e se compromete pessoalmente com o retorno de Benjamim. Israel consente, recomenda presentes e devolução do pagamento, e pede misericórdia divina. No Egito, os visitantes temem escravização ao serem conduzidos à casa de José. O administrador os tranquiliza e reúne Simeão aos irmãos. José conversa com eles, chora em particular ao ver Benjamim e oferece uma refeição na qual o irmão mais novo recebe uma porção maior.",
+        "reading_method": "Leia os discursos de Jacó e Judá à luz dos acontecimentos de Gênesis 37 e 42. Compare o medo dos irmãos com a intenção explicitada por José ao administrador, distinguindo o conhecimento do narrador do conhecimento das personagens.",
+        "movements": [
+          {
+            "title": "Decisão na escassez",
+            "start": 1,
+            "end": 10,
+            "explanation": "O agravamento da fome exige nova viagem, e Judá assume pessoalmente responsabilidade por Benjamim."
+          },
+          {
+            "title": "Partida e oração",
+            "start": 11,
+            "end": 15,
+            "explanation": "Israel consente na partida, organiza os recursos e pede misericórdia ao Deus todo-poderoso diante da possibilidade de novas perdas."
+          },
+          {
+            "title": "Temor e hospitalidade",
+            "start": 16,
+            "end": 25,
+            "explanation": "O convite inesperado desperta medo, mas o administrador recebe os visitantes com paz, restitui Simeão ao convívio familiar e cuida de suas necessidades."
+          },
+          {
+            "title": "Encontro à mesa",
+            "start": 26,
+            "end": 34,
+            "explanation": "José pergunta pelo pai, abençoa Benjamim, chora em particular e serve a refeição que aproxima os irmãos sem revelar sua identidade."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 9,
+            "insight": "Judá assume pessoalmente o compromisso de trazer Benjamim, em contraste com o episódio da venda de José."
+          },
+          {
+            "verse": 14,
+            "insight": "Jacó invoca misericórdia divina e reconhece simultaneamente que poderá sofrer perdas."
+          },
+          {
+            "verse": 23,
+            "insight": "O administrador contrapõe à expectativa de acusação uma palavra de paz e a liberação de Simeão."
+          },
+          {
+            "verse": 30,
+            "insight": "José chora em particular, evidenciando que a posição elevada não eliminou sua ligação emocional com a família."
+          },
+          {
+            "verse": 34,
+            "insight": "A porção extraordinária de Benjamim é seguida de alegria à mesa, mas a tensão familiar ainda não está resolvida."
+          }
+        ],
+        "biblical_theology": "Gênesis 43 integra o relato da preservação da família patriarcal em meio à fome. Judá, antes envolvido na venda de José (37:26–28), assume responsabilidade que se concretizará em 44:32–34. A atitude misericordiosa de José aproxima-se tematicamente da exortação cristã a vencer o mal pelo bem (Rm 12:17–21), sem fazer dele o redentor definitivo ou equivaler suas escolhas ao sacrifício de Cristo. A graça divina abre caminhos de resposta livre e responsável, sem transformar a violência pretérita em vontade moral de Deus.",
+        "doctrines": [
+          {
+            "title": "Providência e oração",
+            "verse": 14,
+            "teaching": "A confiança no Deus todo-poderoso permite pedir misericórdia enquanto se tomam decisões prudentes, sem negar o sofrimento e os limites humanos.",
+            "limit": "Não é promessa de que toda viagem, crise ou decisão terá um desfecho seguro."
+          },
+          {
+            "title": "Responsabilidade fraterna",
+            "verse": 9,
+            "teaching": "Judá oferece prestação de contas por seu próprio compromisso, e o desenvolvimento narrativo permite acompanhar a transformação que ela exige.",
+            "limit": "A garantia pessoal não concede domínio sobre o irmão nem absolvição automática pelo mal anterior."
+          },
+          {
+            "title": "Misericórdia concreta",
+            "verse": 24,
+            "teaching": "O acolhimento pode tornar visível o cuidado por meio de necessidades concretas, em vez de permanecer apenas como discurso de boas intenções.",
+            "limit": "Hospitalidade não substitui justiça, verdade ou proteção diante de relações abusivas."
+          }
+        ],
+        "interpretive_care": "Não converter a fome em punição individual automática, nem considerar medo e lágrimas incompatíveis com fé. A restrição étnica à mesa é relatada e não prescrita. A refeição representa aproximação, não prova de perdão expresso ou reconciliação já consumada. Não atribua motivo psicológico inequívoco à porção de Benjamim, que o texto não explica.",
+        "questions": [
+          "Como a atitude de Judá neste capítulo contrasta com seu comportamento na venda de José?",
+          "Que relação existe entre a prudência de Israel e sua oração por misericórdia?",
+          "O que a hospitalidade oferecida e o medo dos irmãos nos ensinam sobre uma aproximação responsável?"
+        ],
+        "exercise": "Organize duas colunas: o que os irmãos temem e o que de fato lhes acontece na casa de José. Reflita sobre como distinguir expectativas de fatos e escolher um gesto concreto de cuidado responsável nesta semana.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A fome se agrava e continua afetando a terra.",
+            "interpretation": "A crise material prolongada impede que a família mantenha indefinidamente a situação criada na primeira viagem.",
+            "limit": "Não atribua toda escassez ao pecado de quem sofre."
+          },
+          {
+            "verse": 2,
+            "observation": "O cereal trazido do Egito termina, e Israel pede aos filhos que retornem para comprar alimento.",
+            "interpretation": "A sobrevivência da família requer nova ação; o alimento antes recebido não elimina a necessidade de planejamento.",
+            "limit": "A busca de sustento não representa ausência de fé."
+          },
+          {
+            "verse": 3,
+            "observation": "Judá recorda ao pai a condição imposta pelo governante egípcio quanto à presença do irmão mais novo.",
+            "interpretation": "Seu discurso recoloca o problema que Jacó preferia evitar: a compra depende de uma exigência já conhecida.",
+            "limit": "A exigência específica não é uma norma universal de autoridade."
+          },
+          {
+            "verse": 4,
+            "observation": "Judá declara que os irmãos viajarão caso Benjamim seja enviado com eles.",
+            "interpretation": "A proposta explicita que a decisão paterna afeta a possibilidade concreta de abastecer toda a família.",
+            "limit": "Não se conclui que a viagem esteja livre de perigo."
+          },
+          {
+            "verse": 5,
+            "observation": "Sem a autorização para levar Benjamim, os irmãos não pretendem partir.",
+            "interpretation": "A repetição da condição reforça a incompatibilidade entre preservar a situação atual e cumprir a exigência do governante.",
+            "limit": "A narrativa não recomenda usar ultimatos em todo conflito familiar."
+          },
+          {
+            "verse": 6,
+            "observation": "Israel lamenta que os filhos tenham informado a existência de outro irmão.",
+            "interpretation": "A reação revela a percepção paterna de ameaça e o sofrimento acumulado diante de perdas anteriores.",
+            "limit": "A dor de Jacó não prova que seus filhos erraram ao responder."
+          },
+          {
+            "verse": 7,
+            "observation": "Os irmãos explicam as perguntas do governante sobre a família e afirmam que não previram sua exigência.",
+            "interpretation": "O diálogo apresenta a perspectiva deles e reforça a assimetria de conhecimento entre os visitantes e José.",
+            "limit": "A fala dos personagens não deve ser ampliada além do relatado."
+          },
+          {
+            "verse": 8,
+            "observation": "Judá pede que Benjamim seja confiado aos seus cuidados e considera a sobrevivência de toda a casa.",
+            "interpretation": "A necessidade coletiva faz Judá argumentar em termos de preservação da vida, incluindo pai e crianças.",
+            "limit": "O cuidado coletivo não elimina a dignidade de Benjamim."
+          },
+          {
+            "verse": 9,
+            "observation": "Judá oferece garantia pessoal pela volta de Benjamim e aceita prestar contas ao pai.",
+            "interpretation": "Aquele que sugeriu vender José agora assume responsabilidade explícita por outro irmão, vínculo retomado em 44:32–34.",
+            "limit": "A mudança de disposição não apaga automaticamente a culpa anterior."
+          },
+          {
+            "verse": 10,
+            "observation": "Judá afirma que, sem a demora, o grupo já poderia ter retornado.",
+            "interpretation": "A fala exprime o peso do atraso diante da fome, pressionando por uma decisão sem resolver toda a incerteza.",
+            "limit": "É estimativa do personagem, não cronologia independente do narrador."
+          },
+          {
+            "verse": 11,
+            "observation": "Israel aceita a partida e orienta o envio de produtos valiosos da terra ao governante.",
+            "interpretation": "O presente busca favorecer o encontro e mostra a tentativa de conciliar necessidade, prudência e recursos disponíveis.",
+            "limit": "Não se trata de fórmula para comprar a misericórdia de Deus."
+          },
+          {
+            "verse": 12,
+            "observation": "Israel manda levar dinheiro adicional e devolver o pagamento encontrado nos sacos.",
+            "interpretation": "A restituição busca corrigir uma possível irregularidade sem presumir o motivo da devolução anterior.",
+            "limit": "A suspeita de engano é hipótese de Jacó, não fato confirmado."
+          },
+          {
+            "verse": 13,
+            "observation": "Israel autoriza a viagem levando também Benjamim ao encontro do governante.",
+            "interpretation": "A decisão altera a posição anterior de Jacó e permite enfrentar o impasse familiar apesar de seus temores.",
+            "limit": "Aceitar uma decisão difícil não significa deixar de sentir medo."
+          },
+          {
+            "verse": 14,
+            "observation": "Israel pede ao Deus todo-poderoso misericórdia para a libertação dos irmãos e reconhece sua possível desolação.",
+            "interpretation": "A oração combina dependência divina, amor pelos filhos e reconhecimento doloroso de limites humanos sobre o futuro.",
+            "limit": "O pedido não garante que toda oração receba o desfecho desejado."
+          },
+          {
+            "verse": 15,
+            "observation": "Os homens partem com presentes, dinheiro em dobro e Benjamim e comparecem diante de José.",
+            "interpretation": "A família executa as decisões dos diálogos anteriores, e a presença de Benjamim prepara nova fase do encontro.",
+            "limit": "Ainda não há revelação pública da identidade de José."
+          },
+          {
+            "verse": 16,
+            "observation": "José vê Benjamim e manda o administrador preparar uma refeição em sua casa.",
+            "interpretation": "O acolhimento inesperado altera o caráter aparente do encontro comercial e aproxima os irmãos do espaço doméstico de José.",
+            "limit": "A ordem para preparar a mesa ainda não encerra o conflito."
+          },
+          {
+            "verse": 17,
+            "observation": "O administrador cumpre a ordem e conduz os visitantes à casa de José.",
+            "interpretation": "A mediação doméstica concretiza a iniciativa do governante, embora os irmãos não conheçam a intenção por trás dela.",
+            "limit": "O texto não afirma que o administrador conheça a história familiar."
+          },
+          {
+            "verse": 18,
+            "observation": "Os irmãos temem acusação, escravização e perda dos animais por causa do dinheiro nos sacos.",
+            "interpretation": "A interpretação deles inverte o propósito de hospitalidade conhecido pelo leitor e evidencia sua vulnerabilidade perante o poder.",
+            "limit": "O medo narrado não prova que José pretendia escravizá-los aqui."
+          },
+          {
+            "verse": 19,
+            "observation": "Eles resolvem abordar o administrador da casa de José.",
+            "interpretation": "A iniciativa oferece um caminho de esclarecimento antes que a suspeita imaginada se transforme em acusação formal.",
+            "limit": "A conversa prudente não é garantia de segurança em contextos abusivos."
+          },
+          {
+            "verse": 20,
+            "observation": "Os irmãos começam a explicar ao administrador que já haviam comprado alimento no Egito.",
+            "interpretation": "O início respeitoso do relato estabelece o contexto da transação anterior e prepara a exposição do problema.",
+            "limit": "O relato não afirma que a situação financeira anterior estivesse resolvida."
+          },
+          {
+            "verse": 21,
+            "observation": "Os visitantes explicam que acharam o dinheiro nos sacos durante a parada e que agora o devolvem.",
+            "interpretation": "O gesto demonstrativo de restituição procura sustentar suas palavras e preservar a integridade da nova negociação.",
+            "limit": "Não há prova de que tenham provocado a devolução inicial."
+          },
+          {
+            "verse": 22,
+            "observation": "Eles dizem ter trazido novo dinheiro e desconhecer quem devolveu o pagamento anterior.",
+            "interpretation": "A distinção entre o montante devolvido e o novo recurso esclarece a intenção comercial sem inventar um responsável.",
+            "limit": "Reconhecer desconhecimento é preferível à acusação sem fundamento."
+          },
+          {
+            "verse": 23,
+            "observation": "O administrador os tranquiliza, atribui a dádiva a Deus, confirma o recebimento do dinheiro e solta Simeão.",
+            "interpretation": "O contraste entre a ameaça imaginada e a paz recebida une linguagem de providência à recuperação concreta do irmão.",
+            "limit": "A fala não comprova conversão religiosa do administrador nem explica todo o plano."
+          },
+          {
+            "verse": 24,
+            "observation": "O administrador oferece água para os pés dos visitantes e alimento aos jumentos.",
+            "interpretation": "A hospitalidade atende necessidades corporais e de viagem, dando forma prática à segurança anunciada anteriormente.",
+            "limit": "Esses costumes não são condições universais para considerar alguém hospitaleiro."
+          },
+          {
+            "verse": 25,
+            "observation": "Os irmãos preparam o presente ao saber que comerão na casa de José ao meio-dia.",
+            "interpretation": "O planejamento de Israel encontra nova oportunidade de execução em ambiente de acolhida, não apenas em negociação pública.",
+            "limit": "A oferta não é pagamento obrigatório pela hospitalidade recebida."
+          },
+          {
+            "verse": 26,
+            "observation": "Na chegada de José, os visitantes entregam o presente e se inclinam diante dele.",
+            "interpretation": "A reverência ao governante lembra a dinâmica anunciada nos sonhos anteriores de José, conhecidos pelo leitor.",
+            "limit": "A inclinação não deve ser confundida com adoração divina."
+          },
+          {
+            "verse": 27,
+            "observation": "José pergunta pelo bem-estar dos irmãos e especificamente pela vida do pai idoso.",
+            "interpretation": "Por trás da formalidade do encontro, a atenção aos familiares revela que a história ultrapassa o comércio de cereais.",
+            "limit": "Os visitantes ainda não sabem que o governante é irmão deles."
+          },
+          {
+            "verse": 28,
+            "observation": "Os irmãos respondem que o pai vive e está bem, inclinando-se novamente.",
+            "interpretation": "A informação atende à preocupação de José, enquanto a postura reverente mantém a distância hierárquica da cena.",
+            "limit": "A expressão de respeito não constitui prova de arrependimento completo."
+          },
+          {
+            "verse": 29,
+            "observation": "José observa Benjamim, seu irmão da mesma mãe, e invoca sobre ele a graça divina.",
+            "interpretation": "A identificação narratorial explicita o vínculo particular e a bênção verbal manifesta cuidado dentro da situação ainda disfarçada.",
+            "limit": "Não se afirma que Benjamim tenha reconhecido José nesse instante."
+          },
+          {
+            "verse": 30,
+            "observation": "José não contém sua emoção ao ver Benjamim e procura um quarto para chorar.",
+            "interpretation": "A reação mostra que o poder alcançado por José não anulou as afeições e as perdas relacionadas à família.",
+            "limit": "Não diagnostique a experiência emocional de José além do texto."
+          },
+          {
+            "verse": 31,
+            "observation": "José lava o rosto, volta à cena e ordena que a refeição seja servida.",
+            "interpretation": "A narrativa distingue seu choro privado da retomada pública de suas atribuições, sem desqualificar nenhuma das duas.",
+            "limit": "Conter lágrimas em público não é obrigação espiritual para quem sofre."
+          },
+          {
+            "verse": 32,
+            "observation": "A comida é servida separadamente a José, aos irmãos e aos egípcios, por causa da restrição à mesa comum.",
+            "interpretation": "A separação evidencia a distância social descrita pelo narrador mesmo dentro de uma refeição destinada a aproximar os visitantes.",
+            "limit": "O costume relatado não constitui aprovação da segregação étnica."
+          },
+          {
+            "verse": 33,
+            "observation": "Os irmãos são acomodados por ordem de idade, o que lhes causa espanto.",
+            "interpretation": "O conhecimento demonstrado por José reforça a diferença de informação entre ele e os visitantes e cria tensão narrativa.",
+            "limit": "A passagem não descreve método sobrenatural de ordenar os lugares."
+          },
+          {
+            "verse": 34,
+            "observation": "Benjamim recebe porção cinco vezes maior e os irmãos bebem e se alegram na refeição.",
+            "interpretation": "A distinção dada ao mais novo remete ao tema do tratamento preferencial na família, mas aqui a mesa termina com alegria.",
+            "limit": "O texto não explica a intenção exata da porção nem garante reconciliação concluída."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 23,
+    "study": {
+      "literary_context": {
+        "author": "O título não numerado atribui o poema a Davi; não identifica a circunstância da composição.",
+        "audience": "A comunidade de Israel, convidada a cantar a confiança pessoal no Senhor.",
+        "genre": "Salmo de confiança individual.",
+        "setting": "As imagens de pastoreio e hospitalidade evocam o cuidado cotidiano no mundo antigo, sem fixar local ou data."
+      },
+      "exegesis": {
+        "structure": "1–3: O Pastor provê e conduz; 4–4: Presença no vale; 5–6: O Senhor acolhe e acompanha",
+        "terms": [
+          {
+            "term": "Pastor",
+            "explanation": "Imagem de guia e cuidador que conduz seu rebanho ao sustento e à segurança."
+          },
+          {
+            "term": "Justiça",
+            "explanation": "Caminhos retos sob a orientação do Senhor, por causa de sua própria fidelidade."
+          },
+          {
+            "term": "Vara e cajado",
+            "explanation": "Instrumentos do pastor que representam presença protetora e direção."
+          },
+          {
+            "term": "Misericórdia",
+            "explanation": "A bondade fiel de Deus que acompanha a vida do adorador."
+          }
+        ]
+      },
+      "theology": "Deus cuida pessoalmente do seu povo, provê sustento, direciona em justiça e acompanha os fiéis mesmo em meio à morte e ao conflito. A plenitude cristã dessa imagem está em Cristo, o Bom Pastor que entrega a vida por suas ovelhas, sem prometer ausência de sofrimento no presente.",
+      "connections": [
+        {
+          "book_id": 26,
+          "chapter": 34,
+          "start": 11,
+          "end": 16,
+          "explanation": "O Senhor promete procurar, reunir e cuidar de suas ovelhas, restaurando o povo disperso com justiça."
+        },
+        {
+          "book_id": 19,
+          "chapter": 27,
+          "start": 4,
+          "end": 6,
+          "explanation": "Outro salmo expressa o desejo de habitar na presença divina em meio às dificuldades."
+        },
+        {
+          "book_id": 43,
+          "chapter": 10,
+          "start": 11,
+          "end": 15,
+          "explanation": "Jesus identifica-se como o Bom Pastor que conhece as ovelhas e dá sua vida por elas."
+        },
+        {
+          "book_id": 66,
+          "chapter": 7,
+          "start": 15,
+          "end": 17,
+          "explanation": "O Cordeiro conduz os redimidos às fontes da vida, e Deus enxuga suas lágrimas."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para aprofundar o contexto dessa passagem."
+        }
+      ],
+      "reflection": "Considere os lugares da sua vida que parecem verdes e os que parecem escuros. A mesma presença divina sustenta a confiança nos dois cenários.",
+      "tension": "O poema entrelaça provisão e perigo. Nem a mesa em meio aos inimigos nem o vale escuro negam a realidade de dor.",
+      "learning": "A presença do Pastor, e não a ausência de adversidades, é a base da esperança do leitor.",
+      "applications": [
+        "Identifique uma necessidade concreta e ore pedindo direção, aceitando também ajuda de pessoas confiáveis.",
+        "Reserve um momento de descanso e meditação para devolver ao Senhor as preocupações do dia.",
+        "Ofereça cuidado a alguém que atravessa um período difícil, sem exigir que esconda sua dor."
+      ],
+      "prayer": "Senhor, dirige nossos passos em justiça e sustenta nossa esperança no vale. Ensina-nos a reconhecer tua bondade e a cuidar dos outros com a mesma ternura.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:23",
+        "edition": "ONBV",
+        "thesis": "O Senhor, Pastor e anfitrião, sustenta e acompanha seu povo com cuidado, justiça e bondade fiel.",
+        "summary": "Na primeira parte do poema, o Senhor é apresentado como o pastor que provê descanso, restauração e caminhos retos. A imagem da travessia perigosa realça a companhia do Deus presente. Depois, a mesa e o óleo evocam hospitalidade e honra, enquanto a bondade divina acompanha o adorador ao longo da vida. O destino mais desejado não é a abundância isolada, mas a presença do Senhor.",
+        "reading_method": "Observe como a atenção passa do sustento à companhia divina no vale; no texto hebraico tradicional, a passagem é marcada por uma fala direta ao Senhor. Compare o pastoreio dos primeiros versos com a hospitalidade dos últimos e perceba sua unidade: Deus está presente.",
+        "movements": [
+          {
+            "title": "O Pastor provê e conduz",
+            "start": 1,
+            "end": 3,
+            "explanation": "Sustento e direção justa expressam o caráter do Deus que restaura."
+          },
+          {
+            "title": "Presença no vale",
+            "start": 4,
+            "end": 4,
+            "explanation": "O perigo permanece, mas a companhia protetora do Senhor sustenta a confiança."
+          },
+          {
+            "title": "O Senhor acolhe e acompanha",
+            "start": 5,
+            "end": 6,
+            "explanation": "A hospitalidade e o amor fiel apontam para a comunhão contínua com Deus."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A proposição inicial identifica o próprio Senhor como fonte de sustento."
+          },
+          {
+            "verse": 4,
+            "insight": "O poema ressalta a companhia divina no momento de maior perigo; na forma hebraica tradicional, o adorador se dirige diretamente a Deus."
+          },
+          {
+            "verse": 6,
+            "insight": "A confiança final orienta a vida para a presença de Deus, além de seus benefícios."
+          }
+        ],
+        "biblical_theology": "O cuidado pastoral de Deus percorre as Escrituras. Ezequiel anuncia que o Senhor cuidará pessoalmente de suas ovelhas dispersas; Jesus, em João 10, cumpre a imagem do Bom Pastor entregando sua vida. Em Apocalipse 7, o Cordeiro conduz os redimidos à água da vida. A graça de Deus chama a uma confiança responsiva e perseverante, sem transformar a bondade divina em garantia de prosperidade material ou ausência de dor.",
+        "doctrines": [
+          {
+            "title": "Providência",
+            "verse": 1,
+            "teaching": "A provisão do Senhor sustenta o fiel e fundamenta sua confiança mesmo em períodos difíceis.",
+            "limit": "Não promete riqueza nem a satisfação imediata de todos os desejos."
+          },
+          {
+            "title": "Presença e segurança",
+            "verse": 4,
+            "teaching": "O cuidado do Senhor permanece significativo no sofrimento; a fé pode coexistir com a luta emocional.",
+            "limit": "Não ensina que quem sente medo ou angústia carece de fé."
+          },
+          {
+            "title": "Comunhão",
+            "verse": 6,
+            "teaching": "A misericórdia divina chama o adorador a permanecer em relacionamento fiel com o Senhor ao longo da vida.",
+            "limit": "A esperança poética não deve ser convertida em uma fórmula de bênção automática."
+          }
+        ],
+        "interpretive_care": "Não use este salmo para culpabilizar quem sofre, tem depressão, medo ou enfrenta pobreza. A confiança do salmista exprime sua esperança em Deus; não descarta o valor de cuidados médicos, assistência social, solidariedade e proteção.",
+        "questions": [
+          "Como reconhecer o cuidado de Deus em meio a necessidades ainda não resolvidas?",
+          "Que diferença faz a presença do Pastor quando o vale continua escuro?",
+          "De que maneira o desejo pela presença divina orienta suas prioridades?"
+        ],
+        "exercise": "Escreva uma oração em duas partes: gratidão por um cuidado recebido e pedido de companhia numa dificuldade. Escolha uma ação concreta de cuidado com alguém esta semana.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O salmista identifica o Senhor como seu pastor e fonte de provisão.",
+            "interpretation": "A metáfora expressa dependência confiante do cuidado divino, não autossuficiência.",
+            "limit": "Não promete abundância financeira ou satisfação de todo desejo."
+          },
+          {
+            "verse": 2,
+            "observation": "O pastor conduz ao pasto e à água tranquila para descanso e sustento.",
+            "interpretation": "A imagem une provisão e repouso: o cuidado abrange necessidades que a pessoa não pode ignorar.",
+            "limit": "Não exige que toda experiência cristã seja tranquila."
+          },
+          {
+            "verse": 3,
+            "observation": "O Senhor restaura a paz e dirige o salmista pelos caminhos da justiça por amor do seu nome.",
+            "interpretation": "A restauração é acompanhada de orientação ética; a fidelidade divina é o fundamento desse caminho.",
+            "limit": "Não garante alívio emocional imediato nem substitui cuidados necessários."
+          },
+          {
+            "verse": 4,
+            "observation": "O vale escuro apresenta a proximidade da morte, mas também a vara e o cajado do Senhor.",
+            "interpretation": "A companhia divina sustenta a coragem em face de perigo real e fundamenta a confiança do adorador.",
+            "limit": "A presença de medo não é prova de abandono por Deus."
+          },
+          {
+            "verse": 5,
+            "observation": "O Senhor oferece acolhimento honroso e uma mesa abundante mesmo diante dos inimigos.",
+            "interpretation": "A mudança de metáfora ressalta dignidade e hospitalidade concedidas em circunstâncias hostis.",
+            "limit": "Não autoriza hostilidade contra adversários nem ostentação."
+          },
+          {
+            "verse": 6,
+            "observation": "Bondade e misericórdia acompanham a vida do salmista, que afirma que viverá na presença do Senhor.",
+            "interpretation": "A esperança culmina na comunhão com Deus, cujo amor fiel supera a lista de benefícios recebidos.",
+            "limit": "Não se deve fixar a promessa em prosperidade terrena."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 40,
+    "chapter_number": 2,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído ao apóstolo Mateus; o capítulo não declara o nome do autor.",
+        "audience": "Leitores chamados a reconhecer Jesus como o Messias prometido nas Escrituras de Israel.",
+        "genre": "Narrativa evangélica de nascimento e infância.",
+        "setting": "Belém da Judeia, Jerusalém, Egito e Nazaré da Galileia compõem os cenários; Herodes e Arquelau situam a narrativa no contexto da autoridade herodiana."
+      },
+      "exegesis": {
+        "structure": "1–6: O Rei procurado; 7–12: Adoração e direção; 13–18: Refúgio e lamento; 19–23: Retorno e Nazaré",
+        "terms": [
+          {
+            "term": "Messias",
+            "explanation": "Título do Ungido, associado ao rei prometido e reconhecido na pessoa de Jesus."
+          },
+          {
+            "term": "Sábios",
+            "explanation": "Visitantes do Oriente; o texto não informa seus nomes, número ou títulos reais."
+          },
+          {
+            "term": "Cumprimento",
+            "explanation": "Mateus relaciona eventos da infância de Jesus às Escrituras, inclusive por correspondência tipológica."
+          },
+          {
+            "term": "Nazareno",
+            "explanation": "Designação associada à residência de Jesus em Nazaré; não é citação verbal exata de um único profeta identificado no capítulo."
+          }
+        ]
+      },
+      "theology": "O Filho prometido é reconhecido por visitantes estrangeiros, enquanto poderes humanos resistem à sua presença. Deus guia e preserva Jesus e sua família sem neutralizar toda injustiça humana. O cumprimento das Escrituras ilumina Jesus como rei-pastor e Filho que recapitula a história de Israel; a graça convida a adoração e obediência.",
+      "connections": [
+        {
+          "book_id": 33,
+          "chapter": 5,
+          "start": 2,
+          "end": 4,
+          "explanation": "Miqueias anuncia um governante vindo de Belém que apascentará o povo; Mateus relaciona essa expectativa ao nascimento de Jesus. A ONBV numera a referência a Belém como versículo 2, embora a nota de Mateus cite 5.1."
+        },
+        {
+          "book_id": 28,
+          "chapter": 11,
+          "start": 1,
+          "end": 4,
+          "explanation": "Oseias recorda a libertação de Israel, chamado filho de Deus; Mateus reconhece no retorno de Jesus do Egito uma correspondência com essa história."
+        },
+        {
+          "book_id": 24,
+          "chapter": 31,
+          "start": 15,
+          "end": 17,
+          "explanation": "Jeremias apresenta a personificação do lamento de Raquel e em seguida anuncia esperança de retorno."
+        },
+        {
+          "book_id": 40,
+          "chapter": 5,
+          "start": 10,
+          "end": 12,
+          "explanation": "Jesus ensina que os perseguidos por justiça e fidelidade não são esquecidos por Deus."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para aprofundar o contexto dessa passagem."
+        }
+      ],
+      "reflection": "Os sábios respondem à luz recebida com busca e adoração; José age com obediência em meio ao perigo. O conhecimento da verdade pede uma resposta concreta.",
+      "tension": "A alegria diante do Messias convive com violência e luto. O Evangelho não transforma a proteção concedida a Jesus em explicação para toda perda.",
+      "learning": "Reconhecer Jesus como rei significa responder à graça com adoração, obediência e solidariedade diante da injustiça.",
+      "applications": [
+        "Identifique uma atitude de serviço que manifeste sua adoração a Cristo.",
+        "Revise como seu conhecimento das Escrituras se transforma em escolhas de obediência.",
+        "Acolha quem enfrenta luto ou deslocamento, evitando respostas que minimizem o sofrimento."
+      ],
+      "prayer": "Senhor Jesus, rei prometido, recebe nossa adoração. Dá-nos prontidão para obedecer e compaixão pelos que sofrem injustiça. Sustenta os que precisam de refúgio e esperança.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "40:2",
+        "edition": "ONBV",
+        "thesis": "Jesus é o Rei prometido que recebe adoração, percorre a história de Israel e é preservado por Deus em meio à resistência humana.",
+        "summary": "Mateus inicia a narrativa da infância com a busca de sábios do Oriente pelo rei recém-nascido. A consulta às Escrituras dirige a atenção para Belém; os visitantes honram Jesus, enquanto Herodes manifesta oposição. A família busca refúgio no Egito, e a narrativa registra o lamento das famílias atingidas pela violência. Após a morte de Herodes, José recebe orientação para retornar e estabelecer-se em Nazaré. As citações proféticas relacionam esses acontecimentos à história de Israel e à identidade messiânica de Jesus.",
+        "reading_method": "Compare a reação dos sábios, de Herodes e de José. Identifique as referências proféticas e leia seus contextos originais antes de observar como Mateus as aplica a Jesus.",
+        "movements": [
+          {
+            "title": "O Rei procurado",
+            "start": 1,
+            "end": 6,
+            "explanation": "A busca dos visitantes e a consulta profética apresentam Belém como cenário do nascimento messiânico."
+          },
+          {
+            "title": "Adoração e direção",
+            "start": 7,
+            "end": 12,
+            "explanation": "Os visitantes honram Jesus e obedecem à orientação divina, em contraste com Herodes."
+          },
+          {
+            "title": "Refúgio e lamento",
+            "start": 13,
+            "end": 18,
+            "explanation": "O cuidado com a família e a dor da violência são narrados à luz das Escrituras de Israel."
+          },
+          {
+            "title": "Retorno e Nazaré",
+            "start": 19,
+            "end": 23,
+            "explanation": "A orientação divina conduz a família de volta e ao estabelecimento na Galileia."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 6,
+            "insight": "A Escritura associa a pequena Belém à promessa de um governante de Israel."
+          },
+          {
+            "verse": 11,
+            "insight": "A cena apresenta uma casa, e os presentes são nomeados; o número dos visitantes não aparece."
+          },
+          {
+            "verse": 15,
+            "insight": "A aplicação de Oseias relaciona Jesus à experiência anterior de Israel como filho."
+          },
+          {
+            "verse": 18,
+            "insight": "A voz de Raquel dá espaço ao sofrimento e ao lamento das vítimas."
+          },
+          {
+            "verse": 23,
+            "insight": "A fórmula menciona profetas no plural e não identifica um texto único."
+          }
+        ],
+        "biblical_theology": "A promessa de um governante de Belém em Miqueias liga o Messias à esperança de Israel. O retorno do Egito associa Jesus à história do filho amado em Oseias. Jeremias reúne lamento e esperança de restauração, e Mateus conserva a seriedade do choro. O rei que recebe estrangeiros antecipa o alcance da graça de Deus para os povos. A iniciativa divina chama à resposta de fé; o poder humano não pode tornar legítima a injustiça.",
+        "doctrines": [
+          {
+            "title": "Cristologia",
+            "verse": 6,
+            "teaching": "Jesus é apresentado como o governante messiânico prometido, chamado a conduzir o povo de Deus.",
+            "limit": "Sua autoridade não equivale a um projeto moderno de poder político coercitivo."
+          },
+          {
+            "title": "Adoração",
+            "verse": 11,
+            "teaching": "O reconhecimento de Jesus envolve alegria, reverência e generosidade, expressando uma resposta à graça.",
+            "limit": "O número e os nomes dos visitantes não são informados, nem é exigido reproduzir os presentes."
+          },
+          {
+            "title": "Providência e sofrimento",
+            "verse": 18,
+            "teaching": "O texto mantém juntas a ação de Deus, a responsabilidade humana pelo mal e a realidade do lamento.",
+            "limit": "Não promete que pessoas fiéis serão sempre preservadas de perdas e perseguições."
+          }
+        ],
+        "interpretive_care": "Não transformar a estrela em técnica de astrologia ou estabelecer seu fenômeno astronômico sem evidência. O capítulo não informa número dos sábios, idade exata do menino, duração da permanência no Egito ou uma fonte profética única da designação Nazareno. A dor dos atingidos pela violência exige respeito, não especulações.",
+        "questions": [
+          "O que distingue adoração sincera de declarações religiosas sem obediência?",
+          "Como os contextos de Miqueias, Oseias e Jeremias aprofundam a leitura de Mateus?",
+          "Como podemos acolher quem sofre sem reduzir sua dor a uma explicação simples?"
+        ],
+        "exercise": "Leia Miqueias 5:2–4, Oseias 11:1–4 e Jeremias 31:15–17. Anote o sentido em seu contexto original e depois descreva a conexão com Mateus 2. Escolha uma prática de serviço.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O nascimento de Jesus é situado em Belém da Judeia durante o reinado de Herodes.",
+            "interpretation": "A narrativa enraíza a identidade messiânica de Jesus na história de Israel e em um contexto político reconhecível.",
+            "limit": "Não fixa uma data exata para o nascimento."
+          },
+          {
+            "verse": 2,
+            "observation": "Os visitantes do Oriente procuram o rei recém-nascido e desejam adorá-lo.",
+            "interpretation": "A busca dos estrangeiros antecipa a amplitude do reconhecimento de Jesus para além das fronteiras de Israel.",
+            "limit": "O texto não identifica número, nomes, títulos nem nacionalidade precisa dos sábios."
+          },
+          {
+            "verse": 3,
+            "observation": "Herodes se perturba, e a notícia também inquieta Jerusalém.",
+            "interpretation": "O anúncio do novo rei provoca reações de temor e resistência em contraste com a busca dos visitantes.",
+            "limit": "Não atribuir a mesma disposição moral a todos os habitantes."
+          },
+          {
+            "verse": 4,
+            "observation": "Herodes consulta os líderes religiosos a respeito do lugar de nascimento do Messias.",
+            "interpretation": "O reconhecimento de informações proféticas não equivale necessariamente à confiança e à obediência ao Messias.",
+            "limit": "Não generalizar a atitude para todos os líderes judeus."
+          },
+          {
+            "verse": 5,
+            "observation": "A resposta dos consultados identifica Belém com base na palavra profética.",
+            "interpretation": "As Escrituras de Israel fornecem a chave narrativa para compreender a localização do nascimento de Jesus.",
+            "limit": "Na ONBV, a referência de Miqueias a Belém aparece em 5:2."
+          },
+          {
+            "verse": 6,
+            "observation": "A citação aponta para um governante de Israel vindo da pequena Belém.",
+            "interpretation": "A promessa destaca a escolha divina e o propósito de conduzir o povo, em vez de depender do prestígio do lugar.",
+            "limit": "Não confundir a aplicação messiânica com nacionalismo contemporâneo."
+          },
+          {
+            "verse": 7,
+            "observation": "Herodes interroga reservadamente os visitantes sobre a estrela.",
+            "interpretation": "O contraste narrativo mostra que o interesse pelas informações não corresponde ao desejo sincero de adorar.",
+            "limit": "O texto não especifica todos os pensamentos de Herodes."
+          },
+          {
+            "verse": 8,
+            "observation": "Herodes afirma desejar honrar o menino, mas a narrativa posterior desmente sua declaração.",
+            "interpretation": "Palavras religiosas não comprovam sinceridade; a resposta ao Messias deve ser julgada pela prática.",
+            "limit": "Não suspeitar indistintamente de todos os que professam fé."
+          },
+          {
+            "verse": 9,
+            "observation": "Os visitantes retomam o caminho e a estrela os conduz ao lugar do menino.",
+            "interpretation": "Mateus narra direção providencial que favorece o encontro com Jesus e o reconhecimento de sua identidade.",
+            "limit": "Não determina a natureza astronômica do sinal."
+          },
+          {
+            "verse": 10,
+            "observation": "Os sábios experimentam imensa alegria ao reconhecer o sinal.",
+            "interpretation": "A alegria acompanha a busca que se aproxima de seu objetivo: encontrar e honrar Jesus.",
+            "limit": "Não transforma emoção intensa em requisito universal de fé."
+          },
+          {
+            "verse": 11,
+            "observation": "Na casa, os visitantes honram o menino e entregam ouro, incenso e mirra.",
+            "interpretation": "O gesto de reverência e generosidade expressa o reconhecimento da dignidade singular de Jesus.",
+            "limit": "Três presentes não significam necessariamente três visitantes."
+          },
+          {
+            "verse": 12,
+            "observation": "Avisados por Deus em sonho, os visitantes regressam sem retornar a Herodes.",
+            "interpretation": "A direção divina conduz a uma resposta responsável que contrasta com a oposição do governante.",
+            "limit": "Não estabelece que todo sonho seja revelação divina."
+          },
+          {
+            "verse": 13,
+            "observation": "José recebe orientação divina para proteger a criança e a mãe diante do perigo.",
+            "interpretation": "O cuidado providencial mobiliza uma resposta concreta de proteção; confiar em Deus não exige passividade.",
+            "limit": "Não transforma toda ameaça em experiência idêntica à de José."
+          },
+          {
+            "verse": 14,
+            "observation": "José parte com Maria e Jesus em resposta à orientação recebida.",
+            "interpretation": "A prontidão para atender ao chamado divino expressa obediência prática e cuidado com os vulneráveis.",
+            "limit": "A situação histórica não é regra universal para escolhas de viagem."
+          },
+          {
+            "verse": 15,
+            "observation": "A permanência no Egito é relacionada à palavra de Oseias sobre o filho chamado do Egito.",
+            "interpretation": "Mateus apresenta Jesus em correspondência tipológica com Israel, cuja libertação Oseias recorda historicamente.",
+            "limit": "Não reduzir o texto original de Oseias a previsão isolada da infância."
+          },
+          {
+            "verse": 16,
+            "observation": "Herodes reage com violência contra crianças de Belém e arredores.",
+            "interpretation": "O episódio denuncia a responsabilidade do poder humano injusto e a vulnerabilidade das vítimas.",
+            "limit": "A passagem não fornece contagem das vítimas nem justifica violência."
+          },
+          {
+            "verse": 17,
+            "observation": "Mateus relaciona a tragédia às palavras do profeta Jeremias.",
+            "interpretation": "A fórmula de cumprimento abre uma conexão com o lamento da história de Israel, sem legitimar o mal cometido.",
+            "limit": "Cumprimento profético não absolve a responsabilidade do agressor."
+          },
+          {
+            "verse": 18,
+            "observation": "Raquel é retratada poeticamente chorando a perda de seus filhos.",
+            "interpretation": "A imagem de Jeremias dá voz ao luto; a promessa de esperança no contexto original não apaga essa dor.",
+            "limit": "Não exigir que pessoas enlutadas abandonem o sofrimento imediatamente."
+          },
+          {
+            "verse": 19,
+            "observation": "Após a morte de Herodes, José recebe nova orientação no Egito.",
+            "interpretation": "A narrativa mostra que a proteção divina acompanha mudanças concretas nas circunstâncias da família.",
+            "limit": "Não estabelecer data absoluta a partir do versículo isolado."
+          },
+          {
+            "verse": 20,
+            "observation": "José é orientado a regressar à terra de Israel após a morte dos que ameaçavam Jesus.",
+            "interpretation": "O retorno prossegue a narrativa de Jesus como Filho que percorre a história de Israel.",
+            "limit": "Não inferir identidade de todos os envolvidos além do texto."
+          },
+          {
+            "verse": 21,
+            "observation": "José retorna com o menino e sua mãe, obedecendo à orientação recebida.",
+            "interpretation": "Sua prática de obediência continua na mudança de circunstâncias, tanto na saída quanto no retorno.",
+            "limit": "O texto não informa todos os detalhes da viagem."
+          },
+          {
+            "verse": 22,
+            "observation": "José recebe informação sobre Arquelau, sente medo e é orientado a seguir para a Galileia.",
+            "interpretation": "O episódio distingue prudência e direção divina; a coragem da fé não exige desconsiderar riscos percebidos.",
+            "limit": "Não tratar todo medo como desobediência ou falta de fé."
+          },
+          {
+            "verse": 23,
+            "observation": "A família passa a morar em Nazaré, e Mateus relaciona a designação Nazareno aos profetas.",
+            "interpretation": "A fórmula final associa a identidade pública de Jesus ao cumprimento das Escrituras de modo temático, cuja referência exata é discutida.",
+            "limit": "Não identificar com certeza uma profecia única nem confundir Nazareno com nazireu."
+          }
+        ]
+      }
+    }
+  }
+]
