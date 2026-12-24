@@ -68,7 +68,9 @@ Encontros completos incluídos nesta versão da biblioteca:
 - [x] Dia 27: Gênesis 50, Salmo 27 e Mateus 6 publicados; 74 comentários conferidos na ONBV. Bloco Criação e promessa completo: 27 dias, 104 capítulos e 2.944 comentários.
 - [x] Dia 28: Êxodo 1–2, Salmo 28 e Mateus 7 publicados; 85 comentários conferidos na ONBV. Total: 28 dias, 108 capítulos e 3.029 comentários. Início do bloco Egito, aliança e santidade.
 - [x] Dia 29: Êxodo 3–4, Salmo 29 e Mateus 8 publicados; 98 comentários conferidos na ONBV. Total: 29 dias, 112 capítulos e 3.127 comentários.
-- [ ] Dia 30: Êxodo 5–6, Salmo 30 e Mateus 9.
+- [x] Dia 30: Êxodo 5–6, Salmo 30 e Mateus 9 publicados; 103 comentários conferidos na ONBV. Total: 30 dias, 116 capítulos e 3.230 comentários.
+- [x] Dia 31: Êxodo 7–8, Salmo 31 e Mateus 10 publicados; 123 comentários conferidos na ONBV. Total: 31 dias, 120 capítulos e 3.353 comentários.
+- [ ] Dia 32: Êxodo 9–10, Salmo 32 e Mateus 11.
 - [ ] Etapas seguintes: avançar pela ordem da Jornada Histórica, mantendo as ferramentas por versículo separadas dos encontros de formação.
 - [ ] Avaliar busca assistida apenas com conteúdo próprio ou material com direitos confirmados; revisão editorial continua obrigatória.
 
