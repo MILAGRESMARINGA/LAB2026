@@ -83,3 +83,17 @@ describe('Prévia isolada das turmas',()=>{
   expect(confirmPreviewDay(active,id,demoReaderId).cohorts[0].members[0].completedDays).toBe(1);
  });
 });
+it('conclui a competição sem esperar o ingresso tardio, preservando seu histórico',()=>{
+ let state=enrolled();state=leavePreviewCohort(state,group,'demo-bruno');
+ state.cohorts[0].members[0].completedDays=364;state.date='2027-12-31';
+ const result=confirmPreviewDay(state,group,demoLeaderId);
+ expect(result.cohorts[0].status).toBe('ended');
+ expect(result.cohorts[0].members[2]).toMatchObject({late:true,completedDays:0,xp:0});
+ expect(result.people[2].personalXp).toBe(680);
+});
+it('encerra com histórico quando todos os elegíveis saem',()=>{
+ const original=createPreviewState();
+ const left=leavePreviewCohort(leavePreviewCohort(original,group,demoLeaderId),group,'demo-bruno');
+ expect(left.cohorts[0].status).toBe('ended');expect(left.cohorts[0].members).toHaveLength(2);
+ expect(left.people).toEqual(original.people);
+});

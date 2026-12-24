@@ -59,6 +59,12 @@ export function reviewPreviewEntry(state:PreviewState,role:PreviewRole,id:string
  }
  cohort.requests=cohort.requests.filter(p=>p!==personId);return next;
 }
+function closeFinishedCompetition(cohort:Cohort){
+ const original=cohort.members.filter(member=>!member.late);
+ if(cohort.members.length>0&&!cohort.members.some(member=>member.status==='active'&&(!member.late||original.length===0))){
+  cohort.status='ended';cohort.accepting=false;cohort.requests=[];
+ }
+}
 export function confirmPreviewDay(state:PreviewState,id:string,personId:string){
  const next=clone(state),cohort=cohortById(next,id),member=cohort.members.find(m=>m.personId===personId),person=next.people.find(p=>p.id===personId);
  if(cohort.status==='ended'||!member||member.status!=='active'||!person)throw Error('Esta inscrição não permite confirmar leitura.');
@@ -72,7 +78,7 @@ export function confirmPreviewDay(state:PreviewState,id:string,personId:string){
  member.completedDays++;member.xp+=xp;person.personalXp+=xp;person.individualDay=member.completedDays+1;
  member.nextOpen=shiftDate(next.date,1);
  if(member.completedDays===365){member.status='completed';person.individualDay=365;}
- return next;
+ closeFinishedCompetition(cohort);return next;
 }
 /** Each incident is already adjudicated; this is NOT the server's 24h + 6h reconciliation clock. */
 export function recordPreviewIncident(state:PreviewState,id:string,personId:string,incidentId:string,incidentDate=state.date){
@@ -82,12 +88,12 @@ export function recordPreviewIncident(state:PreviewState,id:string,personId:stri
  if(person.lifeIncidents.some(i=>i.id===incidentId))return state;
  person.lifeIncidents.push({id:incidentId,month:monthOf(incidentDate)});next.serial++;
  if(person.lifeIncidents.filter(i=>i.month===monthOf(incidentDate)).length>3){member.status='eliminated';person.individualDay=1;}
- return next;
+ closeFinishedCompetition(cohort);return next;
 }
 export function leavePreviewCohort(state:PreviewState,id:string,personId:string){
  const next=clone(state),cohort=cohortById(next,id),member=cohort.members.find(m=>m.personId===personId);
  if(!member||member.status!=='active'||cohort.status==='ended')throw Error('Inscrição inativa.');
- member.status='left';return next;
+ member.status='left';closeFinishedCompetition(cohort);return next;
 }
 export function endPreviewCohort(state:PreviewState,role:PreviewRole,id:string){
  requireLeader(role);const next=clone(state),cohort=cohortById(next,id);cohort.status='ended';cohort.accepting=false;cohort.requests=[];return next;

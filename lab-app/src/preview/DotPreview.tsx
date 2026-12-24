@@ -16,7 +16,7 @@ const navigation=[{id:'journey',label:'Jornada',Icon:BookOpen},{id:'groups',labe
 
 export default function DotPreview(){
  const [state,setState]=useState<PreviewState>(createPreviewState);
- const [tab,setTab]=useState<Tab>('journey');
+ const [tab,setTab]=useState<Tab>(()=>new URLSearchParams(window.location.search).get('tab')==='guide'?'guide':'journey');
  const [role,setRole]=useState<PreviewRole>('leader');
  const [dark,setDark]=useState(false);
  const [selected,setSelected]=useState<string>();
