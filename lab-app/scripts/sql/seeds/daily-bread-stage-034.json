@@ -1,0 +1,1466 @@
+[
+  {
+    "book_id": 2,
+    "chapter_number": 13,
+    "study": {
+      "literary_context": {
+        "author": "Êxodo faz parte do Pentateuco, tradicionalmente associado a Moisés. O capítulo alterna palavras divinas, instrução de Moisés e narrativa em terceira pessoa.",
+        "audience": "Israel é chamado a transmitir a memória de sua libertação aos descendentes e a caminhar sob a direção do Senhor. O leitor cristão recebe essa história em seu contexto israelita e considera sua recepção no Novo Testamento.",
+        "genre": "Legislação ritual com instrução familiar e narrativa da partida do Egito.",
+        "setting": "Depois da Páscoa e da saída iniciada em Ramessés (Êxodo 12), a narrativa situa o povo em marcha, com a esperança da terra prometida. A passagem por Sucote e Etã introduz o episódio do mar em Êxodo 14; os nomes não bastam para reconstruir o trajeto com certeza."
+      },
+      "exegesis": {
+        "structure": "1–2: consagração dos primogênitos; 3–10: memorial anual e ensino aos filhos; 11–16: resgate e sentido histórico da consagração; 17–22: caminho pelo deserto, ossos de José e presença do Senhor.",
+        "terms": [
+          {
+            "term": "Consagração",
+            "explanation": "A nota da ONBV em 13:2 esclarece a ideia de separar para um propósito específico. O primogênito é reconhecido como pertencente ao Senhor em função do ato libertador, não como propriedade irrestrita de uma instituição humana."
+          },
+          {
+            "term": "Resgate",
+            "explanation": "Em 13:13, a primeira cria do jumento é resgatada mediante um cordeiro, enquanto todo primogênito humano deve ser resgatado. A diferença entre animal e pessoa impede confundir o ritual com sacrifício humano."
+          },
+          {
+            "term": "Abibe",
+            "explanation": "O mês da partida é também o período anual do memorial. A nota da ONBV o situa entre março e abril; isso não fornece por si só o ano exato do acontecimento."
+          },
+          {
+            "term": "Sinal",
+            "explanation": "As imagens de mão e olhos dos versos 9 e 16 ligam a memória à prática e à atenção constante. A passagem não reduz a fidelidade a um objeto de proteção autônoma."
+          }
+        ]
+      },
+      "theology": "A graça libertadora antecede a consagração: Israel não compra a liberdade mediante os ritos, mas aprende a responder ao Senhor que já o libertou. A exigência de resgatar filhos, em vez de sacrificá-los, distingue o pertencimento de uma licença para violência. Deus também conhece a fragilidade de seu povo, conduzindo-o por um caminho menos direto. Isso não elimina a responsabilidade de caminhar nem garante uma existência sem conflitos. Em perspectiva pentecostal arminiana, a graça inicia e sustenta a jornada, e a fé responde em obediência e perseverança; o discernimento da direção divina permanece submetido à Escritura e não legitima manipulação espiritual.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 50,
+          "start": 24,
+          "end": 26,
+          "explanation": "José anuncia a futura saída, pede que seus ossos acompanhem Israel e morre no Egito. Moisés leva esses restos em Êxodo 13:19, mantendo o juramento ligado à promessa aos patriarcas."
+        },
+        {
+          "book_id": 6,
+          "chapter": 24,
+          "start": 32,
+          "end": 32,
+          "explanation": "O relato posterior encerra o percurso dos ossos de José em Siquém, na terra comprada por Jacó; o leitor reencontrará esse desfecho no Dia 104 da Jornada."
+        },
+        {
+          "book_id": 42,
+          "chapter": 2,
+          "start": 21,
+          "end": 24,
+          "explanation": "Lucas situa a apresentação de Jesus em Jerusalém no contexto da Lei de Moisés e cita a consagração do primogênito. A oferta de purificação tem seu próprio fundamento legal, distinto da exigência de Êxodo 13."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 22,
+          "end": 22,
+          "explanation": "Hebreus interpreta as últimas instruções de José como expressão de fé na futura libertação de Israel, ainda não vista por ele em vida."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura de apoio indicada, não consultada nesta redação: comentário IVP do Antigo Testamento para aprofundar o pano de fundo dos ritos, da geografia e dos costumes familiares. Não atribuímos à obra uma rota ou data específica."
+        }
+      ],
+      "reflection": "A memória da graça é preservada nas perguntas das crianças, nas celebrações e nas decisões do povo. Não é nostalgia: o Senhor que libertou os antepassados acompanha os viajantes no presente. Os ossos de José dão continuidade concreta à promessa de Gênesis; o patriarca morre sem ver a saída, mas a comunidade conserva seu testemunho. Aprender a caminhar implica reconhecer fragilidades e não confundir a rota mais curta com a única rota possível.",
+      "tension": "Como cultivar a confiança na direção divina quando o caminho parece mais longo, sem atribuir automaticamente a Deus cada atraso ou sofrimento? O relato revela o motivo da escolha naquele episódio, mas não fornece uma explicação universal para todas as dificuldades.",
+      "learning": "A iniciativa libertadora de Deus fundamenta a consagração, a memória familiar e a confiança na caminhada. A promessa que atravessa gerações ensina perseverança sem transformar fé em controle do futuro.",
+      "applications": [
+        "Conte a alguém mais jovem uma experiência de cuidado de Deus, acolhendo suas perguntas e distinguindo o testemunho pessoal da promessa bíblica.",
+        "Registre uma decisão na qual a pressa possa comprometer a segurança ou maturidade; avalie com pessoas de confiança alternativas prudentes e ore por discernimento.",
+        "Leia Êxodo 13:19 com Gênesis 50:24–26 e Josué 24:32; anote o que cada trecho acrescenta à história da esperança."
+      ],
+      "prayer": "Senhor, agradecemos tua graça que precede nossa resposta. Ensina-nos a recordar tua fidelidade, transmitir a esperança sem coerção e caminhar com prudência e confiança. Guarda-nos da presunção de conhecer todo o caminho. Em nome de Jesus, amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:13",
+        "edition": "ONBV",
+        "thesis": "A libertação do Senhor torna-se memória, consagração e confiança na presença divina, enquanto Israel segue em direção à terra prometida.",
+        "summary": "Deus ordena que os primogênitos sejam consagrados e Moisés instrui o povo sobre a celebração anual dos pães sem fermento. O ensino aos filhos associa as práticas à libertação do Egito e ao resgate dos primeiros filhos. O Senhor escolhe um caminho pelo deserto considerando a possibilidade de Israel recuar diante da guerra. Moisés leva os ossos de José para cumprir seu pedido, e o povo acampa à entrada do deserto. A nuvem e o fogo manifestam a presença diretora de Deus durante a viagem.",
+        "reading_method": "Separe as instruções rituais (1–16) da narrativa do deslocamento (17–22). Identifique as repetições da saída pela mão do Senhor, as perguntas familiares e a ligação de 13:19 com Gênesis e Josué. Distinga promessa, resposta e direção histórica de suas aplicações cristãs.",
+        "movements": [
+          {
+            "title": "Pertencimento e memorial",
+            "start": 1,
+            "end": 10,
+            "explanation": "A palavra do Senhor introduz a consagração, e Moisés vincula a comemoração anual ao poder libertador e ao ensino entre gerações."
+          },
+          {
+            "title": "Consagração e resgate",
+            "start": 11,
+            "end": 16,
+            "explanation": "O mandamento acompanha a expectativa da terra e recebe sua justificação na história do confronto com o faraó e da saída de Israel."
+          },
+          {
+            "title": "Rota e promessa",
+            "start": 17,
+            "end": 19,
+            "explanation": "Deus evita o trajeto mais curto em consideração à fragilidade do povo, e Moisés leva os ossos de José em continuidade com a promessa."
+          },
+          {
+            "title": "Presença que conduz",
+            "start": 20,
+            "end": 22,
+            "explanation": "O acampamento à entrada do deserto é acompanhado pela presença do Senhor, visível no relato pela coluna de nuvem e pela coluna de fogo."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 8,
+            "insight": "O ensino emprega a primeira pessoa, de modo que gerações posteriores se reconheçam como participantes da história comunitária."
+          },
+          {
+            "verse": 13,
+            "insight": "A ordem distingue a consagração dos animais do resgate obrigatório dos filhos humanos."
+          },
+          {
+            "verse": 17,
+            "insight": "O narrador explicita a razão para evitar o trajeto mais curto: a guerra poderia levar Israel a desistir."
+          },
+          {
+            "verse": 19,
+            "insight": "O juramento feito a José, no final de Gênesis, é retomado agora que o povo deixa o Egito."
+          },
+          {
+            "verse": 22,
+            "insight": "O texto enfatiza a continuidade da presença divina ao longo da marcha, tanto de dia quanto de noite."
+          }
+        ],
+        "biblical_theology": "Gênesis 50 encerra a vida de José com uma promessa que ultrapassa sua geração; Êxodo 13 registra a partida de seus ossos, e Josué 24 descreve seu sepultamento em Siquém. Hebreus 11 reconhece nessa esperança uma expressão de fé. A consagração dos primogênitos reaparece em Lucas 2, na apresentação de Jesus conforme a lei de Israel. A leitura cristã identifica em Cristo aquele que cumpre a missão salvadora de Deus e chama seu povo à gratidão e santidade. Não é necessário reproduzir os ritos israelitas como condição de salvação cristã.",
+        "doctrines": [
+          {
+            "title": "Graça e pertencimento",
+            "verse": 3,
+            "teaching": "A libertação pela força do Senhor é o fundamento das práticas descritas; a devoção é resposta à iniciativa de Deus, não preço para obter seu favor.",
+            "limit": "Não apresentar oferta religiosa como pagamento para receber proteção ou como obrigação de entregar filhos a líderes."
+          },
+          {
+            "title": "Fé perseverante",
+            "verse": 19,
+            "teaching": "O pedido de José e o cumprimento por Moisés mostram esperança no Deus fiel quando a realização da promessa ainda não é plenamente visível.",
+            "limit": "Não equiparar relíquias ou objetos físicos a garantias mágicas de bênção pessoal."
+          },
+          {
+            "title": "Presença e direção",
+            "verse": 21,
+            "teaching": "A nuvem e o fogo manifestam o cuidado de Deus nesta etapa da história de Israel; sua presença não se limita ao momento da libertação.",
+            "limit": "Não converter sinais históricos em obrigação de obter sinais visíveis para cada escolha da vida."
+          }
+        ],
+        "interpretive_care": "Não determinar uma rota arqueológica, um mapa moderno ou a data exata do êxodo apenas por estes versos. A identificação geográfica do mar requer investigação própria; o texto da ONBV emprega mar Vermelho. Não inferir aprovação universal de todo caminho difícil nem usar a consagração para impor decisões aos filhos. A morte dos primogênitos do Egito é descrita como juízo singular na narrativa e não legitima violência religiosa ou preconceito contra povos atuais.",
+        "questions": [
+          "Como o reconhecimento da libertação anterior transforma a maneira de compreender a consagração e o resgate?",
+          "O que as perguntas dos filhos ensinam sobre memória compartilhada, participação e diálogo na formação cristã?",
+          "Que diferença existe entre confiar na direção do Senhor e tentar provar que todo desvio do caminho foi determinado por ele?"
+        ],
+        "exercise": "Trace uma linha entre Gênesis 50:24–26, Êxodo 13:19 e Josué 24:32. Observe promessa, partida e sepultamento, e escreva uma pequena reflexão sobre esperança que pode sobreviver à geração que primeiro a recebeu.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor inicia uma nova instrução dirigida a Moisés.",
+            "interpretation": "A narração passa da saída descrita no capítulo anterior para a palavra que orienta a comunidade libertada.",
+            "limit": "Não separar a instrução ritual de seu contexto de libertação."
+          },
+          {
+            "verse": 2,
+            "observation": "Deus reivindica os primeiros filhos masculinos e as primeiras crias.",
+            "interpretation": "O pertencimento ao Senhor reconhece sua atuação na libertação de Israel; os versos 12–13 desenvolverão o modo como esse reconhecimento se expressa.",
+            "limit": "Não interpretar como autorização de sacrifício humano ou de abuso de autoridade."
+          },
+          {
+            "verse": 3,
+            "observation": "Moisés manda celebrar a saída da escravidão mediante pães sem fermento.",
+            "interpretation": "A comemoração é resposta ao poder libertador do Senhor; a memória religiosa remete à história de um povo efetivamente oprimido.",
+            "limit": "Não confundir comer determinado alimento com adquirir a graça."
+          },
+          {
+            "verse": 4,
+            "observation": "A partida acontece no mês de abibe.",
+            "interpretation": "A marca temporal permite recordar regularmente a saída; a nota da ONBV relaciona o mês ao período entre março e abril.",
+            "limit": "Não fixar por esse detalhe o ano histórico da saída."
+          },
+          {
+            "verse": 5,
+            "observation": "A celebração deve continuar na terra jurada aos antepassados.",
+            "interpretation": "A memória da libertação será preservada numa situação nova, quando Israel já não estiver submetido à escravidão egípcia; a terra é relacionada à promessa divina.",
+            "limit": "Não usar a promessa territorial antiga para justificar violência contemporânea."
+          },
+          {
+            "verse": 6,
+            "observation": "Sete dias de pão sem fermento culminam numa festa dedicada ao Senhor.",
+            "interpretation": "O período ritual associa a disciplina cotidiana da refeição ao louvor comunitário e dá forma concreta ao memorial.",
+            "limit": "Não transformar a duração ritual em fórmula cristã universal."
+          },
+          {
+            "verse": 7,
+            "observation": "O fermento e o pão fermentado devem estar ausentes durante os sete dias.",
+            "interpretation": "A abrangência da instrução reforça o caráter coletivo da comemoração; os preparativos não são apenas um hábito individual.",
+            "limit": "Não considerar fermento ou pão fermentado intrinsecamente pecaminosos."
+          },
+          {
+            "verse": 8,
+            "observation": "Cada pessoa deverá explicar ao filho o que o Senhor lhe fez ao sair do Egito.",
+            "interpretation": "A primeira pessoa permite à geração posterior reconhecer sua identidade na história da comunidade. A palavra interpretativa dá sentido ao gesto celebrado.",
+            "limit": "Não inventar testemunhos pessoais nem exigir que toda experiência familiar seja idêntica."
+          },
+          {
+            "verse": 9,
+            "observation": "A Páscoa serve de sinal na mão e memória diante dos olhos, com a lei nos lábios.",
+            "interpretation": "A linguagem une ação, atenção e fala; a memória do poder libertador forma hábitos e orienta a transmissão das instruções divinas.",
+            "limit": "Não atribuir poder autônomo aos sinais físicos."
+          },
+          {
+            "verse": 10,
+            "observation": "O mandamento deve ser observado anualmente na data determinada.",
+            "interpretation": "A repetição oferece uma disciplina de memória contra o esquecimento após o fim da crise e integra a ordem de Deus ao calendário comunitário.",
+            "limit": "Não impor o calendário ritual israelita como requisito da salvação cristã."
+          },
+          {
+            "verse": 11,
+            "observation": "Moisés retoma a promessa de entrada na terra dos cananeus.",
+            "interpretation": "O mandamento seguinte está associado ao futuro de Israel, ligando a esperança da terra à responsabilidade de lembrar o Senhor que a prometeu.",
+            "limit": "Não inferir por essa promessa uma autorização territorial contemporânea."
+          },
+          {
+            "verse": 12,
+            "observation": "Os primeiros filhos do sexo masculino e primeiras crias machos são separados para o Senhor.",
+            "interpretation": "A fórmula do pertencimento é reiterada antes de se especificar o resgate; a libertação gera uma obrigação concreta de reconhecimento e memória.",
+            "limit": "Não equiparar o tratamento ritual de animais e pessoas."
+          },
+          {
+            "verse": 13,
+            "observation": "A primeira cria macho da jumenta deve ser resgatada com cordeiro ou morta; filhos devem ser resgatados.",
+            "interpretation": "O rito diferencia situações e exige explicitamente resgate para o primogênito humano. O pertencimento reconhecido no verso 12 não prescreve sua morte.",
+            "limit": "Não transformar a legislação ritual em regra atual de tratamento de pessoas ou animais."
+          },
+          {
+            "verse": 14,
+            "observation": "A pergunta do filho sobre o sentido do rito recebe uma resposta histórica.",
+            "interpretation": "A instrução antevê curiosidade e diálogo; a prática é explicada pela libertação do Egito, não por uma suposta força intrínseca do gesto.",
+            "limit": "Não reprimir perguntas sinceras nem ensinar mediante medo."
+          },
+          {
+            "verse": 15,
+            "observation": "O ensino recorda a recusa do faraó, a morte de primogênitos egípcios e o resgate dos primogênitos israelitas.",
+            "interpretation": "O relato conecta a consagração ao confronto histórico com a opressão. O memorial distingue a sobrevivência dos filhos israelitas e a gravidade do juízo narrado.",
+            "limit": "Não celebrar sofrimento, imputar culpa pessoal aos mortos ou legitimar violência humana."
+          },
+          {
+            "verse": 16,
+            "observation": "O rito é comparado a um sinal na mão e entre os olhos.",
+            "interpretation": "Assim como no verso 9, recordar a mão forte do Senhor deve orientar a percepção e a conduta do povo, e não somente uma festa exterior.",
+            "limit": "Não reduzir a fé a sinais visíveis ou objetos religiosos."
+          },
+          {
+            "verse": 17,
+            "observation": "Deus evita o caminho mais curto pela terra dos filisteus diante do risco de recuo por causa da guerra.",
+            "interpretation": "O relato apresenta uma direção que considera a vulnerabilidade do povo recém-libertado. A distância não é o único critério para escolher o caminho.",
+            "limit": "Não concluir que todo atraso pessoal revela uma explicação divina conhecida."
+          },
+          {
+            "verse": 18,
+            "observation": "O povo é conduzido pelo deserto rumo ao mar Vermelho e marcha organizado e armado.",
+            "interpretation": "A afirmação da prontidão externa convive com o temor antecipado no verso anterior: organização não é garantia de disposição interior para enfrentar a guerra.",
+            "limit": "Não mapear uma rota exata nem usar a organização militar antiga como modelo devocional."
+          },
+          {
+            "verse": 19,
+            "observation": "Moisés leva consigo os ossos de José, cumprindo o juramento de Israel.",
+            "interpretation": "Gênesis 50:24–26 registra a promessa e o pedido de José. A marcha dos ossos marca a fidelidade à palavra dada e à esperança da terra; Josué 24:32 narrará seu sepultamento em Siquém, retomado no Dia 104.",
+            "limit": "Não confundir o valor histórico do gesto com culto aos restos mortais."
+          },
+          {
+            "verse": 20,
+            "observation": "Israel deixa Sucote e acampa em Etã, à entrada do deserto.",
+            "interpretation": "A sequência de lugares situa o povo na passagem entre a terra de escravidão e a travessia narrada a seguir. A libertação inaugura uma jornada, não encerra seus desafios.",
+            "limit": "Não localizar com certeza esses lugares apenas a partir do verso."
+          },
+          {
+            "verse": 21,
+            "observation": "O Senhor vai adiante em coluna de nuvem de dia e fogo de noite, iluminando o caminho.",
+            "interpretation": "O narrador atribui a orientação ao próprio Senhor, não a uma habilidade autônoma de Israel. As manifestações correspondem às necessidades da caminhada.",
+            "limit": "Não impor a expectativa de manifestações idênticas para validar a direção de Deus hoje."
+          },
+          {
+            "verse": 22,
+            "observation": "As duas manifestações não se afastam do povo durante a marcha.",
+            "interpretation": "O fechamento ressalta a presença consistente do Senhor antes da crise do próximo capítulo. A presença não significa ausência de dificuldades, mas fundamenta a confiança.",
+            "limit": "Não prometer imunidade a toda aflição nem culpar quem não percebe sinais sensíveis."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 2,
+    "chapter_number": 14,
+    "study": {
+      "literary_context": {
+        "author": "Êxodo integra o Pentateuco, tradicionalmente associado a Moisés. A narrativa deste capítulo não nomeia seu narrador.",
+        "audience": "Israel recebeu essa memória como testemunho do poder libertador do Senhor; leitores cristãos reconhecem nela a história de Israel, que o Novo Testamento retoma em sua instrução sobre fé e perseverança.",
+        "genre": "Narrativa histórica e teológica de libertação e juízo, organizada em cenas de ameaça, promessa, travessia e reconhecimento.",
+        "setting": "Depois da saída do Egito e da marcha guiada pela presença divina em Êxodo 13, Deus orienta Israel a acampar à beira-mar. O faraó tenta recuperar o povo submetido ao trabalho forçado. Os topônimos mencionados descrevem o cenário narrativo, mas o texto por si só não permite reconstituir um itinerário moderno inequívoco."
+      },
+      "exegesis": {
+        "structure": "1–4: ordem para acampar e anúncio divino; 5–9: retorno do faraó à perseguição; 10–14: medo e resposta de Moisés; 15–18: ordem para marchar; 19–25: proteção, travessia e confusão do exército; 26–31: retorno das águas, libertação e confiança.",
+        "terms": [
+          {
+            "term": "Endurecer o coração",
+            "explanation": "A narrativa atribui explicitamente ao Senhor o endurecimento e descreve a decisão do faraó de recuperar Israel como força de trabalho. Não elimina a responsabilidade do opressor nem oferece aqui um tratado completo sobre a relação entre soberania e liberdade."
+          },
+          {
+            "term": "Glória do Senhor",
+            "explanation": "A honra reconhecida no ato que revela quem Deus é. Nos versos 4, 17 e 18, a derrota da força opressora manifesta a identidade e a autoridade divinas, não o mérito militar israelita."
+          },
+          {
+            "term": "Terra seca",
+            "explanation": "A expressão reaparece para sublinhar que o mar deixa de ser obstáculo à saída. O relato atribui a travessia ao Senhor, menciona o vento e não fornece uma explicação física exaustiva."
+          },
+          {
+            "term": "Temor do Senhor",
+            "explanation": "No desfecho, Israel passa do terror diante do perseguidor ao reconhecimento reverente do poder de Deus, acompanhado de confiança no Senhor e no serviço de Moisés."
+          }
+        ]
+      },
+      "theology": "A libertação não se deve à superioridade militar de Israel: o povo está ameaçado, e a palavra de Deus abre uma possibilidade antes inexistente. A declaração de que o Senhor luta por seu povo não é licença para passividade, pois logo se segue a ordem de marchar. Na perspectiva pentecostal arminiana, a graça precede e sustenta a resposta humana; a fé não compra o livramento, mas acolhe a promessa mediante obediência. A narrativa mantém a ação soberana de Deus e a responsabilidade do faraó por sua escolha opressora, sem resolver por si só todos os debates filosóficos sobre a liberdade. O Novo Testamento retoma a travessia como exemplo de fé e advertência contra a presunção religiosa. A vitória contra a escravidão não autoriza hostilidade aos povos contemporâneos nem o uso da violência em nome da fé.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 15,
+          "start": 1,
+          "end": 6,
+          "explanation": "O cântico interpreta a travessia como ação salvadora do Senhor e transforma a experiência da libertação em louvor comunitário."
+        },
+        {
+          "book_id": 19,
+          "chapter": 106,
+          "start": 7,
+          "end": 12,
+          "explanation": "O salmo recorda a resistência de Israel, a honra do nome divino e a salvação recebida antes da resposta de fé e louvor."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 27,
+          "end": 29,
+          "explanation": "Hebreus relaciona a perseverança de Moisés, a Páscoa e a passagem pelo mar à fé que se apoia na palavra de Deus."
+        },
+        {
+          "book_id": 46,
+          "chapter": 10,
+          "start": 1,
+          "end": 5,
+          "explanation": "Paulo aproxima nuvem e mar da imagem do batismo e lembra que a experiência de libertação não dispensa perseverança fiel."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário IVP para situar os topônimos, o uso das carruagens e a linguagem narrativa no antigo Oriente Próximo. Nenhuma hipótese de rota ou identificação do faraó é atribuída à obra."
+        }
+      ],
+      "reflection": "Quando viu o exército, Israel temeu perder a vida e chegou a preferir o retorno à condição anterior. A memória da escravidão e a angústia daquele momento ajudam a compreender a reação, sem transformar a opressão em alternativa desejável. Moisés anuncia a ação do Senhor, e a palavra seguinte pede movimento. Também nós podemos reconhecer a angústia, pedir auxílio e dar passos responsáveis para sair de situações perigosas. A confiança cristã não exige negar o medo, nem prometer que todo risco se resolverá no mesmo dia.",
+      "tension": "Como distinguir a confiança na intervenção de Deus da tentativa de controlar seus atos? O relato reúne uma promessa concreta de libertação, a ordem de caminhar e um juízo terrível sobre os perseguidores. Não banalizamos a morte relatada nem fazemos desse acontecimento singular uma autorização para vingança ou uma promessa de resultados imediatos.",
+      "learning": "O Senhor toma a iniciativa de salvar, sustenta seu povo na travessia e suscita uma resposta de confiança. A fé perseverante não espera que a angústia desapareça para agir, nem transforma liderança, objetos ou experiências espirituais em garantia automática de proteção.",
+      "applications": [
+        "Identifique uma dificuldade real em que a oração possa ser acompanhada de uma ação segura e responsável; procure ajuda de pessoas qualificadas quando necessário.",
+        "Converse com o grupo sobre as formas de opressão que ainda existem e escolha uma prática concreta de acolhimento e proteção dos vulneráveis.",
+        "Registre uma experiência de auxílio recebido e agradeça sem comparar sua história com a de pessoas que ainda enfrentam sofrimento."
+      ],
+      "prayer": "Senhor, reconhecemos nossa fragilidade diante do medo. Dá-nos fé para acolher tua palavra, prudência para agir e perseverança para buscar justiça com misericórdia. Ensina-nos a louvar tua graça sem desprezar a dor de outros. Em nome de Jesus, amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:14",
+        "edition": "ONBV",
+        "thesis": "A autoridade do Senhor sobre o mar e sobre a força opressora torna possível a libertação que Israel não poderia conquistar sozinho e desperta confiança reverente em Deus.",
+        "summary": "A orientação divina leva Israel a acampar junto ao mar, e o faraó muda de ideia quanto à libertação dos israelitas. O exército alcança o povo amedrontado. Moisés proclama a ação salvadora do Senhor, e Deus manda o povo marchar. A coluna da presença divina se interpõe entre os dois grupos. Moisés estende a vara, e as águas se dividem. Israel atravessa em terra seca; os perseguidores entram no mar e têm seu avanço interrompido. As águas retornam, o exército perseguidor é atingido e o Senhor salva Israel. O povo reconhece o poder divino e confia no Senhor e em seu servo.",
+        "reading_method": "Observe a alternância entre as palavras do Senhor, as decisões do faraó e as reações de Israel. Compare os versos 10, 13–15 e 31 para entender a passagem do medo à confiança. Leia Êxodo 15 como resposta de adoração e, depois, Hebreus 11 e 1 Coríntios 10 como recepções canônicas distintas.",
+        "movements": [
+          {
+            "title": "Acampamento e anúncio",
+            "start": 1,
+            "end": 4,
+            "explanation": "A orientação divina prepara o leitor para o confronto e para o reconhecimento do Senhor como libertador."
+          },
+          {
+            "title": "O retorno do perseguidor",
+            "start": 5,
+            "end": 9,
+            "explanation": "O governante e seus oficiais lamentam a perda do serviço dos israelitas e mobilizam a força do Egito para persegui-los."
+          },
+          {
+            "title": "Medo e promessa",
+            "start": 10,
+            "end": 14,
+            "explanation": "A proximidade do exército provoca clamor e queixa; Moisés anuncia que a iniciativa salvadora pertence ao Senhor."
+          },
+          {
+            "title": "A ordem de avançar",
+            "start": 15,
+            "end": 18,
+            "explanation": "Deus responde ao clamor convocando Israel a marchar e Moisés a estender a vara sobre o mar."
+          },
+          {
+            "title": "Proteção e passagem",
+            "start": 19,
+            "end": 25,
+            "explanation": "A presença divina separa Israel dos perseguidores e garante a travessia; o exército egípcio enfrenta confusão e dificuldade."
+          },
+          {
+            "title": "Livramento e reconhecimento",
+            "start": 26,
+            "end": 31,
+            "explanation": "O retorno das águas encerra a perseguição; Israel reconhece o poder do Senhor e passa a confiar nele."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 5,
+            "insight": "O motivo declarado pelos governantes é a perda do trabalho israelita; o retorno à perseguição expõe sua persistência na lógica opressora."
+          },
+          {
+            "verse": 15,
+            "insight": "A ordem de marchar vem imediatamente após a promessa de luta divina, articulando dependência do Senhor e resposta concreta."
+          },
+          {
+            "verse": 20,
+            "insight": "A coluna impede a aproximação do exército durante a noite, convertendo a presença que guiava em presença que também protege."
+          },
+          {
+            "verse": 25,
+            "insight": "A nota ONBV oferece alternativas para o verbo relativo às rodas; a dificuldade de avançar é explícita independentemente da escolha tradutória."
+          },
+          {
+            "verse": 31,
+            "insight": "O desfecho contrapõe o terror inicial ao temor reverente e à confiança no Senhor e em seu servo."
+          }
+        ],
+        "biblical_theology": "O êxodo torna-se memória fundante da identidade de Israel e sua adoração. O salmo 106 ressalta que o Senhor salvou o povo apesar da resistência. Hebreus 11 recorda a passagem como testemunho de fé. Paulo, escrevendo aos coríntios, retoma a nuvem e o mar como imagens de uma experiência semelhante ao batismo e adverte que privilégios espirituais não substituem a perseverança. A leitura cristã reconhece no Deus libertador aquele que concede redenção em Cristo, sem confundir o acontecimento histórico com uma fórmula para reproduzir milagres. A graça chama à fidelidade, e o Espírito capacita a vida de fé; a travessia não é promessa de ausência de sofrimento para todos os crentes.",
+        "doctrines": [
+          {
+            "title": "Soberania e responsabilidade",
+            "verse": 8,
+            "teaching": "A ação divina no endurecimento é afirmada ao lado da decisão culpável de recuperar o povo escravizado. O juízo revela a autoridade do Senhor sobre o opressor.",
+            "limit": "Não usar o endurecimento como desculpa para a crueldade humana nem concluir uma teoria completa da liberdade com este verso isolado."
+          },
+          {
+            "title": "Graça que precede a obediência",
+            "verse": 15,
+            "teaching": "O Senhor promete a libertação e manda o povo marchar. A resposta da fé acolhe a possibilidade aberta por Deus, não produz mérito salvador.",
+            "limit": "Não interpretar a marcha como ordem universal para agir sem prudência, proteção ou apoio."
+          },
+          {
+            "title": "Presença e confiança",
+            "verse": 19,
+            "teaching": "A presença que guiava também se interpõe para proteger Israel. O cuidado divino é iniciativa pessoal do Senhor, e não efeito autônomo de um objeto.",
+            "limit": "Não converter nuvens, varas ou manifestações espirituais em amuletos ou garantia de imunidade ao perigo."
+          },
+          {
+            "title": "Memória e perseverança",
+            "verse": 31,
+            "teaching": "Israel reconhece o Senhor após a libertação. O Novo Testamento recorda a travessia tanto como exemplo de fé quanto como advertência para perseverar.",
+            "limit": "Não presumir que uma experiência poderosa assegure automaticamente toda a fidelidade futura."
+          }
+        ],
+        "interpretive_care": "Não identificar o local exato ou a dinastia do faraó apenas com os topônimos deste capítulo, nem inventar leis físicas para explicar ou negar a travessia. Reconhecer as diferenças de tradução sem transformar uma palavra em certeza arqueológica. O Senhor é apresentado como autor de um juízo histórico singular, e a morte dos perseguidores exige sobriedade; não se deve concluir que todos os egípcios, antigos ou atuais, sejam culpados ou que o cristão possa reproduzir essa ação. Não confundir confiança com exposição a situações de abuso, não culpabilizar quem sente medo e não prometer libertação imediata de toda enfermidade ou aflição.",
+        "questions": [
+          "Como a palavra de Moisés nos versos 13–14 se relaciona com a ordem divina de avançar no verso 15?",
+          "Em que sentido a mudança de posição da coluna comunica tanto direção quanto proteção?",
+          "Como podemos celebrar a libertação narrada sem desprezar o sofrimento humano ou legitimar vingança?"
+        ],
+        "exercise": "Leia Êxodo 14:10–15 e 30–31. Escreva o que Israel temia, o que o Senhor prometeu, o que mandou fazer e o que o povo reconheceu. Em seguida leia Hebreus 11:27–29 e 1 Coríntios 10:1–5; escolha uma atitude segura e responsável de perseverança para praticar nesta semana.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor dirige sua palavra a Moisés, prosseguindo a orientação da marcha.",
+            "interpretation": "A iniciativa do novo movimento pertence ao Deus que já conduzia Israel desde a saída do Egito.",
+            "limit": "O relato não torna toda impressão pessoal equivalente a palavra divina."
+          },
+          {
+            "verse": 2,
+            "observation": "Moisés deve orientar o povo a voltar e acampar próximo de Pi-Hairote, entre Migdol e o mar, de frente para Baal-Zefom.",
+            "interpretation": "A ordem mostra que mesmo o novo deslocamento, aparentemente desfavorável, integra a condução narrada por Deus.",
+            "limit": "Não fixar coordenadas modernas precisas apenas pelos nomes."
+          },
+          {
+            "verse": 3,
+            "observation": "O faraó interpretará a situação como desorientação e aprisionamento de Israel.",
+            "interpretation": "O poder perseguidor lê o cenário segundo sua própria perspectiva e confunde a aparência de vulnerabilidade com domínio garantido.",
+            "limit": "Não usar a cena para diagnosticar motivações secretas de pessoas atuais."
+          },
+          {
+            "verse": 4,
+            "observation": "Deus anuncia o endurecimento, a perseguição e o reconhecimento de sua identidade; Israel obedece.",
+            "interpretation": "O narrador apresenta o conflito sob a autoridade divina antes de relatar as escolhas do faraó. A glória esperada não depende de esforço militar israelita.",
+            "limit": "Não generalizar o juízo singular nem apagar a responsabilidade do opressor."
+          },
+          {
+            "verse": 5,
+            "observation": "O rei e seus oficiais lamentam ter permitido que Israel deixasse de servi-los.",
+            "interpretation": "A pergunta dos governantes revela que a liberdade do povo se choca com a manutenção do sistema de trabalho que os beneficiava.",
+            "limit": "Não transformar essa acusação em culpa coletiva dos egípcios."
+          },
+          {
+            "verse": 6,
+            "observation": "O faraó ordena preparar sua carruagem e leva consigo o exército.",
+            "interpretation": "A mudança de intenção se concretiza em ação do governante contra aqueles que havia deixado partir.",
+            "limit": "O detalhe narrativo não permite reconstrução completa da campanha."
+          },
+          {
+            "verse": 7,
+            "observation": "O relato registra seiscentos carros escolhidos e os demais carros do Egito sob comando militar.",
+            "interpretation": "A enumeração reforça a desigualdade de recursos e a força do poder que procura reassumir controle de Israel.",
+            "limit": "Não extrapolar um total de soldados que o texto não informa."
+          },
+          {
+            "verse": 8,
+            "observation": "O Senhor endurece o coração do faraó, que persegue Israel em marcha vitoriosa.",
+            "interpretation": "O endurecimento divino é explícito, enquanto a ação perseguidora continua sendo do rei. O contraste antecipa a derrota do poder opressor.",
+            "limit": "Não reduzir o tema da liberdade humana a uma única afirmação isolada."
+          },
+          {
+            "verse": 9,
+            "observation": "As forças egípcias alcançam o povo acampado à beira do mar.",
+            "interpretation": "A proximidade dos perseguidores intensifica a tensão entre a saída já realizada e a ameaça de captura.",
+            "limit": "Não supor pormenores geográficos que a narrativa não oferece."
+          },
+          {
+            "verse": 10,
+            "observation": "Israel vê a chegada do faraó, fica apavorado e clama ao Senhor.",
+            "interpretation": "O clamor nasce da vulnerabilidade concreta. A fé será trabalhada na narrativa sem que o medo inicial seja ocultado.",
+            "limit": "Sentir medo não constitui por si só prova de incredulidade moral."
+          },
+          {
+            "verse": 11,
+            "observation": "O povo questiona Moisés e menciona a possibilidade de morrer no deserto.",
+            "interpretation": "A queixa reformula a saída como ameaça à própria sobrevivência e põe em dúvida a liderança, apesar da libertação anterior.",
+            "limit": "Não usar essa reação para silenciar pessoas que expressam angústia real."
+          },
+          {
+            "verse": 12,
+            "observation": "Israel recorda sua resistência anterior e afirma preferir a escravidão à morte.",
+            "interpretation": "O medo pode fazer uma condição opressora conhecida parecer menos perigosa que uma liberdade ameaçada. A narrativa expõe essa tensão.",
+            "limit": "Não responsabilizar sobreviventes por reações produzidas pelo abuso."
+          },
+          {
+            "verse": 13,
+            "observation": "Moisés pede calma, anuncia a libertação naquele dia e o fim da perseguição vista.",
+            "interpretation": "A confiança é chamada a repousar na palavra do Senhor, não na capacidade humana de antecipar a solução.",
+            "limit": "O prazo anunciado pertence ao acontecimento, não a toda crise futura."
+          },
+          {
+            "verse": 14,
+            "observation": "Moisés atribui ao Senhor a luta em favor de Israel e pede fim das reclamações.",
+            "interpretation": "A libertação prometida não depende de o povo reproduzir a força dos perseguidores. A promessa fundamenta a confiança antes da ação ordenada.",
+            "limit": "Não utilizar a ordem para calar denúncias de violência ou injustiça."
+          },
+          {
+            "verse": 15,
+            "observation": "Deus responde ao clamor de Moisés e ordena que Israel marche.",
+            "interpretation": "O verso impede que a confiança seja interpretada como simples imobilidade: a ação humana responde à iniciativa de Deus.",
+            "limit": "Não desvalorizar oração nem aconselhar exposição imprudente ao risco."
+          },
+          {
+            "verse": 16,
+            "observation": "Moisés deve estender a vara, e Israel passará por terra seca.",
+            "interpretation": "O gesto de Moisés serve à palavra do Senhor, que anuncia a abertura do caminho antes da travessia.",
+            "limit": "Não atribuir poder mágico à vara nem exigir repetição ritual."
+          },
+          {
+            "verse": 17,
+            "observation": "O Senhor anuncia o endurecimento dos egípcios e sua glória na derrota da força perseguidora.",
+            "interpretation": "O avanço do exército não anula a direção divina. A ameaça será revertida em manifestação da autoridade do libertador.",
+            "limit": "Não ensinar que toda derrota humana é juízo direto de Deus."
+          },
+          {
+            "verse": 18,
+            "observation": "O reconhecimento do Senhor pelos egípcios é relacionado à derrota anunciada.",
+            "interpretation": "A finalidade reveladora, repetida desde o verso 4, relaciona libertação e conhecimento de quem Deus é.",
+            "limit": "Não confundir reconhecimento do poder com conversão de todos os indivíduos."
+          },
+          {
+            "verse": 19,
+            "observation": "O Anjo de Deus e a coluna de nuvem passam de diante para trás de Israel.",
+            "interpretation": "A presença que dirigia a marcha agora assume uma posição protetora, indicando que o povo não foi abandonado no perigo.",
+            "limit": "O texto não identifica aqui o Anjo com uma pessoa da Trindade."
+          },
+          {
+            "verse": 20,
+            "observation": "A coluna se interpõe, com luz para Israel e trevas para os egípcios.",
+            "interpretation": "A separação impede a aproximação durante a noite e oferece tempo para a saída. A mesma presença produz efeitos distintos no relato.",
+            "limit": "Não converter as imagens em classificação moral de etnias."
+          },
+          {
+            "verse": 21,
+            "observation": "Moisés estende a vara e o vento oriental sopra; as águas se separam e surge terra seca.",
+            "interpretation": "O narrador atribui ao Senhor a abertura da passagem através do gesto ordenado e do vento mencionado, não a um mérito de Moisés.",
+            "limit": "O verso não fornece dados para um modelo físico conclusivo."
+          },
+          {
+            "verse": 22,
+            "observation": "Os israelitas atravessam em terra seca, entre as duas paredes de água.",
+            "interpretation": "A passagem constitui a realização concreta da promessa do verso 16 e muda a condição do povo de cercado para em saída.",
+            "limit": "Não tratar a descrição como receita de intervenção milagrosa."
+          },
+          {
+            "verse": 23,
+            "observation": "Os perseguidores entram pelo meio do mar atrás de Israel.",
+            "interpretation": "A oposição do rei persiste mesmo diante da travessia extraordinária. A tentativa de recuperar o povo manifesta a continuidade da perseguição.",
+            "limit": "Não deduzir a motivação individual de cada integrante do exército."
+          },
+          {
+            "verse": 24,
+            "observation": "O Senhor olha da coluna e causa grande confusão entre os egípcios.",
+            "interpretation": "O narrador apresenta o libertador como aquele que age diretamente contra a força perseguidora; a superioridade militar não garante domínio.",
+            "limit": "Não atribuir automaticamente confusão ou fracasso modernos ao juízo divino."
+          },
+          {
+            "verse": 25,
+            "observation": "Os carros têm dificuldade de avançar, e os egípcios reconhecem que o Senhor luta por Israel.",
+            "interpretation": "A declaração dos seguidores do faraó responde antecipadamente ao anúncio divino. A nota ONBV admite rodas que emperram, se soltam ou caem, sem mudar o sentido do impedimento.",
+            "limit": "Não estabelecer o mecanismo exato da falha pelas alternativas de tradução."
+          },
+          {
+            "verse": 26,
+            "observation": "Com Israel do outro lado, o Senhor manda Moisés estender a mão para o retorno das águas.",
+            "interpretation": "O segundo gesto, também subordinado à palavra divina, encerra a passagem aberta para a libertação do povo.",
+            "limit": "Não converter a ordem singular numa permissão de vingança privada."
+          },
+          {
+            "verse": 27,
+            "observation": "O mar retorna ao amanhecer; os egípcios tentam fugir, mas são atingidos pelas águas.",
+            "interpretation": "O juízo culmina na derrota da força que havia tentado restaurar a escravidão. O texto não transfere a autoridade dessa ação ao povo.",
+            "limit": "Ler a morte relatada com sobriedade, sem celebrar sofrimento humano."
+          },
+          {
+            "verse": 28,
+            "observation": "As águas cobrem o exército que havia entrado no mar e ninguém daquele grupo sobrevive.",
+            "interpretation": "O desfecho confirma o fim da perseguição narrada e a realização da promessa feita diante do perigo.",
+            "limit": "A afirmação se refere ao exército perseguidor; não conclui a morte de todo egípcio nem identifica claramente a morte do faraó."
+          },
+          {
+            "verse": 29,
+            "observation": "Israel, em contraste, atravessa em terra seca entre as paredes de água.",
+            "interpretation": "A repetição do verso 22 coloca em paralelo o destino do povo libertado e o dos perseguidores, enfatizando a proteção recebida.",
+            "limit": "Não inferir superioridade racial ou segurança temporal universal para os crentes."
+          },
+          {
+            "verse": 30,
+            "observation": "O Senhor salva Israel, que vê os egípcios mortos na praia.",
+            "interpretation": "A libertação é atribuída expressamente a Deus, não ao valor militar do povo. O fim da ameaça se torna visível a Israel.",
+            "limit": "Não transformar a gratidão pela libertação em prazer diante da morte."
+          },
+          {
+            "verse": 31,
+            "observation": "Israel reconhece o poder do Senhor, teme-o e passa a confiar nele e em Moisés.",
+            "interpretation": "A mudança do medo para a reverência encerra o episódio. A confiança no servo decorre do reconhecimento da ação divina e não substitui a confiança em Deus.",
+            "limit": "Não confundir autoridade delegada com infalibilidade de líderes humanos."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 34,
+    "study": {
+      "literary_context": {
+        "author": "O título atribui o salmo a Davi e vincula seu canto à fuga diante de Abimeleque.",
+        "audience": "A assembleia de Israel é convidada a ouvir e compartilhar a gratidão de um sobrevivente.",
+        "genre": "Salmo de gratidão e instrução sapiencial, organizado alfabeticamente no hebraico.",
+        "setting": "O episódio evoca 1 Samuel 21:10–15, onde o rei de Gate é chamado Aquis; a diferença de nomes não é explicada pelos próprios textos."
+      },
+      "exegesis": {
+        "structure": "1–7: Gratidão pelo socorro; 8–14: Aprender o temor; 15–22: A esperança dos aflitos",
+        "terms": [
+          {
+            "term": "Temor",
+            "explanation": "Reverência que se manifesta em confiança, controle da fala e busca do bem."
+          },
+          {
+            "term": "Refúgio",
+            "explanation": "Imagem da confiança no cuidado do Senhor em meio à fragilidade."
+          },
+          {
+            "term": "Justo",
+            "explanation": "Pessoa que orienta a vida para Deus; não é alguém imune à dor ou absolutamente impecável."
+          }
+        ]
+      },
+      "theology": "O Deus que acolhe o aflito é digno de louvor. O salmo não silencia as dificuldades: o próprio justo sofre muito, e a confiança não é uma técnica de obtenção de benefícios. Na fé cristã a esperança encontra sua plenitude no Cristo crucificado e ressuscitado.",
+      "connections": [
+        {
+          "book_id": 9,
+          "chapter": 21,
+          "start": 10,
+          "end": 15,
+          "explanation": "A narrativa da fuga de Davi perante Aquis ilumina a situação de fragilidade evocada no título, sem resolver a diferença dos nomes."
+        },
+        {
+          "book_id": 19,
+          "chapter": 51,
+          "start": 15,
+          "end": 17,
+          "explanation": "A humildade e o coração quebrantado aparecem como expressões de uma relação sincera com Deus."
+        },
+        {
+          "book_id": 60,
+          "chapter": 3,
+          "start": 10,
+          "end": 12,
+          "explanation": "Pedro retoma a instrução do salmo sobre a fala, a paz e a atenção de Deus aos justos."
+        },
+        {
+          "book_id": 43,
+          "chapter": 19,
+          "start": 31,
+          "end": 37,
+          "explanation": "João entende a preservação dos ossos de Jesus como cumprimento das Escrituras; há relação temática com o verso 20 e com a Páscoa."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente nesta redação: comentário IVP para o contexto histórico-cultural e literário."
+        }
+      ],
+      "reflection": "A gratidão vivida pode fortalecer quem está abatido, sem negar sua dor.",
+      "tension": "O salmo proclama proteção e, ao mesmo tempo, reconhece os muitos sofrimentos do justo.",
+      "learning": "A fé que agradece também aprende a falar com verdade, buscar a paz e socorrer os aflitos.",
+      "applications": [
+        "Compartilhe uma experiência de ajuda sem exigir que os outros repitam a mesma trajetória.",
+        "Evite uma palavra maldosa e procure reparar um conflito quando houver segurança.",
+        "Ofereça apoio concreto a alguém que está sofrendo."
+      ],
+      "prayer": "Senhor, acolhe nosso coração abatido, ensina-nos a louvar e procurar a paz. Dá-nos coragem para viver a verdade e cuidar do próximo. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:34",
+        "edition": "ONBV",
+        "thesis": "A gratidão pela ação de Deus se transforma em convite à confiança e em instrução para uma vida justa.",
+        "summary": "O salmista começa com sua experiência de medo e socorro, convocando os abatidos a louvar. Em seguida convida os ouvintes a experimentar a bondade divina e ensina o temor do Senhor na prática, pela verdade, pelo bem e pela paz. A conclusão contrapõe a atenção divina aos aflitos à oposição ao mal e destaca a esperança de quem procura refúgio nele.",
+        "reading_method": "Leia o testemunho pessoal em diálogo com a instrução coletiva, dando atenção à coexistência entre sofrimento e livramento explicitada no verso 19.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 7,
+            "title": "Gratidão pelo socorro",
+            "explanation": "O relato pessoal de medo e resposta de Deus torna-se convocação de uma comunidade agradecida."
+          },
+          {
+            "start": 8,
+            "end": 14,
+            "title": "Aprender o temor",
+            "explanation": "A bondade do Senhor é experimentada na confiança e na prática responsável da verdade e da paz."
+          },
+          {
+            "start": 15,
+            "end": 22,
+            "title": "A esperança dos aflitos",
+            "explanation": "A justiça divina reconhece a dor dos fiéis e fundamenta sua esperança sem apagar o sofrimento."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "O louvor individual torna-se uma ação comunitária que inclui os abatidos."
+          },
+          {
+            "verse": 14,
+            "insight": "A paz exige esforço ativo, não mera ausência de conflito."
+          },
+          {
+            "verse": 19,
+            "insight": "O servo fiel não está excluído das aflições que a vida traz."
+          }
+        ],
+        "biblical_theology": "As Escrituras unem o socorro a pessoas concretas à instrução ética do povo. Pedro cita essa tradição ao aconselhar cristãos sob pressão. João apresenta o justo Jesus sofrendo a morte, sem que seus ossos fossem quebrados, e a esperança cristã reconhece na ressurreição o horizonte definitivo da libertação.",
+        "doctrines": [
+          {
+            "title": "Providência",
+            "verse": 18,
+            "teaching": "Deus conhece a aflição dos seus e se aproxima dos humilhados, que podem clamar com confiança.",
+            "limit": "Não garante cura imediata nem exclui apoio médico e psicológico."
+          },
+          {
+            "title": "Santidade",
+            "verse": 14,
+            "teaching": "O temor reverente do Senhor inclui abandonar o mal e procurar a paz com perseverança.",
+            "limit": "Não pede submissão a violência nem silêncio sobre injustiça."
+          }
+        ],
+        "interpretive_care": "Leia o poema como testemunho e sabedoria, não como contrato de prosperidade. O versículo 19 reconhece o sofrimento do justo. O título menciona Abimeleque, enquanto 1 Samuel usa Aquis; não esconda a diferença nem invente uma identidade histórica. Não imponha reconciliação sem segurança nem associe depressão a pouca fé.",
+        "questions": [
+          "Como o relato pessoal do salmista pode encorajar alguém em sofrimento?",
+          "Quais atitudes concretas manifestam o temor do Senhor nos versos 13–14?",
+          "Como conciliar a confiança do poema com a realidade dos sofrimentos do justo?"
+        ],
+        "exercise": "Anote duas razões de gratidão e uma preocupação real; escolha uma forma segura e concreta de buscar a paz ou oferecer ajuda.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O poeta anuncia que louvará em todo tempo.",
+            "interpretation": "A disposição contínua de louvar orienta a existência e não depende de um calendário de celebrações.",
+            "limit": "Não exige euforia durante o luto."
+          },
+          {
+            "verse": 2,
+            "observation": "Os abatidos são convidados a encontrar alegria.",
+            "interpretation": "A alegria do salmista aponta para Deus e oferece solidariedade, em vez de exibir mérito pessoal.",
+            "limit": "Não culpa quem ainda não consegue alegrar-se."
+          },
+          {
+            "verse": 3,
+            "observation": "A comunidade é chamada a engrandecer o Senhor em conjunto.",
+            "interpretation": "O convite transforma a gratidão de um indivíduo em reconhecimento público da grandeza divina.",
+            "limit": "Não trata o louvor como mera performance."
+          },
+          {
+            "verse": 4,
+            "observation": "Davi relata ter buscado ajuda e sido libertado do medo.",
+            "interpretation": "A oração apresenta uma fragilidade real diante daquele que acolhe o suplicante.",
+            "limit": "Não promete que todo transtorno desapareça após oração."
+          },
+          {
+            "verse": 5,
+            "observation": "Olhar para Deus é relacionado à luz e à esperança.",
+            "interpretation": "A imagem da luz expressa orientação e confiança no Senhor em lugar de vergonha e desespero.",
+            "limit": "Não elimina desilusões humanas concretas."
+          },
+          {
+            "verse": 6,
+            "observation": "O salmista descreve desespero, clamor e livramento.",
+            "interpretation": "O testemunho valoriza a possibilidade de pedir socorro em vez de ocultar a vulnerabilidade.",
+            "limit": "Não estabelece um prazo universal de libertação."
+          },
+          {
+            "verse": 7,
+            "observation": "O anjo do Senhor é apresentado como protetor dos reverentes.",
+            "interpretation": "A imagem da proteção destaca o cuidado divino, não uma capacidade autônoma do adorador.",
+            "limit": "Não autoriza invocar ou controlar anjos."
+          },
+          {
+            "verse": 8,
+            "observation": "O ouvinte é convidado a experimentar a bondade divina.",
+            "interpretation": "O apelo à experiência conduz à confiança pessoal no Senhor, que excede conhecimento puramente verbal.",
+            "limit": "Não reduz a fé à intensidade das sensações."
+          },
+          {
+            "verse": 9,
+            "observation": "O poeta convoca os santos ao temor reverente.",
+            "interpretation": "A pertença ao povo de Deus encontra expressão no reconhecimento humilde de sua autoridade.",
+            "limit": "Não legitima terror religioso imposto por líderes."
+          },
+          {
+            "verse": 10,
+            "observation": "A fome dos leões contrasta com o amparo dos que buscam Deus.",
+            "interpretation": "A força natural não é fundamento suficiente de segurança; a confiança final repousa naquele que sustenta.",
+            "limit": "Não nega a fome de pessoas fiéis."
+          },
+          {
+            "verse": 11,
+            "observation": "O mestre chama filhos e filhas para aprender o temor.",
+            "interpretation": "A reverência pode ser ensinada na comunidade por meio de sabedoria ligada à vida concreta.",
+            "limit": "Não autoriza coerção religiosa de crianças."
+          },
+          {
+            "verse": 12,
+            "observation": "Uma pergunta convida a desejar vida feliz.",
+            "interpretation": "O poema prepara uma resposta ética ao anseio humano por uma existência boa.",
+            "limit": "Não define felicidade pela ausência de sofrimento."
+          },
+          {
+            "verse": 13,
+            "observation": "O salmista recomenda controlar a fala e evitar mentira.",
+            "interpretation": "A sabedoria começa nas relações cotidianas, em que a palavra pode ferir ou construir confiança.",
+            "limit": "Não impede denunciar abuso com verdade."
+          },
+          {
+            "verse": 14,
+            "observation": "O chamado é afastar-se do mal e buscar ativamente a paz.",
+            "interpretation": "A vida justa requer escolhas e perseverança, e não apenas intenções pacíficas abstratas.",
+            "limit": "Não exige permanecer em situações inseguras."
+          },
+          {
+            "verse": 15,
+            "observation": "Deus é apresentado como atento às súplicas dos justos.",
+            "interpretation": "Os olhos e ouvidos figuram sua atenção pessoal aos que recorrem a ele em necessidade.",
+            "limit": "Não garante resposta na forma imaginada."
+          },
+          {
+            "verse": 16,
+            "observation": "O rosto do Senhor se opõe a quem pratica o mal.",
+            "interpretation": "O contraste com o verso anterior afirma a seriedade moral da justiça divina.",
+            "limit": "Não concede poder de vingança privada."
+          },
+          {
+            "verse": 17,
+            "observation": "Os justos clamam e recebem a atenção de Deus.",
+            "interpretation": "A necessidade de clamar permanece mesmo entre os fiéis; seu refúgio não é a autossuficiência.",
+            "limit": "Não transforma livramento em automatismo."
+          },
+          {
+            "verse": 18,
+            "observation": "O Senhor se aproxima de quem tem coração quebrantado.",
+            "interpretation": "A debilidade interior não exclui da presença divina, que acolhe os humilhados.",
+            "limit": "Não romantiza trauma ou doença."
+          },
+          {
+            "verse": 19,
+            "observation": "O poeta reconhece expressamente muitos sofrimentos do justo.",
+            "interpretation": "A confiança no livramento se afirma em meio à dor, e não por negar sua existência.",
+            "limit": "Não atribui sofrimento à falta de fé."
+          },
+          {
+            "verse": 20,
+            "observation": "O poeta descreve proteção com a figura dos ossos intactos.",
+            "interpretation": "A imagem corporal reforça o cuidado do Senhor; o leitor cristão encontra eco na paixão narrada por João.",
+            "limit": "Não promete ausência universal de fraturas."
+          },
+          {
+            "verse": 21,
+            "observation": "A prática do mal é associada à ruína de quem o pratica.",
+            "interpretation": "A conclusão contrapõe o destino do mal ao refúgio dos servos e fundamenta a esperança na justiça divina.",
+            "limit": "Não autoriza condenar toda vítima de tragédia."
+          },
+          {
+            "verse": 22,
+            "observation": "Deus preserva os servos e acolhe quem nele se refugia.",
+            "interpretation": "A última palavra do salmo é confiança na ação salvadora de Deus, não na força do indivíduo.",
+            "limit": "Não dispensa arrependimento e perseverança."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 40,
+    "chapter_number": 13,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído a Mateus; o narrador não se identifica neste capítulo.",
+        "audience": "Discípulos e comunidades cristãs são convidados a compreender e responder ao Reino anunciado por Jesus.",
+        "genre": "Discurso de parábolas emoldurado por narrativa de ensino e rejeição.",
+        "setting": "Jesus ensina à margem do lago e depois em casa, distinguindo ouvintes e discípulos; ao final volta à sua cidade e encontra incredulidade."
+      },
+      "exegesis": {
+        "structure": "1–9: Semeadura e escuta; 10–23: O mistério revelado; 24–35: Crescimento e conflito; 36–43: O juízo futuro; 44–52: Valor e compreensão; 53–58: Rejeição na própria terra",
+        "terms": [
+          {
+            "term": "Parábola",
+            "explanation": "Comparação narrativa que comunica uma realidade do Reino; seus detalhes devem ser avaliados a partir do contexto e da explicação do próprio Jesus."
+          },
+          {
+            "term": "Reino dos céus",
+            "explanation": "Governo de Deus manifestado na missão de Jesus, recebido na fé e aguardado em sua consumação."
+          },
+          {
+            "term": "Mistérios",
+            "explanation": "Realidades do Reino reveladas por Deus e compreendidas na escuta receptiva."
+          },
+          {
+            "term": "Colheita",
+            "explanation": "Figura da consumação e do juízo de Deus, cuja execução não é entregue aos discípulos."
+          }
+        ]
+      },
+      "theology": "O Reino chama a uma fé receptiva, perseverante e frutífera. A graça precede a resposta dos discípulos, mas a parábola do semeador distingue respostas reais ao anúncio; a persistência humana não é compra da salvação. O Reino cresce em meio à resistência e será plenamente manifestado no juízo de Cristo.",
+      "connections": [
+        {
+          "book_id": 23,
+          "chapter": 6,
+          "start": 9,
+          "end": 10,
+          "explanation": "O chamado de Isaías inclui a difícil realidade de uma audiência que não compreende; Mateus cita a passagem para interpretar a resistência ao ensino de Jesus."
+        },
+        {
+          "book_id": 19,
+          "chapter": 78,
+          "start": 1,
+          "end": 4,
+          "explanation": "O salmista anuncia ensinamento por ilustrações e transmissão das obras do Senhor; Mateus recorre ao salmo para situar as parábolas."
+        },
+        {
+          "book_id": 27,
+          "chapter": 12,
+          "start": 1,
+          "end": 3,
+          "explanation": "Daniel relaciona a ressurreição ao juízo e ao brilho dos sábios, imagem retomada em Mateus 13:43."
+        },
+        {
+          "book_id": 40,
+          "chapter": 7,
+          "start": 15,
+          "end": 20,
+          "explanation": "O discurso anterior ensina a discernir pelos frutos, em diálogo com a resposta frutífera ao Reino, sem executar o juízo final."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada diretamente nesta redação: comentário IVP para o contexto histórico-cultural e literário."
+        }
+      ],
+      "reflection": "Escutar as parábolas exige disponibilidade para aprender e deixar a mensagem transformar escolhas.",
+      "tension": "O Reino está presente na missão de Cristo, mas convive com resistência e injustiça até sua manifestação final.",
+      "learning": "Jesus convida a reconhecer a graça recebida, perseverar na fé e valorizar o Reino acima da riqueza.",
+      "applications": [
+        "Identifique uma preocupação que tem sufocado a Palavra e escolha um momento diário para escutar e orar.",
+        "Leia a parábola do joio e reflita sobre uma forma de discernir o mal sem violência ou vingança.",
+        "Compartilhe com alguém o que aprendeu, respeitando a liberdade e o tempo dessa pessoa."
+      ],
+      "prayer": "Senhor Jesus, abre nosso entendimento, dá profundidade à nossa fé e ensina-nos a valorizar teu Reino. Que nossa resposta produza frutos de amor e justiça. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "40:13",
+        "edition": "ONBV",
+        "thesis": "O Reino revelado por Jesus suscita respostas diferentes, cresce em meio à resistência e será consumado pelo juízo divino.",
+        "summary": "À margem do lago Jesus ensina a multidão por comparações do cotidiano. A parábola do semeador e sua interpretação explicitam maneiras diferentes de receber a Palavra. As figuras do joio, da mostarda e do fermento destacam a história do Reino até a colheita. Em casa Jesus explica o joio e anuncia o valor incomparável do Reino, o juízo futuro e a responsabilidade dos discípulos que entendem. A rejeição em Nazaré põe em prática o problema da escuta resistente.",
+        "reading_method": "Observe primeiro as explicações dadas por Jesus, depois as comparações mais breves. Não atribua sentido oculto a cada detalhe sem apoio literário. Leia o final narrativo como exemplo da resistência à revelação.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 9,
+            "title": "Semeadura e escuta",
+            "explanation": "O cenário da margem do lago introduz uma comparação sobre o mesmo anúncio e diferentes resultados."
+          },
+          {
+            "start": 10,
+            "end": 23,
+            "title": "O mistério revelado",
+            "explanation": "A explicação de Jesus relaciona as parábolas à revelação e à recepção da Palavra por ouvintes concretos."
+          },
+          {
+            "start": 24,
+            "end": 35,
+            "title": "Crescimento e conflito",
+            "explanation": "Joio, mostarda e fermento apresentam dimensões contrastantes do Reino, da oposição à expansão."
+          },
+          {
+            "start": 36,
+            "end": 43,
+            "title": "O juízo futuro",
+            "explanation": "Jesus interpreta a colheita como consumação, em que o Filho do Homem envia os anjos e separa os destinos."
+          },
+          {
+            "start": 44,
+            "end": 52,
+            "title": "Valor e compreensão",
+            "explanation": "Tesouro, pérola e rede mostram a prioridade do Reino, a separação final e a tarefa de ensinar."
+          },
+          {
+            "start": 53,
+            "end": 58,
+            "title": "Rejeição na própria terra",
+            "explanation": "A admiração pela sabedoria de Jesus contrasta com a dificuldade de acolhê-lo por sua familiaridade."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 15,
+            "insight": "O coração insensível e os olhos fechados descrevem resistência, não simples falta de capacidade intelectual."
+          },
+          {
+            "verse": 23,
+            "insight": "O fruto aparece em medidas diversas, mas o bom solo representa quem recebe e compreende a mensagem."
+          },
+          {
+            "verse": 38,
+            "insight": "Jesus identifica o campo como o mundo, elemento decisivo para evitar aplicações indevidas."
+          },
+          {
+            "verse": 44,
+            "insight": "A alegria acompanha a decisão custosa de valorizar o tesouro do Reino."
+          },
+          {
+            "verse": 58,
+            "insight": "A narrativa termina com a incredulidade e poucos milagres, não com inferioridade do poder de Cristo."
+          }
+        ],
+        "biblical_theology": "O Deus que chama Israel pela palavra dos profetas manifesta seu governo na missão de Jesus. O semeador anuncia generosamente, e os diferentes solos ressaltam a responsabilidade da escuta. A consumação pertence ao Filho do Homem, em continuidade com a esperança de Daniel. No discipulado, discernimento e paciência coexistem enquanto a esperança do Reino sustenta a missão.",
+        "doctrines": [
+          {
+            "title": "Graça e resposta",
+            "verse": 11,
+            "teaching": "O conhecimento dos mistérios do Reino é dom de Deus; a Palavra convida o ouvinte a uma resposta real e perseverante.",
+            "limit": "Não deduzir esquema causal completo de eleição apenas deste discurso."
+          },
+          {
+            "title": "Perseverança",
+            "verse": 21,
+            "teaching": "A recepção alegre pode ser superficial; a fé amadurece mediante raízes capazes de sustentar a perseverança em tribulação.",
+            "limit": "Não confundir dúvida sincera ou trauma com apostasia deliberada."
+          },
+          {
+            "title": "Juízo",
+            "verse": 39,
+            "teaching": "O Filho do Homem governa a consumação; a separação decisiva pertence a Deus, não a uma campanha humana de eliminação.",
+            "limit": "Não aplicar a parábola como autorização de violência."
+          }
+        ],
+        "interpretive_care": "Não transforme sementes em fórmulas científicas, nem cada detalhe narrativo em símbolo obrigatório. A citação de Isaías não caracteriza um povo inteiro como condenado; Jesus, discípulos e profetas pertencem ao mundo judaico. A rejeição em Nazaré não fundamenta culpar enfermos que não recebem cura. O Reino não é mercadoria, e a linguagem do juízo não legitima perseguição.",
+        "questions": [
+          "Quais obstáculos à escuta da Palavra Jesus identifica na interpretação do semeador?",
+          "Como a parábola do joio distingue discernimento cristão de pretensão de executar o juízo final?",
+          "Em que escolhas práticas a alegria do tesouro altera suas prioridades hoje?"
+        ],
+        "exercise": "Relacione os quatro solos a atitudes concretas, sem rotular pessoas. Escolha um hábito que fortaleça a escuta durante a semana e converse sobre ele em grupo.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus sai da casa e vai até a praia.",
+            "interpretation": "A mudança de cenário introduz uma ocasião pública de ensino no desenvolvimento da narrativa de Mateus.",
+            "limit": "Não identifica precisamente o local geográfico."
+          },
+          {
+            "verse": 2,
+            "observation": "A multidão escuta Jesus enquanto ele ensina de um barco.",
+            "interpretation": "A disposição do espaço permite que o anúncio alcance ouvintes reunidos, sem depender de um ambiente formal.",
+            "limit": "Não institui técnica obrigatória de pregação."
+          },
+          {
+            "verse": 3,
+            "observation": "Jesus começa o ensino com a figura de um semeador.",
+            "interpretation": "A narrativa usa uma atividade familiar para convidar quem escuta a refletir sobre sua resposta ao Reino.",
+            "limit": "Não define cada detalhe como código oculto."
+          },
+          {
+            "verse": 4,
+            "observation": "Parte da semente cai junto ao caminho e as aves a comem.",
+            "interpretation": "O primeiro resultado introduz a possibilidade de perda antes que a semeadura produza colheita.",
+            "limit": "Não atribui a todo ouvinte a mesma condição."
+          },
+          {
+            "verse": 5,
+            "observation": "No terreno pedregoso as plantas brotam depressa.",
+            "interpretation": "O crescimento inicial contrasta com a pouca profundidade, preparando a explicação sobre recepção superficial.",
+            "limit": "Não censura a alegria inicial da fé."
+          },
+          {
+            "verse": 6,
+            "observation": "O sol causa a morte das plantas sem raiz suficiente.",
+            "interpretation": "A falta de profundidade torna a planta vulnerável à pressão posterior, embora tenha crescido inicialmente.",
+            "limit": "Não torna a aflição em si culpável."
+          },
+          {
+            "verse": 7,
+            "observation": "Os espinhos crescem e sufocam plantas novas.",
+            "interpretation": "O terceiro quadro mostra um crescimento interrompido por concorrência que impede a frutificação esperada.",
+            "limit": "Não transforma dificuldades materiais em pecado automático."
+          },
+          {
+            "verse": 8,
+            "observation": "A boa terra dá diferentes proporções de colheita.",
+            "interpretation": "A descrição apresenta frutificação abundante e variada como resultado positivo da semeadura.",
+            "limit": "Não mede espiritualidade em números de conversões."
+          },
+          {
+            "verse": 9,
+            "observation": "Jesus termina com um convite enfático a ouvir.",
+            "interpretation": "A escuta desejada não é mera audição física; o ouvinte deve acolher e compreender a mensagem.",
+            "limit": "Não exclui pessoas com deficiência auditiva."
+          },
+          {
+            "verse": 10,
+            "observation": "Os discípulos perguntam por que Jesus usa parábolas difíceis.",
+            "interpretation": "A pergunta revela que a compreensão pode exigir diálogo com o mestre e aprendizado posterior.",
+            "limit": "Não trata perguntas sinceras como rebeldia."
+          },
+          {
+            "verse": 11,
+            "observation": "Jesus fala do conhecimento concedido aos discípulos.",
+            "interpretation": "O entendimento dos mistérios do Reino é graça recebida, não simples conquista de habilidade intelectual.",
+            "limit": "Não apresenta sozinho uma teoria completa da eleição."
+          },
+          {
+            "verse": 12,
+            "observation": "Jesus contrasta receber mais e perder o pouco.",
+            "interpretation": "A sentença descreve a seriedade da resposta ao conhecimento do Reino, no contexto da revelação concedida.",
+            "limit": "Não ensina acumulação de riqueza como recompensa."
+          },
+          {
+            "verse": 13,
+            "observation": "As parábolas estão ligadas à visão e escuta sem entendimento.",
+            "interpretation": "A mesma forma de ensino evidencia a diferença entre receptividade e resistência à mensagem divina. A ONBV exprime também a finalidade do discurso em parábolas; o contexto mantém a tensão entre graça e responsabilidade.",
+            "limit": "Não identifica dificuldade intelectual com incredulidade."
+          },
+          {
+            "verse": 14,
+            "observation": "Jesus identifica cumprimento da profecia de Isaías.",
+            "interpretation": "A antiga experiência profética fornece moldura para compreender a resistência encontrada por Jesus em seu ministério.",
+            "limit": "Não condena coletivamente o povo judeu."
+          },
+          {
+            "verse": 15,
+            "observation": "A citação descreve coração insensível e sentidos fechados.",
+            "interpretation": "O texto relaciona o não entendimento a uma resistência que impede conversão e acolhimento da cura divina.",
+            "limit": "Não implica recusa de Deus a todo arrependido."
+          },
+          {
+            "verse": 16,
+            "observation": "Jesus chama benditos os olhos e ouvidos dos discípulos.",
+            "interpretation": "A revelação acolhida constitui privilégio que exige gratidão, sem espaço para desprezo dos demais.",
+            "limit": "Não garante compreensão perfeita dos discípulos."
+          },
+          {
+            "verse": 17,
+            "observation": "Profetas e justos desejaram ver e ouvir o que os discípulos recebem.",
+            "interpretation": "Jesus situa sua presença como cumprimento de esperanças anteriores e um momento decisivo da história da revelação.",
+            "limit": "Não desvaloriza a fé dos antigos."
+          },
+          {
+            "verse": 18,
+            "observation": "Jesus anuncia a explicação da parábola do lavrador.",
+            "interpretation": "A interpretação autorizada fornece critérios para entender a comparação, acima de associações imaginadas pelo leitor.",
+            "limit": "Não dispensa examinar o contexto literário."
+          },
+          {
+            "verse": 19,
+            "observation": "A mensagem não entendida é arrancada pelo Maligno.",
+            "interpretation": "A perda da semente representa oposição espiritual à recepção da boa-nova do Reino no coração.",
+            "limit": "Não responsabiliza quem encontra barreiras linguísticas ou cognitivas."
+          },
+          {
+            "verse": 20,
+            "observation": "O ouvinte do solo raso recebe a mensagem com alegria.",
+            "interpretation": "A alegria inicial pode ser autêntica sem que a resposta tenha desenvolvido profundidade suficiente para perseverar.",
+            "limit": "Não despreza emoções positivas da conversão."
+          },
+          {
+            "verse": 21,
+            "observation": "Dificuldade e perseguição levam o ouvinte sem raízes a abandonar a fé.",
+            "interpretation": "A explicação ressalta a importância da perseverança quando a confissão traz custos reais na existência.",
+            "limit": "Não confunde buscar segurança com negar Cristo."
+          },
+          {
+            "verse": 22,
+            "observation": "Preocupações e engano das riquezas sufocam a Palavra.",
+            "interpretation": "O texto identifica prioridades rivais que ocupam o coração e impedem que o anúncio transforme a vida.",
+            "limit": "Não condena todo trabalho ou planejamento financeiro."
+          },
+          {
+            "verse": 23,
+            "observation": "O bom solo ouve, entende e produz fruto.",
+            "interpretation": "O resultado desejado da escuta é uma resposta efetiva, com diversidade de medidas de frutificação.",
+            "limit": "Não transforma fruto em competição entre discípulos."
+          },
+          {
+            "verse": 24,
+            "observation": "O Reino é comparado a um agricultor que semeia boa semente.",
+            "interpretation": "A nova imagem começa pela iniciativa positiva do semeador, antes de introduzir a oposição do inimigo.",
+            "limit": "Não confundir automaticamente esta semente com a da parábola anterior."
+          },
+          {
+            "verse": 25,
+            "observation": "Um inimigo semeia joio em meio ao trigo durante a noite.",
+            "interpretation": "A coexistência posterior é explicada pela ação adversária, não pela intenção do proprietário de produzir joio.",
+            "limit": "Não autoriza identificar pessoas reais como joio."
+          },
+          {
+            "verse": 26,
+            "observation": "Trigo e joio aparecem na mesma plantação.",
+            "interpretation": "O crescimento simultâneo manifesta um conflito que não se resolve imediatamente após a boa semeadura.",
+            "limit": "Não declara que o mal seja irrelevante."
+          },
+          {
+            "verse": 27,
+            "observation": "Os servos observam o joio no campo de boa semente.",
+            "interpretation": "O espanto dos servos reconhece a tensão entre uma iniciativa boa e a realidade visível do mal.",
+            "limit": "Não promete resposta imediata para todo sofrimento."
+          },
+          {
+            "verse": 28,
+            "observation": "O proprietário atribui o joio ao inimigo; os servos oferecem removê-lo.",
+            "interpretation": "A reação dos trabalhadores prepara a distinção entre reconhecer o mal e decidir a maneira inadequada de separá-lo.",
+            "limit": "Não legitima vingança contra supostos adversários."
+          },
+          {
+            "verse": 29,
+            "observation": "O proprietário teme que a retirada do joio arranque também trigo.",
+            "interpretation": "A espera considera o risco de destruir o bem numa intervenção precipitada, protegendo a plantação até a colheita.",
+            "limit": "Não proíbe proteger vítimas de agressões."
+          },
+          {
+            "verse": 30,
+            "observation": "A separação é reservada à colheita, segundo a ordem do dono.",
+            "interpretation": "A narrativa desloca a decisão final para o tempo e os agentes determinados pelo proprietário.",
+            "limit": "Não recomenda esperar passivamente diante de crimes."
+          },
+          {
+            "verse": 31,
+            "observation": "Jesus compara o Reino a uma pequena semente de mostarda.",
+            "interpretation": "A figura introduz a desproporção entre um início aparentemente insignificante e o resultado do crescimento.",
+            "limit": "Não fornece catálogo científico de sementes."
+          },
+          {
+            "verse": 32,
+            "observation": "A mostarda cresce até oferecer abrigo às aves.",
+            "interpretation": "O desenvolvimento expressivo ilustra a expansão de algo inicialmente pequeno, que alcança dimensões inesperadas.",
+            "limit": "Não identifica necessariamente as aves com grupos específicos."
+          },
+          {
+            "verse": 33,
+            "observation": "Uma mulher mistura fermento até atingir toda a massa.",
+            "interpretation": "A ação discreta e abrangente do fermento torna perceptível outra dimensão do desenvolvimento do Reino.",
+            "limit": "Não lê o fermento como símbolo sempre negativo."
+          },
+          {
+            "verse": 34,
+            "observation": "Jesus emprega parábolas ao dirigir-se à multidão.",
+            "interpretation": "Mateus realça uma característica do discurso que exige escuta atenta, e não apenas observação exterior.",
+            "limit": "Não afirma que Jesus nunca use linguagem direta."
+          },
+          {
+            "verse": 35,
+            "observation": "O narrador vincula as parábolas a palavras proféticas.",
+            "interpretation": "A referência às coisas ocultas coloca o ensino de Jesus em continuidade com a tradição bíblica.",
+            "limit": "Não legitima procurar segredos alheios ao texto."
+          },
+          {
+            "verse": 36,
+            "observation": "Os discípulos em casa pedem explicação do joio.",
+            "interpretation": "O movimento do público para o espaço mais reservado favorece aprendizado e explicitação dos elementos da imagem.",
+            "limit": "Não converte a fé em sociedade esotérica."
+          },
+          {
+            "verse": 37,
+            "observation": "Jesus identifica o semeador como o Filho do Homem.",
+            "interpretation": "A interpretação coloca a iniciativa do Reino na missão daquele que anuncia e age em nome de Deus.",
+            "limit": "Não reduz sua missão a uma técnica humana."
+          },
+          {
+            "verse": 38,
+            "observation": "O campo é o mundo; a semente e o joio representam grupos.",
+            "interpretation": "A explicação de Jesus situa o conflito em escala mais ampla do que uma comunidade religiosa local.",
+            "limit": "Não permite classificação infalível das pessoas."
+          },
+          {
+            "verse": 39,
+            "observation": "O Diabo é o inimigo, a colheita o fim e os ceifeiros os anjos.",
+            "interpretation": "Jesus define os agentes e o horizonte da separação decisiva, retirando essa tarefa dos trabalhadores humanos.",
+            "limit": "Não autoriza estabelecer data para o fim."
+          },
+          {
+            "verse": 40,
+            "observation": "A queima do joio representa a seriedade do juízo futuro.",
+            "interpretation": "A imagem agrícola apresenta consequências definitivas da oposição ao Reino, situada na consumação anunciada por Jesus.",
+            "limit": "Não justifica punição física religiosa."
+          },
+          {
+            "verse": 41,
+            "observation": "O Filho do Homem envia seus anjos para separar o mal.",
+            "interpretation": "O agente decisivo do juízo é Cristo, que determina a remoção dos obstáculos e dos praticantes do mal.",
+            "limit": "Não confere aos discípulos essa função final."
+          },
+          {
+            "verse": 42,
+            "observation": "A fornalha e o sofrimento descrevem o destino dos condenados.",
+            "interpretation": "A linguagem de juízo confronta a audiência com a gravidade da recusa do Reino e suas consequências.",
+            "limit": "Não serve para intimidar pessoas vulneráveis."
+          },
+          {
+            "verse": 43,
+            "observation": "Os piedosos brilham no Reino do Pai.",
+            "interpretation": "A imagem recorda Daniel e expressa a esperança de vindicação dos fiéis após a separação definitiva.",
+            "limit": "Não estabelece graus de brilho por mérito."
+          },
+          {
+            "verse": 44,
+            "observation": "Um homem encontra tesouro e vende tudo alegremente.",
+            "interpretation": "A alegria enfatiza o valor do Reino, pelo qual outras prioridades podem ser renunciadas voluntariamente.",
+            "limit": "Não implica comprar salvação com dinheiro."
+          },
+          {
+            "verse": 45,
+            "observation": "O negociante procura pérolas selecionadas de valor.",
+            "interpretation": "A segunda figura apresenta uma busca intencional, em contraste com a descoberta anterior do tesouro.",
+            "limit": "Não exige uma trajetória única de conversão."
+          },
+          {
+            "verse": 46,
+            "observation": "Ao achar uma pérola valiosa, ele vende suas posses.",
+            "interpretation": "A decisão evidencia prioridade absoluta diante de um bem considerado incomparável na estrutura da comparação.",
+            "limit": "Não exige entregar patrimônio a líderes."
+          },
+          {
+            "verse": 47,
+            "observation": "A rede reúne peixes de diferentes qualidades.",
+            "interpretation": "A figura introduz uma reunião abrangente antes da separação, em paralelo temático com o trigo e o joio.",
+            "limit": "Não transforma tipos de peixe em categorias étnicas."
+          },
+          {
+            "verse": 48,
+            "observation": "Os pescadores separam a captura quando a rede está cheia.",
+            "interpretation": "O detalhe do momento apropriado prepara a explicação escatológica da separação que se segue.",
+            "limit": "Não autoriza excluir pessoas por aparência."
+          },
+          {
+            "verse": 49,
+            "observation": "Jesus situa a separação no fim dos tempos.",
+            "interpretation": "A interpretação anuncia juízo realizado por anjos, distinguindo a conclusão futura da missão presente dos discípulos.",
+            "limit": "Não permite prever o dia do juízo."
+          },
+          {
+            "verse": 50,
+            "observation": "A parábola termina com a imagem severa da fornalha.",
+            "interpretation": "O paralelo com a explicação do joio reafirma que a resposta ao Reino possui consequências finais reais.",
+            "limit": "Não autoriza crueldade em nome da fé."
+          },
+          {
+            "verse": 51,
+            "observation": "Jesus pergunta aos discípulos se entenderam e eles assentem.",
+            "interpretation": "O diálogo convida ao aprendizado responsável daqueles que receberam explicação, sem torná-los independentes do mestre.",
+            "limit": "Não presume que saibam tudo perfeitamente."
+          },
+          {
+            "verse": 52,
+            "observation": "O mestre instruído no Reino retira coisas novas e antigas de seu tesouro.",
+            "interpretation": "A figura do responsável pela casa valoriza continuidade e renovação no ensinamento de quem aprende com Jesus.",
+            "limit": "Não justifica qualquer inovação sem discernimento."
+          },
+          {
+            "verse": 53,
+            "observation": "Concluídas as parábolas, Jesus deixa o lugar.",
+            "interpretation": "A transição encerra o discurso e conduz o leitor a uma situação concreta de recepção do ensino.",
+            "limit": "Não supõe que o ministério de ensino terminou."
+          },
+          {
+            "verse": 54,
+            "observation": "Na sinagoga de Nazaré, o ensino causa admiração.",
+            "interpretation": "A reação reconhece sabedoria e milagres, mas a pergunta sobre sua origem revela que o reconhecimento ainda não é fé.",
+            "limit": "Não desqualifica sinagogas ou tradição judaica."
+          },
+          {
+            "verse": 55,
+            "observation": "O povo evoca o carpinteiro, Maria e os irmãos de Jesus.",
+            "interpretation": "A familiaridade com a vida local torna-se obstáculo ao reconhecimento da autoridade excepcional manifestada no ministério.",
+            "limit": "Não resolve sozinho as divergências sobre a família de Jesus."
+          },
+          {
+            "verse": 56,
+            "observation": "Os ouvintes mencionam as irmãs e perguntam por sua capacidade.",
+            "interpretation": "O conhecimento da origem cotidiana não conduz automaticamente à compreensão da missão singular do Filho do Homem.",
+            "limit": "Não fornece biografia completa de seus familiares."
+          },
+          {
+            "verse": 57,
+            "observation": "O povo se escandaliza e Jesus menciona a rejeição de profetas em sua terra.",
+            "interpretation": "A máxima profética situa a resistência local na história bíblica de mensageiros não recebidos pelos próximos.",
+            "limit": "Não caracteriza toda crítica a líderes como perseguição."
+          },
+          {
+            "verse": 58,
+            "observation": "Jesus realiza poucos milagres ali em razão da incredulidade.",
+            "interpretation": "O encerramento liga a resistência dos ouvintes ao resultado do ministério naquele lugar e retoma a questão da escuta.",
+            "limit": "Não culpa enfermos pela ausência de cura."
+          }
+        ]
+      }
+    }
+  }
+]
