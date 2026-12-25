@@ -1,0 +1,1262 @@
+[
+  {
+    "book_id": 2,
+    "chapter_number": 23,
+    "study": {
+      "literary_context": {
+        "author": "Êxodo integra o Pentateuco tradicionalmente associado a Moisés; o discurso atribui ao Senhor as instruções transmitidas ao Israel reunido no Sinai.",
+        "audience": "Israel, libertado do Egito e chamado a viver uma aliança em que culto, justiça comunitária e cuidado da terra se articulam. A igreja recebe o testemunho em seu sentido histórico antes de aplicá-lo em Cristo.",
+        "genre": "Legislação de aliança sobre justiça, calendário e culto, seguida de promessa e advertência sobre o caminho para a terra.",
+        "setting": "O capítulo conclui a sequência de instruções iniciada após o Decálogo e precede a ratificação da aliança em Êxodo 24. A terra prometida ainda está adiante."
+      },
+      "exegesis": {
+        "structure": "1–9: verdade, justiça e auxílio ao inimigo e ao estrangeiro; 10–13: repouso da terra e das criaturas, fidelidade; 14–19: calendário e ofertas; 20–26: condução divina e exigências de aliança; 27–33: promessa territorial e advertência contra a idolatria.",
+        "terms": [
+          {
+            "term": "Imparcialidade",
+            "explanation": "Não distorcer o testemunho nem a sentença por pressão, simpatia ou vantagem. A atenção ao pobre não anula esse dever, mas impede sua marginalização."
+          },
+          {
+            "term": "Ano de repouso",
+            "explanation": "A sétima estação anual interrompe o cultivo e disponibiliza alimento aos pobres e aos animais, limitando o controle do proprietário sobre a terra."
+          },
+          {
+            "term": "Festas anuais",
+            "explanation": "Os pães sem fermento recordam o êxodo; as colheitas inicial e final marcam gratidão pelos frutos do trabalho. Deuteronômio 16 apresenta os nomes e a participação comunitária."
+          },
+          {
+            "term": "Abibe",
+            "explanation": "Primeiro mês mencionado em 23:15, associado à saída do Egito; a nota da ONBV o situa aproximadamente entre março e abril."
+          },
+          {
+            "term": "Meu nome nele",
+            "explanation": "O enviado de 23:20–23 atua sob autoridade divina. A expressão suscita diferentes leituras cristãs, mas o capítulo enfatiza a missão de guardar e conduzir Israel."
+          }
+        ]
+      },
+      "theology": "A graça libertadora antecede as instruções: a memória do Egito fundamenta a responsabilidade pelo estrangeiro. Justiça imparcial, misericórdia para com o inimigo, descanso e adoração integram a santidade da comunidade. Na perspectiva pentecostal arminiana, a ação de Deus não dispensa a resposta humana de fé e obediência; o Espírito capacita crentes a praticar misericórdia e integridade. A promessa de terra e a linguagem de juízo pertencem à história singular da antiga aliança. Não constituem autorização política, militar ou religiosa contemporânea, nem licença para desprezar povos ou o povo judeu. Em Cristo, a vida de fé se orienta pelo amor ao próximo e ao inimigo.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 19,
+          "start": 33,
+          "end": 34,
+          "explanation": "Levítico reafirma a proibição de explorar quem veio de fora e vincula o amor ao estrangeiro à memória da própria condição de Israel no Egito."
+        },
+        {
+          "book_id": 5,
+          "chapter": 16,
+          "start": 13,
+          "end": 17,
+          "explanation": "Deuteronômio detalha a alegria comunitária da festa final, reúne as três solenidades anuais e orienta a oferta segundo as posses e bênçãos recebidas."
+        },
+        {
+          "book_id": 40,
+          "chapter": 5,
+          "start": 43,
+          "end": 48,
+          "explanation": "Jesus amplia a exigência de fazer bem a quem nos hostiliza, ensinando amor e oração pelos inimigos como expressão da bondade do Pai."
+        },
+        {
+          "book_id": 46,
+          "chapter": 5,
+          "start": 6,
+          "end": 8,
+          "explanation": "Paulo associa a festa dos pães sem fermento ao sacrifício de Cristo e à vida de sinceridade e verdade, sem apresentar a celebração como rito necessário para obter redenção."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário de contexto histórico sobre calendários agrícolas, práticas judiciais e instituições do antigo Oriente Próximo. O texto não explica de modo inequívoco a origem de todas as prescrições cultuais."
+        }
+      ],
+      "reflection": "A integridade se revela quando a maioria pressiona para concordar com o falso e quando ajudar alguém hostil custa tempo e esforço. A memória do sofrimento recebido pode despertar empatia, não ressentimento. O repouso dos trabalhadores e o acesso das pessoas vulneráveis aos recursos fazem parte de uma espiritualidade que reconhece a dependência do Senhor.",
+      "tension": "Como sustentar a verdade e, ao mesmo tempo, cuidar das pessoas mais expostas à injustiça? Como compreender o juízo e a promessa territorial sem transportar prescrições da antiga aliança para conflitos atuais? O texto une a memória libertadora a limites concretos da ação humana.",
+      "learning": "A misericórdia não exige falsificar fatos; a justiça não autoriza indiferença. O culto de Israel integra memória, gratidão e responsabilidade, pois a terra e os frutos não são fonte de autonomia absoluta. A obediência cristã decorre da graça e não compra o favor divino.",
+      "applications": [
+        "Recuse participar de rumores ou acusações não verificadas; corrija com humildade uma informação falsa que você tenha divulgado.",
+        "Planeje um gesto concreto de ajuda a alguém com quem exista tensão, respeitando segurança, consentimento e limites; não confunda misericórdia com reexposição ao abuso.",
+        "Observe quem trabalha para tornar possível seu repouso e busque uma forma responsável de proteger descanso, dignidade e acesso a recursos."
+      ],
+      "prayer": "Senhor, livra-nos da mentira e da parcialidade, mesmo quando agir com justiça nos custa aprovação. Que o teu Espírito nos ensine a recordar tua misericórdia, defender quem sofre injustiça e servir sem transformar nossas convicções em coerção. Em nome de Jesus, amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:23",
+        "edition": "ONBV",
+        "thesis": "O Senhor chama o povo libertado à verdade, à misericórdia, ao repouso e à fidelidade, conduzindo Israel para a terra no contexto de sua aliança.",
+        "summary": "As normas completam a instrução do Sinai, proibindo falsidade, parcialidade, suborno e exploração. O dever de fazer o bem alcança até o inimigo; os descansos anual e semanal protegem pobres, trabalhadores e animais. Três festas anuais recordam a libertação e agradecem as colheitas. Na parte final, o Senhor promete conduzir Israel por seu enviado à terra, exige fidelidade e anuncia juízo histórico, expulsão gradual e limites territoriais.",
+        "reading_method": "Leia os versículos 3 e 6 em conjunto: o cuidado dos pobres nunca licencia falsidade, nem a imparcialidade licença opressão. Reconheça a memória do êxodo como fundamento das festas e da empatia pelo estrangeiro. Distinga a promessa da antiga aliança das aplicações éticas cristãs.",
+        "movements": [
+          {
+            "title": "Justiça sem favoritismo",
+            "start": 1,
+            "end": 9,
+            "explanation": "A integridade do testemunho é inseparável da proteção do inocente e do pobre. Estende-se ao auxílio da pessoa hostil e ao acolhimento do estrangeiro."
+          },
+          {
+            "title": "Repouso e fidelidade",
+            "start": 10,
+            "end": 13,
+            "explanation": "O tempo produtivo é limitado pelo repouso da terra e das criaturas, e o Senhor exige uma lealdade que não se divide no culto."
+          },
+          {
+            "title": "Memória e gratidão",
+            "start": 14,
+            "end": 19,
+            "explanation": "Três celebrações ordenam o calendário em torno da libertação e das colheitas; as ofertas e prescrições rituais expressam a pertença ao Senhor."
+          },
+          {
+            "title": "Condução e aliança",
+            "start": 20,
+            "end": 26,
+            "explanation": "O enviado de Deus guardará Israel até a terra; ouvir sua voz, rejeitar a idolatria e servir ao Senhor são condições expressas da fidelidade do povo."
+          },
+          {
+            "title": "Promessa e advertência",
+            "start": 27,
+            "end": 33,
+            "explanation": "O Senhor anuncia a expulsão gradual dos povos e os limites da terra, advertindo sobre alianças e cultos que comprometeriam a fidelidade de Israel."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "A lei não autoriza favorecer o pobre contra a verdade; o versículo 6 também proíbe prejudicá-lo pela falsificação do juízo."
+          },
+          {
+            "verse": 5,
+            "insight": "O cuidado concreto inclui erguer o animal sobrecarregado de alguém que odeia o israelita."
+          },
+          {
+            "verse": 9,
+            "insight": "A lembrança do próprio deslocamento no Egito motiva a recusa de explorar o estrangeiro."
+          },
+          {
+            "verse": 12,
+            "insight": "O descanso é repartido com animais de trabalho, escravos e estrangeiros; não pertence apenas ao proprietário."
+          },
+          {
+            "verse": 30,
+            "insight": "A promessa prevê uma ocupação gradual, considerando a população e o risco de a terra ficar desolada."
+          }
+        ],
+        "biblical_theology": "Levítico 19 liga acolhimento e memória de libertação; Deuteronômio 16 acrescenta a participação comunitária e a proporcionalidade da oferta. Jesus ensina em Mateus 5 a amar os inimigos, e Paulo aplica a imagem pascal à obra de Cristo e à sinceridade da comunidade. A igreja lê o calendário e a terra no percurso histórico de Israel, discernindo continuidade ética e diferenças da nova aliança sem apagar o povo judeu. A fé recebe a graça e responde em obediência possibilitada pelo Espírito.",
+        "doctrines": [
+          {
+            "title": "Verdade e justiça",
+            "verse": 6,
+            "teaching": "A justiça de Deus exige que o julgamento não exclua o pobre nem seja alterado por vantagem ou pressão; verdade e atenção ao vulnerável são inseparáveis.",
+            "limit": "Não tomar a simpatia por uma pessoa como licença para falsificar a verdade."
+          },
+          {
+            "title": "Misericórdia ao inimigo",
+            "verse": 5,
+            "teaching": "A obrigação de auxiliar a pessoa hostil rompe a lógica da reciprocidade e encontra ressonância no ensino de Jesus sobre amar os inimigos.",
+            "limit": "Não exigir contato inseguro com agressores ou reconciliação sem responsabilidade."
+          },
+          {
+            "title": "Graça e memória",
+            "verse": 9,
+            "teaching": "Deus faz da memória da opressão sofrida um fundamento ético para o trato com o estrangeiro; a libertação recebida alcança as relações comunitárias.",
+            "limit": "Não legitimar discriminação por origem étnica, nacional ou religiosa."
+          },
+          {
+            "title": "Fidelidade de aliança",
+            "verse": 21,
+            "teaching": "O anjo conduz Israel por autoridade do Senhor, e a advertência contra rebelião ressalta a responsabilidade do povo que recebeu a promessa.",
+            "limit": "Não equiparar líderes religiosos atuais ao enviado desse episódio."
+          },
+          {
+            "title": "Juízo e promessa",
+            "verse": 31,
+            "teaching": "O texto apresenta os limites territoriais e a expulsão dos povos no quadro da antiga aliança, atribuindo a iniciativa ao Senhor.",
+            "limit": "Não converter a promessa em mandato moderno de expulsão, conquista ou violência."
+          }
+        ],
+        "interpretive_care": "Não minimizar as afirmações difíceis do juízo e da expulsão, nem transformá-las em mandatos para conflitos atuais. Não deduzir que doença, infertilidade ou perda gestacional sejam culpa pessoal por falta de fé. O repouso que inclui pessoas escravizadas não legitima a escravidão. A recusa da idolatria refere-se à fidelidade da aliança e não autoriza coerção de outras pessoas. Respeite as diferentes tradições judaicas e cristãs de leitura das festas e prescrições alimentares.",
+        "questions": [
+          "Como os versículos 3 e 6 distinguem imparcialidade de indiferença ao sofrimento dos pobres?",
+          "Que mudança concreta a memória do sofrimento pode produzir no modo como tratamos o estrangeiro?",
+          "Como reconhecer a promessa histórica feita a Israel sem usar o texto como autorização para hostilidade religiosa hoje?"
+        ],
+        "exercise": "Escolha uma situação em que pressão de grupo, ressentimento ou interesse pessoal interfira no seu julgamento. Registre os fatos verificáveis, o cuidado devido às pessoas envolvidas e uma ação segura de integridade e misericórdia.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A proibição reúne a circulação de notícias falsas e a adesão ao falso testemunho do perverso.",
+            "interpretation": "A mentira não se torna legítima quando é repetida ou quando beneficia um aliado; participar dela compromete a justiça.",
+            "limit": "Não divulgar acusações sem confirmação."
+          },
+          {
+            "verse": 2,
+            "observation": "A multidão e a maioria num processo judicial não podem determinar o conteúdo de um depoimento.",
+            "interpretation": "A responsabilidade moral de testemunhar com verdade permanece mesmo quando a pressão coletiva favorece a injustiça.",
+            "limit": "Não tomar popularidade como prova de verdade."
+          },
+          {
+            "verse": 3,
+            "observation": "A parcialidade é proibida inclusive quando favorece a causa de um pobre.",
+            "interpretation": "A justiça exige fatos e critérios íntegros; a compaixão não autoriza alterar a verdade, como confirma o contraste do versículo 6.",
+            "limit": "Não usar a imparcialidade para negar assistência."
+          },
+          {
+            "verse": 4,
+            "observation": "O israelita deve devolver o animal extraviado que pertence a seu inimigo.",
+            "interpretation": "O conflito pessoal não anula a responsabilidade de proteger o bem alheio. A lei interrompe a lógica da vingança por omissão.",
+            "limit": "Não exigir contato direto quando existe risco."
+          },
+          {
+            "verse": 5,
+            "observation": "O dono de um jumento caído deve receber ajuda mesmo que odeie aquele que o encontra.",
+            "interpretation": "A misericórdia é aqui uma ação prática em favor do animal e da pessoa, não somente um sentimento de simpatia.",
+            "limit": "Não confundir ajuda com submissão ao abuso."
+          },
+          {
+            "verse": 6,
+            "observation": "É proibido falsificar um julgamento para prejudicar o pobre.",
+            "interpretation": "A vulnerabilidade econômica não deve diminuir a proteção da verdade. O versículo complementa a proibição de parcialidade no versículo 3.",
+            "limit": "Não justificar favorecimento nem discriminação."
+          },
+          {
+            "verse": 7,
+            "observation": "Falsas acusações e condenação à morte do inocente são proibidas; Deus anuncia não absolver o malfeitor.",
+            "interpretation": "A gravidade de uma sentença exige integridade, e o Senhor não legitima a perversão judicial que condena o justo.",
+            "limit": "Não converter a advertência em justiça privada."
+          },
+          {
+            "verse": 8,
+            "observation": "A lei proíbe o suborno, descrevendo seu efeito sobre o discernimento e as palavras dos honestos.",
+            "interpretation": "A vantagem indevida distorce tanto a percepção quanto a comunicação da verdade; a nota permite entender os que têm entendimento como juízes.",
+            "limit": "Não confundir toda remuneração transparente com suborno."
+          },
+          {
+            "verse": 9,
+            "observation": "Israel deve recusar a exploração do estrangeiro porque conheceu essa condição no Egito.",
+            "interpretation": "A memória da opressão recebida fornece uma razão concreta para a empatia: o libertado não deve repetir contra o outro o domínio que sofreu.",
+            "limit": "Não tratar estrangeiros como ameaça por sua origem."
+          },
+          {
+            "verse": 10,
+            "observation": "A instrução permite o plantio e a colheita durante seis anos.",
+            "interpretation": "O trabalho produtivo recebe espaço legítimo, mas o ritmo dos seis anos é limitado pela disposição social do ano seguinte.",
+            "limit": "Não inferir um dever de cultivo para todo israelita."
+          },
+          {
+            "verse": 11,
+            "observation": "No sétimo ano, terra, vinhas e olivais descansam; pobres e animais comem de sua produção.",
+            "interpretation": "O repouso restringe a exploração contínua do campo e abre acesso a alimentos àqueles que não dispõem da mesma terra.",
+            "limit": "Não impor mecanicamente o calendário agrícola antigo."
+          },
+          {
+            "verse": 12,
+            "observation": "O descanso semanal alcança o boi, o jumento, o escravo e o estrangeiro.",
+            "interpretation": "O benefício previsto pelo mandamento não é privilégio de quem controla a produção; inclui os que dependem de seu proprietário ou empregador.",
+            "limit": "Não legitimar a servidão pela existência dessa proteção."
+          },
+          {
+            "verse": 13,
+            "observation": "O Senhor reúne a exigência de observar suas palavras com a proibição de recordar ou invocar outros deuses.",
+            "interpretation": "A fidelidade abrangente de Israel inclui rejeitar a lealdade cultual a divindades rivais, em coerência com o Decálogo.",
+            "limit": "Não proibir estudo histórico de outras religiões."
+          },
+          {
+            "verse": 14,
+            "observation": "Israel é instruído a celebrar três festas anuais em memória do Senhor.",
+            "interpretation": "As celebrações periódicas tornam pública a lembrança da ação divina e ordenam o calendário da comunidade em torno de sua aliança.",
+            "limit": "Não impor as três festas como condição de salvação."
+          },
+          {
+            "verse": 15,
+            "observation": "A festa dos pães sem fermento dura sete dias em abibe, mês da saída do Egito; ninguém comparece de mãos vazias.",
+            "interpretation": "A memória da libertação situa a festa no tempo histórico, e a apresentação de oferta exprime gratidão e participação comunitária, não compra de redenção.",
+            "limit": "Não usar a solenidade para exigir doações coercivas."
+          },
+          {
+            "verse": 16,
+            "observation": "São descritas duas celebrações agrícolas: a dos primeiros frutos e a colheita geral no encerramento anual.",
+            "interpretation": "O início e o fim do ciclo agrícola são ocasiões de reconhecimento da provisão divina; a ONBV identifica a festa da colheita geral, terceira no calendário, também como festa das barracas.",
+            "limit": "Não prometer prosperidade mediante observância de festas."
+          },
+          {
+            "verse": 17,
+            "observation": "Todo homem de Israel é convocado a comparecer diante do Senhor três vezes por ano.",
+            "interpretation": "A participação prescrita aos homens estrutura a representação comunitária no calendário; Deuteronômio 16 explicita a alegria compartilhada mais amplamente.",
+            "limit": "Não inferir exclusão feminina do culto cristão."
+          },
+          {
+            "verse": 18,
+            "observation": "O sacrifício não deve ser acompanhado de pão fermentado, e a gordura da festa não permanece até a manhã.",
+            "interpretation": "O culto recebido de Deus tem prescrições específicas acerca da oferta; essas instruções preservam a forma ritual da solenidade.",
+            "limit": "Não inventar a razão histórica exata de cada detalhe."
+          },
+          {
+            "verse": 19,
+            "observation": "As primícias pertencem à casa do Senhor; segue a proibição de cozinhar o cabrito no leite materno.",
+            "interpretation": "A oferta reconhece a dependência divina, e a segunda prescrição distingue a conduta requerida na aliança, ainda que o texto não informe sua razão precisa.",
+            "limit": "Não caricaturar tradições judaicas sobre alimentos."
+          },
+          {
+            "verse": 20,
+            "observation": "Deus promete enviar um anjo adiante do povo para guardá-lo e conduzi-lo ao lugar preparado.",
+            "interpretation": "A chegada à terra é apresentada como fruto da iniciativa e do cuidado do Senhor, não de autonomia ou de mérito do povo.",
+            "limit": "Não presumir conhecer a identidade do anjo além do texto."
+          },
+          {
+            "verse": 21,
+            "observation": "O enviado deve ser ouvido; a rebelião contra ele encontra advertência, porque o nome divino está nele.",
+            "interpretation": "A autoridade do mensageiro deriva de Deus, e a desobediência é apresentada como recusa séria dessa condução.",
+            "limit": "Não atribuir a líderes humanos autoridade absoluta."
+          },
+          {
+            "verse": 22,
+            "observation": "A oposição divina aos inimigos de Israel é condicionada à escuta obediente do enviado.",
+            "interpretation": "O texto põe lado a lado promessa e responsabilidade, sem transformar a assistência divina em aprovação incondicional de toda iniciativa humana.",
+            "limit": "Não identificar adversários pessoais com inimigos de Deus."
+          },
+          {
+            "verse": 23,
+            "observation": "O anjo conduzirá Israel a povos nomeados, e Deus anuncia que os destruirá.",
+            "interpretation": "A linguagem de juízo pertence à promessa histórica da terra e deve ser encarada em sua gravidade sem convertê-la em licença genérica para violência.",
+            "limit": "Não aplicar a ameaça a etnias ou povos atuais."
+          },
+          {
+            "verse": 24,
+            "observation": "Israel deve rejeitar os cultos desses povos e destruir suas colunas sagradas.",
+            "interpretation": "A exclusividade da aliança exige abandonar as práticas de idolatria no contexto da entrada de Israel na terra.",
+            "limit": "Não autorizar vandalismo de templos ou hostilidade religiosa hoje."
+          },
+          {
+            "verse": 25,
+            "observation": "Servir ao Senhor é associado à bênção do pão, da água e à retirada das doenças.",
+            "interpretation": "A promessa de bem-estar integra as condições da aliança com Israel; não estabelece uma relação automática entre piedade individual e saúde.",
+            "limit": "Não culpar pessoas doentes pela sua enfermidade."
+          },
+          {
+            "verse": 26,
+            "observation": "A promessa menciona gestação, fertilidade e vida longa e completa na terra.",
+            "interpretation": "As imagens exprimem a plenitude prometida ao povo na aliança e não autorizam diagnosticar espiritualmente a história reprodutiva de alguém.",
+            "limit": "Não culpar quem sofre infertilidade ou perda gestacional."
+          },
+          {
+            "verse": 27,
+            "observation": "O Senhor anuncia temor e confusão à frente de Israel, levando os inimigos a fugir.",
+            "interpretation": "A narrativa atribui a vitória prometida à ação divina e não apresenta o medo como uma técnica de controle a ser imitada.",
+            "limit": "Não promover intimidação em nome da fé."
+          },
+          {
+            "verse": 28,
+            "observation": "O envio de vespas, ou pânico conforme a nota, é associado à expulsão de três povos.",
+            "interpretation": "A imagem descreve a iniciativa do Senhor no juízo histórico; a nota da tradução evidencia uma incerteza sobre a forma dessa ação.",
+            "limit": "Não resolver a variante com especulação dogmática."
+          },
+          {
+            "verse": 29,
+            "observation": "A expulsão não ocorrerá toda em um ano, para evitar desolação e multiplicação de animais selvagens.",
+            "interpretation": "O texto reconhece consequências materiais do esvaziamento populacional e apresenta a promessa como processo, não como resultado imediato.",
+            "limit": "Não usar a passagem para planejar expulsões atuais."
+          },
+          {
+            "verse": 30,
+            "observation": "A expulsão gradual acompanha o crescimento de Israel até que possa tomar posse efetiva da herança.",
+            "interpretation": "A promessa é dada antes de sua ocupação plena; o processo anunciado tem condições concretas de tempo e população.",
+            "limit": "Não tratar o processo como garantia de expansão pessoal."
+          },
+          {
+            "verse": 31,
+            "observation": "A palavra divina anuncia limites do território do mar Vermelho ao Mediterrâneo e do deserto ao Eufrates.",
+            "interpretation": "A promessa territorial é formulada com referências geográficas antigas; o texto distingue o ato de prometer da posse efetiva descrita na narrativa.",
+            "limit": "Não extrapolar os limites para reivindicações políticas atuais."
+          },
+          {
+            "verse": 32,
+            "observation": "A instrução veda alianças com aqueles povos e com suas divindades.",
+            "interpretation": "A cláusula associa a fidelidade do povo à rejeição de alianças que comprometam sua lealdade cultual no contexto histórico da terra.",
+            "limit": "Não usar a proibição para impedir toda convivência inter-religiosa."
+          },
+          {
+            "verse": 33,
+            "observation": "A residência dos povos é proibida nesse contexto, pois seu culto poderia conduzir Israel ao pecado.",
+            "interpretation": "A advertência explicita o perigo da idolatria no quadro da antiga aliança; o texto não fornece à igreja um mandato de separação étnica ou coerção.",
+            "limit": "Não justificar xenofobia, antissemitismo ou expulsão contemporânea."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 2,
+    "chapter_number": 24,
+    "study": {
+      "literary_context": {
+        "author": "Êxodo integra o Pentateuco tradicionalmente associado a Moisés. O narrador destaca neste capítulo a transmissão oral e o registro escrito das palavras do Senhor por Moisés.",
+        "audience": "Israel, povo libertado do Egito e reunido no Sinai para receber os termos da aliança; a igreja lê esse testemunho à luz de Cristo sem apagar o lugar histórico de Israel.",
+        "genre": "Narrativa de ratificação da aliança, com cerimônia sacrificial, refeição diante de Deus e manifestação de sua glória.",
+        "setting": "No Sinai, depois das palavras e leis apresentadas em Êxodo 20–23. O episódio prepara as instruções sobre o santuário e antecede a ruptura da fidelidade narrada em Êxodo 32."
+      },
+      "exegesis": {
+        "structure": "1–2: convite e limites da aproximação; 3–8: palavra, assentimento e ratificação da aliança; 9–11: manifestação e refeição; 12–18: convocação de Moisés e glória no monte.",
+        "terms": [
+          {
+            "term": "Livro da Aliança",
+            "explanation": "Registro das palavras comunicadas por Moisés, lido diante do povo antes da ratificação. A aliança não depende apenas de uma emoção religiosa, pois envolve termos inteligíveis."
+          },
+          {
+            "term": "Sangue da aliança",
+            "explanation": "Sinal sacrificial da solenidade da relação estabelecida por Deus com Israel. O altar e o povo participam do rito segundo a palavra divina; não é um ato mágico."
+          },
+          {
+            "term": "Ofertas de paz",
+            "explanation": "Sacrifícios relacionados à comunhão e à relação de paz com Deus. O capítulo os distingue das ofertas queimadas, sem detalhar toda a sua regulamentação."
+          },
+          {
+            "term": "Glória do Senhor",
+            "explanation": "Manifestação da presença majestosa de Deus, narrada mediante nuvem e aparência de fogo consumidor. O texto não oferece uma descrição da essência divina."
+          }
+        ]
+      },
+      "theology": "O Senhor que tomou a iniciativa de libertar Israel estabelece uma relação de aliança mediante sua palavra, chama o povo à resposta e permite a comunhão sob sua própria ordem. O compromisso verbal torna-se público e é ratificado pelo sangue sacrificial. A narrativa não ensina que assentir externamente garante perseverança: a sequência do Pentateuco mostrará a fragilidade humana. Na leitura pentecostal arminiana, a graça precede e capacita a resposta da fé, que envolve obediência responsável e perseverança. No Novo Testamento, Jesus identifica sua própria entrega como fundamento da nova aliança, e Hebreus interpreta retrospectivamente os sacrifícios da antiga aliança em relação à obra de Cristo. Essa leitura não transforma o rito histórico do Sinai em uma prática exigida dos cristãos nem autoriza coerção religiosa.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 19,
+          "start": 3,
+          "end": 8,
+          "explanation": "A convocação anterior, fundada no livramento do Egito, apresenta os termos da aliança e registra a resposta do povo que será reiterada na cerimônia de Êxodo 24."
+        },
+        {
+          "book_id": 40,
+          "chapter": 26,
+          "start": 26,
+          "end": 29,
+          "explanation": "Jesus relaciona o cálice ao seu próprio sangue da nova aliança, derramado para perdão, e anuncia a esperança do banquete no Reino do Pai."
+        },
+        {
+          "book_id": 58,
+          "chapter": 9,
+          "start": 18,
+          "end": 22,
+          "explanation": "Hebreus recorda a ratificação pelo sangue e inclui detalhes além dos narrados em Êxodo 24, articulando a primeira aliança à discussão da purificação e do perdão."
+        },
+        {
+          "book_id": 58,
+          "chapter": 12,
+          "start": 18,
+          "end": 24,
+          "explanation": "O contraste entre Sinai e Sião culmina em Jesus, mediador da nova aliança, e no sangue que anuncia perdão em vez de vingança."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: o comentário de contexto histórico pode auxiliar na compreensão dos ritos de aliança, altares, pilares e refeições no antigo Oriente Próximo, preservando as particularidades do relato bíblico."
+        }
+      ],
+      "reflection": "A aliança não começa com a promessa humana de ter desempenho perfeito. Deus chama um povo anteriormente resgatado a ouvi-lo e viver em fidelidade. Nossa resposta não deve ser apressada nem dependente de entusiasmo coletivo. A presença de Deus, que convida e também estabelece limites, ensina reverência, gratidão e perseverança.",
+      "tension": "Como acolher a proximidade de Deus sem tornar sua presença propriedade de um líder? Como reconhecer a seriedade dos sacrifícios da antiga aliança à luz do perdão oferecido em Cristo, sem transformar o sangue em instrumento de medo ou violência contemporânea?",
+      "learning": "A graça divina precede a fidelidade de Israel, a palavra orienta a resposta e a comunhão é dom de Deus. Em Cristo, a nova aliança se funda em sua entrega, não na reprodução dos sacrifícios do Sinai nem na imposição de juramentos.",
+      "applications": [
+        "Leia a passagem em voz alta, identifique suas promessas e exigências e procure uma resposta concreta à graça de Deus que respeite a consciência do próximo.",
+        "Examine um compromisso cristão que assumiu: busque perseverar por meio de oração, estudo e comunhão, sem confundir falhas com a impossibilidade de arrependimento.",
+        "Ao participar da Ceia do Senhor conforme a prática de sua comunidade, recorde a entrega de Jesus e valorize a reconciliação, sem usar o rito como forma de controle."
+      ],
+      "prayer": "Senhor, que nos atrais por tua graça, dá-nos ouvidos para compreender tua palavra e disposição sincera para obedecer. Que o Espírito Santo sustente nossa perseverança e nos ensine reverência sem medo manipulador, em gratidão pela entrega de Jesus. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:24",
+        "edition": "ONBV",
+        "thesis": "A palavra do Deus libertador suscita o compromisso de Israel, a aliança é ratificada sacrificialmente e o Senhor concede comunhão sob sua própria iniciativa.",
+        "summary": "O Senhor chama Moisés e representantes de Israel ao monte, estabelecendo diferentes limites de aproximação. Moisés anuncia e escreve as palavras divinas, recebe o assentimento do povo e prepara o altar e os pilares. O sangue sacrificial acompanha a leitura dos termos e ratifica a aliança. Os representantes sobem, contemplam uma manifestação divina e comem e bebem preservados por Deus. Moisés é convocado a receber as tábuas e permanece na presença do Senhor, cuja glória cobre o Sinai.",
+        "reading_method": "Leia a cerimônia em continuidade com Êxodo 19–23, identificando a sequência da palavra, da resposta e do sangue. Observe os limites de aproximação e a diferença entre o que os representantes veem e o que o povo vê. Depois compare a linguagem da aliança em Mateus e Hebreus.",
+        "movements": [
+          {
+            "title": "Convocação e limites",
+            "start": 1,
+            "end": 2,
+            "explanation": "Deus chama representantes da comunidade, mas estabelece limites específicos para sua aproximação e para a mediação de Moisés."
+          },
+          {
+            "title": "Ratificação diante do povo",
+            "start": 3,
+            "end": 8,
+            "explanation": "A palavra é comunicada, escrita e lida; o assentimento comunitário e o sangue sacrificial marcam a ratificação da aliança."
+          },
+          {
+            "title": "Comunhão no monte",
+            "start": 9,
+            "end": 11,
+            "explanation": "Os representantes contemplam uma manifestação divina e participam de uma refeição, preservados pelo próprio Senhor."
+          },
+          {
+            "title": "Chamado à presença divina",
+            "start": 12,
+            "end": 18,
+            "explanation": "Moisés recebe nova convocação, delega questões comunitárias, aguarda o chamado e entra na nuvem da glória divina."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "O compromisso coletivo vem depois da comunicação de todas as palavras e leis anunciadas por Moisés."
+          },
+          {
+            "verse": 4,
+            "insight": "O registro escrito e os doze pilares vinculam a palavra da aliança à comunidade inteira de Israel."
+          },
+          {
+            "verse": 8,
+            "insight": "O significado do sangue é anunciado de acordo com os termos que acabaram de ser lidos."
+          },
+          {
+            "verse": 11,
+            "insight": "A ausência de ferimento e a refeição realçam a comunhão concedida pelo próprio Deus."
+          },
+          {
+            "verse": 16,
+            "insight": "A convocação de Moisés ocorre somente após seis dias de nuvem sobre o Sinai, no sétimo dia."
+          }
+        ],
+        "biblical_theology": "O chamado de Êxodo 19 se desenvolve na ratificação de Êxodo 24. Jesus utiliza a linguagem do sangue da aliança na última ceia, referindo-a ao perdão mediante sua própria entrega. Hebreus situa a cerimônia no horizonte da obra mediadora de Cristo e contrapõe Sinai e Sião. A Igreja recebe a promessa da nova aliança por meio de Cristo, mantendo a seriedade da santidade divina e respondendo pela fé, sustentada pelo Espírito. Essa continuidade e distinção não apagam o sentido primeiro do pacto com Israel.",
+        "doctrines": [
+          {
+            "title": "Graça e resposta de fé",
+            "verse": 3,
+            "teaching": "A palavra de Deus, que já resgatara Israel do Egito, chama o povo à resposta consciente e responsável de fidelidade.",
+            "limit": "Não atribuir mérito salvador ao compromisso verbal ou à performance religiosa."
+          },
+          {
+            "title": "Aliança e sacrifício",
+            "verse": 8,
+            "teaching": "O sinal sacrificial ratifica a aliança histórica do Sinai; na nova aliança, Cristo oferece sua própria vida para o perdão.",
+            "limit": "Não reproduzir sacrifícios de sangue como exigência cristã nem legitimar derramamento de sangue."
+          },
+          {
+            "title": "Santidade e comunhão",
+            "verse": 11,
+            "teaching": "O Senhor concede aos representantes uma aproximação preservada e uma refeição, sem perder a majestade de sua presença.",
+            "limit": "Não confundir manifestações percebidas com visão exaustiva do ser de Deus."
+          },
+          {
+            "title": "Mediação",
+            "verse": 12,
+            "teaching": "Moisés recebe tarefa particular de mediação para Israel; o Novo Testamento apresenta Jesus como mediador da nova aliança.",
+            "limit": "Não transferir a exclusividade da mediação salvadora de Cristo a uma liderança humana."
+          }
+        ],
+        "interpretive_care": "A visão de Deus é narrada com linguagem de manifestação e sem descrição completa de sua essência; respeite o relato e sua tensão com outros textos sobre a invisibilidade divina. A refeição não é identificada neste capítulo como a Ceia cristã. A ratificação do Sinai pertence à aliança histórica com Israel; não sustenta ritos violentos contemporâneos, promessas coagidas, antissemitismo ou controle por líderes. As tradições cristãs compreendem o sacramento ou ordenança da Ceia de maneiras distintas, sem que essa divergência precise ser resolvida a partir de Êxodo 24 isoladamente.",
+        "questions": [
+          "Por que a leitura da palavra precede a ratificação pelo sangue e que importância essa sequência tem para compromissos de fé hoje?",
+          "O que a refeição no monte revela sobre a iniciativa de Deus em conceder comunhão sem eliminar a reverência?",
+          "Como a linguagem de Mateus e Hebreus ajuda a entender a entrega de Cristo sem confundir a nova aliança com a cerimônia histórica de Israel?"
+        ],
+        "exercise": "Leia Êxodo 24:3–11, Mateus 26:26–29 e Hebreus 12:18–24. Registre dois elementos próprios do Sinai e duas conexões explícitas com a nova aliança, distinguindo a observação textual de sua aplicação cristã.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Deus convoca Moisés, Arão, Nadabe, Abiú e setenta líderes para adorarem à distância.",
+            "interpretation": "A convocação reúne representantes de Israel em ato público de culto, mas a aproximação é determinada pelo próprio Senhor.",
+            "limit": "Não converter essa disposição particular em hierarquia religiosa universal."
+          },
+          {
+            "verse": 2,
+            "observation": "Apenas Moisés recebe ordem de se aproximar; os outros ficam longe e o povo não sobe.",
+            "interpretation": "O texto distingue a função mediadora de Moisés da participação comunitária, no contexto específico do Sinai.",
+            "limit": "Não usar o limite narrativo para impedir o acesso dos cristãos a Deus em Cristo."
+          },
+          {
+            "verse": 3,
+            "observation": "Moisés comunica as palavras e leis divinas e o povo responde afirmativamente em conjunto.",
+            "interpretation": "O assentimento responde ao que foi anunciado, de modo que os termos comunicados precedem o compromisso comunitário.",
+            "limit": "Não confundir resposta coletiva com garantia de fidelidade futura."
+          },
+          {
+            "verse": 4,
+            "observation": "Moisés escreve as palavras, ergue um altar e doze pilares correspondentes às tribos.",
+            "interpretation": "A palavra escrita e os sinais materiais dão caráter público à relação da aliança com todo o Israel.",
+            "limit": "Não atribuir poder automático ao altar ou aos pilares."
+          },
+          {
+            "verse": 5,
+            "observation": "Jovens israelitas são enviados para apresentar ofertas queimadas e ofertas de paz ao Senhor.",
+            "interpretation": "A participação de jovens e a distinção dos sacrifícios revelam que a ratificação reúne a comunidade em culto organizado.",
+            "limit": "Não exigir reprodução dos ritos sacrificiais por cristãos."
+          },
+          {
+            "verse": 6,
+            "observation": "Moisés recolhe metade do sangue em bacias e derrama a outra parte sobre o altar.",
+            "interpretation": "A divisão do sangue integra a ação ritual que será completa com a aplicação ao povo no versículo 8.",
+            "limit": "Não buscar no sangue material uma técnica de manipulação espiritual."
+          },
+          {
+            "verse": 7,
+            "observation": "Moisés lê o Livro da Aliança e o povo reafirma a disposição de obedecer.",
+            "interpretation": "A repetição do assentimento diante da palavra escrita destaca a relação entre conhecimento dos termos e responsabilidade pela resposta.",
+            "limit": "Não usar promessas religiosas para impedir a liberdade de consciência."
+          },
+          {
+            "verse": 8,
+            "observation": "O sangue é derramado sobre o povo e interpretado por Moisés em relação aos termos da aliança.",
+            "interpretation": "A cerimônia confirma solenemente a relação que o Senhor constitui com Israel; seu significado é expresso pela palavra do mediador.",
+            "limit": "Não justificar exposição de pessoas a sangue ou violência em ritos atuais."
+          },
+          {
+            "verse": 9,
+            "observation": "Moisés e os demais representantes convocados sobem ao monte.",
+            "interpretation": "A execução da convocação inicial prepara a cena de comunhão e mantém a dimensão representativa do encontro no Sinai.",
+            "limit": "Não identificar o grupo como instituição eclesiástica obrigatória."
+          },
+          {
+            "verse": 10,
+            "observation": "Os representantes veem o Deus de Israel, com o pavimento de safira descrito sob seus pés.",
+            "interpretation": "A linguagem visual comunica majestade e pureza mediante uma manifestação concreta, sem pretender esgotar a natureza divina.",
+            "limit": "Não deduzir que a essência de Deus tenha corpo físico semelhante ao humano."
+          },
+          {
+            "verse": 11,
+            "observation": "Deus não fere os escolhidos de Israel, que veem sua manifestação, comem e bebem.",
+            "interpretation": "A preservação e a refeição evidenciam que a comunhão é concedida por Deus, não conquistada pelo direito dos representantes.",
+            "limit": "Não identificar diretamente essa refeição com a Ceia cristã."
+          },
+          {
+            "verse": 12,
+            "observation": "O Senhor convoca Moisés ao topo para receber duas tábuas de pedra escritas com instrução destinada ao povo.",
+            "interpretation": "A ratificação da aliança é acompanhada do ensino continuado: a autoridade da instrução é atribuída a Deus.",
+            "limit": "Não equiparar anotações ou opiniões individuais à palavra divina."
+          },
+          {
+            "verse": 13,
+            "observation": "Moisés parte acompanhado por Josué, identificado como seu ajudante.",
+            "interpretation": "A narrativa introduz Josué como colaborador na subida sem especificar nesta frase até onde ele acompanhará Moisés.",
+            "limit": "Não presumir que Josué tenha recebido as tábuas ou entrado na nuvem."
+          },
+          {
+            "verse": 14,
+            "observation": "Os líderes devem esperar; Arão e Hur atenderão às questões durante a ausência de Moisés.",
+            "interpretation": "A delegação preserva o cuidado das questões comunitárias mesmo quando o mediador está ausente, e fornece responsáveis definidos.",
+            "limit": "Não usar delegação para dispensar prestação de contas ou proteção contra abuso."
+          },
+          {
+            "verse": 15,
+            "observation": "A nuvem cobre o monte assim que Moisés sobe.",
+            "interpretation": "O sinal da nuvem marca a manifestação divina sem apresentar a presença como algo que Moisés controla.",
+            "limit": "Não ensinar que uma nuvem física sempre indica presença de Deus."
+          },
+          {
+            "verse": 16,
+            "observation": "A glória permanece no Sinai; depois de seis dias o Senhor chama Moisés no sétimo dia.",
+            "interpretation": "O tempo de espera realça a iniciativa e autoridade do chamado divino: entrar na presença depende do convite recebido.",
+            "limit": "Não transformar os seis dias em fórmula para obter uma experiência espiritual."
+          },
+          {
+            "verse": 17,
+            "observation": "Para Israel, de longe, a glória parece um fogo consumidor no alto do monte.",
+            "interpretation": "O relato distingue a perspectiva do povo e comunica a majestade temível de Deus por uma comparação perceptível.",
+            "limit": "Não usar a imagem do fogo para ameaçar pessoas ou legitimar violência."
+          },
+          {
+            "verse": 18,
+            "observation": "Moisés entra na nuvem e permanece no monte quarenta dias e quarenta noites.",
+            "interpretation": "O período prolongado prepara narrativamente as instruções que seguem e ressalta o caráter singular do encontro de Moisés.",
+            "limit": "Não inferir que o versículo prescreve jejum de quarenta dias ou isolamento perigoso."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 39,
+    "study": {
+      "literary_context": {
+        "author": "O título associa o salmo a Davi e indica sua execução musical segundo o estilo de Jedutum.",
+        "audience": "A oração pessoal é preservada para a comunidade que aprende a apresentar a Deus angústia e esperança.",
+        "genre": "Lamento individual com reflexão sapiencial sobre a finitude humana.",
+        "setting": "O poema não fornece uma ocasião histórica precisa; o orante enfrenta dor, fragilidade e a percepção da disciplina divina."
+      },
+      "exegesis": {
+        "structure": "1–3: Silêncio e dor; 4–6: Finitude; 7–11: Esperança e súplica; 12–13: Peregrinação e pedido de alívio.",
+        "terms": [
+          {
+            "term": "Sopro",
+            "explanation": "Imagem bíblica da transitoriedade da vida, que relativiza o orgulho e a acumulação."
+          },
+          {
+            "term": "Peregrino",
+            "explanation": "Pessoa que reconhece sua condição de dependência e passageira permanência diante de Deus."
+          },
+          {
+            "term": "Castigo",
+            "explanation": "O orante interpreta seu sofrimento como disciplina divina, sem explicar toda dor humana por uma culpa individual."
+          }
+        ]
+      },
+      "theology": "O salmo ensina que a condição mortal e a incapacidade de reter bens convidam à humildade. A graça do Senhor abre espaço à oração sincera, à confissão e à esperança. O lamento não apaga a confiança, e a confiança não descarta o sofrimento. A esperança cristã lê a finitude no horizonte da ressurreição sem silenciar a dor presente.",
+      "connections": [
+        {
+          "book_id": 18,
+          "chapter": 14,
+          "start": 1,
+          "end": 6,
+          "explanation": "Jó também confronta a brevidade da vida e pede descanso diante do sofrimento."
+        },
+        {
+          "book_id": 19,
+          "chapter": 90,
+          "start": 9,
+          "end": 12,
+          "explanation": "A consciência de dias limitados conduz à súplica por sabedoria."
+        },
+        {
+          "book_id": 21,
+          "chapter": 5,
+          "start": 13,
+          "end": 17,
+          "explanation": "O mestre observa que os bens acumulados não acompanham a pessoa na morte."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 13,
+          "end": 16,
+          "explanation": "Os antigos fiéis vivem como peregrinos, esperando uma pátria melhor preparada por Deus."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o contexto literário e social da passagem."
+        }
+      ],
+      "reflection": "A fé permite reconhecer o desgaste sem fingir que tudo está bem. Diante de Deus, a pessoa pode chorar, pedir descanso e rever prioridades.",
+      "tension": "O salmista admite a possibilidade de correção divina enquanto suplica pela sua remoção. O conjunto das Escrituras impede transformar essa experiência singular em diagnóstico de toda enfermidade, perda ou crise.",
+      "learning": "Em meio à brevidade da existência, a esperança no Senhor orienta nossa maneira de falar, utilizar recursos e buscar auxílio.",
+      "applications": [
+        "Reconheça uma inquietação que tem sido silenciada e apresente-a a Deus em oração.",
+        "Escolha uma prioridade que dê sentido ao tempo disponível sem fazer do trabalho uma medida absoluta de valor.",
+        "Procure apoio de pessoas confiáveis e cuidado profissional quando necessário."
+      ],
+      "prayer": "Senhor, acolhe nossa fragilidade e nossas lágrimas. Ensina-nos a viver com sabedoria, receber auxílio e colocar nossa esperança em ti. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:39",
+        "edition": "ONBV",
+        "thesis": "O salmista encontra na esperança do Senhor uma razão para abrir a boca, reconhecer a finitude e pedir alívio.",
+        "summary": "O poeta decide calar-se diante de pessoas que não obedecem ao Senhor, mas sua dor aumenta. Em oração, pergunta sobre o limite de seus dias e percebe a transitoriedade das riquezas e do esforço humano. Reorienta sua esperança para Deus, pede libertação das faltas e alívio do castigo que percebe. Conclui reconhecendo-se peregrino e pedindo espaço para respirar antes da morte.",
+        "reading_method": "Acompanhe a passagem do silêncio à oração, as imagens do sopro e da sombra e a nova direção da esperança no versículo 7.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 3,
+            "title": "Silêncio e dor",
+            "explanation": "A tentativa de evitar palavras pecaminosas não impede o crescimento do sofrimento interior."
+          },
+          {
+            "start": 4,
+            "end": 6,
+            "title": "Fragilidade humana",
+            "explanation": "O tempo curto e os bens que escapam ao controle desafiam a pretensão de segurança absoluta."
+          },
+          {
+            "start": 7,
+            "end": 11,
+            "title": "Esperança e súplica",
+            "explanation": "A esperança em Deus convive com confissão e pedido urgente de que o sofrimento cesse."
+          },
+          {
+            "start": 12,
+            "end": 13,
+            "title": "Oração do peregrino",
+            "explanation": "As lágrimas, a condição passageira e a súplica por alívio permanecem diante do Senhor."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "O silêncio inclui até as palavras boas e acaba ampliando a dor."
+          },
+          {
+            "verse": 7,
+            "insight": "A pergunta sobre o que esperar recebe uma resposta centrada no Senhor."
+          },
+          {
+            "verse": 12,
+            "insight": "O poeta pede escuta e invoca a condição de peregrino dos antepassados."
+          }
+        ],
+        "biblical_theology": "A oração de Israel reconhece a diferença entre o Criador e suas criaturas. A esperança cristã na ressurreição e na pátria preparada por Deus aprofunda essa confiança sem negar a mortalidade.",
+        "doctrines": [
+          {
+            "title": "Esperança",
+            "verse": 7,
+            "teaching": "O Senhor é a referência última de quem não encontra segurança em seus próprios recursos.",
+            "limit": "Esperança não significa garantia de solução imediata para toda aflição."
+          },
+          {
+            "title": "Oração e lamento",
+            "verse": 12,
+            "teaching": "O fiel pode apresentar lágrimas e fragilidade a Deus sem esconder o sofrimento.",
+            "limit": "O pedido por alívio não constitui necessariamente falta de fé ou rebelião."
+          }
+        ],
+        "interpretive_care": "Não atribua toda doença ou dor a uma culpa específica. Não converta as palavras sobre a morte em incentivo à desistência da vida; o orante pede fôlego para continuar.",
+        "questions": [
+          "Que diferença há entre guardar prudência no falar e silenciar a própria dor?",
+          "Como a consciência da brevidade da vida modifica nossas prioridades?",
+          "O que nos ensina a esperança do salmista em meio ao seu pedido de alívio?"
+        ],
+        "exercise": "Leia os versículos 4–7 e 12–13. Anote uma prioridade que deseja cultivar e uma súplica concreta por ajuda para os próximos dias.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O poeta decide preservar a conduta e vigiar as palavras diante dos que desobedecem a Deus.",
+            "interpretation": "A decisão expressa preocupação ética: a reação ao mal não deve reproduzir o mal, mesmo quando há tensão.",
+            "limit": "Não obriga a omitir denúncias legítimas de injustiça."
+          },
+          {
+            "verse": 2,
+            "observation": "Ele fica calado até quanto ao bem, e sua dor se intensifica.",
+            "interpretation": "O silêncio escolhido para evitar o pecado não se revela suficiente para elaborar a aflição; a oração oferece outra direção.",
+            "limit": "Não idealiza a repressão de emoções ou a ausência de ajuda."
+          },
+          {
+            "verse": 3,
+            "observation": "O coração arde enquanto ele pensa, até que começa a falar.",
+            "interpretation": "O poema reconhece a intensidade interior e prepara a transição para a súplica dirigida ao Senhor.",
+            "limit": "Não transforma aflição intensa em culpa moral."
+          },
+          {
+            "verse": 4,
+            "observation": "Ele pede que Deus lhe mostre o limite dos dias e sua fragilidade.",
+            "interpretation": "O desejo de conhecer a brevidade da vida é busca de discernimento sobre a própria condição, não de domínio sobre o futuro.",
+            "limit": "Não promete revelação da data da morte."
+          },
+          {
+            "verse": 5,
+            "observation": "A vida é descrita como alguns momentos ou um sopro diante de Deus.",
+            "interpretation": "A comparação com o Senhor relativiza pretensões humanas de permanência e controle, não o valor da pessoa criada.",
+            "limit": "Não identifica uma vida curta com uma vida sem dignidade."
+          },
+          {
+            "verse": 6,
+            "observation": "Ele contrasta a sombra passageira com a inquietação e a acumulação de bens.",
+            "interpretation": "A riqueza não resolve o problema da mortalidade: o fruto do trabalho pode passar a outros sem o controle de quem o acumulou.",
+            "limit": "Não condena toda propriedade nem o planejamento responsável."
+          },
+          {
+            "verse": 7,
+            "observation": "A pergunta sobre a esperança recebe uma resposta diretamente centrada no Senhor.",
+            "interpretation": "No ponto de virada do salmo, a confiança se desloca de seguranças temporárias para a pessoa de Deus.",
+            "limit": "Não garante que toda situação sofrida melhore imediatamente."
+          },
+          {
+            "verse": 8,
+            "observation": "O orante pede libertação de suas maldades e proteção contra zombaria.",
+            "interpretation": "Reconhecer as próprias faltas integra a súplica, juntamente com o desejo de não ficar exposto ao escárnio.",
+            "limit": "Não torna legítima a humilhação de quem se arrepende."
+          },
+          {
+            "verse": 9,
+            "observation": "O silêncio é agora relacionado à percepção do castigo vindo do Senhor.",
+            "interpretation": "O poeta entende sua circunstância diante de Deus; essa atribuição pertence à voz e à experiência de sua oração.",
+            "limit": "Não permite diagnosticar assim toda dor de outras pessoas."
+          },
+          {
+            "verse": 10,
+            "observation": "O orante pede que o castigo seja retirado porque se sente exausto.",
+            "interpretation": "A súplica revela que reconhecer a soberania de Deus não exige conformar-se passivamente com a aflição.",
+            "limit": "Não condena o pedido de tratamento ou descanso."
+          },
+          {
+            "verse": 11,
+            "observation": "A repreensão pela falta é ligada à perda de coisas preciosas e à imagem do sopro.",
+            "interpretation": "A reflexão associa disciplina e precariedade humana, limitando qualquer pretensão de autossuficiência diante do Senhor.",
+            "limit": "Não determina que perdas concretas provem pecados individuais."
+          },
+          {
+            "verse": 12,
+            "observation": "O salmista pede que Deus escute suas lágrimas e se reconhece peregrino.",
+            "interpretation": "A condição compartilhada com os antepassados lembra sua dependência do Senhor, e o choro se torna linguagem de oração.",
+            "limit": "Não exclui o acolhimento comunitário e profissional."
+          },
+          {
+            "verse": 13,
+            "observation": "Ele pede que a atenção castigadora se desvie e lhe permita recuperar o fôlego.",
+            "interpretation": "O fecho preserva a urgência de viver com algum alívio antes da morte, sem resolver artificialmente toda a tensão da oração.",
+            "limit": "Não toma a linguagem poética como negação da esperança da ressurreição."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 40,
+    "chapter_number": 18,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído a Mateus; o ensino reúne discursos de Jesus aos discípulos.",
+        "audience": "A comunidade de discípulos ouve orientações sobre acolhimento, responsabilidade, restauração e perdão.",
+        "genre": "Discurso comunitário com gestos pedagógicos, advertências e parábolas.",
+        "setting": "Depois dos anúncios da paixão e da transfiguração, Jesus redefine a grandeza do Reino e ensina como lidar com quem se perde, ofende ou necessita de misericórdia."
+      },
+      "exegesis": {
+        "structure": "1–10: Grandeza e proteção; 11–14: Busca do perdido; 15–20: Responsabilidade comunitária; 21–35: Perdão e misericórdia.",
+        "terms": [
+          {
+            "term": "Pequeninos",
+            "explanation": "A criança ilustra humildade e acolhimento; os pequenos incluem discípulos vulneráveis cuja fé não deve ser desprezada."
+          },
+          {
+            "term": "Tropeçar",
+            "explanation": "Induzir alguém ao pecado ou colocar em risco sua fidelidade; a advertência responsabiliza quem causa dano."
+          },
+          {
+            "term": "Atar e desatar",
+            "explanation": "Linguagem de autoridade comunitária subordinada ao Senhor; as tradições cristãs divergem quanto ao alcance e à forma dessa autoridade."
+          },
+          {
+            "term": "Perdão",
+            "explanation": "Resposta à misericórdia recebida de Deus; não equivale à suspensão de proteção, justiça ou reparação."
+          }
+        ]
+      },
+      "theology": "A graça de Deus redefine a posição dos discípulos e antecede a exigência de misericórdia mútua. Jesus ensina a proteger os pequenos, buscar o desviado e corrigir o pecado com responsabilidade. A fé que recebe perdão é chamada à perseverança misericordiosa, sem autorizar coerção ou impunidade.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 19,
+          "start": 17,
+          "end": 18,
+          "explanation": "A instrução de repreender o próximo e abandonar vingança ilumina a responsabilidade comunitária."
+        },
+        {
+          "book_id": 42,
+          "chapter": 15,
+          "start": 3,
+          "end": 7,
+          "explanation": "A parábola da ovelha perdida em Lucas destaca a alegria divina pela volta do pecador."
+        },
+        {
+          "book_id": 48,
+          "chapter": 6,
+          "start": 1,
+          "end": 5,
+          "explanation": "Paulo orienta restauração mansa, partilha de fardos e responsabilidade pessoal."
+        },
+        {
+          "book_id": 49,
+          "chapter": 4,
+          "start": 30,
+          "end": 32,
+          "explanation": "A comunidade é chamada a abandonar a maldade e exercer perdão segundo a misericórdia recebida em Cristo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o contexto literário e social da passagem."
+        }
+      ],
+      "reflection": "O cuidado com vulneráveis, a correção responsável e a misericórdia recebida desafiam a disputa por prestígio. O perdão não exige aproximação insegura nem silêncio sobre violência.",
+      "tension": "A comunidade deve procurar restauração, mas há situações em que proteção imediata e responsabilização exigem caminhos distintos da conversa privada. A parábola ensina misericórdia com consequências sérias para sua recusa.",
+      "learning": "O Reino honra a humildade e o cuidado dos pequenos; a graça recebida deve produzir uma resposta de responsabilidade e misericórdia.",
+      "applications": [
+        "Identifique uma pessoa vulnerável cuja voz precisa ser ouvida com respeito.",
+        "Em conflito seguro, procure diálogo honesto; diante de abuso ou crime, priorize proteção e canais competentes, sem exigir confronto privado.",
+        "Ore para agir com misericórdia, sem abandonar limites e responsabilidade."
+      ],
+      "prayer": "Senhor Jesus, ensina-nos a acolher os pequenos, reconhecer erros, proteger quem sofre e repartir a misericórdia que recebemos. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "40:18",
+        "edition": "ONBV",
+        "thesis": "A grandeza no Reino consiste em humildade, cuidado com os vulneráveis e misericórdia responsável, à luz da graça que Deus oferece.",
+        "summary": "Jesus responde à disputa dos discípulos colocando uma criança no centro e advertindo contra fazer tropeçar os pequenos. A história da ovelha perdida revela a vontade do Pai de salvar, não desprezar. O ensino seguinte orienta a correção comunitária e associa a autoridade delegada à presença de Cristo. Pedro pergunta sobre o limite do perdão, e a parábola do servo devedor expõe a incoerência de receber misericórdia e negá-la ao próximo.",
+        "reading_method": "Observe a relação entre a pergunta inicial sobre grandeza, os pequenos e a sequência de correção e perdão. Compare o contraste entre os dois devedores na parábola final.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 10,
+            "title": "Grandeza e cuidado",
+            "explanation": "Jesus desloca a competição por posição para humildade e proteção concreta dos pequeninos."
+          },
+          {
+            "start": 11,
+            "end": 14,
+            "title": "O perdido importa",
+            "explanation": "A missão salvadora e a alegria de recuperar a ovelha revelam o valor de cada pequeno."
+          },
+          {
+            "start": 15,
+            "end": 20,
+            "title": "Correção e presença",
+            "explanation": "A comunidade responde ao pecado com busca de restauração, testemunho e responsabilidade sob Cristo."
+          },
+          {
+            "start": 21,
+            "end": 35,
+            "title": "Misericórdia sem cálculo",
+            "explanation": "A parábola contrasta a imensa compaixão recebida com a crueldade exercida contra o companheiro."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "Jesus define a grandeza mediante a humildade ilustrada pela criança."
+          },
+          {
+            "verse": 14,
+            "insight": "A vontade do Pai é afirmada em relação a cada um dos pequenos."
+          },
+          {
+            "verse": 20,
+            "insight": "A presença de Jesus fundamenta a reunião realizada em seu nome."
+          },
+          {
+            "verse": 27,
+            "insight": "O rei não apenas adia a cobrança, mas perdoa a dívida."
+          }
+        ],
+        "biblical_theology": "O amor ao próximo e a proibição da vingança no Antigo Testamento encontram desenvolvimento no ensino do Messias. A graça e a autoridade pertencem ao Senhor; discípulos são chamados a acolher, corrigir e perdoar como comunidade responsável diante dele.",
+        "doctrines": [
+          {
+            "title": "Discipulado",
+            "verse": 4,
+            "teaching": "A humildade e o acolhimento substituem a busca de posição e privilégios no Reino.",
+            "limit": "Humildade não é submissão cega a líderes ou renúncia da dignidade."
+          },
+          {
+            "title": "Igreja",
+            "verse": 18,
+            "teaching": "A comunidade exerce responsabilidade sob a autoridade de Cristo, buscando restauração com discernimento.",
+            "limit": "A linguagem de autoridade não autoriza decisão arbitrária nem encobrimento de crime."
+          },
+          {
+            "title": "Graça e perdão",
+            "verse": 35,
+            "teaching": "A misericórdia concedida por Deus exige resposta sincera de misericórdia ao próximo.",
+            "limit": "Perdoar não significa restabelecer contato, confiança ou cancelar a responsabilização."
+          }
+        ],
+        "interpretive_care": "As imagens severas dos versículos 6, 8 e 9 não são instruções para causar dano físico. O versículo 11 está impresso na ONBV e possui variante de tradição textual; não apoie uma doutrina apenas nele. A correção privada não é requisito diante de risco, abuso ou crime, nem o perdão obriga a vítima a reconciliar-se.",
+        "questions": [
+          "Por que Jesus desloca a pergunta sobre grandeza para a atitude diante dos pequenos?",
+          "Como buscar restauração sem abandonar a proteção e a responsabilidade?",
+          "Como a misericórdia recebida transforma a forma de tratar quem nos ofende?"
+        ],
+        "exercise": "Compare os versículos 27 e 28–33. Escreva duas formas responsáveis de demonstrar misericórdia sem negligenciar a segurança e a reparação.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Os discípulos perguntam quem é o maior no Reino dos céus.",
+            "interpretation": "A pergunta revela uma preocupação com posição que Jesus redirecionará para a humildade e o acolhimento.",
+            "limit": "Não confunde liderança responsável com disputa por superioridade."
+          },
+          {
+            "verse": 2,
+            "observation": "Jesus chama uma criança e a coloca no meio dos discípulos.",
+            "interpretation": "A criança torna visível uma lógica contrária ao prestígio: aquele que não disputa posição recebe atenção no centro da comunidade.",
+            "limit": "Não romantiza crianças nem apaga suas necessidades."
+          },
+          {
+            "verse": 3,
+            "observation": "Jesus exige mudança de vida e tornar-se como crianças para entrar no Reino.",
+            "interpretation": "A exigência aponta para conversão de atitude e abandono da pretensão de grandeza, não para aquisição de mérito por infantilização.",
+            "limit": "Não identifica fé com ausência de discernimento."
+          },
+          {
+            "verse": 4,
+            "observation": "A grandeza é vinculada a humilhar-se como a criança apresentada.",
+            "interpretation": "O Reino inverte critérios de prestígio e chama o discípulo a reconhecer sua posição dependente diante de Deus.",
+            "limit": "Não exige aceitar humilhação abusiva."
+          },
+          {
+            "verse": 5,
+            "observation": "Acolher uma criança em nome de Jesus é recebê-lo.",
+            "interpretation": "O modo de tratar quem necessita de cuidado revela concretamente a relação do discípulo com o próprio Cristo.",
+            "limit": "Não torna irrelevante a proteção de crianças."
+          },
+          {
+            "verse": 6,
+            "observation": "Jesus adverte severamente contra fazer tropeçar um pequeno que crê nele.",
+            "interpretation": "A imagem expressa a gravidade moral de comprometer a fé e a segurança de uma pessoa vulnerável.",
+            "limit": "Não autoriza violência contra alguém que cometeu dano."
+          },
+          {
+            "verse": 7,
+            "observation": "As tentações são inevitáveis, mas quem as provoca recebe uma advertência.",
+            "interpretation": "A existência de um ambiente em que o pecado ocorre não elimina a responsabilidade de quem induz outras pessoas ao erro.",
+            "limit": "Não desculpa o agressor pelo contexto em que vive."
+          },
+          {
+            "verse": 8,
+            "observation": "Jesus usa a imagem extrema de remover mão ou pé que leva ao pecado.",
+            "interpretation": "A prioridade da vida no Reino exige cortar radicalmente ocasiões de pecado; a hipérbole confronta a complacência moral.",
+            "limit": "Não é ordem de mutilação física."
+          },
+          {
+            "verse": 9,
+            "observation": "O olho que leva ao pecado é tratado por outra imagem severa.",
+            "interpretation": "O contraste entre uma perda presente e a gravidade do juízo enfatiza decisões concretas que interrompam hábitos destrutivos.",
+            "limit": "Não ensina ferir o próprio corpo ou o de outros."
+          },
+          {
+            "verse": 10,
+            "observation": "Jesus manda não desprezar os pequenos e menciona seus anjos diante do Pai.",
+            "interpretation": "A linguagem reforça o valor celestial de quem poderia ser ignorado na terra, estabelecendo uma razão para o cuidado.",
+            "limit": "Não define todo pormenor de uma doutrina de anjos da guarda."
+          },
+          {
+            "verse": 11,
+            "observation": "A ONBV imprime a afirmação de que o Filho do Homem veio salvar os perdidos.",
+            "interpretation": "A frase concorda com o tema da busca da ovelha e da missão de Jesus, embora sua presença neste ponto varie entre manuscritos.",
+            "limit": "Não depende exclusivamente desse versículo para afirmar a missão salvadora."
+          },
+          {
+            "verse": 12,
+            "observation": "A parábola apresenta cem ovelhas e uma que se perde.",
+            "interpretation": "A busca do pastor destaca que a perda de uma só não se torna insignificante diante da segurança da maioria.",
+            "limit": "Não prescreve abandono negligente de outras pessoas."
+          },
+          {
+            "verse": 13,
+            "observation": "A descoberta da ovelha perdida produz alegria especialmente destacada.",
+            "interpretation": "A alegria da recuperação revela o valor da restauração e corrige atitudes que descartam quem se desviou.",
+            "limit": "Não pressupõe reconciliação imediata em toda situação."
+          },
+          {
+            "verse": 14,
+            "observation": "A vontade do Pai é que nenhum desses pequenos se perca.",
+            "interpretation": "A aplicação da parábola mostra a disposição salvadora de Deus e fundamenta a responsabilidade da comunidade pelo cuidado.",
+            "limit": "Não apaga a responsabilidade da resposta humana à graça."
+          },
+          {
+            "verse": 15,
+            "observation": "Jesus orienta falar reservadamente com o irmão que ofendeu, buscando recuperá-lo.",
+            "interpretation": "Em conflitos adequados a esse procedimento, a conversa direta respeita a dignidade e oferece ocasião de arrependimento.",
+            "limit": "Não exige confronto privado quando há violência ou risco."
+          },
+          {
+            "verse": 16,
+            "observation": "Se não houver escuta, uma ou duas pessoas adicionais como testemunhas entram na conversa.",
+            "interpretation": "A intervenção de outras pessoas amplia a responsabilidade e impede que uma acusação seja tratada apenas como disputa privada.",
+            "limit": "Não substitui apuração competente nem provas legítimas."
+          },
+          {
+            "verse": 17,
+            "observation": "A recusa persistente leva o caso à igreja e pode mudar sua relação com a pessoa.",
+            "interpretation": "A comunidade precisa reconhecer limites de convivência quando a correção é recusada; restauração não se reduz a manter aparência de unidade.",
+            "limit": "Não autoriza perseguição, humilhação pública ou hostilidade a povos."
+          },
+          {
+            "verse": 18,
+            "observation": "Jesus fala sobre atar e desatar na terra e no céu.",
+            "interpretation": "O contexto de correção apresenta autoridade comunitária sob o Senhor e com consequências espirituais, não poder independente de Cristo.",
+            "limit": "Não legitima exercício arbitrário da autoridade."
+          },
+          {
+            "verse": 19,
+            "observation": "Jesus promete resposta do Pai à súplica concorde de dois discípulos.",
+            "interpretation": "A promessa valoriza a oração comum no contexto do discernimento e da responsabilidade diante de Deus.",
+            "limit": "Não converte acordo humano em controle da vontade divina."
+          },
+          {
+            "verse": 20,
+            "observation": "Jesus promete sua presença entre dois ou três reunidos em seu nome.",
+            "interpretation": "A presença do Senhor é fundamento para a comunhão, ainda que a reunião seja pequena e sem prestígio.",
+            "limit": "Não nega a presença divina junto ao fiel que ora sozinho."
+          },
+          {
+            "verse": 21,
+            "observation": "Pedro pergunta quantas vezes deve perdoar e sugere sete vezes.",
+            "interpretation": "A contagem explicita o problema de determinar um limite para a misericórdia dentro da convivência comunitária.",
+            "limit": "Não implica manter acesso de quem causa dano repetido."
+          },
+          {
+            "verse": 22,
+            "observation": "Jesus ultrapassa o número sugerido, usando a expressão setenta vezes sete.",
+            "interpretation": "A resposta recusa o cálculo estreito do perdão e prepara a narrativa sobre a disparidade entre as dívidas.",
+            "limit": "Não estabelece 490 oportunidades de abuso nem esgota o perdão numa contagem."
+          },
+          {
+            "verse": 23,
+            "observation": "O Reino é comparado a um rei que ajusta contas com seus servos.",
+            "interpretation": "A imagem de prestação de contas prepara o contraste entre responsabilidade real e misericórdia concedida pelo credor.",
+            "limit": "Não oferece modelo obrigatório de governo humano."
+          },
+          {
+            "verse": 24,
+            "observation": "Um servo é apresentado com enorme dívida de prata.",
+            "interpretation": "A dimensão da dívida torna evidente sua incapacidade de resolver a situação pelas próprias forças e prepara a graça do rei.",
+            "limit": "Não identifica toda dívida material com pecado."
+          },
+          {
+            "verse": 25,
+            "observation": "A ordem de venda alcança o servo, a família e seus bens.",
+            "interpretation": "A narrativa emprega práticas severas do mundo antigo para destacar a gravidade da dívida e o alcance da compaixão posterior.",
+            "limit": "Não legitima escravidão, venda de pessoas ou punição familiar."
+          },
+          {
+            "verse": 26,
+            "observation": "O servo se prostra e promete pagar tudo se tiver mais tempo.",
+            "interpretation": "Sua súplica reconhece a dependência do credor, mas a dívida gigantesca prepara uma resposta que supera o pedido por prazo.",
+            "limit": "Não faz da prostração um rito para comprar a graça."
+          },
+          {
+            "verse": 27,
+            "observation": "O rei se compadece, liberta o servo e cancela a dívida.",
+            "interpretation": "A misericórdia é maior que a solução proposta pelo devedor; a libertação procede da iniciativa compassiva do rei.",
+            "limit": "Não elimina a necessidade de resposta ética à graça."
+          },
+          {
+            "verse": 28,
+            "observation": "O beneficiado exige violentamente cem denários do companheiro.",
+            "interpretation": "O contraste entre a dívida menor e a violência praticada expõe a contradição entre ter recebido misericórdia e agir sem ela.",
+            "limit": "Não autoriza coerção para recuperar valores."
+          },
+          {
+            "verse": 29,
+            "observation": "O companheiro se prostra e pede paciência para pagar.",
+            "interpretation": "A súplica reproduz o pedido anterior do próprio servo, criando ocasião clara para ele recordar a compaixão recebida.",
+            "limit": "Não obriga o prejudicado a suplicar ao agressor."
+          },
+          {
+            "verse": 30,
+            "observation": "O credor recusa esperar e manda o companheiro para a prisão.",
+            "interpretation": "O servo perdoado escolhe a intransigência e revela que a graça recebida não transformou sua maneira de tratar o próximo.",
+            "limit": "Não confunde misericórdia com ausência de reparação justa."
+          },
+          {
+            "verse": 31,
+            "observation": "Os amigos ficam tristes ao testemunhar o ocorrido e informam o rei.",
+            "interpretation": "A comunidade não fica indiferente à crueldade, e o relato conduz o caso à autoridade responsável.",
+            "limit": "Não desencoraja comunicar abuso a canais apropriados."
+          },
+          {
+            "verse": 32,
+            "observation": "O rei confronta o servo com a enorme dívida que lhe havia perdoado.",
+            "interpretation": "A memória da misericórdia recebida estabelece a responsabilidade do servo pela maneira como tratou seu companheiro.",
+            "limit": "Não faz da gratidão instrumento de chantagem."
+          },
+          {
+            "verse": 33,
+            "observation": "O rei pergunta por que o servo não teve a mesma misericórdia.",
+            "interpretation": "A compaixão recebida constitui o fundamento do chamado a uma prática igualmente misericordiosa, sem cálculo de merecimento.",
+            "limit": "Não exige cancelar necessariamente toda consequência de atos danosos."
+          },
+          {
+            "verse": 34,
+            "observation": "Irado, o rei entrega o servo a castigo até a dívida ser paga.",
+            "interpretation": "O desfecho da parábola adverte que a recusa da misericórdia tem consequências graves perante a justiça divina.",
+            "limit": "Não autoriza tortura, vingança privada ou castigo corporal."
+          },
+          {
+            "verse": 35,
+            "observation": "Jesus aplica a parábola à recusa de perdoar verdadeiramente o irmão.",
+            "interpretation": "A resposta sincera à graça inclui misericórdia interior, e a advertência chama os discípulos à perseverança nessa disposição.",
+            "limit": "Não permite pressionar vítimas a voltar ao convívio ou dispensar justiça."
+          }
+        ]
+      }
+    }
+  }
+]
