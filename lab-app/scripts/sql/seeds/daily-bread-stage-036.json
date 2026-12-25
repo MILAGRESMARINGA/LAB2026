@@ -1,0 +1,1212 @@
+[
+  {
+    "book_id": 2,
+    "chapter_number": 17,
+    "study": {
+      "literary_context": {
+        "author": "Êxodo integra o Pentateuco, tradicionalmente associado a Moisés. O capítulo inclui uma instrução explícita para registrar o acontecimento e comunicá-lo a Josué.",
+        "audience": "Israel preserva a memória de sua libertação e dependência do Senhor. A igreja recebe essas histórias como testemunho canônico, respeitando seu significado primeiro para Israel.",
+        "genre": "Narrativa de peregrinação e provisão, seguida de memória de conflito histórico e de um memorial cultual.",
+        "setting": "Após o maná no deserto de Sim, Israel acampa em Refidim, antes da cena do Sinai. A falta de água e a agressão de Amaleque revelam necessidades internas e ameaças externas. Não se estabelece aqui a localização moderna exata dos locais."
+      },
+      "exegesis": {
+        "structure": "1–7: sede, conflito e água da rocha; 8–13: ameaça externa e cooperação; 14–16: memória escrita, altar e anúncio do juízo divino.",
+        "terms": [
+          {
+            "term": "Massá",
+            "explanation": "A nota ONBV associa o nome à provação ou provocação, em referência ao povo que põe o Senhor à prova."
+          },
+          {
+            "term": "Meribá",
+            "explanation": "A nota ONBV associa o nome à rebelião ou briga. Os dois nomes preservam a memória da atitude do povo em Refidim."
+          },
+          {
+            "term": "Vara de Deus",
+            "explanation": "Sinal narrativo que remete às ações anteriores atribuídas ao Senhor; não possui poder inerente para solucionar problemas."
+          },
+          {
+            "term": "O Senhor é a minha bandeira",
+            "explanation": "Nome do altar de Moisés, que atribui ao Senhor a vitória e centraliza nele o reconhecimento comunitário."
+          }
+        ]
+      },
+      "theology": "O Senhor conduz Israel apesar de suas limitações e oferece água quando o povo questiona sua presença. A iniciativa graciosa sustenta a possibilidade de responder com confiança, obediência e responsabilidade. Na leitura pentecostal arminiana, a fé acolhe a ação divina sem manipulá-la e a comunidade permanece responsável por perseverar na confiança. Josué, Moisés, Arão e Hur cooperam, mostrando que dependência de Deus e ajuda humana não se excluem. A leitura cristológica de 1 Coríntios 10 reconhece Cristo na provisão espiritual do povo e adverte contra a falsa segurança que ignora a resposta de fé. A justiça divina na história de Amaleque não constitui autorização para hostilizar pessoas ou nações hoje.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 95,
+          "start": 7,
+          "end": 11,
+          "explanation": "O salmo recorda Massá e Meribá e adverte os ouvintes a não endurecerem o coração diante da voz do Senhor."
+        },
+        {
+          "book_id": 5,
+          "chapter": 25,
+          "start": 17,
+          "end": 19,
+          "explanation": "Deuteronômio relembra a agressão contra os mais exaustos durante a saída e situa o juízo no horizonte histórico da terra prometida. Não se trata de mandamento de violência para cristãos hoje."
+        },
+        {
+          "book_id": 46,
+          "chapter": 10,
+          "start": 1,
+          "end": 5,
+          "explanation": "Paulo lê a bebida espiritual do deserto em relação a Cristo, advertindo que experiências comuns de provisão não tornam desnecessária a fidelidade."
+        },
+        {
+          "book_id": 58,
+          "chapter": 3,
+          "start": 7,
+          "end": 12,
+          "explanation": "Hebreus retoma a advertência do salmo e chama a comunidade a vigiar o próprio coração para não se afastar do Deus vivo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: o comentário de contexto antigo pode auxiliar no estudo da peregrinação, dos nomes memoriais e dos símbolos de autoridade sem estabelecer conjecturas geográficas como fatos."
+        }
+      ],
+      "reflection": "A presença do Senhor não é medida pela ausência de sede, cansaço ou perigo. Podemos pedir socorro, admitir limites e receber ajuda sem vergonha. A memória de Refidim convida a distinguir a confiança, que busca Deus em meio à dificuldade, de uma exigência que condiciona a fé a um resultado escolhido por nós.",
+      "tension": "Como reconhecer a gravidade de uma necessidade material sem julgar a fidelidade de Deus apenas pela resposta que esperamos? Como entender o juízo histórico sobre Amaleque sem legitimar vingança contra outras pessoas? A narrativa exige que mantenhamos juntos a dependência de Deus, a responsabilidade humana e o respeito à história.",
+      "learning": "A graça divina precede a resposta humana e não elimina a necessidade de perseverar. A confiança não é magia, nem a liderança é autossuficiente. O cuidado compartilhado sustenta a comunidade em provações reais.",
+      "applications": [
+        "Apresente a Deus uma dificuldade atual e procure ajuda concreta, sem impor um resultado como prova de sua presença.",
+        "Ofereça descanso ou apoio prático a uma pessoa sobrecarregada, respeitando seus limites e sem assumir controle sobre ela.",
+        "Leia Salmo 95 e Hebreus 3 em conjunto e examine de que maneira a memória do cuidado recebido pode ajudar a ouvir a voz do Senhor hoje."
+      ],
+      "prayer": "Senhor, agradecemos porque tua graça nos alcança em nossas fragilidades. Ensina-nos a confiar sem exigir sinais, a ouvir tua voz, a repartir cargas e a procurar justiça sem vingança. Sustenta os que sofrem e torna-nos disponíveis para servi-los. Em nome de Jesus, amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:17",
+        "edition": "ONBV",
+        "thesis": "O Deus que sustenta Israel no deserto ensina confiança em sua presença e responsabilidade compartilhada diante da vulnerabilidade.",
+        "summary": "Em Refidim, o povo descobre que não há água e se volta contra Moisés. O líder clama e recebe instrução do Senhor para prover água diante dos líderes de Israel. Os nomes Massá e Meribá guardam a lembrança da provocação. No mesmo local, Israel sofre uma agressão de Amaleque; Josué, Moisés, Arão e Hur exercem responsabilidades complementares. O capítulo conclui com memória escrita, altar e anúncio divino de juízo.",
+        "reading_method": "Compare a atitude do povo com a provisão de Êxodo 16 e acompanhe a mudança entre os versículos 7 e 8. Observe o papel da vara na primeira e na segunda cena e leia as referências posteriores antes de aplicar o capítulo.",
+        "movements": [
+          {
+            "title": "A presença na escassez",
+            "start": 1,
+            "end": 7,
+            "explanation": "A falta de água expõe o problema da confiança; o Senhor atende à necessidade e os nomes do lugar conservam a memória da provocação."
+          },
+          {
+            "title": "Responsabilidade compartilhada",
+            "start": 8,
+            "end": 13,
+            "explanation": "Diante de uma ameaça externa, Josué assume uma função e Moisés recebe auxílio concreto de Arão e Hur, enquanto a narrativa destaca a dependência divina."
+          },
+          {
+            "title": "Memória diante do Senhor",
+            "start": 14,
+            "end": 16,
+            "explanation": "O registro e o altar fixam o reconhecimento da ação e do juízo do Senhor naquela história, sem generalizar o conflito para outras épocas."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A chegada a um lugar sem água ocorre enquanto Israel segue direção atribuída ao Senhor."
+          },
+          {
+            "verse": 7,
+            "insight": "Os nomes do lugar explicam a questão de confiança resumida na pergunta sobre a presença divina."
+          },
+          {
+            "verse": 11,
+            "insight": "As mãos erguidas aparecem associadas à vantagem do povo; o versículo não registra fórmula de oração."
+          },
+          {
+            "verse": 12,
+            "insight": "O cansaço de Moisés é acolhido pelo auxílio físico de Arão e Hur."
+          },
+          {
+            "verse": 15,
+            "insight": "O nome do altar identifica o Senhor como bandeira, não a autoridade de Moisés ou de Josué."
+          }
+        ],
+        "biblical_theology": "O Salmo 95 atualiza a memória de Massá e Meribá em um apelo para ouvir o Senhor. Hebreus 3 recebe esse apelo como advertência pastoral contra o afastamento incrédulo do Deus vivo. Em 1 Coríntios 10, Paulo associa a provisão espiritual do deserto a Cristo e adverte a comunidade cristã diante de sua própria fragilidade. Esses textos permitem uma leitura cristã que não apaga a história de Israel. Deuteronômio 25 explicita a agressão contra os exaustos e o contexto histórico do juízo; a aplicação cristã não autoriza hostilidade étnica nem vingança.",
+        "doctrines": [
+          {
+            "title": "Graça e resposta de fé",
+            "verse": 6,
+            "teaching": "A provisão de água manifesta a iniciativa do Senhor mesmo perante a murmuração, chamando o povo à confiança em lugar da exigência.",
+            "limit": "Não interpretar a graça como garantia de que toda dificuldade será resolvida imediatamente."
+          },
+          {
+            "title": "Dependência e comunhão",
+            "verse": 12,
+            "teaching": "A ajuda de Arão e Hur reconhece a fragilidade humana e ilustra que a perseverança comunitária inclui responsabilidade prática.",
+            "limit": "Não transformar o apoio ao líder em lealdade incondicional ou negar a necessidade de descanso."
+          },
+          {
+            "title": "Justiça divina",
+            "verse": 14,
+            "teaching": "O juízo anunciado pertence ao conflito histórico registrado entre Israel e Amaleque, sob autoridade do Senhor.",
+            "limit": "Não usar a passagem para promover perseguição religiosa, hostilidade étnica ou violência moderna."
+          }
+        ],
+        "interpretive_care": "Separe a sede legítima da disposição de colocar Deus à prova. Não identifique Amaleque com povos, religiões ou oponentes atuais. Não atribua poder próprio à vara nem faça das mãos erguidas uma técnica de oração eficaz; o texto não explicita palavras de intercessão. Respeite a alternativa de tradução ONBV em 17:16 e não determine a geografia moderna por conjectura.",
+        "questions": [
+          "Como distinguir pedidos honestos de ajuda de uma fé que exige provas de Deus?",
+          "De que modo o auxílio oferecido a Moisés desafia a imagem de um líder sempre autossuficiente?",
+          "Como ler a memória do conflito de Amaleque sem transformá-la em hostilidade religiosa contemporânea?"
+        ],
+        "exercise": "Nomeie uma dificuldade real e uma ajuda de que precisa. Ore pela situação e escolha, respeitando seus limites, uma ação concreta de apoio mútuo para realizar nesta semana.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Israel segue as ordens do Senhor e chega a Refidim, onde falta água.",
+            "interpretation": "A obediência à direção divina não exclui necessidades materiais. A caminhada descrita desde a saída do Egito envolve tanto provisão quanto fragilidade humana.",
+            "limit": "Não atribuir toda dificuldade a desobediência pessoal."
+          },
+          {
+            "verse": 2,
+            "observation": "O povo exige água de Moisés; ele identifica a briga como provocação ao Senhor.",
+            "interpretation": "A necessidade de beber é legítima. A tensão está na atitude de confronto que transforma a liderança e a presença divina em objetos de exigência, como se a fidelidade de Deus dependesse da satisfação imediata.",
+            "limit": "Não chamar todo questionamento responsável de rebeldia."
+          },
+          {
+            "verse": 3,
+            "observation": "A sede leva o povo a acusar Moisés de tê-lo tirado do Egito para morrer, incluindo filhos e rebanhos.",
+            "interpretation": "O medo da escassez obscurece a memória da libertação e faz o povo interpretar a caminhada como ameaça à vida. A acusação contradiz o propósito salvador apresentado na narrativa anterior.",
+            "limit": "Não desprezar a angústia de quem necessita de água ou proteção."
+          },
+          {
+            "verse": 4,
+            "observation": "Moisés clama ao Senhor e expressa receio de ser apedrejado.",
+            "interpretation": "A liderança não é autossuficiente: diante de uma ameaça, Moisés busca direção em vez de reivindicar poder absoluto. A oração permite nomear o perigo com honestidade.",
+            "limit": "Não exigir que líderes tolerem agressões nem substituir proteção concreta pela oração."
+          },
+          {
+            "verse": 5,
+            "observation": "Deus orienta Moisés a ir adiante, acompanhado de líderes, com a vara que havia golpeado o Nilo.",
+            "interpretation": "A continuidade do sinal associa a provisão presente à ação anterior do Senhor. A presença dos líderes permite que a comunidade reconheça a intervenção por testemunhas, em vez de depender de um ato isolado.",
+            "limit": "Não atribuir força autônoma ou poder mágico à vara."
+          },
+          {
+            "verse": 6,
+            "observation": "O Senhor promete estar sobre a rocha em Horebe; Moisés age diante dos líderes e a água sai.",
+            "interpretation": "O destaque recai sobre a presença e a palavra daquele que provê. Moisés obedece a uma instrução concreta, e o povo recebe água apesar da atitude de incredulidade descrita anteriormente.",
+            "limit": "Não universalizar o gesto nem confundir este relato com o episódio de Números 20."
+          },
+          {
+            "verse": 7,
+            "observation": "Moisés nomeia o lugar Massá e Meribá porque Israel pôs em questão a presença do Senhor.",
+            "interpretation": "A memória preservada nos nomes confronta a tentação de julgar a fidelidade divina por uma exigência imediata. A pergunta final revela o problema de confiança que permeia a passagem.",
+            "limit": "Não confundir lamento sincero com imposição de condições a Deus."
+          },
+          {
+            "verse": 8,
+            "observation": "Israel é atacado pelas forças de Amaleque em Refidim.",
+            "interpretation": "A cena de escassez dá lugar a uma ameaça externa, sem afirmar que o ataque seja punição pela murmuração anterior. A vulnerabilidade do povo permanece mesmo depois de receber água.",
+            "limit": "Não identificar Amaleque com qualquer povo ou religião contemporânea."
+          },
+          {
+            "verse": 9,
+            "observation": "Moisés orienta Josué a enfrentar os agressores e anuncia sua própria presença no monte com a vara.",
+            "interpretation": "O relato distribui responsabilidades e conserva a ligação simbólica entre a vara e a ação divina. A comunidade não depende da iniciativa de uma única pessoa.",
+            "limit": "Não extrair deste episódio estratégia militar ou norma de combate para a igreja."
+          },
+          {
+            "verse": 10,
+            "observation": "Josué obedece; Moisés, Arão e Hur sobem juntos ao monte.",
+            "interpretation": "A narrativa apresenta ações simultâneas e complementares. Josué não abandona sua responsabilidade, e Moisés tampouco atua sozinho na posição que assumiu.",
+            "limit": "Não transformar essa distribuição de funções em modelo rígido de hierarquia."
+          },
+          {
+            "verse": 11,
+            "observation": "O narrador relaciona as mãos levantadas de Moisés à vantagem de Israel, e seu abaixamento à vantagem de Amaleque.",
+            "interpretation": "A associação narrativa sinaliza a dependência da ajuda de Deus, não uma causalidade automática que o leitor possa controlar. A postura pode evocar intercessão, mas o verso não registra palavras de oração.",
+            "limit": "Não prometer resultados segundo a posição física ou duração de um gesto."
+          },
+          {
+            "verse": 12,
+            "observation": "Arão e Hur oferecem uma pedra para Moisés sentar e sustentam suas mãos quando ele se cansa.",
+            "interpretation": "O auxílio prático acolhe a limitação física do líder. A perseverança descrita é compartilhada: não exige que alguém prove sua espiritualidade ignorando necessidades do corpo.",
+            "limit": "Não fazer do apoio ao líder obrigação de submissão pessoal sem limites."
+          },
+          {
+            "verse": 13,
+            "observation": "Josué derrota o exército de Amaleque.",
+            "interpretation": "O narrador reconhece a atuação de Josué dentro de um relato marcado pela dependência divina. A vitória responde à ameaça específica enfrentada por Israel, e não institui hostilidade permanente contra pessoas divergentes.",
+            "limit": "Não usar a vitória como licença para violência religiosa ou perseguição."
+          },
+          {
+            "verse": 14,
+            "observation": "O Senhor ordena que o acontecimento seja escrito e comunicado a Josué, anunciando seu juízo sobre Amaleque.",
+            "interpretation": "A memória escrita liga a geração presente à responsabilidade futura. A expressão usada pela ONBV acerca da fama de Amaleque deve ser lida no contexto do juízo sobre aquele agressor histórico.",
+            "limit": "Não transformar a memória do conflito em justificativa de extermínio contemporâneo."
+          },
+          {
+            "verse": 15,
+            "observation": "Moisés constrói um altar e lhe dá o nome que identifica o Senhor como sua bandeira.",
+            "interpretation": "O memorial cultual atribui a intervenção ao Senhor e dá a Deus, não ao comandante humano, o lugar central no reconhecimento comunitário.",
+            "limit": "Não tratar altar, símbolo ou bandeira como amuleto de proteção."
+          },
+          {
+            "verse": 16,
+            "observation": "A conclusão anuncia a persistência do conflito do Senhor contra Amaleque através das gerações.",
+            "interpretation": "A ONBV traz alternativa de tradução relacionada ao trono do Senhor. Mesmo com a dificuldade da formulação, a ênfase do relato permanece no juízo e governo divinos sobre a agressão histórica.",
+            "limit": "Não estender o conflito a etnias modernas nem usar o nome para demonizar adversários."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 2,
+    "chapter_number": 18,
+    "study": {
+      "literary_context": {
+        "author": "O livro de Êxodo integra o Pentateuco, tradicionalmente associado a Moisés. A narrativa apresenta Jetro e Moisés em diálogo antes da entrega da lei no Sinai.",
+        "audience": "Israel conserva a memória da libertação e da formação da sua vida comunitária; leitores cristãos aprendem com esse testemunho sem substituir Israel na situação narrada.",
+        "genre": "Narrativa de reencontro familiar, testemunho, adoração e discernimento de uma organização judicial.",
+        "setting": "Depois dos acontecimentos de Refidim e antes da narrativa da aliança no Sinai, a família de Moisés visita o acampamento no deserto, perto do monte de Deus."
+      },
+      "exegesis": {
+        "structure": "1–12: reencontro, memória da libertação e louvor; 13–23: diagnóstico e proposta de Jetro; 24–27: implantação e despedida.",
+        "terms": [
+          {
+            "term": "Gérson",
+            "explanation": "O nome, explicado na nota ONBV como estrangeiro, guarda a lembrança de Moisés vivendo fora de sua terra."
+          },
+          {
+            "term": "Eliézer",
+            "explanation": "O nome, explicado na nota ONBV como Deus é auxílio, remete à proteção de Moisés contra a espada do faraó."
+          },
+          {
+            "term": "Julgar",
+            "explanation": "Nesse capítulo significa decidir questões concretas do povo, consultando a Deus e ensinando sua instrução; não é meramente mandar."
+          },
+          {
+            "term": "Temor de Deus",
+            "explanation": "Aqui se manifesta em integridade verificável, associada à verdade e à rejeição da avareza, e não apenas a um cargo religioso."
+          }
+        ]
+      },
+      "theology": "A libertação concedida pelo Senhor dá origem a relações renovadas, louvor e justiça comunitária. O sacerdote de Midiã escuta o testemunho e reconhece a grandeza do Senhor, e Moisés acolhe seu conselho sem abandonar sua responsabilidade diante de Deus. A graça que inicia a caminhada também possibilita uma resposta humana humilde: ouvir, ensinar, reconhecer limites e cuidar do próximo. Na perspectiva pentecostal arminiana, autoridade e dons são serviço recebido, não propriedade pessoal nem privilégio acima da prestação de contas. Atos 6 mostra, em outra situação histórica, que oração, palavra e assistência aos vulneráveis precisam de responsáveis qualificados. A organização proposta por Jetro serve a comunidade concreta; sua sabedoria não institui uma hierarquia eclesiástica universal.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 2,
+          "start": 15,
+          "end": 22,
+          "explanation": "A fuga da ameaça do faraó, o acolhimento em Midiã, o casamento com Zípora e a memória de Gérson esclarecem a história familiar retomada neste capítulo."
+        },
+        {
+          "book_id": 5,
+          "chapter": 1,
+          "start": 12,
+          "end": 17,
+          "explanation": "A recordação de Moisés em Deuteronômio ressalta a distribuição da responsabilidade judicial e o dever de julgar com imparcialidade, incluindo o estrangeiro e o pequeno."
+        },
+        {
+          "book_id": 44,
+          "chapter": 6,
+          "start": 1,
+          "end": 6,
+          "explanation": "Quando viúvas do grupo de judeus de fala grega ficam prejudicadas, a igreja distribui responsabilidades com participação comunitária e critérios espirituais, sem negligenciar a assistência."
+        },
+        {
+          "book_id": 48,
+          "chapter": 6,
+          "start": 1,
+          "end": 5,
+          "explanation": "Paulo combina o cuidado mútuo com a responsabilidade pessoal, evitando tanto o isolamento quanto a pretensão de superioridade."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: o comentário de contexto pode auxiliar na compreensão da hospitalidade, dos sacrifícios e da organização judicial no antigo Oriente Próximo."
+        }
+      ],
+      "reflection": "Moisés relata o que Deus fez, não apenas suas próprias realizações. Quando Jetro identifica um sistema que esgota líderes e pessoas, a humildade permite reorganizar o trabalho para servir melhor. Reconhecer limites não equivale a abandonar vocação: é acolher ajuda e preservar o acesso à justiça.",
+      "tension": "Como fortalecer a responsabilidade de líderes sem concentrar decisões nem usar a delegação para esconder falhas? O texto recomenda discernimento, integridade e avaliação diante de Deus em vez de defender uma estrutura pela sua mera eficiência.",
+      "learning": "O cuidado divino inspira gratidão e serviço responsável. A sabedoria pode chegar por uma pessoa de fora; a autoridade precisa de caráter, escuta, capacidade, supervisão e meios para que questões difíceis sejam tratadas com justiça.",
+      "applications": [
+        "Observe se há pessoas esperando ajuda excessivamente e converse sobre uma distribuição mais justa e transparente das responsabilidades.",
+        "Ao escolher colaboradores, considere caráter, preparo e mecanismos de prestação de contas; procure apoio qualificado quando a questão ultrapassar sua competência.",
+        "Escute conselhos com humildade e preserve canais seguros para comunicar violência, abuso ou exploração às autoridades e aos profissionais competentes."
+      ],
+      "prayer": "Senhor, obrigado pelo cuidado que nos reúne e sustenta. Ensina-nos a relatar tuas obras com gratidão, ouvir com humildade e servir com justiça. Dá-nos coragem para pedir ajuda, discernimento para escolher caminhos responsáveis e compaixão por quem espera cuidado. Em nome de Jesus, amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:18",
+        "edition": "ONBV",
+        "thesis": "O Senhor que libertou Israel é glorificado quando seu povo testemunha, acolhe sabedoria e organiza a justiça para cuidar das pessoas.",
+        "summary": "Jetro visita Moisés acompanhado de Zípora e dos filhos do casal. Moisés relata a libertação e as aflições de Israel; Jetro louva ao Senhor e compartilha uma refeição diante de Deus com os líderes. Ao observar o julgamento de todas as causas por Moisés, o sogro propõe uma divisão de responsabilidades, sujeita à aprovação divina. Moisés acolhe o conselho, escolhe líderes e continua responsável pelos casos graves.",
+        "reading_method": "Leia 1–12 atentando à sequência ouvir, contar, alegrar-se e louvar. Depois observe quem é afetado pela sobrecarga em 13–23 e como o conselho se realiza em 24–27. Compare a integridade esperada dos juízes com Deuteronômio 1.",
+        "movements": [
+          {
+            "title": "Memória e visita",
+            "start": 1,
+            "end": 7,
+            "explanation": "A notícia da libertação e o significado dos nomes dos filhos situam o reencontro familiar na história da proteção divina."
+          },
+          {
+            "title": "Testemunho e adoração",
+            "start": 8,
+            "end": 12,
+            "explanation": "O relato da libertação desperta alegria, uma confissão da grandeza do Senhor e comunhão em uma refeição diante de Deus."
+          },
+          {
+            "title": "Uma justiça acessível",
+            "start": 13,
+            "end": 23,
+            "explanation": "Jetro reconhece o desgaste de Moisés e do povo e recomenda uma distribuição de responsabilidades orientada pela integridade e dependente da aprovação divina."
+          },
+          {
+            "title": "Conselho acolhido",
+            "start": 24,
+            "end": 27,
+            "explanation": "Moisés aceita a sugestão, organiza o julgamento das causas e, despedindo-se do sogro, conclui o episódio da visita."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 8,
+            "insight": "O testemunho inclui tanto as aflições do povo quanto a ação libertadora do Senhor."
+          },
+          {
+            "verse": 18,
+            "insight": "O desgaste recai simultaneamente sobre o líder e sobre a comunidade que espera."
+          },
+          {
+            "verse": 21,
+            "insight": "Qualidades morais e capacidade acompanham a distribuição das responsabilidades."
+          },
+          {
+            "verse": 23,
+            "insight": "A proposta de Jetro é condicionada à aprovação de Deus, não imposta como lei autônoma."
+          },
+          {
+            "verse": 26,
+            "insight": "A distribuição das causas não elimina a responsabilidade de Moisés diante dos casos graves."
+          }
+        ],
+        "biblical_theology": "O acolhimento narrado em Êxodo 2 amadurece em reconhecimento mútuo e testemunho da libertação. Deuteronômio 1 retoma a responsabilidade judicial com imparcialidade. Em Atos 6 o Espírito capacita servidores a responder a uma necessidade negligenciada; Gálatas 6 vincula serviço solidário à responsabilidade pessoal. A graça que precede os atos humanos chama a uma comunidade que não confunde poder religioso com superioridade nem desvaloriza os que precisam de cuidado.",
+        "doctrines": [
+          {
+            "title": "Graça lembrada",
+            "verse": 8,
+            "teaching": "O relato das aflições e da libertação reconhece a iniciativa salvadora do Senhor e desperta louvor.",
+            "limit": "Não minimizar o sofrimento para tornar um testemunho mais impressionante."
+          },
+          {
+            "title": "Autoridade e serviço",
+            "verse": 21,
+            "teaching": "O temor do Senhor, a veracidade e a rejeição de ganho desonesto vinculam liderança à responsabilidade por pessoas reais.",
+            "limit": "Não derivar um modelo eclesiástico obrigatório das categorias numéricas de Israel."
+          },
+          {
+            "title": "Discernimento comunitário",
+            "verse": 23,
+            "teaching": "Moisés recebe conselho humano cuja sabedoria precisa ser discernida diante de Deus e posta a serviço da paz.",
+            "limit": "Não tornar uma proposta de liderança imune a avaliação, correção ou prestação de contas."
+          }
+        ],
+        "interpretive_care": "Não confunda o julgamento das causas de Israel com uma autorização para lideranças atuais substituírem organismos competentes. Suspeitas de abuso ou crimes não devem ser reduzidas a conflitos leves, abafadas nem transferidas a pessoas sem preparo. O texto não exige copiar o número de dirigentes nem fundamenta exclusões universais de funções por gênero. A confissão de Jetro não descreve toda a sua história religiosa.",
+        "questions": [
+          "O que Moisés escolhe destacar quando conta ao sogro a história da libertação?",
+          "Por que a proposta de Jetro considera tanto a saúde do líder quanto a necessidade do povo?",
+          "Que critérios permitem compartilhar tarefas mantendo cuidado, transparência e responsabilidade?"
+        ],
+        "exercise": "Identifique uma tarefa comunitária que está sobrecarregando alguém. Converse com os envolvidos, defina quem pode ajudar com preparo e integridade, qual supervisão será mantida e como os casos graves receberão cuidado seguro.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jetro ouve sobre o que Deus fez por Moisés e pelo povo, incluindo a saída do Egito.",
+            "interpretation": "O ponto de partida do reencontro é uma notícia centrada na ação divina, que ultrapassa as fronteiras de Israel.",
+            "limit": "Não presuma que Jetro conhecia todos os detalhes antes da visita."
+          },
+          {
+            "verse": 2,
+            "observation": "Moisés havia enviado Zípora e os filhos à casa de Jetro, que os acolheu.",
+            "interpretation": "A narrativa situa a reunião familiar depois de um período de separação, destacando que a peregrinação afeta relações domésticas.",
+            "limit": "O versículo não determina o motivo exato da separação nem sua duração."
+          },
+          {
+            "verse": 3,
+            "observation": "O nome Gérson recorda a condição de estrangeiro vivida por seu pai.",
+            "interpretation": "A memória inscrita no nome impede que a posição posterior de Moisés apague a experiência de vulnerabilidade fora de sua terra.",
+            "limit": "Não confundir o nome com um destino obrigatório para o filho."
+          },
+          {
+            "verse": 4,
+            "observation": "Eliézer recebe um nome que recorda Deus como auxílio contra a ameaça do faraó.",
+            "interpretation": "O segundo nome complementa a lembrança do exílio com o testemunho de proteção; Moisés reconhece que sobreviveu graças ao Senhor.",
+            "limit": "Não transformar a experiência em garantia de imunidade contra toda violência."
+          },
+          {
+            "verse": 5,
+            "observation": "Jetro chega com a família de Moisés perto do monte de Deus.",
+            "interpretation": "A visita aproxima a história familiar da caminhada de Israel rumo ao encontro com o Deus que o libertou.",
+            "limit": "Não deduza a localização geográfica moderna exata a partir do versículo."
+          },
+          {
+            "verse": 6,
+            "observation": "Jetro envia uma mensagem anunciando a chegada de si mesmo e da família.",
+            "interpretation": "O anúncio antecipa o encontro e apresenta o sogro como alguém que comunica sua intenção, em vez de simplesmente exigir acesso.",
+            "limit": "Não impor um protocolo universal de visitas nessa descrição."
+          },
+          {
+            "verse": 7,
+            "observation": "Moisés recebe o sogro com gestos de respeito e troca de notícias na tenda.",
+            "interpretation": "Sua função pública não elimina a consideração pessoal e a hospitalidade; o encontro abre espaço para escuta recíproca.",
+            "limit": "Não exigir que gestos culturais de saudação sejam reproduzidos literalmente."
+          },
+          {
+            "verse": 8,
+            "observation": "Moisés conta os feitos do Senhor, as aflições e o livramento dos israelitas.",
+            "interpretation": "O testemunho une graça e história concreta, reconhecendo tanto o sofrimento real quanto o amor que move a libertação.",
+            "limit": "Não converter o relato em propaganda de realizações pessoais ou esconder sofrimento."
+          },
+          {
+            "verse": 9,
+            "observation": "Jetro reage com alegria ao ouvir como o Senhor libertou os israelitas.",
+            "interpretation": "A graça que beneficia um povo pode despertar gratidão em quem não participou diretamente da experiência.",
+            "limit": "Não supor que alegria signifique compreensão completa de Deus."
+          },
+          {
+            "verse": 10,
+            "observation": "Jetro bendiz o Senhor por salvar o povo das mãos dos egípcios e do faraó.",
+            "interpretation": "A alegria adquire forma de louvor: a libertação do domínio opressor é atribuída explicitamente ao Senhor.",
+            "limit": "Não generalizar a condenação para o povo egípcio de outras épocas."
+          },
+          {
+            "verse": 11,
+            "observation": "Jetro reconhece a grandeza do Senhor diante da arrogância dos opressores.",
+            "interpretation": "A confissão interpreta o livramento como demonstração da superioridade do Senhor sobre os deuses e poderes que ameaçavam Israel.",
+            "limit": "O texto não fornece uma biografia completa da fé de Jetro."
+          },
+          {
+            "verse": 12,
+            "observation": "Jetro oferece sacrifícios e come com Arão e os líderes diante de Deus.",
+            "interpretation": "O testemunho desemboca em adoração e comunhão compartilhada; a mesa integra a visita à memória comunitária da graça.",
+            "limit": "Não exigir a repetição desses sacrifícios no culto cristão."
+          },
+          {
+            "verse": 13,
+            "observation": "Moisés passa do encontro ao julgamento das causas do povo durante todo o dia.",
+            "interpretation": "A longa espera revela que depender de um único julgador torna difícil atender às necessidades de muitas pessoas.",
+            "limit": "Não atribuir má intenção a Moisés apenas pela dificuldade do arranjo."
+          },
+          {
+            "verse": 14,
+            "observation": "Jetro observa a situação e pergunta por que Moisés julga sozinho.",
+            "interpretation": "A pergunta torna visível a experiência de quem espera, abrindo diálogo antes da apresentação de qualquer solução.",
+            "limit": "Não desqualificar a liderança simplesmente por fazer perguntas."
+          },
+          {
+            "verse": 15,
+            "observation": "Moisés explica que as pessoas o procuram para consultar a Deus.",
+            "interpretation": "Sua função possui uma dimensão espiritual e não se resume à preferência pessoal de quem exerce autoridade.",
+            "limit": "Não equiparar toda decisão de um dirigente atual à palavra de Deus."
+          },
+          {
+            "verse": 16,
+            "observation": "Moisés decide as questões e ensina ao povo os mandamentos e as leis de Deus.",
+            "interpretation": "O julgamento possui uma dimensão pedagógica: a comunidade precisa conhecer os princípios que orientam as decisões.",
+            "limit": "Não antecipar a forma completa da lei que será narrada no Sinai."
+          },
+          {
+            "verse": 17,
+            "observation": "Jetro avalia negativamente o método de trabalho que acaba de observar.",
+            "interpretation": "O conselho distingue a importância da vocação de Moisés da possibilidade de que sua maneira de cumpri-la precise de mudança.",
+            "limit": "O juízo de Jetro não condena toda a atividade de Moisés."
+          },
+          {
+            "verse": 18,
+            "observation": "Jetro prevê que a carga esgotará tanto Moisés quanto o povo.",
+            "interpretation": "A sobrecarga é uma questão comunitária e não simples deficiência individual: quem busca justiça também suporta as consequências do atraso.",
+            "limit": "Não tratar esgotamento como sinal de incredulidade ou fracasso espiritual."
+          },
+          {
+            "verse": 19,
+            "observation": "Jetro aconselha Moisés a representar as causas do povo diante de Deus.",
+            "interpretation": "O conselho preserva sua responsabilidade de mediação mesmo quando outras tarefas forem distribuídas.",
+            "limit": "Não converter a função singular de Moisés em poder ilimitado de dirigentes."
+          },
+          {
+            "verse": 20,
+            "observation": "Moisés deve ensinar a instrução divina e mostrar a conduta e os deveres.",
+            "interpretation": "A comunidade não depende apenas de decisões ocasionais: conhecer a orientação recebida favorece responsabilidade e discernimento.",
+            "limit": "Não confundir ensino fiel com controle de toda escolha particular."
+          },
+          {
+            "verse": 21,
+            "observation": "Jetro propõe escolher homens capazes, tementes a Deus, verdadeiros e contrários à avareza.",
+            "interpretation": "A distribuição de funções exige competência e integridade para que grupos menores não fiquem submetidos a decisões arbitrárias ou interesse pessoal.",
+            "limit": "As categorias numéricas e o gênero dos escolhidos não impõem estrutura eclesial universal."
+          },
+          {
+            "verse": 22,
+            "observation": "As causas graves devem chegar a Moisés e as simples aos responsáveis escolhidos.",
+            "interpretation": "Delegar é compartilhar a carga sem abandonar supervisão; a gravidade de uma questão determina quem deve tratá-la.",
+            "limit": "Não classificar abuso ou violência como causa simples nem impedir denúncia às autoridades."
+          },
+          {
+            "verse": 23,
+            "observation": "Jetro condiciona sua proposta à aprovação de Deus e prevê alívio e paz.",
+            "interpretation": "O benefício esperado abrange líder e povo, mas o conselho permanece sujeito ao discernimento da vontade divina.",
+            "limit": "Não prometer paz automática nem afirmar um oráculo não narrado no texto."
+          },
+          {
+            "verse": 24,
+            "observation": "Moisés aceita a orientação do sogro e segue suas sugestões.",
+            "interpretation": "Ele não se apega à forma anterior de trabalho em nome da sua autoridade, demonstrando abertura para receber auxílio.",
+            "limit": "Não supor que todo conselho próximo seja necessariamente sábio."
+          },
+          {
+            "verse": 25,
+            "observation": "Moisés escolhe homens capazes em Israel e as coloca em níveis de responsabilidade.",
+            "interpretation": "A comunidade passa de um sistema centrado em Moisés para responsabilidades distribuídas segundo a necessidade do povo.",
+            "limit": "Não transformar os quatro números em norma de crescimento de igrejas."
+          },
+          {
+            "verse": 26,
+            "observation": "Os juízes atendem as causas continuamente e encaminham a Moisés as graves.",
+            "interpretation": "A implementação conserva um canal para lidar com questões difíceis e permite atendimento mais próximo das pessoas.",
+            "limit": "Não concluir que a distribuição elimina toda injustiça ou necessidade de revisão."
+          },
+          {
+            "verse": 27,
+            "observation": "Moisés despede-se de Jetro, que retorna para sua terra.",
+            "interpretation": "A visita chega a um fim: o conselho recebido continua na prática sem exigir a permanência física de seu autor.",
+            "limit": "Não acrescentar desentendimentos ou um rompimento que a narrativa não descreve."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 36,
+    "study": {
+      "literary_context": {
+        "author": "O título atribui o poema a Davi, apresentado como servo do Senhor.",
+        "audience": "A comunidade de Israel recebe uma oração que contrasta o caminho da maldade com a fidelidade divina.",
+        "genre": "Oração poética com elementos sapienciais e de louvor.",
+        "setting": "Não há episódio indicado no título; o poema passa da análise do pecado à contemplação da bondade de Deus e à súplica por proteção."
+      },
+      "exegesis": {
+        "structure": "1–4: O pecado que obscurece o discernimento; 5–9: A grandeza do amor divino; 10–12: Súplica e esperança de justiça.",
+        "terms": [
+          {
+            "term": "Temor de Deus",
+            "explanation": "A reverência ao Senhor orienta a consciência e a conduta; sua ausência favorece a autossuficiência moral."
+          },
+          {
+            "term": "Amor constante",
+            "explanation": "O cuidado fiel do Senhor é o fundamento do refúgio, não recompensa por superioridade pessoal."
+          },
+          {
+            "term": "Fonte de vida",
+            "explanation": "Imagem de Deus como origem e sustentação da existência, vinculada à luz que torna possível discernir."
+          }
+        ]
+      },
+      "theology": "O pecado afeta o discernimento, mas o amor de Deus é maior que o horizonte estreito do mal. A graça sustenta a vida e chama o ser humano à resposta de fé e obediência; o juízo de Deus distingue a justiça da impunidade.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 1,
+          "start": 1,
+          "end": 3,
+          "explanation": "O início do Saltério distingue a conduta dos que rejeitam a instrução divina da meditação que leva à prática do bem."
+        },
+        {
+          "book_id": 24,
+          "chapter": 2,
+          "start": 12,
+          "end": 13,
+          "explanation": "Jeremias denuncia o abandono do Senhor, fonte de água viva, complementando a imagem do Salmo 36 da dependência vital de Deus."
+        },
+        {
+          "book_id": 43,
+          "chapter": 1,
+          "start": 4,
+          "end": 9,
+          "explanation": "João apresenta a vida e a luz no Verbo, retomando no testemunho cristão a associação entre vida e iluminação divina."
+        },
+        {
+          "book_id": 45,
+          "chapter": 2,
+          "start": 4,
+          "end": 8,
+          "explanation": "A bondade de Deus chama ao arrependimento em vez de autorizar o pecado, e Paulo liga o juízo à justiça divina."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o ambiente literário e social do capítulo."
+        }
+      ],
+      "reflection": "O amor de Deus permite olhar honestamente para motivações e escolhas sem transformar a consciência do pecado em desespero.",
+      "tension": "O poeta denuncia a persistência obstinada no mal e celebra a misericórdia divina. A graça não minimiza o dano causado nem autoriza impunidade.",
+      "learning": "Cultivar gratidão e reverência vai além da linguagem religiosa: isso se traduz em abandonar práticas desonestas e proteger quem sofre.",
+      "applications": [
+        "Identifique um hábito de racionalizar os próprios erros e procure uma forma responsável de corrigi-lo.",
+        "Ore agradecendo o cuidado de Deus pelas pessoas e pela criação, e pratique um gesto concreto desse cuidado.",
+        "Ao sofrer injustiça, busque apoio seguro e não use o salmo para planejar vingança."
+      ],
+      "prayer": "Senhor, ilumina nosso discernimento. Que tua fidelidade nos leve ao arrependimento, à verdade e à proteção do próximo. Guarda os vulneráveis e ensina-nos a confiar em tua justiça. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:36",
+        "edition": "ONBV",
+        "thesis": "A fidelidade incomensurável do Senhor oferece refúgio e luz em contraste com a autossuficiência do pecado.",
+        "summary": "O poema descreve a pessoa que acostuma a consciência ao mal e planeja a injustiça. Em contraste, o poeta celebra o amor, a justiça e o cuidado de Deus pela criação. A partir dessa confiança, suplica para que o Senhor continue a proteger os que desejam sua vontade, e conclui com uma imagem da derrota dos malfeitores.",
+        "reading_method": "Observe a mudança do foco do pecado humano para a fidelidade divina e, por fim, para a oração. Distinga imagens poéticas de previsões imediatas.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 4,
+            "title": "O autoengano do mal",
+            "explanation": "A falta de reverência permite que a mentira e a intenção perversa se convertam em um caminho deliberado."
+          },
+          {
+            "start": 5,
+            "end": 9,
+            "title": "Luz e refúgio",
+            "explanation": "Imagens de altura, profundidade, abrigo e água celebram a fidelidade que sustenta e ilumina a existência."
+          },
+          {
+            "start": 10,
+            "end": 12,
+            "title": "Proteção e esperança",
+            "explanation": "O pedido por justiça e a visão da queda do mal exprimem confiança sem legitimar vingança humana."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "A ilusão de impunidade acompanha o autoelogio e obscurece a percepção dos próprios atos."
+          },
+          {
+            "verse": 6,
+            "insight": "A justiça e as decisões do Senhor são descritas com imagens da criação e seu cuidado abrange seres humanos e animais."
+          },
+          {
+            "verse": 9,
+            "insight": "A luz que permite ver provém do próprio Deus, assim como a fonte da vida."
+          },
+          {
+            "verse": 11,
+            "insight": "A oração pela proteção do orante demonstra que confiança não exige negar o perigo."
+          }
+        ],
+        "biblical_theology": "Na criação, Deus é o doador da vida; no Saltério, sua presença é celebrada como luz, sustento e refúgio. Jeremias chama o povo de volta à fonte que abandonou. O Evangelho de João apresenta o Verbo como vida e luz, manifestando em Cristo a graça que chama pessoas das trevas para a fé.",
+        "doctrines": [
+          {
+            "title": "Fidelidade divina",
+            "verse": 5,
+            "teaching": "A constância do amor de Deus, e não a perfeição humana, fundamenta a confiança do orante.",
+            "limit": "As imagens cósmicas não garantem ausência de sofrimento ou prosperidade financeira."
+          },
+          {
+            "title": "Graça e discernimento",
+            "verse": 9,
+            "teaching": "O Senhor sustenta a existência e ilumina o discernimento que permite reconhecer o mal e escolher a verdade.",
+            "limit": "Iluminação não torna opiniões pessoais infalíveis nem dispensa estudo e conselho."
+          },
+          {
+            "title": "Justiça e súplica",
+            "verse": 11,
+            "teaching": "O ser humano pode pedir proteção ao Senhor diante de agressões e confiar a ele o juízo definitivo.",
+            "limit": "Não se deve usar uma súplica para justificar perseguição ou impedir medidas de segurança."
+          }
+        ],
+        "interpretive_care": "As imagens de abundância e abrigo exprimem a generosidade divina, não um contrato para obtenção de bens. O poema não autoriza diagnosticar toda pessoa em sofrimento como culpada; também não exige aceitar violência em silêncio. O desfecho não estabelece data para a derrota de um adversário.",
+        "questions": [
+          "O que o contraste entre os versos 1–4 e 5–9 ensina sobre onde repousa a confiança?",
+          "De que maneira o cuidado do Senhor com toda a criação transforma nossa responsabilidade cotidiana?",
+          "Como pedir proteção e procurar justiça sem assumir o lugar do Juiz?"
+        ],
+        "exercise": "Escreva duas frases de autoexame e duas de gratidão. Escolha uma ação concreta de cuidado com alguém vulnerável nesta semana.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O poema descreve a consciência do mau sem reverência a Deus.",
+            "interpretation": "O problema não se reduz a uma falha exterior; o pecado domina a orientação interior e afeta as escolhas.",
+            "limit": "Não autoriza julgar o coração de todo desconhecido."
+          },
+          {
+            "verse": 2,
+            "observation": "O malfeitor se engrandece e confia na impunidade.",
+            "interpretation": "O autoengano moral encobre as consequências dos atos e dificulta reconhecer a necessidade de arrependimento.",
+            "limit": "O êxito aparente não prova aprovação divina."
+          },
+          {
+            "verse": 3,
+            "observation": "Mentira e recusa do bem caracterizam sua fala.",
+            "interpretation": "O retrato vincula a falsidade das palavras ao abandono deliberado de uma conduta sábia e justa.",
+            "limit": "Uma palavra equivocada não define toda uma pessoa."
+          },
+          {
+            "verse": 4,
+            "observation": "O agente descrito planeja o mal durante a noite.",
+            "interpretation": "A maldade se torna intenção cultivada: tempo disponível é empregado na elaboração do dano em vez de evitá-lo.",
+            "limit": "Não identifica insônia como indício de pecado."
+          },
+          {
+            "verse": 5,
+            "observation": "O poeta volta-se à altura do amor e da fidelidade de Deus.",
+            "interpretation": "O horizonte da misericórdia divina supera a percepção limitada de quem se ocupa exclusivamente do mal.",
+            "limit": "A altura é imagem poética, não medida física."
+          },
+          {
+            "verse": 6,
+            "observation": "Montanhas e mar ilustram justiça e decisões profundas; Deus protege a vida.",
+            "interpretation": "O governo do Senhor é firme e sábio e seu cuidado alcança a existência humana e animal.",
+            "limit": "Não promete que cada ser vivo ficará livre de perigos."
+          },
+          {
+            "verse": 7,
+            "observation": "A proteção debaixo das asas é celebrada como preciosa.",
+            "interpretation": "A metáfora comunica abrigo oferecido gratuitamente pelo Senhor ao ser humano que busca sua presença.",
+            "limit": "O refúgio divino não elimina a necessidade de proteção concreta."
+          },
+          {
+            "verse": 8,
+            "observation": "A casa de Deus e seus rios são imagens de fartura e satisfação.",
+            "interpretation": "O poeta apresenta a comunhão com o Senhor como fonte de alegria que ultrapassa a mera sobrevivência.",
+            "limit": "Não promete riqueza nem prazer constante."
+          },
+          {
+            "verse": 9,
+            "observation": "Vida e luz procedem do Senhor e iluminam a percepção.",
+            "interpretation": "O reconhecimento de Deus como fonte vital combate a pretensão de autonomia absoluta e fundamenta a esperança de discernimento.",
+            "limit": "Não confunde iluminação espiritual com conhecimento ilimitado."
+          },
+          {
+            "verse": 10,
+            "observation": "O salmista pede que amor e justiça continuem alcançando os obedientes.",
+            "interpretation": "A oração deseja permanecer sob o cuidado de Deus, cuja fidelidade suscita uma disposição de obediência.",
+            "limit": "A obediência não compra o favor do Senhor."
+          },
+          {
+            "verse": 11,
+            "observation": "O orante pede proteção contra abuso do orgulhoso e destruição do perverso.",
+            "interpretation": "A fé confessa a vulnerabilidade real e entrega a ameaça à justiça divina sem negar a gravidade do dano.",
+            "limit": "Não exige permanecer perto de quem agride."
+          },
+          {
+            "verse": 12,
+            "observation": "A queda dos malfeitores é anunciada com linguagem enfática.",
+            "interpretation": "O final poético manifesta a confiança de que o mal não possui autoridade definitiva diante da justiça do Senhor.",
+            "limit": "Não permite declarar cada revés alheio um castigo divino."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 40,
+    "chapter_number": 15,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído a Mateus; o narrador não se identifica neste capítulo.",
+        "audience": "O relato forma discípulos na compreensão de Jesus como Messias de Israel, cujo cuidado alcança também pessoas de outros povos.",
+        "genre": "Narrativa evangélica com controvérsia, ensino e sinais.",
+        "setting": "A controvérsia começa com representantes vindos de Jerusalém, passa pela região de Tiro e Sidom e retorna à Galileia."
+      },
+      "exegesis": {
+        "structure": "1–9: Mandamento e tradição; 10–20: Pureza e coração; 21–28: Fé da mulher cananeia; 29–31: Curas e louvor; 32–39: Compaixão e alimento.",
+        "terms": [
+          {
+            "term": "Tradição",
+            "explanation": "Práticas transmitidas na comunidade; Jesus questiona aquelas que anulam a responsabilidade prescrita por Deus."
+          },
+          {
+            "term": "Coração",
+            "explanation": "Centro das intenções e decisões humanas, fonte das palavras e ações de que Jesus trata."
+          },
+          {
+            "term": "Filho de Davi",
+            "explanation": "Título messiânico empregado pela mulher cananeia, ligado à esperança de Israel."
+          },
+          {
+            "term": "Compaixão",
+            "explanation": "Disposição de Jesus que motiva cuidado espiritual e material diante de necessidades concretas."
+          }
+        ]
+      },
+      "theology": "Jesus exige integridade que nasce do coração e não pode ser substituída por cerimônia. Sua missão histórica a Israel não se opõe ao alcance da graça entre outros povos. A resposta de fé à misericórdia não é mérito étnico nem direito adquirido por insistência.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 20,
+          "start": 12,
+          "end": 12,
+          "explanation": "O mandamento de honrar os pais fundamenta a crítica de Jesus à tradição empregada para descuidar deles."
+        },
+        {
+          "book_id": 23,
+          "chapter": 29,
+          "start": 13,
+          "end": 14,
+          "explanation": "Jesus cita o diagnóstico profético de Isaías sobre a adoração de lábios sem a correspondente integridade do coração."
+        },
+        {
+          "book_id": 40,
+          "chapter": 10,
+          "start": 5,
+          "end": 8,
+          "explanation": "A missão inicialmente dirigida às ovelhas perdidas de Israel explica a prioridade histórica mencionada diante da mulher cananeia."
+        },
+        {
+          "book_id": 1,
+          "chapter": 12,
+          "start": 1,
+          "end": 3,
+          "explanation": "A promessa abraâmica contempla bênção para os povos da terra, oferecendo um horizonte para entender a misericórdia que ultrapassa fronteiras."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o ambiente literário e social do capítulo."
+        }
+      ],
+      "reflection": "A honestidade de coração requerida por Jesus conduz a atos de cuidado, inclusive por quem está fora de nossos círculos habituais.",
+      "tension": "A prioridade da missão a Israel e a cura da filha cananeia coexistem no relato. Não se deve eliminar a tensão pela hostilidade aos judeus nem pela exclusão dos gentios.",
+      "learning": "A fé reconhece a autoridade e a misericórdia de Jesus, e a obediência avalia costumes à luz da justiça e do amor revelados na Escritura.",
+      "applications": [
+        "Examine uma prática religiosa que possa servir de desculpa para negligenciar alguém sob sua responsabilidade.",
+        "Procure ajuda apropriada para uma necessidade concreta e acolha com dignidade pessoas de outra origem.",
+        "Sirva uma refeição ou participe de ação solidária sem fazer da ajuda condição para adesão religiosa."
+      ],
+      "prayer": "Jesus, purifica nossas intenções, ensina-nos a honrar tua Palavra e a acolher o próximo com verdade. Dá-nos confiança em tua misericórdia e discernimento para cuidar de quem necessita. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "40:15",
+        "edition": "ONBV",
+        "thesis": "Jesus confronta a religiosidade sem integridade e manifesta a compaixão do Messias de Israel que alcança pessoas além de suas fronteiras.",
+        "summary": "Uma discussão sobre as mãos revela o problema de tradições que sobrepõem regras humanas ao mandamento de Deus. Jesus explica que as intenções e os atos do coração contaminam a pessoa. Depois encontra uma mulher cananeia que confia em sua misericórdia. Sua filha é curada, e o retorno à Galileia apresenta novas curas e a alimentação de uma grande multidão.",
+        "reading_method": "Compare a acusação inicial, o ensino dirigido ao povo e aos discípulos e as ações de misericórdia posteriores. Observe quem fala, quais necessidades aparecem e como cada episódio termina.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 9,
+            "title": "A tradição examinada",
+            "explanation": "O conflito sobre o costume ritual é aprofundado na denúncia de regras usadas para anular a responsabilidade devida aos pais."
+          },
+          {
+            "start": 10,
+            "end": 20,
+            "title": "O coração e a pureza",
+            "explanation": "Jesus ensina que a corrupção moral procede das intenções interiores e das ações que delas resultam, não da omissão da cerimônia."
+          },
+          {
+            "start": 21,
+            "end": 28,
+            "title": "A fé além da fronteira",
+            "explanation": "A mulher suplica ao Messias de Israel, responde à imagem do pão e recebe a cura de sua filha."
+          },
+          {
+            "start": 29,
+            "end": 31,
+            "title": "Cuidado que suscita louvor",
+            "explanation": "As pessoas trazem enfermos a Jesus e a multidão louva o Deus de Israel diante das curas."
+          },
+          {
+            "start": 32,
+            "end": 39,
+            "title": "O alimento compartilhado",
+            "explanation": "Jesus responde à fome da multidão com compaixão, ação de graças e participação dos discípulos no serviço."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 6,
+            "insight": "Jesus explicita que o problema é o uso de uma tradição para anular o mandamento de Deus."
+          },
+          {
+            "verse": 19,
+            "insight": "A lista de males interiormente concebidos indica a natureza ética da contaminação discutida."
+          },
+          {
+            "verse": 24,
+            "insight": "A prioridade da missão a Israel é declarada antes da resposta de fé da mulher."
+          },
+          {
+            "verse": 28,
+            "insight": "O desfecho valoriza a fé da mulher e registra a cura imediata de sua filha."
+          },
+          {
+            "verse": 32,
+            "insight": "O relato atribui a iniciativa da alimentação à preocupação de Jesus com as condições físicas das pessoas."
+          }
+        ],
+        "biblical_theology": "Os profetas confrontaram a distância entre o culto e a justiça, e Jesus aplica essa tradição profética à responsabilidade concreta de honrar os pais. Ele cumpre a missão messiânica a Israel sem impedir que a misericórdia alcance quem vem de outros povos. A promessa a Abraão oferece o horizonte de bênção para as nações; a alimentação da multidão confirma o caráter compassivo do Reino.",
+        "doctrines": [
+          {
+            "title": "Integridade do coração",
+            "verse": 19,
+            "teaching": "A corrupção moral inclui intenções e ações; a graça transforma a vida interior e chama a uma obediência verdadeira.",
+            "limit": "Pensamentos intrusivos involuntários não equivalem a decisões deliberadas de ferir alguém."
+          },
+          {
+            "title": "Graça e fé",
+            "verse": 28,
+            "teaching": "A mulher manifesta confiança persistente na autoridade e misericórdia de Jesus e recebe sua resposta favorável.",
+            "limit": "O sinal não constitui garantia automática de cura por determinada intensidade de fé."
+          },
+          {
+            "title": "Compaixão do Reino",
+            "verse": 32,
+            "teaching": "A compaixão do Senhor considera o corpo e a necessidade material, e envolve os discípulos no cuidado concreto.",
+            "limit": "A provisão narrada não justifica promessa de abundância econômica permanente."
+          }
+        ],
+        "interpretive_care": "Jesus critica interlocutores determinados em um debate judaico, não o povo judeu como um todo. A linguagem difícil do encontro com a mulher deve ser lida com a prioridade da missão e seu desfecho, jamais como permissão de insulto étnico. Pureza ritual não significa higiene; a passagem não dispensa cuidado sanitário. Honrar os pais não exige aceitar abuso. Curas não substituem tratamento nem autorizam culpar quem continua enfermo.",
+        "questions": [
+          "Onde a prática religiosa pode encobrir uma responsabilidade concreta com o próximo?",
+          "Como entender a prioridade de Israel neste relato sem apagar a fé da mulher cananeia ou promover hostilidade étnica?",
+          "Que necessidade material Jesus percebe e como envolve os discípulos em seu cuidado?"
+        ],
+        "exercise": "Escolha uma situação em que você possa alinhar uma convicção de fé com o cuidado concreto de alguém. Registre uma ação possível e uma forma de respeitar a dignidade da pessoa.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Fariseus e mestres da lei de Jerusalém procuram Jesus.",
+            "interpretation": "A procedência dos interlocutores situa uma discussão sobre autoridade religiosa dentro da vida de Israel.",
+            "limit": "Não representa toda a comunidade judaica."
+          },
+          {
+            "verse": 2,
+            "observation": "A pergunta acusa os discípulos de descumprirem uma lavagem cerimonial.",
+            "interpretation": "A controvérsia envolve o costume transmitido, e não uma discussão primária sobre prevenção sanitária.",
+            "limit": "Lavar as mãos por higiene continua importante."
+          },
+          {
+            "verse": 3,
+            "observation": "Jesus devolve a pergunta confrontando tradição e mandamento divino.",
+            "interpretation": "A autoridade de uma prática recebida precisa ser avaliada pelo que Deus ordena, especialmente quando ambas entram em conflito.",
+            "limit": "Não declara toda tradição inerentemente má."
+          },
+          {
+            "verse": 4,
+            "observation": "Jesus invoca a lei sobre honra aos pais e sua sanção.",
+            "interpretation": "A seriedade do mandamento no contexto da aliança fundamenta a denúncia do abandono de responsabilidades familiares.",
+            "limit": "A sanção antiga não autoriza punição privada atual."
+          },
+          {
+            "verse": 5,
+            "observation": "A regra apresentada permite destinar como oferta o auxílio devido aos pais.",
+            "interpretation": "Uma declaração religiosa pode funcionar como justificativa para escapar de uma obrigação ética concreta.",
+            "limit": "Não condena toda oferta voluntária ao Senhor."
+          },
+          {
+            "verse": 6,
+            "observation": "Jesus denuncia a anulação da ordem divina por regra humana.",
+            "interpretation": "O critério de avaliação é a fidelidade ao mandamento, não a antiguidade nem a reputação da prática.",
+            "limit": "Não conclui que normas comunitárias sejam sempre ilegítimas."
+          },
+          {
+            "verse": 7,
+            "observation": "Jesus chama os interlocutores de hipócritas e invoca Isaías.",
+            "interpretation": "A crítica profética revela a contradição entre a aparência religiosa e a prática efetiva dos que anulam a ordem divina.",
+            "limit": "Não autoriza generalizar a acusação a um povo."
+          },
+          {
+            "verse": 8,
+            "observation": "A citação contrapõe honra verbal e distância do coração.",
+            "interpretation": "A expressão pública de devoção perde integridade quando dissociada da disposição que orienta a vida perante Deus.",
+            "limit": "Não despreza a oração pronunciada em palavras."
+          },
+          {
+            "verse": 9,
+            "observation": "A adoração vã é ligada a ensinamentos humanos elevados a regra.",
+            "interpretation": "Isaías evidencia que a instrução religiosa pode ocultar desobediência quando substitui a vontade divina por convenções.",
+            "limit": "Não proíbe todo ensino elaborado por pessoas."
+          },
+          {
+            "verse": 10,
+            "observation": "Jesus chama o povo e pede atenção e entendimento.",
+            "interpretation": "A discussão deixa de ser apenas entre especialistas e se torna ensino acessível à comunidade de ouvintes.",
+            "limit": "Entender não equivale a aceitar sem discernimento."
+          },
+          {
+            "verse": 11,
+            "observation": "O ensino contrasta o que entra e o que sai da boca.",
+            "interpretation": "No contexto do rito discutido, Jesus desloca a questão da contaminação para aquilo que procede moralmente da pessoa.",
+            "limit": "Não ensina que toda ingestão seja fisicamente segura."
+          },
+          {
+            "verse": 12,
+            "observation": "Os discípulos informam que os fariseus se ofenderam.",
+            "interpretation": "A reação registra o custo de confrontar convicções religiosas, mesmo quando a crítica busca restituir a autoridade divina.",
+            "limit": "Ofender alguém não prova por si só estar certo."
+          },
+          {
+            "verse": 13,
+            "observation": "Jesus usa a imagem da planta não plantada pelo Pai.",
+            "interpretation": "A metáfora comunica o limite daquilo que pretende autoridade sem corresponder à obra e ao propósito do Pai.",
+            "limit": "Não autoriza arrancar ou perseguir pessoas literalmente."
+          },
+          {
+            "verse": 14,
+            "observation": "A imagem dos guias cegos alerta para a queda conjunta.",
+            "interpretation": "O ensino orienta a não seguir liderança espiritualmente desorientada, pois critérios equivocados podem prejudicar líderes e seguidores.",
+            "limit": "Não associa deficiência visual real a falha moral."
+          },
+          {
+            "verse": 15,
+            "observation": "Pedro pede explicação sobre a afirmação a respeito da contaminação.",
+            "interpretation": "A pergunta evidencia que o ensino precisa ser compreendido e não simplesmente repetido sem esclarecer seu sentido.",
+            "limit": "Pedir explicação não é sinônimo de incredulidade."
+          },
+          {
+            "verse": 16,
+            "observation": "Jesus questiona a compreensão de seus discípulos.",
+            "interpretation": "A resposta introduz uma explicação pedagógica que desafia a lentidão do discernimento sem abandonar os aprendizes.",
+            "limit": "Não justifica humilhar quem tem dificuldade de aprender."
+          },
+          {
+            "verse": 17,
+            "observation": "Jesus recorda o percurso fisiológico do alimento.",
+            "interpretation": "A referência ao corpo distingue o processo de digestão da questão espiritual que está sendo debatida.",
+            "limit": "Não constitui instrução médica nem regra de dieta."
+          },
+          {
+            "verse": 18,
+            "observation": "As palavras procedem do coração e podem contaminar quem as fala.",
+            "interpretation": "O ensino vincula responsabilidade pelas palavras às intenções e disposições que lhes dão origem.",
+            "limit": "Nem toda expressão de sofrimento é fala corrupta."
+          },
+          {
+            "verse": 19,
+            "observation": "A lista de males inclui crimes, enganos e imoralidades.",
+            "interpretation": "Jesus identifica o centro interior da deliberação como raiz de atos que lesam a pessoa e seus semelhantes.",
+            "limit": "Não equipara sofrimento involuntário a todos esses atos."
+          },
+          {
+            "verse": 20,
+            "observation": "Jesus conclui que omitir a lavagem ritual não é contaminação espiritual.",
+            "interpretation": "O argumento retorna ao início: a pureza moral não pode ser substituída pela observância de um costume cerimonial.",
+            "limit": "Não é oposição à higiene pessoal."
+          },
+          {
+            "verse": 21,
+            "observation": "Jesus se dirige à região de Tiro e Sidom.",
+            "interpretation": "A mudança geográfica prepara um encontro em contexto não central à missão entre os israelitas.",
+            "limit": "Não determina a rota exata percorrida."
+          },
+          {
+            "verse": 22,
+            "observation": "Uma mulher cananeia suplica ao Filho de Davi pela filha atormentada.",
+            "interpretation": "A narrativa reúne a identificação da mulher com outra origem e sua confiança na autoridade messiânica de Jesus.",
+            "limit": "Não identifica todo sofrimento psíquico como possessão."
+          },
+          {
+            "verse": 23,
+            "observation": "Jesus inicialmente silencia e os discípulos pedem seu afastamento.",
+            "interpretation": "O contraste entre a súplica e a reação dos discípulos intensifica a tensão narrativa que será resolvida pela resposta de Jesus.",
+            "limit": "Não sabemos pelo texto todos os motivos do silêncio."
+          },
+          {
+            "verse": 24,
+            "observation": "Jesus declara a missão às ovelhas perdidas de Israel.",
+            "interpretation": "A prioridade histórica de seu ministério preserva a fidelidade às promessas feitas a Israel e contextualiza o encontro.",
+            "limit": "Não significa ausência definitiva de graça para outros povos."
+          },
+          {
+            "verse": 25,
+            "observation": "A mulher se ajoelha e renova a súplica por socorro.",
+            "interpretation": "Sua ação expressa confiança na autoridade de Jesus apesar da dificuldade que o diálogo apresenta.",
+            "limit": "O gesto físico não é fórmula obrigatória para receber ajuda."
+          },
+          {
+            "verse": 26,
+            "observation": "Jesus emprega a comparação entre o pão das crianças e os cães.",
+            "interpretation": "A imagem do alimento situa a tensão entre a prioridade da missão e o pedido da mulher, a ser esclarecida pelo desfecho.",
+            "limit": "Não concede licença para tratar outros povos como inferiores."
+          },
+          {
+            "verse": 27,
+            "observation": "A mulher responde com a imagem das migalhas da mesa.",
+            "interpretation": "Ela reconhece a lógica da prioridade expressa por Jesus sem desistir de confiar na extensão de sua misericórdia.",
+            "limit": "Não sugere que humilhação seja requisito para obter socorro."
+          },
+          {
+            "verse": 28,
+            "observation": "Jesus reconhece sua fé e a filha é curada imediatamente.",
+            "interpretation": "O desfecho inclui a mulher de outra origem na experiência da misericórdia messiânica, sem negar a missão a Israel.",
+            "limit": "Não promete cura imediata a todo pedido semelhante."
+          },
+          {
+            "verse": 29,
+            "observation": "Jesus volta ao mar da Galileia e se senta num monte.",
+            "interpretation": "O deslocamento encerra a cena com a mulher cananeia e abre uma cena de acolhimento das necessidades de uma multidão.",
+            "limit": "O texto não nomeia o monte."
+          },
+          {
+            "verse": 30,
+            "observation": "A multidão traz pessoas com várias enfermidades e deficiências.",
+            "interpretation": "Jesus recebe quem é colocado a seus pés e o sinal manifesta cuidado diante de necessidades concretas.",
+            "limit": "A dignidade de uma pessoa não depende de obter cura."
+          },
+          {
+            "verse": 31,
+            "observation": "As curas produzem admiração e louvor ao Deus de Israel.",
+            "interpretation": "O efeito narrativo dos sinais é conduzir o povo ao reconhecimento da ação divina, não apenas ao espetáculo.",
+            "limit": "Não identifica a origem étnica de cada pessoa presente."
+          },
+          {
+            "verse": 32,
+            "observation": "Jesus se preocupa com a fome após três dias de convivência.",
+            "interpretation": "A iniciativa demonstra atenção às consequências materiais da espera, unindo o ensino do Reino ao cuidado pelo corpo.",
+            "limit": "Não ordena que as pessoas jejuem três dias."
+          },
+          {
+            "verse": 33,
+            "observation": "Os discípulos questionam onde encontrar alimento no deserto.",
+            "interpretation": "A fala expressa a insuficiência percebida dos recursos e prepara a ação compassiva que não depende dessa avaliação.",
+            "limit": "Dificuldade prática não deve ser rotulada automaticamente como falta de fé."
+          },
+          {
+            "verse": 34,
+            "observation": "Sete pães e alguns peixes são apresentados a Jesus.",
+            "interpretation": "Ele começa pela realidade dos recursos disponíveis e envolve a comunidade de discípulos no cuidado que realizará.",
+            "limit": "Os números não são código para prosperidade."
+          },
+          {
+            "verse": 35,
+            "observation": "Jesus orienta a multidão a sentar-se no chão.",
+            "interpretation": "A ordem organiza os presentes para uma distribuição de alimento que contempla a necessidade comum.",
+            "limit": "Não prescreve formato universal para reuniões cristãs."
+          },
+          {
+            "verse": 36,
+            "observation": "Jesus agradece, divide o alimento e o entrega aos discípulos.",
+            "interpretation": "A ação de graças e a distribuição mostram que a dádiva recebida do Senhor é compartilhada por meio de serviço.",
+            "limit": "O relato não estabelece aqui um rito sacramental obrigatório."
+          },
+          {
+            "verse": 37,
+            "observation": "Todos ficam satisfeitos e ainda sobram sete cestos.",
+            "interpretation": "A abundância real do episódio evidencia que a compaixão de Jesus alcança toda a necessidade de alimento narrada.",
+            "limit": "Não garante sobra material em toda situação de serviço."
+          },
+          {
+            "verse": 38,
+            "observation": "O relato enumera quatro mil homens além de mulheres e crianças.",
+            "interpretation": "A contagem indica a escala do cuidado; o alimento beneficia a comunidade numerosa e não apenas o grupo contabilizado.",
+            "limit": "O número total exato não é informado."
+          },
+          {
+            "verse": 39,
+            "observation": "Jesus despede a multidão e parte de barco para Magadã.",
+            "interpretation": "O encerramento mostra que a provisão aconteceu antes da despedida e que o ministério continua em outra região.",
+            "limit": "Não resolve questões sobre localização exata de Magadã."
+          }
+        ]
+      }
+    }
+  }
+]
