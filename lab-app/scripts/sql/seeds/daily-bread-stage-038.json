@@ -1,0 +1,1380 @@
+[
+  {
+    "book_id": 2,
+    "chapter_number": 21,
+    "study": {
+      "literary_context": {
+        "author": "Êxodo pertence ao Pentateuco, tradicionalmente relacionado a Moisés. O narrador situa estas instruções na palavra do Senhor mediada ao povo.",
+        "audience": "Israel, comunidade que saiu da escravidão egípcia e recebe normas de convivência. A igreja lê esse testemunho em seu contexto, à luz do desenvolvimento da revelação em Cristo.",
+        "genre": "Leis casuísticas e proibições de aliança, formuladas mediante situações hipotéticas e suas consequências.",
+        "setting": "No Sinai, depois da declaração dos mandamentos em Êxodo 20, começam normas para conflitos concretos numa sociedade antiga agrária e patriarcal em que havia escravidão."
+      },
+      "exegesis": {
+        "structure": "1–11: serviço, libertação e garantias familiares desiguais; 12–17: homicídio e delitos graves; 18–27: ferimentos, reparação e proporcionalidade; 28–36: acidentes e negligência.",
+        "terms": [
+          {
+            "term": "Escravo hebreu",
+            "explanation": "Pessoa submetida ao domínio de um senhor; o primeiro caso delimita a duração usual da sujeição, sem abolir a instituição."
+          },
+          {
+            "term": "Resgate",
+            "explanation": "Pagamento admitido em casos determinados de libertação ou composição; o sentido depende do caso, não de uma fórmula geral."
+          },
+          {
+            "term": "Olho por olho",
+            "explanation": "Regra de correspondência do dano no julgamento antigo; limita a escalada da vingança e é retomada por Jesus ao ensinar a não revidar."
+          },
+          {
+            "term": "Negligência",
+            "explanation": "Omissão de cuidado diante de condições perigosas. Os casos dos animais e da cova distinguem o acidente do risco previsível."
+          },
+          {
+            "term": "Refúgio",
+            "explanation": "Lugar previsto para quem matou sem intenção; a distinção do homicídio planejado impede usar o altar como proteção contra responsabilidade."
+          }
+        ]
+      },
+      "theology": "A graça da libertação antecede as normas de aliança, mas a comunidade resgatada continua marcada por estruturas de dominação antigas. O capítulo manda reparar danos e distingue intenção, omissão e gravidade; também preserva desigualdades jurídicas que não devem ser ocultadas. Deuteronômio liga a libertação de servos à memória do Egito; Jesus chama discípulos a superar a vingança, e Paulo apela ao acolhimento do escravizado como irmão em Cristo. A leitura pentecostal arminiana reconhece que a resposta à graça exige arrependimento, justiça e serviço livre, capacitados pelo Espírito. Não se transpõem automaticamente sanções civis da antiga aliança à igreja ou ao Estado moderno.",
+      "connections": [
+        {
+          "book_id": 5,
+          "chapter": 15,
+          "start": 12,
+          "end": 18,
+          "explanation": "A instrução de Deuteronômio amplia a consideração pela saída de servos hebreus com provisão material e remete à memória da escravidão egípcia."
+        },
+        {
+          "book_id": 3,
+          "chapter": 24,
+          "start": 17,
+          "end": 22,
+          "explanation": "Levítico retoma a correspondência entre dano e pena e expressa a aplicação da mesma lei ao estrangeiro e ao natural da terra."
+        },
+        {
+          "book_id": 40,
+          "chapter": 5,
+          "start": 38,
+          "end": 42,
+          "explanation": "Jesus menciona a regra de correspondência e orienta seu discípulo a renunciar à revanche pessoal; isso não obriga a vítima a permanecer exposta ao perigo."
+        },
+        {
+          "book_id": 57,
+          "chapter": 1,
+          "start": 15,
+          "end": 17,
+          "explanation": "Paulo pede que Filemom acolha Onésimo como irmão amado, em Cristo, e com a mesma acolhida que concederia ao apóstolo; a passagem desafia a redução do próximo à condição social."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: o comentário histórico do antigo Oriente Próximo pode ajudar a distinguir legislação de aliança, servidão e compensações antigas, sem justificar relações de exploração."
+        }
+      ],
+      "reflection": "A justiça aparece em decisões ordinárias: socorrer quem ferimos, responsabilizar-nos por riscos previsíveis e rejeitar a transformação de pessoas em propriedade. A memória da libertação não elimina automaticamente as estruturas de injustiça de uma sociedade. O povo de Deus deve reconhecer essas tensões e responder ao Evangelho com amor que protege, em vez de repetir mecanicamente antigos arranjos.",
+      "tension": "Como reconhecer os limites impostos a determinadas violências sem confundi-los com justiça plena? A leitura precisa distinguir o que o código regula, as desigualdades que nele permanecem e o chamado bíblico a amar o próximo. A diferença entre os tratamentos de homens, mulheres e escravizados é real e não deve ser espiritualizada para evitar perguntas difíceis.",
+      "learning": "O dever de reparar acompanha a fé; a gravidade da culpa inclui intenção, dano e omissões previsíveis. A lei antiga não constitui autorização de domínio sobre outras pessoas. Em Cristo, a justiça deve respeitar a dignidade de todos e o amor rejeita vingança e abuso.",
+      "applications": [
+        "Identifique um risco sob sua responsabilidade e tome medida concreta para eliminá-lo, sem esperar que alguém sofra dano.",
+        "Se causou um prejuízo, procure ajuda competente e busque reparação com segurança, respeitando o direito de quem foi lesado.",
+        "Diante de exploração ou abuso, priorize a segurança da vítima, a busca de auxílio e a responsabilização adequada; não imponha reconciliação imediata."
+      ],
+      "prayer": "Senhor, obrigado por te revelares como Libertador. Que teu Espírito nos conduza à justiça, ao cuidado e à responsabilidade. Dá-nos coragem para proteger quem está vulnerável, reparar os males que causamos e abandonar toda forma de dominação. Em nome de Jesus, amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:21",
+        "edition": "ONBV",
+        "thesis": "As normas da antiga aliança regulam danos e conflitos sociais, revelando a necessidade de justiça proporcional e também os limites de proteções desiguais.",
+        "summary": "Após os mandamentos do capítulo 20, a instrução trata das condições de servidão, dos vínculos familiares e das garantias para a mulher submetida a casamento. Em seguida, distingue homicídio intencional e não planejado, enumera delitos graves e disciplina a reparação por ferimentos. A regra de proporcionalidade aparece entre casos de violência, e a parte final distingue acidentes de negligência conhecida. A legislação mantém desigualdades que a interpretação cristã precisa enfrentar honestamente.",
+        "reading_method": "Leia cada caso junto de sua consequência e observe quando uma mudança de condição modifica a sanção. Compare as regras da pessoa livre e da escravizada e identifique o que é protegido e o que fica desprotegido. Só depois relacione o capítulo com Deuteronômio 15, o ensino de Jesus e o apelo de Paulo em Filemom.",
+        "movements": [
+          {
+            "title": "Servidão e família",
+            "start": 1,
+            "end": 11,
+            "explanation": "A libertação é prevista em certos casos, mas a condição de mulheres e filhos mostra o caráter desigual do sistema."
+          },
+          {
+            "title": "Vida e delitos graves",
+            "start": 12,
+            "end": 17,
+            "explanation": "O texto distingue intenção homicida, refúgio legítimo e violações familiares ou captura criminosa."
+          },
+          {
+            "title": "Lesões e restituição",
+            "start": 18,
+            "end": 27,
+            "explanation": "A responsabilidade por ferimentos inclui compensação, correspondência do dano e libertação em casos de lesão a escravizados."
+          },
+          {
+            "title": "Perigos e negligência",
+            "start": 28,
+            "end": 36,
+            "explanation": "A previsão de um perigo eleva a obrigação do responsável; a reparação varia conforme conhecimento e dano."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "A libertação no sétimo ano é sem custo para o escravizado hebreu, mas o capítulo não abole a instituição."
+          },
+          {
+            "verse": 11,
+            "insight": "A falta de sustento, roupa e direitos conjugais permite saída sem pagamento, proteção parcial numa estrutura desigual."
+          },
+          {
+            "verse": 16,
+            "insight": "Rapto para venda recebe sanção extrema e não pode ser usado para justificar outras formas de domínio."
+          },
+          {
+            "verse": 19,
+            "insight": "Ainda que haja recuperação, permanece dever de reparação por tempo perdido e restabelecimento."
+          },
+          {
+            "verse": 29,
+            "insight": "A responsabilidade aumenta quando o responsável já conhecia o perigo e não o conteve."
+          }
+        ],
+        "biblical_theology": "Deuteronômio 15 relaciona liberdade e provisão à experiência de Israel no Egito; a redenção da comunidade fundamenta sua memória ética. Levítico 24 reafirma proporcionalidade. Mateus 5 chama o discípulo a abandonar a vingança pessoal e Filemom 1 apresenta a fraternidade em Cristo como motivo para uma acolhida radicalmente distinta. Esses textos não transformam cada disposição civil antiga em ordem eclesiástica; a justiça cristã discerne o tratamento digno do próximo à luz da pessoa e obra de Cristo.",
+        "doctrines": [
+          {
+            "title": "Redenção e dignidade",
+            "verse": 2,
+            "teaching": "O resgate divino de Israel fundamenta a responsabilidade de não reproduzir a opressão; a fraternidade em Cristo confronta a redução de pessoas a bens.",
+            "limit": "Não confundir regulação histórica da servidão com aprovação moral da escravidão."
+          },
+          {
+            "title": "Justiça e responsabilidade",
+            "verse": 19,
+            "teaching": "A responsabilidade pelo próximo persiste quando há recuperação; a reparação é concreta e abrange as consequências sofridas pela pessoa ferida.",
+            "limit": "Não transformar perdão em dispensa de responsabilização, cuidado médico ou restituição."
+          },
+          {
+            "title": "Proporcionalidade e não vingança",
+            "verse": 24,
+            "teaching": "O julgamento antigo estabelece correspondência de dano e sanção; Jesus ensina que o discípulo não deve tomar a revanche nas próprias mãos.",
+            "limit": "Não usar o texto para autorizar mutilação, agressão ou exposição de vítimas a riscos."
+          },
+          {
+            "title": "Ética da prevenção",
+            "verse": 29,
+            "teaching": "Quem conhece um perigo e tem meios de contê-lo responde também pelo dano que sua omissão permite; cuidar do próximo inclui prevenir sofrimento.",
+            "limit": "Não presumir culpa automaticamente sem avaliar as circunstâncias e responsabilidades específicas."
+          }
+        ],
+        "interpretive_care": "A legislação antiga contempla escravidão, desigualdade de gênero e sanções severas. Reconheça essas diferenças sem minimizá-las nem assumir que o texto endossa sua reprodução. Sobre 21:22–23, traduções e tradições discutem o sentido do parto e a abrangência do dano; não imponha resposta bioética isolada a partir de uma única tradução. O ensino de Jesus contra a revanche não ordena tolerar agressões ou silenciar denúncias; segurança das vítimas e justiça responsável são prioritárias.",
+        "questions": [
+          "O que muda no julgamento quando o dono sabe do risco e escolhe não agir?",
+          "Quais proteções e desigualdades aparecem nas leis de servidão e como evitar sua legitimação contemporânea?",
+          "Como distinguir reparação justa, perdão e renúncia à vingança sem abandonar a segurança de quem sofreu violência?"
+        ],
+        "exercise": "Escolha um dos casos de risco ou reparação e identifique agente responsável, pessoa afetada e prejuízo. Proponha uma atitude contemporânea segura de prevenção ou restituição, sem copiar a sanção antiga nem dispensar auxílio especializado.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Deus anuncia as normas que Moisés deve expor à comunidade.",
+            "interpretation": "A instrução do Sinai passa dos mandamentos gerais à resolução de situações concretas de conflito e responsabilidade.",
+            "limit": "Não identificar leis civis atuais com o código antigo."
+          },
+          {
+            "verse": 2,
+            "observation": "O escravo hebreu tem um período de seis anos de serviço e é libertado no sétimo sem pagamento.",
+            "interpretation": "A norma limita a duração de uma sujeição econômica e reconhece uma forma de saída que não depende de comprar novamente a liberdade.",
+            "limit": "Não transformar essa limitação em aprovação da escravidão."
+          },
+          {
+            "verse": 3,
+            "observation": "A saída do homem considera se ele já tinha esposa quando entrou na condição de escravo.",
+            "interpretation": "A regra protege a unidade familiar preexistente, mas revela que a liberdade individual dentro desse sistema dependia da situação familiar.",
+            "limit": "Não equiparar esse regime a contrato de trabalho moderno."
+          },
+          {
+            "verse": 4,
+            "observation": "Quando o senhor havia dado uma mulher ao escravo, ela e os filhos permaneciam sob seu domínio.",
+            "interpretation": "A liberdade concedida ao homem podia produzir separação familiar e não se estendia automaticamente a todos os envolvidos; essa desigualdade precisa ser reconhecida.",
+            "limit": "Não legitimar posse de pessoas nem separação familiar coercitiva."
+          },
+          {
+            "verse": 5,
+            "observation": "O homem pode declarar que ama sua família e o senhor e não quer partir.",
+            "interpretation": "A escolha diante de alternativas desiguais mostra como os vínculos afetivos e a posição econômica podiam pesar na decisão de permanecer.",
+            "limit": "Não presumir que permanência sob dependência seja consentimento livre."
+          },
+          {
+            "verse": 6,
+            "observation": "A declaração é formalizada perante o tribunal e registrada no corpo do homem mediante furo na orelha.",
+            "interpretation": "A mudança da condição temporária para a permanente recebe um procedimento público; o sinal torna duradouro um vínculo social que o texto regulamenta.",
+            "limit": "Não reproduzir a marca física como rito religioso ou submissão."
+          },
+          {
+            "verse": 7,
+            "observation": "A regra para a filha vendida como escrava é expressamente diferente da regra aplicada aos homens.",
+            "interpretation": "A diferença revela a vulnerabilidade feminina num sistema patriarcal; as garantias seguintes devem ser lidas dentro dessa assimetria real.",
+            "limit": "Não justificar compra, venda ou casamento forçado de mulheres."
+          },
+          {
+            "verse": 8,
+            "observation": "Se o dono rejeitar a mulher destinada ao casamento, a regra permite resgate e proíbe vendê-la a estrangeiros.",
+            "interpretation": "A ruptura da expectativa criada pelo comprador é reconhecida como deslealdade e não lhe dá liberdade ilimitada para negociar a mulher.",
+            "limit": "Não confundir proteção parcial com reconhecimento pleno de autonomia."
+          },
+          {
+            "verse": 9,
+            "observation": "A mulher destinada ao filho do senhor deve receber tratamento de filha.",
+            "interpretation": "A instrução procura limitar a redução da mulher a objeto de troca ao impor uma obrigação familiar ao comprador.",
+            "limit": "Não apresentar casamento arranjado coercitivo como modelo cristão."
+          },
+          {
+            "verse": 10,
+            "observation": "A primeira mulher não pode perder sustento, vestuário nem direitos conjugais pela entrada de outra.",
+            "interpretation": "O texto procura preservar os compromissos materiais e conjugais já assumidos diante de uma situação de poliginia conhecida naquela sociedade.",
+            "limit": "Não usar direitos conjugais como autorização para violência sexual."
+          },
+          {
+            "verse": 11,
+            "observation": "A falta das três garantias permite que a mulher saia sem pagar pela liberdade.",
+            "interpretation": "A consequência prática do descumprimento é pôr fim à sujeição; o responsável não pode lucrar pela própria deslealdade.",
+            "limit": "Não restringir a proteção contemporânea de vítimas a essas condições."
+          },
+          {
+            "verse": 12,
+            "observation": "A agressão que resulta em morte é tratada com a máxima sanção.",
+            "interpretation": "A lei afirma a gravidade de tirar a vida humana e contrasta essa hipótese com as distinções de intenção introduzidas nos versos seguintes.",
+            "limit": "Não aplicar por conta própria pena de morte ou retaliação."
+          },
+          {
+            "verse": 13,
+            "observation": "A morte não intencional admite um lugar de refúgio distinto do tratamento do homicídio premeditado.",
+            "interpretation": "A linguagem da providência divina acompanha uma distinção jurídica entre intenção e acontecimento não planejado; o refúgio impede vingança imediata.",
+            "limit": "Não deduzir fatalismo nem negar investigação de negligência."
+          },
+          {
+            "verse": 14,
+            "observation": "O homicídio deliberado não é protegido pelo refúgio junto ao altar.",
+            "interpretation": "A santidade do lugar de culto não serve de escudo para quem planejou matar; religião e responsabilidade não se anulam.",
+            "limit": "Não permitir que instituições religiosas ocultem crimes."
+          },
+          {
+            "verse": 15,
+            "observation": "A agressão contra pai ou mãe é punida severamente.",
+            "interpretation": "Na ordem social da antiga aliança, a integridade dos pais recebe proteção que concretiza a exigência de honrá-los.",
+            "limit": "Não confundir denúncia de abuso parental com agressão ou desonra."
+          },
+          {
+            "verse": 16,
+            "observation": "Sequestrar uma pessoa para vendê-la ou mantê-la em poder próprio recebe pena capital.",
+            "interpretation": "A lei distingue a captura criminosa e condena a transformação violenta de alguém em objeto de lucro ou domínio.",
+            "limit": "Não tirar daí autorização para outras formas de escravidão."
+          },
+          {
+            "verse": 17,
+            "observation": "Amaldiçoar pai ou mãe também aparece entre as violações sujeitas à máxima sanção.",
+            "interpretation": "A gravidade atribuída à palavra hostil indica o peso dos vínculos familiares naquela comunidade jurídica.",
+            "limit": "Não impor silêncio a pessoas que relatam violência familiar."
+          },
+          {
+            "verse": 18,
+            "observation": "A situação examinada passa a uma briga em que uma pessoa fica acamada após sofrer ferimento.",
+            "interpretation": "A extensão da lesão, além da agressão em si, torna-se elemento essencial para avaliar as consequências jurídicas.",
+            "limit": "Não tratar uma briga como motivo para minimizar seus danos."
+          },
+          {
+            "verse": 19,
+            "observation": "A recuperação da vítima muda a pena, mas permanece a obrigação de compensar tempo perdido e ajudar no restabelecimento.",
+            "interpretation": "A absolvição de uma sanção mais grave não elimina o dever concreto de reparar o prejuízo que o agressor provocou.",
+            "limit": "Não substituir atendimento médico e justiça por acordo informal."
+          },
+          {
+            "verse": 20,
+            "observation": "Quem golpeia pessoa escravizada e provoca sua morte deve receber castigo.",
+            "interpretation": "Mesmo numa estrutura que tratava seres humanos como propriedade, a morte causada por agressão recebe sanção explícita, embora a pena não seja especificada aqui.",
+            "limit": "Não converter essa previsão em licença para castigos corporais."
+          },
+          {
+            "verse": 21,
+            "observation": "A sobrevivência por um ou dois dias exclui a condenação do senhor sob a justificativa de propriedade.",
+            "interpretation": "A isenção explicita a desigualdade do regime e mostra um limite moralmente perturbador da proteção conferida à vítima escravizada.",
+            "limit": "Não defender impunidade, propriedade humana ou violência disciplinar."
+          },
+          {
+            "verse": 22,
+            "observation": "A agressão a mulher grávida em uma briga, com parto prematuro sem dano grave, exige indenização sob decisão judicial.",
+            "interpretation": "A consequência alcança quem não participava do conflito; a presença dos juízes restringe a determinação unilateral do pagamento, embora a tradução registre o papel do marido.",
+            "limit": "Não reduzir o valor da gestante à compensação de seu marido."
+          },
+          {
+            "verse": 23,
+            "observation": "A ocorrência de dano grave introduz a regra de vida por vida.",
+            "interpretation": "A sanção passa a expressar correspondência com a gravidade do dano, em continuidade com o caso anterior; a redação suscita discussão sobre seus referentes.",
+            "limit": "Não usar este verso sozinho para resolver todas as questões de bioética."
+          },
+          {
+            "verse": 24,
+            "observation": "O texto enumera olhos, dentes, mãos e pés na regra de correspondência.",
+            "interpretation": "A proporcionalidade dá uma medida ao julgamento e impede que uma lesão seja respondida com vingança sem limite.",
+            "limit": "Não reproduzir mutilações ou revidar pessoalmente."
+          },
+          {
+            "verse": 25,
+            "observation": "Queimaduras, ferimentos e golpes completam a enumeração da regra.",
+            "interpretation": "A variedade dos exemplos aplica a correspondência também a lesões não fatais, exigindo atenção concreta ao dano corporal.",
+            "limit": "Não considerar violência um meio cristão de acertar contas."
+          },
+          {
+            "verse": 26,
+            "observation": "O senhor que inutiliza o olho de pessoa escravizada deve libertá-la.",
+            "interpretation": "Uma lesão permanente à pessoa submetida tem consequência econômica e jurídica para quem a domina: perda de sua autoridade sobre ela.",
+            "limit": "Não considerar liberdade uma indenização suficiente para abuso hoje."
+          },
+          {
+            "verse": 27,
+            "observation": "Quebrar violentamente o dente de pessoa escravizada também exige sua libertação.",
+            "interpretation": "O segundo exemplo impede limitar a proteção ao caso de cegueira e torna explícita a consequência da violência praticada pelo senhor.",
+            "limit": "Não admitir agressões menores como aceitáveis."
+          },
+          {
+            "verse": 28,
+            "observation": "A morte humana provocada por boi sem histórico mencionado leva à morte do animal, mas não à condenação do dono.",
+            "interpretation": "O caso distingue acidente não previsto de omissão diante de perigo conhecido, sem fazer o proprietário responder automaticamente pela pena máxima.",
+            "limit": "Não adotar procedimentos antigos de sanção como direito atual."
+          },
+          {
+            "verse": 29,
+            "observation": "Se o dono conhecia a agressividade do animal e não o reteve, a pena alcança também o proprietário.",
+            "interpretation": "Conhecer a ameaça e deixar de preveni-la transforma a omissão em grave responsabilidade quando outra pessoa morre.",
+            "limit": "Não presumir culpa sem verificar conhecimento, nexo e fatos."
+          },
+          {
+            "verse": 30,
+            "observation": "Se houver opção pelo resgate, o dono culpado pode pagar o valor exigido para salvar a própria vida.",
+            "interpretation": "A previsão abre uma possibilidade de composição dentro do julgamento, não apaga a negligência, nem torna automática a reversão da sanção.",
+            "limit": "Não comprar impunidade ou pressionar vítimas a aceitar acordos."
+          },
+          {
+            "verse": 31,
+            "observation": "O julgamento também se aplica quando a vítima é menino ou menina.",
+            "interpretation": "A proteção expressa da criança impede desconsiderar uma morte apenas por causa da idade ou do sexo da vítima.",
+            "limit": "Não relativizar a segurança infantil em ambientes religiosos."
+          },
+          {
+            "verse": 32,
+            "observation": "Para a morte de pessoa escravizada, o valor fica fixado em trinta moedas dadas ao dono e o animal é morto.",
+            "interpretation": "O contraste com a regra anterior mostra que a ordem antiga avaliava a perda conforme a condição social e dirigia a indenização ao proprietário.",
+            "limit": "Não atribuir preço menor à vida de alguém por sua posição."
+          },
+          {
+            "verse": 33,
+            "observation": "Deixar aberta uma escavação da qual resulta a morte de animal alheio gera responsabilidade.",
+            "interpretation": "A obrigação nasce de um perigo criado ou não corrigido, mesmo sem intenção de provocar o prejuízo.",
+            "limit": "Não deixar riscos conhecidos sem sinalização e prevenção."
+          },
+          {
+            "verse": 34,
+            "observation": "O responsável pela cova deve ressarcir o dono e recebe o animal morto.",
+            "interpretation": "O julgamento distribui o custo e o bem remanescente para que a perda não recaia exclusivamente sobre a vítima do descuido.",
+            "limit": "Não confundir modelo antigo de restituição com cálculo legal atual."
+          },
+          {
+            "verse": 35,
+            "observation": "Quando um boi mata outro, repartem-se o valor do animal vivo vendido e o valor do morto.",
+            "interpretation": "Sem indicação de agressividade anterior conhecida, o caso prevê partilha da perda em vez de responsabilização integral de um só dono.",
+            "limit": "Não usar essa divisão para excluir deveres modernos de reparação."
+          },
+          {
+            "verse": 36,
+            "observation": "Se o boi tinha histórico de chifrar e não foi mantido preso, o dono deve entregar um boi vivo e ficar com o morto.",
+            "interpretation": "A diferença final confirma que o conhecimento do risco aumenta a responsabilidade de quem podia agir preventivamente e não o fez.",
+            "limit": "Não usar a ignorância voluntária para escapar de responsabilidade."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 2,
+    "chapter_number": 22,
+    "study": {
+      "literary_context": {
+        "author": "Êxodo integra o Pentateuco, tradicionalmente associado a Moisés. O narrador situa as instruções na palavra de Deus entregue ao povo por meio de Moisés.",
+        "audience": "Israel libertado do Egito, que recebe disposições para a vida comum. A igreja lê essas leis no horizonte da antiga aliança e de seu cumprimento em Cristo.",
+        "genre": "Instruções da aliança: casos jurídicos condicionais, mandamentos sociais e exigências cultuais.",
+        "setting": "No Sinai, após o Decálogo e as normas de Êxodo 21, o Senhor regula reparação de danos, conflitos de propriedade, cuidado dos vulneráveis e consagração."
+      },
+      "exegesis": {
+        "structure": "1–15: restituição, responsabilidade e prova; 16–17: sedução e obrigações matrimoniais; 18–20: sanções cultuais e sexuais; 21–27: proteção de pessoas vulneráveis; 28–31: reverência e consagração.",
+        "terms": [
+          {
+            "term": "Restituir",
+            "explanation": "Reparar a perda sofrida pelo próximo; os valores variam conforme os casos e a natureza do dano."
+          },
+          {
+            "term": "Tribunal",
+            "explanation": "A ONBV traduz a instância em que se examinam as disputas acerca dos bens. A linguagem do texto envolve a ordem jurídica da aliança."
+          },
+          {
+            "term": "Dote",
+            "explanation": "Nesta tradução, o preço ligado ao casamento, devido pelo homem no caso descrito. Não equivale a comprar consentimento nem pessoa."
+          },
+          {
+            "term": "Penhor",
+            "explanation": "Garantia oferecida na relação de crédito. O uso da garantia não deve retirar do pobre aquilo de que necessita para viver."
+          },
+          {
+            "term": "Consagração",
+            "explanation": "Separação para o Senhor, expressa nas ofertas, primogênitos e normas alimentares da comunidade de Israel."
+          }
+        ]
+      },
+      "theology": "A graça da libertação já realizada fundamenta a justiça requerida de Israel. O Senhor chama seu povo a reconhecer danos, proteger os vulneráveis e não transformar propriedade ou poder em instrumento de exploração. O histórico sistema legal do Sinai contém sanções e relações sociais antigas que não se transpõem automaticamente à igreja ou à sociedade atual. A fidelidade ao Senhor não legitima coerção religiosa, escravidão ou violência privada. Jesus acolhe Zaqueu e a salvação manifesta fruto concreto em sua disposição de restituir; Tiago insiste no cuidado dos desamparados. Na leitura pentecostal arminiana, o Espírito Santo capacita a resposta responsável da fé: confessar o pecado, reparar o mal e cultivar misericórdia, sem fazer da reparação um preço de compra da salvação.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 19,
+          "start": 33,
+          "end": 34,
+          "explanation": "Levítico reafirma o cuidado com o estrangeiro, fundamenta-o na memória do Egito e explicita o amor ao próximo estrangeiro."
+        },
+        {
+          "book_id": 5,
+          "chapter": 24,
+          "start": 17,
+          "end": 22,
+          "explanation": "Deuteronômio amplia o cuidado de estrangeiros, órfãos e viúvas ao estabelecer proteção jurídica e acesso a alimentos."
+        },
+        {
+          "book_id": 42,
+          "chapter": 19,
+          "start": 5,
+          "end": 10,
+          "explanation": "O encontro de Jesus com Zaqueu associa salvação e frutos de arrependimento, entre eles a reparação voluntária de extorsões."
+        },
+        {
+          "book_id": 59,
+          "chapter": 1,
+          "start": 26,
+          "end": 27,
+          "explanation": "Tiago relaciona a religião aceitável diante do Pai ao cuidado de órfãos e viúvas, à integridade da fala e à fidelidade."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: o comentário histórico pode ajudar a contextualizar propriedade, garantias e sanções do antigo Oriente Próximo."
+        }
+      ],
+      "reflection": "O prejuízo invisível ao poderoso pode significar a sobrevivência do fraco. O capítulo chama a examinar nossas atitudes em acordos, empréstimos, julgamentos e relações. A fé não pode servir para disfarçar dano ou exploração; a misericórdia leva à verdade e à reparação segura.",
+      "tension": "Como ouvir a exigência divina de justiça sem apagar os aspectos difíceis do regime jurídico antigo? Como proteger quem sofreu dano sem usar a reparação como instrumento de humilhação ou violência? O discernimento cristão preserva a seriedade do texto e o horizonte da nova aliança.",
+      "learning": "A liberdade recebida de Deus deve se traduzir em responsabilidade pelos danos causados e cuidado concreto de quem sofre. A santidade envolve relações econômicas justas, não apenas atos religiosos.",
+      "applications": [
+        "Revise um acordo ou compromisso em que outra pessoa pode ter sofrido perda; procure reparar o dano de modo justo e seguro.",
+        "Identifique um modo responsável de apoiar quem sofre desamparo, sem expor sua identidade ou exigir reciprocidade.",
+        "Antes de tomar uma decisão envolvendo uma suspeita, verifique a evidência e respeite o direito de resposta."
+      ],
+      "prayer": "Senhor misericordioso, ensina-nos a reparar o mal que causamos e a ouvir o clamor dos vulneráveis. Que teu Espírito nos conduza em verdade, justiça e cuidado. Livra-nos da exploração e do impulso de exercer vingança em teu nome. Em Jesus, amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:22",
+        "edition": "ONBV",
+        "thesis": "A santidade da aliança exige justiça verificável, reparação do dano e misericórdia nas relações, especialmente com quem tem menos poder.",
+        "summary": "A instrução do Senhor regula furtos, danos, guarda e empréstimos, fazendo distinções importantes entre os casos. As leis sobre sedução e penalidades cultuais refletem a estrutura histórica da antiga aliança. A proteção de estrangeiros, viúvas, órfãos e necessitados tem fundamento na memória da libertação e na misericórdia divina. As normas finais relacionam consagração, linguagem, ofertas e alimentação.",
+        "reading_method": "Leia primeiro os casos de restituição, distinguindo ato, dano, prova e responsabilidade. Depois observe a mudança das sanções para os mandamentos destinados aos vulneráveis. Relacione tudo à memória do Egito e leia as exigências cultuais dentro do contexto da antiga aliança.",
+        "movements": [
+          {
+            "title": "Danos e responsabilidade",
+            "start": 1,
+            "end": 6,
+            "explanation": "A resposta ao furto e a outros danos distingue situações e protege o próximo, exigindo reparação."
+          },
+          {
+            "title": "Guarda e empréstimos",
+            "start": 7,
+            "end": 15,
+            "explanation": "A apuração por tribunal, juramento e evidência objetiva distingue as responsabilidades assumidas em cada caso."
+          },
+          {
+            "title": "Matrimônio e sanções",
+            "start": 16,
+            "end": 20,
+            "explanation": "As leis refletem estruturas jurídicas e religiosas históricas cuja transposição punitiva não é autorizada à igreja."
+          },
+          {
+            "title": "Misericórdia social",
+            "start": 21,
+            "end": 27,
+            "explanation": "A memória da vulnerabilidade e a misericórdia do Senhor limitam a exploração de estrangeiros, famílias e necessitados."
+          },
+          {
+            "title": "Vida consagrada",
+            "start": 28,
+            "end": 31,
+            "explanation": "Linguagem, ofertas e alimentação expressam a consagração do povo no regime histórico da aliança."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "As proporções de restituição distinguem os prejuízos em vez de formular uma penalidade única."
+          },
+          {
+            "verse": 9,
+            "insight": "A submissão de ambas as partes ao tribunal restringe soluções arbitrárias de disputas."
+          },
+          {
+            "verse": 21,
+            "insight": "A própria experiência histórica de Israel fundamenta a rejeição da exploração do estrangeiro."
+          },
+          {
+            "verse": 27,
+            "insight": "A misericórdia do Senhor é apresentada expressamente como razão para limitar a retenção da garantia."
+          },
+          {
+            "verse": 31,
+            "insight": "As normas de alimentação aparecem vinculadas à identidade consagrada do povo."
+          }
+        ],
+        "biblical_theology": "Levítico 19 retoma a memória do Egito e amplia a obrigação de amor pelo estrangeiro. Deuteronômio 24 conecta justiça e acesso aos meios de subsistência. Em Lucas 19 o encontro de Zaqueu com Jesus se traduz em disposição de reparar extorsões e repartir recursos. Tiago 1 insiste que a fé se manifesta na integridade e no cuidado de viúvas e órfãos. A graça conduz a uma perseverança ética real; não compra o favor divino.",
+        "doctrines": [
+          {
+            "title": "Justiça reparadora",
+            "verse": 5,
+            "teaching": "A fidelidade ao Senhor alcança o cuidado com os recursos e a responsabilidade por danos causados à subsistência do outro.",
+            "limit": "Não impor proporções antigas sem discernir fatos, leis e proteção da vítima."
+          },
+          {
+            "title": "Fidelidade ao Senhor",
+            "verse": 20,
+            "teaching": "A antiga aliança estabelece exclusividade de culto ao Senhor e sanções próprias de Israel diante da idolatria.",
+            "limit": "Não aplicar sanções capitais antigas nem perseguir pessoas de outras crenças."
+          },
+          {
+            "title": "Misericórdia divina",
+            "verse": 27,
+            "teaching": "O Senhor responde ao clamor do necessitado e estabelece que o poder econômico do credor não pode ignorar suas necessidades vitais.",
+            "limit": "Não usar misericórdia para impor dependência, humilhação ou silêncio."
+          },
+          {
+            "title": "Santificação",
+            "verse": 31,
+            "teaching": "A identidade de povo consagrado envolve hábitos concretos. A igreja discerne suas aplicações à luz de Cristo e da nova aliança.",
+            "limit": "Não fazer de normas alimentares históricas um requisito de salvação."
+          }
+        ],
+        "interpretive_care": "Não minimizar a servidão por dívida, a assimetria matrimonial e as penas capitais do texto. Elas pertencem ao regime jurídico histórico de Israel, não constituem mandados cristãos contemporâneos para coerção. Nenhuma obrigação matrimonial substitui consentimento livre. Suspeitas de abuso exigem proteção e encaminhamento responsável, não ocultação. As leis de culto não autorizam intolerância.",
+        "questions": [
+          "Que diferença existe entre assumir o dano causado e apenas reconhecer verbalmente que houve erro?",
+          "Como a memória da antiga vulnerabilidade de Israel confronta nossa maneira de tratar estrangeiros e necessitados?",
+          "Quais limites a misericórdia divina impõe ao exercício legítimo de direitos sobre bens e dívidas?"
+        ],
+        "exercise": "Releia os casos 1–15 e os mandamentos 21–27. Identifique uma situação cotidiana em que pode prevenir ou reparar um dano e uma ação concreta de cuidado com pessoa vulnerável. Planeje ambas sem divulgar informação pessoal nem impor obrigações à pessoa atendida.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O roubo seguido de venda ou abate exige restituição multiplicada, diferente conforme o animal.",
+            "interpretation": "A compensação reconhece que a perda de um animal produtivo ou de subsistência pode exceder seu simples valor imediato.",
+            "limit": "Não impor hoje automaticamente os mesmos múltiplos."
+          },
+          {
+            "verse": 2,
+            "observation": "O caso prevê que a morte de um ladrão durante a invasão da casa não recebe condenação por homicídio, em contraste com o verso seguinte.",
+            "interpretation": "A situação de perigo e incerteza recebe tratamento jurídico próprio na legislação de Israel, como mostra o contraste do verso seguinte.",
+            "limit": "Não transformar a norma antiga em autorização para matar."
+          },
+          {
+            "verse": 3,
+            "observation": "Durante o dia a morte é responsabilizada; o ladrão deve restituir, podendo ser vendido se não puder pagar.",
+            "interpretation": "O texto limita a reação letal e exige reparação, embora a alternativa de servidão por dívida revele uma estrutura social antiga que não deve ser ocultada.",
+            "limit": "Não legitimar escravidão nem execução privada."
+          },
+          {
+            "verse": 4,
+            "observation": "Se o animal roubado ainda estiver vivo quando o ladrão é apanhado, a restituição é dobrada.",
+            "interpretation": "O fato de o bem poder ser recuperado modifica a obrigação em relação ao roubo seguido de abate ou venda.",
+            "limit": "Não confundir reparação com enriquecimento arbitrário."
+          },
+          {
+            "verse": 5,
+            "observation": "Quem permite a entrada de seu animal no campo alheio deve reparar o prejuízo com seus melhores produtos.",
+            "interpretation": "A responsabilidade alcança o controle negligente dos próprios recursos; o sustento do outro merece reparação de qualidade.",
+            "limit": "Não exigir da vítima que suporte sozinha a perda."
+          },
+          {
+            "verse": 6,
+            "observation": "O responsável pelo fogo que destrói propriedade alheia deve restituir integralmente o dano.",
+            "interpretation": "A falta de intenção direta não torna irrelevantes as consequências previsíveis ou efetivas de uma ação sobre terceiros.",
+            "limit": "Não decidir culpa contemporânea sem investigação."
+          },
+          {
+            "verse": 7,
+            "observation": "O depósito de objetos de valor é protegido; se identificado, o ladrão paga o dobro.",
+            "interpretation": "A confiança necessária à vida comunitária requer responsabilizar quem realmente subtraiu o bem.",
+            "limit": "Não presumir culpa do depositário apenas pela perda."
+          },
+          {
+            "verse": 8,
+            "observation": "Se o ladrão não é encontrado, a pessoa que guardava os bens comparece ao tribunal.",
+            "interpretation": "A suspeita precisa ser apurada em instância competente, distinguindo perda real de apropriação desonesta.",
+            "limit": "Não condenar com base em suspeita informal."
+          },
+          {
+            "verse": 9,
+            "observation": "Uma disputa sobre animal, roupa ou objeto perdido é apresentada por ambas as partes ao tribunal.",
+            "interpretation": "A lei busca interromper disputas privadas e atribui ao procedimento de julgamento a identificação de quem deve restituir.",
+            "limit": "Não confundir acusação com prova de culpa."
+          },
+          {
+            "verse": 10,
+            "observation": "A instrução considera morte, ferimento ou desaparecimento de um animal entregue aos cuidados do próximo.",
+            "interpretation": "Nem toda perda resulta de roubo ou fraude; as circunstâncias do depósito são relevantes para determinar responsabilidade.",
+            "limit": "Não responsabilizar indiscriminadamente por qualquer acidente."
+          },
+          {
+            "verse": 11,
+            "observation": "Na ausência de testemunha há juramento solene ao Senhor; o dono aceita a palavra conforme a regra.",
+            "interpretation": "A veracidade perante Deus confere seriedade à responsabilidade quando a prova ordinária é insuficiente no regime da aliança.",
+            "limit": "Não usar juramentos para encobrir mentira ou abuso."
+          },
+          {
+            "verse": 12,
+            "observation": "O furto cometido pela pessoa que devia guardar o animal exige restituição.",
+            "interpretation": "A confiança especial decorrente da guarda torna a apropriação uma quebra de compromisso que requer reparação efetiva.",
+            "limit": "Não substituir reparação por simples aparência de arrependimento."
+          },
+          {
+            "verse": 13,
+            "observation": "Restos do animal despedaçado por fera podem servir de prova e afastar a restituição.",
+            "interpretation": "A evidência material do ocorrido diferencia perda externa de apropriação indevida, protegendo os envolvidos contra acusações arbitrárias.",
+            "limit": "Não excluir a necessidade de apurar fatos em outros casos."
+          },
+          {
+            "verse": 14,
+            "observation": "O animal emprestado que sofre dano na ausência do proprietário deve ser compensado.",
+            "interpretation": "Quem utiliza gratuitamente algo do outro assume responsabilidade particular por sua guarda nas condições definidas pelo texto.",
+            "limit": "Não aplicar a regra sem considerar contratos e fatos atuais."
+          },
+          {
+            "verse": 15,
+            "observation": "A presença do dono ou o aluguel do animal modifica o dever de restituição.",
+            "interpretation": "A distribuição do risco leva em conta a supervisão do proprietário e o acordo econômico; as situações não recebem tratamento uniforme.",
+            "limit": "Não usar a norma como dispensa geral de responsabilidade."
+          },
+          {
+            "verse": 16,
+            "observation": "A sedução de moça virgem não comprometida implica obrigação de pagar o dote e casar.",
+            "interpretation": "O texto associa o ato a consequências materiais e matrimoniais em uma sociedade patriarcal antiga, não o reduzindo ao desejo do homem.",
+            "limit": "Não impor casamento, comprar consentimento ou encobrir abuso."
+          },
+          {
+            "verse": 17,
+            "observation": "Se o pai recusa o casamento, a obrigação econômica do sedutor permanece.",
+            "interpretation": "A recusa prevista mostra que a relação sexual não produz automaticamente casamento; a sanção financeira não depende de sua realização.",
+            "limit": "Não substituir autonomia da mulher pela vontade de terceiros."
+          },
+          {
+            "verse": 18,
+            "observation": "O texto determina sanção letal contra feiticeiras na ordem religiosa da antiga aliança.",
+            "interpretation": "A fidelidade exclusiva a Deus é tratada com extrema seriedade no Israel da aliança; a igreja não recebeu a missão de executar tal pena.",
+            "limit": "Não justificar perseguição, linchamento ou intolerância religiosa."
+          },
+          {
+            "verse": 19,
+            "observation": "A relação sexual com animal recebe sanção de morte na legislação israelita.",
+            "interpretation": "A norma delimita o comportamento sexual na comunidade consagrada e apresenta a gravidade da transgressão no antigo sistema penal.",
+            "limit": "Não transpor a sanção em violência ou iniciativa privada."
+          },
+          {
+            "verse": 20,
+            "observation": "Sacrifício a outros deuses recebe sentença de destruição no regime da aliança.",
+            "interpretation": "O texto segue o princípio do Decálogo de fidelidade ao Senhor, expresso aqui como sanção da comunidade histórica de Israel.",
+            "limit": "Não autorizar hostilidade contra outras crenças."
+          },
+          {
+            "verse": 21,
+            "observation": "Estrangeiros não devem sofrer maus-tratos ou exploração; Israel deve recordar sua própria condição no Egito.",
+            "interpretation": "A experiência anterior de vulnerabilidade fundamenta a obrigação de reconhecer e proteger a dignidade de quem vem de fora.",
+            "limit": "Não usar origem nacional para inferiorizar pessoas."
+          },
+          {
+            "verse": 22,
+            "observation": "O Senhor proíbe maltratar viúvas e órfãos sem estabelecer exceções neste verso.",
+            "interpretation": "A vulnerabilidade decorrente da falta de suporte familiar exige atenção especial da comunidade, não aproveitamento da dependência.",
+            "limit": "Não confundir cuidado com controle paternalista."
+          },
+          {
+            "verse": 23,
+            "observation": "Deus afirma que atenderá ao clamor dos oprimidos se forem maltratados.",
+            "interpretation": "A injustiça contra quem tem pouco poder não permanece invisível ao Senhor; sua atenção contraria a segurança dos exploradores.",
+            "limit": "Não culpabilizar quem sofre por ainda aguardar justiça."
+          },
+          {
+            "verse": 24,
+            "observation": "O próprio Senhor anuncia sua ira e juízo letal contra os agressores, com suas famílias também atingidas.",
+            "interpretation": "A linguagem severa retrata a justiça divina contra o abuso e a reversão da condição que os fortes impuseram aos fracos.",
+            "limit": "Não tomar vingança em nome de Deus."
+          },
+          {
+            "verse": 25,
+            "observation": "O empréstimo ao necessitado do próprio povo não admite cobrança de juros.",
+            "interpretation": "A necessidade de sobrevivência não deve tornar-se oportunidade de enriquecimento do credor; a relação econômica tem dimensão moral.",
+            "limit": "Não tratar todo crédito moderno como situação idêntica."
+          },
+          {
+            "verse": 26,
+            "observation": "A capa tomada em garantia deve voltar ao devedor antes do pôr do sol.",
+            "interpretation": "Mesmo uma garantia de dívida possui limite: o direito patrimonial não deve privar o pobre de um bem necessário para a noite.",
+            "limit": "Não justificar retenção de recursos de sobrevivência."
+          },
+          {
+            "verse": 27,
+            "observation": "Deus explica a necessidade vital da capa e afirma que ouvirá o clamor por ser misericordioso.",
+            "interpretation": "A misericórdia divina fundamenta o limite imposto ao credor, pois o sofrimento concreto do devedor importa mais que a vantagem econômica.",
+            "limit": "Não usar a pobreza para humilhar a pessoa."
+          },
+          {
+            "verse": 28,
+            "observation": "A blasfêmia contra Deus e a maldição de autoridade do povo são proibidas.",
+            "interpretation": "A fala também participa da vida ordenada da aliança, expressando reverência e responsabilidade nas relações comunitárias.",
+            "limit": "Não silenciar denúncia legítima ou crítica responsável."
+          },
+          {
+            "verse": 29,
+            "observation": "O povo deve oferecer sem demora os produtos da colheita e consagrar o primeiro filho.",
+            "interpretation": "A provisão e a continuidade da família são reconhecidas como pertencentes ao Senhor, na consagração regulada pela própria Lei.",
+            "limit": "Não ler a consagração do filho como licença para sacrifício humano."
+          },
+          {
+            "verse": 30,
+            "observation": "A primeira cria permanece sete dias junto da mãe e é entregue ao Senhor no oitavo.",
+            "interpretation": "O tempo determinado regula a oferta dos primogênitos dos rebanhos e integra a prática de consagração à vida cotidiana.",
+            "limit": "Não impor este rito animal como obrigação cristã."
+          },
+          {
+            "verse": 31,
+            "observation": "O povo consagrado deve abster-se de carne de animal despedaçado e entregá-la aos cães.",
+            "interpretation": "A identidade santa de Israel se expressa também em distinções alimentares estabelecidas para a comunidade da antiga aliança.",
+            "limit": "Não desqualificar outras culturas por hábitos alimentares."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 38,
+    "study": {
+      "literary_context": {
+        "author": "O título atribui a petição a Davi; a ocasião histórica específica não é indicada.",
+        "audience": "A comunidade de fé aprende a orar com sinceridade diante do sofrimento, da culpa e do isolamento.",
+        "genre": "Lamento individual penitencial com petições ao Senhor.",
+        "setting": "O poeta descreve dores físicas e emocionais, afastamento dos próximos e inimizade, sem identificar um diagnóstico médico ou episódio histórico."
+      },
+      "exegesis": {
+        "structure": "1–8: Dor e culpa; 9–14: Exposição e isolamento; 15–20: Espera, confissão e hostilidade; 21–22: Petição final.",
+        "terms": [
+          {
+            "term": "Disciplina",
+            "explanation": "No salmo, a dor é interpretada pelo próprio orante à luz de sua culpa diante de Deus; não é uma regra causal para toda doença."
+          },
+          {
+            "term": "Fardo",
+            "explanation": "A figura do peso torna perceptível a experiência da culpa que excede as forças do orante."
+          },
+          {
+            "term": "Confissão",
+            "explanation": "Reconhecimento da própria responsabilidade diante de Deus, distinguindo-a da acusação injusta dos inimigos."
+          },
+          {
+            "term": "Salvador",
+            "explanation": "Vocativo final que entrega o pedido de socorro ao Senhor, sua única esperança última."
+          }
+        ]
+      },
+      "theology": "O salmista não esconde sua culpa nem sua dor diante do Senhor. Sua confissão é resposta à graça que permite retornar a Deus. A fé pode coexistir com sofrimento persistente e não se reduz a uma emoção de segurança. O testemunho bíblico mais amplo rejeita transformar o vínculo pessoal entre culpa e sofrimento narrado aqui em diagnóstico universal.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 32,
+          "start": 1,
+          "end": 5,
+          "explanation": "Outro salmo descreve o peso do silêncio e a abertura da confissão, apresentando o perdão como dádiva."
+        },
+        {
+          "book_id": 18,
+          "chapter": 2,
+          "start": 7,
+          "end": 10,
+          "explanation": "Jó sofre enfermidade grave e não renuncia a Deus; seu caso impede deduzir culpa pessoal específica a partir da doença."
+        },
+        {
+          "book_id": 43,
+          "chapter": 9,
+          "start": 1,
+          "end": 3,
+          "explanation": "Jesus recusa a alternativa que imputava a cegueira daquele homem ao pecado pessoal ou dos pais."
+        },
+        {
+          "book_id": 59,
+          "chapter": 5,
+          "start": 13,
+          "end": 16,
+          "explanation": "Tiago reúne oração, cuidado comunitário e confissão, sem autorizar a acusação automática da pessoa enferma."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar as imagens e o ambiente da passagem."
+        }
+      ],
+      "reflection": "Podemos nomear nossas falhas com honestidade e pedir auxílio para a dor, sem aceitar falsas acusações. O salmista permanece voltado a Deus mesmo quando não consegue responder aos inimigos.",
+      "tension": "O orante assume culpa própria, mas também sofre hostilidade imerecida. Nem todo sofrimento sinaliza culpa pessoal, e reconhecer um erro não justifica o mal que outros praticam contra nós.",
+      "learning": "A oração penitencial une responsabilidade, esperança e pedido de misericórdia; a comunidade pode acompanhar a pessoa aflita sem fabricar explicações para sua dor.",
+      "applications": [
+        "Reconheça diante de Deus uma falha concreta que lhe cabe reparar, sem assumir culpas de terceiros.",
+        "Procure companhia e auxílio profissional quando a dor física ou emocional o exigir.",
+        "Acompanhe alguém enfermo com escuta e oração, sem tentar explicar sua doença por pecados ocultos."
+      ],
+      "prayer": "Senhor misericordioso, ajuda-nos a reconhecer nossa responsabilidade sem desesperar. Acolhe nossas dores, dá-nos coragem para procurar ajuda e ensina-nos a acompanhar os que sofrem. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:38",
+        "edition": "ONBV",
+        "thesis": "O lamento penitencial leva culpa, dor e abandono sofrido ao Senhor, cuja misericórdia permanece a esperança do orante.",
+        "summary": "O poeta começa pedindo que a disciplina não seja aplicada no furor. Descreve a culpa como peso que lhe excede as forças, bem como feridas, debilidade e solidão. O afastamento dos próximos agrava a ameaça de inimigos. Em vez de atribuir-lhes a última palavra, o orante aguarda Deus, reconhece sua culpa e denuncia a hostilidade sem razão. O poema termina sem narrar a cura, mas reiterando o pedido de socorro.",
+        "reading_method": "Observe como o poema alterna imagens corporais, reconhecimento moral, silêncio diante dos adversários e invocações ao Senhor. Distinga a experiência do poeta de afirmações universais sobre enfermidade.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 8,
+            "title": "Dor e culpa",
+            "explanation": "O orante interpreta sua angústia presente como disciplina e descreve seu peso em imagens físicas."
+          },
+          {
+            "start": 9,
+            "end": 14,
+            "title": "Exposição e solidão",
+            "explanation": "Deus conhece a interioridade do orante enquanto próximos se afastam e adversários ameaçam sua vida."
+          },
+          {
+            "start": 15,
+            "end": 20,
+            "title": "Espera e confissão",
+            "explanation": "A confiança em Deus acompanha o reconhecimento da culpa e a denúncia da hostilidade imerecida."
+          },
+          {
+            "start": 21,
+            "end": 22,
+            "title": "Petição final",
+            "explanation": "Sem narrar a solução da crise, o poeta pede a proximidade e o socorro do Senhor."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "A imagem do fardo expressa a incapacidade do orante de suportar o peso da culpa."
+          },
+          {
+            "verse": 9,
+            "insight": "A linguagem do suspiro revela que Deus conhece mais do que o orante consegue dizer."
+          },
+          {
+            "verse": 18,
+            "insight": "A confissão da culpa não elimina o reconhecimento de agressões injustas no verso seguinte."
+          },
+          {
+            "verse": 22,
+            "insight": "A última petição identifica o Senhor como Salvador sem narrar ainda o desfecho da aflição."
+          }
+        ],
+        "biblical_theology": "A oração de arrependimento encontra seu horizonte na fidelidade do Deus que acolhe a confissão. A Escritura inteira distingue a culpa real de falsas imputações. Em Cristo, a esperança de redenção não depende do alívio imediato de toda enfermidade.",
+        "doctrines": [
+          {
+            "title": "Arrependimento",
+            "verse": 18,
+            "teaching": "O reconhecimento de culpa é sincero e acompanhado de tristeza que volta o orante ao Senhor.",
+            "limit": "Não exige assumir pecados que não foram cometidos pela pessoa."
+          },
+          {
+            "title": "Esperança",
+            "verse": 15,
+            "teaching": "A fé dirige o pedido e a espera ao Senhor mesmo antes da resposta desejada.",
+            "limit": "Não fixa prazo de cura ou determina a maneira como virá o socorro."
+          }
+        ],
+        "interpretive_care": "Não use a linguagem da disciplina para diagnosticar doenças ou estigmatizar pessoas enfermas. A culpa confessada é do próprio poeta; as agressões dos inimigos continuam injustas. O silêncio em face de hostilidade não proíbe buscar proteção, acolhimento ou tratamento.",
+        "questions": [
+          "Como distinguir arrependimento de acusações injustas que destroem a dignidade?",
+          "O que muda quando reconhecemos que Deus conhece também nossos suspiros?",
+          "Como uma comunidade pode responder ao sofrimento sem repetir o afastamento descrito no salmo?"
+        ],
+        "exercise": "Leia os versículos 9, 15 e 18–22; escreva uma oração que nomeie uma dor, uma responsabilidade real e um pedido concreto de auxílio, sem presumir a causa da doença.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O poeta pede ao Senhor que não o discipline no furor.",
+            "interpretation": "A oração não rejeita toda correção, mas implora misericórdia em meio ao temor do juízo.",
+            "limit": "Não autoriza disciplina humana abusiva."
+          },
+          {
+            "verse": 2,
+            "observation": "As flechas e o peso da mão representam uma aflição profunda.",
+            "interpretation": "A metáfora descreve a experiência de estar sob a ação corretiva de Deus, tal como o próprio orante a compreende.",
+            "limit": "Não transfira essa interpretação a todo sofrimento alheio."
+          },
+          {
+            "verse": 3,
+            "observation": "O salmista relaciona sua enfermidade à ira e ao pecado que reconhece.",
+            "interpretation": "Ele interpreta sua situação particular em termos de ruptura moral e necessidade de reconciliação; a Escritura não generaliza essa causa.",
+            "limit": "Não diagnostica culpa de outra pessoa por sua enfermidade."
+          },
+          {
+            "verse": 4,
+            "observation": "Os pecados são figurados como uma carga insuportável.",
+            "interpretation": "A imagem revela a experiência da consciência que não consegue resolver sozinha o peso de sua própria culpa.",
+            "limit": "Não é convite à autopunição."
+          },
+          {
+            "verse": 5,
+            "observation": "O poeta descreve feridas inflamadas e sua própria falta de juízo.",
+            "interpretation": "A linguagem une consequências percebidas no corpo ao reconhecimento de uma conduta insensata.",
+            "limit": "O poema não oferece classificação médica."
+          },
+          {
+            "verse": 6,
+            "observation": "A postura curvada e o luto ocupam todo o dia.",
+            "interpretation": "O abatimento se projeta na forma de caminhar e existir; a dor não é reduzida a pensamento abstrato.",
+            "limit": "Não condena o luto prolongado."
+          },
+          {
+            "verse": 7,
+            "observation": "A ardência nas costelas acompanha uma sensação generalizada de doença.",
+            "interpretation": "O sofrimento corporal recebe lugar na oração; não se exige que a fé ignore a dimensão física.",
+            "limit": "Não substitui avaliação de saúde."
+          },
+          {
+            "verse": 8,
+            "observation": "Fraqueza, gemidos e medo aparecem juntos na descrição.",
+            "interpretation": "A fragilidade emocional pode ser nomeada diante de Deus sem fingir uma segurança que o poeta não possui.",
+            "limit": "O medo não constitui prova de incredulidade."
+          },
+          {
+            "verse": 9,
+            "observation": "O orante coloca seus anseios e suspiros diante do Senhor.",
+            "interpretation": "A proximidade de Deus é confessada mesmo quando faltam palavras articuladas para expressar a angústia.",
+            "limit": "Não exige uma fórmula verbal de oração."
+          },
+          {
+            "verse": 10,
+            "observation": "O coração acelerado, a perda de forças e de visão são mencionados.",
+            "interpretation": "A crise atinge capacidades básicas e torna o orante dependente de auxílio, não de uma aparência de vigor.",
+            "limit": "Sintomas assim merecem cuidado e não mera censura."
+          },
+          {
+            "verse": 11,
+            "observation": "Amigos, parentes e vizinhos se afastam em razão da doença.",
+            "interpretation": "A solidão social aprofunda a aflição e mostra a importância de um cuidado comunitário responsável.",
+            "limit": "Não prescreve negligenciar medidas sanitárias."
+          },
+          {
+            "verse": 12,
+            "observation": "Os inimigos planejam sua morte e divulgam mentiras.",
+            "interpretation": "A fragilidade do orante não legitima a exploração praticada por adversários que buscam destruí-lo.",
+            "limit": "A culpa própria não torna a agressão justa."
+          },
+          {
+            "verse": 13,
+            "observation": "Ele se compara a alguém que não ouve nem fala.",
+            "interpretation": "A imagem representa a ausência de resposta à hostilidade, deslocando a defesa final para Deus.",
+            "limit": "Não impõe silêncio a vítimas de violência."
+          },
+          {
+            "verse": 14,
+            "observation": "O poeta não responde verbalmente às ameaças recebidas.",
+            "interpretation": "A reação descrita recusa a escalada verbal naquela circunstância, sem converter o silêncio em lei geral.",
+            "limit": "É legítimo denunciar ameaças e pedir proteção."
+          },
+          {
+            "verse": 15,
+            "observation": "O orante espera no Senhor e aguarda sua resposta.",
+            "interpretation": "A confiança se exprime no ato de dirigir a expectativa a Deus antes de conhecer o desfecho.",
+            "limit": "Não garante resposta no prazo desejado."
+          },
+          {
+            "verse": 16,
+            "observation": "Ele pede que seus adversários não celebrem sua queda.",
+            "interpretation": "A oração distingue fragilidade pessoal da exploração que outros fazem de seus tropeços.",
+            "limit": "Não exige ocultar erros reais."
+          },
+          {
+            "verse": 17,
+            "observation": "O poeta sente que está prestes a cair e sofre continuamente.",
+            "interpretation": "A persistência da dor não impede a oração; a fraqueza presente convive com a expectativa de socorro.",
+            "limit": "Não desqualifica quem vive dor crônica."
+          },
+          {
+            "verse": 18,
+            "observation": "Ele confessa a própria culpa e sofre por ela.",
+            "interpretation": "O reconhecimento moral assume responsabilidade em vez de negar a realidade de sua ação diante de Deus.",
+            "limit": "Não implica cultivar culpa interminável."
+          },
+          {
+            "verse": 19,
+            "observation": "Os inimigos numerosos o odeiam sem razão, segundo o orante.",
+            "interpretation": "A confissão anterior não significa que toda acusação adversária seja verdadeira ou que toda hostilidade seja merecida.",
+            "limit": "Não transforma oposição em prova automática de inocência."
+          },
+          {
+            "verse": 20,
+            "observation": "O bem praticado encontra resposta hostil de seus adversários.",
+            "interpretation": "O poeta reconhece que escolher o lado justo nem sempre produz aceitação ou segurança social.",
+            "limit": "Não prescreve vingança contra os inimigos."
+          },
+          {
+            "verse": 21,
+            "observation": "Ele suplica que Deus não o abandone nem se afaste.",
+            "interpretation": "A oração final expressa a necessidade de proximidade divina, sem afirmar que Deus tenha de fato abandonado o orante.",
+            "limit": "Não julga quem sente abandono."
+          },
+          {
+            "verse": 22,
+            "observation": "O apelo final chama o Senhor de Salvador e pede socorro urgente.",
+            "interpretation": "A esperança termina voltada ao caráter de Deus, embora o poema não registre ainda a resolução do sofrimento.",
+            "limit": "Não fixa uma cura imediata obrigatória."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 40,
+    "chapter_number": 17,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído a Mateus; o narrador não se identifica neste capítulo.",
+        "audience": "Os leitores são chamados a reconhecer Jesus como Filho amado e a compreender sua missão à luz da paixão e ressurreição.",
+        "genre": "Narrativa evangélica com teofania, diálogos, cura e ensino sobre tributo.",
+        "setting": "Após a confissão de Pedro e o anúncio da paixão, Jesus leva três discípulos a um monte não identificado pelo texto, desce até uma multidão e chega a Cafarnaum."
+      },
+      "exegesis": {
+        "structure": "1–9: Transfiguração; 10–13: Elias e João Batista; 14–21: O menino e a fé; 22–23: Paixão e ressurreição; 24–27: O tributo do templo.",
+        "terms": [
+          {
+            "term": "Transfiguração",
+            "explanation": "Mudança visível da aparência de Jesus diante de três discípulos, acompanhada da voz do Pai."
+          },
+          {
+            "term": "Elias",
+            "explanation": "O profeta esperado é relacionado por Jesus à missão de João Batista, sem sugerir reencarnação."
+          },
+          {
+            "term": "Fé",
+            "explanation": "Confiança em Deus, ilustrada pela semente de mostarda, não força autônoma de realização."
+          },
+          {
+            "term": "Tributo do templo",
+            "explanation": "Contribuição vinculada ao templo judaico, distinta de um imposto civil genérico."
+          }
+        ]
+      },
+      "theology": "A revelação da glória de Jesus confirma a confissão do capítulo anterior, mas a voz do Pai dirige os discípulos à escuta do Filho que anuncia sua morte e ressurreição. A fé recebe a iniciativa graciosa de Deus e responde em dependência. A cura do menino testemunha a autoridade de Cristo; não transforma sintomas em diagnóstico espiritual universal. A liberdade do Filho não impede o cuidado voluntário com o próximo.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 24,
+          "start": 15,
+          "end": 18,
+          "explanation": "A nuvem e a glória no Sinai oferecem contexto para as imagens do monte, sem tornar os dois episódios idênticos."
+        },
+        {
+          "book_id": 39,
+          "chapter": 4,
+          "start": 5,
+          "end": 6,
+          "explanation": "Malaquias anuncia o envio de Elias; Mateus identifica a realização de sua missão na obra de João Batista."
+        },
+        {
+          "book_id": 61,
+          "chapter": 1,
+          "start": 16,
+          "end": 18,
+          "explanation": "A carta remete à majestade de Cristo e à voz ouvida no monte como testemunho apostólico."
+        },
+        {
+          "book_id": 2,
+          "chapter": 30,
+          "start": 11,
+          "end": 16,
+          "explanation": "A contribuição prescrita no censo para o serviço da tenda ajuda a situar a origem bíblica do tributo sagrado, sem equiparar os procedimentos de cada época."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o ambiente literário e social da passagem."
+        }
+      ],
+      "reflection": "A glória contemplada no monte não dispensa a descida para o sofrimento real. O mesmo Jesus que revela sua majestade acolhe a aflição do pai e ensina a dependência humilde.",
+      "tension": "A alegria da visão convive com a tristeza do anúncio da morte. A fé que espera o agir de Deus não controla os resultados; a liberdade do Filho pode se expressar em concessão voluntária.",
+      "learning": "Escutar o Filho significa reconhecer sua glória, acolher sua palavra sobre a cruz e depender dele no serviço ao próximo.",
+      "applications": [
+        "Leia a voz do Pai no contexto do anúncio da paixão e pergunte como escutar Cristo em decisões concretas.",
+        "Ore por pessoas enfermas e incentive acompanhamento médico responsável, sem atribuir sintomas a causas espirituais por conta própria.",
+        "Identifique um direito que você possa exercer com responsabilidade ou renunciar livremente por amor, sem ceder a coerção."
+      ],
+      "prayer": "Pai, ensina-nos a ouvir o Filho amado. Jesus, fortalece nossa fé, sustenta quem sofre e dá-nos sabedoria para buscar ajuda, servir sem orgulho e esperar em tua ressurreição. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "40:17",
+        "edition": "ONBV",
+        "thesis": "A glória do Filho amado confirma sua autoridade, mas a verdadeira escuta inclui a cruz, a ressurreição e a dependência humilde.",
+        "summary": "Jesus revela sua glória a Pedro, Tiago e João no monte. A voz do Pai orienta a escuta do Filho, e a visão só poderá ser anunciada após a ressurreição. Na descida, Jesus esclarece a expectativa de Elias e atende ao pedido de um pai aflito. O ensinamento sobre a fé segue o fracasso dos discípulos, enquanto a nova predição da paixão produz tristeza. Em Cafarnaum, Jesus ensina sobre a liberdade dos filhos e o cuidado de não criar ofensa desnecessária ao pagar o tributo do templo.",
+        "reading_method": "Observe a passagem do monte à multidão, as explicações de Jesus aos discípulos e a associação entre sua glória, sofrimento e ressurreição. Leia a cura como narrativa específica, não diagnóstico médico universal.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 9,
+            "title": "A glória revelada",
+            "explanation": "O Filho é distinguido pela voz do Pai; a revelação será compreendida à luz da ressurreição."
+          },
+          {
+            "start": 10,
+            "end": 13,
+            "title": "Elias e João Batista",
+            "explanation": "A expectativa profética recebe interpretação a partir da missão de João e do sofrimento que aguarda Jesus."
+          },
+          {
+            "start": 14,
+            "end": 21,
+            "title": "O menino e a fé",
+            "explanation": "A autoridade de Cristo contrasta com a insuficiência dos discípulos, chamados à fé dependente."
+          },
+          {
+            "start": 22,
+            "end": 23,
+            "title": "Paixão e ressurreição",
+            "explanation": "Jesus anuncia novamente que sofrimento e morte serão seguidos pela ressurreição."
+          },
+          {
+            "start": 24,
+            "end": 27,
+            "title": "O tributo do templo",
+            "explanation": "A liberdade dos filhos é afirmada sem impedir o pagamento voluntário que evita ofensa."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 5,
+            "insight": "A voz do Pai dirige aos discípulos um chamado expresso para ouvir o Filho amado."
+          },
+          {
+            "verse": 9,
+            "insight": "A ordem de silêncio recebe limite temporal explícito: a ressurreição."
+          },
+          {
+            "verse": 18,
+            "insight": "O narrador atribui a cura específica à autoridade de Jesus sobre o demônio."
+          },
+          {
+            "verse": 23,
+            "insight": "A promessa de ressurreição acompanha o anúncio da morte, embora os discípulos se entristeçam."
+          },
+          {
+            "verse": 27,
+            "insight": "O pagamento é motivado por evitar ofensa, não por negar a liberdade recém-afirmada."
+          }
+        ],
+        "biblical_theology": "A glória do Sinai e a esperança profética encontram no Filho amado seu horizonte cristológico. O testemunho apostólico interpreta a majestade de Jesus juntamente com sua missão salvadora. A fé responde à graça em confiança e oração; a liberdade cristã se manifesta no amor ao próximo.",
+        "doctrines": [
+          {
+            "title": "Cristologia",
+            "verse": 5,
+            "teaching": "O Pai distingue Jesus como seu Filho amado e orienta os discípulos a escutarem sua palavra.",
+            "limit": "A cena não reduz Jesus a um profeta entre outros."
+          },
+          {
+            "title": "Fé e oração",
+            "verse": 20,
+            "teaching": "Jesus chama os discípulos a uma confiança efetiva em Deus, mesmo quando a fé parece pequena.",
+            "limit": "Não oferece fórmula de cura ou promessa de realização de qualquer desejo."
+          },
+          {
+            "title": "Ressurreição",
+            "verse": 23,
+            "teaching": "A morte anunciada não encerra a missão do Filho do Homem; Jesus declara que ressuscitará no terceiro dia.",
+            "limit": "Não evita o reconhecimento da realidade da dor e do luto."
+          }
+        ],
+        "interpretive_care": "O episódio do menino não permite equiparar epilepsia, convulsões ou transtornos mentais à possessão. Não se interrompe cuidado médico por causa do texto. O versículo 21 consta na ONBV, mas não em vários testemunhos manuscritos antigos; a oração permanece ensinada no conjunto bíblico, não como mecanismo de cura.",
+        "questions": [
+          "Como a ordem do Pai para ouvir Jesus esclarece a relação entre glória e sofrimento?",
+          "Como viver uma fé dependente sem tentar controlar os resultados da oração?",
+          "Que diferença existe entre renunciar voluntariamente a um direito e sofrer uma coerção injusta?"
+        ],
+        "exercise": "Leia os versículos 5, 18–20 e 22–23 e escreva três respostas práticas: uma de escuta, outra de cuidado ao próximo e outra de esperança.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus leva Pedro, Tiago e João ao monte seis dias depois.",
+            "interpretation": "A indicação temporal liga a cena à confissão e ao ensino sobre o caminho do Filho do Homem no capítulo anterior.",
+            "limit": "Não identifica geograficamente o monte."
+          },
+          {
+            "verse": 2,
+            "observation": "O rosto e as vestes de Jesus mudam de aparência diante deles.",
+            "interpretation": "A luz comunica a manifestação visível de sua majestade, e não uma mudança de Jesus em outro ser.",
+            "limit": "Não transforma fenômenos luminosos em prova de santidade."
+          },
+          {
+            "verse": 3,
+            "observation": "Moisés e Elias aparecem conversando com Jesus.",
+            "interpretation": "A presença dos dois profetas vincula a revelação à história de Israel, frequentemente associada à Lei e aos Profetas.",
+            "limit": "Não oferece técnica de contato com mortos."
+          },
+          {
+            "verse": 4,
+            "observation": "Pedro propõe construir três abrigos, um para cada figura.",
+            "interpretation": "Ele reage à maravilha do momento propondo uma ação, antes de ouvir a orientação decisiva do Pai.",
+            "limit": "O texto não explica precisamente toda motivação de Pedro."
+          },
+          {
+            "verse": 5,
+            "observation": "A voz na nuvem identifica o Filho amado e manda ouvi-lo.",
+            "interpretation": "O centro da manifestação passa da contemplação à escuta obediente de Jesus, cuja palavra sobre a paixão fora difícil de aceitar.",
+            "limit": "Não subordina a voz de Cristo a experiências subjetivas."
+          },
+          {
+            "verse": 6,
+            "observation": "Os discípulos caem por terra diante da voz e sentem medo.",
+            "interpretation": "A reação manifesta a desproporção entre a percepção humana e a solenidade da revelação divina.",
+            "limit": "Não exige uma manifestação corporal única de toda pessoa."
+          },
+          {
+            "verse": 7,
+            "observation": "Jesus toca os discípulos e os encoraja a levantar sem medo.",
+            "interpretation": "A majestade revelada não impede a proximidade compassiva de Jesus diante da fragilidade dos seus.",
+            "limit": "Não promete que todo temor desapareça instantaneamente."
+          },
+          {
+            "verse": 8,
+            "observation": "Ao levantar os olhos, os discípulos veem apenas Jesus.",
+            "interpretation": "A visão se encerra mantendo o foco no Filho que os acompanhará na descida do monte.",
+            "limit": "Não desvaloriza Moisés e Elias na história bíblica."
+          },
+          {
+            "verse": 9,
+            "observation": "A ordem de silêncio dura até a ressurreição do Filho do Homem.",
+            "interpretation": "A identidade gloriosa de Jesus precisa ser proclamada juntamente com sua morte e vitória sobre ela.",
+            "limit": "Não institui segredo permanente sobre o evangelho."
+          },
+          {
+            "verse": 10,
+            "observation": "Os discípulos perguntam acerca da expectativa de Elias.",
+            "interpretation": "A questão mostra que estão procurando relacionar a experiência recente às promessas ensinadas nas Escrituras.",
+            "limit": "Não condena a investigação de uma interpretação."
+          },
+          {
+            "verse": 11,
+            "observation": "Jesus reconhece a expectativa da missão restauradora de Elias.",
+            "interpretation": "A promessa profética é levada a sério e prepara o esclarecimento sobre sua realização histórica.",
+            "limit": "Não autoriza identificar qualquer líder com Elias."
+          },
+          {
+            "verse": 12,
+            "observation": "Jesus declara que Elias já veio e foi maltratado, como também ocorrerá com ele.",
+            "interpretation": "A rejeição do precursor antecipa o sofrimento do Filho do Homem, vinculando expectativa e realidade da missão.",
+            "limit": "Não generaliza a rejeição ao povo judeu inteiro."
+          },
+          {
+            "verse": 13,
+            "observation": "Os discípulos entendem a referência de Jesus a João Batista.",
+            "interpretation": "O narrador esclarece o sentido do cumprimento profético no ministério do precursor, não em identidade pessoal literal.",
+            "limit": "Não ensina reencarnação."
+          },
+          {
+            "verse": 14,
+            "observation": "A multidão espera e um pai se aproxima de joelhos.",
+            "interpretation": "A descida do monte conduz à necessidade concreta de alguém que busca auxílio diante de uma aflição familiar.",
+            "limit": "Não torna uma postura corporal requisito de atendimento."
+          },
+          {
+            "verse": 15,
+            "observation": "O pai descreve ataques que expõem seu filho a graves perigos.",
+            "interpretation": "A descrição comunica sofrimento e urgência, enquanto sua súplica pede a misericórdia de Jesus.",
+            "limit": "Não permite diagnosticar sintomas modernos como possessão."
+          },
+          {
+            "verse": 16,
+            "observation": "O pai informa que os discípulos não conseguiram curar o menino.",
+            "interpretation": "A dificuldade confronta os discípulos com seu limite e não diminui a necessidade real de quem procura ajuda.",
+            "limit": "Não acusa automaticamente o enfermo ou seu pai."
+          },
+          {
+            "verse": 17,
+            "observation": "Jesus lamenta a incredulidade da geração e pede que tragam o menino.",
+            "interpretation": "A censura coletiva é seguida de uma ação de acolhimento, não de rejeição da pessoa que sofre.",
+            "limit": "Não justifica humilhar famílias enfermas."
+          },
+          {
+            "verse": 18,
+            "observation": "Jesus repreende o demônio e o narrador relata a cura do menino.",
+            "interpretation": "A narrativa atribui a libertação específica à autoridade de Jesus, distinta de um diagnóstico geral para toda enfermidade.",
+            "limit": "Convulsões exigem avaliação médica; não interrompa tratamento."
+          },
+          {
+            "verse": 19,
+            "observation": "Os discípulos perguntam em particular por que haviam fracassado.",
+            "interpretation": "O diálogo cria espaço para aprender a partir de uma insuficiência reconhecida, em vez de ocultá-la.",
+            "limit": "Não nega a possibilidade de fazer perguntas difíceis."
+          },
+          {
+            "verse": 20,
+            "observation": "Jesus contrasta a pequena fé dos discípulos com a imagem da mostarda e do monte.",
+            "interpretation": "A figura apresenta a eficácia da confiança em Deus e a superação de obstáculos, não um poder independente à disposição humana.",
+            "limit": "Não promete satisfazer qualquer desejo."
+          },
+          {
+            "verse": 21,
+            "observation": "A ONBV inclui a orientação sobre oração e jejum neste versículo.",
+            "interpretation": "A frase enfatiza dependência espiritual; a transmissão de Mateus apresenta variantes quanto à presença deste versículo.",
+            "limit": "Não torna jejum obrigatório nem fórmula de cura."
+          },
+          {
+            "verse": 22,
+            "observation": "Na Galileia, Jesus anuncia que será entregue ao poder humano.",
+            "interpretation": "A missão do Filho amado inclui enfrentar a violência anunciada, e não apenas manifestar glória diante dos discípulos.",
+            "limit": "Não legitima entregar outras pessoas ao abuso."
+          },
+          {
+            "verse": 23,
+            "observation": "Jesus anuncia morte e ressurreição no terceiro dia; os discípulos se entristecem.",
+            "interpretation": "A esperança é proclamada antes do acontecimento, embora os ouvintes ainda não compreendam plenamente o caminho da cruz.",
+            "limit": "A tristeza não demonstra ausência de fé."
+          },
+          {
+            "verse": 24,
+            "observation": "Em Cafarnaum, cobradores do tributo do templo perguntam a Pedro sobre Jesus.",
+            "interpretation": "A questão surge no ambiente da obrigação religiosa vinculada ao templo e não em um debate genérico sobre impostos civis.",
+            "limit": "Não define a tributação contemporânea."
+          },
+          {
+            "verse": 25,
+            "observation": "Pedro responde afirmativamente; Jesus lhe propõe uma pergunta sobre o costume dos reis.",
+            "interpretation": "O diálogo introduz a distinção entre os sujeitos ligados ao reino e os demais, preparando o ensino sobre a liberdade.",
+            "limit": "Não se trata de autorizar sonegação."
+          },
+          {
+            "verse": 26,
+            "observation": "Pedro responde que a cobrança recai sobre estrangeiros, e Jesus afirma a liberdade dos cidadãos.",
+            "interpretation": "A comparação ilumina a condição filial de Jesus em relação ao templo, sem converter a imagem em privilégio fiscal geral.",
+            "limit": "Não legitima discriminar estrangeiros."
+          },
+          {
+            "verse": 27,
+            "observation": "Jesus manda Pedro encontrar a moeda e pagar o tributo de ambos para não causar ofensa.",
+            "interpretation": "A instrução mostra que a liberdade pode ser exercida com consideração voluntária pelo próximo e que Deus provê segundo sua vontade.",
+            "limit": "Não promete dinheiro miraculoso para toda obrigação financeira."
+          }
+        ]
+      }
+    }
+  }
+]
