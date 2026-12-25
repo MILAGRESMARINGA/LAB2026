@@ -74,7 +74,9 @@ Encontros completos incluídos nesta versão da biblioteca:
 - [x] Dia 33: Êxodo 11–12, Salmo 33 e Mateus 12 publicados; 133 comentários conferidos na ONBV. Total: 33 dias, 128 capítulos e 3.591 comentários.
 - [x] Dia 34: Êxodo 13–14, Salmo 34 e Mateus 13 publicados; 133 comentários conferidos na ONBV. Total: 34 dias, 132 capítulos e 3.724 comentários.
 - [x] Dia 35: Êxodo 15–16, Salmo 35 e Mateus 14 publicados; 127 comentários conferidos na ONBV. Total: 35 dias, 136 capítulos e 3.851 comentários.
-- [ ] Dia 36: Êxodo 17–18, Salmo 36 e Mateus 15.
+- [x] Dia 36: Êxodo 17–18, Salmo 36 e Mateus 15 publicados; 94 comentários conferidos na ONBV. Total: 36 dias, 140 capítulos e 3.945 comentários.
+- [x] Dia 37: Êxodo 19–20, Salmo 37 e Mateus 16 publicados; 119 comentários conferidos na ONBV. Total: 37 dias, 144 capítulos e 4.064 comentários.
+- [ ] Dia 38: Êxodo 21–22, Salmo 38 e Mateus 17.
 - [ ] Etapas seguintes: avançar pela ordem da Jornada Histórica, mantendo as ferramentas por versículo separadas dos encontros de formação.
 - [ ] Avaliar busca assistida apenas com conteúdo próprio ou material com direitos confirmados; revisão editorial continua obrigatória.
 
