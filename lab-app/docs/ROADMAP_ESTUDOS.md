@@ -86,7 +86,9 @@ Encontros completos incluídos nesta versão da biblioteca:
 - [x] Dia 45: Êxodo 35–36, Salmo 45 e Mateus 24 publicados; 141 comentários conferidos na ONBV. Total: 45 dias, 176 capítulos e 5.023 comentários.
 - [x] Dia 46: Êxodo 37–38, Salmo 46 e Mateus 25 publicados; 117 comentários conferidos na ONBV. Total: 46 dias, 180 capítulos e 5.140 comentários.
 - [x] Dia 47: Êxodo 39–40, Salmo 47 e Mateus 26 publicados; 165 comentários conferidos na ONBV. Total: 47 dias, 184 capítulos e 5.305 comentários. Livro de Êxodo completo.
-- [ ] Dia 48: Levítico 1–2, Salmo 48 e Mateus 27.
+- [x] Dia 48: Levítico 1–2, Salmo 48 e Mateus 27 publicados; 113 comentários conferidos na ONBV. Total: 48 dias, 188 capítulos e 5.418 comentários.
+- [x] Dia 49: Levítico 3–4, Salmo 49 e Mateus 28 publicados; 92 comentários conferidos na ONBV. Total: 49 dias, 192 capítulos e 5.510 comentários. Evangelho de Mateus completo.
+- [ ] Dia 50: Levítico 5–6, Salmo 50 e Marcos 1.
 - [ ] Etapas seguintes: avançar pela ordem da Jornada Histórica, mantendo as ferramentas por versículo separadas dos encontros de formação.
 - [ ] Avaliar busca assistida apenas com conteúdo próprio ou material com direitos confirmados; revisão editorial continua obrigatória.
 
