@@ -1,0 +1,1400 @@
+[
+  {
+    "book_id": 2,
+    "chapter_number": 33,
+    "study": {
+      "literary_context": {
+        "author": "Êxodo integra o Pentateuco, tradicionalmente associado a Moisés. O narrador registra a crise da aliança e os diálogos do Senhor com seu mediador.",
+        "audience": "Israel, povo libertado da opressão do Egito; a igreja recebe esse testemunho como Escritura e o lê respeitando a história de Israel e à luz de Cristo.",
+        "genre": "Narrativa de crise, intercessão e revelação divina, com diálogos e sinais da presença do Senhor.",
+        "setting": "Após a fabricação do bezerro de ouro em Êxodo 32, Israel enfrenta a ameaça de prosseguir sem a presença do Senhor. Moisés intercede e pede conhecer os caminhos e a glória de Deus, preparando a renovação da aliança no capítulo 34."
+      },
+      "exegesis": {
+        "structure": "1–6: promessa e crise; 7–11: a tenda do encontro; 12–17: intercessão pela presença; 18–23: pedido de glória e revelação limitada.",
+        "terms": [
+          {
+            "term": "Presença",
+            "explanation": "A companhia pessoal do Senhor na caminhada de Israel, além da assistência de um mensageiro. Moisés reconhece que essa companhia identifica a comunidade."
+          },
+          {
+            "term": "Intercessão",
+            "explanation": "Moisés apresenta ao Senhor a necessidade do povo e apela ao favor e à relação da aliança. Sua oração não lhe confere poder sobre Deus."
+          },
+          {
+            "term": "Glória",
+            "explanation": "A manifestação divina solicitada por Moisés está ligada à bondade, ao nome e à misericórdia do Senhor. A revelação ocorre dentro dos limites estabelecidos por Deus."
+          },
+          {
+            "term": "Face a face",
+            "explanation": "Expressão de comunicação próxima e direta, conforme o símile da conversa entre amigos no verso 11. O verso 20 distingue essa proximidade de ver plenamente a face divina."
+          }
+        ]
+      },
+      "theology": "Na leitura pentecostal arminiana clássica, Deus toma a iniciativa de revelar-se e conceder graça; a resposta humana é real e responsável, sem mérito salvador ou capacidade de manipular a liberdade divina. A intercessão de Moisés tem eficácia narrativa porque o Senhor responde, não porque sua vontade esteja sujeita a uma técnica. O favor que permite o encontro pertence a Deus. O capítulo seguinte mostra a proclamação de seu caráter; no Novo Testamento, Jesus Cristo revela o Pai e o Espírito conduz os discípulos à transformação. A presença divina não é reduzida à intensidade emocional nem a sinais sensoriais obrigatórios.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 32,
+          "start": 30,
+          "end": 35,
+          "explanation": "A intercessão após o bezerro e a responsabilização do pecado explicam a crise da companhia divina no capítulo 33."
+        },
+        {
+          "book_id": 2,
+          "chapter": 34,
+          "start": 5,
+          "end": 9,
+          "explanation": "O Senhor proclama seu nome e caráter; Moisés volta a pedir que Deus acompanhe Israel, mesmo sendo um povo rebelde."
+        },
+        {
+          "book_id": 43,
+          "chapter": 1,
+          "start": 14,
+          "end": 18,
+          "explanation": "João relaciona a glória do Filho encarnado à graça e verdade e afirma que o Filho revela o Deus que ninguém viu."
+        },
+        {
+          "book_id": 47,
+          "chapter": 3,
+          "start": 16,
+          "end": 18,
+          "explanation": "Paulo emprega a imagem do véu ao falar da transformação dos discípulos à imagem do Senhor pela ação do Espírito."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico sobre as formas de comunicação divina e os lugares de encontro no ambiente do antigo Oriente Próximo."
+        }
+      ],
+      "reflection": "A terra prometida sem a companhia do Senhor não satisfaz Moisés. O capítulo convida a reexaminar nossos objetivos: progresso material, êxito de projetos e até reconhecimento ministerial não substituem comunhão com Deus. Podemos apresentar nossas dúvidas e pedir direção sem cobrar manifestações extraordinárias. Deus é conhecido por sua bondade e misericórdia; a oração e o estudo da Escritura nos ajudam a discernir respostas responsáveis diante de nossas circunstâncias.",
+      "tension": "Como sustentar a confiança na misericórdia divina sem ignorar a gravidade da infidelidade? Como harmonizar proximidade com Deus e reverência diante do mistério que permanece?",
+      "learning": "A presença divina é mais importante que o benefício buscado. A intercessão confia no caráter do Senhor, que se revela livremente e preserva os limites do encontro com o ser humano.",
+      "applications": [
+        "Antes de uma decisão importante, reserve tempo para orar, ler a Escritura e escutar conselhos responsáveis, sem condicionar sua decisão a uma visão extraordinária.",
+        "Reconheça em sua comunidade uma situação que precisa de intercessão e de reparação concreta; ore sem divulgar informações pessoais sem consentimento.",
+        "Reavalie um objetivo pessoal à luz do caráter de Deus e identifique uma atitude de bondade ou fidelidade que possa praticar."
+      ],
+      "prayer": "Senhor, ensina-nos a desejar tua companhia acima dos benefícios que buscamos. Concede discernimento, humildade e disposição para reparar nossas falhas. Que teu Espírito nos conduza a Cristo em fidelidade, confiança e misericórdia. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:33",
+        "edition": "ONBV",
+        "thesis": "A companhia do Senhor dá sentido à jornada do povo, e a intercessão encontra resposta na bondade divina que se revela sem entregar seu mistério ao controle humano.",
+        "summary": "Após a ruptura da aliança, o Senhor reafirma a promessa territorial aos patriarcas, mas declara a gravidade da rebeldia de Israel. Moisés continua a consultar Deus na tenda fora do acampamento e intercede para que sua presença acompanhe a comunidade. Recebida a promessa, pede conhecer a glória divina; Deus revela sua bondade e impede a visão plena de sua face.",
+        "reading_method": "Leia os versos em continuidade com Êxodo 32 e 34. Observe a progressão de promessas, pedidos e respostas; compare as expressões sobre a face divina nos versos 11 e 20–23. Distinga o testemunho histórico das aplicações à oração cristã.",
+        "movements": [
+          {
+            "title": "Promessa em crise",
+            "start": 1,
+            "end": 6,
+            "explanation": "O Senhor reafirma a terra prometida, mas a retirada anunciada de sua companhia provoca lamento."
+          },
+          {
+            "title": "A tenda do encontro",
+            "start": 7,
+            "end": 11,
+            "explanation": "A tenda fora do acampamento reúne comunicação com Moisés e resposta de adoração da comunidade."
+          },
+          {
+            "title": "Intercessão pela presença",
+            "start": 12,
+            "end": 17,
+            "explanation": "Moisés pede conhecer os caminhos do Senhor e insiste que o povo precisa da companhia divina."
+          },
+          {
+            "title": "Glória revelada e velada",
+            "start": 18,
+            "end": 23,
+            "explanation": "Deus responde ao pedido de glória com bondade e misericórdia, preservando os limites humanos."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "A perspectiva de receber a terra não resolve a crise provocada pela rebeldia do povo."
+          },
+          {
+            "verse": 11,
+            "insight": "O símile da amizade qualifica o sentido de face a face como comunicação próxima."
+          },
+          {
+            "verse": 15,
+            "insight": "Moisés não considera a chegada ao destino substituto adequado da presença de Deus."
+          },
+          {
+            "verse": 19,
+            "insight": "O pedido de glória recebe resposta ligada à bondade e à liberdade da misericórdia divina."
+          }
+        ],
+        "biblical_theology": "A aliança ameaçada após o bezerro torna necessária a intercessão pela companhia divina e prepara a renovação narrada em Êxodo 34. Em João 1, o Filho manifesta a glória e revela o Pai; em 2 Coríntios 3, Paulo fala de transformação pela atuação do Espírito. A aproximação cristã a Deus se fundamenta em sua graça e revelação, não numa reprodução das experiências especiais de Moisés nem num desprezo da história de Israel.",
+        "doctrines": [
+          {
+            "title": "Santidade e misericórdia",
+            "verse": 3,
+            "teaching": "A fidelidade do Senhor às promessas não o torna indiferente à rebeldia do povo da aliança.",
+            "limit": "Não converter o juízo histórico em acusação contra judeus ou outras comunidades atuais."
+          },
+          {
+            "title": "Oração e intercessão",
+            "verse": 17,
+            "teaching": "O Senhor responde à súplica de Moisés em um relacionamento real caracterizado pelo favor divino.",
+            "limit": "Não transformar oração em fórmula de imposição da vontade humana."
+          },
+          {
+            "title": "Revelação divina",
+            "verse": 19,
+            "teaching": "Deus revela sua bondade e nome, conservando a liberdade de exercer sua misericórdia.",
+            "limit": "Não formular uma descrição da totalidade da providência divina a partir de um único verso."
+          },
+          {
+            "title": "Limites humanos",
+            "verse": 20,
+            "teaching": "A proximidade concedida por Deus não elimina a distinção entre o Criador e a criatura.",
+            "limit": "Não prometer ou exigir visões como condição de comunhão espiritual."
+          }
+        ],
+        "interpretive_care": "O diálogo próximo no verso 11 não contradiz a impossibilidade da visão plena nos versos 20–23. A tenda precede a instalação do tabernáculo na narrativa. A ameaça de juízo contra Israel pertence à história específica da aliança e jamais fundamenta violência ou antissemitismo. As expressões corporais da revelação não autorizam uma descrição anatômica de Deus; nem a comunhão cristã depende de sensações, imagens ou visões.",
+        "questions": [
+          "Por que Moisés não se satisfaz com a promessa de chegar à terra sem a companhia do Senhor?",
+          "Como o verso 19 ajuda a entender o que Moisés pede quando deseja contemplar a glória divina?",
+          "O que aprendemos ao comparar a comunicação face a face no verso 11 com o limite do verso 20?"
+        ],
+        "exercise": "Leia Êxodo 33:12–23 e 34:5–9 em sequência. Separe os pedidos de Moisés das respostas divinas e anote como elas revelam o caráter do Senhor. Escreva uma oração de intercessão com um compromisso de fidelidade concreto e livre.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor ordena a partida e recorda a promessa aos patriarcas.",
+            "interpretation": "A infidelidade do povo não torna esquecida a promessa feita por Deus aos antepassados.",
+            "limit": "Não transformar a promessa territorial em direito contemporâneo de conquista."
+          },
+          {
+            "verse": 2,
+            "observation": "Um anjo é anunciado adiante do povo; os habitantes da terra são enumerados.",
+            "interpretation": "A linguagem situa a promessa na história de Israel e não na conquista individual de bens.",
+            "limit": "Não usar esses povos históricos como rótulos para adversários atuais."
+          },
+          {
+            "verse": 3,
+            "observation": "A terra é descrita como abundante, mas o Senhor anuncia que não acompanhará a caminhada por causa da rebeldia.",
+            "interpretation": "A ameaça revela que a dádiva da terra não equivale à garantia de comunhão com Deus.",
+            "limit": "Não interpretar todo sofrimento pessoal como consequência de rebeldia."
+          },
+          {
+            "verse": 4,
+            "observation": "A notícia provoca choro e o abandono dos adornos.",
+            "interpretation": "A expressão visível de pesar acompanha a crise do relacionamento da aliança.",
+            "limit": "Não exigir sinais exteriores específicos para provar arrependimento."
+          },
+          {
+            "verse": 5,
+            "observation": "O Senhor ordena a retirada dos adornos enquanto declara a gravidade da rebeldia.",
+            "interpretation": "A suspensão do uso dos enfeites distingue um momento de juízo e espera.",
+            "limit": "Não universalizar a ordem sobre adornos como código obrigatório da igreja."
+          },
+          {
+            "verse": 6,
+            "observation": "Os israelitas deixam de usar adornos a partir de Horebe.",
+            "interpretation": "O narrador situa a resposta coletiva naquele ponto da peregrinação.",
+            "limit": "Não confundir ausência de joias com santidade automática."
+          },
+          {
+            "verse": 7,
+            "observation": "Moisés arma uma tenda fora do acampamento para consulta ao Senhor.",
+            "interpretation": "A distância da tenda pode ser lida como expressão narrativa da tensão entre a presença divina e a comunidade após a infidelidade.",
+            "limit": "Não identificar automaticamente essa tenda com o tabernáculo concluído posteriormente."
+          },
+          {
+            "verse": 8,
+            "observation": "O povo acompanha de pé a ida de Moisés até a tenda.",
+            "interpretation": "O deslocamento público distingue a função mediadora e a expectativa da comunidade.",
+            "limit": "Não reproduzir gestos como condição para ser ouvido por Deus."
+          },
+          {
+            "verse": 9,
+            "observation": "A nuvem desce à entrada da tenda e o Senhor fala com Moisés.",
+            "interpretation": "O sinal visível acompanha a iniciativa divina de comunicar-se com seu mediador.",
+            "limit": "Não exigir fenômeno atmosférico como evidência da presença divina."
+          },
+          {
+            "verse": 10,
+            "observation": "Ao ver a nuvem, os israelitas permanecem à entrada de suas tendas e adoram.",
+            "interpretation": "A adoração é resposta à manifestação divina, e não mecanismo que a produz.",
+            "limit": "Não avaliar a fé de alguém pela postura corporal durante o culto."
+          },
+          {
+            "verse": 11,
+            "observation": "O Senhor fala com Moisés como amigo; Josué permanece na tenda quando Moisés retorna.",
+            "interpretation": "A expressão face a face comunica proximidade no diálogo, distinguível da visão plena negada no verso 20.",
+            "limit": "Não presumir que Josué tenha recebido naquele momento a mesma revelação."
+          },
+          {
+            "verse": 12,
+            "observation": "Moisés recorda a ordem recebida, o favor concedido e a falta de clareza sobre quem irá com ele.",
+            "interpretation": "A oração reúne responsabilidade diante do povo e dependência do auxílio prometido por Deus.",
+            "limit": "Não tratar incerteza sobre o futuro como falta necessária de fé."
+          },
+          {
+            "verse": 13,
+            "observation": "Moisés pede conhecer os caminhos do Senhor e lembra que Israel lhe pertence.",
+            "interpretation": "O favor recebido desperta desejo de conhecimento e fidelidade, não de domínio sobre Deus.",
+            "limit": "Não usar a intercessão como argumento de superioridade pessoal."
+          },
+          {
+            "verse": 14,
+            "observation": "O Senhor promete acompanhar Moisés e conceder-lhe descanso.",
+            "interpretation": "A resposta desloca a confiança do destino para a companhia daquele que guia a jornada.",
+            "limit": "Não prometer ausência de dificuldades durante toda caminhada cristã."
+          },
+          {
+            "verse": 15,
+            "observation": "Moisés prefere não partir se a presença do Senhor não os acompanhar.",
+            "interpretation": "Sua prioridade é a comunhão da aliança, acima da chegada à terra prometida.",
+            "limit": "Não transformar a espera de Moisés em regra de paralisia diante de decisões comuns."
+          },
+          {
+            "verse": 16,
+            "observation": "Moisés pergunta como a distinção de Israel será reconhecida se Deus não estiver com eles.",
+            "interpretation": "A identidade comunitária depende do favor e da companhia divina, em vez de poder autônomo.",
+            "limit": "Não derivar do texto licença para desprezar outros povos ou tradições."
+          },
+          {
+            "verse": 17,
+            "observation": "O Senhor atende ao pedido de Moisés e reafirma que o conhece pelo nome.",
+            "interpretation": "A resposta divina à súplica manifesta a realidade do relacionamento, sem converter a oração em contrato.",
+            "limit": "Não assegurar que toda petição receberá a resposta desejada."
+          },
+          {
+            "verse": 18,
+            "observation": "Moisés pede que o Senhor lhe mostre sua glória.",
+            "interpretation": "A petição aprofunda o desejo de conhecer a Deus, após a garantia de sua companhia.",
+            "limit": "Não exigir experiências visuais como prova de maturidade espiritual."
+          },
+          {
+            "verse": 19,
+            "observation": "Deus anuncia a passagem de sua bondade e proclama sua liberdade de conceder misericórdia.",
+            "interpretation": "A glória divina não é apresentada como espetáculo independente do caráter misericordioso do Senhor.",
+            "limit": "Não concluir que a misericórdia possa ser comprada ou manipulada."
+          },
+          {
+            "verse": 20,
+            "observation": "Deus nega a possibilidade de ver sua face e continuar vivo.",
+            "interpretation": "O próprio Senhor estabelece os limites do encontro; a intimidade do verso 11 não equivale à contemplação irrestrita.",
+            "limit": "Não negar por isso que Deus possa comunicar-se ou revelar-se segundo sua vontade."
+          },
+          {
+            "verse": 21,
+            "observation": "O Senhor indica a Moisés uma pedra em sua proximidade.",
+            "interpretation": "Até a localização do encontro decorre de instruções divinas e não da iniciativa do mediador.",
+            "limit": "Não atribuir poder sagrado autônomo a uma pedra."
+          },
+          {
+            "verse": 22,
+            "observation": "O Senhor promete resguardar Moisés na fenda da rocha durante a passagem de sua glória.",
+            "interpretation": "A imagem narrativa da mão protetora expressa a bondade que torna possível o encontro limitado.",
+            "limit": "Não descrever a natureza física de Deus a partir da figura da mão."
+          },
+          {
+            "verse": 23,
+            "observation": "Moisés poderá ver o Senhor pelas costas, mas não a sua face.",
+            "interpretation": "A passagem conclui com revelação real e parcial, cuja extensão é determinada pelo próprio Deus.",
+            "limit": "Não construir uma técnica de visões ou prometer acesso equivalente a todo leitor."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 2,
+    "chapter_number": 34,
+    "study": {
+      "literary_context": {
+        "author": "Êxodo integra o Pentateuco, tradicionalmente associado a Moisés; a narrativa registra o diálogo entre Deus e seu mediador, assim como a transmissão das palavras ao povo.",
+        "audience": "Israel, libertado e reunido no Sinai; leitores cristãos recebem essa memória da aliança como Escritura, sem desprezar a identidade e a tradição do povo judeu.",
+        "genre": "Narrativa de renovação da aliança, proclamação do caráter divino, estipulações cultuais e descrição da descida do mediador.",
+        "setting": "Depois da ruptura pelo bezerro de ouro e da súplica por presença em Êxodo 32–33, o Senhor ordena novas tábuas, manifesta seu nome e restabelece os termos de fidelidade."
+      },
+      "exegesis": {
+        "structure": "1–4: novas tábuas e subida; 5–9: proclamação divina e intercessão; 10–17: renovação e lealdade; 18–26: calendário, consagração e culto; 27–35: registro da aliança e rosto resplandecente.",
+        "terms": [
+          {
+            "term": "Nome do Senhor",
+            "explanation": "O nome proclamado na nuvem identifica o Deus da aliança e revela seus atributos; não é uma fórmula secreta de poder."
+          },
+          {
+            "term": "Misericórdia e fidelidade",
+            "explanation": "A proclamação reúne compaixão, paciência, graça e perdão sem anular a responsabilidade pelo mal; o contraste entre mil gerações e três ou quatro enfatiza a amplitude do amor fiel."
+          },
+          {
+            "term": "Zeloso",
+            "explanation": "O zelo divino, nos termos da aliança, expressa a exigência de lealdade exclusiva ao Senhor e não autoriza ciúme possessivo humano."
+          },
+          {
+            "term": "Véu",
+            "explanation": "Cobertura usada por Moisés após comunicar os mandamentos, removida diante do Senhor. Paulo retoma essa imagem em 2 Coríntios 3 para falar da nova aliança."
+          }
+        ]
+      },
+      "theology": "A iniciativa de renovar as tábuas mostra que a restauração de Israel depende do próprio Deus, que revela seu caráter justo e misericordioso. A súplica de Moisés reconhece o pecado coletivo ao mesmo tempo que confia no favor divino. A graça não torna desnecessária a obediência; ela convida à lealdade e à perseverança, como enfatiza a tradição pentecostal arminiana. A presença do Senhor transforma o rosto do mediador no relato, e a leitura cristã reconhece em Jesus Cristo a revelação do Pai e no Espírito a transformação contínua dos fiéis. Essa leitura não substitui o sentido histórico do Sinai por uma promessa de sinais físicos obrigatórios nem legitima perseguição religiosa.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 32,
+          "start": 15,
+          "end": 19,
+          "explanation": "A descida anterior terminou com as tábuas quebradas diante da infidelidade; as novas tábuas de Êxodo 34 respondem à ruptura narrada."
+        },
+        {
+          "book_id": 4,
+          "chapter": 14,
+          "start": 17,
+          "end": 20,
+          "explanation": "Moisés retoma o caráter paciente e misericordioso do Senhor ao interceder por Israel diante da rebelião."
+        },
+        {
+          "book_id": 43,
+          "chapter": 1,
+          "start": 14,
+          "end": 18,
+          "explanation": "João apresenta o Filho encarnado, sua glória, graça e verdade, e distingue a mediação de Moisés da revelação do Pai pelo Filho."
+        },
+        {
+          "book_id": 47,
+          "chapter": 3,
+          "start": 12,
+          "end": 18,
+          "explanation": "Paulo interpreta o véu em relação ao desvanecer da glória e à transformação pelo Espírito na nova aliança; Êxodo não explicita esse motivo do véu. A leitura cristã não nega a dignidade de Israel."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: o comentário de contexto histórico pode auxiliar na compreensão de calendário agrícola, formas cultuais e convenções de aliança no antigo Oriente Próximo. A passagem não especifica o motivo exato da proibição sobre o cabrito."
+        }
+      ],
+      "reflection": "A segunda subida ao Sinai não apaga a memória da primeira. Moisés recebe a oportunidade de carregar novas tábuas, conhece a proclamação do Senhor, inclina-se e suplica pelo povo. A renovação aponta para uma relação restaurada que não depende de esconder o erro. Podemos aproximar-nos de Deus com arrependimento, assumir responsabilidade e cultivar hábitos de fidelidade sem tentar produzir aparências extraordinárias.",
+      "tension": "Como manter juntos o perdão oferecido por Deus e a seriedade das consequências do pecado? Como ler normas históricas de Israel sem transformá-las em justificativa para dominar outras culturas ou pessoas?",
+      "learning": "A bondade divina precede a renovação da aliança, sustenta a resposta humana e chama à fidelidade concreta. A glória recebida pelo mediador aponta para a fonte divina; na leitura cristã, a transformação pelo Espírito ganha sentido em Cristo e no serviço.",
+      "applications": [
+        "Reconheça diante do Senhor uma falha concreta: peça perdão e procure reparar o dano com responsabilidade, respeitando a segurança de quem foi prejudicado.",
+        "Organize uma rotina de descanso e gratidão que respeite os limites de sua saúde e de seu trabalho, sem usar o descanso como critério de superioridade religiosa.",
+        "Ao ensinar a Palavra, dê crédito à fonte divina, ouça as perguntas das pessoas e não empregue experiências espirituais como instrumento de autoridade incontestável."
+      ],
+      "prayer": "Senhor compassivo e fiel, obrigado por tua misericórdia. Concede-nos arrependimento sincero, sabedoria para reparar o mal e perseverança na obediência. Que teu Espírito nos transforme à imagem de Cristo e nos ensine a servir com humildade. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:34",
+        "edition": "ONBV",
+        "thesis": "Deus restaura os termos da aliança rompida, proclama sua misericórdia e justiça e transforma a aparência do mediador que transmite sua palavra ao povo.",
+        "summary": "O Senhor manda preparar novas tábuas e chama Moisés ao Sinai. Ali proclama seu nome, compaixão, fidelidade e justiça. Moisés adora e suplica pela presença e perdão divinos. A renovação inclui exigências de lealdade e normas de culto, descanso e celebração. Ao descer, o mediador reflete a glória do encontro, ensina o povo e usa um véu entre as ocasiões de diálogo com Deus.",
+        "reading_method": "Leia em sequência com Êxodo 32–33 e observe como a restauração sucede à ruptura. Distinga as características do Senhor das estipulações históricas para Israel e acompanhe o movimento entre encontro, comunicação da palavra e uso do véu.",
+        "movements": [
+          {
+            "title": "Novas tábuas",
+            "start": 1,
+            "end": 4,
+            "explanation": "O Senhor toma a iniciativa de renovar as tábuas e Moisés responde às instruções para subir novamente ao monte."
+          },
+          {
+            "title": "Caráter divino e súplica",
+            "start": 5,
+            "end": 9,
+            "explanation": "A proclamação da misericórdia e justiça divinas desperta adoração e uma oração de intercessão que reconhece a rebeldia do povo."
+          },
+          {
+            "title": "Lealdade da aliança",
+            "start": 10,
+            "end": 17,
+            "explanation": "A renovação anunciada inclui lealdade exclusiva e instruções específicas para Israel diante dos cultos da terra prometida."
+          },
+          {
+            "title": "Calendário e culto",
+            "start": 18,
+            "end": 26,
+            "explanation": "As práticas de gratidão, resgate, descanso, festas e ofertas marcam a vida agrícola e comunitária segundo a aliança."
+          },
+          {
+            "title": "Palavra e glória",
+            "start": 27,
+            "end": 35,
+            "explanation": "As palavras da aliança são registradas; Moisés desce com o rosto resplandecente, comunica os mandamentos e cobre o rosto entre os encontros."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A promessa de escrever as mesmas palavras vincula as novas tábuas às anteriores."
+          },
+          {
+            "verse": 7,
+            "insight": "O perdão e a responsabilidade pelo pecado aparecem na mesma proclamação divina."
+          },
+          {
+            "verse": 9,
+            "insight": "A súplica reconhece a rebeldia sem desistir do pedido pela presença do Senhor."
+          },
+          {
+            "verse": 21,
+            "insight": "A ordem do descanso alcança inclusive as épocas de maior demanda agrícola."
+          },
+          {
+            "verse": 29,
+            "insight": "Moisés não percebe a transformação visível de seu próprio rosto."
+          }
+        ],
+        "biblical_theology": "Números 14 retoma a proclamação do caráter de Deus como fundamento da intercessão, sem tornar irrelevantes as consequências da desobediência. João 1 relaciona glória, graça e verdade à revelação do Pai em Jesus Cristo. Em 2 Coríntios 3, Paulo usa a imagem do véu e do rosto transformado para ilustrar a esperança e a transformação pelo Espírito na nova aliança. A apropriação cristã dessas imagens não permite desumanizar judeus nem exigir um sinal físico de todo cristão.",
+        "doctrines": [
+          {
+            "title": "Graça restauradora",
+            "verse": 1,
+            "teaching": "A renovação das tábuas após a ruptura nasce de iniciativa do Senhor e convida Israel a renovar sua fidelidade.",
+            "limit": "Não concluir que arrependimento ou reparação se tornam desnecessários."
+          },
+          {
+            "title": "Misericórdia e justiça",
+            "verse": 7,
+            "teaching": "O mesmo Senhor perdoa a iniquidade e afirma a seriedade do pecado e de suas consequências através das gerações.",
+            "limit": "Não presumir culpa pessoal por atos dos pais nem diagnosticar sofrimento como castigo."
+          },
+          {
+            "title": "Lealdade exclusiva",
+            "verse": 14,
+            "teaching": "O zelo divino indica que a fidelidade do povo da aliança não deve ser dividida entre o Senhor e ídolos.",
+            "limit": "Não usar a lealdade religiosa para perseguir pessoas ou impor conversão."
+          },
+          {
+            "title": "Glória recebida",
+            "verse": 29,
+            "teaching": "O rosto de Moisés resplandece em consequência da presença divina e não de uma técnica ou mérito pessoal.",
+            "limit": "Não estabelecer brilho físico como prova universal da ação do Espírito."
+          }
+        ],
+        "interpretive_care": "Leia o anúncio de juízo entre gerações à luz da responsabilidade individual expressa em Ezequiel 18; não faça da doença, da pobreza ou do sofrimento um diagnóstico de maldição hereditária. As estipulações sobre povos e altares pertencem ao contexto singular de Israel na terra prometida, não autorizam invasão, vandalismo, violência, racismo, coerção matrimonial ou antissemitismo. A referência ao jejum extraordinário de Moisés não recomenda privação de água ou alimento como teste espiritual. Atribua os sinais à iniciativa de Deus, não à suposta superioridade do mediador. A primeira pessoa do verbo escrever em 34:1 e a formulação de 34:28 devem permanecer em tensão na leitura sem inventar um procedimento não narrado.",
+        "questions": [
+          "De que maneira a preparação das novas tábuas expressa o caráter restaurador da graça?",
+          "Como a oração de Moisés une reconhecimento da infidelidade e confiança no perdão do Senhor?",
+          "Como a descrição do rosto resplandecente distingue transformação recebida de aparência fabricada?"
+        ],
+        "exercise": "Compare Êxodo 34:1–9 e 29–35 com João 1:14–18 e 2 Coríntios 3:12–18. Separe o que cada texto afirma sobre o contexto de Moisés, sobre Cristo e sobre a ação do Espírito. Identifique uma decisão concreta de fidelidade sem usar a experiência espiritual como medida de superioridade.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Deus manda talhar novas tábuas e promete escrever as palavras anteriores.",
+            "interpretation": "A restauração da relação preserva a palavra que o povo havia desrespeitado.",
+            "limit": "Não confundir renovação com aprovação da infidelidade."
+          },
+          {
+            "verse": 2,
+            "observation": "Moisés deve apresentar-se no alto do Sinai na manhã seguinte.",
+            "interpretation": "O encontro segue a iniciativa divina e exige uma resposta concreta de Moisés.",
+            "limit": "Não universalizar o horário ou a subida literal."
+          },
+          {
+            "verse": 3,
+            "observation": "O monte é reservado, inclusive sem pessoas e rebanhos próximos.",
+            "interpretation": "Os limites destacam a singularidade e solenidade do encontro da aliança.",
+            "limit": "Não atribuir santidade automática a todo monte."
+          },
+          {
+            "verse": 4,
+            "observation": "Moisés prepara as tábuas e sobe cedo, conforme a ordem.",
+            "interpretation": "A obediência do mediador concretiza a resposta às instruções recebidas.",
+            "limit": "Não tratar prontidão como mérito que compra graça."
+          },
+          {
+            "verse": 5,
+            "observation": "O Senhor desce na nuvem e proclama seu próprio nome.",
+            "interpretation": "A revelação não resulta de uma técnica humana, mas da autoapresentação de Deus.",
+            "limit": "Não interpretar a nuvem como método para obter visões."
+          },
+          {
+            "verse": 6,
+            "observation": "O Senhor proclama sua compaixão, graça, paciência, misericórdia e fidelidade.",
+            "interpretation": "O caráter divino é a base da esperança de restauração depois da ruptura.",
+            "limit": "Não reduzir a graça a ausência de responsabilidade."
+          },
+          {
+            "verse": 7,
+            "observation": "Deus proclama amor fiel amplo, perdão e consequências do pecado.",
+            "interpretation": "A amplitude da misericórdia não elimina a seriedade da justiça divina.",
+            "limit": "Não diagnosticar culpa hereditária ou castigo no sofrimento atual."
+          },
+          {
+            "verse": 8,
+            "observation": "Moisés se inclina rapidamente e presta adoração diante do Senhor.",
+            "interpretation": "A resposta ao caráter revelado é reverência e reconhecimento da grandeza divina.",
+            "limit": "Não exigir postura corporal única para adoração."
+          },
+          {
+            "verse": 9,
+            "observation": "Moisés pede que Deus acompanhe o povo, perdoe e o aceite.",
+            "interpretation": "A súplica admite a rebeldia de Israel e fundamenta a esperança no favor do Senhor.",
+            "limit": "Não negar responsabilidade ou encobrir abuso com perdão."
+          },
+          {
+            "verse": 10,
+            "observation": "O Senhor anuncia aliança e obras poderosas diante do povo.",
+            "interpretation": "A renovação promete atos do próprio Deus, reconhecíveis pela comunidade histórica.",
+            "limit": "Não prometer milagres inéditos individuais sob demanda."
+          },
+          {
+            "verse": 11,
+            "observation": "Deus ordena obediência e anuncia a expulsão de povos nomeados.",
+            "interpretation": "A promessa e a exigência estão ligadas à entrada de Israel naquela terra.",
+            "limit": "Não transformar isso em mandato étnico ou territorial moderno."
+          },
+          {
+            "verse": 12,
+            "observation": "Israel recebe ordem de não firmar acordo que se transforme em armadilha.",
+            "interpretation": "O risco destacado é a participação em práticas contrárias à fidelidade da aliança.",
+            "limit": "Não proibir convivência respeitosa entre religiões."
+          },
+          {
+            "verse": 13,
+            "observation": "A ordem inclui destruir objetos dos cultos da terra.",
+            "interpretation": "O relato apresenta a ruptura cultual exigida naquele contexto histórico de Israel.",
+            "limit": "Não autoriza vandalismo de templos ou símbolos atuais."
+          },
+          {
+            "verse": 14,
+            "observation": "O Senhor exige adoração exclusiva e identifica seu zelo.",
+            "interpretation": "A fidelidade à aliança não admite substituir o Senhor por outros deuses.",
+            "limit": "Não justificar possessividade ou controle de pessoas."
+          },
+          {
+            "verse": 15,
+            "observation": "Alianças e convites para refeições sacrificiais são apresentados como risco.",
+            "interpretation": "A participação em refeições cultuais pode envolver adesão a uma lealdade religiosa incompatível.",
+            "limit": "Não igualar toda refeição intercultural à idolatria."
+          },
+          {
+            "verse": 16,
+            "observation": "O risco de infidelidade cultual alcança também relações matrimoniais.",
+            "interpretation": "O foco narrativo é a transmissão da infidelidade no contexto da aliança, não a inferioridade de mulheres ou povos.",
+            "limit": "Não promover misoginia, racismo ou coerção matrimonial."
+          },
+          {
+            "verse": 17,
+            "observation": "Deuses de metal são explicitamente proibidos ao povo.",
+            "interpretation": "A instrução responde à tentação de fabricar uma representação para receber adoração, vista no bezerro.",
+            "limit": "Não condenar automaticamente toda escultura ou arte."
+          },
+          {
+            "verse": 18,
+            "observation": "A festa dos pães sem fermento recorda a saída do Egito no mês de abibe.",
+            "interpretation": "A celebração anual educa a memória da comunidade sobre sua libertação.",
+            "limit": "Não inferir obrigação cristã universal de um calendário específico."
+          },
+          {
+            "verse": 19,
+            "observation": "Primogênitos humanos e primeiras crias machos são consagrados ao Senhor.",
+            "interpretation": "A primazia de Deus envolve a família e os recursos produtivos na economia da aliança.",
+            "limit": "Não confundir consagração humana com sacrifício de pessoas."
+          },
+          {
+            "verse": 20,
+            "observation": "O jumento tem resgate substitutivo; primeiros filhos são resgatados, e ofertas são prescritas.",
+            "interpretation": "O texto regula categorias distintas de resgate e apresentação no culto histórico.",
+            "limit": "Não reproduzir morte ritual nem cobrar acesso a Deus."
+          },
+          {
+            "verse": 21,
+            "observation": "O sétimo dia exige descanso inclusive na semeadura e na colheita.",
+            "interpretation": "A fidelidade inclui parar mesmo quando interesses econômicos pressionam por produtividade.",
+            "limit": "Não desprezar quem trabalha por necessidade ou urgência."
+          },
+          {
+            "verse": 22,
+            "observation": "As festas das semanas e da colheita integram o calendário anual.",
+            "interpretation": "Os ciclos produtivos se tornam ocasiões de gratidão no culto de Israel.",
+            "limit": "Não transformar colheita em promessa de riqueza pessoal."
+          },
+          {
+            "verse": 23,
+            "observation": "Os homens de Israel devem apresentar-se ao Senhor nas três festas anuais.",
+            "interpretation": "A reunião cultual expressa identidade comunitária e ritmo de adoração compartilhado.",
+            "limit": "Não deduzir inferioridade espiritual feminina."
+          },
+          {
+            "verse": 24,
+            "observation": "Deus promete proteção territorial durante as apresentações anuais.",
+            "interpretation": "A palavra responde ao risco de abandonar temporariamente terras para participar das festas.",
+            "limit": "Não deduzir imunidade de bens de todo adorador."
+          },
+          {
+            "verse": 25,
+            "observation": "O sacrifício pascal tem regras sobre fermento e sobras até o dia seguinte.",
+            "interpretation": "O culto da memória da libertação possui limites que distinguem sua prática.",
+            "limit": "Não instituir essas regras alimentares para todo cristão."
+          },
+          {
+            "verse": 26,
+            "observation": "O povo é chamado a oferecer primeiros frutos e recebe proibição sobre o cabrito.",
+            "interpretation": "A norma reúne reconhecimento da fonte da provisão e um limite culinário específico da aliança.",
+            "limit": "Não inventar o motivo exato da proibição nem prometer retorno financeiro."
+          },
+          {
+            "verse": 27,
+            "observation": "O Senhor ordena a Moisés escrever as palavras da aliança.",
+            "interpretation": "O registro preserva os termos da relação para comunicação e memória comunitária.",
+            "limit": "Não resolver por conjectura toda questão sobre autoria das tábuas."
+          },
+          {
+            "verse": 28,
+            "observation": "Moisés permanece quarenta dias e noites sem pão ou água e as palavras constam nas tábuas.",
+            "interpretation": "A narrativa caracteriza um encontro extraordinário dedicado à renovação da aliança.",
+            "limit": "Não recomendar jejum sem água nem imitação dessa experiência."
+          },
+          {
+            "verse": 29,
+            "observation": "Moisés desce com as tábuas sem notar o brilho do próprio rosto.",
+            "interpretation": "O efeito visível da presença divina é recebido involuntariamente, não encenado para as pessoas.",
+            "limit": "Não exigir aspecto físico específico de quem ora."
+          },
+          {
+            "verse": 30,
+            "observation": "Arão e os israelitas se assustam com o rosto resplandecente.",
+            "interpretation": "O sinal inesperado provoca temor e distância antes do diálogo com o mediador.",
+            "limit": "Não tratar medo como prova de falta de fé."
+          },
+          {
+            "verse": 31,
+            "observation": "Moisés chama Arão e os líderes, que se aproximam para ouvi-lo.",
+            "interpretation": "O convite permite que o encontro retome seu objetivo de comunicação da palavra.",
+            "limit": "Não conferir imunidade a líderes por experiências espirituais."
+          },
+          {
+            "verse": 32,
+            "observation": "Os demais israelitas se aproximam e recebem os mandamentos do Senhor.",
+            "interpretation": "O conteúdo revelado não fica restrito privadamente ao mediador e aos líderes.",
+            "limit": "Não usar conhecimento bíblico para excluir leitores comuns."
+          },
+          {
+            "verse": 33,
+            "observation": "Depois de falar, Moisés cobre o rosto com um véu.",
+            "interpretation": "A ordem da narrativa distingue o momento da comunicação e a cobertura posterior.",
+            "limit": "Não atribuir motivo psicológico não declarado ao gesto."
+          },
+          {
+            "verse": 34,
+            "observation": "Diante do Senhor o véu é retirado, e depois Moisés comunica as ordens.",
+            "interpretation": "O mediador alterna encontro com Deus e serviço de transmissão ao povo.",
+            "limit": "Não instituir vestimenta obrigatória para oração cristã."
+          },
+          {
+            "verse": 35,
+            "observation": "Israel vê o brilho e Moisés volta a cobrir-se após transmitir as ordens.",
+            "interpretation": "O relato encerra com um ritmo repetido de encontro e comunicação, não com exibição da glória.",
+            "limit": "Não adotar o véu ou brilho como critérios espirituais universais."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 44,
+    "study": {
+      "literary_context": {
+        "author": "O título associa o poema aos coraítas e o destina ao mestre de música, sem identificar um autor individual.",
+        "audience": "Israel formula coletivamente sua oração em meio à derrota e à vergonha, evocando as histórias recebidas dos antepassados.",
+        "genre": "Lamento comunitário que alterna memória de salvação, confissão de confiança, exposição da aflição e pedido de socorro.",
+        "setting": "A derrota, dispersão e humilhação são descritas sem data; não é possível identificar com segurança uma guerra específica."
+      },
+      "exegesis": {
+        "structure": "1–8: Memória e confiança; 9–16: Derrota e vergonha; 17–22: Protesto de fidelidade; 23–26: Súplica pelo amor fiel.",
+        "terms": [
+          {
+            "term": "Aliança",
+            "explanation": "Vínculo do Senhor com Israel, cuja fidelidade o povo afirma não ter abandonado."
+          },
+          {
+            "term": "Rosto divino",
+            "explanation": "Imagem da presença favorável que parece oculta na experiência da derrota."
+          },
+          {
+            "term": "Amor fiel",
+            "explanation": "Fundamento invocado na súplica final, que não depende de força militar nem é negociado por mérito."
+          }
+        ]
+      },
+      "theology": "O poema recusa a equivalência simplista entre sofrimento e infidelidade. O povo recorda a iniciativa graciosa de Deus e protesta que a derrota ocorreu mesmo sem ter abandonado sua aliança. A fé inclui confiança e liberdade de expressar perplexidade. Romanos 8 retoma a imagem das ovelhas expostas à morte para afirmar a segurança do amor de Cristo em meio à tribulação, não a ausência dela.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 77,
+          "start": 11,
+          "end": 15,
+          "explanation": "A memória dos feitos salvadores alimenta a oração em outro cenário de angústia."
+        },
+        {
+          "book_id": 6,
+          "chapter": 24,
+          "start": 11,
+          "end": 14,
+          "explanation": "Josué recorda que a terra recebida não resultou de força ou esforço militar autossuficiente."
+        },
+        {
+          "book_id": 45,
+          "chapter": 8,
+          "start": 35,
+          "end": 39,
+          "explanation": "Paulo retoma a imagem de perigo mortal do Salmo 44 para afirmar que a aflição não separa os fiéis do amor de Deus."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 35,
+          "end": 38,
+          "explanation": "A perseverança na fé também aparece na experiência de pessoas que não receberam livramento terreno imediato."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o contexto da passagem."
+        }
+      ],
+      "reflection": "A comunidade pode lembrar o cuidado de Deus e admitir sua dor sem atribuir culpa a quem sofre.",
+      "tension": "A memória da intervenção salvadora confronta a experiência presente de derrota; o salmo mantém essa tensão sem uma explicação causal.",
+      "learning": "Confiança e lamento comunitário convivem na oração; sofrimento não permite diagnosticar infidelidade alheia.",
+      "applications": [
+        "Recorde com gratidão uma ação divina testemunhada pela comunidade.",
+        "Escute quem sofre sem tentar explicar a causa espiritual da sua dor.",
+        "Organize ajuda prática para pessoas atingidas por injustiça e adversidade."
+      ],
+      "prayer": "Senhor, lembramos teu cuidado e apresentamos nossas aflições. Ampara quem sofre injustamente, fortalece nossa confiança e ensina-nos a oferecer ajuda concreta. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:44",
+        "edition": "ONBV",
+        "thesis": "A confiança coletiva na graça salvadora do Senhor sustenta o protesto contra uma derrota não explicada por infidelidade.",
+        "summary": "O povo lembra os feitos divinos transmitidos pelos antepassados e declara confiança no Senhor, não em instrumentos militares. A memória contrasta com derrota, dispersão e humilhação. A comunidade contesta a ideia de que tenha abandonado a aliança e suplica socorro apoiada no amor fiel de Deus.",
+        "reading_method": "Leia em voz comunitária, observando a transição marcada pelo contraste entre os feitos antigos e a aflição atual, e note que o poema termina em súplica, não em relato de solução.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 8,
+            "title": "Memória e confiança",
+            "explanation": "Os feitos recebidos por testemunho e a graça da conquista embasam a confissão de dependência."
+          },
+          {
+            "start": 9,
+            "end": 16,
+            "title": "Derrota e vergonha",
+            "explanation": "O contraste apresenta a humilhação social e a aparente ausência divina no cenário de derrota."
+          },
+          {
+            "start": 17,
+            "end": 22,
+            "title": "Protesto comunitário",
+            "explanation": "Os orantes afirmam que não romperam a aliança e descrevem o perigo que enfrentam."
+          },
+          {
+            "start": 23,
+            "end": 26,
+            "title": "Pedido de socorro",
+            "explanation": "O clamor urgente encontra fundamento no amor fiel do Senhor, sem apresentar resposta já realizada."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "A conquista é atribuída à iniciativa divina e ao amor por Israel, não à superioridade bélica."
+          },
+          {
+            "verse": 17,
+            "insight": "O povo afirma sua fidelidade justamente no ponto em que a derrota suscita perplexidade."
+          },
+          {
+            "verse": 26,
+            "insight": "A última súplica invoca o amor fiel de Deus como razão para o socorro."
+          }
+        ],
+        "biblical_theology": "A memória histórica de Israel não é anulada pela dor. No testemunho apostólico, Romanos 8:35–39 inclui o salmo entre as imagens de sofrimento da comunidade, reafirmando que o amor divino em Cristo subsiste em meio à tribulação.",
+        "doctrines": [
+          {
+            "title": "Graça",
+            "verse": 3,
+            "teaching": "A salvação histórica lembrada por Israel é atribuída ao favor do Senhor, não ao mérito ou à superioridade humana.",
+            "limit": "Não transforma conquistas antigas em autorização política ou militar contemporânea."
+          },
+          {
+            "title": "Fidelidade",
+            "verse": 17,
+            "teaching": "O sofrimento descrito não é apresentado como consequência necessária de abandono da aliança pelo povo que ora.",
+            "limit": "Não exige de pessoas aflitas prova de sua inocência."
+          },
+          {
+            "title": "Amor fiel",
+            "verse": 26,
+            "teaching": "A comunidade espera na constância do amor divino mesmo sem uma solução imediata para a experiência de aflição.",
+            "limit": "Não garante a ausência de perdas, doenças ou traumas."
+          }
+        ],
+        "interpretive_care": "O contexto da conquista pertence à narrativa histórica de Israel e não autoriza violência religiosa atual. Não confunda a linguagem poética de aparente abandono com declaração de que Deus rejeitou toda pessoa em sofrimento. Evite culpar vítimas, exigir heroísmo ou substituir ajuda profissional por exortações.",
+        "questions": [
+          "Como a memória do agir divino pode sustentar uma comunidade em crise?",
+          "Por que a afirmação de fidelidade impede explicações apressadas da dor?",
+          "Que forma de socorro prático pode acompanhar nossa oração coletiva?"
+        ],
+        "exercise": "Registre duas memórias de cuidado e uma situação dolorosa da comunidade; transforme essas anotações em uma oração e escolha uma ação concreta de ajuda.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Os orantes receberam dos pais relatos dos grandes feitos divinos.",
+            "interpretation": "A fé comunitária se alimenta da memória transmitida entre gerações.",
+            "limit": "Não reduz a fé à repetição automática de relatos."
+          },
+          {
+            "verse": 2,
+            "observation": "A remoção de povos e o estabelecimento de Israel são atribuídos ao Senhor.",
+            "interpretation": "O salmo celebra um episódio particular da história da aliança, interpretado como iniciativa divina.",
+            "limit": "Não legitima apropriação violenta de territórios hoje."
+          },
+          {
+            "verse": 3,
+            "observation": "O braço e o favor do Senhor, não as armas, explicam a vitória recordada.",
+            "interpretation": "A linguagem da conquista ressalta a dependência da graça e recusa autossuficiência militar.",
+            "limit": "Não autoriza atribuir êxito bélico atual automaticamente a Deus."
+          },
+          {
+            "verse": 4,
+            "observation": "O poeta chama Deus de rei e atribui a ele a vitória de Israel.",
+            "interpretation": "A confissão coloca a segurança última do povo sob autoridade divina, não humana.",
+            "limit": "Não confunde liderança terrestre com soberania de Deus."
+          },
+          {
+            "verse": 5,
+            "observation": "O auxílio e o nome divinos são associados à vitória sobre adversários.",
+            "interpretation": "A confiança na ajuda divina nasce da experiência histórica celebrada no poema.",
+            "limit": "Não permite tratar pessoas divergentes como inimigos a esmagar."
+          },
+          {
+            "verse": 6,
+            "observation": "O orante rejeita sua espada e seu arco como fonte de salvação.",
+            "interpretation": "A imagem contrapõe instrumentos de poder à dependência efetiva do Senhor.",
+            "limit": "Não dispensa ações legítimas de proteção e cuidado."
+          },
+          {
+            "verse": 7,
+            "observation": "A confiança recai sobre o Senhor que enfrenta os inimigos.",
+            "interpretation": "O contraste completa a renúncia à autossuficiência do versículo anterior.",
+            "limit": "Não promete derrota de qualquer adversário pessoal."
+          },
+          {
+            "verse": 8,
+            "observation": "O povo afirma que Deus é a razão da glória e do louvor.",
+            "interpretation": "A resposta à iniciativa salvadora é gratidão coletiva, não exaltação do próprio povo.",
+            "limit": "Não exige celebração artificial de quem sofre."
+          },
+          {
+            "verse": 9,
+            "observation": "A narrativa muda para rejeição aparente e ausência de auxílio na batalha.",
+            "interpretation": "O contraste coloca a memória antiga em tensão com a experiência atual de derrota.",
+            "limit": "Não deduz abandono divino permanente a partir de tristeza."
+          },
+          {
+            "verse": 10,
+            "observation": "O povo foge e vê suas riquezas tomadas pelos adversários.",
+            "interpretation": "A derrota tem consequências concretas que impedem reduzir o lamento a desconforto interior.",
+            "limit": "Não atribui perdas materiais à falta de fé."
+          },
+          {
+            "verse": 11,
+            "observation": "O poema usa a imagem de ovelhas entregues e descreve dispersão.",
+            "interpretation": "A vulnerabilidade coletiva diante da morte transforma a oração em denúncia da calamidade sofrida.",
+            "limit": "Não idealiza a exposição de pessoas à violência."
+          },
+          {
+            "verse": 12,
+            "observation": "O poeta descreve a entrega do povo como uma venda sem lucro.",
+            "interpretation": "A metáfora intensifica a percepção de perda sem benefício reconhecível para os orantes.",
+            "limit": "Não descreve literalmente uma transação econômica de Deus."
+          },
+          {
+            "verse": 13,
+            "observation": "Os vizinhos ridicularizam Israel por causa da derrota.",
+            "interpretation": "A aflição inclui a quebra de dignidade produzida pela humilhação pública.",
+            "limit": "Não implica que todos os povos vizinhos sejam moralmente iguais."
+          },
+          {
+            "verse": 14,
+            "observation": "O povo se torna exemplo de desprezo entre as nações.",
+            "interpretation": "A linguagem destaca o dano à reputação coletiva e o peso de ser alvo de zombaria.",
+            "limit": "Não generaliza a culpa de outros povos ou religiões."
+          },
+          {
+            "verse": 15,
+            "observation": "O orante individualiza o vexame com a imagem do rosto envergonhado.",
+            "interpretation": "A voz singular dá concretude humana à experiência que a comunidade compartilha.",
+            "limit": "Não transforma vergonha sofrida em culpa moral."
+          },
+          {
+            "verse": 16,
+            "observation": "A afronta e a vingança dos adversários explicam o vexame descrito.",
+            "interpretation": "A oração nomeia fatores externos de sofrimento em vez de responsabilizar somente quem os suporta.",
+            "limit": "Não autoriza responder a agressões pela vingança."
+          },
+          {
+            "verse": 17,
+            "observation": "O povo pergunta pela calamidade apesar de afirmar fidelidade à aliança.",
+            "interpretation": "A pergunta desautoriza explicações que equiparam automaticamente aflição e infidelidade.",
+            "limit": "Não implica perfeição moral absoluta de todo israelita."
+          },
+          {
+            "verse": 18,
+            "observation": "Corações e pés são imagens da lealdade mantida pelo povo.",
+            "interpretation": "A fidelidade confessada envolve tanto disposição interior quanto conduta no caminho de Deus.",
+            "limit": "Não exige exibir méritos para receber compaixão."
+          },
+          {
+            "verse": 19,
+            "observation": "O povo descreve o castigo e as trevas em terra desolada.",
+            "interpretation": "A experiência parece contradizer a lealdade alegada e é levada à oração sem resposta pronta.",
+            "limit": "Não oferece diagnóstico universal sobre calamidades."
+          },
+          {
+            "verse": 20,
+            "observation": "O poema considera hipoteticamente o abandono de Deus por outros deuses.",
+            "interpretation": "A hipótese prepara o apelo ao conhecimento divino dos motivos ocultos.",
+            "limit": "Não autoriza perseguir pessoas de outras religiões."
+          },
+          {
+            "verse": 21,
+            "observation": "O povo afirma que Deus conhece os segredos do coração.",
+            "interpretation": "O apelo à ciência divina reforça a sinceridade da profissão de fidelidade.",
+            "limit": "Não confere aos líderes capacidade de julgar intenções secretas."
+          },
+          {
+            "verse": 22,
+            "observation": "A fidelidade é associada ao perigo mortal na imagem das ovelhas.",
+            "interpretation": "O sofrimento pode acompanhar justamente a perseverança, tensão retomada em Romanos 8.",
+            "limit": "Não manda procurar perigo para provar a fé."
+          },
+          {
+            "verse": 23,
+            "observation": "O orante pede que Deus desperte e não rejeite para sempre.",
+            "interpretation": "A linguagem de urgência dá voz à percepção de silêncio divino, sem descrever sono literal de Deus.",
+            "limit": "Não declara indiferença definitiva do Senhor."
+          },
+          {
+            "verse": 24,
+            "observation": "O povo pergunta por que Deus parece ocultar o rosto.",
+            "interpretation": "A súplica busca a recuperação da presença favorável em meio à miséria e ao desespero.",
+            "limit": "Não invalida a fé de quem se sente esquecido."
+          },
+          {
+            "verse": 25,
+            "observation": "A humilhação é figurada pelo rosto no chão e o corpo no pó.",
+            "interpretation": "A imagem corporal revela como o sofrimento coletivo atinge a dignidade e o vigor das pessoas.",
+            "limit": "Não exige humilhação física como prática espiritual."
+          },
+          {
+            "verse": 26,
+            "observation": "O clamor final invoca o amor fiel do Senhor para receber socorro.",
+            "interpretation": "A esperança encontra seu fundamento na constância divina e não em uma vitória já observada.",
+            "limit": "Não faz da oração uma garantia de solução imediata."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 40,
+    "chapter_number": 23,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído a Mateus; o narrador registra o discurso de Jesus em Jerusalém.",
+        "audience": "O discurso é dirigido ao povo e aos discípulos, confrontando a hipocrisia de determinados mestres e fariseus e formando a prática comunitária dos discípulos.",
+        "genre": "Discurso profético de denúncia, ensino de humildade, advertência de juízo e lamento sobre Jerusalém.",
+        "setting": "Após os debates no templo relatados no capítulo 22, Jesus denuncia práticas incoerentes e prepara o discurso sobre Jerusalém do capítulo seguinte. Este é um confronto no interior do contexto judaico do século I."
+      },
+      "exegesis": {
+        "structure": "1–12: Autoridade e serviço; 13–22: Hipocrisia e juramentos; 23–28: Prioridades e integridade; 29–36: Rejeição dos enviados; 37–39: Lamento por Jerusalém.",
+        "terms": [
+          {
+            "term": "Hipocrisia",
+            "explanation": "Descompasso entre aparência de piedade e práticas contrárias à justiça."
+          },
+          {
+            "term": "Ai",
+            "explanation": "Forma profética de advertência que combina denúncia e gravidade do juízo."
+          },
+          {
+            "term": "Misericórdia",
+            "explanation": "Prática que reconhece o sofrimento do próximo, inseparável de justiça e fidelidade."
+          },
+          {
+            "term": "Messias",
+            "explanation": "Título do Cristo, cuja autoridade orienta o serviço humilde dos discípulos."
+          }
+        ]
+      },
+      "theology": "Jesus confronta a incoerência entre ensino religioso e prática sem rejeitar a Lei nem condenar etnicamente o povo judeu. A autoridade do Messias estabelece uma comunidade fraterna, chamada ao serviço, à justiça, à misericórdia e à fidelidade. A denúncia da recusa humana no final do discurso mostra a gravidade da resposta às iniciativas de Deus. A leitura pentecostal arminiana reconhece essa responsabilidade humana sem reduzir o mistério da graça a um sistema deduzido de uma única passagem.",
+      "connections": [
+        {
+          "book_id": 33,
+          "chapter": 6,
+          "start": 6,
+          "end": 8,
+          "explanation": "Miqueias relativiza a confiança em ofertas religiosas diante do chamado à honestidade, justiça, amor à fidelidade e humildade perante Deus na ONBV."
+        },
+        {
+          "book_id": 19,
+          "chapter": 118,
+          "start": 25,
+          "end": 26,
+          "explanation": "A bênção final pronunciada por Jesus retoma o salmo associado à expectativa da vinda em nome do Senhor."
+        },
+        {
+          "book_id": 42,
+          "chapter": 11,
+          "start": 39,
+          "end": 44,
+          "explanation": "Lucas registra denúncia semelhante de exterioridade, injustiça e busca de prestígio."
+        },
+        {
+          "book_id": 40,
+          "chapter": 20,
+          "start": 25,
+          "end": 28,
+          "explanation": "O ensino do serviço define a grandeza entre os discípulos segundo o exemplo do Filho do Homem."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o contexto da passagem."
+        }
+      ],
+      "reflection": "Quando a fé vira busca de prestígio, a aparência pode encobrir abuso. Jesus nos convida a servir, acolher e agir com integridade.",
+      "tension": "O discurso reconhece responsabilidade de ensino, mas denuncia a incoerência de quem a exerce.",
+      "learning": "A prática cristã deve refletir o ensino de Jesus por serviço humilde, integridade interior e defesa dos vulneráveis.",
+      "applications": [
+        "Avalie se suas práticas religiosas produzem justiça e cuidado pelas pessoas vulneráveis.",
+        "Escute quem se sente sobrecarregado por exigências de liderança e busque soluções concretas.",
+        "Substitua uma busca de reconhecimento por um gesto discreto de serviço."
+      ],
+      "prayer": "Jesus, guia-nos na verdade e livra-nos da hipocrisia. Que nossas palavras e ações expressem justiça, misericórdia e fidelidade, e que sirvamos sem buscar superioridade. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "40:23",
+        "edition": "ONBV",
+        "thesis": "Jesus denuncia a religião que oprime e se exibe, convocando discípulos à integridade humilde sob sua autoridade e lamentando a recusa de Jerusalém.",
+        "summary": "O discurso inicia com a distinção entre autoridade docente e exemplo incoerente. Jesus contrapõe hierarquia de prestígio à fraternidade e ao serviço. Os ais expõem obstáculos ao Reino, exploração, casuísmo, inversão de prioridades e aparência sem integridade. A denúncia culmina na rejeição dos enviados e no lamento sobre Jerusalém.",
+        "reading_method": "Leia o discurso no contexto de Mateus 21–24, distinguindo seus destinatários, as imagens proféticas e o chamado dos discípulos. Observe que a denúncia religiosa exige primeiro autoexame.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 12,
+            "title": "Autoridade e serviço",
+            "explanation": "O contraste entre títulos, prestígio e serviço caracteriza a comunidade reunida sob autoridade do Messias."
+          },
+          {
+            "start": 13,
+            "end": 22,
+            "title": "Hipocrisia e juramentos",
+            "explanation": "Os ais denunciam entraves ao Reino, exploração e manipulação da obrigação moral por distinções casuísticas."
+          },
+          {
+            "start": 23,
+            "end": 28,
+            "title": "Prioridades e integridade",
+            "explanation": "As imagens de inseto, camelo, utensílios e sepulcros expõem a incoerência entre exterior e interior."
+          },
+          {
+            "start": 29,
+            "end": 36,
+            "title": "Rejeição dos enviados",
+            "explanation": "A crítica profética liga a homenagem aos mortos à recusa persistente de mensageiros da justiça divina."
+          },
+          {
+            "start": 37,
+            "end": 39,
+            "title": "Lamento por Jerusalém",
+            "explanation": "Jesus exprime desejo de acolher a cidade e lamenta sua recusa, anunciando abandono e expectativa."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "As exigências impostas sem auxílio expõem abuso de autoridade, não o valor do ensino bíblico em si."
+          },
+          {
+            "verse": 23,
+            "insight": "Jesus identifica justiça, misericórdia e fidelidade como questões centrais, sem propor descuido arbitrário."
+          },
+          {
+            "verse": 37,
+            "insight": "O desejo de reunir e a recusa dos destinatários aparecem lado a lado no lamento de Jesus."
+          }
+        ],
+        "biblical_theology": "A tradição profética de Israel denunciava culto separado de justiça; Jesus continua esse testemunho dentro de seu contexto judaico. O discipulado cristão recebe sua autoridade do Cristo que serve, de modo que a graça não constitui licença para hipocrisia, abuso ou desprezo ao próximo.",
+        "doctrines": [
+          {
+            "title": "Serviço",
+            "verse": 11,
+            "teaching": "Jesus redefine a grandeza comunitária pelo serviço humilde e não pela acumulação de prestígio ou de privilégios.",
+            "limit": "Não significa tolerar exploração ou aceitar abuso calado."
+          },
+          {
+            "title": "Integridade",
+            "verse": 23,
+            "teaching": "Justiça, misericórdia e fidelidade são prioridades que impedem o ritual exterior de substituir a obediência consciente.",
+            "limit": "Não reduz toda a tradição religiosa judaica a formalismo."
+          },
+          {
+            "title": "Responsabilidade",
+            "verse": 37,
+            "teaching": "A imagem do acolhimento desejado e recusado mostra a seriedade da resposta humana à iniciativa do Senhor.",
+            "limit": "Não esgota a doutrina da graça nem autoriza condenar etnias."
+          }
+        ],
+        "interpretive_care": "O confronto ocorre em contexto intrajudaico: Jesus, discípulos e interlocutores pertencem à história de Israel. Não converta o discurso em acusação coletiva contra judeus, fariseus históricos ou grupos atuais. A ONBV inclui o versículo 14, cuja presença varia entre edições; a denúncia da exploração é também atestada em outras passagens. Linguagem profética de juízo não autoriza violência, insulto capacitista ou punição religiosa. A censura da vaidade não exige que pessoas sofram submissão abusiva.",
+        "questions": [
+          "Onde o desejo de reconhecimento ameaça a disposição de servir?",
+          "Como a liderança pode unir ensino, misericórdia e responsabilidade prática?",
+          "O que podemos aprender do lamento de Jesus sem transformar denúncia em preconceito?"
+        ],
+        "exercise": "Compare os versículos 4, 11 e 23; identifique uma exigência que poderia ser acompanhada de ajuda concreta e uma ação discreta de serviço para esta semana.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus dirige seu discurso ao povo e aos discípulos.",
+            "interpretation": "A crítica pública é também instrução destinada à própria comunidade de seguidores.",
+            "limit": "Não reduz o discurso a ataque contra pessoas externas."
+          },
+          {
+            "verse": 2,
+            "observation": "Os mestres e fariseus têm autoridade de explicar a Lei.",
+            "interpretation": "Jesus reconhece a função docente antes de denunciar incoerências de quem a exerce.",
+            "limit": "Não declara toda decisão de líderes moralmente infalível."
+          },
+          {
+            "verse": 3,
+            "observation": "O povo deve distinguir o ensino das práticas incoerentes dos mestres.",
+            "interpretation": "A discrepância entre instrução e exemplo revela a responsabilidade de quem ensina.",
+            "limit": "Não obriga obedecer a ordens abusivas ou ilícitas."
+          },
+          {
+            "verse": 4,
+            "observation": "Os mestres impõem fardos sem se dispor a ajudar.",
+            "interpretation": "O contraste expõe liderança que exige sacrifícios sem compartilhar responsabilidades.",
+            "limit": "Não chama o sofrimento imposto de virtude."
+          },
+          {
+            "verse": 5,
+            "observation": "Práticas visíveis e sinais religiosos aparecem ligados à exibição.",
+            "interpretation": "O motivo denunciado é procurar aprovação pública por meio de aparente santidade.",
+            "limit": "Não condena objetos ou vestes judaicas por si mesmos."
+          },
+          {
+            "verse": 6,
+            "observation": "Os lugares de honra em refeições e sinagogas são cobiçados.",
+            "interpretation": "A busca por precedência manifesta inversão da finalidade do serviço comunitário.",
+            "limit": "Não condena organização legítima de assentos."
+          },
+          {
+            "verse": 7,
+            "observation": "Os mestres desejam saudações públicas e o título respeitoso.",
+            "interpretation": "O reconhecimento social se torna ocasião de vaidade quando substitui o cuidado das pessoas.",
+            "limit": "Não considera todo tratamento respeitoso pecado."
+          },
+          {
+            "verse": 8,
+            "observation": "Jesus contrapõe o título de mestre à fraternidade dos discípulos.",
+            "interpretation": "A instrução retira do prestígio humano a autoridade última, que pertence ao único Mestre.",
+            "limit": "Não elimina a necessidade de ensino responsável."
+          },
+          {
+            "verse": 9,
+            "observation": "O único Pai no céu é posto em contraste com títulos terrenos.",
+            "interpretation": "A paternidade divina estabelece o fundamento da pertença e impede pretensões absolutas de autoridade.",
+            "limit": "Não exige negar o vínculo familiar ou cuidado paterno."
+          },
+          {
+            "verse": 10,
+            "observation": "Jesus identifica o Messias como chefe singular dos discípulos.",
+            "interpretation": "A direção do grupo deve permanecer subordinada a Cristo, em vez de rivalizar com sua autoridade.",
+            "limit": "Não impede funções legítimas de coordenação."
+          },
+          {
+            "verse": 11,
+            "observation": "A medida da grandeza está na disposição humilde de servir.",
+            "interpretation": "Jesus redefine o valor da liderança por ações concretas em favor do próximo.",
+            "limit": "Não justifica exploração de quem presta serviço."
+          },
+          {
+            "verse": 12,
+            "observation": "A exaltação própria é contrastada com o engrandecimento do humilde.",
+            "interpretation": "O ensino descreve a reversão divina das hierarquias produzidas pela arrogância.",
+            "limit": "Não exige aceitar humilhações impostas por abusadores."
+          },
+          {
+            "verse": 13,
+            "observation": "O primeiro ai acusa os interlocutores de obstruir a entrada no Reino.",
+            "interpretation": "A autoridade mal empregada pode dificultar que outros respondam à iniciativa salvadora de Deus.",
+            "limit": "Não autoriza decidir quem merece acesso à graça."
+          },
+          {
+            "verse": 14,
+            "observation": "A ONBV registra oração pública associada à exploração de viúvas.",
+            "interpretation": "A prática religiosa não compensa injustiça econômica contra pessoas vulneráveis; antes agrava a incoerência.",
+            "limit": "A presença do versículo varia entre edições; não oculte essa diferença."
+          },
+          {
+            "verse": 15,
+            "observation": "A atividade de converter pessoas é criticada por seus frutos danosos.",
+            "interpretation": "A expansão de um grupo não garante fidelidade quando reproduz comportamento que prejudica os convertidos.",
+            "limit": "Não condena compartilhar a fé com respeito."
+          },
+          {
+            "verse": 16,
+            "observation": "Os guias distinguem votos pelo templo e pelo ouro.",
+            "interpretation": "A distinção criticada permite manipular obrigações por critérios que invertiam a importância do sagrado.",
+            "limit": "Não acusa todo juramento judaico de fraude."
+          },
+          {
+            "verse": 17,
+            "observation": "Jesus pergunta se o ouro é maior que o templo.",
+            "interpretation": "A prioridade do santuário relativiza o valor econômico do ouro como critério de santificação.",
+            "limit": "Não afirma que edifícios atuais tenham poder mágico."
+          },
+          {
+            "verse": 18,
+            "observation": "A distinção casuística reaparece entre altar e oferta.",
+            "interpretation": "Jesus expõe uma lógica que pode transformar o cumprimento da palavra em conveniência.",
+            "limit": "Não manda reproduzir o sistema de ofertas do templo."
+          },
+          {
+            "verse": 19,
+            "observation": "O altar é apresentado como aquilo que santifica a oferta.",
+            "interpretation": "A pergunta revela a incoerência de atribuir maior importância ao objeto oferecido do que ao contexto cultual.",
+            "limit": "Não legitima lucro sob pretexto de santidade."
+          },
+          {
+            "verse": 20,
+            "observation": "Jurar pelo altar envolve o altar e aquilo sobre ele.",
+            "interpretation": "Jesus recusa a tentativa de separar artificialmente partes ligadas do mesmo ato religioso.",
+            "limit": "Não define sozinho uma doutrina completa dos votos."
+          },
+          {
+            "verse": 21,
+            "observation": "Jurar pelo templo envolve aquele que nele habita.",
+            "interpretation": "O argumento relaciona a palavra pronunciada à presença divina, não apenas a um edifício.",
+            "limit": "Não reduz Deus ao espaço material de um santuário."
+          },
+          {
+            "verse": 22,
+            "observation": "O céu é associado ao trono e à autoridade divina.",
+            "interpretation": "A seriedade da palavra não diminui por se recorrer a uma referência aparentemente indireta a Deus.",
+            "limit": "Não institui fórmulas verbais com poder autônomo."
+          },
+          {
+            "verse": 23,
+            "observation": "O dízimo minucioso das ervas contrasta com prioridades ignoradas.",
+            "interpretation": "Jesus censura a minúcia quando negligencia justiça, misericórdia e fidelidade, sem propor descuido com a obediência.",
+            "limit": "Não autoriza coerção financeira no culto cristão."
+          },
+          {
+            "verse": 24,
+            "observation": "O mosquito e o camelo formam uma imagem deliberadamente exagerada.",
+            "interpretation": "A hipérbole expõe o absurdo de rigor em detalhes aliado à tolerância de injustiças maiores.",
+            "limit": "Não transforma metáforas de cegueira em insultos a pessoas com deficiência."
+          },
+          {
+            "verse": 25,
+            "observation": "Utensílios limpos por fora figuram corações cheios de ganância.",
+            "interpretation": "A aparência cuidadosa não remove o desordenamento interior que produz práticas injustas.",
+            "limit": "Não condena a higiene ou costumes religiosos."
+          },
+          {
+            "verse": 26,
+            "observation": "Jesus ordena limpar primeiro o interior dos utensílios.",
+            "interpretation": "A integridade interna deve fundamentar o comportamento exterior em vez de ser substituída pelo ritual.",
+            "limit": "Não diz que a purificação interior dispense ações éticas."
+          },
+          {
+            "verse": 27,
+            "observation": "Sepulcros belos externamente contrastam com deterioração interna.",
+            "interpretation": "A comparação profética intensifica a denúncia de uma aparência santa que esconde corrupção.",
+            "limit": "Não classifica pessoas ou comunidades inteiras como impuras."
+          },
+          {
+            "verse": 28,
+            "observation": "Os mantos de bondade encobrem fingimento e maldade.",
+            "interpretation": "A imagem explicita que a aparência religiosa pode ocultar práticas contrárias à sua própria confissão.",
+            "limit": "Não autoriza especular sobre intenções íntimas sem evidência."
+          },
+          {
+            "verse": 29,
+            "observation": "Monumentos e homenagens são dedicados a profetas e justos mortos.",
+            "interpretation": "A memória ritual pode coexistir com a recusa da mensagem dos que são celebrados.",
+            "limit": "Não condena honrar pessoas que testemunharam a justiça."
+          },
+          {
+            "verse": 30,
+            "observation": "Os interlocutores dizem que não teriam repetido os crimes passados.",
+            "interpretation": "Jesus questiona uma superioridade moral presumida que não enfrenta a conduta presente.",
+            "limit": "Não torna toda pessoa responsável pelos crimes de antepassados."
+          },
+          {
+            "verse": 31,
+            "observation": "As próprias declarações reconhecem ligação com os perseguidores antigos.",
+            "interpretation": "O argumento prepara a denúncia de continuidade comportamental, não de culpa por descendência biológica.",
+            "limit": "Não permite antissemitismo ou culpabilização hereditária."
+          },
+          {
+            "verse": 32,
+            "observation": "Jesus denuncia a repetição da maldade dos antepassados.",
+            "interpretation": "A imagem de medida preenchida expressa a gravidade da persistência na injustiça.",
+            "limit": "Não ordena completar atos maus."
+          },
+          {
+            "verse": 33,
+            "observation": "A figura das víboras introduz pergunta sobre o juízo final.",
+            "interpretation": "A linguagem profética comunica advertência séria aos destinatários confrontados por Jesus.",
+            "limit": "Não autoriza insultos, ameaças ou violência."
+          },
+          {
+            "verse": 34,
+            "observation": "Jesus anuncia o envio de mensageiros e a resistência que sofrerão.",
+            "interpretation": "A denúncia vincula a postura atual à futura rejeição de enviados, tornando urgente a mudança de conduta.",
+            "limit": "Não ensina que sinagogas ou judeus sejam inerentemente violentos."
+          },
+          {
+            "verse": 35,
+            "observation": "Abel e Zacarias marcam a amplitude da história de perseguição dos justos.",
+            "interpretation": "A série evoca o peso acumulado da rejeição profética e a continuidade denunciada nesta geração.",
+            "limit": "A identidade precisa de Zacarias apresenta questões interpretativas; não imponha uma identificação incerta."
+          },
+          {
+            "verse": 36,
+            "observation": "A condenação anunciada recai sobre esta geração.",
+            "interpretation": "A advertência delimita o confronto narrativo e sublinha a responsabilidade de quem persiste na rejeição.",
+            "limit": "Não transfere culpa aos judeus de outras épocas."
+          },
+          {
+            "verse": 37,
+            "observation": "Jesus compara seu desejo de reunir Jerusalém ao cuidado de uma ave.",
+            "interpretation": "A ternura do acolhimento desejado aparece junto à recusa humana, sem reduzir o lamento a indiferença divina.",
+            "limit": "Não conclui que grupos atuais sejam coletivamente rejeitados."
+          },
+          {
+            "verse": 38,
+            "observation": "A casa de Jerusalém é anunciada como abandonada.",
+            "interpretation": "A advertência prepara o tema de desolação que será desenvolvido no capítulo seguinte.",
+            "limit": "Não legitima ocupação, destruição ou violência contra qualquer povo."
+          },
+          {
+            "verse": 39,
+            "observation": "O encerramento usa a bênção de quem vem em nome do Senhor.",
+            "interpretation": "O eco do Salmo 118 abre uma expectativa além da advertência, cuja cronologia o versículo não detalha.",
+            "limit": "Não constrói um calendário profético com base em frase isolada."
+          }
+        ]
+      }
+    }
+  }
+]
