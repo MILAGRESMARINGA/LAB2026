@@ -1,0 +1,1644 @@
+[
+  {
+    "book_id": 3,
+    "chapter_number": 13,
+    "study": {
+      "literary_context": {
+        "author": "Levítico integra o Pentateuco, tradicionalmente associado a Moisés. A instrução é comunicada a Moisés e Arão.",
+        "audience": "Israel na aliança, com responsabilidades próprias dos sacerdotes e da comunidade; o leitor cristão recebe este testemunho no conjunto das Escrituras.",
+        "genre": "Legislação cultual organizada em casos de exame, reexame, declaração e tratamento de objetos.",
+        "setting": "Após as distinções alimentares e relativas ao parto, as instruções abrangem alterações da pele e marcas em tecidos e couro no contexto do acampamento israelita."
+      },
+      "exegesis": {
+        "structure": "1–17: alterações da pele e exames sucessivos; 18–28: feridas e queimaduras; 29–44: cabeça, manchas e calvície; 45–46: vida fora do acampamento; 47–59: manchas em tecidos e couro.",
+        "terms": [
+          {
+            "term": "Tsaraat",
+            "explanation": "Categoria hebraica tradicionalmente traduzida por lepra, abrangendo alterações da pele e, neste capítulo, marcas em tecidos e couro. A nota da ONBV em 13:2 reconhece essa amplitude; não equivale ao diagnóstico moderno de hanseníase."
+          },
+          {
+            "term": "Puro e impuro",
+            "explanation": "Classificações cultuais relacionadas à participação na vida da comunidade da aliança, não juízos automáticos sobre a moralidade ou a dignidade de alguém."
+          },
+          {
+            "term": "Exame sacerdotal",
+            "explanation": "Atribuição de discernimento prevista na legislação de Israel; o sacerdote observa certos sinais e declara a condição ritual, não se identifica com um médico contemporâneo."
+          },
+          {
+            "term": "Sete dias",
+            "explanation": "Prazo de observação prescrito em vários casos incertos, com possibilidade de reexame; não estabelece uma duração clínica universal."
+          }
+        ]
+      },
+      "theology": "A santidade do Senhor se expressa no discernimento cultual de Israel. O texto ordena atenção aos sinais, prevê reexames e reconhece situações que não tornam alguém impuro. A legislação inclui separação real e dolorosa enquanto permanece a condição descrita, e Levítico 14 apresentará caminhos de reintegração. Não se deve confundir essas categorias históricas com merecimento moral, incapacidade espiritual ou diagnóstico contemporâneo. Nos Evangelhos, Jesus se aproxima de pessoas identificadas como leprosas, demonstra compaixão e respeita a apresentação sacerdotal prevista na Lei (Mc 1:40–45). A leitura cristã clássica, em perspectiva pentecostal arminiana, reconhece a iniciativa graciosa de Deus e a santificação pelo Espírito, que capacita uma resposta livre, responsável e amorosa. A doença não prova ausência de fé, e a igreja não reproduz sanções cultuais sobre pessoas enfermas nem promete cura imediata.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 10,
+          "start": 8,
+          "end": 11,
+          "explanation": "O encargo dos sacerdotes de discernir e ensinar as categorias de puro e impuro ajuda a compreender a função exercida no capítulo 13."
+        },
+        {
+          "book_id": 3,
+          "chapter": 14,
+          "start": 1,
+          "end": 7,
+          "explanation": "O capítulo seguinte apresenta ações de purificação quando a pessoa já se recuperou, mostrando que a separação não é necessariamente definitiva."
+        },
+        {
+          "book_id": 41,
+          "chapter": 1,
+          "start": 40,
+          "end": 45,
+          "explanation": "Jesus atende com compaixão a súplica de um homem identificado como leproso e manda que se apresente ao sacerdote segundo a instrução de Moisés."
+        },
+        {
+          "book_id": 42,
+          "chapter": 17,
+          "start": 11,
+          "end": 18,
+          "explanation": "Dez homens suplicam por misericórdia, recebem instrução de se apresentar aos sacerdotes e são purificados durante o caminho; um retorna agradecido."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural para aprofundar a função sacerdotal, o acampamento e os termos relativos a alterações de pele e materiais."
+        }
+      ],
+      "reflection": "A multiplicidade de exames e exceções impede que todo sinal visível seja tratado como motivo de exclusão. A misericórdia cristã rejeita o estigma e procura acolher quem sofre, respeitando as responsabilidades de cuidado.",
+      "tension": "Como manter discernimento responsável sem converter diferenças físicas em rótulos espirituais ou sociais? Como reconhecer a dor que a separação produz?",
+      "learning": "Distinga a classificação ritual, o exame histórico e os diagnósticos atuais. Leia a legislação em seu contexto e observe a compaixão de Jesus sem desrespeitar Israel nem prometer resultados médicos.",
+      "applications": [
+        "Observe nos versos 4–8 como a decisão pode ser revista diante de novos sinais.",
+        "Pergunte como a comunidade pode oferecer apoio digno a pessoas doentes, respeitando privacidade e orientação profissional.",
+        "Leia Marcos 1:40–45 e identifique a compaixão de Jesus sem impor aos enfermos a obrigação de serem curados."
+      ],
+      "prayer": "Senhor, dá-nos discernimento e misericórdia. Pelo teu Espírito ajuda-nos a tratar cada pessoa com dignidade, a cuidar dos que sofrem e a não confundir aparência com condição do coração. Em nome de Jesus, amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "3:13",
+        "edition": "ONBV",
+        "thesis": "O discernimento cultual é exercido por meio de observação, reavaliação e distinções específicas, sem que toda alteração da pele seja declarada impura.",
+        "summary": "A instrução apresenta diversos casos de alterações cutâneas, feridas, queimaduras, manchas e calvície. O sacerdote examina e, em casos incertos, reexamina antes de declarar a condição. Os versos 45–46 determinam a separação enquanto dura a condição e os versos 47–59 tratam de marcas em roupas e couro. O capítulo seguinte esclarece o processo de purificação.",
+        "reading_method": "Identifique os sinais que diferenciam cada caso, as ocasiões de reexame e os critérios de retorno. Considere as notas da ONBV e não converta as categorias antigas em diagnóstico moderno.",
+        "movements": [
+          {
+            "title": "Primeiros exames de pele",
+            "start": 1,
+            "end": 17,
+            "explanation": "O exame distingue manifestações iniciais, casos crônicos e mudanças de condição."
+          },
+          {
+            "title": "Feridas e queimaduras",
+            "start": 18,
+            "end": 28,
+            "explanation": "As marcas posteriores a lesões são examinadas segundo critérios próprios, com possibilidade de reconhecer cicatrizes."
+          },
+          {
+            "title": "Cabeça e manchas",
+            "start": 29,
+            "end": 44,
+            "explanation": "Há sinais particulares, mas nem toda alteração da pele ou dos cabelos é classificada como impureza."
+          },
+          {
+            "title": "Separação no acampamento",
+            "start": 45,
+            "end": 46,
+            "explanation": "A legislação prevê sinalização e moradia separada enquanto durar a condição."
+          },
+          {
+            "title": "Tecidos e couro",
+            "start": 47,
+            "end": 59,
+            "explanation": "Os materiais marcados são examinados, lavados, recortados ou destruídos conforme o caso."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "A nota da ONBV amplia o significado de lepra a outras condições cutâneas."
+          },
+          {
+            "verse": 6,
+            "insight": "A mancha pode ser declarada comum após a observação, distinguindo-a da categoria ritual restritiva."
+          },
+          {
+            "verse": 40,
+            "insight": "A calvície por si mesma não torna o homem impuro."
+          },
+          {
+            "verse": 46,
+            "insight": "A duração da separação está vinculada à permanência da condição."
+          },
+          {
+            "verse": 47,
+            "insight": "O mesmo termo hebraico alcança marcas em roupas, evidenciando que não corresponde simplesmente a uma doença moderna."
+          }
+        ],
+        "biblical_theology": "Levítico 10 explica o dever de discernimento sacerdotal; Levítico 14 descreve a purificação após a recuperação. Marcos 1:40–45 e Lucas 17:11–18 testemunham a misericórdia de Jesus diante de pessoas separadas por uma condição reconhecida pela Lei. A santidade cristã recebida na graça não converte enfermidade em condenação, e o amor ao próximo orienta o cuidado.",
+        "doctrines": [
+          {
+            "title": "Discernimento",
+            "verse": 5,
+            "teaching": "A observação reiterada integra o serviço sacerdotal neste contexto.",
+            "limit": "Não dar ao líder cristão competência para diagnosticar enfermidades."
+          },
+          {
+            "title": "Dignidade",
+            "verse": 40,
+            "teaching": "O texto distingue calvície de uma condição ritual restritiva, impedindo uma generalização visual.",
+            "limit": "Não medir a dignidade ou a fé pela aparência."
+          },
+          {
+            "title": "Misericórdia e reintegração",
+            "verse": 46,
+            "teaching": "A separação tem duração ligada à condição; o capítulo seguinte fornece instrução de purificação.",
+            "limit": "Não impor a exclusão levítica na igreja nem desprezar as pessoas enfermas."
+          }
+        ],
+        "interpretive_care": "Tsaraat não é sinônimo de hanseníase moderna. As distinções de Israel são históricas e cultuais, não orientações clínicas ou justificativa de estigma. Não diagnostique pela aparência, não prescreva isolamento, não atribua enfermidade a pecado individual e não interprete a ausência de cura como falta de fé. Procure assistência profissional quando necessário, preservando privacidade e dignidade.",
+        "questions": [
+          "Por que a norma prevê reexame em vez de equiparar todas as manchas?",
+          "Como os versos 38–41 e 47 ajudam a compreender a amplitude da classificação?",
+          "Como a igreja pode acolher quem sofre sem ignorar cuidados responsáveis?"
+        ],
+        "exercise": "Liste as situações que recebem nova observação e aquelas que não são consideradas impuras. Compare com Marcos 1:40–45 e escreva uma proposta de cuidado respeitoso a alguém enfermo.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Moisés e Arão recebem a instrução divina.",
+            "interpretation": "O discernimento é situado dentro das responsabilidades da aliança.",
+            "limit": "Não aplicar autoridade sacerdotal automaticamente a líderes modernos."
+          },
+          {
+            "verse": 2,
+            "observation": "Inchaço, erupção ou mancha motivam apresentação ao sacerdote.",
+            "interpretation": "A nota da ONBV reconhece múltiplas alterações de pele na categoria.",
+            "limit": "Não equiparar a hanseníase moderna nem diagnosticar pelo aspecto."
+          },
+          {
+            "verse": 3,
+            "observation": "Pelos brancos e mancha aparentemente profunda levam à declaração de impureza.",
+            "interpretation": "O exame avalia sinais previstos para a classificação cultual.",
+            "limit": "Não usar esses critérios como diagnóstico clínico."
+          },
+          {
+            "verse": 4,
+            "observation": "A mancha superficial sem pelos brancos leva à espera de sete dias.",
+            "interpretation": "Um caso incerto não recebe imediatamente a classificação definitiva.",
+            "limit": "Não prescrever isolamento por esse prazo na atualidade."
+          },
+          {
+            "verse": 5,
+            "observation": "A estabilidade da mancha leva a mais sete dias de observação.",
+            "interpretation": "A decisão aguarda evolução do sinal em vez de presumir seu significado.",
+            "limit": "Não generalizar o intervalo para doenças atuais."
+          },
+          {
+            "verse": 6,
+            "observation": "A perda de brilho sem alastramento permite a declaração sacerdotal de pureza, seguida da lavagem das roupas.",
+            "interpretation": "O texto distingue erupção comum da condição restritiva.",
+            "limit": "Não interpretar a lavagem como cura médica."
+          },
+          {
+            "verse": 7,
+            "observation": "Uma mancha que se espalha após a declaração inicial requer novo exame.",
+            "interpretation": "A avaliação pode ser reconsiderada conforme o caso muda.",
+            "limit": "Não transformar reavaliação em acusação."
+          },
+          {
+            "verse": 8,
+            "observation": "O alastramento confirmado leva à declaração de impureza.",
+            "interpretation": "A mudança da manifestação altera a classificação ritual.",
+            "limit": "Não associar progressão a culpa pessoal."
+          },
+          {
+            "verse": 9,
+            "observation": "A pessoa que apresenta sinais da condição é levada ao sacerdote.",
+            "interpretation": "O exame está a cargo da função cultual estabelecida.",
+            "limit": "Não substituir profissional de saúde por ministro."
+          },
+          {
+            "verse": 10,
+            "observation": "Inchaço branco, pelos brancos e ferida aberta compõem os sinais.",
+            "interpretation": "A norma combina características de uma manifestação específica.",
+            "limit": "Não aplicar essa combinação como diagnóstico contemporâneo."
+          },
+          {
+            "verse": 11,
+            "observation": "O quadro reconhecido como crônico é declarado impuro sem espera adicional de verificação.",
+            "interpretation": "A instrução distingue casos claros e casos incertos.",
+            "limit": "Não entender cronicidade como inferioridade espiritual."
+          },
+          {
+            "verse": 12,
+            "observation": "O sacerdote considera a extensão da alteração por todo o corpo.",
+            "interpretation": "A observação descreve até onde é possível verificar a pele.",
+            "limit": "Não exigir exame invasivo na igreja."
+          },
+          {
+            "verse": 13,
+            "observation": "A condição inteiramente branca é declarada cerimonialmente pura.",
+            "interpretation": "A extensão por si só não determina a impureza; há critérios próprios.",
+            "limit": "Não confundir declaração cultual com atestado clínico."
+          },
+          {
+            "verse": 14,
+            "observation": "A presença posterior de ferida aberta implica impureza.",
+            "interpretation": "A classificação pode mudar com a condição observada.",
+            "limit": "Não vincular recaída a falta de fé."
+          },
+          {
+            "verse": 15,
+            "observation": "O sacerdote declara impureza diante da ferida aberta prevista neste caso.",
+            "interpretation": "A decisão é vinculada ao sinal descrito e à legislação.",
+            "limit": "Não diagnosticar qualquer ferida como tsaraat."
+          },
+          {
+            "verse": 16,
+            "observation": "O retrocesso da ferida e o embranquecimento motivam retorno ao sacerdote.",
+            "interpretation": "O procedimento admite revisão após mudança do estado.",
+            "limit": "Não prometer recuperação com um rito."
+          },
+          {
+            "verse": 17,
+            "observation": "Confirmada a condição inteiramente branca, a pessoa é declarada pura.",
+            "interpretation": "A norma prevê retorno à condição de pureza após a confirmação pelo sacerdote.",
+            "limit": "Não usar a aparência como garantia de saúde."
+          },
+          {
+            "verse": 18,
+            "observation": "O caso seguinte parte de uma ferida purulenta já sarada.",
+            "interpretation": "Uma lesão anterior fornece o contexto para observar novas marcas.",
+            "limit": "Não presumir que toda cicatriz seja impura."
+          },
+          {
+            "verse": 19,
+            "observation": "Uma alteração branca ou avermelhada em seu lugar exige exame.",
+            "interpretation": "A legislação distingue a recuperação anterior da nova manifestação.",
+            "limit": "Não confundir a apresentação ritual com avaliação clínica atual."
+          },
+          {
+            "verse": 20,
+            "observation": "Profundidade aparente e pelos brancos conduzem à declaração de impureza.",
+            "interpretation": "O sinal surgido após a lesão recebe classificação específica.",
+            "limit": "Não aplicar essa observação como teste médico."
+          },
+          {
+            "verse": 21,
+            "observation": "Sem aqueles sinais, segue-se observação por sete dias.",
+            "interpretation": "A norma impede decisão imediata em circunstância menos clara.",
+            "limit": "Não impor os antigos prazos."
+          },
+          {
+            "verse": 22,
+            "observation": "O espalhamento da mancha altera a classificação para impura.",
+            "interpretation": "O reexame considera a evolução do sinal antes de declarar a condição cultual.",
+            "limit": "Não atribuir o agravamento a pecado."
+          },
+          {
+            "verse": 23,
+            "observation": "A marca que não cresce é reconhecida como cicatriz e declarada pura.",
+            "interpretation": "O texto distingue marca residual de manifestação restritiva.",
+            "limit": "Não estigmatizar pessoas com cicatrizes."
+          },
+          {
+            "verse": 24,
+            "observation": "O caso de queimadura considera uma marca avermelhada ou branca sobre a carne viva.",
+            "interpretation": "A instrução acrescenta um contexto de lesão diferente.",
+            "limit": "Não tratar queimaduras pela legislação cultual."
+          },
+          {
+            "verse": 25,
+            "observation": "Pelos brancos e profundidade aparente levam à declaração de impureza nesse caso.",
+            "interpretation": "A avaliação segue critérios definidos para a alteração após queimadura.",
+            "limit": "Não equiparar esse quadro a doença moderna específica."
+          },
+          {
+            "verse": 26,
+            "observation": "A ausência dos sinais descritos conduz a sete dias de observação.",
+            "interpretation": "O exame distingue casos incertos e admite espera.",
+            "limit": "Não adiar assistência clínica por causa do prazo antigo."
+          },
+          {
+            "verse": 27,
+            "observation": "O reexame verifica se a marca se espalhou.",
+            "interpretation": "O alastramento determina a impureza segundo a norma.",
+            "limit": "Não converter o critério em julgamento moral."
+          },
+          {
+            "verse": 28,
+            "observation": "A ausência de avanço e a perda de brilho permitem reconhecer a cicatriz da queimadura.",
+            "interpretation": "A declaração de pureza distingue a marca residual da condição cultual restritiva.",
+            "limit": "Não identificar a pureza com ausência universal de doença."
+          },
+          {
+            "verse": 29,
+            "observation": "Uma ferida na cabeça ou no queixo introduz outro caso.",
+            "interpretation": "A instrução contempla homens e mulheres e particulariza a região afetada.",
+            "limit": "Não atribuir significado espiritual ao local da lesão."
+          },
+          {
+            "verse": 30,
+            "observation": "Profundidade aparente e pelos finos amarelados caracterizam a condição chamada sarna na ONBV.",
+            "interpretation": "A nota reconhece alternativas de tradução e incerteza terminológica.",
+            "limit": "Não identificar automaticamente a condição com sarna moderna."
+          },
+          {
+            "verse": 31,
+            "observation": "Uma mancha superficial sem pelo escuro requer espera de sete dias.",
+            "interpretation": "A combinação diferente de sinais conduz a observação.",
+            "limit": "Não prescrever isolamento a partir desta descrição."
+          },
+          {
+            "verse": 32,
+            "observation": "O reexame procura alastramento, pelos amarelados e profundidade.",
+            "interpretation": "O procedimento volta aos critérios pertinentes à região afetada.",
+            "limit": "Não exigir que líderes atuais façam inspeções corporais."
+          },
+          {
+            "verse": 33,
+            "observation": "A raspagem preserva os pelos da área afetada e segue-se nova espera.",
+            "interpretation": "O procedimento antigo prepara nova observação sem remover o sinal principal.",
+            "limit": "Não reproduzir a raspagem como tratamento."
+          },
+          {
+            "verse": 34,
+            "observation": "Sem alastramento ou profundidade, o sacerdote pode declarar a pessoa pura, seguindo-se a lavagem das roupas.",
+            "interpretation": "A norma admite conclusão favorável após repetição do exame.",
+            "limit": "Não transformar a lavagem em método de cura."
+          },
+          {
+            "verse": 35,
+            "observation": "O avanço após a purificação exige reconsiderar a condição.",
+            "interpretation": "A declaração inicial não elimina a possibilidade de mudança.",
+            "limit": "Não responsabilizar a pessoa pela recorrência."
+          },
+          {
+            "verse": 36,
+            "observation": "O alastramento confirmado basta neste caso para a impureza.",
+            "interpretation": "Um sinal decisivo torna dispensável verificar novamente a cor dos pelos.",
+            "limit": "Não generalizar esse critério fora do caso cultual."
+          },
+          {
+            "verse": 37,
+            "observation": "A estabilidade e o crescimento de pelos sadios levam à declaração de pureza.",
+            "interpretation": "O procedimento admite recuperação e revisão da condição.",
+            "limit": "Não prometer que todos terão os mesmos sinais de melhora."
+          },
+          {
+            "verse": 38,
+            "observation": "O texto passa a manchas claras na pele de homens e mulheres.",
+            "interpretation": "A categoria visível ainda precisa ser examinada.",
+            "limit": "Não associar automaticamente diferenças de pigmentação à impureza."
+          },
+          {
+            "verse": 39,
+            "observation": "Manchas brancas sem brilho recebem declaração de pureza.",
+            "interpretation": "A alteração visual por si só não basta para a classificação restritiva.",
+            "limit": "Não interpretar manchas cutâneas como indicação espiritual."
+          },
+          {
+            "verse": 40,
+            "observation": "A queda de cabelos pode ser apenas calvície, sem impureza.",
+            "interpretation": "O texto explicitamente distingue uma característica corporal comum da condição ritual.",
+            "limit": "Não humilhar pessoas pela aparência."
+          },
+          {
+            "verse": 41,
+            "observation": "A calvície frontal também não torna o homem impuro.",
+            "interpretation": "A exceção anterior é aplicada a outra distribuição da perda de cabelo.",
+            "limit": "Não criar padrões religiosos de aparência."
+          },
+          {
+            "verse": 42,
+            "observation": "Uma ferida avermelhada na área calva constitui um caso diferente.",
+            "interpretation": "A ferida, não a calvície isolada, motiva a classificação descrita.",
+            "limit": "Não transformar toda vermelhidão em diagnóstico."
+          },
+          {
+            "verse": 43,
+            "observation": "O sacerdote examina a ferida inchada e avermelhada.",
+            "interpretation": "A comparação com alterações cutâneas integra o discernimento ritual.",
+            "limit": "Não delegar diagnóstico clínico à liderança religiosa."
+          },
+          {
+            "verse": 44,
+            "observation": "A ferida confirmada motiva declaração de impureza.",
+            "interpretation": "O texto associa a classificação ao caso específico examinado.",
+            "limit": "Não atribuir culpa moral ao enfermo."
+          },
+          {
+            "verse": 45,
+            "observation": "Vestuário rasgado, cabelos despenteados, rosto parcialmente coberto e aviso sinalizam a condição.",
+            "interpretation": "A legislação estabelece formas públicas de identificação no acampamento antigo.",
+            "limit": "Não impor exposição, vergonha ou divulgação de informações médicas."
+          },
+          {
+            "verse": 46,
+            "observation": "Enquanto dura a condição, a pessoa vive separada fora do acampamento.",
+            "interpretation": "A separação é vinculada à permanência do estado ritual, com instruções posteriores de reintegração.",
+            "limit": "Não reproduzir exclusão no contexto cristão nem negar apoio aos enfermos."
+          },
+          {
+            "verse": 47,
+            "observation": "Marcas classificadas pelo mesmo termo aparecem em roupas de lã e linho.",
+            "interpretation": "A nota da ONBV admite mofo e indica a amplitude da palavra hebraica.",
+            "limit": "Não usar essa categoria como diagnóstico microbiológico."
+          },
+          {
+            "verse": 48,
+            "observation": "A instrução inclui materiais tecidos, entrelaçados e de couro.",
+            "interpretation": "A classificação abrange objetos e não apenas pele humana.",
+            "limit": "Não confundir contaminação do material e culpa do proprietário."
+          },
+          {
+            "verse": 49,
+            "observation": "Marcas verdes ou vermelhas motivam apresentação para exame.",
+            "interpretation": "A cor integra a descrição cultual de objetos afetados.",
+            "limit": "Não identificar a espécie de fungo pela descrição antiga."
+          },
+          {
+            "verse": 50,
+            "observation": "O sacerdote examina e separa o objeto por sete dias.",
+            "interpretation": "O procedimento de observação aplica-se também aos materiais.",
+            "limit": "Não estabelecer protocolos sanitários modernos a partir do rito."
+          },
+          {
+            "verse": 51,
+            "observation": "O espalhamento da marca leva à declaração de impureza do objeto.",
+            "interpretation": "A evolução distingue a situação de outros casos possíveis.",
+            "limit": "Não atribuir ao objeto uma força espiritual maligna."
+          },
+          {
+            "verse": 52,
+            "observation": "O material afetado nessa condição deve ser destruído pelo fogo.",
+            "interpretation": "A legislação prevê descarte específico para a situação descrita.",
+            "limit": "Não prescrever queima doméstica de roupas ou objetos."
+          },
+          {
+            "verse": 53,
+            "observation": "A ausência de alastramento abre caminho para outro procedimento.",
+            "interpretation": "A primeira observação não determina automaticamente destruição.",
+            "limit": "Não generalizar a classificação a todos os materiais manchados."
+          },
+          {
+            "verse": 54,
+            "observation": "O objeto é lavado e separado por mais sete dias.",
+            "interpretation": "A norma determina nova observação após a lavagem.",
+            "limit": "Não tomar esse procedimento como desinfecção comprovada."
+          },
+          {
+            "verse": 55,
+            "observation": "Se a cor persiste mesmo sem alastramento, o objeto é considerado impuro e queimado.",
+            "interpretation": "A estabilidade sozinha não basta quando a marca mantém a aparência.",
+            "limit": "Não reproduzir a queima como recomendação sanitária."
+          },
+          {
+            "verse": 56,
+            "observation": "A perda de cor e brilho conduz ao recorte da parte afetada.",
+            "interpretation": "O texto distingue a remoção localizada da destruição de todo o objeto.",
+            "limit": "Não oferecer esse procedimento como técnica atual de descontaminação."
+          },
+          {
+            "verse": 57,
+            "observation": "Se a marca reaparece e se espalha, a peça deve ser queimada.",
+            "interpretation": "A recorrência modifica a disposição prevista para o material.",
+            "limit": "Não supor que reincidência revele maldição."
+          },
+          {
+            "verse": 58,
+            "observation": "Quando a marca desaparece, nova lavagem permite reutilização.",
+            "interpretation": "A norma admite a recuperação do objeto em determinadas condições.",
+            "limit": "Não usar a autorização ritual como certificação de segurança moderna."
+          },
+          {
+            "verse": 59,
+            "observation": "O encerramento resume os regulamentos sobre roupas e couro.",
+            "interpretation": "A finalidade expressa é distinguir objetos puros e impuros dentro da aliança.",
+            "limit": "Não converter classificação cultual em critério de valor humano."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 3,
+    "chapter_number": 14,
+    "study": {
+      "literary_context": {
+        "author": "Levítico faz parte do Pentateuco, tradicionalmente associado a Moisés. As instruções são dirigidas a ele e, na segunda parte, também a Arão.",
+        "audience": "Israel, cuja vida cultual é organizada em torno do Tabernáculo; sacerdotes, proprietários e pessoas em reintegração são destinatários específicos.",
+        "genre": "Legislação cultual de purificação, com procedimentos, alternativas econômicas e decisões condicionadas a exames.",
+        "setting": "Após os critérios de Levítico 13, o capítulo trata da recuperação de pessoas afastadas e contempla casas na futura ocupação de Canaã."
+      },
+      "exegesis": {
+        "structure": "1–9: exame, purificação inicial e retorno gradual; 10–20: ofertas do oitavo dia; 21–32: alternativa econômica; 33–48: exame e intervenção nas casas; 49–53: purificação da casa; 54–57: síntese.",
+        "terms": [
+          {
+            "term": "Tsaraat",
+            "explanation": "Categoria hebraica tradicionalmente vertida por lepra; neste contexto abrange pele, tecidos e casas, não equivale à hanseníase moderna."
+          },
+          {
+            "term": "Pureza",
+            "explanation": "Condição cultual regulada na aliança de Israel; não é escala de dignidade nem diagnóstico médico."
+          },
+          {
+            "term": "Oferta pela culpa",
+            "explanation": "Modalidade de sacrifício que integra o rito de restauração; sua presença não identifica uma transgressão específica como causa da condição física."
+          },
+          {
+            "term": "Expiação",
+            "explanation": "A ação ritual prescrita, expressa pela ONBV também em linguagem de perdão, visa à restauração cultual perante Deus."
+          }
+        ]
+      },
+      "theology": "A lei não termina com a identificação de uma condição que separa a pessoa da comunidade. Prevê exame após recuperação, purificação e retorno, incluindo alternativa acessível para quem não tem recursos. Na leitura cristã, Lucas 17 recorda Jesus instruindo pessoas afetadas por uma condição chamada lepra a se mostrarem aos sacerdotes e destaca a gratidão de um samaritano. Hebreus 10 fundamenta o acesso a Deus na oferta de Cristo. A tradição cristã clássica, em perspectiva pentecostal arminiana, confessa a iniciativa graciosa de Deus e a resposta de fé, sustentada pelo Espírito; pede cura com esperança sem responsabilizar o enfermo por resultados. O serviço da igreja oferece acolhimento, oração e cuidado concreto sem reencenar sacrifícios nem tomar a legislação israelita por protocolo médico.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 13,
+          "start": 45,
+          "end": 46,
+          "explanation": "O afastamento descrito no capítulo anterior explica a importância do retorno em Levítico 14."
+        },
+        {
+          "book_id": 3,
+          "chapter": 8,
+          "start": 22,
+          "end": 24,
+          "explanation": "A aplicação de sangue durante a ordenação sacerdotal oferece um paralelo formal, sem igualar as finalidades dos ritos."
+        },
+        {
+          "book_id": 42,
+          "chapter": 17,
+          "start": 12,
+          "end": 19,
+          "explanation": "Jesus encontra pessoas afetadas pela lepra, orienta sua apresentação aos sacerdotes e destaca a gratidão do que retorna."
+        },
+        {
+          "book_id": 58,
+          "chapter": 10,
+          "start": 19,
+          "end": 25,
+          "explanation": "A confiança de entrar na presença de Deus em Cristo fundamenta a vida comunitária cristã e o incentivo mútuo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural sobre as categorias de pureza e as práticas de restauração em Israel."
+        }
+      ],
+      "reflection": "O sacerdote sai do acampamento para encontrar a pessoa que já recuperou a saúde. A comunidade não precisa perpetuar um afastamento quando a condição cessou. A igreja pode aprender a reconhecer quem esteve isolado, oferecendo cuidado sem suspeitas injustas.",
+      "tension": "Como reconhecer a importância histórica do culto de Israel e seu caminho de reintegração sem exigir ritos antigos nem supor que enfermidade ou dano material revelem culpa?",
+      "learning": "Diferencie recuperação, classificação cultual e reintegração. Observe a alternativa econômica e o exame das casas, sem confundir a categoria tsaraat com diagnóstico moderno. Em Cristo, pratique acolhimento e apoio responsável.",
+      "applications": [
+        "Leia os versos 2–9 e identifique em que momento ocorre a recuperação e quando começa a reintegração ritual.",
+        "Acolha quem retorna à convivência após afastamento, respeitando seu consentimento, sua dignidade e recomendações de profissionais de saúde.",
+        "Quando houver problema de saúde ou habitação, busque avaliação qualificada e ofereça solidariedade sem atribuir culpa espiritual."
+      ],
+      "prayer": "Senhor, agradecemos por tua graça e pelo acesso a ti em Cristo. Concede-nos pelo Espírito compaixão e discernimento para cuidar de quem sofre ou esteve afastado. Livra-nos de preconceitos e de julgamentos precipitados. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "3:14",
+        "edition": "ONBV",
+        "thesis": "A aliança de Israel prevê procedimentos de purificação e retorno após a recuperação, com alternativas econômicas e discernimento também nas habitações.",
+        "summary": "Levítico 14 descreve o exame de uma pessoa recuperada, a purificação inicial, o retorno gradual e as ofertas do oitavo dia. Inclui uma modalidade para os pobres. Em seguida regulamenta o exame, a possível recuperação ou demolição e a purificação das casas. A síntese final retoma as categorias cultuais.",
+        "reading_method": "Observe as condições que antecedem cada etapa, compare as duas modalidades econômicas e separe a legislação sobre pessoas daquela sobre casas. Preserve as incertezas dos termos antigos e da tradução.",
+        "movements": [
+          {
+            "title": "Retorno inicial",
+            "start": 1,
+            "end": 9,
+            "explanation": "O exame da recuperação precede a purificação e o retorno gradual."
+          },
+          {
+            "title": "Ofertas do oitavo dia",
+            "start": 10,
+            "end": 20,
+            "explanation": "O sacerdote realiza os atos de restauração cultual previstos para a pessoa recuperada."
+          },
+          {
+            "title": "Alternativa econômica",
+            "start": 21,
+            "end": 32,
+            "explanation": "A lei contempla diferentes recursos sem mudar a finalidade do rito."
+          },
+          {
+            "title": "Exame das casas",
+            "start": 33,
+            "end": 48,
+            "explanation": "A observação e a persistência das manchas determinam as disposições."
+          },
+          {
+            "title": "Purificação e síntese",
+            "start": 49,
+            "end": 57,
+            "explanation": "O rito conclui a restauração da casa e a lei resume suas categorias."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "O sacerdote vai até a pessoa recuperada; a recuperação antecede o rito."
+          },
+          {
+            "verse": 8,
+            "insight": "O retorno ao acampamento não encerra todas as etapas."
+          },
+          {
+            "verse": 21,
+            "insight": "O texto prevê alternativa para quem não tem recursos."
+          },
+          {
+            "verse": 48,
+            "insight": "A lei prevê a possibilidade de recuperar a casa."
+          }
+        ],
+        "biblical_theology": "A exclusão temporária de Levítico 13 encontra em Levítico 14 um caminho de retorno. A aplicação de sangue guarda semelhança formal com Levítico 8 sem transformar a pessoa em sacerdote. Lucas 17 situa a atuação de Jesus no ambiente cultual de Israel; Hebreus 10 fundamenta a aproximação cristã de Deus e a comunhão em Cristo. A graça que antecede a resposta humana sustenta acolhimento e santidade, não estigma.",
+        "doctrines": [
+          {
+            "title": "Restauração",
+            "verse": 3,
+            "teaching": "O exame da recuperação é seguido por um caminho de retorno previsto na aliança.",
+            "limit": "Não associar doença ou afastamento automaticamente a culpa pessoal."
+          },
+          {
+            "title": "Acessibilidade cultual",
+            "verse": 21,
+            "teaching": "A diferença de recursos não impede o cumprimento da finalidade de purificação.",
+            "limit": "Não converter contribuições em condição de acesso a Cristo."
+          },
+          {
+            "title": "Discernimento",
+            "verse": 57,
+            "teaching": "As classificações descrevem uma condição cultual em Israel e exigem cuidado ao interpretar a legislação.",
+            "limit": "Não transformar decisões antigas em diagnóstico médico ou juízo sobre dignidade."
+          }
+        ],
+        "interpretive_care": "Tsaraat não é sinônimo de hanseníase moderna. Purificação cultual não é tratamento, e o texto não estabelece que toda condição resulte de pecado individual. Preserve o respeito ao judaísmo. A ONBV apresenta pé esquerdo nos versos 17 e 28, em contraste com direito nos versos 14 e 25; não inferir um significado espiritual dessa diferença. As normas para casas não constituem guia de engenharia ou de saúde. Não obrigue pessoas doentes a isolamento religioso nem prometa cura ou retorno imediato.",
+        "questions": [
+          "Qual a importância do deslocamento do sacerdote até a pessoa recuperada no verso 3?",
+          "O que a alternativa dos versos 21–32 ensina sobre o acesso ao culto dentro da aliança?",
+          "Como Hebreus 10 orienta a acolhida cristã sem repetir os sacrifícios de Israel?"
+        ],
+        "exercise": "Organize em uma linha do tempo o exame, a purificação inicial, o retorno gradual e as ofertas. Compare as duas modalidades de recursos e escreva uma ação de acolhimento que preserve a dignidade de quem retorna à comunidade.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor comunica novas instruções a Moisés.",
+            "interpretation": "A regulamentação procede da aliança e sucede os critérios de Levítico 13.",
+            "limit": "Não atribuir inspiração divina a protocolos modernos por analogia."
+          },
+          {
+            "verse": 2,
+            "observation": "O sacerdote recebe a pessoa em processo de reintegração.",
+            "interpretation": "O novo objeto da lei é a purificação, depois da condição anteriormente identificada.",
+            "limit": "Não equiparar a classificação antiga a diagnóstico médico."
+          },
+          {
+            "verse": 3,
+            "observation": "O sacerdote vai para fora do acampamento examinar quem recuperou a saúde.",
+            "interpretation": "A cura antecede o rito; o encarregado se desloca até quem estava afastado.",
+            "limit": "Não dizer que o sacerdote cura pela inspeção."
+          },
+          {
+            "verse": 4,
+            "observation": "Duas aves puras, cedro, tecido carmesim e hissopo são solicitados.",
+            "interpretation": "Os elementos formam um conjunto prescrito, cuja explicação simbólica não é dada em detalhe.",
+            "limit": "Não atribuir propriedades mágicas a plantas ou cores."
+          },
+          {
+            "verse": 5,
+            "observation": "Uma ave é morta em recipiente de barro associado à água corrente.",
+            "interpretation": "O rito combina sangue e água em uma ação cultual específica.",
+            "limit": "Não reproduzir o sacrifício como prática cristã."
+          },
+          {
+            "verse": 6,
+            "observation": "O sacerdote mergulha os elementos e a ave viva no sangue da ave morta.",
+            "interpretation": "A ação prepara a aspersão e conecta as duas aves no mesmo procedimento.",
+            "limit": "Não formular uma tipologia rígida para cada objeto."
+          },
+          {
+            "verse": 7,
+            "observation": "Sete aspersões precedem a declaração de pureza e a soltura da ave viva.",
+            "interpretation": "O rito culmina no reconhecimento da condição e na liberação da ave.",
+            "limit": "Não interpretar o número de aspersões como fórmula universal de cura."
+          },
+          {
+            "verse": 8,
+            "observation": "A pessoa lava roupas, raspa os pelos e se banha; volta ao acampamento, mas aguarda sete dias fora da tenda.",
+            "interpretation": "A reintegração é gradual, com etapas distintas de acesso.",
+            "limit": "Não prescrever afastamento familiar por aparência ou condição de saúde."
+          },
+          {
+            "verse": 9,
+            "observation": "No sétimo dia a raspagem e a lavagem são repetidas.",
+            "interpretation": "A passagem delimita um período e uma ação antes da próxima etapa do culto.",
+            "limit": "Não exigir alteração corporal como prova de conversão."
+          },
+          {
+            "verse": 10,
+            "observation": "No oitavo dia são trazidos dois cordeiros sem defeito, uma cordeira de um ano, farinha preparada e azeite.",
+            "interpretation": "A restauração cultual envolve diferentes modalidades de oferta.",
+            "limit": "Não converter a quantidade de bens em índice de espiritualidade."
+          },
+          {
+            "verse": 11,
+            "observation": "O sacerdote apresenta a pessoa e suas ofertas à entrada do Tabernáculo.",
+            "interpretation": "Aquele que esteve fora do acampamento aproxima-se agora do centro do culto de Israel.",
+            "limit": "Não transformar o acesso a Deus em privilégio concedido por líder moderno."
+          },
+          {
+            "verse": 12,
+            "observation": "Um cordeiro e o azeite são apresentados com o gesto prescrito.",
+            "interpretation": "A oferta pela culpa integra o processo cultual de retorno.",
+            "limit": "Não inferir pecado específico como causa da doença anterior."
+          },
+          {
+            "verse": 13,
+            "observation": "O cordeiro é morto no local de outros sacrifícios e sua oferta pertence ao sacerdote.",
+            "interpretation": "A legislação insere esse rito nas categorias de sacrifício já estabelecidas.",
+            "limit": "Não reivindicar por analogia bens de membros da igreja."
+          },
+          {
+            "verse": 14,
+            "observation": "O sangue é aplicado à orelha direita e aos polegares direitos da mão e do pé.",
+            "interpretation": "A marcação corporal lembra Levítico 8:23–24 e assinala a pessoa no rito.",
+            "limit": "Não afirmar que cada parte do corpo tem um significado espiritual explicitado."
+          },
+          {
+            "verse": 15,
+            "observation": "O azeite é derramado na palma esquerda do sacerdote.",
+            "interpretation": "O modo de proceder é detalhado antes da aspersão.",
+            "limit": "Não atribuir eficácia espiritual autônoma ao óleo."
+          },
+          {
+            "verse": 16,
+            "observation": "O sacerdote utiliza o dedo direito para aspergir azeite sete vezes perante o Senhor.",
+            "interpretation": "A orientação é cultual e não descreve técnica de tratamento corporal.",
+            "limit": "Não transformar a repetição em técnica para obter resposta divina."
+          },
+          {
+            "verse": 17,
+            "observation": "O azeite é aplicado à orelha e aos polegares; a ONBV imprime pé esquerdo nesta etapa.",
+            "interpretation": "A aplicação acompanha o rito anterior, embora a descrição do pé na edição difira do verso 14.",
+            "limit": "Não elaborar doutrina sobre lateralidade nem harmonizar silenciosamente a edição."
+          },
+          {
+            "verse": 18,
+            "observation": "O azeite restante é posto sobre a cabeça, no ato de expiação que a ONBV exprime como perdão.",
+            "interpretation": "Este ato integra a restauração diante do Senhor; as ofertas dos versos 19–20 ainda completam a purificação.",
+            "limit": "Não tomar a linguagem sacrificial como prova de que a condição física resultou de culpa pessoal."
+          },
+          {
+            "verse": 19,
+            "observation": "O sacerdote oferece pelo pecado e prepara a oferta queimada.",
+            "interpretation": "As duas ofertas têm funções distintas no procedimento de purificação.",
+            "limit": "Não prescrever sacrifícios para obter perdão cristão."
+          },
+          {
+            "verse": 20,
+            "observation": "A oferta queimada e a de cereais completam a etapa no altar.",
+            "interpretation": "O texto reúne expiação e reconhecimento cultual de pureza.",
+            "limit": "Não substituir a graça por uma sequência de pagamentos."
+          },
+          {
+            "verse": 21,
+            "observation": "Quem não dispõe dos recursos recebe uma modalidade com um cordeiro, farinha e azeite.",
+            "interpretation": "A lei considera as condições econômicas sem dispensar a finalidade da reintegração.",
+            "limit": "Não cobrar proporcionalmente para vender acesso ao perdão."
+          },
+          {
+            "verse": 22,
+            "observation": "Duas aves acessíveis substituem parte dos animais das ofertas.",
+            "interpretation": "As finalidades das ofertas pelo pecado e queimada são preservadas.",
+            "limit": "Não envergonhar quem tem poucos recursos."
+          },
+          {
+            "verse": 23,
+            "observation": "As ofertas da alternativa também são levadas no oitavo dia à entrada do Tabernáculo.",
+            "interpretation": "A diferença material não cria outro local nem outro destinatário do culto.",
+            "limit": "Não tratar pessoas de baixa renda como participantes de segunda classe."
+          },
+          {
+            "verse": 24,
+            "observation": "O cordeiro e o azeite recebem o gesto de apresentação diante do Senhor.",
+            "interpretation": "O núcleo do procedimento permanece na modalidade para os pobres.",
+            "limit": "Não associar valor religioso à riqueza."
+          },
+          {
+            "verse": 25,
+            "observation": "O sangue da oferta é aplicado à orelha e aos polegares direitos.",
+            "interpretation": "O texto retoma a marcação da primeira modalidade sem introduzir outra condição de pureza.",
+            "limit": "Não exigir marca corporal para reconhecer pertencimento cristão."
+          },
+          {
+            "verse": 26,
+            "observation": "O sacerdote derrama azeite na mão esquerda.",
+            "interpretation": "A sequência de atos repete o procedimento anterior.",
+            "limit": "Não atribuir ao gesto uma força independente de Deus."
+          },
+          {
+            "verse": 27,
+            "observation": "Do azeite, uma porção é aspergida sete vezes diante do Senhor.",
+            "interpretation": "A mesma apresentação cultual vale na alternativa de menor custo.",
+            "limit": "Não prometer resultados por contagem de gestos."
+          },
+          {
+            "verse": 28,
+            "observation": "Aplica-se azeite à orelha e aos polegares; novamente a ONBV imprime pé esquerdo.",
+            "interpretation": "A repetição confirma a estrutura do rito e preserva a redação da edição.",
+            "limit": "Não alegorizar diferenças de lados do corpo."
+          },
+          {
+            "verse": 29,
+            "observation": "O azeite restante é derramado sobre a cabeça em ato de expiação.",
+            "interpretation": "A modalidade econômica conserva a finalidade diante do Senhor.",
+            "limit": "Não sugerir que perdão depende de objetos comprados."
+          },
+          {
+            "verse": 30,
+            "observation": "Uma das aves adequadas aos recursos da pessoa é oferecida.",
+            "interpretation": "A lei descreve o cumprimento da alternativa material acessível.",
+            "limit": "Não usar esta disposição para pressionar quem não dispõe de recursos."
+          },
+          {
+            "verse": 31,
+            "observation": "As duas aves e a oferta de cereais concluem o rito da pessoa empobrecida.",
+            "interpretation": "As ofertas em menor escala realizam o mesmo objetivo cultual de restauração.",
+            "limit": "Não afirmar que pessoas pobres necessitam de perdão em grau diferente."
+          },
+          {
+            "verse": 32,
+            "observation": "A conclusão identifica as normas para quem não pode custear a oferta maior.",
+            "interpretation": "A condição econômica é expressamente contemplada pela regulamentação.",
+            "limit": "Não inventar requisitos adicionais para os pobres."
+          },
+          {
+            "verse": 33,
+            "observation": "A nova instrução é dirigida a Moisés e Arão.",
+            "interpretation": "A legislação agora passa da pessoa às habitações.",
+            "limit": "Não confundir automaticamente regras pessoais e imobiliárias."
+          },
+          {
+            "verse": 34,
+            "observation": "O Senhor situa a norma sobre manchas em casas na futura terra de Canaã.",
+            "interpretation": "O texto vincula a disposição ao dom da terra e atribui a ocorrência ao horizonte da soberania divina.",
+            "limit": "Não deduzir que um dano doméstico atual seja punição ou manifestação sobrenatural."
+          },
+          {
+            "verse": 35,
+            "observation": "O proprietário comunica ao sacerdote a suspeita de uma mancha.",
+            "interpretation": "O relato é provisório, antes de classificação por exame.",
+            "limit": "Não fazer diagnóstico moderno com base na linguagem do proprietário."
+          },
+          {
+            "verse": 36,
+            "observation": "A casa é desocupada antes da inspeção para preservar seus objetos da classificação de impureza.",
+            "interpretation": "A ordem da inspeção tem consequências cultuais sobre pertences.",
+            "limit": "Não substituir protocolos sanitários atuais por esta sequência antiga."
+          },
+          {
+            "verse": 37,
+            "observation": "O sacerdote observa tonalidades e profundidade aparente das manchas.",
+            "interpretation": "O exame considera características visíveis descritas pela lei.",
+            "limit": "Não identificar espécie de fungo ou causa da mancha sem avaliação técnica."
+          },
+          {
+            "verse": 38,
+            "observation": "A residência é fechada durante sete dias.",
+            "interpretation": "O período permite uma nova observação antes de outra decisão.",
+            "limit": "Não aplicar esse prazo como norma de segurança atual."
+          },
+          {
+            "verse": 39,
+            "observation": "Após sete dias verifica-se se houve expansão das manchas.",
+            "interpretation": "O desenvolvimento da condição orienta a providência seguinte.",
+            "limit": "Não presumir que um intervalo antigo garante segurança estrutural."
+          },
+          {
+            "verse": 40,
+            "observation": "Pedras afetadas são retiradas e destinadas a lugar impuro fora da cidade.",
+            "interpretation": "A intervenção remove a parte identificada segundo a categoria cultual.",
+            "limit": "Não recomendar remoção de materiais modernos sem orientação especializada."
+          },
+          {
+            "verse": 41,
+            "observation": "O revestimento interno é raspado e levado ao local impuro.",
+            "interpretation": "O procedimento envolve a superfície interior da casa além das pedras.",
+            "limit": "Não tratar essa instrução como método contemporâneo de descontaminação."
+          },
+          {
+            "verse": 42,
+            "observation": "As pedras são substituídas e o revestimento renovado.",
+            "interpretation": "A lei admite uma tentativa de recuperação antes da decisão definitiva.",
+            "limit": "Não garantir que reforma superficial resolva um problema atual."
+          },
+          {
+            "verse": 43,
+            "observation": "As manchas podem reaparecer depois das intervenções.",
+            "interpretation": "A lei prevê a possibilidade de persistência, não presume sucesso automático.",
+            "limit": "Não interpretar recorrência como evidência de falta de fé."
+          },
+          {
+            "verse": 44,
+            "observation": "O sacerdote reexamina a expansão e declara a casa impura se ela persistir.",
+            "interpretation": "A classificação usa a terminologia antiga de tsaraat também para edifícios.",
+            "limit": "Não traduzir a categoria como patologia humana ou diagnóstico microbiológico."
+          },
+          {
+            "verse": 45,
+            "observation": "A residência declarada impura nessa situação deve ser demolida e seus materiais removidos.",
+            "interpretation": "A disposição extrema pertence ao regime cultual e comunitário de Israel.",
+            "limit": "Não ordenar demolições contemporâneas por alegada impureza espiritual."
+          },
+          {
+            "verse": 46,
+            "observation": "A entrada durante o fechamento produz impureza até a tarde.",
+            "interpretation": "A condição de contato é temporária dentro da legislação.",
+            "limit": "Não equiparar a impureza a culpa moral de quem entrou."
+          },
+          {
+            "verse": 47,
+            "observation": "Comer ou deitar-se na casa implica lavagem das roupas.",
+            "interpretation": "Situações distintas de contato recebem medidas específicas.",
+            "limit": "Não confundir a lavagem ritual com descontaminação garantida de tecidos."
+          },
+          {
+            "verse": 48,
+            "observation": "Se o exame não indicar expansão, e as manchas tiverem desaparecido, a casa é declarada pura.",
+            "interpretation": "A lei prevê recuperação e nova condição, não condenação permanente.",
+            "limit": "Não autorizar ocupação atual sem avaliação da segurança quando necessária."
+          },
+          {
+            "verse": 49,
+            "observation": "As duas aves, o cedro, o pano vermelho e o hissopo são trazidos para purificação da casa.",
+            "interpretation": "O procedimento retoma elementos do rito relativo à pessoa.",
+            "limit": "Não atribuir aos objetos propriedades de limpeza física ou espiritual automáticas."
+          },
+          {
+            "verse": 50,
+            "observation": "Uma das aves é sacrificada no recipiente com água corrente.",
+            "interpretation": "O rito combina materiais conhecidos do início do capítulo.",
+            "limit": "Não reproduzir o ato sacrificial para limpar residências hoje."
+          },
+          {
+            "verse": 51,
+            "observation": "O sacerdote molha os elementos e a ave viva e asperge a casa sete vezes.",
+            "interpretation": "A aspersão corresponde à conclusão cultual depois do exame favorável.",
+            "limit": "Não usar a repetição como técnica de exorcismo residencial."
+          },
+          {
+            "verse": 52,
+            "observation": "O texto reúne todos os elementos usados na purificação da casa.",
+            "interpretation": "A recapitulação sublinha a unidade do procedimento prescrito.",
+            "limit": "Não estabelecer fórmulas de bênção que dependam desses materiais."
+          },
+          {
+            "verse": 53,
+            "observation": "A ave viva é solta fora da cidade e conclui-se a cerimônia.",
+            "interpretation": "A declaração de pureza e a soltura encerram o procedimento da residência.",
+            "limit": "Não interpretar o voo como sinal de espíritos expulsos."
+          },
+          {
+            "verse": 54,
+            "observation": "O encerramento reúne normas sobre várias condições chamadas lepra e sarna na ONBV.",
+            "interpretation": "A recapitulação mostra a variedade de fenômenos regulados.",
+            "limit": "Não identificar cada termo antigo com uma única doença moderna."
+          },
+          {
+            "verse": 55,
+            "observation": "Roupas e casas também integram a classificação das manchas.",
+            "interpretation": "A categoria ultrapassa o corpo humano e pertence ao discernimento cultual.",
+            "limit": "Não estabelecer equivalência entre manchas materiais e pecado."
+          },
+          {
+            "verse": 56,
+            "observation": "Inchaços, feridas, tumores e manchas na pele são enumerados.",
+            "interpretation": "A disposição resume diferenças observáveis consideradas na legislação anterior.",
+            "limit": "Não substituir avaliação médica por exame religioso."
+          },
+          {
+            "verse": 57,
+            "observation": "A finalidade declarada é distinguir o puro do impuro.",
+            "interpretation": "O fechamento reúne as normas como ensino de discernimento na aliança de Israel.",
+            "limit": "Não confundir discernimento cultual com juízo sobre dignidade humana."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 54,
+    "study": {
+      "literary_context": {
+        "author": "O título litúrgico atribui o poema a Davi e associa sua oração à denúncia dos zifeus a Saul.",
+        "audience": "Israel, que aprende a dirigir ao Senhor sua oração em situação de ameaça e seu louvor após o livramento.",
+        "genre": "Lamento individual com declaração de confiança e gratidão sacrificial.",
+        "setting": "O título recorda a perseguição de Saul a Davi e pode ser lido em relação a 1 Samuel 23:19–24; a fuga é o contexto, não uma licença para vingança."
+      },
+      "exegesis": {
+        "structure": "1–3: Súplica e descrição do perigo; 4–5: Confiança e pedido de justiça; 6–7: Gratidão e memória do livramento.",
+        "terms": [
+          {
+            "term": "Nome",
+            "explanation": "Designa a identidade e o caráter revelados pelo Senhor, não uma fórmula que manipula seu poder."
+          },
+          {
+            "term": "Fidelidade",
+            "explanation": "A constância do Senhor fundamenta o pedido de intervenção contra a violência."
+          },
+          {
+            "term": "Sacrifício",
+            "explanation": "A resposta cultual de gratidão pertence à história da adoração de Israel."
+          }
+        ]
+      },
+      "theology": "A oração não exige que a pessoa esconda seu sofrimento. Davi confessa dependência de Deus e entrega a questão dos inimigos ao Senhor. A leitura cristã clássica e pentecostal arminiana afirma a graça que sustenta o crente e a ajuda do Espírito na oração; o discípulo é chamado a perseverar e amar os adversários, sem abandonar a busca por segurança e justiça legítima.",
+      "connections": [
+        {
+          "book_id": 9,
+          "chapter": 23,
+          "start": 19,
+          "end": 24,
+          "explanation": "Os zifeus denunciam a localização de Davi e combinam com Saul a perseguição."
+        },
+        {
+          "book_id": 19,
+          "chapter": 34,
+          "start": 4,
+          "end": 8,
+          "explanation": "O testemunho de livramento associa a busca do Senhor à confiança em sua bondade."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "Paulo orienta a não retribuir o mal, deixando a vingança a Deus."
+        },
+        {
+          "book_id": 40,
+          "chapter": 5,
+          "start": 43,
+          "end": 48,
+          "explanation": "Jesus ordena amor e oração pelos perseguidores, distinguindo a resposta cristã do espírito de retaliação."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o contexto da passagem."
+        }
+      ],
+      "reflection": "A oração sincera nomeia a ameaça diante de Deus. Também podemos buscar proteção concreta e apoio seguro sem confundir perdão com tolerância à violência.",
+      "tension": "O pedido de juízo no verso 5 é linguagem de lamento; o testemunho agradecido final não promete o mesmo resultado imediato a todos.",
+      "learning": "Deus é auxílio em meio ao perigo, e a confiança nele desloca a vingança do coração humano para a justiça divina.",
+      "applications": [
+        "Nomeie em oração uma dificuldade real sem esconder seu temor.",
+        "Busque ajuda segura quando houver ameaça, abuso ou perseguição.",
+        "Registre um motivo concreto de gratidão ao Senhor."
+      ],
+      "prayer": "Senhor, ouve nossa oração e protege os ameaçados. Sustenta-nos pelo teu Espírito, ensina-nos a buscar a justiça sem vingança e a agradecer pela tua fidelidade. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:54",
+        "edition": "ONBV",
+        "thesis": "O nome fiel do Senhor sustenta o orante ameaçado e transforma o lamento em confiança e gratidão.",
+        "summary": "O salmista pede salvação e descreve homens violentos que procuram sua vida. Afirma que o Senhor o sustenta e pede que Deus intervenha contra a injustiça. O poema conclui com a disposição de oferecer sacrifícios em gratidão e a memória do livramento recebido.",
+        "reading_method": "Observe a passagem da súplica para a confiança e depois para o louvor. Leia a narrativa dos zifeus em 1 Samuel 23 e contraste o pedido de juízo com Romanos 12.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 3,
+            "title": "Clamor pela vida",
+            "explanation": "A oração invoca o poder do Senhor e descreve o perigo concreto enfrentado pelo salmista."
+          },
+          {
+            "start": 4,
+            "end": 5,
+            "title": "Confiança e justiça",
+            "explanation": "O auxílio do Senhor permite levar a questão dos perseguidores a Deus, em lugar de assumir vingança própria."
+          },
+          {
+            "start": 6,
+            "end": 7,
+            "title": "Resposta agradecida",
+            "explanation": "A disposição sacrificial e a memória do livramento expressam reconhecimento da bondade divina."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "O nome do Senhor é invocado como fundamento do pedido e não como instrumento de domínio."
+          },
+          {
+            "verse": 4,
+            "insight": "O contraste introduz confiança na presença sustentadora do Senhor."
+          },
+          {
+            "verse": 7,
+            "insight": "O testemunho de livramento conclui a oração de perigo, sem ser fórmula universal."
+          }
+        ],
+        "biblical_theology": "A confiança de Israel na fidelidade de Deus encontra continuidade na oração de Jesus e na esperança cristã. O Espírito Santo socorre nossa fraqueza, e a graça nos capacita a perseverar e a responder ao mal com uma vida justa.",
+        "doctrines": [
+          {
+            "title": "Dependência",
+            "verse": 4,
+            "teaching": "O Senhor sustenta a vida do orante; o socorro é recebido como dádiva e não como mérito.",
+            "limit": "Não dispensar proteção, cuidados médicos ou ajuda comunitária."
+          },
+          {
+            "title": "Justiça",
+            "verse": 5,
+            "teaching": "A oração entrega a injustiça ao juízo do Senhor e não transforma o crente em executor.",
+            "limit": "Não legitimar retaliação, violência ou acusação arbitrária."
+          },
+          {
+            "title": "Gratidão",
+            "verse": 6,
+            "teaching": "A disposição de louvar decorre do reconhecimento da bondade de Deus.",
+            "limit": "Não vender livramento mediante ofertas financeiras."
+          }
+        ],
+        "interpretive_care": "O título não é versículo na ONBV. O pedido severo do verso 5 não é comando ao leitor; a leitura cristã deve considerar Romanos 12. Vítimas têm direito a proteção e a procurar justiça.",
+        "questions": [
+          "Como a oração muda de tom entre os versos 3 e 4?",
+          "Como entregar a injustiça a Deus sem tolerar violência?",
+          "Qual a diferença entre gratidão e tentar negociar a proteção divina?"
+        ],
+        "exercise": "Divida uma oração pessoal em clamor, confiança e gratidão, e identifique uma ação segura de cuidado concreto.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O poema pede salvação pela força do nome divino.",
+            "interpretation": "A invocação confessa que o poder necessário ao livramento pertence ao Senhor e não ao próprio orante.",
+            "limit": "Não tratar o nome de Deus como encantamento."
+          },
+          {
+            "verse": 2,
+            "observation": "O salmista pede atenção à sua súplica.",
+            "interpretation": "A linguagem pessoal revela liberdade de apresentar a aflição real ao Senhor, em vez de ocultá-la sob uma aparência de segurança.",
+            "limit": "Não pressupor que a demora signifique rejeição."
+          },
+          {
+            "verse": 3,
+            "observation": "Homens cruéis ameaçam a vida do orante.",
+            "interpretation": "O perigo concreto é associado à ausência de temor de Deus na conduta violenta dos perseguidores.",
+            "limit": "Não presumir que todo adversário é perverso."
+          },
+          {
+            "verse": 4,
+            "observation": "O salmista afirma que Deus é seu auxílio e sustento.",
+            "interpretation": "O contraste desloca o olhar da força dos inimigos para a fidelidade sustentadora de Deus.",
+            "limit": "Não descartar a necessidade de proteção humana."
+          },
+          {
+            "verse": 5,
+            "observation": "O orante pede a intervenção fiel de Deus contra os perversos.",
+            "interpretation": "A severidade do clamor manifesta o desejo de que a injustiça cesse e deposita a questão do juízo nas mãos do Senhor.",
+            "limit": "Não usar o pedido como ordem de vingança pessoal."
+          },
+          {
+            "verse": 6,
+            "observation": "O salmista promete sacrifícios alegres e louvor.",
+            "interpretation": "A gratidão cultual expressa reconhecimento da bondade do Senhor e não uma técnica de obtenção de favores.",
+            "limit": "Não converter ofertas em pagamento de proteção."
+          },
+          {
+            "verse": 7,
+            "observation": "O poema termina com a memória do socorro e derrota dos inimigos.",
+            "interpretation": "A experiência narrada alimenta o testemunho da fidelidade divina, que não deixa a violência como horizonte final da esperança.",
+            "limit": "Não prometer a mesma resolução temporal a todos."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 41,
+    "chapter_number": 5,
+    "study": {
+      "literary_context": {
+        "author": "Marcos é tradicionalmente identificado como autor do Evangelho, cuja narrativa não se apresenta por assinatura pessoal.",
+        "audience": "Comunidades que receberam o testemunho da ação e identidade de Jesus, e leitores chamados ao discipulado.",
+        "genre": "Narrativa evangélica com episódios de libertação, cura e restauração da vida.",
+        "setting": "Após a travessia do mar no capítulo 4, Jesus chega à região dos gadarenos, segundo a ONBV, e volta depois à outra margem, onde encontra Jairo. A presença de porcos e das dez cidades sugere um ambiente de contato cultural amplo, sem determinar a etnia de cada pessoa."
+      },
+      "exegesis": {
+        "structure": "1–20: Libertação e testemunho do homem na região dos gadarenos; 21–24: Súplica de Jairo; 25–34: Cura da mulher; 35–43: Restauração da vida da menina.",
+        "terms": [
+          {
+            "term": "Legião",
+            "explanation": "Nome dado na resposta do espírito, explicada no relato pela pluralidade; o texto não oferece uma contagem exata dos espíritos."
+          },
+          {
+            "term": "Fé",
+            "explanation": "Confiança que se dirige a Jesus em meio à necessidade; não é energia autônoma que obriga Deus a curar."
+          },
+          {
+            "term": "Salvou",
+            "explanation": "A expressão do verso 34 está ligada à cura concreta e à paz proclamada por Jesus, sem reduzir toda salvação à saúde física."
+          },
+          {
+            "term": "Talita cumi",
+            "explanation": "Palavras preservadas pelo evangelista e traduzidas no verso 41 como ordem dirigida à menina."
+          }
+        ]
+      },
+      "theology": "Jesus exerce autoridade sobre os espíritos malignos, a doença e a morte. O relato apresenta a compaixão de Cristo e a dignidade das pessoas restauradas. Na perspectiva cristã clássica e pentecostal arminiana, a graça divina precede a resposta de fé; oramos por cura e confiamos no Espírito Santo sem supor que a fé humana possa controlar resultados. A restauração da menina aponta para a vitória de Cristo sobre a morte, mas não equivale à ressurreição definitiva nem elimina todo sofrimento presente.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 15,
+          "start": 25,
+          "end": 31,
+          "explanation": "As regras de Israel sobre fluxos corporais iluminam o contexto ritual da hemorragia, sem atribuir culpa moral à mulher."
+        },
+        {
+          "book_id": 11,
+          "chapter": 17,
+          "start": 17,
+          "end": 24,
+          "explanation": "A restauração do filho da viúva por meio de Elias integra o testemunho bíblico do poder de Deus sobre a morte."
+        },
+        {
+          "book_id": 42,
+          "chapter": 8,
+          "start": 38,
+          "end": 39,
+          "explanation": "O relato paralelo destaca a missão do homem restaurado de contar o que Deus lhe fez."
+        },
+        {
+          "book_id": 46,
+          "chapter": 15,
+          "start": 20,
+          "end": 26,
+          "explanation": "Paulo distingue Cristo ressuscitado como primícias e a vitória definitiva sobre a morte."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o contexto da passagem."
+        }
+      ],
+      "reflection": "Jesus não reduz pessoas à sua condição de sofrimento. A comunidade cristã pode unir oração, escuta respeitosa, ajuda prática e acompanhamento profissional quando necessário.",
+      "tension": "A mulher recebe cura durante a ida à casa de Jairo, enquanto a notícia da morte chega. A narrativa não resolve a dor de todas as pessoas nem autoriza culpá-las caso a cura não ocorra.",
+      "learning": "A autoridade compassiva de Jesus chama à confiança e ao testemunho, e preserva a dignidade dos vulneráveis.",
+      "applications": [
+        "Ore concretamente pelas pessoas que sofrem sem prometer resultados.",
+        "Ofereça apoio prático e respeite o consentimento de quem está enfermo.",
+        "Compartilhe motivos de gratidão sem expor histórias alheias."
+      ],
+      "prayer": "Jesus, acolhe nossos medos e dores. Dá-nos fé perseverante, discernimento e compaixão pelo próximo. Que teu Espírito fortaleça os aflitos e nos ensine a servir sem humilhar. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "41:5",
+        "edition": "ONBV",
+        "thesis": "A autoridade misericordiosa de Jesus restaura vidas ameaçadas pelo mal, pela enfermidade e pela morte, chamando à confiança e ao testemunho.",
+        "summary": "Na outra margem Jesus liberta um homem em sofrimento e lhe dá a tarefa de testemunhar em sua própria região. Ao retornar, atende ao apelo de Jairo. No caminho restaura uma mulher que sofria havia doze anos. Após a notícia da morte da filha de Jairo, Jesus entra na casa e restitui a vida da menina, orientando seus familiares a cuidar dela.",
+        "reading_method": "Leia a história de Jairo envolvendo a cura da mulher, observando como Marcos relaciona os episódios pelos doze anos e pela resposta de fé. Distinga o que o narrador afirma de aplicações contemporâneas.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 20,
+            "title": "Libertação e testemunho",
+            "explanation": "O homem antes afastado da convivência é visto restaurado e enviado a anunciar misericórdia."
+          },
+          {
+            "start": 21,
+            "end": 24,
+            "title": "A súplica de Jairo",
+            "explanation": "O líder da sinagoga reconhece sua necessidade e Jesus atende ao pedido de acompanhar o pai."
+          },
+          {
+            "start": 25,
+            "end": 34,
+            "title": "Cura e dignidade",
+            "explanation": "A mulher que vem a Jesus recebe alívio concreto e uma palavra pessoal de paz."
+          },
+          {
+            "start": 35,
+            "end": 43,
+            "title": "Vida restaurada",
+            "explanation": "Jesus responde à notícia da morte com chamado à confiança, devolve a vida da menina e pede cuidado cotidiano."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 15,
+            "insight": "A condição restaurada do homem contrasta com a violência e o isolamento anteriores."
+          },
+          {
+            "verse": 19,
+            "insight": "A missão local do homem é expressão do discipulado e não uma recusa de sua dignidade."
+          },
+          {
+            "verse": 34,
+            "insight": "Jesus dirige à mulher uma palavra pessoal de paz, relacionando sua fé ao livramento recebido."
+          },
+          {
+            "verse": 42,
+            "insight": "A menina tem a mesma idade em anos que a duração do sofrimento da mulher."
+          }
+        ],
+        "biblical_theology": "O Antigo Testamento testemunha o poder do Senhor para libertar, curar e restituir vida. Os Evangelhos apresentam Jesus exercendo essa autoridade, e as cartas anunciam a esperança definitiva na ressurreição em Cristo. O Espírito capacita o serviço cristão sem transformar dons em garantias de cura.",
+        "doctrines": [
+          {
+            "title": "Autoridade de Cristo",
+            "verse": 8,
+            "teaching": "Jesus tem autoridade sobre o mal espiritual e age para restaurar a dignidade do homem.",
+            "limit": "Não diagnosticar sofrimento psíquico como possessão ou impor exorcismos."
+          },
+          {
+            "title": "Fé em Cristo",
+            "verse": 34,
+            "teaching": "A mulher confia na pessoa de Jesus e recebe, de sua compaixão, restauração física e paz.",
+            "limit": "Não atribuir a ausência de cura à suposta falta de fé."
+          },
+          {
+            "title": "Esperança de vida",
+            "verse": 42,
+            "teaching": "A restauração da menina manifesta a autoridade de Cristo sobre a morte.",
+            "limit": "Não confundir o episódio com a ressurreição definitiva ou prometer retorno imediato dos mortos."
+          }
+        ],
+        "interpretive_care": "Marcos narra libertação espiritual específica, não um manual diagnóstico. Não se deve substituir tratamento de saúde por ritos, constranger testemunhos, culpar vítimas ou tratar objetos como instrumentos mágicos. O sofrimento não é medida de espiritualidade.",
+        "questions": [
+          "O que a resposta de Jesus ao homem restaurado ensina sobre testemunho?",
+          "Que relações você percebe entre as duas histórias de sofrimento e confiança?",
+          "Como orar por cura preservando a dignidade e a liberdade de quem sofre?"
+        ],
+        "exercise": "Compare os versos 19, 34 e 43. Anote como Jesus combina restauração, palavras de cuidado e orientação prática, e escolha uma ação compassiva.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus e os discípulos chegam à região dos gadarenos.",
+            "interpretation": "A travessia amplia o cenário da atuação de Jesus para além da margem anterior e prepara o encontro com o homem.",
+            "limit": "Não presumir a identidade étnica de todos os moradores."
+          },
+          {
+            "verse": 2,
+            "observation": "Um homem dominado por espírito imundo encontra Jesus ao sair do barco.",
+            "interpretation": "O narrador identifica a condição espiritual neste caso particular e coloca a iniciativa restauradora de Jesus em evidência.",
+            "limit": "Não usar essa descrição como diagnóstico contemporâneo."
+          },
+          {
+            "verse": 3,
+            "observation": "O homem vive entre túmulos e é preso com correntes.",
+            "interpretation": "A descrição realça a gravidade de seu isolamento e a incapacidade de contenção anteriormente tentada.",
+            "limit": "Não recomendar aprisionamento ou violência como cuidado."
+          },
+          {
+            "verse": 4,
+            "observation": "Ele rompe as correntes que repetidamente o prendem.",
+            "interpretation": "A impotência dos que procuravam dominá-lo prepara narrativamente o contraste com a autoridade que Jesus exerce.",
+            "limit": "Não associar força incomum à possessão demoníaca."
+          },
+          {
+            "verse": 5,
+            "observation": "Seus dias e noites são descritos em aflição e isolamento.",
+            "interpretation": "Marcos expõe a vulnerabilidade da pessoa e a extensão do sofrimento, não uma condição de culpa atribuída ao homem.",
+            "limit": "Não estigmatizar pessoas com sofrimento psíquico."
+          },
+          {
+            "verse": 6,
+            "observation": "Ao ver Jesus, o homem corre e se prostra.",
+            "interpretation": "O encontro introduz uma mudança de foco do isolamento para a presença daquele que pode libertá-lo.",
+            "limit": "Não deduzir toda a disposição interior do homem."
+          },
+          {
+            "verse": 7,
+            "observation": "A fala identifica Jesus como Filho do Deus Altíssimo.",
+            "interpretation": "O reconhecimento verbal da identidade de Jesus contrasta com a resistência à sua autoridade; reconhecer um título não equivale por si a fé salvadora.",
+            "limit": "Não usar a fala como fórmula de oração."
+          },
+          {
+            "verse": 8,
+            "observation": "Jesus havia ordenado a saída do espírito imundo.",
+            "interpretation": "A sequência explica a reação anterior e estabelece a autoridade de Jesus como elemento decisivo do relato.",
+            "limit": "Não transformar a ordem narrada em técnica obrigatória."
+          },
+          {
+            "verse": 9,
+            "observation": "A resposta à pergunta de Jesus apresenta o nome Legião.",
+            "interpretation": "A explicação dada no relato sinaliza pluralidade e gravidade do domínio, sem determinar um número preciso de espíritos.",
+            "limit": "Não criar classificação especulativa de demônios."
+          },
+          {
+            "verse": 10,
+            "observation": "A fala insiste para que não sejam expulsos daquela região.",
+            "interpretation": "A súplica mostra a sujeição dos espíritos à autoridade de Jesus, em vez de uma disputa em pé de igualdade.",
+            "limit": "Não inferir mapeamentos espirituais de territórios."
+          },
+          {
+            "verse": 11,
+            "observation": "Havia uma grande manada de porcos no monte, perto do mar.",
+            "interpretation": "O detalhe prepara o que ocorrerá e situa a ação num ambiente que não se restringe às práticas alimentares de Israel.",
+            "limit": "Não atribuir culpa ou impureza moral aos moradores."
+          },
+          {
+            "verse": 12,
+            "observation": "Os demônios pedem para ir aos porcos.",
+            "interpretation": "O pedido confirma que não são apresentados como agentes com liberdade ilimitada diante de Jesus.",
+            "limit": "Não repetir o pedido como instrução ritual."
+          },
+          {
+            "verse": 13,
+            "observation": "Jesus permite a saída dos espíritos e a manada perece no lago.",
+            "interpretation": "O episódio dramatiza a destrutividade atribuída ao mal e o fim do domínio sobre o homem, sem explicar todos os aspectos da perda econômica.",
+            "limit": "Não autorizar danos a animais ou propriedades."
+          },
+          {
+            "verse": 14,
+            "observation": "Os cuidadores espalham a notícia nos arredores.",
+            "interpretation": "O acontecimento se torna público pela ação das testemunhas, que convocam a comunidade a observar o ocorrido.",
+            "limit": "Não exigir exposição pública de casos de sofrimento."
+          },
+          {
+            "verse": 15,
+            "observation": "O homem é visto vestido e são, e a multidão sente medo.",
+            "interpretation": "Sua restauração concreta contrasta com a vida anterior, enquanto a reação dos presentes evidencia que o sinal não produz aceitação automática.",
+            "limit": "Não tratar enfermidade como indignidade pessoal."
+          },
+          {
+            "verse": 16,
+            "observation": "Testemunhas contam o que aconteceu ao homem e aos porcos.",
+            "interpretation": "O testemunho reúne o livramento e a perda da manada, sem reduzir o episódio somente a uma das duas consequências.",
+            "limit": "Não atribuir motivações ocultas a cada testemunha."
+          },
+          {
+            "verse": 17,
+            "observation": "A multidão pede que Jesus deixe seu território.",
+            "interpretation": "O pedido demonstra resistência diante de sua presença, mas Marcos não especifica uma única razão para todos os presentes.",
+            "limit": "Não responsabilizar coletivamente um grupo cultural."
+          },
+          {
+            "verse": 18,
+            "observation": "O homem restaurado pede para acompanhar Jesus no barco.",
+            "interpretation": "O desejo revela aproximação e disponibilidade após a experiência de libertação, preparando uma forma particular de discipulado.",
+            "limit": "Não impor um único formato de serviço."
+          },
+          {
+            "verse": 19,
+            "observation": "Jesus o envia à sua casa para narrar a misericórdia recebida.",
+            "interpretation": "A missão começa nos vínculos cotidianos do restaurado, e não exige sua entrada no círculo itinerante dos discípulos.",
+            "limit": "Não obrigar exposição de experiências íntimas."
+          },
+          {
+            "verse": 20,
+            "observation": "O homem anuncia nas dez cidades o que Jesus lhe fez.",
+            "interpretation": "A ligação entre a ação do Senhor no verso anterior e a ação de Jesus ilumina o significado cristológico do testemunho.",
+            "limit": "Não tratar admiração pública como prova de conversão."
+          },
+          {
+            "verse": 21,
+            "observation": "Ao retornar à outra margem, Jesus encontra grande multidão.",
+            "interpretation": "A transição abre novo cenário de necessidade humana e mantém Jesus acessível a pessoas de condições diferentes.",
+            "limit": "Não medir a eficácia do ministério pelo tamanho da multidão."
+          },
+          {
+            "verse": 22,
+            "observation": "Jairo, líder da sinagoga, prostra-se diante de Jesus.",
+            "interpretation": "Sua posição comunitária não elimina sua necessidade; ele se apresenta como pai que suplica por sua filha.",
+            "limit": "Não retratar a liderança judaica como uniformemente hostil."
+          },
+          {
+            "verse": 23,
+            "observation": "Jairo suplica pela cura da filha que está morrendo.",
+            "interpretation": "O pedido pela imposição das mãos expressa confiança concreta na ajuda de Jesus diante de uma crise familiar.",
+            "limit": "Não usar o gesto como técnica que garante cura."
+          },
+          {
+            "verse": 24,
+            "observation": "Jesus acompanha Jairo e a multidão o comprime.",
+            "interpretation": "A decisão de ir com ele manifesta disponibilidade, enquanto a proximidade coletiva prepara outro encontro individual.",
+            "limit": "Não inferir que toda proximidade física equivale a fé."
+          },
+          {
+            "verse": 25,
+            "observation": "Uma mulher sofria havia doze anos de hemorragia.",
+            "interpretation": "O longo período explicita a persistência de sua aflição e prepara o paralelo com a idade da menina no final.",
+            "limit": "Não associar a condição corporal a culpa moral."
+          },
+          {
+            "verse": 26,
+            "observation": "A mulher gastou seus recursos buscando cuidados e piorou.",
+            "interpretation": "A narrativa enfatiza o peso acumulado do sofrimento e de tentativas infrutíferas, não uma condenação geral dos profissionais de saúde.",
+            "limit": "Não desencorajar consulta ou tratamento médico."
+          },
+          {
+            "verse": 27,
+            "observation": "Ao ouvir sobre Jesus, ela se aproxima e toca seu manto.",
+            "interpretation": "A notícia desperta confiança que se traduz em busca pessoal, mesmo no meio da multidão.",
+            "limit": "Não transformar objetos religiosos em instrumentos mágicos."
+          },
+          {
+            "verse": 28,
+            "observation": "Ela espera ser curada ao tocar o manto de Jesus.",
+            "interpretation": "Seu pensamento expressa a expectativa concreta de alívio e encontra sentido na pessoa de Jesus, não numa propriedade independente do tecido.",
+            "limit": "Não ensinar que contato material garante milagre."
+          },
+          {
+            "verse": 29,
+            "observation": "A hemorragia cessa logo após o toque e ela percebe a cura.",
+            "interpretation": "O narrador descreve restauração física imediata naquele episódio, sem a apresentar como padrão obrigatório de toda oração.",
+            "limit": "Não prometer o mesmo desfecho a todo enfermo."
+          },
+          {
+            "verse": 30,
+            "observation": "Jesus percebe a saída de poder e pergunta quem o tocou.",
+            "interpretation": "A cura não permanece tratada apenas como acontecimento anônimo; a pergunta abre espaço para encontro pessoal com a mulher.",
+            "limit": "Não elaborar teorias de transferência energética."
+          },
+          {
+            "verse": 31,
+            "observation": "Os discípulos estranham a pergunta por causa da multidão.",
+            "interpretation": "A reação distingue o simples aperto coletivo do encontro narrativo que Jesus procura reconhecer naquele momento.",
+            "limit": "Não concluir que os discípulos carecem de toda fé."
+          },
+          {
+            "verse": 32,
+            "observation": "Jesus continua olhando para identificar quem o tocara.",
+            "interpretation": "A atenção persistente conduz a narrativa da cura corporal à palavra pessoal de reconhecimento que será dirigida à mulher.",
+            "limit": "Não justificar investigação invasiva da intimidade alheia."
+          },
+          {
+            "verse": 33,
+            "observation": "A mulher, assustada, aproxima-se e relata o ocorrido.",
+            "interpretation": "A vulnerabilidade de sua resposta prepara uma declaração de paz em vez de humilhação diante de Jesus.",
+            "limit": "Não obrigar pessoas a testemunhar publicamente."
+          },
+          {
+            "verse": 34,
+            "observation": "Jesus a chama de filha, associa fé à salvação e declara paz.",
+            "interpretation": "O contexto imediato relaciona essa linguagem ao livramento físico e pessoal recebido, com a confiança dirigida a Jesus.",
+            "limit": "Não culpar quem não recebeu cura ou reduzir salvação à saúde."
+          },
+          {
+            "verse": 35,
+            "observation": "Mensageiros informam que a filha de Jairo morreu.",
+            "interpretation": "A notícia altera a situação de cura esperada para a realidade da morte, e os mensageiros supõem ter terminado a possibilidade de auxílio.",
+            "limit": "Não minimizar a dor do luto."
+          },
+          {
+            "verse": 36,
+            "observation": "Jesus desconsidera o comentário e chama Jairo a crer.",
+            "interpretation": "A confiança pedida ao pai se fundamenta na palavra e autoridade de Jesus nessa situação extrema.",
+            "limit": "Não impor a pessoas enlutadas a obrigação de esconder temor."
+          },
+          {
+            "verse": 37,
+            "observation": "Somente Pedro, Tiago e João acompanham Jesus até a casa.",
+            "interpretation": "A escolha delimita as testemunhas presentes no próximo sinal, sem explicar todos os motivos da seleção.",
+            "limit": "Não estabelecer categorias de crentes superiores."
+          },
+          {
+            "verse": 38,
+            "observation": "Ao chegar, Jesus encontra choro e lamentação intensos.",
+            "interpretation": "A reação familiar e coletiva expressa a realidade da perda comunicada anteriormente e prepara a intervenção de Jesus.",
+            "limit": "Não condenar manifestações naturais de luto."
+          },
+          {
+            "verse": 39,
+            "observation": "Jesus compara a condição da criança ao sono.",
+            "interpretation": "Na sequência do relato, sua palavra antecede a restauração e mostra que a morte não tem a última palavra diante da autoridade de Jesus.",
+            "limit": "Não deduzir que a menina estivesse apenas inconsciente."
+          },
+          {
+            "verse": 40,
+            "observation": "Os presentes riem e Jesus permanece com os pais e discípulos.",
+            "interpretation": "A restrição do grupo concentra o acontecimento no cuidado da criança e no testemunho dessas pessoas próximas.",
+            "limit": "Não usar o episódio para humilhar quem enfrenta dúvida."
+          },
+          {
+            "verse": 41,
+            "observation": "Jesus segura a mão da menina e lhe ordena levantar.",
+            "interpretation": "Marcos traduz o enunciado, tornando clara a ordem pessoal de Cristo e não uma fórmula secreta de poder.",
+            "limit": "Não reproduzir as palavras como encantamento."
+          },
+          {
+            "verse": 42,
+            "observation": "A menina de doze anos se levanta e anda.",
+            "interpretation": "A ação observável confirma a restituição da vida naquele relato, antecipando a esperança cristã sem se confundir com a ressurreição final.",
+            "limit": "Não prometer restauração semelhante para cada morte."
+          },
+          {
+            "verse": 43,
+            "observation": "Jesus restringe a divulgação e manda oferecer alimento à criança.",
+            "interpretation": "O fechamento combina discrição com cuidado corporal cotidiano, impedindo que o sinal dispense atenção concreta à pessoa.",
+            "limit": "Não usar testemunhos de cura sem consentimento."
+          }
+        ]
+      }
+    }
+  }
+]
