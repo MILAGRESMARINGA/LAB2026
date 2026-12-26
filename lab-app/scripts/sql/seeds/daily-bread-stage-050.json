@@ -1,0 +1,1390 @@
+[
+  {
+    "book_id": 3,
+    "chapter_number": 5,
+    "study": {
+      "literary_context": {
+        "author": "Levítico pertence ao Pentateuco, tradicionalmente associado a Moisés. O capítulo explicita a comunicação das instruções do Senhor a Moisés no versículo 14.",
+        "audience": "A comunidade de Israel e os sacerdotes responsáveis pelo serviço do Tabernáculo. Os leitores cristãos recebem este ensino no conjunto das Escrituras.",
+        "genre": "Legislação cultual que apresenta situações concretas de culpa, modalidades de oferta conforme os recursos e prescrições de restituição.",
+        "setting": "Depois da regulamentação da oferta pelo pecado em Levítico 4, surgem casos particulares e alternativas para pessoas com menos recursos. A segunda parte introduz a oferta pela culpa, cujo desenvolvimento prossegue em Levítico 6."
+      },
+      "exegesis": {
+        "structure": "1–6: situações de culpa, confissão e oferta; 7–10: alternativa de duas aves; 11–13: alternativa de farinha; 14–16: profanação inadvertida dos bens sagrados e reparação; 17–19: infração não percebida e oferta pela culpa.",
+        "terms": [
+          {
+            "term": "Confissão",
+            "explanation": "Reconhecimento da culpa referente às situações descritas nos versículos iniciais. Assumir o ocorrido é diferente de aceitar culpa imputada arbitrariamente."
+          },
+          {
+            "term": "Impureza cerimonial",
+            "explanation": "Condição definida por regras cultuais de Israel e ligada ao acesso ao santuário. Não equivale automaticamente a maldade pessoal, doença ou inferioridade humana."
+          },
+          {
+            "term": "Oferta pelo pecado",
+            "explanation": "O rito anterior e as modalidades deste capítulo tratam da culpa na ordem da aliança; o sacerdote realiza a expiação conforme a instrução divina."
+          },
+          {
+            "term": "Oferta pela culpa",
+            "explanation": "A partir do versículo 15 aparece o carneiro e uma avaliação de valor. O caso dos bens sagrados inclui restituição com acréscimo, distinguindo-se da simples escolha de oferta conforme os recursos."
+          }
+        ]
+      },
+      "theology": "A santidade de Deus inclui responsabilidade por atos e omissões, mesmo quando o dano ou a infração não foram percebidos inicialmente. A própria lei de Israel prevê que uma pessoa sem recursos para oferecer um animal possa apresentar farinha, e o texto conserva a promessa de perdão. A reparação de bens sagrados distingue a restituição objetiva da oferta cultual. No horizonte cristão, o testemunho de Hebreus 10 apresenta a entrega de Jesus como suficiente, sem repetição dos sacrifícios. Pela graça, recebida na fé, o Espírito convence e capacita a reconhecer pecados, arrepender-se e buscar reparação; a responsabilidade da resposta humana não torna a graça produto de mérito. A confissão cristã deve ser verdadeira, livre de intimidação e orientada à restauração, nunca uma ferramenta de domínio religioso.",
+      "connections": [
+        {
+          "book_id": 4,
+          "chapter": 5,
+          "start": 5,
+          "end": 10,
+          "explanation": "Relaciona a confissão e a restituição aos danos cometidos na comunidade, esclarecendo que a reparação possui conteúdo concreto."
+        },
+        {
+          "book_id": 19,
+          "chapter": 32,
+          "start": 1,
+          "end": 5,
+          "explanation": "O salmista associa a honestidade diante de Deus ao recebimento do perdão, sem tornar a confissão um pagamento."
+        },
+        {
+          "book_id": 62,
+          "chapter": 1,
+          "start": 5,
+          "end": 10,
+          "explanation": "A vida na luz inclui reconhecer o pecado e confiar na fidelidade de Deus para perdoar e purificar."
+        },
+        {
+          "book_id": 58,
+          "chapter": 10,
+          "start": 11,
+          "end": 18,
+          "explanation": "Distingue a repetição dos sacrifícios sacerdotais da obra suficiente de Cristo, fundamento da confiança cristã."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: aprofundar o contexto das ofertas pelo pecado e pela culpa, das avaliações cultuais e das normas de restituição no antigo Israel."
+        }
+      ],
+      "reflection": "Reconhecer um erro que não pretendíamos cometer é um passo de maturidade. Deus não estabelece nesta passagem um privilégio espiritual para quem consegue entregar mais bens. Podemos acolher a verdade sobre nossos atos e buscar reparação sem viver em permanente suspeita de culpa.",
+      "tension": "Como assumir responsabilidade pela consequência de um ato sem confundir acidente, impureza cerimonial, pecado moral e abuso? Como reparar um prejuízo sem tratar o perdão como transação financeira?",
+      "learning": "Levítico 5 apresenta a culpa decorrente de omissões, contatos cerimoniais e promessas precipitadas, prescreve confissão e oferece alternativas proporcionais aos recursos. A regulamentação dos bens sagrados distingue a obrigação de restituir do rito de expiação.",
+      "applications": [
+        "Revise uma situação em que você agiu sem conhecer plenamente seus efeitos, diferenciando responsabilidade verificável de culpa imaginada.",
+        "Se houve prejuízo de sua responsabilidade, procure um meio proporcional, seguro e acordado de repará-lo.",
+        "Ore com honestidade e, se precisar de auxílio, procure pessoas confiáveis que respeitem seus limites e a confidencialidade."
+      ],
+      "prayer": "Senhor, ilumina nossa consciência com a tua verdade. Dá-nos humildade para reconhecer falhas, coragem para reparar o que causamos e confiança no perdão de Cristo. Guarda-nos da culpa injusta e da tentação de explorar a fragilidade alheia. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "3:5",
+        "edition": "ONBV",
+        "thesis": "A santidade da aliança exige reconhecimento da culpa e, quando previsto, reparação, mas a provisão de expiação não exclui quem possui poucos recursos.",
+        "summary": "O capítulo começa com quatro situações nas quais se reconhece a culpa: recusa do testemunho, contatos cerimonialmente impuros e juramentos imprudentes. Depois da confissão, a oferta pelo pecado admite modalidades alternativas conforme a capacidade econômica. A partir do versículo 14, o texto trata da oferta pela culpa relacionada à profanação inadvertida de bens santos e a infrações não percebidas. A devolução com acréscimo aparece explicitamente no primeiro desses casos.",
+        "reading_method": "Observe a passagem dos casos de culpa à forma da oferta, compare as três modalidades econômicas e depois identifique o que distingue a restituição de bens santos.",
+        "movements": [
+          {
+            "title": "Reconhecimento da culpa",
+            "start": 1,
+            "end": 6,
+            "explanation": "Os casos apresentados conduzem à confissão e à oferta mediada pelo sacerdote."
+          },
+          {
+            "title": "Oferta de aves",
+            "start": 7,
+            "end": 10,
+            "explanation": "A impossibilidade de oferecer ovelha ou cabra permite outra modalidade de sacrifício."
+          },
+          {
+            "title": "Oferta de farinha",
+            "start": 11,
+            "end": 13,
+            "explanation": "A pessoa com recursos ainda menores pode oferecer farinha e recebe a mesma promessa de perdão."
+          },
+          {
+            "title": "Reparação de bens santos",
+            "start": 14,
+            "end": 16,
+            "explanation": "A nova instrução combina a oferta pela culpa com restituição e acréscimo do valor."
+          },
+          {
+            "title": "Infração não percebida",
+            "start": 17,
+            "end": 19,
+            "explanation": "A parte final trata da responsabilidade por violação inadvertida e descreve sua oferta pela culpa."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A omissão do testemunho conhecido é uma condição de culpa, não apenas a ação praticada diretamente."
+          },
+          {
+            "verse": 5,
+            "insight": "A confissão liga o rito ao reconhecimento do ocorrido nos casos anteriores."
+          },
+          {
+            "verse": 11,
+            "insight": "A modalidade sem animais impede que a falta de recursos exclua o ofertante do caminho prescrito."
+          },
+          {
+            "verse": 16,
+            "insight": "A restituição do bem e seu acréscimo são distintos do sacrifício do carneiro."
+          },
+          {
+            "verse": 18,
+            "insight": "O perdão também integra a prescrição para a infração inadvertida."
+          }
+        ],
+        "biblical_theology": "Números 5 amplia o ensino sobre restituição nas relações humanas. A confissão do Salmo 32 encontra continuidade na vida de honestidade descrita em 1 João 1. Hebreus 10 afirma a suficiência do sacrifício de Cristo. Reparar danos é fruto da vida transformada pela graça, não complemento necessário para tornar eficaz a obra redentora.",
+        "doctrines": [
+          {
+            "title": "Responsabilidade",
+            "verse": 4,
+            "teaching": "A ausência de intenção ou o reconhecimento tardio não torna toda consequência moralmente irrelevante.",
+            "limit": "Não transformar pensamentos involuntários nem danos sofridos em prova de pecado pessoal."
+          },
+          {
+            "title": "Graça e acesso",
+            "verse": 13,
+            "teaching": "O próprio texto prevê uma oferta proporcional aos recursos sem diminuir a promessa de perdão.",
+            "limit": "Não exigir dinheiro, contribuições ou rituais como condição de perdão cristão."
+          },
+          {
+            "title": "Reparação",
+            "verse": 16,
+            "teaching": "O reconhecimento da culpa leva, no caso de profanação ou retenção dos bens santos, à reparação objetiva do prejuízo.",
+            "limit": "Não transferir a taxa prescrita para todos os casos modernos, nem substituir justiça por pagamento religioso."
+          }
+        ],
+        "interpretive_care": "Não confundir impureza ritual com pecado moral universal. Não impor confissão pública, exposição de vítimas, sacrifícios, punições antigas ou pagamentos a líderes. Reparação pode requerer apoio competente, proteção e respeito à justiça; não implica contato direto com alguém que oferece risco. Respeitar a história religiosa de Israel sem julgamentos antijudaicos.",
+        "questions": [
+          "Como as modalidades de oferta mostram a diferença entre recursos econômicos e acesso ao perdão?",
+          "Qual é a diferença entre confissão, expiação e restituição no capítulo?",
+          "Quando reconhecer uma responsabilidade exige reparar um dano, e como fazer isso com segurança?"
+        ],
+        "exercise": "Faça uma tabela com as situações, as ofertas descritas e a reparação quando expressamente prevista. Depois leia 1 João 1:5–10 e Hebreus 10:11–18 e escreva uma aplicação que não reproduza os ritos antigos.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O primeiro caso é de alguém que se recusa a testemunhar sobre um fato conhecido.",
+            "interpretation": "A omissão compromete a responsabilidade comunitária porque reter uma informação relevante pode impedir a apuração verdadeira de uma situação.",
+            "limit": "Não exigir que vítimas se exponham a riscos nem desprezar garantias de proteção."
+          },
+          {
+            "verse": 2,
+            "observation": "O toque em cadáveres de animais classificados como impuros pode ocorrer sem percepção imediata.",
+            "interpretation": "A impureza cerimonial pertence às normas de culto de Israel e o desconhecimento inicial não elimina a condição descrita.",
+            "limit": "Não interpretar animais ou pessoas como portadores automáticos de culpa moral."
+          },
+          {
+            "verse": 3,
+            "observation": "O contato com material expelido do corpo humano, considerado impuro nesse contexto cultual, pode ocorrer sem que a pessoa perceba.",
+            "interpretation": "O texto trata da situação quando o indivíduo a reconhece, distinguindo a percepção tardia da condição cultual existente.",
+            "limit": "Não estigmatizar pessoas por processos corporais naturais, doenças ou necessidades de cuidado."
+          },
+          {
+            "verse": 4,
+            "observation": "Um juramento precipitado pode comprometer a pessoa antes que ela perceba sua imprudência.",
+            "interpretation": "A responsabilidade alcança o uso descuidado da palavra, mesmo quando não houve reflexão suficiente no momento da promessa.",
+            "limit": "Não obrigar alguém a cumprir promessa abusiva, perigosa ou injusta."
+          },
+          {
+            "verse": 5,
+            "observation": "Nos casos anteriores, exige-se que a pessoa reconheça sua culpa.",
+            "interpretation": "A confissão aproxima a prática do culto de uma postura verdadeira sobre o que aconteceu; a pessoa não se limita a entregar uma oferta.",
+            "limit": "Não extrair confissões por ameaça ou exposição pública."
+          },
+          {
+            "verse": 6,
+            "observation": "O Senhor admite ovelha ou cabra na oferta e o sacerdote realiza o rito.",
+            "interpretation": "A expiação é recebida segundo a provisão divina da aliança, não pela iniciativa arbitrária do sacerdote ou do ofertante.",
+            "limit": "Não fazer de sacrifícios ou de bens um preço para o perdão cristão."
+          },
+          {
+            "verse": 7,
+            "observation": "Quem não dispõe de recursos para ovelha ou cabra pode apresentar duas aves.",
+            "interpretation": "A alternativa econômica preserva o acesso à provisão ritual, distinguindo a oferta pelo pecado da oferta queimada.",
+            "limit": "Não avaliar maturidade espiritual pela condição financeira."
+          },
+          {
+            "verse": 8,
+            "observation": "O sacerdote recebe as aves e começa pela destinada à oferta pelo pecado.",
+            "interpretation": "A ordem das ações mostra que as duas aves têm destinações próprias, não são duas ofertas indistintas.",
+            "limit": "Não reproduzir procedimentos de abate ritual na vida cristã."
+          },
+          {
+            "verse": 9,
+            "observation": "O sangue da ave é destinado à parede e à base do altar.",
+            "interpretation": "A destinação específica revela que a alternativa de menor custo possui a forma cultual prescrita para sua finalidade.",
+            "limit": "Não atribuir poder autônomo ou mágico ao sangue do animal."
+          },
+          {
+            "verse": 10,
+            "observation": "A segunda ave é oferecida como oferta queimada, e o texto declara perdão e libertação daquela culpa.",
+            "interpretation": "A mesma promessa de perdão acompanha a alternativa econômica do verso 7, sem depender da riqueza do ofertante.",
+            "limit": "Não tratar a oferta como garantia de prosperidade ou imunidade às consequências."
+          },
+          {
+            "verse": 11,
+            "observation": "A farinha é aceita quando até as duas aves estão fora das possibilidades da pessoa.",
+            "interpretation": "Diferentemente da oferta de cereais de Levítico 2, essa modalidade exclui azeite e incenso por ter finalidade de expiação.",
+            "limit": "Não deduzir desta prescrição uma receita devocional ou dieta sagrada."
+          },
+          {
+            "verse": 12,
+            "observation": "Uma porção representativa da farinha é queimada pelo sacerdote no altar.",
+            "interpretation": "Embora o material tenha mudado, a passagem conserva a finalidade de oferta pelo pecado e sua destinação cultual.",
+            "limit": "Não converter um ingrediente alimentar em objeto supersticioso."
+          },
+          {
+            "verse": 13,
+            "observation": "A promessa de perdão permanece e o restante da farinha cabe ao sacerdote.",
+            "interpretation": "A terceira modalidade confirma que os recursos limitados não impedem a pessoa de receber o perdão prometido na instrução divina.",
+            "limit": "Não confundir a porção sacerdotal histórica com direito de exploração da igreja."
+          },
+          {
+            "verse": 14,
+            "observation": "O Senhor dirige a Moisés uma nova instrução sobre as ofertas.",
+            "interpretation": "A fórmula introduz outra unidade da legislação, permitindo distinguir os casos anteriores da profanação de bens santos.",
+            "limit": "Não atribuir autoridade divina automática a regulamentos particulares."
+          },
+          {
+            "verse": 15,
+            "observation": "A profanação inadvertida das coisas sagradas exige carneiro sem defeito, avaliado em prata pelo siclo do Tabernáculo.",
+            "interpretation": "A avaliação estabelece um padrão cultual para a oferta pela culpa nesse contexto, em vez de deixar o valor exclusivamente ao arbítrio individual.",
+            "limit": "Não aplicar a avaliação antiga como tabela de perdão em igrejas."
+          },
+          {
+            "verse": 16,
+            "observation": "A restituição dos bens santos inclui um quinto adicional, entregue ao sacerdote, e há também oferta do carneiro.",
+            "interpretation": "A reparação do prejuízo e a expiação são atos distintos; o reconhecimento da responsabilidade tem conteúdo concreto além do rito.",
+            "limit": "Não impor a taxa a vítimas nem estabelecer multas religiosas modernas a partir dela."
+          },
+          {
+            "verse": 17,
+            "observation": "O texto trata de transgressão de mandamento não percebida pelo infrator.",
+            "interpretation": "A responsabilidade em Israel não se esgota na intenção consciente; contudo o caso é definido pela violação e não por suspeitas imaginárias.",
+            "limit": "Não transformar ansiedade ou dúvida em evidência de uma infração real."
+          },
+          {
+            "verse": 18,
+            "observation": "O carneiro sem defeito, avaliado conforme a tabela, é oferecido pelo sacerdote e a passagem declara perdão.",
+            "interpretation": "A provisão ritual responde à culpa por infração inadvertida; o texto não repete aqui a regra de restituição do versículo 16.",
+            "limit": "Não acrescentar multas ou exigir pagamento onde o texto não prescreve."
+          },
+          {
+            "verse": 19,
+            "observation": "A unidade termina afirmando tratar-se de oferta pela culpa diante do Senhor.",
+            "interpretation": "A definição final reafirma que a responsabilidade é perante Deus, e a provisão de perdão foi expressa imediatamente antes.",
+            "limit": "Não reduzir o relacionamento com Deus a uma identidade permanente de culpado."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 3,
+    "chapter_number": 6,
+    "study": {
+      "literary_context": {
+        "author": "Levítico pertence ao Pentateuco, tradicionalmente associado a Moisés. O capítulo apresenta palavras divinas comunicadas a ele para orientar Israel e seus sacerdotes.",
+        "audience": "O povo da aliança, responsável por transações justas, e Arão e seus descendentes, incumbidos de administrar as ofertas segundo instruções específicas.",
+        "genre": "Legislação sobre restituição, acompanhada de instruções sacerdotais para diferentes categorias de sacrifício.",
+        "setting": "No contexto do Tabernáculo, a conclusão das normas da oferta pela culpa é seguida por instruções dirigidas aos sacerdotes. A numeração dos versículos segue a ONBV; outras edições podem numerar a transição com o capítulo anterior de modo diferente."
+      },
+      "exegesis": {
+        "structure": "1–7: culpa e restituição; 8–13: holocausto e manutenção do altar; 14–18: oferta de cereais; 19–23: oferta sacerdotal de cereais; 24–30: oferta pelo pecado.",
+        "terms": [
+          {
+            "term": "Oferta pela culpa",
+            "explanation": "Oferta prescrita para determinadas infrações, associada neste trecho à restituição de bens e à responsabilidade por lesar o próximo diante de Deus."
+          },
+          {
+            "term": "Restituição",
+            "explanation": "Devolução integral do bem ou valor apropriado injustamente, acrescida de um quinto para a pessoa lesada no caso regulamentado neste capítulo."
+          },
+          {
+            "term": "Holocausto",
+            "explanation": "Oferta queimada, administrada segundo instruções relativas ao altar, ao fogo e ao tratamento das cinzas."
+          },
+          {
+            "term": "Coisa santíssima",
+            "explanation": "Categoria cultual que estabelece regras para o manejo e o consumo das ofertas. Não equivale à superioridade moral automática de quem desempenha um ofício."
+          }
+        ]
+      },
+      "theology": "Neste capítulo, fraude contra o próximo também é ofensa ao Senhor. Reparação e oferta são distintas: os bens devidos voltam ao proprietário, enquanto o sacerdote administra o rito diante de Deus. A promessa de perdão pertence à provisão da aliança, não ao poder econômico do transgressor. As instruções sobre o altar e as porções mostram que o serviço de Arão está submetido à palavra divina. O Novo Testamento reconhece em Cristo a mediação e a oferta decisivas para a justificação e a santificação. Na perspectiva pentecostal arminiana, a graça divina toma a iniciativa e possibilita a resposta de fé, arrependimento e perseverança pelo Espírito; reparar o dano é um fruto concreto dessa resposta, nunca uma compra de perdão.",
+      "connections": [
+        {
+          "book_id": 4,
+          "chapter": 5,
+          "start": 5,
+          "end": 10,
+          "explanation": "A regulamentação de Números associa confissão, restituição e acréscimo, esclarecendo a questão da reparação quando não há parente que a receba."
+        },
+        {
+          "book_id": 3,
+          "chapter": 5,
+          "start": 14,
+          "end": 19,
+          "explanation": "As prescrições imediatamente anteriores regulam a oferta pela culpa e vinculam reparação e serviço sacerdotal em casos específicos."
+        },
+        {
+          "book_id": 42,
+          "chapter": 19,
+          "start": 5,
+          "end": 10,
+          "explanation": "Zaqueu responde à visita de Jesus anunciando o compromisso de generosidade e restituição; os valores ali mencionados não constituem mera repetição da tarifa de Levítico."
+        },
+        {
+          "book_id": 58,
+          "chapter": 10,
+          "start": 11,
+          "end": 18,
+          "explanation": "Hebreus distingue o serviço sacerdotal repetido da oferta de Jesus Cristo, que fundamenta o perdão e a santificação dos que nele confiam."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural para aprofundar restituição, ofícios sacerdotais e categorias de santidade ritual no Israel antigo."
+        }
+      ],
+      "reflection": "A espiritualidade não pode ser utilizada como substituto da restituição. Reconhecer a culpa inclui tratar com justiça quem sofreu o prejuízo. No culto cristão, a confiança na graça de Cristo favorece transparência e responsabilidade, inclusive de quem administra recursos comunitários.",
+      "tension": "Como evitar tanto uma religiosidade que encobre prejuízos quanto uma interpretação que transforma a reparação em preço do favor divino? Como reconhecer os limites de autoridade dos ministros?",
+      "learning": "Levítico 6 une responsabilidade perante Deus e o próximo, ao mesmo tempo em que distingue as ofertas, os destinatários da restituição e as responsabilidades sacerdotais. A leitura cristã reconhece o cumprimento em Cristo sem confundir a graça com impunidade.",
+      "applications": [
+        "Revise compromissos financeiros, empréstimos ou objetos confiados a você. Procure regularizar de modo responsável e seguro o que ainda deve a alguém.",
+        "Separe prestação de contas de atos voluntários de generosidade; não desvie recursos devidos a terceiros para doações religiosas.",
+        "Examine uma prática de serviço na igreja e proponha uma medida de transparência que proteja a comunidade e quem serve."
+      ],
+      "prayer": "Senhor, dá-nos sinceridade para reconhecer e reparar o dano que causamos, e humildade para aceitar tua graça. Pelo Espírito Santo, ensina-nos a servir com integridade, sem explorar o próximo e sem confundir nossas obras com a obra salvadora de Cristo. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "3:6",
+        "edition": "ONBV",
+        "thesis": "O culto diante do Senhor não elimina a responsabilidade pela justiça entre pessoas; os atos de reparação e as ofertas possuem finalidades próprias.",
+        "summary": "O capítulo começa com casos de fraude, apropriação, extorsão e falso juramento, determinando a devolução integral com acréscimo e uma oferta pela culpa. A segunda parte dirige a Arão e seus descendentes instruções sobre o altar, as cinzas, a oferta de cereais e suas porções, a oferta sacerdotal inteiramente queimada e a oferta pelo pecado. As distinções esclarecem tanto os deveres do ofertante quanto os limites do sacerdote.",
+        "reading_method": "Observe primeiro o destinatário da reparação, depois os destinatários das instruções sobre ofertas. Compare as porções consumidas e inteiramente queimadas e examine a relação entre restituição e graça à luz das conexões bíblicas.",
+        "movements": [
+          {
+            "title": "Culpa, reparação e perdão",
+            "start": 1,
+            "end": 7,
+            "explanation": "A fraude contra o próximo é reconhecida como ofensa ao Senhor; a reparação é devida ao proprietário lesado."
+          },
+          {
+            "title": "Holocausto e manutenção do altar",
+            "start": 8,
+            "end": 13,
+            "explanation": "Os sacerdotes cuidam do fogo, das cinzas e da continuidade das ofertas no santuário de Israel."
+          },
+          {
+            "title": "Oferta de cereais",
+            "start": 14,
+            "end": 18,
+            "explanation": "A legislação distingue a porção queimada da porção sacerdotal, sujeita às regras de santidade."
+          },
+          {
+            "title": "Oferta própria dos sacerdotes",
+            "start": 19,
+            "end": 23,
+            "explanation": "A oferta associada à unção sacerdotal não fornece uma refeição a quem a apresenta, sendo inteiramente queimada."
+          },
+          {
+            "title": "Oferta pelo pecado",
+            "start": 24,
+            "end": 30,
+            "explanation": "O lugar do sacrifício, os utensílios e o destino da carne são regulamentados, com exceção conforme o destino do sangue."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "A ofensa contra Deus é descrita por meio de pecados concretos nas relações com o próximo."
+          },
+          {
+            "verse": 5,
+            "insight": "A devolução é integral, o acréscimo tem destinatário específico e a ocasião é ligada à apresentação da oferta."
+          },
+          {
+            "verse": 13,
+            "insight": "A manutenção do fogo pertence ao ofício sacerdotal regulamentado, não a uma prática privada do ofertante."
+          },
+          {
+            "verse": 23,
+            "insight": "A oferta sacerdotal de cereais tem destino distinto da porção comestível mencionada anteriormente."
+          },
+          {
+            "verse": 30,
+            "insight": "O destino do sangue diferencia a oferta pelo pecado consumida pelos sacerdotes daquela que deve ser inteiramente queimada."
+          }
+        ],
+        "biblical_theology": "Levítico mostra que a justiça nas relações humanas não é assunto periférico ao culto. Números 5 esclarece a restituição, e Lucas 19 apresenta uma resposta concreta de Zaqueu à aproximação de Jesus. Hebreus 10 identifica a obra de Cristo como a oferta decisiva e não exige que a igreja reproduza a mediação levítica. O perdão recebido pela fé não dispensa a responsabilidade ética; a restauração da comunhão depende também de verdade, segurança e respeito às pessoas prejudicadas.",
+        "doctrines": [
+          {
+            "title": "Arrependimento e restituição",
+            "verse": 5,
+            "teaching": "A resposta à culpa abrange atos concretos de justiça para com o proprietário lesado, não apenas o reconhecimento interior da falta.",
+            "limit": "Não impor tarifas levíticas como obrigação civil ou condição universal do perdão cristão."
+          },
+          {
+            "title": "Graça e perdão",
+            "verse": 7,
+            "teaching": "Deus estabelece a provisão de perdão no contexto da aliança; para a fé cristã, a mediação definitiva é a de Jesus Cristo.",
+            "limit": "Não transformar oferta religiosa ou contribuição financeira em preço da absolvição."
+          },
+          {
+            "title": "Serviço sob autoridade divina",
+            "verse": 18,
+            "teaching": "Os sacerdotes recebem uma porção regulada que estabelece responsabilidades e limites ao exercício de seu ofício.",
+            "limit": "Não usar a regra sacerdotal para apropriação particular de recursos ou exclusão social."
+          }
+        ],
+        "interpretive_care": "Aplique os princípios de integridade e responsabilidade sem equiparar líderes cristãos aos sacerdotes aarônicos nem reeditar os ritos de Israel. Nenhuma reparação deve ser imposta à vítima, nem se exige reconciliação insegura ou renúncia a medidas legais. A linguagem de santidade cultual não autoriza superstição, práticas coercivas ou condenação de tradições judaicas.",
+        "questions": [
+          "Por que o capítulo trata a lesão ao próximo como uma ofensa contra o próprio Senhor?",
+          "Que diferenças há entre devolver os bens ao proprietário, oferecer um sacrifício e receber perdão?",
+          "Como a distinção entre porções e ofertas pode estimular responsabilidade no cuidado dos recursos da igreja hoje?"
+        ],
+        "exercise": "Leia os versículos 2–7 e faça duas colunas: obrigações para com o proprietário e atos diante do Senhor. Compare-as com Lucas 19:5–10 e identifique um passo concreto de integridade que não envolva exposição pública nem risco a terceiros.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A instrução é apresentada como palavra do Senhor a Moisés.",
+            "interpretation": "A fórmula introduz uma norma de responsabilidade dentro da aliança, não uma iniciativa econômica de Moisés.",
+            "limit": "Não confundir toda opinião de um líder com ordem divina."
+          },
+          {
+            "verse": 2,
+            "observation": "O texto enumera retenção indevida de garantias e bens confiados, roubo e exploração do próximo.",
+            "interpretation": "A quebra da confiança nas relações materiais é identificada como afronta ao próprio Senhor, ligando ética e culto.",
+            "limit": "Não usar essa norma para condenar credores ou devedores indiscriminadamente."
+          },
+          {
+            "verse": 3,
+            "observation": "O caso inclui bens encontrados e juramentos falsos.",
+            "interpretation": "A palavra usada para encobrir a apropriação agrava a injustiça e mostra que a verdade também pertence à integridade do culto.",
+            "limit": "Não presumir culpa em todo extravio de bens."
+          },
+          {
+            "verse": 4,
+            "observation": "Quem se torna culpado deve devolver o que tomou, reteve ou encontrou.",
+            "interpretation": "A reparação responde ao dano real: o reconhecimento da falta conduz à devolução dos bens indevidamente apropriados.",
+            "limit": "Não exigir da vítima uma renúncia aos seus direitos."
+          },
+          {
+            "verse": 5,
+            "observation": "A devolução integral acrescida de um quinto é feita ao proprietário ao apresentar a oferta.",
+            "interpretation": "O rito não substitui o dever econômico para com a pessoa prejudicada; ambos são expressamente distintos.",
+            "limit": "Não transformar o percentual em tarifa universal de penitência."
+          },
+          {
+            "verse": 6,
+            "observation": "O transgressor apresenta como oferta pela culpa um carneiro sem defeito e avaliado.",
+            "interpretation": "A responsabilidade cultual possui forma e critérios prescritos, independentes do pagamento de restituição ao proprietário.",
+            "limit": "Não reproduzir o sacrifício nem cobrar um equivalente econômico cristão."
+          },
+          {
+            "verse": 7,
+            "observation": "O sacerdote administra a oferta e o texto anuncia perdão ao culpado.",
+            "interpretation": "A restauração diante de Deus decorre da provisão da aliança, cujo acesso não é apresentado como invenção sacerdotal.",
+            "limit": "Não tratar o perdão como licença para continuar causando dano."
+          },
+          {
+            "verse": 8,
+            "observation": "Uma nova comunicação divina introduz as normas seguintes.",
+            "interpretation": "A mudança de fórmula distingue a seção sobre o serviço sacerdotal da legislação de restituição anterior.",
+            "limit": "Não confundir o destinatário de todas as normas."
+          },
+          {
+            "verse": 9,
+            "observation": "Arão e seus filhos recebem instruções sobre o holocausto durante a noite e o fogo do altar.",
+            "interpretation": "A continuidade do holocausto expressa a organização temporal do serviço no santuário e sua responsabilidade sacerdotal.",
+            "limit": "Não fazer da vigília noturna uma medida obrigatória da fé."
+          },
+          {
+            "verse": 10,
+            "observation": "O sacerdote usa vestes de linho para retirar as cinzas e colocá-las ao lado do altar.",
+            "interpretation": "Até o cuidado do resíduo do sacrifício pertence à administração ordenada do culto, não a procedimento improvisado.",
+            "limit": "Não atribuir poderes espirituais ao tecido ou às cinzas."
+          },
+          {
+            "verse": 11,
+            "observation": "O sacerdote troca de roupa para levar as cinzas a lugar limpo fora do acampamento.",
+            "interpretation": "A troca de vestes e a destinação do resíduo evidenciam distinções espaciais e cultuais próprias do Tabernáculo.",
+            "limit": "Não confundir pureza cerimonial com higiene clínica."
+          },
+          {
+            "verse": 12,
+            "observation": "Cada manhã há renovação da lenha, oferta queimada e gordura das ofertas de gratidão.",
+            "interpretation": "O zelo cotidiano do sacerdote permite a continuidade das modalidades de oferta explicitadas no texto.",
+            "limit": "Não impor esse trabalho ritual a ministros contemporâneos."
+          },
+          {
+            "verse": 13,
+            "observation": "A norma determina que o fogo do altar permaneça aceso continuamente.",
+            "interpretation": "A repetição ressalta a continuidade do dever cultual; uma aplicação de perseverança espiritual não altera o sentido histórico do altar.",
+            "limit": "Não atribuir à chama literal proteção ou presença divina automática."
+          },
+          {
+            "verse": 14,
+            "observation": "Os filhos de Arão oferecem a oferta de cereais diante do altar.",
+            "interpretation": "A nova seção especifica sua atuação no tratamento do cereal, diferenciando o rito do holocausto animal.",
+            "limit": "Não restringir a dignidade dos trabalhadores a funções litúrgicas."
+          },
+          {
+            "verse": 15,
+            "observation": "Um punhado da farinha com azeite e todo o incenso são queimados como oferta agradável.",
+            "interpretation": "A porção representativa distingue a dedicação ao Senhor do restante reservado para outra destinação prescrita.",
+            "limit": "Não afirmar que o aroma em si produza aceitação automática."
+          },
+          {
+            "verse": 16,
+            "observation": "Arão e seus descendentes comem sem fermento o restante em lugar sagrado.",
+            "interpretation": "A porção alimentar é parte regulamentada do serviço sacerdotal, com local e preparação definidos.",
+            "limit": "Não converter a porção em privilégio financeiro irrestrito."
+          },
+          {
+            "verse": 17,
+            "observation": "A porção é destinada aos sacerdotes e declarada santíssima, sem fermento.",
+            "interpretation": "O texto aproxima a oferta de cereais das categorias da oferta pelo pecado e pela culpa quanto à santidade, sem equiparar suas finalidades.",
+            "limit": "Não inferir que o fermento seja sempre símbolo moral negativo."
+          },
+          {
+            "verse": 18,
+            "observation": "A regra restringe o consumo aos homens descendentes de Arão e menciona santidade pelo contato.",
+            "interpretation": "O limite pertence às categorias de ofício e manejo ritual de Israel, não a uma definição genérica de valor humano.",
+            "limit": "Não justificar discriminação contemporânea pela condição de nascimento ou gênero."
+          },
+          {
+            "verse": 19,
+            "observation": "O Senhor dirige nova palavra a Moisés antes da oferta sacerdotal.",
+            "interpretation": "A nova introdução marca outra disposição, distinguindo a oferta do próprio sacerdote da porção recebida das demais ofertas.",
+            "limit": "Não fundir as categorias de ofertas em um único rito."
+          },
+          {
+            "verse": 20,
+            "observation": "No dia da unção, a farinha é dividida entre manhã e tarde como oferta regular.",
+            "interpretation": "A ordenação sacerdotal envolve apresentação prescrita e distribuída em tempos determinados; a medida antiga situa a materialidade do rito.",
+            "limit": "Não exigir quantidades modernas nem estabelecer tarifas de ordenação."
+          },
+          {
+            "verse": 21,
+            "observation": "A farinha é preparada com óleo na assadeira, em pedaços cozidos, como oferta agradável.",
+            "interpretation": "A preparação específica reforça que a dedicação segue a instrução da aliança, mesmo quando envolve tarefas culinárias comuns.",
+            "limit": "Não atribuir virtude mística à técnica de preparo."
+          },
+          {
+            "verse": 22,
+            "observation": "Quando um descendente de Arão é ungido, prepara-se oferta inteiramente queimada.",
+            "interpretation": "A sucessão sacerdotal mantém a dedicação prescrita, sem reservar nessa modalidade a porção para refeição.",
+            "limit": "Não cobrar uma contribuição de quem recebe função ministerial."
+          },
+          {
+            "verse": 23,
+            "observation": "A oferta de cereais do sacerdote é toda queimada diante do Senhor.",
+            "interpretation": "O contraste com a oferta dos versículos 14–18 mostra que o direito a porções tem limites e depende da categoria cultual.",
+            "limit": "Não usar o altar como justificativa para destruir recursos úteis hoje."
+          },
+          {
+            "verse": 24,
+            "observation": "A fórmula de comunicação divina introduz as instruções da oferta pelo pecado.",
+            "interpretation": "A divisão do discurso prepara normas específicas para administrar outra categoria sacrificial e seus elementos.",
+            "limit": "Não tomar toda forma de oferta como equivalente."
+          },
+          {
+            "verse": 25,
+            "observation": "A oferta pelo pecado é muito santa e o sacrifício ocorre no lugar do holocausto.",
+            "interpretation": "A santidade da oferta orienta o manejo ritual, embora se trate de resposta a pecado, e organiza o espaço comum de sacrifício.",
+            "limit": "Não identificar automaticamente a pessoa culpada com impureza permanente."
+          },
+          {
+            "verse": 26,
+            "observation": "O sacerdote que oferece o animal come a oferta no pátio do Tabernáculo.",
+            "interpretation": "O consumo regulado compõe o serviço sacerdotal neste tipo de oferta, sujeito à exceção que encerra o capítulo.",
+            "limit": "Não equiparar comer a oferta ao poder pessoal de perdoar."
+          },
+          {
+            "verse": 27,
+            "observation": "O texto fala da santidade pelo contato com a carne e da lavagem do sangue na roupa em lugar sagrado.",
+            "interpretation": "O manejo dos elementos da oferta requer cuidado conforme as categorias cultuais, incluindo tratamento das vestes atingidas.",
+            "limit": "Não apresentar sangue como amuleto nem prescrever reprodução do rito."
+          },
+          {
+            "verse": 28,
+            "observation": "A vasilha de barro é quebrada; a de bronze é esfregada e enxaguada.",
+            "interpretation": "Os materiais recebem tratamentos distintos no serviço prescrito da oferta, evidenciando normas específicas sobre os utensílios.",
+            "limit": "Não interpretar materiais como graus de espiritualidade."
+          },
+          {
+            "verse": 29,
+            "observation": "O consumo é limitado aos homens da família sacerdotal; a oferta é muito santa.",
+            "interpretation": "A repetição reforça os limites do destinatário e do caráter cultual, em vez de conceder liberdade geral de apropriação.",
+            "limit": "Não inferir superioridade moral hereditária dos sacerdotes."
+          },
+          {
+            "verse": 30,
+            "observation": "Quando o sangue da oferta pelo pecado é levado ao Lugar Santo, ela não é comida, mas queimada inteiramente.",
+            "interpretation": "A exceção final mostra que o tratamento do sangue e o destino da carne se relacionam nas modalidades da oferta pelo pecado.",
+            "limit": "Não confundir essa regra histórica com obrigação sacrificial cristã."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 50,
+    "study": {
+      "literary_context": {
+        "author": "O título vincula este poema à família de Asafe, sem definir a data ou o compositor individual.",
+        "audience": "Israel é diretamente interpelado como povo da aliança, perante o horizonte universal de testemunhas convocadas.",
+        "genre": "Salmo de julgamento e advertência profética, com discurso divino direto.",
+        "setting": "Sião é apresentada como lugar da manifestação divina; a sequência de acusações pressupõe a prática de sacrifícios e votos em Israel."
+      },
+      "exegesis": {
+        "structure": "1–6: Deus convoca e julga; 7–15: Culto e gratidão; 16–21: Palavras e prática; 22–23: Advertência e promessa.",
+        "terms": [
+          {
+            "term": "Aliança",
+            "explanation": "Compromisso de pertença e fidelidade diante de Deus, figurado no sacrifício do versículo 5."
+          },
+          {
+            "term": "Sacrifício de gratidão",
+            "explanation": "Oferta que expressa reconhecimento e honra, não suprimento de alguma necessidade de Deus."
+          },
+          {
+            "term": "Juízo",
+            "explanation": "A avaliação justa por Deus das atitudes e ações de seu povo."
+          }
+        ]
+      },
+      "theology": "O Senhor que chama Israel à fidelidade é também o Criador que nada necessita de suas criaturas. Ele não censura a existência do culto sacrificial em si, mas desmascara a sua redução a uma troca e a profissão religiosa incoerente. A graça divina precede a resposta humana de gratidão e obediência; a vida no Espírito produz frutos concretos de amor, justiça e verdade, não direitos sobre Deus.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 24,
+          "start": 3,
+          "end": 8,
+          "explanation": "O compromisso de Israel com a aliança é selado com sangue e palavras de obediência."
+        },
+        {
+          "book_id": 9,
+          "chapter": 15,
+          "start": 22,
+          "end": 23,
+          "explanation": "Samuel confronta a desobediência encoberta pela apresentação de sacrifícios."
+        },
+        {
+          "book_id": 58,
+          "chapter": 13,
+          "start": 15,
+          "end": 16,
+          "explanation": "Louvor e solidariedade são descritos como sacrifícios que agradam a Deus."
+        },
+        {
+          "book_id": 59,
+          "chapter": 1,
+          "start": 22,
+          "end": 25,
+          "explanation": "A escuta da Palavra é chamada a produzir prática, em vez de autoengano."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para estudo complementar."
+        }
+      ],
+      "reflection": "O culto pode se tornar rotina desconectada do modo de tratar pessoas. Deus nos chama a unir louvor, gratidão e mudança de conduta, recebendo sua correção com humildade.",
+      "tension": "O salmo acolhe o clamor do aflito e acusa a injustiça religiosa. A mesma presença divina que consola confronta a hipocrisia; o sofrimento não é prova automática de condenação.",
+      "learning": "A fidelidade não compra a salvação; exprime confiança no Deus que julga com justiça e ouve seu povo.",
+      "applications": [
+        "Identifique uma diferença entre o que professa e o que pratica, dando um passo responsável para corrigi-la.",
+        "Escolha uma forma concreta de gratidão e cuidado com alguém sem esperar retorno.",
+        "Ore em tempos difíceis e procure apoio seguro quando precisar."
+      ],
+      "prayer": "Senhor, livra-nos da hipocrisia e da ilusão de poder comprar teu favor. Ensina-nos a agradecer, ouvir tua correção e praticar justiça. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:50",
+        "edition": "ONBV",
+        "thesis": "Deus julga a incoerência religiosa e chama seu povo a uma aliança vivida com gratidão, verdade e confiança.",
+        "summary": "O salmo imagina a manifestação do Senhor como um tribunal de alcance cósmico. O juiz divino convoca seu povo, rejeita a compreensão do sacrifício como alimento necessário a Deus e chama os fiéis à gratidão e ao clamor. Em seguida, repreende a incoerência de quem recita os mandamentos enquanto transgride e fere o próximo. O final une advertência e promessa de salvação àqueles que honram o Senhor.",
+        "reading_method": "Observe a mudança do cenário cósmico para as duas falas dirigidas ao povo e ao perverso. Leia 16–17 e 22–23 como unidades de sentido.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 6,
+            "title": "Deus convoca e julga",
+            "explanation": "A manifestação do Senhor introduz o juízo justo, perante céus e terra."
+          },
+          {
+            "start": 7,
+            "end": 15,
+            "title": "Culto e gratidão",
+            "explanation": "O Criador não precisa de alimento sacrificial e chama seu povo a gratidão e confiança."
+          },
+          {
+            "start": 16,
+            "end": 21,
+            "title": "Palavras e prática",
+            "explanation": "A acusação denuncia contradição entre confissão religiosa, cumplicidade e dano ao próximo."
+          },
+          {
+            "start": 22,
+            "end": 23,
+            "title": "Advertência e promessa",
+            "explanation": "O poema encerra convocando à mudança e apresentando o caminho da gratidão e da fidelidade."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "Céus e terra são convocados como testemunhas do julgamento de Israel."
+          },
+          {
+            "verse": 8,
+            "insight": "Os sacrifícios diários em si não são o alvo da acusação."
+          },
+          {
+            "verse": 12,
+            "insight": "A posse divina de toda a criação fundamenta a recusa de compreendê-lo como necessitado."
+          },
+          {
+            "verse": 21,
+            "insight": "O silêncio anterior foi falsamente tomado como indiferença ao mal."
+          }
+        ],
+        "biblical_theology": "A narrativa da aliança de Israel e a voz profética mostram que o culto verdadeiro inclui fidelidade. No Novo Testamento, a obra de Cristo fundamenta a resposta de fé que se expressa em louvor, serviço e justiça. A santificação pelo Espírito é fruto da graça recebida, não um pagamento para obter resgate.",
+        "doctrines": [
+          {
+            "title": "Suficiência divina",
+            "verse": 12,
+            "teaching": "Deus não depende de recursos humanos para existir ou exercer sua soberania sobre o mundo.",
+            "limit": "Não usar essa verdade para desvalorizar a contribuição voluntária ao bem comum."
+          },
+          {
+            "title": "Culto coerente",
+            "verse": 14,
+            "teaching": "Gratidão e fidelidade expressam a relação do povo com o Senhor e integram o culto à vida cotidiana.",
+            "limit": "Não transformar votos em mecanismos de coerção financeira ou promessa de prosperidade."
+          },
+          {
+            "title": "Juízo justo",
+            "verse": 21,
+            "teaching": "Deus não aprova a injustiça por haver adiado sua repreensão; sua palavra expõe a contradição.",
+            "limit": "Não presumir conhecer o juízo específico de Deus sobre todo sofrimento humano."
+          }
+        ],
+        "interpretive_care": "O discurso pertence à aliança de Israel e não autoriza a ridicularização do culto judaico; a crítica à incoerência volta-se aos próprios ouvintes. A promessa de livramento não fixa prazo nem garante isenção de toda dor. A linguagem forte do juízo não confere a líderes licença para intimidar ou punir por conta própria.",
+        "questions": [
+          "Como o versículo 8 ajuda a entender o alvo da crítica às ofertas?",
+          "O que a cumplicidade com a injustiça revela sobre a profissão religiosa?",
+          "Como o clamor e a gratidão podem coexistir durante uma dificuldade?"
+        ],
+        "exercise": "Compare os versículos 12–15 e Hb 13:15–16. Escreva uma atitude de gratidão que não dependa de receber uma vantagem em troca.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor convoca toda a humanidade de uma ponta à outra da terra.",
+            "interpretation": "A abertura amplia o horizonte do tribunal divino para além de um grupo local.",
+            "limit": "Não confundir convocação universal com condenação uniforme."
+          },
+          {
+            "verse": 2,
+            "observation": "A luz divina brilha a partir da cidade de Sião.",
+            "interpretation": "A beleza de Sião está ligada à presença daquele que se manifesta em justiça.",
+            "limit": "Não fazer do prestígio urbano prova de aprovação divina."
+          },
+          {
+            "verse": 3,
+            "observation": "Fogo e tempestade acompanham a aproximação do Senhor.",
+            "interpretation": "A linguagem poética de manifestação divina realça sua majestade e a seriedade da palavra.",
+            "limit": "Não interpretar todo incêndio ou tempestade como sentença de Deus."
+          },
+          {
+            "verse": 4,
+            "observation": "Céus e terra são chamados a testemunhar o juízo do povo.",
+            "interpretation": "O cenário evoca a solenidade pública de uma avaliação da fidelidade à aliança.",
+            "limit": "Não autorizar vigilância abusiva da intimidade alheia."
+          },
+          {
+            "verse": 5,
+            "observation": "O povo reunido é identificado pelo compromisso firmado mediante sacrifício.",
+            "interpretation": "A acusação ocorre dentro de uma relação de aliança já estabelecida, não como negociação inaugural.",
+            "limit": "Não equiparar compromisso bíblico a contratos religiosos impostos."
+          },
+          {
+            "verse": 6,
+            "observation": "Deus mesmo julga e os céus proclamam sua justiça.",
+            "interpretation": "O caráter do juiz é o fundamento da legitimidade do julgamento narrado.",
+            "limit": "Não atribuir infalibilidade às sentenças de autoridades humanas."
+          },
+          {
+            "verse": 7,
+            "observation": "O Senhor dirige a Israel suas acusações e reafirma ser seu Deus.",
+            "interpretation": "A pertença ao povo não elimina a responsabilidade de ouvir e responder à correção.",
+            "limit": "Não usar identidade religiosa para generalizar acusações coletivas."
+          },
+          {
+            "verse": 8,
+            "observation": "A presença habitual das ofertas não é a razão declarada da ira.",
+            "interpretation": "A crítica não abole o rito por si mesmo, mas prepara a exposição de seu significado deformado.",
+            "limit": "Não desprezar as práticas cultuais de Israel."
+          },
+          {
+            "verse": 9,
+            "observation": "Deus afirma que os animais trazidos não são o que realmente deseja.",
+            "interpretation": "A intenção da oferta deve ser avaliada à luz do relacionamento com o Criador e não da quantidade entregue.",
+            "limit": "Não impor contribuições para obter aceitação espiritual."
+          },
+          {
+            "verse": 10,
+            "observation": "Os animais das florestas e o gado dos montes pertencem a Deus.",
+            "interpretation": "A posse divina desmente a ideia de que o adorador abastece um Deus carente.",
+            "limit": "Não justificar apropriação de bens de terceiros."
+          },
+          {
+            "verse": 11,
+            "observation": "As aves e os animais do campo também são do Senhor.",
+            "interpretation": "A enumeração amplia o argumento e recorda que toda a vida criada depende do Senhor.",
+            "limit": "Não reduzir o cuidado ambiental a questão de utilidade econômica."
+          },
+          {
+            "verse": 12,
+            "observation": "Uma fome hipotética não faria Deus depender da oferta humana.",
+            "interpretation": "O argumento retórico afirma a suficiência divina por meio da posse de todo o mundo.",
+            "limit": "Não imaginar Deus como consumidor de alimentos."
+          },
+          {
+            "verse": 13,
+            "observation": "A carne e o sangue oferecidos não atendem a uma necessidade divina.",
+            "interpretation": "O texto rejeita a compreensão materialista do sacrifício como alimentação do Senhor.",
+            "limit": "Não inferir que todo sacrifício autorizado fosse sem sentido."
+          },
+          {
+            "verse": 14,
+            "observation": "A gratidão e o cumprimento das promessas são requeridos do povo.",
+            "interpretation": "O centro da resposta cultual é o reconhecimento do Senhor expresso também na fidelidade assumida.",
+            "limit": "Não legitimar promessas arrancadas sob pressão."
+          },
+          {
+            "verse": 15,
+            "observation": "O povo é chamado a clamar na dificuldade e honrar o Senhor pelo livramento.",
+            "interpretation": "A oração é expressão de dependência, e a honra responde à iniciativa salvadora divina.",
+            "limit": "Não garantir resultado imediato nem censurar quem continua sofrendo."
+          },
+          {
+            "verse": 16,
+            "observation": "Deus pergunta ao perverso por que ele repete ordens e promessas.",
+            "interpretation": "A recitação religiosa perde coerência quando a vida contradiz o compromisso confessado.",
+            "limit": "Não desprezar a memorização da Escritura."
+          },
+          {
+            "verse": 17,
+            "observation": "O perverso despreza a disciplina e desobedece às palavras que recita.",
+            "interpretation": "O contraste revela que conhecer a formulação do mandamento não equivale a acolher sua correção.",
+            "limit": "Não confundir disciplina divina com submissão cega a pessoas."
+          },
+          {
+            "verse": 18,
+            "observation": "O acusado aprova o roubo e se associa a transgressores.",
+            "interpretation": "A responsabilidade moral inclui a cumplicidade ativa e o prazer na injustiça de outros.",
+            "limit": "Não tratar todo convívio com pecadores como cumplicidade."
+          },
+          {
+            "verse": 19,
+            "observation": "A fala do acusado espalha maldade e mentira.",
+            "interpretation": "A palavra empregada para ferir e enganar contradiz a palavra divina repetida no culto.",
+            "limit": "Não silenciar denúncias verdadeiras de abuso."
+          },
+          {
+            "verse": 20,
+            "observation": "A calúnia atinge até pessoas da própria família do acusado.",
+            "interpretation": "A proximidade familiar agrava o contraste entre o vínculo declarado e o dano causado.",
+            "limit": "Não exigir convivência insegura com familiares abusivos."
+          },
+          {
+            "verse": 21,
+            "observation": "O perverso confundiu o silêncio divino com indiferença ao erro.",
+            "interpretation": "A paciência anterior não torna o Senhor semelhante aos acusados nem sanciona suas práticas.",
+            "limit": "Não calcular o tempo da intervenção divina."
+          },
+          {
+            "verse": 22,
+            "observation": "Os que se esquecem de Deus recebem advertência severa de juízo.",
+            "interpretation": "A ameaça profética convida a levar a sério a ruptura da fidelidade antes do julgamento.",
+            "limit": "Não converter a advertência em ameaça pessoal de líderes."
+          },
+          {
+            "verse": 23,
+            "observation": "Gratidão honra a Deus e o caminho fiel está ligado à promessa de salvação.",
+            "interpretation": "O final relaciona adoração verdadeira e conduta orientada ao Senhor, não a compra de seu auxílio.",
+            "limit": "Não ensinar salvação por mérito de ofertas."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 41,
+    "chapter_number": 1,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído a Marcos; a narrativa não identifica nominalmente seu autor.",
+        "audience": "Os leitores são chamados a compreender Jesus como Messias e Filho de Deus, em narrativa que também explica costumes judaicos.",
+        "genre": "Evangelho narrativo que apresenta proclamação, atos de autoridade e chamado ao discipulado.",
+        "setting": "O início passa pelo deserto da Judeia, pelo Jordão e pela Galileia, com destaque para Cafarnaum e suas sinagogas no ambiente judaico do primeiro século."
+      },
+      "exegesis": {
+        "structure": "1–8: Preparação profética; 9–13: Batismo e deserto; 14–20: Reino e discípulos; 21–28: Ensino e autoridade; 29–39: Compaixão, oração e missão; 40–45: Purificação e testemunho.",
+        "terms": [
+          {
+            "term": "Evangelho",
+            "explanation": "Boa notícia acerca de Jesus Cristo e da proximidade do Reino de Deus."
+          },
+          {
+            "term": "Arrependimento",
+            "explanation": "Mudança de direção diante do pecado e resposta ao chamado divino, associada à fé."
+          },
+          {
+            "term": "Batismo com o Espírito Santo",
+            "explanation": "Obra anunciada pelo Batista como ação daquele que vem depois dele, superior ao seu próprio batismo de água."
+          },
+          {
+            "term": "Reino de Deus",
+            "explanation": "Governo divino cuja proximidade Jesus anuncia, chamando à fé e ao arrependimento."
+          },
+          {
+            "term": "Purificação",
+            "explanation": "No caso do homem acometido por doença da pele, abrange restauração corporal e situação cultual."
+          }
+        ]
+      },
+      "theology": "O início de Marcos integra a preparação profética de Israel à chegada de Jesus. A voz celestial, o Filho e a descida do Espírito evidenciam a distinção pessoal em harmonia com a confissão trinitária. Jesus proclama o Reino, chama discípulos, ensina com autoridade, cura e liberta, sem reduzir sua missão a sinais. A graça de Deus antecede a resposta de arrependimento e fé; a perspectiva pentecostal arminiana valoriza a capacitação do Espírito para testemunho, oração e serviço, sem condicionar a dignidade humana a experiências de cura.",
+      "connections": [
+        {
+          "book_id": 23,
+          "chapter": 40,
+          "start": 3,
+          "end": 5,
+          "explanation": "A voz no deserto anuncia a preparação do caminho do Senhor, retomada na abertura de Marcos."
+        },
+        {
+          "book_id": 39,
+          "chapter": 3,
+          "start": 1,
+          "end": 3,
+          "explanation": "A figura do mensageiro que precede a chegada do Senhor contribui para a abertura profética do evangelho."
+        },
+        {
+          "book_id": 3,
+          "chapter": 14,
+          "start": 1,
+          "end": 7,
+          "explanation": "A legislação sobre exame e purificação ajuda a compreender a instrução de Jesus ao homem curado."
+        },
+        {
+          "book_id": 44,
+          "chapter": 1,
+          "start": 4,
+          "end": 8,
+          "explanation": "A promessa do Espírito e o chamado ao testemunho desenvolvem a esperança anunciada pelo Batista."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para estudo complementar."
+        }
+      ],
+      "reflection": "Jesus acolhe o sofrimento concreto e permanece orientado à missão. Nossa caminhada inclui escutar sua palavra, orar, cuidar de pessoas e responder livremente ao chamado.",
+      "tension": "A autoridade de Cristo provoca admiração, mas não deve ser confundida com fama ou poder de domínio humano. Sua compaixão convive com a liberdade de prosseguir na missão.",
+      "learning": "Conhecer Jesus é responder à sua boa notícia e aprender a servir na dependência do Espírito, não apenas procurar sinais extraordinários.",
+      "applications": [
+        "Reserve um momento de oração e leitura atenta, adaptado à sua realidade e saúde.",
+        "Identifique alguém que precisa de cuidado e ofereça ajuda respeitando sua autonomia.",
+        "Converse sobre o chamado de Jesus sem pressionar outra pessoa a tomar uma decisão."
+      ],
+      "prayer": "Senhor Jesus, ajuda-nos a acolher tua Palavra com fé, seguir teus passos e servir com compaixão. Capacita-nos pelo Espírito Santo para testemunhar com humildade. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "41:1",
+        "edition": "ONBV",
+        "thesis": "O Messias anunciado pelos profetas apresenta o Reino com autoridade, compaixão e chamado à fé, na presença do Espírito Santo.",
+        "summary": "Marcos introduz Jesus pelo testemunho profético e pela missão de João Batista. O batismo de Jesus revela a voz do Pai e o Espírito, seguido pela provação no deserto. Após a prisão de João, Jesus proclama a proximidade do Reino e chama seus primeiros seguidores. Seu ensino em Cafarnaum, as libertações e curas atraem multidões, mas a oração e a decisão de alcançar outras localidades mostram que sua missão é mais ampla do que a fama. O encontro final registra compaixão e purificação, acompanhadas de instrução relacionada à lei de Moisés.",
+        "reading_method": "Observe como o anúncio de Jesus em 14–15 organiza as ações seguintes; compare as reações das multidões com a decisão de prosseguir em 38.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 8,
+            "title": "Preparação profética",
+            "explanation": "João prepara a chegada daquele que batiza com o Espírito, anunciando arrependimento."
+          },
+          {
+            "start": 9,
+            "end": 13,
+            "title": "Batismo e deserto",
+            "explanation": "A voz celestial identifica Jesus como Filho amado, e o Espírito o conduz à provação."
+          },
+          {
+            "start": 14,
+            "end": 20,
+            "title": "Reino e discípulos",
+            "explanation": "Jesus proclama a boa notícia e chama pescadores para uma nova vocação."
+          },
+          {
+            "start": 21,
+            "end": 28,
+            "title": "Ensino e autoridade",
+            "explanation": "Em Cafarnaum, o ensino e a libertação provocam espanto entre os presentes."
+          },
+          {
+            "start": 29,
+            "end": 39,
+            "title": "Compaixão, oração e missão",
+            "explanation": "Jesus atende necessitados, busca oração solitária e prossegue em outras localidades."
+          },
+          {
+            "start": 40,
+            "end": 45,
+            "title": "Purificação e testemunho",
+            "explanation": "O homem purificado recebe uma instrução cultual, mas divulga a notícia e altera as condições do ministério."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "A nota da ONBV identifica uma citação conjunta de Malaquias e Isaías."
+          },
+          {
+            "verse": 11,
+            "insight": "A voz dos céus chama Jesus de Filho amado."
+          },
+          {
+            "verse": 15,
+            "insight": "A proximidade do Reino é acompanhada pelo chamado ao arrependimento e à fé."
+          },
+          {
+            "verse": 34,
+            "insight": "O narrador distingue curas de enfermidades e expulsões de demônios."
+          },
+          {
+            "verse": 38,
+            "insight": "Jesus explica a decisão de prosseguir pela finalidade de anunciar sua mensagem."
+          }
+        ],
+        "biblical_theology": "As promessas proféticas de preparação para a vinda do Senhor enquadram o ministério de Jesus. A aliança e o culto de Israel formam o contexto da purificação narrada, sem oposição simplista entre Jesus e o judaísmo. A presença do Espírito no Filho e sua promessa aos discípulos ligam a missão do Messias ao testemunho cristão. A iniciativa da graça chama uma resposta perseverante, e seus frutos aparecem no serviço compassivo.",
+        "doctrines": [
+          {
+            "title": "Filho amado",
+            "verse": 11,
+            "teaching": "A voz do Pai identifica Jesus, e o Espírito que desce sobre ele manifesta a distinção pessoal confessada na fé trinitária.",
+            "limit": "Não reduzir a identidade eterna do Filho a uma adoção ocorrida apenas naquele momento."
+          },
+          {
+            "title": "Graça e resposta",
+            "verse": 15,
+            "teaching": "O Reino é anunciado por iniciativa divina; arrependimento e fé são a resposta chamada por Jesus.",
+            "limit": "Não tratar a conversão como resultado de pressão emocional ou mérito humano."
+          },
+          {
+            "title": "Espírito Santo",
+            "verse": 8,
+            "teaching": "João aponta para Jesus como aquele cuja obra de batizar com o Espírito ultrapassa o rito preparatório.",
+            "limit": "Não impor uma experiência uniforme como medida da dignidade ou fidelidade de cada cristão."
+          },
+          {
+            "title": "Compaixão e cura",
+            "verse": 41,
+            "teaching": "Jesus atende concretamente o clamor do homem e manifesta misericórdia em meio à sua necessidade.",
+            "limit": "Não converter esse episódio em promessa individual de cura ou substituição do tratamento médico."
+          }
+        ],
+        "interpretive_care": "As narrativas de libertação não autorizam diagnosticar sofrimento psíquico ou doença como possessão, suspender tratamentos ou praticar intervenções coercitivas. A categoria antiga traduzida por lepra abrange condições de pele e não equivale automaticamente à hanseníase moderna. A prática judaica da sinagoga e da purificação constitui o contexto do relato; a admiração pelo ensino de Jesus não justifica desprezo dos judeus. O batismo preparatório de João não se confunde sem ressalvas com o batismo cristão posterior.",
+        "questions": [
+          "Qual relação existe entre a preparação de João e o início da proclamação de Jesus?",
+          "Por que Jesus decide prosseguir mesmo quando muitos o estão procurando?",
+          "Como a compaixão demonstrada ao homem doente orienta nosso modo de servir?"
+        ],
+        "exercise": "Leia Mc 1:14–15 e 35–39, anotando o que Jesus anuncia e como sua oração e seu movimento missionário iluminam a prática do discipulado.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A primeira frase introduz Jesus Cristo como Filho de Deus e objeto da boa notícia.",
+            "interpretation": "O início oferece ao leitor uma chave cristológica para compreender as ações narradas a seguir.",
+            "limit": "Não reduzir evangelho a notícias favoráveis sobre sucesso pessoal."
+          },
+          {
+            "verse": 2,
+            "observation": "O narrador anuncia uma palavra profética sobre um mensageiro preparador.",
+            "interpretation": "A continuidade com as promessas de Israel enquadra o ministério de João e a chegada de Jesus.",
+            "limit": "Não ignorar a composição conjunta das citações."
+          },
+          {
+            "verse": 3,
+            "observation": "A voz no deserto convoca a preparação do caminho do Senhor.",
+            "interpretation": "A imagem de abrir caminho apresenta disposição para acolher aquele cuja vinda Deus anuncia.",
+            "limit": "Não transformar linguagem profética em descrição de uma estrada específica."
+          },
+          {
+            "verse": 4,
+            "observation": "João batiza no deserto e anuncia arrependimento em relação ao pecado e perdão.",
+            "interpretation": "Seu rito é sinal público de mudança de direção diante de Deus e prepara o encontro com Jesus.",
+            "limit": "Não ensinar que água ou cerimônia operam perdão como mecanismo mágico."
+          },
+          {
+            "verse": 5,
+            "observation": "Pessoas da Judeia e de Jerusalém confessam pecados e recebem o batismo no Jordão.",
+            "interpretation": "O movimento apresenta resposta coletiva à convocação profética, com participação pessoal.",
+            "limit": "Não exigir confissão pública de informações íntimas ou traumáticas."
+          },
+          {
+            "verse": 6,
+            "observation": "A roupa e a alimentação de João são descritas em termos simples.",
+            "interpretation": "Sua apresentação recorda o ambiente do deserto e a tradição profética, como a figura de Elias.",
+            "limit": "Não estabelecer vestimenta ou alimentação obrigatória para ministros."
+          },
+          {
+            "verse": 7,
+            "observation": "João anuncia alguém superior e declara-se indigno até de desamarrar suas sandálias.",
+            "interpretation": "A imagem de serviço humilde desloca a centralidade do mensageiro para aquele a quem anuncia.",
+            "limit": "Não justificar humilhação de colaboradores ou discípulos."
+          },
+          {
+            "verse": 8,
+            "observation": "João contrasta seu batismo com água e a ação de Jesus com o Espírito.",
+            "interpretation": "A promessa concentra a esperança na obra do Messias, não na capacidade ritual do precursor.",
+            "limit": "Não impor manifestações espirituais padronizadas."
+          },
+          {
+            "verse": 9,
+            "observation": "Jesus vem de Nazaré e recebe de João o batismo no Jordão.",
+            "interpretation": "O Filho entra na cena do povo que responde ao chamado, sem que o relato lhe atribua pecado pessoal.",
+            "limit": "Não concluir que Jesus necessitava de perdão por pecado próprio."
+          },
+          {
+            "verse": 10,
+            "observation": "Ao sair da água Jesus vê a abertura dos céus e a descida do Espírito.",
+            "interpretation": "A cena apresenta a presença do Espírito sobre Jesus no início do ministério público.",
+            "limit": "Não exigir que todo batismo repita os mesmos sinais visíveis."
+          },
+          {
+            "verse": 11,
+            "observation": "A voz celeste declara Jesus seu Filho amado e alegria.",
+            "interpretation": "O testemunho da voz do Pai identifica o Filho e expressa deleite, em relação com a presença do Espírito.",
+            "limit": "Não limitar a filiação divina ao momento do batismo."
+          },
+          {
+            "verse": 12,
+            "observation": "O Espírito conduz Jesus para o deserto logo depois.",
+            "interpretation": "A sequência mostra que manifestação divina e provação não são realidades incompatíveis.",
+            "limit": "Não provocar deliberadamente situações perigosas em nome do Espírito."
+          },
+          {
+            "verse": 13,
+            "observation": "Jesus permanece quarenta dias no deserto, é tentado e recebe cuidado dos anjos.",
+            "interpretation": "O relato conciso apresenta conflito e sustento sem enumerar as tentações descritas em outros evangelhos.",
+            "limit": "Não prescrever jejuns extremos ou isolamento a partir da cena."
+          },
+          {
+            "verse": 14,
+            "observation": "Após a prisão de João, Jesus inicia a proclamação na Galileia.",
+            "interpretation": "A transição mostra a continuidade da boa notícia mesmo diante do silenciamento do precursor.",
+            "limit": "Não equiparar toda oposição social a perseguição religiosa."
+          },
+          {
+            "verse": 15,
+            "observation": "Jesus anuncia o tempo chegado, a proximidade do Reino e chama à fé e ao arrependimento.",
+            "interpretation": "A iniciativa do governo divino suscita mudança de direção e confiança na mensagem do Messias.",
+            "limit": "Não confundir arrependimento com manipulação por medo."
+          },
+          {
+            "verse": 16,
+            "observation": "Simão e André são encontrados exercendo sua atividade de pescadores.",
+            "interpretation": "O chamado alcança pessoas em sua ocupação ordinária e seu ambiente familiar.",
+            "limit": "Não depreciar o trabalho cotidiano como inferior ao religioso."
+          },
+          {
+            "verse": 17,
+            "observation": "Jesus os chama a segui-lo e os promete tornar pescadores de pessoas.",
+            "interpretation": "A imagem da profissão caracteriza a nova vocação de discipulado e participação na missão.",
+            "limit": "Não tratar pessoas como alvos a capturar ou controlar."
+          },
+          {
+            "verse": 18,
+            "observation": "Os irmãos deixam as redes e seguem Jesus imediatamente.",
+            "interpretation": "A resposta narrativa evidencia a prioridade do chamado sobre a ocupação naquele encontro.",
+            "limit": "Não exigir abandono irresponsável de sustento familiar."
+          },
+          {
+            "verse": 19,
+            "observation": "Tiago e João são vistos remendando redes no barco.",
+            "interpretation": "A cena paralela amplia o círculo inicial de seguidores e mantém o concreto ambiente de trabalho.",
+            "limit": "Não deduzir posição social exata apenas pela atividade descrita."
+          },
+          {
+            "verse": 20,
+            "observation": "Os filhos de Zebedeu deixam o pai com os empregados e seguem Jesus.",
+            "interpretation": "O relato registra a prontidão da resposta e a existência de outros trabalhadores com Zebedeu.",
+            "limit": "Não autorizar abandono de pessoas dependentes sob pretexto de vocação."
+          },
+          {
+            "verse": 21,
+            "observation": "Jesus e seus companheiros chegam à sinagoga de Cafarnaum no sábado.",
+            "interpretation": "O ensino acontece em espaço de reunião judaica, dentro da vida religiosa de seu povo.",
+            "limit": "Não representar Jesus como estranho ao judaísmo."
+          },
+          {
+            "verse": 22,
+            "observation": "O ensino causa admiração por sua autoridade distinta da dos mestres da lei.",
+            "interpretation": "A reação dos presentes aponta para a singularidade de Jesus na narrativa, não para desprezo étnico.",
+            "limit": "Não condenar indiscriminadamente mestres ou judeus."
+          },
+          {
+            "verse": 23,
+            "observation": "Um homem com espírito imundo está presente na sinagoga e grita.",
+            "interpretation": "O narrador introduz sofrimento e conflito espiritual no mesmo cenário do ensino.",
+            "limit": "Não diagnosticar pessoas atuais só por comportamento incomum."
+          },
+          {
+            "verse": 24,
+            "observation": "O espírito reconhece Jesus de Nazaré como santo de Deus e teme sua ação.",
+            "interpretation": "O reconhecimento de identidade não é retratado como fé obediente, mas como reação ao confronto.",
+            "limit": "Não usar falas atribuídas a espíritos como fonte doutrinária."
+          },
+          {
+            "verse": 25,
+            "observation": "Jesus manda o espírito calar-se e deixar o homem.",
+            "interpretation": "A palavra de Jesus exerce autoridade para libertar, sem precisar de reconhecimento do espírito.",
+            "limit": "Não reproduzir intervenções coercitivas contra pessoas vulneráveis."
+          },
+          {
+            "verse": 26,
+            "observation": "O espírito dá um grito forte, agita violentamente o homem e sai.",
+            "interpretation": "O relato manifesta o cumprimento da ordem e descreve a intensidade daquele acontecimento.",
+            "limit": "Não usar reações físicas como teste de libertação ou fé."
+          },
+          {
+            "verse": 27,
+            "observation": "Os presentes se espantam e discutem a autoridade do ensinamento de Jesus.",
+            "interpretation": "O ato confirma narrativamente que sua palavra possui eficácia diante do conflito espiritual.",
+            "limit": "Não concluir que todo espanto significa conversão."
+          },
+          {
+            "verse": 28,
+            "observation": "A notícia sobre Jesus espalha-se depressa na região da Galileia.",
+            "interpretation": "A fama crescente explica o movimento de multidões sem determinar sua compreensão da mensagem.",
+            "limit": "Não confundir popularidade com fidelidade espiritual."
+          },
+          {
+            "verse": 29,
+            "observation": "Jesus e discípulos passam da sinagoga para a casa de Simão e André.",
+            "interpretation": "A narrativa desloca a atenção do espaço público de culto para a necessidade dentro de uma casa.",
+            "limit": "Não limitar a presença do cuidado divino a um local sagrado."
+          },
+          {
+            "verse": 30,
+            "observation": "A sogra de Simão está de cama com febre e os presentes informam Jesus.",
+            "interpretation": "A necessidade corporal é trazida diante de Jesus sem atribuição de culpa à enferma.",
+            "limit": "Não associar febre ou doença automaticamente a pecado."
+          },
+          {
+            "verse": 31,
+            "observation": "Jesus toma a mão da mulher, ajuda-a a levantar e ela começa a servir.",
+            "interpretation": "A cura manifesta cuidado pessoal e restaura capacidade de ação, expressa na resposta da mulher.",
+            "limit": "Não impor trabalho a pessoas doentes ou convalescentes."
+          },
+          {
+            "verse": 32,
+            "observation": "Ao pôr do sol, as pessoas trazem doentes e endemoninhados.",
+            "interpretation": "O marcador temporal mostra aumento da procura e pode ser lido em relação ao sábado anterior.",
+            "limit": "Não confundir todas as enfermidades com conflito espiritual."
+          },
+          {
+            "verse": 33,
+            "observation": "Uma multidão reúne-se do lado externo da porta da casa.",
+            "interpretation": "A atenção pública alcança o ambiente doméstico após os acontecimentos daquele dia em Cafarnaum.",
+            "limit": "Não romantizar multidões como prova de maturidade."
+          },
+          {
+            "verse": 34,
+            "observation": "Jesus cura muitas pessoas, expulsa demônios e impede que estes falem.",
+            "interpretation": "A distinção narrativa entre curas e libertações preserva diferentes dimensões do sofrimento, sob sua autoridade.",
+            "limit": "Não substituir avaliação clínica pelo rótulo de possessão."
+          },
+          {
+            "verse": 35,
+            "observation": "Antes do amanhecer Jesus busca um local deserto para orar sozinho.",
+            "interpretation": "Sua oração revela a centralidade da comunhão com Deus em meio à atividade intensa.",
+            "limit": "Não tornar um horário específico prova de espiritualidade."
+          },
+          {
+            "verse": 36,
+            "observation": "Simão e os outros saem para procurar Jesus.",
+            "interpretation": "A procura dos seguidores introduz a tensão entre a expectativa local e a direção de sua missão.",
+            "limit": "Não inferir intenções ocultas dos discípulos."
+          },
+          {
+            "verse": 37,
+            "observation": "Os discípulos dizem a Jesus que todos perguntam por ele.",
+            "interpretation": "O relato apresenta a pressão da procura popular como situação que Jesus precisa responder.",
+            "limit": "Não tomar pedidos de disponibilidade ilimitada como obrigação espiritual."
+          },
+          {
+            "verse": 38,
+            "observation": "Jesus decide seguir para outros lugares e anunciar ali sua mensagem.",
+            "interpretation": "A finalidade da missão orienta sua decisão e não se reduz ao atendimento das expectativas de uma cidade.",
+            "limit": "Não usar a missão como justificativa para negligenciar vulneráveis."
+          },
+          {
+            "verse": 39,
+            "observation": "Ele percorre a Galileia, pregando em sinagogas e libertando pessoas.",
+            "interpretation": "A continuação mostra alcance territorial da proclamação e da autoridade apresentada anteriormente.",
+            "limit": "Não usar o relato para desqualificar tradições religiosas judaicas."
+          },
+          {
+            "verse": 40,
+            "observation": "Um homem com lepra ajoelha-se e pede cura se Jesus quiser.",
+            "interpretation": "Seu pedido confia na capacidade de Jesus sem pretender determinar sua vontade.",
+            "limit": "Não atribuir doença a falta de confiança."
+          },
+          {
+            "verse": 41,
+            "observation": "Movido por compaixão, Jesus toca o homem e declara sua vontade de curá-lo.",
+            "interpretation": "O encontro une misericórdia, proximidade e autoridade; a nota da ONBV admite linguagem de purificação.",
+            "limit": "Não prometer igual resultado clínico a toda pessoa."
+          },
+          {
+            "verse": 42,
+            "observation": "A doença desaparece imediatamente e o homem é apresentado como curado.",
+            "interpretation": "A transformação concreta confirma o resultado daquela intervenção singular do Messias.",
+            "limit": "Não suspender acompanhamento médico diante de melhora percebida."
+          },
+          {
+            "verse": 43,
+            "observation": "Jesus dirige uma instrução enérgica ao homem curado.",
+            "interpretation": "A reação posterior mostra que o episódio envolve também responsabilidade quanto à orientação recebida.",
+            "limit": "Não justificar comunicação agressiva por parte de líderes."
+          },
+          {
+            "verse": 44,
+            "observation": "O homem deve procurar o sacerdote, apresentar oferta mosaica e não divulgar pelo caminho.",
+            "interpretation": "O exame e a oferta situam a restauração no contexto cultual de Israel, sem desprezar suas instituições.",
+            "limit": "Não exigir pagamento ou oferta a ministros para obter cura."
+          },
+          {
+            "verse": 45,
+            "observation": "O homem divulga a cura e Jesus passa a permanecer fora das cidades.",
+            "interpretation": "A notícia amplia a procura e tem consequência concreta na possibilidade de circulação pública de Jesus.",
+            "limit": "Não confundir publicidade de testemunhos com obediência necessária."
+          }
+        ]
+      }
+    }
+  }
+]
