@@ -1,0 +1,1660 @@
+[
+  {
+    "book_id": 2,
+    "chapter_number": 39,
+    "study": {
+      "literary_context": {
+        "author": "Êxodo pertence ao Pentateuco, tradicionalmente relacionado a Moisés; aqui o narrador descreve a execução das vestes e a inspeção realizada pelo mediador da aliança.",
+        "audience": "A comunidade de Israel, libertada do Egito e vinculada à aliança do Sinai, aprende como o serviço sacerdotal foi organizado; a igreja lê o relato como testemunho canônico dessa história.",
+        "genre": "Narrativa de execução ritual e artesanal, com inventário de entrega e avaliação final da obra.",
+        "setting": "Após a renovação da aliança e os trabalhos dos capítulos 35–38, o povo completa as vestes prescritas em Êxodo 28 e entrega a obra para inspeção. A montagem do santuário e a manifestação da glória serão narradas no capítulo 40."
+      },
+      "exegesis": {
+        "structure": "1–7: colete e pedras memoriais; 8–21: peitoral e fixação; 22–31: manto, túnicas e lâmina de consagração; 32–43: entrega, inventário, inspeção e bênção.",
+        "terms": [
+          {
+            "term": "Colete sacerdotal",
+            "explanation": "Peça artesanal associada às funções de Arão, feita de tecidos e ouro, com ombreiras nas quais os nomes das tribos eram lembrados diante de Deus."
+          },
+          {
+            "term": "Peitoral",
+            "explanation": "Peça quadrada, dobrada e adornada com doze pedras, conforme as instruções de Êxodo 28; os nomes inscritos representam as tribos de Israel. Êxodo 28:15 relaciona o peitoral à orientação das decisões da parte de Deus, não a um instrumento divinatório contemporâneo."
+          },
+          {
+            "term": "Consagração",
+            "explanation": "Separação para o serviço do Senhor, indicada pela inscrição da lâmina do turbante; nessa passagem, identifica a finalidade das vestes sacerdotais."
+          },
+          {
+            "term": "Inspeção",
+            "explanation": "Moisés verifica se o conjunto executado corresponde às instruções divinas recebidas; a avaliação encerra a fabricação e precede a montagem."
+          }
+        ]
+      },
+      "theology": "O Senhor que libertou Israel também orienta sua vida cultual. As roupas identificam responsabilidades sacerdotais e representam o povo diante de Deus; sua materialidade pertence ao culto da aliança do Sinai. O relato valoriza a resposta comunitária à graça e a capacitação para cumprir a tarefa. A leitura cristã encontra em Hebreus 9 a singularidade do sacerdócio de Jesus e de sua oferta voluntária, suficiente para purificar a consciência, sem reproduzir o aparato levítico. Em 1 Pedro 2 o povo de Deus, pela misericórdia e união com Cristo, é chamado ao serviço e ao anúncio. Na perspectiva pentecostal arminiana, o Espírito capacita o serviço, e a resposta de fé perseverante não é compra da salvação nem privilégio de uma classe superior.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 28,
+          "start": 6,
+          "end": 12,
+          "explanation": "O colete, cinturão e pedras memoriais executam as prescrições recebidas por Moisés; a inscrição recorda as tribos diante do Senhor."
+        },
+        {
+          "book_id": 2,
+          "chapter": 28,
+          "start": 15,
+          "end": 21,
+          "explanation": "A instrução para o peitoral, suas dimensões e as doze pedras permite reconhecer a correspondência entre projeto e execução."
+        },
+        {
+          "book_id": 58,
+          "chapter": 9,
+          "start": 11,
+          "end": 14,
+          "explanation": "Hebreus apresenta Cristo como sumo sacerdote e sua entrega única, que torna possível servir ao Deus vivente de consciência purificada."
+        },
+        {
+          "book_id": 60,
+          "chapter": 2,
+          "start": 4,
+          "end": 10,
+          "explanation": "Pedro descreve a comunidade unida a Cristo como casa espiritual e sacerdócio chamado a oferecer sacrifícios espirituais e anunciar a misericórdia divina."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: contexto dos materiais, das vestes e do sacerdócio israelita pode ser aprofundado por comentário histórico especializado."
+        }
+      ],
+      "reflection": "O trabalho chega ao fim sem que seus executores se tornem invisíveis. Moisés recebe o conjunto, verifica o que foi realizado e abençoa o povo. A qualidade do serviço é reconhecível pela fidelidade à finalidade recebida, não pela vaidade de quem o executa. Na igreja, isso convida a cultivar cuidado, responsabilidade e gratidão por quem trabalha discretamente.",
+      "tension": "Como honrar a responsabilidade de quem serve sem transformar função em superioridade espiritual? Como avaliar uma obra com cuidado sem confundir excelência técnica com direito à salvação ou controle das pessoas?",
+      "learning": "A obra do Tabernáculo termina com vestes apropriadas à função sacerdotal, inventário de entrega e avaliação. A narrativa apresenta a fidelidade prática do povo em resposta às instruções recebidas, antes da montagem e habitação divina.",
+      "applications": [
+        "Organize a entrega de um trabalho comunitário com finalidade explícita, materiais conferidos e responsabilidades claras.",
+        "Reconheça publicamente o serviço de pessoas cujas habilidades costumam passar despercebidas, sem hierarquizar seu valor diante de Deus.",
+        "Ao avaliar uma tarefa, separe os critérios objetivos da obra da dignidade de quem a realizou e ofereça orientação respeitosa."
+      ],
+      "prayer": "Senhor, obrigado por tua misericórdia e por nos chamares a servir. Concede-nos pelo Espírito sabedoria, humildade e fidelidade para realizar e avaliar as tarefas com responsabilidade. Que reconheçamos a dignidade de cada pessoa e confiemos no sacerdócio de Cristo. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:39",
+        "edition": "ONBV",
+        "thesis": "A comunidade conclui fielmente as vestes sacerdotais e entrega toda a obra do santuário a Moisés, que a inspeciona e abençoa os israelitas.",
+        "summary": "Os artesãos confeccionam o colete, as pedras memoriais, o peitoral, o manto e as demais vestes destinadas aos sacerdotes. O relato repete a conformidade às instruções recebidas. Concluída a fabricação, Israel entrega a Moisés o conjunto de estruturas, utensílios, materiais e roupas. Moisés verifica a obra e abençoa o povo.",
+        "reading_method": "Compare a descrição da execução com as instruções de Êxodo 28. Observe a função memorial das pedras, a repetição da conformidade e a passagem da fabricação à inspeção; distinga a conclusão da obra de sua montagem no capítulo seguinte.",
+        "movements": [
+          {
+            "title": "Colete e memória",
+            "start": 1,
+            "end": 7,
+            "explanation": "As vestes começam com o colete e as pedras gravadas para lembrar as tribos de Israel."
+          },
+          {
+            "title": "Peitoral e fixação",
+            "start": 8,
+            "end": 21,
+            "explanation": "As doze pedras representam as tribos e os elementos de fixação mantêm as peças unidas."
+          },
+          {
+            "title": "Demais vestes",
+            "start": 22,
+            "end": 31,
+            "explanation": "Manto, túnicas e adereços são executados para o serviço sacerdotal conforme as instruções."
+          },
+          {
+            "title": "Entrega da obra",
+            "start": 32,
+            "end": 41,
+            "explanation": "O inventário reúne a estrutura, seus utensílios e as roupas em uma entrega identificável a Moisés."
+          },
+          {
+            "title": "Conferência e bênção",
+            "start": 42,
+            "end": 43,
+            "explanation": "Moisés constata a correspondência às instruções recebidas e pronuncia uma bênção sobre os trabalhadores."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 7,
+            "insight": "O texto explicita a função memorial das pedras nos ombros, em vez de atribuir a elas poder autônomo."
+          },
+          {
+            "verse": 14,
+            "insight": "A representação das doze tribos inclui o conjunto de Israel e não somente o sacerdote."
+          },
+          {
+            "verse": 32,
+            "insight": "A comunidade recebe reconhecimento coletivo pela conclusão de toda a obra."
+          },
+          {
+            "verse": 43,
+            "insight": "A verificação da conformidade antecede a bênção, encerrando a etapa de fabricação."
+          }
+        ],
+        "biblical_theology": "O serviço do santuário pertence à aliança com Israel e recorda a presença do Senhor no meio do povo. Hebreus 9 apresenta Jesus como sumo sacerdote cuja entrega, no Espírito eterno, purifica a consciência. Não se trata de copiar roupas nem de conferir aos líderes cristãos poderes levíticos. A comunidade chamada por misericórdia em 1 Pedro 2 serve a Deus por meio de Cristo, em resposta de fé e não de superioridade religiosa.",
+        "doctrines": [
+          {
+            "title": "Consagração",
+            "verse": 30,
+            "teaching": "A lâmina inscrita indica que a função sacerdotal é destinada ao serviço do Senhor, conforme a aliança histórica.",
+            "limit": "A aparência religiosa não concede santidade automática nem autoridade ilimitada."
+          },
+          {
+            "title": "Serviço comunitário",
+            "verse": 32,
+            "teaching": "A conclusão da obra é atribuída aos israelitas, que respondem concretamente às orientações recebidas.",
+            "limit": "Não confundir contribuição material ou desempenho com aquisição da graça salvadora."
+          },
+          {
+            "title": "Responsabilidade",
+            "verse": 43,
+            "teaching": "A inspeção de Moisés reconhece a correspondência da tarefa cumprida às orientações da aliança.",
+            "limit": "A avaliação do trabalho não autoriza humilhar, controlar ou excluir arbitrariamente pessoas."
+          }
+        ],
+        "interpretive_care": "Os nomes e materiais das pedras se referem ao conjunto de Israel e à função da peça; não é necessário estabelecer correspondências individuais com cores, virtudes, poderes ou tribos específicas que o texto não identifica. As conversões métricas e nomes das pedras podem variar entre traduções; não fundamente doutrina nessa precisão. As funções cultuais de Arão e seus filhos não autorizam dominação religiosa contemporânea. A conclusão da fabricação não se confunde com a manifestação da glória no capítulo 40.",
+        "questions": [
+          "Que finalidade das pedras gravadas os versículos 6–7 e 14 ajudam a compreender?",
+          "Como a distinção entre a fabricação da obra e a inspeção ajuda a pensar sobre responsabilidade comunitária?",
+          "Como o sacerdócio de Jesus e a vocação comunitária descrita em 1 Pedro orientam a aplicação cristã sem repetir as vestes levíticas?"
+        ],
+        "exercise": "Leia Êxodo 28:6–12 e depois 39:1–7. Compare o projeto e sua execução. Escolha uma tarefa comunitária e liste materiais, finalidade, pessoas responsáveis e critério claro de conclusão, sem transformar o resultado em medida de valor espiritual.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Fios coloridos são empregados nas roupas para o serviço no Lugar Santo e nas vestes de Arão.",
+            "interpretation": "As peças identificam uma função cultual específica, não uma distinção de dignidade humana.",
+            "limit": "Não exigir vestes levíticas como condição para servir na igreja."
+          },
+          {
+            "verse": 2,
+            "observation": "O colete combina linho trançado, ouro e fios coloridos.",
+            "interpretation": "A execução material corresponde à instrução detalhada do capítulo 28.",
+            "limit": "Não atribuir poder espiritual às cores ou aos materiais."
+          },
+          {
+            "verse": 3,
+            "observation": "Lâminas de ouro são cortadas em fios e entretecidas com os tecidos.",
+            "interpretation": "A técnica do artesão participa concretamente da realização do santuário.",
+            "limit": "Não procurar um código espiritual oculto na técnica de fabricação."
+          },
+          {
+            "verse": 4,
+            "observation": "As partes dianteira e traseira são unidas por ombreiras.",
+            "interpretation": "O narrador registra a organização funcional das peças que formam o colete.",
+            "limit": "Não fazer de cada união material uma alegoria obrigatória."
+          },
+          {
+            "verse": 5,
+            "observation": "O cinturão forma uma peça única, feita de materiais semelhantes ao colete.",
+            "interpretation": "A correspondência à instrução recebida orienta até os elementos de fixação.",
+            "limit": "Não identificar essa peça automaticamente com outra metáfora bíblica de cinturão."
+          },
+          {
+            "verse": 6,
+            "observation": "Os nomes das tribos são gravados nas pedras de ônix montadas em ouro.",
+            "interpretation": "O trabalho de lapidação recebe uma finalidade memorial vinculada à identidade coletiva.",
+            "limit": "O texto não atribui efeito místico às pedras."
+          },
+          {
+            "verse": 7,
+            "observation": "As pedras são fixadas nos ombros para lembrar o povo de Israel.",
+            "interpretation": "A função sacerdotal representa a comunidade cuja memória é levada diante do Senhor.",
+            "limit": "Não interpretar a representação como autorização para substituir a consciência das pessoas."
+          },
+          {
+            "verse": 8,
+            "observation": "O peitoral utiliza materiais similares aos do colete e recebe trabalho artístico.",
+            "interpretation": "Há continuidade técnica entre peças com finalidades distintas no serviço sacerdotal.",
+            "limit": "Não avaliar santidade pelo custo dos adornos."
+          },
+          {
+            "verse": 9,
+            "observation": "A peça é quadrada, dobrada e descrita com medidas iguais.",
+            "interpretation": "A descrição da forma mostra que a fabricação responde a um projeto definido.",
+            "limit": "Não transformar as medidas em numerologia religiosa."
+          },
+          {
+            "verse": 10,
+            "observation": "A primeira fileira de três pedras preciosas é especificada.",
+            "interpretation": "O inventário permite reconhecer a composição concreta do peitoral, conforme as instruções.",
+            "limit": "Não impor identificação mineral moderna exata."
+          },
+          {
+            "verse": 11,
+            "observation": "A segunda fileira reúne esmeralda, safira e diamante na redação ONBV.",
+            "interpretation": "A sequência mostra que a execução abrange o conjunto planejado de adornos.",
+            "limit": "Não atribuir virtudes espirituais a cada gema."
+          },
+          {
+            "verse": 12,
+            "observation": "A terceira fileira é enumerada com outras três pedras.",
+            "interpretation": "O narrador registra a diversidade material da peça sem explicar simbolismos individuais.",
+            "limit": "Não associar nomes de tribos a pedras sem evidência textual."
+          },
+          {
+            "verse": 13,
+            "observation": "A quarta fileira completa a lista, com encaixes de ouro.",
+            "interpretation": "Os suportes fazem parte da obra e garantem a colocação das pedras no peitoral.",
+            "limit": "O valor do metal não mede a posição espiritual de alguém."
+          },
+          {
+            "verse": 14,
+            "observation": "Cada uma das doze pedras recebe o nome de uma tribo.",
+            "interpretation": "A representação expressa a inclusão do conjunto do povo na função sacerdotal memorial.",
+            "limit": "Não tratar as tribos como tipos psicológicos ou categorias de cristãos."
+          },
+          {
+            "verse": 15,
+            "observation": "Duas correntes de ouro trançado prendem o peitoral ao colete.",
+            "interpretation": "A técnica de fixação une os elementos destinados a ser usados no serviço.",
+            "limit": "Não confundir as correntes com um símbolo obrigatório de aliança conjugal."
+          },
+          {
+            "verse": 16,
+            "observation": "Duas argolas de ouro são feitas para as pontas do peitoral.",
+            "interpretation": "Os componentes menores contribuem de maneira definida para o uso da peça.",
+            "limit": "Não buscar correspondência espiritual para cada argola."
+          },
+          {
+            "verse": 17,
+            "observation": "As correntes são presas às argolas nas extremidades do peitoral.",
+            "interpretation": "A descrição acompanha a montagem progressiva e a função de conexão.",
+            "limit": "Não inferir uma doutrina da quantidade de correntes."
+          },
+          {
+            "verse": 18,
+            "observation": "As outras pontas das cordas ficam presas aos encaixes nas ombreiras.",
+            "interpretation": "O peitoral passa a ser sustentado pelo colete já preparado anteriormente.",
+            "limit": "O mecanismo material não é amuleto de proteção."
+          },
+          {
+            "verse": 19,
+            "observation": "Outras argolas são postas por dentro, nas pontas inferiores.",
+            "interpretation": "O projeto considera também a parte inferior e interna da peça, não apenas o adorno visível.",
+            "limit": "Não associar o lado interno a um poder espiritual secreto."
+          },
+          {
+            "verse": 20,
+            "observation": "Mais duas argolas são presas nas ombreiras, na posição inferior indicada.",
+            "interpretation": "O texto distingue as posições necessárias para a fixação em vários pontos.",
+            "limit": "Não concluir que o número de argolas representa uma hierarquia ministerial."
+          },
+          {
+            "verse": 21,
+            "observation": "Uma fita azul liga o fundo do peitoral à base e ao cinturão.",
+            "interpretation": "O próprio relato identifica o propósito: preservar a união das peças durante o uso.",
+            "limit": "Não exigir repetição dessas vestes nas práticas contemporâneas."
+          },
+          {
+            "verse": 22,
+            "observation": "O manto é tecido inteiramente com fios de lã azul.",
+            "interpretation": "A indicação de material e cor caracteriza uma vestimenta concreta do rito israelita.",
+            "limit": "Não atribuir significado doutrinário necessário à cor azul."
+          },
+          {
+            "verse": 23,
+            "observation": "A abertura central recebe acabamento reforçado contra rasgos.",
+            "interpretation": "O cuidado com a durabilidade integra a fabricação da veste destinada ao serviço.",
+            "limit": "Não transformar a prevenção de rasgos em regra de pureza pessoal."
+          },
+          {
+            "verse": 24,
+            "observation": "A borda recebe desenhos de romãs confeccionados em tecidos coloridos.",
+            "interpretation": "O embelezamento da veste faz parte da tarefa descrita pelo narrador.",
+            "limit": "Não definir significado obrigatório para o fruto ou suas cores."
+          },
+          {
+            "verse": 25,
+            "observation": "Pequenos sinos de ouro são colocados entre as romãs da borda.",
+            "interpretation": "Os sinos compõem a vestimenta sacerdotal e são elementos concretos do culto.",
+            "limit": "Não tratar seu som como técnica para invocar o Espírito."
+          },
+          {
+            "verse": 26,
+            "observation": "Sinos e romãs são intercalados, conforme as instruções para uso ministerial.",
+            "interpretation": "A regularidade do acabamento evidencia correspondência ao modelo recebido.",
+            "limit": "Não fazer da alternância um padrão espiritual universal."
+          },
+          {
+            "verse": 27,
+            "observation": "Túnicas de linho são feitas por tecelões para Arão e seus filhos.",
+            "interpretation": "A veste sacerdotal também depende de trabalhos têxteis realizados por outras pessoas.",
+            "limit": "Não deduzir superioridade espiritual dos que usam vestes religiosas."
+          },
+          {
+            "verse": 28,
+            "observation": "Turbante, gorros e calções completam parte do conjunto de linho.",
+            "interpretation": "A enumeração indica que a preparação inclui várias peças de uso sacerdotal.",
+            "limit": "Não impor regras contemporâneas de vestuário a partir da lista."
+          },
+          {
+            "verse": 29,
+            "observation": "O cinturão inclui linho e fios coloridos trabalhados por bordador.",
+            "interpretation": "A observância das instruções aparece ligada ao trabalho cuidadoso de vários ofícios.",
+            "limit": "Não confundir habilidade artesanal com garantia de maturidade cristã."
+          },
+          {
+            "verse": 30,
+            "observation": "A lâmina de ouro recebe uma gravação que declara consagração ao Senhor.",
+            "interpretation": "A inscrição identifica a finalidade sagrada do serviço, não a grandeza pessoal do sacerdote.",
+            "limit": "Não atribuir santidade automática à inscrição ou ao objeto."
+          },
+          {
+            "verse": 31,
+            "observation": "A lâmina é fixada na frente do turbante por cordão azul.",
+            "interpretation": "A fabricação da veste termina com a aplicação da inscrição segundo a orientação recebida.",
+            "limit": "Não transformar um adorno em requisito para eficácia de oração."
+          },
+          {
+            "verse": 32,
+            "observation": "O relato afirma que os israelitas completaram a obra do Tabernáculo.",
+            "interpretation": "A comunidade inteira é reconhecida na realização que responde às instruções divinas.",
+            "limit": "Não confundir a fabricação concluída com a montagem e a glória de Êxodo 40."
+          },
+          {
+            "verse": 33,
+            "observation": "A tenda, seus utensílios e elementos estruturais são apresentados a Moisés.",
+            "interpretation": "A entrega possibilita a verificação de componentes destinados à montagem posterior.",
+            "limit": "Não entender o controle de inventário como licença de controle pessoal ilimitado."
+          },
+          {
+            "verse": 34,
+            "observation": "São entregues a cobertura de pele de carneiro, o couro e o véu.",
+            "interpretation": "A descrição diferencia as coberturas exteriores e a divisória cultual mencionada na nota da ONBV.",
+            "limit": "Não identificar com certeza a espécie animal do segundo couro."
+          },
+          {
+            "verse": 35,
+            "observation": "A arca, suas varas e sua tampa integram a entrega.",
+            "interpretation": "O objeto associado à aliança chega com os componentes necessários à sua função.",
+            "limit": "Não tratar a arca como reservatório de poder disponível ao manipulador."
+          },
+          {
+            "verse": 36,
+            "observation": "A mesa acompanha seus utensílios e os pães da Presença.",
+            "interpretation": "O inventário inclui os elementos relacionados ao serviço regular do santuário.",
+            "limit": "Não equiparar automaticamente esta mesa à ceia cristã em todos os detalhes."
+          },
+          {
+            "verse": 37,
+            "observation": "O candelabro, lâmpadas, utensílios e azeite são entregues.",
+            "interpretation": "A iluminação do santuário é considerada tanto na estrutura quanto em seus suprimentos.",
+            "limit": "Não fazer do azeite uma fórmula de poder ou prosperidade."
+          },
+          {
+            "verse": 38,
+            "observation": "O altar de ouro, óleo da unção, incenso e cortina também são apresentados.",
+            "interpretation": "A lista reúne equipamentos e materiais de usos cultuais distintos conforme o projeto.",
+            "limit": "Não reproduzir preparações rituais como requisito para receber a graça."
+          },
+          {
+            "verse": 39,
+            "observation": "São entregues o altar de bronze com grelha, varas e utensílios, e também a bacia com sua base.",
+            "interpretation": "A entrega contempla os instrumentos do serviço associado às ofertas e à lavagem sacerdotal.",
+            "limit": "Não reinstaurar sacrifícios animais ou lavagens levíticas como obrigação cristã."
+          },
+          {
+            "verse": 40,
+            "observation": "Cortinas do pátio, suportes, cordas, estacas e utensílios são enumerados.",
+            "interpretation": "A organização do espaço externo integra a totalidade da obra submetida à avaliação.",
+            "limit": "Não deduzir critérios de exclusão social das divisões do pátio."
+          },
+          {
+            "verse": 41,
+            "observation": "As vestes de Arão e seus filhos encerram o inventário do serviço sacerdotal.",
+            "interpretation": "O narrador liga as roupas preparadas a funções cultuais específicas, e não a status privado.",
+            "limit": "Não confundir trajes ou função religiosa com valor superior diante de Deus."
+          },
+          {
+            "verse": 42,
+            "observation": "O texto reafirma que Israel realizou toda a obra segundo a orientação recebida.",
+            "interpretation": "A repetição funciona como conclusão narrativa da correspondência entre ordem e execução.",
+            "limit": "Não considerar qualquer projeto de uma liderança equivalente a mandamento divino."
+          },
+          {
+            "verse": 43,
+            "observation": "Moisés inspeciona a obra, confirma sua conformidade e abençoa os trabalhadores.",
+            "interpretation": "A avaliação final reconhece a fidelidade concreta da comunidade e encerra a fase da fabricação.",
+            "limit": "Não inferir que a bênção divina se compra por desempenho."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 2,
+    "chapter_number": 40,
+    "study": {
+      "literary_context": {
+        "author": "Êxodo integra o Pentateuco, tradicionalmente associado a Moisés. A narrativa encerra a sequência das instruções e sua execução no santuário móvel de Israel.",
+        "audience": "Israel, povo libertado do Egito, chamado à aliança e à adoração. A igreja recebe este testemunho como Escritura e discerne a continuidade da presença de Deus em Cristo sem reproduzir as normas de culto levítico.",
+        "genre": "Narrativa de instalação e consagração do santuário, concluída por um relato da manifestação da glória e da condução do povo.",
+        "setting": "Depois da libertação, da aliança do Sinai, do bezerro de ouro e da renovação da aliança, os capítulos 35–39 relatam a construção. O capítulo final situa a montagem no início do segundo ano e mostra a presença divina acompanhando Israel."
+      },
+      "exegesis": {
+        "structure": "1–8: instruções para instalar o santuário; 9–16: consagração e resposta de Moisés; 17–33: execução e conclusão; 34–38: glória e condução na peregrinação.",
+        "terms": [
+          {
+            "term": "Tenda do Encontro",
+            "explanation": "Santuário móvel instalado conforme o encargo dado a Moisés, lugar designado para o culto de Israel. A expressão não torna sua estrutura uma condição universal da presença divina."
+          },
+          {
+            "term": "Consagração",
+            "explanation": "Separação de pessoas e utensílios para o serviço sagrado da aliança, simbolizada mediante a unção com óleo e os preparativos determinados para os sacerdotes."
+          },
+          {
+            "term": "Glória do Senhor",
+            "explanation": "A presença majestosa do Deus da aliança que enche o Tabernáculo, de maneira que nem Moisés pode entrar naquele momento. Ela não é um efeito controlável pela ação humana."
+          },
+          {
+            "term": "Nuvem e fogo",
+            "explanation": "Sinais narrados da presença e da orientação do Senhor durante a peregrinação de Israel, em continuidade com a saída do Egito."
+          }
+        ]
+      },
+      "theology": "O Deus que resgatou Israel é quem ordena a construção, recebe a resposta obediente de Moisés e manifesta sua glória. A iniciativa graciosa precede a resposta, e a obediência atende a um chamado, não compra a presença divina. A tradição cristã lê o tema da habitação de Deus à luz da encarnação e do acesso aberto por Cristo; não identifica a igreja com todas as funções, medidas ou limites ritualísticos da Tenda. Na perspectiva pentecostal arminiana, a presença do Espírito desperta fé, reverência e disponibilidade para cooperar com Deus, sem tornar obrigatório um sinal visual específico. O povo que ora e discerne com as Escrituras pode confiar na fidelidade de Deus mesmo quando não experimenta sinais extraordinários.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 25,
+          "start": 1,
+          "end": 8,
+          "explanation": "A finalidade da oferta e da construção aparece no chamado para que o Senhor habite no meio do povo; a conclusão retoma essa promessa."
+        },
+        {
+          "book_id": 2,
+          "chapter": 13,
+          "start": 20,
+          "end": 22,
+          "explanation": "Antes da construção da Tenda, nuvem e fogo já acompanham Israel; a narrativa final mostra a continuidade da orientação na peregrinação."
+        },
+        {
+          "book_id": 43,
+          "chapter": 1,
+          "start": 14,
+          "end": 18,
+          "explanation": "João anuncia que a Palavra se fez humana e habitou entre nós, manifestando sua glória e revelando o Pai. O tema da habitação ganha alcance cristológico."
+        },
+        {
+          "book_id": 58,
+          "chapter": 10,
+          "start": 19,
+          "end": 25,
+          "explanation": "Hebreus apresenta a obra de Cristo como caminho para o acesso a Deus mediante a fé, com perseverança no amor e na comunhão, sem importar as restrições do rito antigo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: o comentário pode auxiliar na contextualização do mobiliário e das práticas cultuais do antigo Oriente Próximo. A exposição se apoia no texto ONBV e nas conexões bíblicas verificadas."
+        }
+      ],
+      "reflection": "Chegar ao fim da obra é importante, mas não constitui o ponto máximo de Êxodo. A narrativa termina com o Senhor habitando no meio dos peregrinos. A presença que outrora os guiava na saída do Egito acompanha a comunidade agora reunida sob a aliança. Deus permanece Senhor da jornada; não cabe ao povo estabelecer por conta própria a hora de partir. A fé cristã reconhece na encarnação e no acesso por Cristo uma esperança que encoraja a reverência, o amor e o discernimento responsável.",
+      "tension": "Como distinguir a fidelidade concreta de quem obedece da tentativa de obter o controle de uma experiência espiritual? Como esperar a orientação de Deus sem transformar cada emoção, coincidência ou atraso em uma mensagem sobrenatural?",
+      "learning": "Êxodo termina com a obra realizada e a glória divina no meio do povo. A iniciativa é do Senhor; a comunidade responde com obediência e aprende a caminhar ou esperar. A confiança em Cristo não depende da reprodução dos sinais visíveis descritos na peregrinação de Israel.",
+      "applications": [
+        "Conclua com cuidado uma responsabilidade que assumiu, avaliando o trabalho conforme o compromisso real, e agradeça a Deus sem cobrar uma experiência extraordinária como recompensa.",
+        "Ao decidir um próximo passo, ore, examine as Escrituras, ouça conselhos maduros e considere as responsabilidades e informações concretas; não interprete apressadamente coincidências como ordens divinas.",
+        "Cultive reverência e esperança com a comunidade, encoraje quem sofre e não trate a ausência de determinadas sensações religiosas como prova de abandono por Deus."
+      ],
+      "prayer": "Senhor, obrigado porque tua graça precede nossa obediência. Ensina-nos a servir com cuidado, reconhecer tua majestade, esperar com sabedoria e caminhar com fé. Que o acesso que temos por Cristo nos mova ao amor, à esperança e à perseverança, sem pretender controlar tua presença. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:40",
+        "edition": "ONBV",
+        "thesis": "O santuário instalado em resposta ao mandamento culmina na manifestação soberana da glória do Senhor, que mantém sua presença e conduz o povo peregrino.",
+        "summary": "O Senhor determina quando e como erguer a Tenda, onde dispor os utensílios e como consagrar o espaço e o sacerdócio. Moisés obedece e monta o santuário no primeiro mês do segundo ano. Concluída a obra, a nuvem cobre a Tenda e a glória divina a enche, impedindo a entrada de Moisés. O relato termina com a orientação de Israel através da nuvem durante o dia e do fogo à noite.",
+        "reading_method": "Leia primeiro as ordens dos versículos 1–15 e depois observe sua execução narrada, reconhecendo as fórmulas de cumprimento. Compare o desfecho com Êxodo 25:8 e 13:21–22. Distinga a situação histórica de Israel das conclusões cristãs que os textos do Novo Testamento autorizam.",
+        "movements": [
+          {
+            "title": "Instalação ordenada",
+            "start": 1,
+            "end": 8,
+            "explanation": "O Senhor determina a data de montagem e o lugar dos principais objetos, da arca até o pátio."
+          },
+          {
+            "title": "Consagração e serviço",
+            "start": 9,
+            "end": 16,
+            "explanation": "O óleo, a lavagem e as vestes são parte da separação do santuário e dos sacerdotes para seu serviço, e Moisés responde ao encargo."
+          },
+          {
+            "title": "Montagem e início do culto",
+            "start": 17,
+            "end": 33,
+            "explanation": "Moisés monta a estrutura, coloca os objetos conforme sua disposição estabelecida, realiza atos de culto e encerra a obra."
+          },
+          {
+            "title": "A presença que acompanha",
+            "start": 34,
+            "end": 38,
+            "explanation": "A glória do Senhor enche o santuário, e a nuvem e o fogo acompanham e orientam Israel na jornada."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 17,
+            "insight": "O relato localiza com precisão a montagem no primeiro mês do segundo ano, ligando a construção à história da peregrinação."
+          },
+          {
+            "verse": 33,
+            "insight": "A conclusão da obra humana precede narrativamente a manifestação da glória, que não é apresentada como objeto de controle humano."
+          },
+          {
+            "verse": 35,
+            "insight": "A presença majestosa preenche a Tenda e nem mesmo Moisés pode entrar naquele momento."
+          },
+          {
+            "verse": 38,
+            "insight": "A nuvem e o fogo são sinais visíveis diante de todo Israel e não experiências privadas de um único líder."
+          }
+        ],
+        "biblical_theology": "A promessa de habitação em Êxodo 25:8 encontra realização narrativa na glória que enche a Tenda. A nuvem e o fogo de Êxodo 13 reaparecem no desfecho como testemunho da fidelidade divina. A revelação em Cristo, que João descreve como a Palavra que se fez humana e habitou entre nós, e o acesso pela obra de Jesus apresentado em Hebreus 10 são desenvolvimentos do tema no Novo Testamento, não licença para converter pormenores arquitetônicos em alegorias obrigatórias. O Espírito chama a igreja à reverência e ao discernimento, não a fabricar manifestações.",
+        "doctrines": [
+          {
+            "title": "Iniciativa e obediência",
+            "verse": 16,
+            "teaching": "A palavra divina convoca Moisés, e sua resposta concreta testemunha fidelidade ao encargo recebido.",
+            "limit": "Não confundir obediência humana com aquisição ou manipulação da presença de Deus."
+          },
+          {
+            "title": "Santidade e serviço",
+            "verse": 13,
+            "teaching": "A consagração sacerdotal separa pessoas para o serviço previsto na aliança mosaica e não para a exaltação de si mesmas.",
+            "limit": "Não transformar as normas de vestuário e unção em critérios universais de superioridade espiritual."
+          },
+          {
+            "title": "Glória soberana",
+            "verse": 35,
+            "teaching": "O próprio Senhor manifesta sua presença de modo tão majestoso que o acesso de Moisés fica impedido naquele momento da narrativa.",
+            "limit": "Não utilizar a passagem para exigir manifestações físicas ou avaliar a fé de participantes de um culto."
+          },
+          {
+            "title": "Fidelidade e condução",
+            "verse": 38,
+            "teaching": "A presença divina acompanha o povo peregrino e a orientação para partir ou permanecer depende do Senhor da aliança.",
+            "limit": "Não pressupor que toda pessoa cristã deva receber sinais visíveis antes de tomar decisões responsáveis."
+          }
+        ],
+        "interpretive_care": "Não confunda glória com entusiasmo humano ou mérito construtivo. As instruções sacerdotais e a disposição material pertencem à aliança e ao culto de Israel. O relato da nuvem e do fogo é testemunho histórico-teológico de sua peregrinação; não promete uma modalidade uniforme de direção divina a cada cristão. A relação com Cristo é estabelecida pelas conexões do Novo Testamento, e não por equivalências arbitrárias entre pessoas, utensílios e instituições. Nem sofrimento nem ausência de sensações espirituais demonstram que alguém foi abandonado por Deus.",
+        "questions": [
+          "Que diferença há entre a conclusão da obra em Êxodo 40:33 e a manifestação da glória nos versículos seguintes?",
+          "Como Êxodo 13:20–22 e 40:34–38 ajudam a compreender a fidelidade divina ao longo da peregrinação?",
+          "De que modo João 1 e Hebreus 10 aprofundam o tema da presença de Deus sem exigir a reprodução do santuário antigo?"
+        ],
+        "exercise": "Marque as expressões de cumprimento ao longo do capítulo, circule a transição entre conclusão da obra e glória divina e trace duas colunas: o que o texto narra sobre Israel e quais conexões cristãs são fundamentadas nas passagens do Novo Testamento indicadas.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Depois das etapas anteriores o Senhor dirige nova palavra a Moisés.",
+            "interpretation": "A montagem final não depende de uma decisão autônoma do responsável pela obra.",
+            "limit": "Não deduzir que toda decisão prática exija uma nova revelação particular."
+          },
+          {
+            "verse": 2,
+            "observation": "A instalação do Tabernáculo é ordenada para o primeiro dia do mês.",
+            "interpretation": "A data anunciada organiza a conclusão concreta da construção e será retomada no versículo 17.",
+            "limit": "Não atribuir poder espiritual intrínseco ao primeiro dia de um mês."
+          },
+          {
+            "verse": 3,
+            "observation": "A arca da aliança deve ser instalada e coberta pelo véu.",
+            "interpretation": "O lugar da arca e sua separação integram a organização do culto da aliança.",
+            "limit": "Não transformar a cortina do santuário em regra arquitetônica de igrejas."
+          },
+          {
+            "verse": 4,
+            "observation": "A mesa deve ser preparada e o candelabro receber suas lâmpadas.",
+            "interpretation": "Cada utensílio serve a uma finalidade definida, dentro de uma disposição ordenada.",
+            "limit": "Não declarar significado profético obrigatório para a posição de cada objeto."
+          },
+          {
+            "verse": 5,
+            "observation": "O altar de incenso ocupa lugar diante da arca e a entrada recebe cortina.",
+            "interpretation": "O encargo inclui tanto o mobiliário do interior quanto a delimitação de sua entrada.",
+            "limit": "Não confundir a cortina externa com o véu interno mencionado no versículo 3."
+          },
+          {
+            "verse": 6,
+            "observation": "O altar de ofertas queimadas fica diante da entrada da Tenda.",
+            "interpretation": "A disposição distingue a área do sacrifício de outras atividades dentro do santuário.",
+            "limit": "Não instituir a repetição de sacrifícios levíticos na adoração cristã."
+          },
+          {
+            "verse": 7,
+            "observation": "A bacia cheia de água deve ficar entre a tenda e o altar.",
+            "interpretation": "A posição prepara o uso ritual da lavagem pelos ministros, descrita adiante.",
+            "limit": "Não atribuir poder autônomo de purificação espiritual à água."
+          },
+          {
+            "verse": 8,
+            "observation": "O pátio circunda a Tenda e recebe uma cortina na entrada.",
+            "interpretation": "A construção abrange espaço de culto organizado para além da tenda propriamente dita.",
+            "limit": "Não concluir que a santidade de uma comunidade dependa de muros."
+          },
+          {
+            "verse": 9,
+            "observation": "O Tabernáculo e todos os utensílios recebem unção para consagração.",
+            "interpretation": "A separação do conjunto para o serviço do Senhor é realizada conforme a palavra que a determina.",
+            "limit": "Não aplicar óleo como fórmula mecânica de obtenção de poder espiritual."
+          },
+          {
+            "verse": 10,
+            "observation": "O altar de ofertas queimadas e seus utensílios são ungidos e consagrados.",
+            "interpretation": "A qualificação santíssima destaca o destino cultual do altar dentro da aliança mosaica.",
+            "limit": "Não atribuir valor absoluto a objetos de culto atuais."
+          },
+          {
+            "verse": 11,
+            "observation": "A bacia e sua base também devem ser ungidas.",
+            "interpretation": "Mesmo o equipamento de lavagem é incluído no conjunto consagrado para o serviço.",
+            "limit": "Não confundir consagração de utensílios com santidade moral pessoal."
+          },
+          {
+            "verse": 12,
+            "observation": "Arão e seus filhos devem ser lavados à entrada do Tabernáculo.",
+            "interpretation": "O preparo do sacerdócio envolve um ato corporal determinado para aquela função.",
+            "limit": "Não impor essa lavagem específica como condição de acesso cristão a Deus."
+          },
+          {
+            "verse": 13,
+            "observation": "Arão é vestido, ungido e separado para servir como sacerdote.",
+            "interpretation": "As três ações convergem para a responsabilidade sacerdotal diante do Senhor.",
+            "limit": "Não transformar o rito em conferência de imunidade à fiscalização."
+          },
+          {
+            "verse": 14,
+            "observation": "Os filhos de Arão devem receber igualmente as roupas sacerdotais.",
+            "interpretation": "A preparação não se limita ao pai, pois seus filhos também foram chamados ao serviço.",
+            "limit": "Não deduzir que autoridade na igreja precise passar por parentesco."
+          },
+          {
+            "verse": 15,
+            "observation": "A unção dos filhos está vinculada ao sacerdócio de suas gerações.",
+            "interpretation": "A continuidade familiar caracteriza a instituição sacerdotal da aliança antiga.",
+            "limit": "Não tomar a sucessão arônica por norma hereditária do ministério cristão."
+          },
+          {
+            "verse": 16,
+            "observation": "Moisés responde às ordens do Senhor fazendo o que foi determinado.",
+            "interpretation": "A narrativa enfatiza uma execução fiel, e não apenas intenção ou assentimento verbal.",
+            "limit": "Não confundir obediência com garantia de toda recompensa esperada."
+          },
+          {
+            "verse": 17,
+            "observation": "A montagem ocorre no primeiro mês do segundo ano, no primeiro dia.",
+            "interpretation": "A data realiza a ordem inicial e situa o acontecimento na jornada de Israel.",
+            "limit": "Não inferir uma data anual obrigatória de celebração para todas as igrejas."
+          },
+          {
+            "verse": 18,
+            "observation": "Moisés ergue o Tabernáculo com bases, armações, travessas e colunas.",
+            "interpretation": "A montagem demonstra que a obra exige a aplicação concreta dos recursos preparados anteriormente.",
+            "limit": "Não tratar competência material como rival da fé."
+          },
+          {
+            "verse": 19,
+            "observation": "Ele estende a tenda e coloca a cobertura de acordo com a ordem.",
+            "interpretation": "A proteção e o fechamento da estrutura são narrados como parte da fidelidade ao projeto.",
+            "limit": "Não impor a forma da cobertura como modelo arquitetônico sagrado permanente."
+          },
+          {
+            "verse": 20,
+            "observation": "As tábuas da aliança são colocadas na arca, com varas e tampa.",
+            "interpretation": "A arca guarda o testemunho da aliança e recebe os elementos de fechamento e transporte previstos.",
+            "limit": "Não transferir para objetos atuais supostas propriedades mágicas da arca."
+          },
+          {
+            "verse": 21,
+            "observation": "A arca é levada para dentro e fica separada pelo véu.",
+            "interpretation": "A organização espacial da aliança é observada conforme o Senhor havia determinado.",
+            "limit": "Não recriar essa restrição de acesso como condição da graça em Cristo."
+          },
+          {
+            "verse": 22,
+            "observation": "A mesa é instalada do lado norte, antes do véu.",
+            "interpretation": "O lugar da mesa distingue o compartimento de serviço da área separada pelo véu.",
+            "limit": "Não atribuir superioridade espiritual a uma orientação geográfica."
+          },
+          {
+            "verse": 23,
+            "observation": "Os pães da Presença são colocados na mesa diante do Senhor.",
+            "interpretation": "A instalação da mesa inclui sua utilização cultual conforme o encargo, não apenas decoração.",
+            "limit": "Não identificar automaticamente cada pão com um rito cristão específico."
+          },
+          {
+            "verse": 24,
+            "observation": "O candelabro é colocado no lado sul, diante da mesa.",
+            "interpretation": "O texto apresenta a disposição recíproca dos utensílios dentro do mesmo compartimento.",
+            "limit": "Não extrair correspondências místicas obrigatórias entre direções opostas."
+          },
+          {
+            "verse": 25,
+            "observation": "Moisés acende as lâmpadas na presença do Senhor conforme a ordem.",
+            "interpretation": "A iluminação prevista para o santuário entra efetivamente em funcionamento.",
+            "limit": "Não tomar lâmpadas acesas como evidência garantida de aprovação divina."
+          },
+          {
+            "verse": 26,
+            "observation": "O altar de ouro é instalado no santuário diante do véu.",
+            "interpretation": "A disposição aproxima o lugar do incenso da área delimitada pela cortina interna.",
+            "limit": "Não apagar a distinção entre altar do incenso e altar das ofertas queimadas."
+          },
+          {
+            "verse": 27,
+            "observation": "Moisés queima no altar o incenso aromático específico.",
+            "interpretation": "O uso prescrito do altar acompanha sua instalação, reiterando o tema do cumprimento.",
+            "limit": "Não exigir uma fragrância como instrumento de acesso espiritual."
+          },
+          {
+            "verse": 28,
+            "observation": "A cortina da entrada do Tabernáculo é pendurada.",
+            "interpretation": "A delimitação exterior conclui parte da organização da tenda, distinta da separação junto à arca.",
+            "limit": "Não interpretar essa cortina como exigência universal de separação social."
+          },
+          {
+            "verse": 29,
+            "observation": "À entrada Moisés instala o altar e oferece oferta queimada e de cereais.",
+            "interpretation": "O relato passa da construção à prática efetiva dos serviços sacrificiais prescritos.",
+            "limit": "Não prometer perdão comprado por oferendas materiais no presente."
+          },
+          {
+            "verse": 30,
+            "observation": "A bacia é instalada no lugar determinado e recebe água.",
+            "interpretation": "A ordem anterior do versículo 7 é executada, preparando a lavagem de quem serve.",
+            "limit": "Não substituir cuidados de higiene ou de saúde por ritos religiosos."
+          },
+          {
+            "verse": 31,
+            "observation": "Moisés, Arão e seus filhos lavam ali mãos e pés.",
+            "interpretation": "O uso da bacia revela a finalidade prática do equipamento dentro daquele serviço cultual.",
+            "limit": "Não fundir essa lavagem ritual com toda prática cristã de batismo."
+          },
+          {
+            "verse": 32,
+            "observation": "Eles observam a lavagem ao entrar no Tabernáculo ou ir ao altar.",
+            "interpretation": "A exigência não se limita à primeira instalação, mas acompanha o serviço regular narrado.",
+            "limit": "Não concluir que esquecimentos rituais atuais provoquem automaticamente castigos."
+          },
+          {
+            "verse": 33,
+            "observation": "O pátio e sua entrada são preparados e Moisés termina a obra.",
+            "interpretation": "O fechamento da sequência de execução prepara o contraste com a ação divina nos versículos seguintes.",
+            "limit": "Não medir a presença do Senhor pela conclusão de um projeto humano."
+          },
+          {
+            "verse": 34,
+            "observation": "A nuvem cobre o Tabernáculo e a glória do Senhor o enche.",
+            "interpretation": "A promessa de presença no meio do povo recebe cumprimento narrativo pela iniciativa divina.",
+            "limit": "Não reduzir a glória a sensações produzidas por recursos de culto."
+          },
+          {
+            "verse": 35,
+            "observation": "Moisés fica impedido de entrar porque a nuvem e a glória ocupam o lugar.",
+            "interpretation": "O impedimento do próprio mediador mostra que a manifestação do Senhor não está sob seu domínio.",
+            "limit": "Não exigir impedimentos físicos como sinal de autenticidade espiritual."
+          },
+          {
+            "verse": 36,
+            "observation": "Israel retoma a viagem quando a nuvem se levanta do Tabernáculo.",
+            "interpretation": "A movimentação do povo, no relato, se vincula à direção divina que o acompanha.",
+            "limit": "Não transformar qualquer evento natural em ordem pessoal para mudar de lugar."
+          },
+          {
+            "verse": 37,
+            "observation": "Se a nuvem permanece, Israel interrompe a viagem até que ela se levante.",
+            "interpretation": "A fidelidade da comunidade também se expressa em permanecer, e não somente em avançar.",
+            "limit": "Não confundir espera religiosa com recusa de responsabilidades urgentes."
+          },
+          {
+            "verse": 38,
+            "observation": "Nuvem de dia e fogo de noite acompanham Israel diante de toda a nação.",
+            "interpretation": "O desfecho reúne o tema da habitação divina com o da orientação durante a peregrinação.",
+            "limit": "Não fazer desses sinais uma condição universal para reconhecer a fidelidade de Deus."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 47,
+    "study": {
+      "literary_context": {
+        "author": "O título vincula o cântico à tradição litúrgica dos coraítas.",
+        "audience": "Israel é convidado a celebrar o Senhor e o horizonte alcança todos os povos.",
+        "genre": "Salmo de louvor ao reinado divino.",
+        "setting": "A celebração reúne memória da herança de Israel e imagens de entronização; o poema não especifica uma ocasião histórica precisa."
+      },
+      "exegesis": {
+        "structure": "1–4: Louvor e memória da herança; 5–7: Celebração do Rei; 8–9: Governo universal.",
+        "terms": [
+          {
+            "term": "Altíssimo",
+            "explanation": "Título que expressa a supremacia de Deus acima de poderes criados."
+          },
+          {
+            "term": "Herança",
+            "explanation": "A terra recebida por Israel aparece como expressão do amor e da escolha divina."
+          },
+          {
+            "term": "Trono",
+            "explanation": "Imagem poética da autoridade soberana e santa do Senhor."
+          }
+        ]
+      },
+      "theology": "O Senhor é Rei de toda a terra. A eleição histórica de Israel participa da história bíblica, que espera a reunião dos povos perante Deus. Em Cristo, a igreja anuncia o Reino universal sem tomar para si o direito de subjugar outros povos.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 12,
+          "start": 1,
+          "end": 3,
+          "explanation": "A bênção prometida a Abraão alcança as famílias da terra."
+        },
+        {
+          "book_id": 19,
+          "chapter": 96,
+          "start": 7,
+          "end": 13,
+          "explanation": "O louvor das nações reconhece a justiça e o governo do Senhor."
+        },
+        {
+          "book_id": 44,
+          "chapter": 1,
+          "start": 6,
+          "end": 9,
+          "explanation": "A missão dos discípulos se estende a toda a terra pelo poder do Espírito, não pelo domínio político."
+        },
+        {
+          "book_id": 50,
+          "chapter": 2,
+          "start": 9,
+          "end": 11,
+          "explanation": "O senhorio de Jesus é confessado universalmente para a glória de Deus Pai."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o contexto da passagem."
+        }
+      ],
+      "reflection": "Alegria pelo reinado de Deus pode transformar competição e temor em gratidão e serviço.",
+      "tension": "A vitória histórica de Israel não equivale a uma autorização indiscriminada de conquistas contemporâneas; a soberania pertence ao próprio Senhor.",
+      "learning": "A confiança no Rei eterno nos chama à adoração, à justiça e ao testemunho humilde.",
+      "applications": [
+        "Agradeça pela fidelidade de Deus sem desprezar povos diferentes.",
+        "Ore por justiça entre as nações e por seus governantes.",
+        "Celebre o Senhor em comunidade com humildade e respeito."
+      ],
+      "prayer": "Senhor, Rei de toda a terra, ensina-nos a louvar tua santidade e servir ao próximo, sem usurpar tua autoridade. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:47",
+        "edition": "ONBV",
+        "thesis": "O Rei santo recebe o louvor universal, e a memória de sua fidelidade a Israel alimenta a esperança de todas as nações.",
+        "summary": "O poeta convoca todos os povos a louvar o Altíssimo, recorda os atos históricos em favor de Israel e descreve a subida celebrada com música. A aclamação se intensifica até o reconhecimento da autoridade divina sobre todas as nações. Os líderes se encontram diante do Deus de Abraão.",
+        "reading_method": "Observe como o poema passa da história particular de Jacó e Israel ao convite universal, distinguindo soberania divina de autoridade humana.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 4,
+            "title": "Realeza e herança",
+            "explanation": "O louvor começa com todas as nações e recorda a terra dada aos descendentes de Jacó."
+          },
+          {
+            "start": 5,
+            "end": 7,
+            "title": "Aclamação festiva",
+            "explanation": "A poesia descreve a subida celebrada com trombetas e convoca o povo a cantar."
+          },
+          {
+            "start": 8,
+            "end": 9,
+            "title": "Senhorio universal",
+            "explanation": "O trono santo e a reunião dos líderes apontam para o reconhecimento universal do Senhor."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "O título Altíssimo é associado ao reinado sobre toda a terra."
+          },
+          {
+            "verse": 4,
+            "insight": "Herança e amor divino aparecem na memória de Israel."
+          },
+          {
+            "verse": 9,
+            "insight": "O horizonte do poema reúne os líderes dos povos e o povo do Deus de Abraão."
+          }
+        ],
+        "biblical_theology": "A promessa a Abraão fornece um horizonte para a bênção dos povos. O Novo Testamento proclama o Cristo exaltado e a missão capacitada pelo Espírito; a comunidade testemunha o reinado de Deus sem confundir evangelização com conquista.",
+        "doctrines": [
+          {
+            "title": "Soberania",
+            "verse": 2,
+            "teaching": "O poder do Senhor não é geograficamente limitado nem subordinado aos poderes políticos humanos.",
+            "limit": "Não converte um líder religioso em representante infalível de Deus."
+          },
+          {
+            "title": "Eleição e missão",
+            "verse": 4,
+            "teaching": "A fidelidade ao povo de Jacó integra uma história de bênção que se abre às nações.",
+            "limit": "Não nega a identidade histórica de Israel nem legitima nacionalismo religioso."
+          },
+          {
+            "title": "Adoração",
+            "verse": 9,
+            "teaching": "O reconhecimento da autoridade já universal do Senhor é motivo de louvor; a missão cristã testemunha essa soberania sem coerção.",
+            "limit": "Não autoriza cristãos a forçar outros povos a confessar sua fé."
+          }
+        ],
+        "interpretive_care": "A linguagem de vitória e submissão pertence ao poema israelita; não é ordem para violência contemporânea. O governo do Senhor deve ser distinguido de regimes, partidos, instituições e ambições religiosas humanas.",
+        "questions": [
+          "O que significa Deus ser Rei de toda a terra?",
+          "Como o verso 4 preserva a memória particular de Israel?",
+          "De que modo o louvor às nações nos convida a uma missão respeitosa?"
+        ],
+        "exercise": "Compare o horizonte de Sl 47:9 com Gn 12:1–3, anotando o vínculo entre Abraão e os povos.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O poeta convoca todos os povos a louvar com palmas e alegria.",
+            "interpretation": "O convite universal abre a composição no horizonte de reconhecimento do Senhor.",
+            "limit": "Não reduz louvor à expressão física."
+          },
+          {
+            "verse": 2,
+            "observation": "O Senhor Altíssimo é apresentado como poderoso Rei da terra.",
+            "interpretation": "A autoridade divina ultrapassa limites territoriais e soberanos humanos.",
+            "limit": "Não torna governantes humanos absolutos."
+          },
+          {
+            "verse": 3,
+            "observation": "O cântico recorda a derrota dos adversários de Israel.",
+            "interpretation": "A memória histórica celebra Deus como aquele que agiu a favor de seu povo.",
+            "limit": "Não ordena conquistas religiosas atuais."
+          },
+          {
+            "verse": 4,
+            "observation": "A terra é recordada como herança dos descendentes amados de Jacó.",
+            "interpretation": "A escolha divina funda a gratidão de Israel no amor, não na superioridade humana.",
+            "limit": "Não autoriza desprezar outros povos."
+          },
+          {
+            "verse": 5,
+            "observation": "A subida do Senhor é celebrada com aclamação e trombetas.",
+            "interpretation": "A poesia emprega imagens de triunfo e celebração litúrgica da presença divina.",
+            "limit": "Não estabelece um rito obrigatório."
+          },
+          {
+            "verse": 6,
+            "observation": "O convite repetido a cantar dirige o louvor a Deus, o Rei.",
+            "interpretation": "A repetição intensifica a aclamação comunitária em torno do soberano divino.",
+            "limit": "Não exige uma mesma forma musical."
+          },
+          {
+            "verse": 7,
+            "observation": "O Rei da terra recebe louvores cantados com beleza.",
+            "interpretation": "O cuidado poético expressa gratidão e reconhecimento consciente do governo divino.",
+            "limit": "Não mede espiritualidade por técnica musical."
+          },
+          {
+            "verse": 8,
+            "observation": "Deus reina sobre as nações desde seu trono santo.",
+            "interpretation": "O governo universal do Senhor se distingue pelo caráter sagrado de sua autoridade.",
+            "limit": "Não sacraliza governos terrenos."
+          },
+          {
+            "verse": 9,
+            "observation": "Os líderes dos povos se reúnem ao povo do Deus de Abraão.",
+            "interpretation": "A imagem final amplia o horizonte de reconhecimento do Senhor a todos os povos.",
+            "limit": "Não fundamenta coerção política pela igreja."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 40,
+    "chapter_number": 26,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído a Mateus; o relato não identifica diretamente o autor neste capítulo.",
+        "audience": "Comunidade cristã que recebe o testemunho de Jesus como Messias e Senhor.",
+        "genre": "Narrativa da paixão, com diálogos, oração, gestos proféticos e julgamento.",
+        "setting": "Jerusalém e seus arredores por ocasião da Páscoa judaica, após os discursos de Jesus."
+      },
+      "exegesis": {
+        "structure": "1–16: Conspiração, unção e traição; 17–35: Páscoa, Ceia e advertências; 36–56: Getsêmani e prisão; 57–75: Julgamento e negação.",
+        "terms": [
+          {
+            "term": "Páscoa",
+            "explanation": "Memória de Israel da libertação do Egito; o relato situa a morte de Jesus nessa celebração."
+          },
+          {
+            "term": "Nova aliança",
+            "explanation": "A expressão do cálice associa a entrega de Jesus ao perdão dos pecados."
+          },
+          {
+            "term": "Cálice",
+            "explanation": "Na oração, imagem do sofrimento que Jesus enfrenta em fidelidade ao Pai."
+          },
+          {
+            "term": "Filho do Homem",
+            "explanation": "Título que Jesus relaciona à entrega, glorificação e autoridade vindoura."
+          },
+          {
+            "term": "Sinédrio",
+            "explanation": "Conselho judaico descrito na narrativa como participante das acusações contra Jesus."
+          }
+        ]
+      },
+      "theology": "A paixão é antecipada por Jesus e interpretada na Ceia como entrega que proporciona perdão. A graça divina não suprime a responsabilidade de Judas, dos acusadores ou de Pedro. Jesus enfrenta sofrimento real em oração e fidelidade, sem defender-se pela violência. Sua esperança de ressurreição precede a fuga dos discípulos.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 12,
+          "start": 21,
+          "end": 27,
+          "explanation": "A celebração pascal recorda a libertação concedida por Deus ao povo de Israel."
+        },
+        {
+          "book_id": 38,
+          "chapter": 13,
+          "start": 7,
+          "end": 9,
+          "explanation": "Jesus retoma a imagem do pastor ferido e do rebanho disperso em 26:31."
+        },
+        {
+          "book_id": 46,
+          "chapter": 11,
+          "start": 23,
+          "end": 26,
+          "explanation": "Paulo preserva a tradição da Ceia como anúncio da morte do Senhor até sua vinda."
+        },
+        {
+          "book_id": 58,
+          "chapter": 5,
+          "start": 7,
+          "end": 9,
+          "explanation": "Hebreus associa a oração e o sofrimento do Filho à sua obediência e obra salvadora."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o contexto da passagem."
+        }
+      ],
+      "reflection": "Nas horas de medo, reconhecer fragilidades e buscar apoio em oração pode renovar nossa disposição para seguir Jesus. A Ceia recorda uma graça recebida, não conquistada.",
+      "tension": "O relato combina cumprimento das Escrituras com culpa humana concreta; a salvação pela entrega de Jesus não absolve os agentes de injustiça nem condena um povo inteiro.",
+      "learning": "Jesus oferece perdão e anuncia esperança, chamando seus discípulos à vigilância, fidelidade e confiança no Pai.",
+      "applications": [
+        "Reflita sobre a Ceia como memória da entrega de Jesus e esperança do Reino.",
+        "Ore com sinceridade e peça ajuda a alguém confiável quando estiver angustiado.",
+        "Reconheça uma falha sem escondê-la e busque reconciliação segura."
+      ],
+      "prayer": "Pai, dá-nos coragem para seguir Jesus, humildade para reconhecer nossas fraquezas e esperança firmada na sua entrega e ressurreição. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "40:26",
+        "edition": "ONBV",
+        "thesis": "Jesus enfrenta a traição, a injustiça e o abandono com fidelidade ao Pai, anunciando a nova aliança e a ressurreição.",
+        "summary": "O capítulo conduz dos preparativos para a morte à Ceia pascal, onde Jesus interpreta sua entrega à luz da nova aliança. No Getsêmani, ele revela profunda angústia e permanece obediente ao Pai. Após a prisão, enfrenta o julgamento enquanto seus discípulos fogem e Pedro o nega. O contraste entre sua fidelidade e a fraqueza dos discípulos prepara a compreensão da cruz e da esperança anunciada.",
+        "reading_method": "Acompanhe os contrastes entre devoção e traição, promessa e fraqueza, oração e violência, reconhecendo contextos distintos sem confundir os personagens.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 16,
+            "title": "Preparação e traição",
+            "explanation": "Jesus anuncia sua morte enquanto autoridades conspiram; a unção contrasta com a negociação de Judas."
+          },
+          {
+            "start": 17,
+            "end": 35,
+            "title": "Ceia e anúncio",
+            "explanation": "A celebração pascal é associada à entrega de Jesus, perdão, Reino futuro e advertência aos discípulos."
+          },
+          {
+            "start": 36,
+            "end": 46,
+            "title": "Oração no Getsêmani",
+            "explanation": "A angústia do Filho aparece junto de sua disposição obediente e do cansaço dos discípulos."
+          },
+          {
+            "start": 47,
+            "end": 56,
+            "title": "Prisão",
+            "explanation": "A prisão é narrada diante da recusa de Jesus em recorrer à violência para escapar da entrega."
+          },
+          {
+            "start": 57,
+            "end": 68,
+            "title": "Julgamento",
+            "explanation": "Acusações e testemunhos conflitantes precedem a afirmação de Jesus sobre sua dignidade messiânica."
+          },
+          {
+            "start": 69,
+            "end": 75,
+            "title": "Negação de Pedro",
+            "explanation": "Pedro nega o Mestre por três vezes e chora ao recordar a advertência que recebera."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 12,
+            "insight": "Jesus associa a unção à preparação de seu corpo para o sepultamento."
+          },
+          {
+            "verse": 28,
+            "insight": "O cálice recebe significado de aliança e perdão dos pecados."
+          },
+          {
+            "verse": 39,
+            "insight": "A oração expressa sofrimento real e entrega à vontade do Pai."
+          },
+          {
+            "verse": 52,
+            "insight": "Jesus rejeita o recurso dos discípulos à espada naquela situação."
+          },
+          {
+            "verse": 75,
+            "insight": "A memória da palavra de Jesus confronta Pedro com sua própria negação."
+          }
+        ],
+        "biblical_theology": "A Páscoa recorda a libertação de Israel. Jesus interpreta sua morte como entrega que inaugura a nova aliança, em continuidade com a esperança profética. O pastor ferido de Zacarias ilumina a dispersão dos discípulos; a promessa de encontro após a ressurreição revela que a fraqueza não encerra necessariamente a história do discípulo. A fé responde à graça com vigilância e arrependimento.",
+        "doctrines": [
+          {
+            "title": "Aliança e perdão",
+            "verse": 28,
+            "teaching": "O sangue da nova aliança aponta para a iniciativa salvadora de Cristo, recebida pela fé.",
+            "limit": "Não torna a participação ritual uma compra de perdão nem resolve todas as diferenças entre tradições."
+          },
+          {
+            "title": "Obediência do Filho",
+            "verse": 39,
+            "teaching": "A angústia real de Jesus não elimina sua entrega livre e fiel à vontade do Pai.",
+            "limit": "Não manda pessoas suportarem violência doméstica ou negarem a dor e a necessidade de ajuda."
+          },
+          {
+            "title": "Graça e responsabilidade",
+            "verse": 24,
+            "teaching": "Cumprimento profético e responsabilidade pela traição coexistem no próprio argumento de Jesus.",
+            "limit": "Não transforma a previsão divina em coerção inevitável nem autoriza julgar o destino de outros."
+          },
+          {
+            "title": "Senhorio de Cristo",
+            "verse": 64,
+            "teaching": "Jesus relaciona sua identidade ao Filho do Homem que participa da honra e autoridade divina.",
+            "limit": "Não legitima hostilidade contra judeus ou anula o contexto judaico do próprio Jesus."
+          }
+        ],
+        "interpretive_care": "Preserve a diversidade de tradições cristãs sobre a presença de Cristo na Ceia; o texto afirma a centralidade da entrega e da nova aliança. A oração de Jesus não diminui sua identidade divina nem exige silêncio diante de abusos. O conflito é entre personagens históricos, não justificativa para hostilidade contra judeus. Não extrapole a condenação de Judas para pessoas em sofrimento nem faça da fraqueza de Pedro um veredito irreversível.",
+        "questions": [
+          "Como a Ceia interpreta a morte que Jesus anuncia?",
+          "O que a oração no Getsêmani ensina sobre angústia, fé e obediência?",
+          "Como a advertência e negação de Pedro ajudam a refletir sobre graça e responsabilidade?"
+        ],
+        "exercise": "Compare Mt 26:26–29 com 1Co 11:23–26 e escreva uma breve reflexão sobre graça, memória e esperança.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus encerra a conversa anterior com os discípulos.",
+            "interpretation": "A narrativa passa do ensino sobre o futuro aos acontecimentos da paixão.",
+            "limit": "Não separa a paixão da missão anterior."
+          },
+          {
+            "verse": 2,
+            "observation": "Jesus anuncia a Páscoa próxima e sua crucificação.",
+            "interpretation": "A morte que se aproxima é antecipada pelo próprio Mestre no contexto pascal.",
+            "limit": "Não fixa todo o calendário litúrgico posterior."
+          },
+          {
+            "verse": 3,
+            "observation": "Líderes religiosos reúnem-se no palácio de Caifás.",
+            "interpretation": "A narrativa identifica autoridades concretas envolvidas na conspiração contra Jesus.",
+            "limit": "Não atribui culpa a todo o povo judeu."
+          },
+          {
+            "verse": 4,
+            "observation": "As autoridades discutem prisão secreta e morte de Jesus.",
+            "interpretation": "O plano mostra a injustiça deliberada que se desenvolve sob aparência de ordem.",
+            "limit": "Não legitima acusações contra grupos religiosos."
+          },
+          {
+            "verse": 5,
+            "observation": "Os conspiradores temem uma revolta durante a festa.",
+            "interpretation": "A reação pública entra no cálculo daqueles que buscam evitar oposição popular.",
+            "limit": "Não identifica toda multidão com eles."
+          },
+          {
+            "verse": 6,
+            "observation": "Jesus está em Betânia na casa de Simão.",
+            "interpretation": "A refeição introduz uma cena de acolhimento que contrasta com a conspiração.",
+            "limit": "Não prova a condição médica atual de Simão."
+          },
+          {
+            "verse": 7,
+            "observation": "Uma mulher unge a cabeça de Jesus durante a refeição.",
+            "interpretation": "O gesto custoso manifesta uma forma concreta de devoção ao Mestre.",
+            "limit": "Não exige despesa elevada para honrar Deus."
+          },
+          {
+            "verse": 8,
+            "observation": "Os discípulos reagem com indignação ao gesto da mulher.",
+            "interpretation": "A avaliação do valor econômico impede inicialmente a percepção do significado daquela ação.",
+            "limit": "Não condena toda preocupação com recursos."
+          },
+          {
+            "verse": 9,
+            "observation": "Os discípulos propõem vender o perfume para ajudar os pobres.",
+            "interpretation": "A alternativa invocada soa generosa, mas a narrativa abre espaço à resposta de Jesus.",
+            "limit": "Não desvaloriza a assistência aos pobres."
+          },
+          {
+            "verse": 10,
+            "observation": "Jesus defende a mulher diante das críticas recebidas.",
+            "interpretation": "Sua aprovação reorienta a avaliação dos discípulos para o sentido do gesto.",
+            "limit": "Não impede avaliar práticas religiosas abusivas."
+          },
+          {
+            "verse": 11,
+            "observation": "Jesus distingue sua presença naquele momento da pobreza persistente.",
+            "interpretation": "A singularidade da hora da paixão explica a oportunidade particular de servi-lo assim.",
+            "limit": "Não desculpa abandonar o cuidado dos pobres."
+          },
+          {
+            "verse": 12,
+            "observation": "A unção é associada por Jesus ao seu sepultamento.",
+            "interpretation": "O gesto recebe interpretação profética vinculada à morte iminente do Mestre.",
+            "limit": "Não prova que a mulher conhecesse todos os detalhes."
+          },
+          {
+            "verse": 13,
+            "observation": "Jesus anuncia que o gesto será lembrado com o evangelho.",
+            "interpretation": "A memória da mulher integra a proclamação da boa-nova além daquele ambiente doméstico.",
+            "limit": "Não faz da fama um objetivo da devoção."
+          },
+          {
+            "verse": 14,
+            "observation": "Judas, integrante dos Doze, procura os sacerdotes principais.",
+            "interpretation": "A ameaça procede também de dentro do círculo de discípulos de Jesus.",
+            "limit": "Não torna toda liderança suspeita de traição."
+          },
+          {
+            "verse": 15,
+            "observation": "Judas negocia a entrega de Jesus por moedas de prata.",
+            "interpretation": "O contraste com a unção revela a transformação de uma relação em interesse econômico.",
+            "limit": "Não estabelece um preço monetário da salvação."
+          },
+          {
+            "verse": 16,
+            "observation": "Judas passa a procurar a oportunidade da entrega.",
+            "interpretation": "A decisão se prolonga em uma disposição consciente para realizar o ato.",
+            "limit": "Não determina motivos psicológicos não narrados."
+          },
+          {
+            "verse": 17,
+            "observation": "Os discípulos perguntam onde preparar a Páscoa.",
+            "interpretation": "A narrativa insere Jesus e seus seguidores na tradição festiva de Israel.",
+            "limit": "Não dissolve o significado judaico da celebração."
+          },
+          {
+            "verse": 18,
+            "observation": "Jesus orienta a preparação na casa de um homem.",
+            "interpretation": "A referência à chegada da hora mostra sua consciência do momento decisivo.",
+            "limit": "Não estabelece fórmula para obter hospitalidade."
+          },
+          {
+            "verse": 19,
+            "observation": "Os discípulos seguem as instruções e preparam a ceia.",
+            "interpretation": "A ação obediente prepara o encontro pascal que receberá significado especial.",
+            "limit": "Não transforma detalhes logísticos em sacramento."
+          },
+          {
+            "verse": 20,
+            "observation": "Jesus se acomoda à mesa com os Doze.",
+            "interpretation": "A comunhão da refeição antecede a revelação da traição no próprio grupo.",
+            "limit": "Não indica aprovação automática de todos os presentes."
+          },
+          {
+            "verse": 21,
+            "observation": "Jesus anuncia que um dos presentes irá traí-lo.",
+            "interpretation": "A advertência confronta o círculo íntimo com a possibilidade de infidelidade.",
+            "limit": "Não autoriza suspeitas indiscriminadas contra irmãos."
+          },
+          {
+            "verse": 22,
+            "observation": "Cada discípulo pergunta se ele é o traidor.",
+            "interpretation": "A tristeza e o autoquestionamento mostram a perturbação provocada pelo anúncio.",
+            "limit": "Não exige culpa sem fundamento."
+          },
+          {
+            "verse": 23,
+            "observation": "Jesus identifica o traidor por sua participação na mesa, na formulação ONBV.",
+            "interpretation": "O contraste entre proximidade à mesa e traição revela a gravidade da ruptura.",
+            "limit": "Não generaliza o detalhe para todos os relatos evangélicos."
+          },
+          {
+            "verse": 24,
+            "observation": "Jesus une previsão de sua morte e advertência ao traidor.",
+            "interpretation": "A responsabilidade humana permanece explicitamente reconhecida no cumprimento das Escrituras.",
+            "limit": "Não aplica a sentença de Judas a quem enfrenta depressão."
+          },
+          {
+            "verse": 25,
+            "observation": "Judas pergunta e recebe uma resposta que o identifica.",
+            "interpretation": "A troca expõe a distância entre a aparência da pergunta e o ato já planejado.",
+            "limit": "Não afirma conhecer todas as emoções de Judas."
+          },
+          {
+            "verse": 26,
+            "observation": "Jesus dá graças pelo pão, parte-o e o entrega aos discípulos.",
+            "interpretation": "O gesto estabelece uma ligação singular entre a refeição e seu próprio corpo entregue.",
+            "limit": "Não resolve sozinho os debates sacramentais cristãos."
+          },
+          {
+            "verse": 27,
+            "observation": "O cálice é oferecido aos discípulos depois de ações de graças.",
+            "interpretation": "A participação comum na bebida prepara a declaração sobre a aliança e o perdão.",
+            "limit": "Não exige uma única prática litúrgica em toda circunstância."
+          },
+          {
+            "verse": 28,
+            "observation": "Jesus relaciona o sangue da nova aliança ao perdão de muitos.",
+            "interpretation": "Sua entrega é apresentada como fundamento do perdão e da comunhão da aliança.",
+            "limit": "Não limita por si só o alcance do convite do evangelho."
+          },
+          {
+            "verse": 29,
+            "observation": "Jesus aponta para o futuro encontro no Reino do Pai.",
+            "interpretation": "A Ceia se abre à esperança de comunhão futura para além da morte iminente.",
+            "limit": "Não determina datas para a consumação do Reino."
+          },
+          {
+            "verse": 30,
+            "observation": "Após cantarem um hino, dirigem-se ao monte das Oliveiras.",
+            "interpretation": "O louvor integra a transição da celebração para o sofrimento que se aproxima.",
+            "limit": "Não identifica precisamente o hino cantado."
+          },
+          {
+            "verse": 31,
+            "observation": "Jesus anuncia abandono e cita o pastor ferido.",
+            "interpretation": "A imagem profética ilumina a dispersão do grupo diante da prisão do Mestre.",
+            "limit": "Não torna irrelevantes as escolhas dos discípulos."
+          },
+          {
+            "verse": 32,
+            "observation": "Jesus promete encontrar os discípulos na Galileia após ressuscitar.",
+            "interpretation": "A promessa antecipa uma esperança posterior à morte e ao abandono.",
+            "limit": "Não confunde expectativa com encontro já ocorrido."
+          },
+          {
+            "verse": 33,
+            "observation": "Pedro afirma que permanecerá fiel mesmo se outros falharem.",
+            "interpretation": "Sua declaração revela confiança na própria constância diante de uma prova ainda não vivida.",
+            "limit": "Não condena toda disposição de fidelidade."
+          },
+          {
+            "verse": 34,
+            "observation": "Jesus prediz três negações de Pedro naquela noite.",
+            "interpretation": "A palavra do Mestre confronta a segurança de Pedro com a realidade de sua fragilidade.",
+            "limit": "Não torna a queda um objetivo desejável."
+          },
+          {
+            "verse": 35,
+            "observation": "Pedro e os demais insistem que não negarão Jesus.",
+            "interpretation": "A sinceridade declarada da promessa será posta à prova pelos acontecimentos seguintes.",
+            "limit": "Não equipara boa intenção a constância comprovada."
+          },
+          {
+            "verse": 36,
+            "observation": "Jesus chega ao Getsêmani e se afasta para orar.",
+            "interpretation": "A oração ocupa lugar central na disposição do Mestre diante da paixão.",
+            "limit": "Não estabelece isolamento como requisito de oração."
+          },
+          {
+            "verse": 37,
+            "observation": "Jesus leva três discípulos e começa a sentir profunda angústia.",
+            "interpretation": "O relato afirma a realidade humana do sofrimento de Jesus, não sua ausência de fé.",
+            "limit": "Não estigmatiza tristeza intensa."
+          },
+          {
+            "verse": 38,
+            "observation": "Jesus manifesta tristeza e pede companhia vigilante.",
+            "interpretation": "O pedido revela valor da presença de outros mesmo diante de sofrimento singular.",
+            "limit": "Não obriga suportar crises sem ajuda profissional."
+          },
+          {
+            "verse": 39,
+            "observation": "Jesus se prostra e ora ao Pai sobre o cálice.",
+            "interpretation": "A entrega obediente convive com a expressão honesta do desejo de evitar sofrimento.",
+            "limit": "Não impõe tolerância passiva a abuso."
+          },
+          {
+            "verse": 40,
+            "observation": "Jesus retorna e encontra os discípulos dormindo.",
+            "interpretation": "A falta de vigília contrasta com a intensidade do sofrimento que ele enfrenta.",
+            "limit": "Não transforma sono necessário em pecado geral."
+          },
+          {
+            "verse": 41,
+            "observation": "Jesus exorta à vigilância e oração diante da tentação.",
+            "interpretation": "O reconhecimento da fragilidade corporal chama à dependência de Deus em vez de autossuficiência.",
+            "limit": "Não nega valor do descanso."
+          },
+          {
+            "verse": 42,
+            "observation": "Jesus repete sua oração submetendo-se à vontade do Pai.",
+            "interpretation": "A insistência expressa fidelidade apesar de o sofrimento continuar diante dele.",
+            "limit": "Não torna repetição uma técnica de controle de Deus."
+          },
+          {
+            "verse": 43,
+            "observation": "Os discípulos são encontrados dormindo novamente por cansaço.",
+            "interpretation": "A narrativa mostra o peso concreto da fraqueza deles diante daquela hora.",
+            "limit": "Não culpa pessoas por limitações físicas inevitáveis."
+          },
+          {
+            "verse": 44,
+            "observation": "Jesus retorna à oração pela terceira vez.",
+            "interpretation": "A repetição manifesta perseverança na angústia sem esconder a tensão do momento.",
+            "limit": "Não torna o número três uma regra universal."
+          },
+          {
+            "verse": 45,
+            "observation": "Jesus anuncia que chegou a hora da entrega.",
+            "interpretation": "A oração dá lugar ao enfrentamento consciente do acontecimento anunciado.",
+            "limit": "Não afirma que sofrimento seja sempre vontade direta de Deus."
+          },
+          {
+            "verse": 46,
+            "observation": "Jesus chama os discípulos a levantar-se diante do traidor próximo.",
+            "interpretation": "A disposição de avançar contrasta com o sono e a fuga que cercam o episódio.",
+            "limit": "Não exige confronto arriscado com agressores."
+          },
+          {
+            "verse": 47,
+            "observation": "Judas chega com a multidão enviada por autoridades religiosas.",
+            "interpretation": "O relato especifica os participantes da prisão e a responsabilidade histórica do traidor.",
+            "limit": "Não autoriza culpa coletiva por identidade étnica."
+          },
+          {
+            "verse": 48,
+            "observation": "Judas havia combinado um sinal para identificar Jesus.",
+            "interpretation": "A utilização de um gesto de proximidade intensifica a ruptura da confiança narrada.",
+            "limit": "Não torna cumprimentos suspeitos em geral."
+          },
+          {
+            "verse": 49,
+            "observation": "Judas cumprimenta e beija Jesus como sinal combinado.",
+            "interpretation": "O gesto exterior de respeito contrasta com a intenção de entregá-lo.",
+            "limit": "Não condena expressões culturais de afeto."
+          },
+          {
+            "verse": 50,
+            "observation": "Jesus se dirige a Judas enquanto os homens o prendem.",
+            "interpretation": "A resposta evidencia que Jesus não desconhece a ação de quem chega para entregá-lo.",
+            "limit": "Não exige reconciliação imediata com agressores."
+          },
+          {
+            "verse": 51,
+            "observation": "Um acompanhante de Jesus fere o servo do sumo sacerdote.",
+            "interpretation": "A ação violenta do discípulo prepara a desaprovação que Jesus manifesta a seguir.",
+            "limit": "Não glorifica agressão em defesa da fé."
+          },
+          {
+            "verse": 52,
+            "observation": "Jesus ordena que a espada seja guardada.",
+            "interpretation": "A reação de Jesus recusa naquele momento a defesa violenta de sua missão.",
+            "limit": "Não resolve sozinho toda ética de segurança."
+          },
+          {
+            "verse": 53,
+            "observation": "Jesus afirma poder recorrer ao auxílio do Pai.",
+            "interpretation": "A prisão não é apresentada como resultado da incapacidade absoluta de Jesus de resistir.",
+            "limit": "Não promete anjos sob comando do discípulo."
+          },
+          {
+            "verse": 54,
+            "observation": "Jesus relaciona sua decisão ao cumprimento das Escrituras.",
+            "interpretation": "A entrega consciente integra sua missão em vez de constituir mero acidente narrativo.",
+            "limit": "Não justifica a injustiça dos agressores."
+          },
+          {
+            "verse": 55,
+            "observation": "Jesus confronta a multidão com seu ensino público no templo.",
+            "interpretation": "O contraste entre ensino aberto e prisão armada denuncia a desproporção daquela ação.",
+            "limit": "Não faz de toda autoridade uma perseguidora."
+          },
+          {
+            "verse": 56,
+            "observation": "Jesus menciona os profetas e os discípulos fogem.",
+            "interpretation": "A dispersão confirma a advertência anterior no próprio curso dos acontecimentos.",
+            "limit": "Não afirma que os discípulos jamais seriam restaurados."
+          },
+          {
+            "verse": 57,
+            "observation": "Jesus é levado a Caifás diante dos líderes reunidos.",
+            "interpretation": "O episódio passa da prisão ao exame promovido por autoridades identificadas.",
+            "limit": "Não autoriza hostilidade contra o judaísmo."
+          },
+          {
+            "verse": 58,
+            "observation": "Pedro segue de longe e espera no pátio.",
+            "interpretation": "Sua proximidade física contrasta com a fidelidade que havia prometido sem reservas.",
+            "limit": "Não presume saber todos os seus motivos."
+          },
+          {
+            "verse": 59,
+            "observation": "Os líderes procuram testemunhos falsos para condenar Jesus.",
+            "interpretation": "A narrativa destaca a inversão da justiça na busca de um veredito previamente desejado.",
+            "limit": "Não generaliza culpa a todos os tribunais."
+          },
+          {
+            "verse": 60,
+            "observation": "As testemunhas se contradizem até aparecerem dois homens.",
+            "interpretation": "A dificuldade de sustentar as acusações evidencia a fragilidade daquele processo.",
+            "limit": "Não transforma número de testemunhas em garantia de verdade."
+          },
+          {
+            "verse": 61,
+            "observation": "Dois homens atribuem a Jesus palavras sobre destruir e reconstruir o templo.",
+            "interpretation": "A declaração é apresentada como acusação no contexto de testemunhos questionáveis.",
+            "limit": "Não trata a acusação como citação neutra."
+          },
+          {
+            "verse": 62,
+            "observation": "O sumo sacerdote exige que Jesus responda às acusações.",
+            "interpretation": "A pergunta pressiona Jesus a defender-se diante dos presentes.",
+            "limit": "Não impõe silêncio a vítimas de injustiça."
+          },
+          {
+            "verse": 63,
+            "observation": "Jesus permanece calado até ser interrogado sobre sua identidade.",
+            "interpretation": "A questão muda das acusações anteriores para a confissão messiânica decisiva.",
+            "limit": "Não obriga silêncio diante de todo abuso."
+          },
+          {
+            "verse": 64,
+            "observation": "Jesus anuncia o Filho do Homem à direita de Deus e nas nuvens.",
+            "interpretation": "Sua resposta evoca imagens bíblicas de autoridade e vindicação além do julgamento presente.",
+            "limit": "Não fornece uma data da volta de Cristo."
+          },
+          {
+            "verse": 65,
+            "observation": "O sumo sacerdote rasga as vestes e acusa Jesus de blasfêmia.",
+            "interpretation": "A diferença sobre a identidade de Jesus culmina numa acusação de gravidade religiosa.",
+            "limit": "Não transforma desacordo religioso em justificativa de violência."
+          },
+          {
+            "verse": 66,
+            "observation": "Os presentes respondem declarando Jesus culpado de morte.",
+            "interpretation": "A condenação narrada ilustra a injustiça que conduz à paixão do Messias.",
+            "limit": "Não atribui sentença a todos os judeus."
+          },
+          {
+            "verse": 67,
+            "observation": "Alguns presentes humilham e agridem fisicamente Jesus.",
+            "interpretation": "O relato mostra sofrimento concreto e degradação cometida por agentes identificáveis.",
+            "limit": "Não tolera maus-tratos como prática disciplinar."
+          },
+          {
+            "verse": 68,
+            "observation": "Os agressores escarnecem de Jesus desafiando-o a profetizar.",
+            "interpretation": "A zombaria da identidade messiânica acompanha a violência sofrida pelo inocente.",
+            "limit": "Não torna dons espirituais espetáculo obrigatório."
+          },
+          {
+            "verse": 69,
+            "observation": "Uma criada associa Pedro a Jesus pela origem galileia.",
+            "interpretation": "O reconhecimento expõe Pedro a uma situação de pressão diante dos presentes.",
+            "limit": "Não caracteriza a criada como inimiga por si só."
+          },
+          {
+            "verse": 70,
+            "observation": "Pedro nega compreender a acusação feita pela criada.",
+            "interpretation": "A primeira negação contrasta diretamente com sua promessa anterior de fidelidade.",
+            "limit": "Não torna toda falha definitiva."
+          },
+          {
+            "verse": 71,
+            "observation": "Outra criada reconhece Pedro perto do portão.",
+            "interpretation": "A repetição da identificação aprofunda a prova vivida pelo discípulo naquela noite.",
+            "limit": "Não atribui intenção maliciosa sem evidência."
+          },
+          {
+            "verse": 72,
+            "observation": "Pedro nega conhecer Jesus e reforça a fala com juramento.",
+            "interpretation": "A segunda negação torna mais explícito o distanciamento que ele procura afirmar.",
+            "limit": "Não justifica mentir para preservar prestígio."
+          },
+          {
+            "verse": 73,
+            "observation": "Os presentes reconhecem Pedro por seu modo de falar.",
+            "interpretation": "O reconhecimento de seu vínculo com Jesus aumenta a pressão pública sobre o discípulo.",
+            "limit": "Não legitima discriminação por sotaques."
+          },
+          {
+            "verse": 74,
+            "observation": "Pedro nega novamente com maldições e juramento; o galo canta.",
+            "interpretation": "A terceira negação cumpre a advertência de Jesus e revela a falha de sua autoconfiança.",
+            "limit": "Não permite imitar as maldições."
+          },
+          {
+            "verse": 75,
+            "observation": "Pedro recorda as palavras de Jesus e chora amargamente.",
+            "interpretation": "A lembrança confronta sua negação com a realidade da advertência, abrindo espaço para arrependimento.",
+            "limit": "Não declara a restauração já ocorrida neste verso."
+          }
+        ]
+      }
+    }
+  }
+]
