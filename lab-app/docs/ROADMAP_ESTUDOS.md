@@ -92,7 +92,9 @@ Encontros completos incluídos nesta versão da biblioteca:
 - [x] Dia 51: Levítico 7–8, Salmo 51 e Marcos 2 publicados; 121 comentários conferidos na ONBV. Total: 51 dias, 200 capítulos e 5.748 comentários.
 - [x] Dia 52: Levítico 9–10, Salmo 52 e Marcos 3 publicados; 88 comentários conferidos na ONBV. Total: 52 dias, 204 capítulos e 5.836 comentários.
 - [x] Dia 53: Levítico 11–12, Salmo 53 e Marcos 4 publicados; 102 comentários conferidos na ONBV. Total: 53 dias, 208 capítulos e 5.938 comentários.
-- [ ] Dia 54: Levítico 13–14, Salmo 54 e Marcos 5.
+- [x] Dia 54: Levítico 13–14, Salmo 54 e Marcos 5 publicados; 166 comentários conferidos na ONBV. Total: 54 dias, 212 capítulos e 6.104 comentários.
+- [x] Dia 55: Levítico 15–16, Salmo 55 e Marcos 6 publicados; 146 comentários conferidos na ONBV. Total: 55 dias, 216 capítulos e 6.250 comentários.
+- [ ] Dia 56: Levítico 17–18, Salmo 56 e Marcos 7.
 - [ ] Etapas seguintes: avançar pela ordem da Jornada Histórica, mantendo as ferramentas por versículo separadas dos encontros de formação.
 - [ ] Avaliar busca assistida apenas com conteúdo próprio ou material com direitos confirmados; revisão editorial continua obrigatória.
 
