@@ -62,3 +62,14 @@
 @media(prefers-reduced-motion:reduce){
  .game-app .journey-home * {scroll-behavior:auto;animation:none;transition:none}
 }
+
+/* Additive DOT improvements, using the existing Journey shell and theme. */
+.game-app .journey-mini-status > span {display:inline-flex;align-items:center;gap:4px}
+.game-app .journey-life-icons {display:inline-flex;align-items:center;gap:2px}
+.game-app .journey-life-icons .life-available {color:#ee9290}
+.game-app .journey-life-icons .life-used {opacity:.65}
+.game-app .home-map-terminal {padding:8px 12px;margin:0 auto 8px;border:1px solid var(--edge);border-radius:12px;color:var(--ink);background:var(--panel)}
+.game-app .home-map-terminal p {margin:0 0 6px;font-size:.9rem}
+.game-app .home-map-terminal button {margin:0}
+.game-app[data-theme=day] .journey-life-icons .life-available {color:#a33f42}
+.game-app[data-theme=day] .vertical-trail .vt-chapter-list li[data-confirmed=true] svg {color:var(--accent)}

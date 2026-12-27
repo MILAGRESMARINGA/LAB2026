@@ -5,8 +5,15 @@ import {CHAPTERS} from './canon';
  * the same canonical identifiers as the existing reader and historical plan.
  * The wording is original; references point to Scripture, not copied editions.
  */
-type Reference={chapterId:string;citation:string};
+export type CulturalReference={chapterId:string;citation:string};
+type Reference=CulturalReference;
 const ref=(chapterId:string,citation:string):Reference=>({chapterId,citation});
+
+/** First verse of a curated citation, or the chapter heading for a chapter-only reference. */
+export function culturalReferenceStartVerse(reference:CulturalReference):number|null{
+ const match=/ (\d+)\.(\d+)(?:[–,].*)?$/.exec(reference.citation);
+ return match&&Number(match[1])===Number(reference.chapterId.split(':')[1])?Number(match[2]):null;
+}
 
 type BiblicalMonth={
  number:number; name:string; gregorianApproximation:string; note:string; references:readonly Reference[];
@@ -28,7 +35,7 @@ export const BIBLICAL_MONTHS:readonly BiblicalMonth[]=[
  {number:12,name:'Adar',gregorianApproximation:'fevereiro–março',note:'Em Ester, o livramento celebrado em Purim é situado em Adar.',references:[ref('17:9','Et 9.20–32')]},
 ];
 
-export const BIBLICAL_CALENDAR_CAUTION='A numeração segue Êxodo 12.2. O calendário judaico é lunissolar; na forma atual, anos intercalares incluem Adar I e Adar II. Os períodos gregorianos são aproximados, não uma conversão de datas antigas nem a data da etapa do LABGAME. Alguns nomes pertencem à tradição posterior.';
+export const BIBLICAL_CALENDAR_CAUTION='A numeração segue Êxodo 12.2. O calendário hebraico (judaico) é lunissolar; na forma atual, anos intercalares incluem Adar I e Adar II. Os períodos gregorianos são aproximados, não uma conversão de datas antigas nem a data da etapa do LABGAME. Alguns nomes pertencem à tradição posterior.';
 
 export const CULTURAL_CONTEXT_SOURCES=[
  {label:'Hebrew Union College — Editorial Style Guide, seção VI (calendário hebraico)',url:'https://huc.edu/wp-content/uploads/HUC-Style-Guide-October-2026_10.8-ADA.pdf#page=73'},

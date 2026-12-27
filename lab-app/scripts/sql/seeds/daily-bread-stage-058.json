@@ -1,0 +1,1366 @@
+[
+  {
+    "book_id": 3,
+    "chapter_number": 21,
+    "study": {
+      "literary_context": {
+        "author": "O texto integra o Pentateuco tradicionalmente associado a Moisés, a quem o Senhor dirige as instruções para Arão e seus descendentes.",
+        "audience": "A família sacerdotal de Arão e a comunidade israelita que precisa conhecer as condições de serviço no santuário.",
+        "genre": "Instruções sacerdotais de santidade ritual",
+        "setting": "No bloco de santidade de Levítico, o capítulo dirige disposições específicas aos sacerdotes, distinguindo certas condições de pureza, casamento, luto e acesso ao altar."
+      },
+      "exegesis": {
+        "structure": "1–9: disposições sacerdotais sobre luto, aparência e família; 10–15: exigências específicas do sumo sacerdote; 16–24: condições de atuação diante do altar e acesso às porções sagradas.",
+        "terms": [
+          {
+            "term": "Sacerdote",
+            "explanation": "Descendente de Arão investido de responsabilidades cultuais específicas na antiga ordem de Israel."
+          },
+          {
+            "term": "Sumo sacerdote",
+            "explanation": "Aquele que exerce posição diferenciada no culto e recebe restrições adicionais vinculadas à consagração e ao óleo da unção."
+          },
+          {
+            "term": "Impureza ritual",
+            "explanation": "Condição delimitada pela legislação do santuário, que não equivale automaticamente a culpa moral ou ausência de dignidade."
+          },
+          {
+            "term": "Porções sagradas",
+            "explanation": "Alimentos do culto dos quais certos membros da família sacerdotal podem participar, inclusive aqueles com impedimento de atuar no altar."
+          }
+        ]
+      },
+      "theology": "O Senhor santo estabelece responsabilidades especiais para quem apresenta as ofertas. A missão sacerdotal exige observância das distinções da antiga aliança, mas o afastamento de determinadas funções não retira todo acesso às porções sagradas. Hebreus conduz a leitura cristã ao sumo sacerdócio de Cristo; a igreja não deve converter condições rituais do antigo santuário em discriminação contra pessoas com deficiência.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 29,
+          "start": 4,
+          "end": 9,
+          "explanation": "A consagração de Arão e seus filhos explica a ligação entre lavagem, vestes, unção e ministério sacerdotal."
+        },
+        {
+          "book_id": 3,
+          "chapter": 10,
+          "start": 6,
+          "end": 7,
+          "explanation": "As instruções de luto dadas no episódio de Nadabe e Abiú iluminam o vínculo entre unção e responsabilidades cultuais."
+        },
+        {
+          "book_id": 58,
+          "chapter": 4,
+          "start": 14,
+          "end": 16,
+          "explanation": "Hebreus apresenta Jesus como o grande sumo sacerdote e convida os fiéis a se aproximarem confiadamente do trono da graça."
+        },
+        {
+          "book_id": 46,
+          "chapter": 12,
+          "start": 21,
+          "end": 26,
+          "explanation": "Paulo descreve a igreja como um corpo em que os membros considerados mais fracos são indispensáveis e dignos de honra."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura complementar indicada, não consultada nesta redação: organização sacerdotal e acesso às funções cultuais em Levítico 21, distinguindo condições rituais e relações familiares dentro daquela ordem histórica."
+        }
+      ],
+      "reflection": "O serviço no santuário envolve responsabilidade proporcional ao ofício. Ao mesmo tempo, o verso 22 diferencia a participação nas porções sagradas do exercício de uma função, impedindo que o leitor trate todos os impedimentos rituais como rejeição integral da pessoa.",
+      "tension": "O capítulo formula restrições da antiga aliança, inclusive relacionadas ao corpo e ao casamento. A leitura cristã precisa reconhecer essa realidade textual sem justificar desumanização, misoginia, violência, exclusão de pessoas com deficiência ou controle indevido da vida de alguém.",
+      "learning": "A santidade exige responsabilidade diante de Deus, e o serviço cristão deve refletir a graça de Cristo. Discernimento vocacional não concede licença para considerar pessoas de menor valor, usar a família como instrumento de reputação ou impedir injustamente a participação comunitária.",
+      "applications": [
+        "Examine se as responsabilidades de uma função de liderança são acompanhadas de cuidado, transparência e prestação de contas.",
+        "Procure oportunidades de tornar a igreja acessível e de ouvir pessoas com deficiência a respeito de barreiras no exercício de seus dons.",
+        "Em situação de luto, ofereça respeito às diferentes manifestações de dor, sem impor a antigos sacerdotes critérios como norma para todos."
+      ],
+      "prayer": "Senhor, santo e misericordioso, torna-nos fiéis nas responsabilidades que recebemos. Ensina-nos a honrar a dignidade das pessoas, acolher quem enfrenta barreiras e servir com a confiança que temos no sumo sacerdócio de Cristo.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "3:21",
+        "edition": "ONBV",
+        "thesis": "A santidade do santuário regula responsabilidades dos sacerdotes sem transformar toda restrição ritual em rejeição completa de quem pertence à comunidade sacerdotal.",
+        "summary": "O capítulo apresenta limites aos sacerdotes no contato com mortos, nas práticas de luto e em determinadas relações matrimoniais. A posição do sumo sacerdote recebe regras adicionais relacionadas à sua unção e atuação no santuário. A parte final trata de condições físicas que impedem o exercício de determinados atos sacerdotais. Ela também explicita que esses membros da família de Arão podem consumir as porções sagradas mesmo quando não podem atuar junto ao altar ou ao véu.",
+        "reading_method": "Separe os destinatários de cada parte: sacerdotes em geral, sumo sacerdote e descendentes com impedimentos físicos. Compare especialmente a restrição expressa nos versos 17–21 com a concessão do verso 22.",
+        "movements": [
+          {
+            "title": "Santidade dos sacerdotes",
+            "start": 1,
+            "end": 9,
+            "explanation": "As disposições regulam o contato com mortos, as formas de luto e determinadas relações familiares no âmbito da responsabilidade sacerdotal."
+          },
+          {
+            "title": "Consagração do sumo sacerdote",
+            "start": 10,
+            "end": 15,
+            "explanation": "As instruções se tornam específicas para o ofício que envolve óleo de unção, vestes sagradas e responsabilidades especiais diante do santuário."
+          },
+          {
+            "title": "Acesso e participação nas ofertas",
+            "start": 16,
+            "end": 24,
+            "explanation": "O texto restringe determinados atos diante do altar e do véu, mas distingue essa restrição do acesso dos membros sacerdotais às porções."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 6,
+            "insight": "O papel de apresentar as ofertas fundamenta as exigências específicas dirigidas aos sacerdotes."
+          },
+          {
+            "verse": 10,
+            "insight": "A unção especial e as vestes sagradas introduzem as normas para o sumo sacerdote."
+          },
+          {
+            "verse": 22,
+            "insight": "O texto permite expressamente o consumo das porções sagradas por pessoas impedidas de atuar no altar."
+          },
+          {
+            "verse": 23,
+            "insight": "A restrição diz respeito à aproximação do véu e do altar, que são locais cultuais específicos."
+          }
+        ],
+        "biblical_theology": "Êxodo 29:4–9 descreve aspectos da consagração de Arão e seus filhos. Levítico 10:6–7 oferece outro exemplo de disposições de luto relacionadas ao ofício e à unção. Hebreus 4:14–16 apresenta Jesus Cristo como o grande sumo sacerdote que se compadece e abre acesso à graça. Em 1 Coríntios 12:21–26, o corpo de Cristo confere honra aos membros que outros poderiam considerar dispensáveis, sem transportar condições físicas do serviço sacerdotal antigo para a participação cristã.",
+        "doctrines": [
+          {
+            "title": "Santidade do serviço",
+            "verse": 6,
+            "teaching": "A função sacerdotal tem exigências correspondentes à responsabilidade de representar Israel diante do santuário e das ofertas santas.",
+            "limit": "A ordenação de responsabilidades não confere superioridade intrínseca nem justifica domínio coercitivo."
+          },
+          {
+            "title": "Acesso à graça",
+            "verse": 22,
+            "teaching": "A distinção entre atuar junto ao altar e comer das porções demonstra que o texto não identifica todo impedimento ritual com exclusão absoluta.",
+            "limit": "Não se extrai do texto uma proibição de pessoas com deficiência exercerem dons, vocações ou responsabilidades cristãs."
+          }
+        ],
+        "interpretive_care": "Leia as regras corporais, matrimoniais e penais como disposições da ordem sacerdotal de Israel, não como avaliação da dignidade universal das pessoas. Não legitime punições violentas, discriminação, controle de mulheres ou culpabilização de vítimas. Hebreus orienta a leitura do serviço sacerdotal à obra de Cristo; as condições antigas de acesso ritual não constituem requisitos físicos para o ministério cristão.",
+        "questions": [
+          "O que distingue os destinatários das três partes do capítulo?",
+          "Por que o verso 22 impede interpretar a restrição do altar como exclusão absoluta da pessoa?",
+          "Como Hebreus 4:14–16 e 1 Coríntios 12:21–26 ajudam a interpretar cristãmente o serviço a Deus e a dignidade dos membros?"
+        ],
+        "exercise": "Construa um quadro com três colunas: função sacerdotal, condição ritual e acesso concedido. Depois compare a descrição do altar com Hebreus 4:14–16 e registre o fundamento do acesso cristão à graça.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor comunica instruções aos descendentes de Arão.",
+            "interpretation": "A apresentação do destinatário informa que as normas de contato com mortos são específicas do ofício sacerdotal em Israel.",
+            "limit": "Não se trata de regra geral de luto para cristãos."
+          },
+          {
+            "verse": 2,
+            "observation": "O contato com certos parentes falecidos recebe exceção.",
+            "interpretation": "A legislação reconhece responsabilidades familiares dentro do limite estabelecido para a pureza ritual do sacerdote comum.",
+            "limit": "Não proíbe outras pessoas de prestar assistência funerária."
+          },
+          {
+            "verse": 3,
+            "observation": "A exceção também inclui a irmã dependente nas condições descritas.",
+            "interpretation": "O vínculo familiar específico delimita a extensão da permissão dentro do sistema de sacerdócio e parentesco daquele contexto.",
+            "limit": "Não define o valor da mulher por seu estado civil."
+          },
+          {
+            "verse": 4,
+            "observation": "A responsabilidade do sacerdote é ligada ao dever de não profanar-se.",
+            "interpretation": "A norma é motivada pelo ofício exercido na comunidade e não por uma superioridade humana em relação aos demais israelitas.",
+            "limit": "Não exigir ausência de luto de líderes religiosos."
+          },
+          {
+            "verse": 5,
+            "observation": "As manifestações corporais de luto recebem restrições.",
+            "interpretation": "O conjunto diferencia certas práticas dos sacerdotes em função da santidade de seu serviço cultual na comunidade da aliança.",
+            "limit": "Não censurar toda alteração de cabelo ou barba."
+          },
+          {
+            "verse": 6,
+            "observation": "O dever de apresentar ofertas fundamenta a santidade sacerdotal.",
+            "interpretation": "A responsabilidade diante do altar vincula o comportamento do sacerdote à honra do nome divino e à ordem do culto.",
+            "limit": "Não converter função ministerial em privilégio moral."
+          },
+          {
+            "verse": 7,
+            "observation": "Existem restrições matrimoniais específicas para o sacerdote.",
+            "interpretation": "A norma participa da organização ritual e familiar do antigo sacerdócio e não apresenta uma classificação universal da dignidade de mulheres.",
+            "limit": "Não estigmatizar divorciadas ou vítimas de exploração."
+          },
+          {
+            "verse": 8,
+            "observation": "A consagração é ordenada porque o sacerdote apresenta ofertas.",
+            "interpretation": "A santidade atribuída à função decorre do Senhor que santifica, não de uma capacidade humana de se declarar absolutamente puro.",
+            "limit": "Não legitima autoridade religiosa sem prestação de contas."
+          },
+          {
+            "verse": 9,
+            "observation": "O caso da filha de sacerdote recebe pena na legislação antiga.",
+            "interpretation": "O texto associa conduta familiar à responsabilidade do ofício dentro daquela ordem jurídica, com consequência que não é mandato penal cristão.",
+            "limit": "Não executar pena, expor ou culpar vítimas."
+          },
+          {
+            "verse": 10,
+            "observation": "O sumo sacerdote é introduzido por sua unção e vestes.",
+            "interpretation": "O texto passa do sacerdócio comum a um ofício com responsabilidades específicas, visíveis na consagração e nos limites de luto.",
+            "limit": "Não identifica toda expressão de dor como falta de fé."
+          },
+          {
+            "verse": 11,
+            "observation": "O sumo sacerdote recebe restrição inclusive quanto aos pais falecidos.",
+            "interpretation": "A regra expressa a diferença entre o exercício especial do ofício e as exceções familiares anteriormente mencionadas para sacerdotes comuns.",
+            "limit": "Não impor a líderes cristãos abandono de familiares."
+          },
+          {
+            "verse": 12,
+            "observation": "A permanência no santuário é vinculada ao óleo da consagração.",
+            "interpretation": "O fundamento ritual da exigência torna o serviço do sumo sacerdote o centro da orientação, sem apresentar uma regra genérica de deslocamento.",
+            "limit": "Não impedir alguém de deixar uma situação insegura."
+          },
+          {
+            "verse": 13,
+            "observation": "O texto determina uma condição matrimonial no sacerdócio especial.",
+            "interpretation": "A disposição deve ser lida na sequência das normas do sumo sacerdote e da continuidade de sua linhagem ritual.",
+            "limit": "Não usar o estado civil para medir dignidade pessoal."
+          },
+          {
+            "verse": 14,
+            "observation": "Outras uniões são excluídas na legislação daquele ofício.",
+            "interpretation": "A norma matrimonial delimita certas relações em função da estrutura sacerdotal antiga, e não do valor essencial das mulheres mencionadas.",
+            "limit": "Não condenar automaticamente viúvas ou divorciadas."
+          },
+          {
+            "verse": 15,
+            "observation": "A preocupação expressa inclui a continuidade da descendência sacerdotal.",
+            "interpretation": "O texto conecta sua organização familiar ao princípio de que o próprio Senhor separa a comunidade para a santidade.",
+            "limit": "Não justificar controle reprodutivo ou coerção matrimonial."
+          },
+          {
+            "verse": 16,
+            "observation": "Outra comunicação do Senhor introduz um novo conjunto de normas.",
+            "interpretation": "A transição formal distingue as condições físicas de atuação no altar das normas anteriores de luto e casamento.",
+            "limit": "Não interpretar antes de conhecer a concessão do verso 22."
+          },
+          {
+            "verse": 17,
+            "observation": "A disposição restringe certas atuações dos descendentes junto às ofertas.",
+            "interpretation": "A exigência se dirige a uma ação sacerdotal delimitada, vinculada à representação ritual diante de Deus naquele santuário.",
+            "limit": "Não exclui a pessoa do valor ou da graça de Deus."
+          },
+          {
+            "verse": 18,
+            "observation": "O texto enumera condições físicas de impedimento ritual.",
+            "interpretation": "A lista concretiza a restrição de atuação sacrificial dentro da antiga estrutura de serviço, não uma medida da humanidade de alguém.",
+            "limit": "Não usar deficiência como critério de inferioridade."
+          },
+          {
+            "verse": 19,
+            "observation": "Condições físicas decorrentes de lesões também são mencionadas.",
+            "interpretation": "A regra alcança circunstâncias corporais que podem impedir determinada atuação de um descendente de Arão sem refletir falha moral.",
+            "limit": "Não associar lesões modernas ao pecado pessoal."
+          },
+          {
+            "verse": 20,
+            "observation": "A enumeração continua com outras condições corporais e doenças.",
+            "interpretation": "A linguagem classificatória pertence às condições de acesso ritual estabelecidas para o altar da antiga aliança.",
+            "limit": "Evitar repetir rótulos antigos para diminuir pessoas."
+          },
+          {
+            "verse": 21,
+            "observation": "A restrição de oferecer sacrifícios é reafirmada.",
+            "interpretation": "A repetição esclarece que o impedimento é referente aos atos diante do altar, preparando a distinção sobre o consumo das ofertas.",
+            "limit": "Não ampliar a restrição para todo serviço cristão."
+          },
+          {
+            "verse": 22,
+            "observation": "O membro impedido de oferecer pode comer das porções sagradas.",
+            "interpretation": "A concessão expressa diferencia função cultual de pertencimento familiar e acesso aos alimentos distribuídos na ordem sacerdotal.",
+            "limit": "Não tratar a pessoa como menos digna de acolhimento."
+          },
+          {
+            "verse": 23,
+            "observation": "A limitação se refere ao véu e ao altar do santuário.",
+            "interpretation": "A localização concreta da restrição impede que ela seja convertida sem distinção em uma exclusão social ou espiritual absoluta.",
+            "limit": "Não transportar a norma para acessibilidade em igrejas."
+          },
+          {
+            "verse": 24,
+            "observation": "Moisés comunica as disposições à família sacerdotal e ao povo.",
+            "interpretation": "A conclusão torna as responsabilidades cultuais conhecidas da comunidade que convive com o sacerdócio e participa de suas ofertas.",
+            "limit": "Não atribuir funções sacerdotais antigas a todo leitor."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 3,
+    "chapter_number": 22,
+    "study": {
+      "literary_context": {
+        "author": "O capítulo integra a legislação sacerdotal do Pentateuco tradicionalmente associado a Moisés, apresentado como mensageiro das instruções divinas.",
+        "audience": "Arão e seus descendentes, suas famílias, o povo de Israel e estrangeiros residentes que apresentam ofertas.",
+        "genre": "Legislação sobre alimentos sagrados e ofertas",
+        "setting": "A continuação de Levítico 21 desloca o foco do acesso dos sacerdotes ao altar para as condições de consumo das porções, responsabilidade por seu uso e aptidão das ofertas apresentadas ao Senhor."
+      },
+      "exegesis": {
+        "structure": "1–9: pureza para consumir as porções; 10–16: participantes e restituição; 17–25: condições dos animais oferecidos; 26–30: idade, cuidado com cria e sacrifício de gratidão; 31–33: santidade e memória do êxodo.",
+        "terms": [
+          {
+            "term": "Porções sagradas",
+            "explanation": "Partes das ofertas dedicadas ao Senhor destinadas, segundo regras específicas, à alimentação dos sacerdotes e pessoas abrangidas."
+          },
+          {
+            "term": "Restituição",
+            "explanation": "Reposição de um alimento sagrado consumido indevidamente, acrescida de um quinto de seu valor conforme o caso do verso 14."
+          },
+          {
+            "term": "Oferta voluntária e voto",
+            "explanation": "Modalidades distinguidas nas exigências de apresentação, inclusive pela exceção específica quanto a certos animais no verso 23."
+          },
+          {
+            "term": "Santificar o nome",
+            "explanation": "Reconhecer o lugar central do Senhor na prática do culto e na obediência da comunidade que ele libertou."
+          }
+        ]
+      },
+      "theology": "O cuidado com as ofertas expressa respeito pelo nome do Senhor. A legislação estabelece tanto condições de acesso quanto mecanismos de purificação e reparação, reconhecendo o valor cultual e a função alimentar das porções. A conclusão fundamenta a santidade na libertação do Egito e orienta a leitura cristã à resposta de gratidão pela graça.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 7,
+          "start": 15,
+          "end": 18,
+          "explanation": "As orientações sobre o tempo de consumo de ofertas fornecem contexto para as distinções aplicadas ao sacrifício de gratidão."
+        },
+        {
+          "book_id": 3,
+          "chapter": 21,
+          "start": 21,
+          "end": 23,
+          "explanation": "O capítulo anterior diferencia as porções sagradas do exercício das funções diante do altar."
+        },
+        {
+          "book_id": 60,
+          "chapter": 1,
+          "start": 18,
+          "end": 21,
+          "explanation": "Pedro apresenta a redenção pelo sangue precioso de Cristo, comparado a cordeiro sem defeito e sem mancha."
+        },
+        {
+          "book_id": 58,
+          "chapter": 13,
+          "start": 15,
+          "end": 16,
+          "explanation": "Hebreus usa a linguagem de sacrifícios para louvor, prática do bem e partilha na vida dos que pertencem a Cristo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura complementar indicada, não consultada nesta redação: contexto das porções sacerdotais e das categorias de sacrifício em Levítico 22, com atenção à finalidade dos alimentos e às distinções cultuais."
+        }
+      ],
+      "reflection": "O texto não permite que os responsáveis tratem aquilo que receberam para administrar como simples posse particular. A dimensão sagrada exige cuidado, e o caso de consumo involuntário mostra que o erro admite uma resposta concreta de reparação.",
+      "tension": "A definição antiga da casa sacerdotal inclui a realidade da escravidão e distinções matrimoniais. O reconhecimento histórico dessas normas não equivale a aprovação moral da exploração humana nem justifica exclusão contemporânea da comunidade cristã.",
+      "learning": "Aquilo que se dedica a Deus não deve ser utilizado como desculpa para desonestidade ou negligência. A integridade do culto se manifesta no uso responsável de recursos e na transparência quando é necessário reparar uma falha.",
+      "applications": [
+        "Verifique se os recursos administrados em nome de uma comunidade têm destinação, registro e prestação de contas claros.",
+        "Quando causar um erro material, assuma-o e busque reparação proporcional sem esconder a responsabilidade atrás de justificativas religiosas.",
+        "Agradeça pela graça de Cristo, comparando a oferta antiga com 1 Pedro 1:18–21 e Hebreus 13:15–16."
+      ],
+      "prayer": "Senhor, que nos chamaste à santidade, dá-nos integridade para administrar o que recebemos, humildade para corrigir nossos erros e gratidão pela obra de Cristo. Que nossas palavras e ações honrem teu nome.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "3:22",
+        "edition": "ONBV",
+        "thesis": "O Senhor exige responsabilidade no cuidado das porções e ofertas sagradas, fundamentando a obediência cultual na libertação que ele concedeu.",
+        "summary": "O capítulo regula as condições em que membros da família sacerdotal podem consumir alimentos provenientes das ofertas, prevendo purificação e restrições temporárias. Explicita quais pessoas da casa sacerdotal podem participar e o dever de restituir quando ocorre consumo involuntário. Depois distingue condições para os animais apresentados em ofertas, inclusive certas exceções conforme a modalidade. As disposições sobre tempo, cria e gratidão conduzem à conclusão centrada no nome do Senhor que retirou Israel do Egito.",
+        "reading_method": "Identifique três questões em cada bloco: quem se relaciona com a oferta, quais condições estão em vigor e qual finalidade é indicada. Releia os versos 31–33 depois das regras específicas para entender seu fundamento.",
+        "movements": [
+          {
+            "title": "Pureza e alimento sacerdotal",
+            "start": 1,
+            "end": 9,
+            "explanation": "As regras delimitam a participação nas porções sagradas diante de condições de impureza e descrevem a restauração do acesso conforme o procedimento indicado."
+          },
+          {
+            "title": "Casa sacerdotal e restituição",
+            "start": 10,
+            "end": 16,
+            "explanation": "A legislação define participantes autorizados e apresenta reparação material caso alguém consuma alimento dedicado por engano."
+          },
+          {
+            "title": "Condições das ofertas",
+            "start": 17,
+            "end": 25,
+            "explanation": "O Senhor prescreve características dos animais apresentados, distinguindo ofertas ligadas a votos e certas ofertas voluntárias."
+          },
+          {
+            "title": "Tempo e gratidão",
+            "start": 26,
+            "end": 30,
+            "explanation": "A idade da cria, a restrição relativa à mãe e sua cria e o momento de consumo da oferta de gratidão explicitam outros cuidados."
+          },
+          {
+            "title": "Aquele que santifica e liberta",
+            "start": 31,
+            "end": 33,
+            "explanation": "O capítulo termina com o chamado a obedecer, honrar o nome santo e lembrar a ação libertadora do Senhor."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 7,
+            "insight": "A alimentação das pessoas sacerdotais por meio das porções é explicitamente reconhecida como razão para a restauração do acesso após purificação."
+          },
+          {
+            "verse": 14,
+            "insight": "O consumo involuntário exige restituição e acréscimo de um quinto, distinguindo esse caso dos atos de profanação deliberados."
+          },
+          {
+            "verse": 23,
+            "insight": "Existe uma distinção explícita entre certas ofertas voluntárias e as ligadas ao cumprimento de voto."
+          },
+          {
+            "verse": 27,
+            "insight": "O texto determina que o animal recém-nascido permaneça inicialmente com a mãe."
+          },
+          {
+            "verse": 33,
+            "insight": "A autoridade das disposições é vinculada ao Senhor que retirou Israel do Egito."
+          }
+        ],
+        "biblical_theology": "Levítico 7:15–18 diferencia condições de consumo e modalidades de sacrifício, e Levítico 21:21–23 mantém distinta a participação sacerdotal no alimento. Em 1 Pedro 1:18–21 a redenção cristã é apresentada pela imagem de Cristo como cordeiro precioso sem defeito. Hebreus 13:15–16 aplica a linguagem de ofertas à gratidão, ao bem e à solidariedade, de modo que o culto cristão expressa a graça recebida em ações e não na repetição das ofertas de animais.",
+        "doctrines": [
+          {
+            "title": "Integridade do culto",
+            "verse": 2,
+            "teaching": "As ofertas pertencem à esfera dedicada ao Senhor e devem ser administradas por quem reconhece a seriedade dessa responsabilidade.",
+            "limit": "Não se deve tratar a dedicação religiosa de bens como autorização para abuso econômico, sigilo injustificado ou exploração."
+          },
+          {
+            "title": "Reparação responsável",
+            "verse": 14,
+            "teaching": "O erro involuntário possui consequência de restituição, mostrando como a integridade pode ser restaurada mediante uma ação concreta.",
+            "limit": "A restituição cultual antiga não é tabela universal de punição financeira em contratos modernos."
+          },
+          {
+            "title": "Graça que precede a obediência",
+            "verse": 33,
+            "teaching": "A memória da libertação do Egito encerra o capítulo e fundamenta a vida obediente da comunidade na iniciativa do Senhor.",
+            "limit": "Não deriva daqui garantia de que a correta oferta de bens materiais produza prosperidade automática."
+          }
+        ],
+        "interpretive_care": "A linguagem de pureza pertence ao sistema sacerdotal antigo e não estabelece valor moral de pessoas com doenças ou condições corporais. A presença de escravidão na organização familiar descrita não é endosso da exploração humana. A leitura não recomenda reproduzir sacrifícios antigos, nem usar a prática cultual como fórmula de ganho financeiro. A aplicação cristã requer o horizonte de Cristo e o respeito à dignidade humana.",
+        "questions": [
+          "Como o texto distingue impureza temporária e perda deliberada da reverência pelas ofertas?",
+          "O que a restituição do verso 14 ensina sobre responsabilidade por erros involuntários?",
+          "Por que o capítulo termina com a lembrança de que o Senhor tirou Israel do Egito?"
+        ],
+        "exercise": "Organize os mandamentos em uma tabela de destinatários, condição e consequência. Identifique o procedimento de purificação e o de restituição, distinguindo-os. Leia Hebreus 13:15–16 e descreva uma expressão cristã concreta de gratidão.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor continua comunicando instruções a Moisés.",
+            "interpretation": "A forma narrativa conecta este bloco ao ensino sacerdotal precedente sobre santidade do santuário e de suas ofertas.",
+            "limit": "A abertura não introduz ainda uma nova sanção."
+          },
+          {
+            "verse": 2,
+            "observation": "Arão e seus filhos devem respeitar as ofertas dedicadas.",
+            "interpretation": "A responsabilidade deles decorre da separação de bens oferecidos ao Senhor, não de posse pessoal independente do culto.",
+            "limit": "Não legitima apropriação religiosa de recursos."
+          },
+          {
+            "verse": 3,
+            "observation": "A aproximação em estado de impureza tem consequência ritual grave.",
+            "interpretation": "A norma vincula a participação dos sacerdotes à condição requerida para o contato com aquilo que Israel dedicou ao Senhor.",
+            "limit": "Não confundir doença ou condição física com culpa moral."
+          },
+          {
+            "verse": 4,
+            "observation": "Condições corporais e contato com cadáveres impedem temporariamente o consumo.",
+            "interpretation": "A lei diferencia circunstâncias adquiridas na vida cotidiana do acesso imediato às porções, prevendo retorno após a condição requerida.",
+            "limit": "Os termos antigos não equivalem a todos diagnósticos atuais."
+          },
+          {
+            "verse": 5,
+            "observation": "O texto abrange contatos com criaturas ou pessoas que transmitam impureza ritual.",
+            "interpretation": "A enumeração complementa as instruções de pureza que regulam relações entre o corpo e o ambiente na esfera sacerdotal.",
+            "limit": "Não classificar pessoas doentes como indignas."
+          },
+          {
+            "verse": 6,
+            "observation": "O sacerdote deve aguardar até a tarde e lavar-se.",
+            "interpretation": "O procedimento determinado demonstra que a condição ritual pode ser temporária e possui meio de regularização no sistema antigo.",
+            "limit": "Não utilizar o rito como orientação médica."
+          },
+          {
+            "verse": 7,
+            "observation": "Após o pôr do sol, o consumo é permitido nas condições indicadas.",
+            "interpretation": "A razão alimentar explicita que as porções são também meio de sustento para quem exerce o sacerdócio.",
+            "limit": "Não tratar a alimentação como privilégio sem responsabilidade."
+          },
+          {
+            "verse": 8,
+            "observation": "A norma proíbe aos sacerdotes certos tipos de carne.",
+            "interpretation": "A ingestão de animal morto naturalmente ou dilacerado é ligada à pureza ritual, especificando outra condição de afastamento temporário.",
+            "limit": "A higiene moderna exige orientações próprias."
+          },
+          {
+            "verse": 9,
+            "observation": "A obediência sacerdotal se fundamenta no Senhor que santifica.",
+            "interpretation": "A sanção grave expressa a responsabilidade de quem administra as ofertas, cuja separação para Deus não é determinada pelo próprio sacerdote.",
+            "limit": "Não reproduzir penalidades antigas."
+          },
+          {
+            "verse": 10,
+            "observation": "O consumo é reservado a pessoas identificadas pela família sacerdotal.",
+            "interpretation": "A exclusão do hóspede e empregado indica que a proximidade com a casa não equivalia automaticamente à participação nas porções.",
+            "limit": "Não transportar essas regras a refeições cristãs."
+          },
+          {
+            "verse": 11,
+            "observation": "A disposição inclui pessoas escravizadas integradas à casa do sacerdote.",
+            "interpretation": "O texto define a alimentação na estrutura jurídica e doméstica antiga, reconhecendo o vínculo do qual dependia o acesso às porções.",
+            "limit": "Não aprova escravidão ou propriedade de seres humanos."
+          },
+          {
+            "verse": 12,
+            "observation": "A filha que se casa fora do vínculo indicado perde esse acesso.",
+            "interpretation": "A participação nas porções depende no relato da inserção econômica e familiar na casa sacerdotal, e não de um juízo sobre a humanidade da mulher.",
+            "limit": "Não estigmatizar casamento com estrangeiros."
+          },
+          {
+            "verse": 13,
+            "observation": "A volta da filha à casa paterna pode restaurar sua participação.",
+            "interpretation": "O caso distingue a situação de viuvez ou divórcio sem filhos e a reintegração na casa em que as porções são destinadas.",
+            "limit": "Não definir a proteção de viúvas pelos mesmos critérios antigos."
+          },
+          {
+            "verse": 14,
+            "observation": "O consumo involuntário exige devolução com acréscimo de um quinto.",
+            "interpretation": "O texto não reduz todo desrespeito às ofertas à intenção de profanar, mas prevê reparação material para um erro cometido por engano.",
+            "limit": "Não aplicar a taxa como norma contratual universal."
+          },
+          {
+            "verse": 15,
+            "observation": "O sacerdote recebe advertência para não profanar as ofertas do povo.",
+            "interpretation": "A responsabilidade de administrar as ofertas não termina na conduta do ofertante, alcançando quem controla seu destino e consumo.",
+            "limit": "Não presumir desvio financeiro sem evidências."
+          },
+          {
+            "verse": 16,
+            "observation": "O responsável deve impedir consumo indevido conforme a regra cultual.",
+            "interpretation": "O próprio ato de permitir uso contrário à finalidade das porções introduz responsabilidade para quem possui dever de administração.",
+            "limit": "Não justificar controle abusivo da alimentação de alguém."
+          },
+          {
+            "verse": 17,
+            "observation": "Nova comunicação do Senhor introduz as condições das ofertas.",
+            "interpretation": "O texto passa das pessoas que consomem as porções às características dos animais apresentados à comunidade cultual.",
+            "limit": "A legislação não regula todo uso de animais."
+          },
+          {
+            "verse": 18,
+            "observation": "Israelitas e estrangeiros residentes podem apresentar ofertas nas modalidades indicadas.",
+            "interpretation": "A ordem estabelece condições comuns para participantes do culto que apresentam sacrifício por voto ou de maneira voluntária.",
+            "limit": "Não confundir a antiga oferta com cobrança religiosa atual."
+          },
+          {
+            "verse": 19,
+            "observation": "A oferta queimada exige animal macho nas condições prescritas.",
+            "interpretation": "A exigência de uma oferta sem defeito se relaciona à finalidade de apresentação cultual estabelecida pelo Senhor.",
+            "limit": "Não aplicar padrões corporais de animais à dignidade humana."
+          },
+          {
+            "verse": 20,
+            "observation": "A apresentação de animal em condição proibida é declarada inaceitável.",
+            "interpretation": "O ofertante não pode considerar suficiente o ato de oferecer, desligado dos critérios que regulam a categoria de sacrifício.",
+            "limit": "Não afirmar que Deus rejeita pessoas com deficiência."
+          },
+          {
+            "verse": 21,
+            "observation": "A oferta de paz também é submetida a exigência de integridade.",
+            "interpretation": "A norma inclui ofertas relacionadas a votos ou à iniciativa voluntária, preparando a distinção específica apresentada depois.",
+            "limit": "A regra diz respeito a animais sacrificiais."
+          },
+          {
+            "verse": 22,
+            "observation": "A lista detalha condições que impedem apresentação de animais no altar.",
+            "interpretation": "A enumeração concretiza as exigências de determinado serviço ritual e evita que o ofertante escolha livremente o que considerar aceitável.",
+            "limit": "Não usar vocabulário corporal para desumanizar pessoas."
+          },
+          {
+            "verse": 23,
+            "observation": "Há exceção limitada conforme a modalidade da oferta.",
+            "interpretation": "O texto permite certas condições em ofertas voluntárias, mas não no cumprimento de voto, mostrando uma diferenciação interna da legislação.",
+            "limit": "Não ampliar a exceção para condições não mencionadas."
+          },
+          {
+            "verse": 24,
+            "observation": "O texto veda oferta de animal submetido às lesões corporais descritas.",
+            "interpretation": "A proibição corresponde aos requisitos de integridade dos animais apresentados para aquele uso sacerdotal específico.",
+            "limit": "Não reproduzir procedimentos lesivos ou interpretar como instrução."
+          },
+          {
+            "verse": 25,
+            "observation": "A oferta estrangeira deve respeitar as mesmas condições descritas.",
+            "interpretation": "A origem do animal ou do ofertante não altera o critério de apresentação cultual aplicado à oferta em favor da comunidade.",
+            "limit": "Não desqualificar a dignidade de estrangeiros."
+          },
+          {
+            "verse": 26,
+            "observation": "A comunicação divina é retomada antes de outras instruções.",
+            "interpretation": "O próximo conjunto apresenta novas condições temporais vinculadas à oferta e ao cuidado com animais recém-nascidos.",
+            "limit": "Não é mudança de destinatário necessariamente."
+          },
+          {
+            "verse": 27,
+            "observation": "O recém-nascido permanece sete dias com a mãe antes de poder ser oferecido.",
+            "interpretation": "A idade mínima expressa um limite temporal para apresentação do animal ao altar e diferencia nascimento de aptidão sacrificial.",
+            "limit": "Não recomendar o sacrifício de animais hoje."
+          },
+          {
+            "verse": 28,
+            "observation": "A mãe e sua cria não devem ser mortas no mesmo dia.",
+            "interpretation": "A disposição introduz outro limite concreto ao tratamento do animal quando a comunidade realiza as atividades previstas na legislação.",
+            "limit": "O texto não detalha todas as razões da medida."
+          },
+          {
+            "verse": 29,
+            "observation": "O sacrifício de gratidão deve observar as condições de aceitação.",
+            "interpretation": "A intenção de agradecer não dispensa a responsabilidade de cumprir o modo de oferta estabelecido para Israel naquela categoria.",
+            "limit": "Não fazer da gratidão uma técnica de troca espiritual."
+          },
+          {
+            "verse": 30,
+            "observation": "A oferta de gratidão tem consumo exigido no próprio dia.",
+            "interpretation": "O prazo diferencia esse caso de outras modalidades de oferta e disciplina o tratamento daquilo que foi dedicado ao Senhor.",
+            "limit": "Não estabelecer validade sanitária de alimentos modernos."
+          },
+          {
+            "verse": 31,
+            "observation": "O povo é chamado a praticar os mandamentos.",
+            "interpretation": "A exortação geral reúne as disposições específicas sob o dever de obedecer ao Senhor cuja autoridade as fundamenta.",
+            "limit": "Não confere permissão para impor qualquer sanção."
+          },
+          {
+            "verse": 32,
+            "observation": "A ordem de não profanar o nome acompanha a santificação do povo.",
+            "interpretation": "A centralidade do Senhor é a finalidade declarada da conduta cultual, e a separação do povo tem nele sua origem.",
+            "limit": "Não fundamenta intolerância contra outras pessoas."
+          },
+          {
+            "verse": 33,
+            "observation": "O Senhor recorda a libertação concedida a Israel no Egito.",
+            "interpretation": "A memória do êxodo situa a obediência como resposta ao Deus que tomou iniciativa em favor da comunidade chamada à santidade.",
+            "limit": "Não promete prosperidade automática por cumprir ritos."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 58,
+    "study": {
+      "literary_context": {
+        "author": "O título tradicional atribui o poema a Davi. O conteúdo acusa responsáveis por injustiça, sem identificar nominalmente as autoridades interpeladas.",
+        "audience": "A comunidade que preservou o clamor contra a corrupção dos julgamentos e espera o juízo do Senhor.",
+        "genre": "Salmo imprecatório, denúncia poética da injustiça e confiança no juízo divino",
+        "setting": "O poema confronta autoridades que deveriam julgar com retidão e descreve seus efeitos por imagens de violência, veneno e impotência. A conclusão afirma Deus como juiz da terra."
+      },
+      "exegesis": {
+        "structure": "1–2: denúncia da injustiça das autoridades; 3–5: caracterização poética da maldade; 6–9: clamor pela derrota da violência; 10–11: expectativa de justiça e reconhecimento de Deus.",
+        "terms": [
+          {
+            "term": "Juízo",
+            "explanation": "Responsabilidade das autoridades humanas submetida à justiça de Deus, que aparece no desfecho como o verdadeiro juiz da terra."
+          },
+          {
+            "term": "Imprecação",
+            "explanation": "Oração que entrega a Deus um pedido de juízo contra a injustiça, expressa no salmo por imagens intensas e figuradas."
+          },
+          {
+            "term": "Veneno",
+            "explanation": "Imagem poética da ação nociva e da resistência à correção, aplicada aos injustos interpelados."
+          },
+          {
+            "term": "Recompensa da justiça",
+            "explanation": "Vindicação esperada dos justos diante do Senhor, distinta de uma promessa de ganho material individual."
+          }
+        ]
+      },
+      "theology": "Deus julga a terra, e os que ocupam posição de poder não estão acima de sua justiça. O salmo permite que a vítima da injustiça apresente dor e indignação a Deus. Sua linguagem de juízo deve permanecer oração diante do Senhor, e não autorização para agressão ou vingança particular. O cristão lê esse clamor junto aos ensinos de Jesus e dos apóstolos sobre justiça, misericórdia e resposta ao mal.",
+      "connections": [
+        {
+          "book_id": 5,
+          "chapter": 16,
+          "start": 18,
+          "end": 20,
+          "explanation": "A legislação de Israel prescreve a nomeação de juízes e condena a distorção da justiça, inclusive pela parcialidade e pelo suborno."
+        },
+        {
+          "book_id": 19,
+          "chapter": 82,
+          "start": 2,
+          "end": 4,
+          "explanation": "Outro salmo acusa julgamentos injustos e convoca à defesa do necessitado e do oprimido."
+        },
+        {
+          "book_id": 40,
+          "chapter": 5,
+          "start": 43,
+          "end": 48,
+          "explanation": "Jesus ordena amor aos inimigos e oração pelos perseguidores, orientando a resposta pessoal do discípulo."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "Paulo proíbe a vingança pessoal e entrega o juízo à autoridade de Deus, orientando a vencer o mal com o bem."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura complementar indicada, não consultada nesta redação: gênero imprecatório, poesia de denúncia da corrupção e imagens de juízo no Salmo 58, sem identificação histórica não comprovada das autoridades interpeladas."
+        }
+      ],
+      "reflection": "A indignação diante da corrupção pode encontrar expressão na oração bíblica sem tornar a crueldade um ideal. O salmo não pede que os leitores executem suas imagens: apresenta o sofrimento e o clamor pela justiça ao Senhor.",
+      "tension": "O poema contém metáforas severas de anulação do poder dos ímpios. A intensidade literária deve ser reconhecida sem convertê-la em instrução de violência, alvo de perseguição ou alegação de que toda tragédia contemporânea é juízo por uma culpa identificada.",
+      "learning": "A esperança da justiça divina permite insistir em integridade, segurança e defesa do vulnerável sem buscar vingança. A igreja pode denunciar abusos por meios responsáveis e cultivar misericórdia, reconhecendo que o juízo definitivo pertence a Deus.",
+      "applications": [
+        "Quando houver suspeita de injustiça, procure fatos verificáveis e mecanismos responsáveis de proteção e correção.",
+        "Ore pelas pessoas prejudicadas e por decisões justas, sem transformar sua oração em desejo de crueldade pessoal.",
+        "Implemente critérios claros e imparciais nas pequenas decisões cotidianas de que você é responsável, evitando favoritismo."
+      ],
+      "prayer": "Deus justo, ouve o clamor dos que sofrem decisões injustas. Impede que poder e mentira destruam os vulneráveis, corrige nosso próprio coração e dá-nos sabedoria para agir com verdade e misericórdia, sem vingança.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:58",
+        "edition": "ONBV",
+        "thesis": "A denúncia dos julgamentos corruptos conduz ao clamor para que Deus desfaça o poder da violência e manifeste sua justiça sobre a terra.",
+        "summary": "O salmista começa interrogando os que exercem autoridade e responde que seus julgamentos são marcados por injustiça e violência. Descreve a disposição dos ímpios com imagens de veneno e resistência à escuta. Em seguida, dirige ao Senhor uma oração poética pela anulação da força dos agressores. O desfecho espera a vindicação dos justos e a declaração pública de que Deus julga a terra, não abandonando a justiça ao domínio de autoridades corruptas.",
+        "reading_method": "Diferencie a pergunta e a acusação dirigidas às autoridades nos primeiros versos da oração subsequente dirigida a Deus. Observe como as metáforas e o verso final convergem para a esperança de justiça, não para ação vingativa do leitor.",
+        "movements": [
+          {
+            "title": "Autoridades interpeladas",
+            "start": 1,
+            "end": 2,
+            "explanation": "A pergunta sobre a justiça identifica a falha da autoridade que produz violência em vez de avaliar honestamente as causas humanas."
+          },
+          {
+            "title": "A resistência da maldade",
+            "start": 3,
+            "end": 5,
+            "explanation": "As imagens de mentira antiga, serpente e surdez figurada expressam o caráter persistente da injustiça e seu fechamento à correção."
+          },
+          {
+            "title": "O clamor pela derrota da opressão",
+            "start": 6,
+            "end": 9,
+            "explanation": "As metáforas severas formam uma oração a Deus para que o poder daqueles que produzem violência se torne impotente."
+          },
+          {
+            "title": "Deus reconhecido como juiz",
+            "start": 10,
+            "end": 11,
+            "explanation": "A expectativa de vindicação e segurança culmina na confissão de que existe um Deus que julga a terra."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A denúncia começa pela questão da justiça de quem exerce a função de julgar."
+          },
+          {
+            "verse": 2,
+            "insight": "O poema relaciona a corrupção interior das autoridades ao aumento da violência na terra."
+          },
+          {
+            "verse": 6,
+            "insight": "A imprecação é dirigida a Deus, distinguindo o clamor da execução pessoal de uma pena."
+          },
+          {
+            "verse": 11,
+            "insight": "A conclusão não apresenta o indivíduo como juiz definitivo, mas reconhece a autoridade judicial do Senhor."
+          }
+        ],
+        "biblical_theology": "Deuteronômio 16:18–20 condena a distorção da justiça e a parcialidade, e o Salmo 82:2–4 exige que os responsáveis defendam o necessitado. Jesus, em Mateus 5:43–48, ordena amar e orar pelos inimigos; Romanos 12:17–21 entrega a vingança a Deus e convoca os discípulos a vencer o mal com o bem. À luz desse conjunto, clamar por justiça não equivale a executar por conta própria as imagens poéticas do juízo.",
+        "doctrines": [
+          {
+            "title": "Justiça de Deus",
+            "verse": 11,
+            "teaching": "A conclusão afirma que o julgamento humano não possui a autoridade final e que o Senhor responde pela justiça da terra.",
+            "limit": "Não concede a ninguém conhecimento infalível da intenção divina por trás de tragédias contemporâneas."
+          },
+          {
+            "title": "Responsabilidade das autoridades",
+            "verse": 2,
+            "teaching": "Quem possui poder de julgar é reprovado quando utiliza essa posição para promover injustiça e violência em vez de proteger a comunidade.",
+            "limit": "A denúncia bíblica não permite identificar culpados sem evidências, difamar pessoas ou agir como vigilante."
+          }
+        ],
+        "interpretive_care": "As imagens de juízo não são técnicas de punição. Não incentive violência, não presuma condenações divinas sobre indivíduos contemporâneos e não confirme suspeitas sobre autoridades a partir de analogias vagas. O poema usa surdez figurativamente; isso não associa pessoas surdas à maldade. O amor aos inimigos, ensinado por Cristo, é compatível com buscar proteção e justiça por meios legítimos.",
+        "questions": [
+          "Qual é a diferença entre autoridade para julgar e a justiça que o salmista exige das autoridades?",
+          "O que a oração dirigida a Deus revela sobre a maneira de responder à opressão?",
+          "Como Romanos 12:17–21 orienta a interpretação cristã do desejo de vindicação expresso no salmo?"
+        ],
+        "exercise": "Separe os versos que descrevem injustiça daqueles que clamam ao Senhor. Escreva uma oração por justiça e proteção que evite julgamentos sem provas, vingança e crueldade, e indique um meio legítimo de ajudar quem sofre.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O salmista questiona a justiça das autoridades humanas.",
+            "interpretation": "A pergunta confronta a distância entre o exercício do cargo e a responsabilidade de julgar honestamente diante dos homens.",
+            "limit": "Não identifica um indivíduo contemporâneo específico."
+          },
+          {
+            "verse": 2,
+            "observation": "A resposta acusa a produção de injustiça e violência.",
+            "interpretation": "O poema liga o problema não à ausência abstrata de normas, mas ao uso deliberado da autoridade de maneira prejudicial à terra.",
+            "limit": "Não concluir culpa de pessoas sem provas."
+          },
+          {
+            "verse": 3,
+            "observation": "A maldade dos injustos é descrita como antiga e persistente.",
+            "interpretation": "A linguagem enfática apresenta a profundidade da conduta reprovada, sem constituir observação psicológica literal de cada momento de sua infância.",
+            "limit": "Não condena crianças ou recém-nascidos."
+          },
+          {
+            "verse": 4,
+            "observation": "O comportamento nocivo é descrito por imagens de serpente e fechamento à escuta.",
+            "interpretation": "O campo metafórico comunica o efeito destrutivo da injustiça e a disposição de resistir ao chamado de correção.",
+            "limit": "Não equiparar pessoas surdas a pessoas maldosas."
+          },
+          {
+            "verse": 5,
+            "observation": "A imagem é ampliada pela referência ao encantador.",
+            "interpretation": "O poema acentua a recusa da influência que poderia interromper o comportamento nocivo, preparando o clamor ao juiz divino.",
+            "limit": "Não fornece orientação para prática de encantamentos."
+          },
+          {
+            "verse": 6,
+            "observation": "O suplicante pede a Deus que desfaça a força dos opressores.",
+            "interpretation": "A metáfora dos leões dirige ao Senhor a súplica pela incapacitação do poder destrutivo daqueles que promovem violência.",
+            "limit": "Não é uma instrução para ferir alguém."
+          },
+          {
+            "verse": 7,
+            "observation": "A força dos adversários é comparada a recursos que perdem eficácia.",
+            "interpretation": "As imagens representam o desejo de que os planos violentos não se realizem e a injustiça deixe de produzir seus efeitos.",
+            "limit": "Não ensina meios de neutralizar armas ou agressores."
+          },
+          {
+            "verse": 8,
+            "observation": "O poema recorre a imagens intensas de desaparecimento e impotência.",
+            "interpretation": "A força da figura comunica urgência no clamor por juízo, em vez de oferecer um modelo de comportamento para quem ora.",
+            "limit": "Não depreciar pessoas enlutadas por perda gestacional."
+          },
+          {
+            "verse": 9,
+            "observation": "O salmista descreve a expectativa de um juízo divino repentino.",
+            "interpretation": "A comparação com o tempo necessário para aquecer um recipiente ressalta a rapidez esperada da ação daquele a quem se dirige o clamor.",
+            "limit": "Não usar a imagem para ameaçar pessoas."
+          },
+          {
+            "verse": 10,
+            "observation": "A alegria dos justos é associada à cessação da opressão e ao juízo.",
+            "interpretation": "A severidade da linguagem pertence à poesia da vindicação; o leitor cristão espera justiça sem executar o retrato violento do poema.",
+            "limit": "Não celebrar ferimentos reais, promover agressão ou vingança."
+          },
+          {
+            "verse": 11,
+            "observation": "A conclusão reconhece Deus como aquele que julga a terra.",
+            "interpretation": "O desfecho responde à denúncia inicial da corrupção humana pela esperança de uma justiça cujo fundamento supera as autoridades falhas.",
+            "limit": "Não garante benefício material imediato aos justos."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 41,
+    "chapter_number": 9,
+    "study": {
+      "literary_context": {
+        "author": "A tradição atribui o Evangelho a Marcos; neste capítulo o narrador relata ensinamentos e acontecimentos sem nomear-se.",
+        "audience": "Leitores do Evangelho que precisam compreender a identidade gloriosa de Jesus, sua paixão e a maneira de seguir sua autoridade.",
+        "genre": "Narrativa evangélica: transfiguração, libertação, instrução de discípulos e advertências",
+        "setting": "A narrativa prossegue do anúncio de Marcos 8 para o monte da transfiguração, retorna ao encontro com a multidão e segue pela Galileia até Cafarnaum. O contraste entre glória revelada, sofrimento humano e disputa por grandeza orienta o capítulo."
+      },
+      "exegesis": {
+        "structure": "1–13: Reino, transfiguração e diálogo sobre Elias; 14–29: encontro com o pai e libertação do menino; 30–32: novo anúncio da morte e ressurreição; 33–41: serviço, acolhimento e colaboração; 42–50: proteção dos pequenos e seriedade do pecado.",
+        "terms": [
+          {
+            "term": "Transfiguração",
+            "explanation": "Manifestação narrativa da glória de Jesus diante de três discípulos, acompanhada pela voz que identifica o Filho amado."
+          },
+          {
+            "term": "Filho do Homem",
+            "explanation": "Título empregado por Jesus em seu ensino sobre sofrimento, morte e ressurreição, vinculando glória e entrega na missão."
+          },
+          {
+            "term": "Fé",
+            "explanation": "Confiança voltada à autoridade de Jesus, expressa na súplica do pai que admite a própria insuficiência."
+          },
+          {
+            "term": "Geena",
+            "explanation": "Referência subjacente à linguagem de juízo traduzida como inferno na ONBV, empregada nas advertências enfáticas sobre a gravidade do pecado."
+          },
+          {
+            "term": "Sal",
+            "explanation": "Imagem final associada ao valor do discipulado e ao chamado explícito a viver em paz uns com os outros."
+          }
+        ]
+      },
+      "theology": "Jesus é revelado como o Filho amado que deve ser ouvido; sua glória não anula o caminho de sofrimento e ressurreição. A autoridade dele se manifesta no cuidado do menino e na instrução aos discípulos, que precisam aprender dependência, serviço e acolhimento. O destino dos pequeninos importa ao Senhor, e a linguagem enfática de juízo exige abandono do mal sem lesão corporal ou coerção.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 24,
+          "start": 15,
+          "end": 18,
+          "explanation": "A nuvem no Sinai e a presença divina fornecem um pano de fundo bíblico para as imagens da revelação no monte, sem identificar ambos os acontecimentos."
+        },
+        {
+          "book_id": 39,
+          "chapter": 4,
+          "start": 5,
+          "end": 6,
+          "explanation": "O anúncio profético de Elias ajuda a entender a pergunta dos discípulos durante a descida do monte."
+        },
+        {
+          "book_id": 40,
+          "chapter": 17,
+          "start": 1,
+          "end": 8,
+          "explanation": "O relato paralelo da transfiguração em Mateus permite comparar a voz, os personagens e a reação dos discípulos ao encontro."
+        },
+        {
+          "book_id": 50,
+          "chapter": 2,
+          "start": 3,
+          "end": 8,
+          "explanation": "Paulo apresenta a humildade e o serviço de Cristo como fundamento para que a comunidade não se deixe governar por rivalidade."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura complementar indicada, não consultada nesta redação: comentário de contexto sobre Marcos 9 para aprofundar a expectativa de Elias, a condição social das crianças, as imagens de sal e a linguagem de juízo."
+        }
+      ],
+      "reflection": "A disputa sobre quem é o maior aparece depois de os discípulos ouvirem um novo anúncio da entrega de Jesus. Essa sequência mostra que admirar a glória do Mestre não dispensa aprender seu modo de grandeza, expresso no cuidado de pessoas que não oferecem prestígio.",
+      "tension": "O pai do menino confessa fé e ao mesmo tempo pede ajuda para crer. O relato não permite atribuir sintomas semelhantes, como convulsões, à ação demoníaca nem prometer cura garantida pela fé. As advertências sobre cortar membros são linguagem enfática contra o pecado, não instruções de autolesão.",
+      "learning": "Ouvir Jesus envolve reconhecer sua glória, depender de sua graça na fragilidade, acolher pessoas vulneráveis e recusar rivalidade. Devemos confrontar o mal por decisões responsáveis, não por automutilação ou imposição de sofrimento a alguém.",
+      "applications": [
+        "Ore com sinceridade, reconhecendo dúvidas e necessidades sem julgar a fé de quem sofre.",
+        "Examine um conflito de liderança em que a busca de reconhecimento possa ser substituída por uma prática concreta de serviço.",
+        "Adote medidas seguras de proteção às crianças e aos vulneráveis; busque ajuda médica urgente diante de convulsões ou outras emergências, sem substituir cuidado profissional por práticas religiosas."
+      ],
+      "prayer": "Jesus, Filho amado, ensina-nos a escutar tua voz. Ajuda-nos em nossas limitações de fé, livra-nos da rivalidade e torna-nos servidores atentos a quem precisa de cuidado. Guarda-nos de práticas que causem dano e ensina-nos a viver em paz.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "41:9",
+        "edition": "ONBV",
+        "thesis": "O Filho amado, cuja glória é revelada no monte, conduz seus discípulos à dependência, ao serviço humilde e à proteção daqueles que podem tropeçar.",
+        "summary": "Jesus anuncia a manifestação poderosa do Reino e é transfigurado diante de Pedro, Tiago e João. A voz da nuvem orienta os discípulos a ouvirem-no, e na descida ele relaciona sua missão à ressurreição e ao sofrimento. Ao retornar, atende um pai e liberta seu filho, ensinando dependência em oração. Pela Galileia, volta a anunciar sua entrega e ressurreição. Em Cafarnaum, corrige a disputa de grandeza pela figura da criança acolhida, amplia a compreensão do serviço e adverte severamente contra causar tropeço e tolerar o mal.",
+        "reading_method": "Observe a ordem de ouvir o Filho no verso 7 e acompanhe sua realização nos ensinamentos posteriores. Leia a confissão do pai e a rivalidade dos discípulos em seu contexto narrativo antes de interpretar as metáforas de juízo do final.",
+        "movements": [
+          {
+            "title": "A revelação da glória",
+            "start": 1,
+            "end": 13,
+            "explanation": "A transfiguração manifesta a identidade do Filho e conduz ao ensino sobre o sofrimento necessário em sua missão e a preparação associada a Elias."
+          },
+          {
+            "title": "O pai, o menino e a fé",
+            "start": 14,
+            "end": 29,
+            "explanation": "Jesus atende a súplica do pai e manifesta autoridade restauradora, orientando os discípulos sobre sua necessidade de dependência."
+          },
+          {
+            "title": "A entrega e a incompreensão",
+            "start": 30,
+            "end": 32,
+            "explanation": "O ensino privado retoma a futura morte e ressurreição de Jesus, diante das quais os discípulos permanecem sem compreensão."
+          },
+          {
+            "title": "O caminho do serviço",
+            "start": 33,
+            "end": 41,
+            "explanation": "A disputa por posição é confrontada por acolhimento de crianças, humildade, reconhecimento de colaboração e consideração dos atos simples de serviço."
+          },
+          {
+            "title": "A responsabilidade pelos pequeninos",
+            "start": 42,
+            "end": 50,
+            "explanation": "A linguagem enfática de advertência apresenta a gravidade de causar queda, a necessidade de rejeitar o pecado e o chamado a preservar a paz comunitária."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 7,
+            "insight": "A voz da nuvem identifica Jesus como Filho amado e orienta os três discípulos a ouvi-lo."
+          },
+          {
+            "verse": 24,
+            "insight": "A súplica do pai reúne confiança e pedido de ajuda para sua fé em vez de apresentar certeza autossuficiente."
+          },
+          {
+            "verse": 31,
+            "insight": "O anúncio da entrega e morte continua inseparavelmente acompanhado pela promessa da ressurreição."
+          },
+          {
+            "verse": 35,
+            "insight": "Jesus inverte a competição pela primeira posição e situa a grandeza no serviço a todos."
+          },
+          {
+            "verse": 50,
+            "insight": "A última instrução relaciona a imagem do sal à vida de paz entre os discípulos."
+          }
+        ],
+        "biblical_theology": "Êxodo 24:15–18 oferece imagens de monte, nuvem e presença divina que iluminam a transfiguração sem identificar os relatos. Malaquias 4:5–6 dá contexto à expectativa sobre Elias, explicitada pelos discípulos. Mateus 17:1–8 testemunha o episódio paralelo da revelação do Filho amado. Filipenses 2:3–8 liga a prática da humildade comunitária à entrega de Cristo, correspondendo ao contraste marcano entre rivalidade por posição e seu chamado ao serviço.",
+        "doctrines": [
+          {
+            "title": "Identidade do Filho",
+            "verse": 7,
+            "teaching": "A voz que caracteriza Jesus como Filho amado dirige a atenção à sua pessoa e à obediência ao seu ensino; a glória revelada antecede o anúncio de sua entrega.",
+            "limit": "O episódio não ordena buscar manifestações semelhantes nem oferece base para transformar experiências privadas em novas revelações normativas."
+          },
+          {
+            "title": "Fé dependente",
+            "verse": 24,
+            "teaching": "O pai se dirige a Jesus em confiança que admite suas limitações; a súplica manifesta dependência em vez de domínio sobre o resultado.",
+            "limit": "Não atribuir doença, deficiência ou resposta diferente da esperada à falta de fé da pessoa ou de sua família."
+          },
+          {
+            "title": "Grandeza no serviço",
+            "verse": 35,
+            "teaching": "A posição de maior é confrontada pela responsabilidade de servir a todos, incluindo pessoas que não concedem prestígio social ao líder.",
+            "limit": "Serviço não equivale a submissão a abuso, abandono da própria segurança ou obrigação de atender solicitações injustas."
+          },
+          {
+            "title": "Responsabilidade pelo vulnerável",
+            "verse": 42,
+            "teaching": "A advertência em defesa dos pequeninos torna grave o ato de levar outros ao tropeço, exigindo proteção e responsabilidade.",
+            "limit": "As imagens de pena são advertências poéticas e não constituem instruções para ferir a si mesmo ou a outra pessoa."
+          }
+        ],
+        "interpretive_care": "Não diagnosticar espiritualmente convulsões ou condições semelhantes; elas precisam de avaliação médica e, conforme a situação, de atenção urgente. Algumas tradições textuais diferem quanto a jejum no verso 29 e às repetições nos versos 44 e 46; preservam-se os marcadores da ONBV sem universalizar essas variantes. As severas imagens dos versos 43–48 são linguagem retórica para cortar a causa do pecado, nunca orientação de automutilação, violência ou punição. Não usar a disputa por grandeza para legitimar abuso de liderança.",
+        "questions": [
+          "Por que a voz do monte chama os discípulos a ouvir Jesus também nos ensinamentos que ele dará depois?",
+          "O que a súplica do pai do menino ensina sobre uma fé que reconhece suas limitações?",
+          "Como o chamado ao serviço e a advertência em defesa dos pequeninos corrigem a rivalidade entre os discípulos?"
+        ],
+        "exercise": "Reúna os versos 7, 24, 31, 35 e 42 em uma sequência de estudo. Para cada um, indique o que revela sobre Jesus ou seus discípulos. Termine com uma ação segura de serviço, acolhimento ou proteção do próximo.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus anuncia que alguns verão a manifestação poderosa do Reino.",
+            "interpretation": "A declaração estabelece expectativa para a narrativa seguinte e para a revelação da autoridade do Filho, sem fixar por si só todas as etapas de cumprimento.",
+            "limit": "Não calcular o calendário do fim dos tempos."
+          },
+          {
+            "verse": 2,
+            "observation": "Três discípulos são levados ao monte e contemplam a transformação de Jesus.",
+            "interpretation": "A seleção dos acompanhantes prepara uma revelação da glória do mestre em contraste com o caminho de sofrimento anunciado anteriormente.",
+            "limit": "O texto não identifica geograficamente o monte."
+          },
+          {
+            "verse": 3,
+            "observation": "As vestes de Jesus são descritas por luminosidade extraordinária.",
+            "interpretation": "A comparação com processos humanos de branqueamento destaca a singularidade da manifestação narrada, que excede a produção comum dos homens.",
+            "limit": "Não oferece técnica de experiência espiritual."
+          },
+          {
+            "verse": 4,
+            "observation": "Elias e Moisés aparecem conversando com Jesus.",
+            "interpretation": "A presença dessas figuras de destaque da história de Israel situa a revelação de Jesus no horizonte da Lei e dos Profetas.",
+            "limit": "Marcos não registra o conteúdo da conversa."
+          },
+          {
+            "verse": 5,
+            "observation": "Pedro propõe três abrigos após manifestar admiração.",
+            "interpretation": "A iniciativa tenta responder à situação extraordinária com uma ação prática, preparando o esclarecimento que virá da voz divina.",
+            "limit": "Não presumir todo significado pretendido por Pedro."
+          },
+          {
+            "verse": 6,
+            "observation": "O narrador explica a reação de Pedro pelo temor e perplexidade.",
+            "interpretation": "O medo dos três discípulos impede interpretar sua proximidade com Jesus como compreensão completa de tudo o que estão testemunhando.",
+            "limit": "Não condenar o temor como ausência necessária de fé."
+          },
+          {
+            "verse": 7,
+            "observation": "A voz vinda da nuvem identifica Jesus como Filho amado.",
+            "interpretation": "A ordem de ouvi-lo orienta a resposta dos discípulos à manifestação, impedindo que a experiência extraordinária substitua o ensino daquele que é revelado.",
+            "limit": "Não legitima vozes privadas como novas Escrituras."
+          },
+          {
+            "verse": 8,
+            "observation": "Os discípulos veem somente Jesus após o acontecimento.",
+            "interpretation": "A conclusão visual concentra a atenção narrativa naquele que a voz acaba de identificar e manda os discípulos ouvirem.",
+            "limit": "Não implica rejeição da autoridade das Escrituras anteriores."
+          },
+          {
+            "verse": 9,
+            "observation": "Jesus determina silêncio até sua ressurreição dentre os mortos.",
+            "interpretation": "O acontecimento do monte deverá ser entendido no horizonte de sua missão que inclui morte e ressurreição, não somente glória visível.",
+            "limit": "Não estabelece proibição permanente de anunciar Jesus."
+          },
+          {
+            "verse": 10,
+            "observation": "Os discípulos discutem entre si o sentido da ressurreição.",
+            "interpretation": "A perplexidade mostra que contemplar uma manifestação de glória não garante que compreendam imediatamente o anúncio do mestre sobre sua missão.",
+            "limit": "Não presumir que discordavam de toda esperança futura."
+          },
+          {
+            "verse": 11,
+            "observation": "A pergunta menciona o ensino dos mestres da lei sobre Elias.",
+            "interpretation": "Os discípulos tentam relacionar aquilo que viram à expectativa profética de preparação que conheciam pela tradição interpretativa.",
+            "limit": "Não concluir a data desse cumprimento pela pergunta."
+          },
+          {
+            "verse": 12,
+            "observation": "Jesus reconhece a expectativa de Elias e menciona o sofrimento do Filho do Homem.",
+            "interpretation": "A resposta coloca lado a lado preparação profética e sofrimento messiânico, corrigindo uma leitura que reconhece apenas a glória esperada.",
+            "limit": "Não estabelece uma cronologia profética completa."
+          },
+          {
+            "verse": 13,
+            "observation": "Jesus afirma que Elias já veio e foi maltratado.",
+            "interpretation": "O ensino liga a rejeição do precursor ao tema da resistência enfrentada na missão divina, preparando a compreensão do sofrimento de Jesus.",
+            "limit": "A identificação contextual não aparece nomeada neste verso."
+          },
+          {
+            "verse": 14,
+            "observation": "Jesus encontra a multidão ao redor dos outros discípulos em discussão.",
+            "interpretation": "O retorno do ambiente do monte para uma controvérsia pública introduz um novo contraste entre revelação e fragilidade dos seguidores.",
+            "limit": "Não se informa aqui todo conteúdo da discussão."
+          },
+          {
+            "verse": 15,
+            "observation": "A multidão percebe Jesus e se aproxima para cumprimentá-lo.",
+            "interpretation": "A mudança do foco dos discípulos para a chegada do mestre prepara o relato da necessidade que será trazida diante dele.",
+            "limit": "Não interpretar admiração como compreensão plena da fé."
+          },
+          {
+            "verse": 16,
+            "observation": "Jesus pergunta qual é o assunto da discussão.",
+            "interpretation": "A pergunta abre espaço para que a necessidade concreta seja exposta, em vez de reduzir o episódio à controvérsia entre líderes.",
+            "limit": "Não significa que toda disputa exija exposição pública."
+          },
+          {
+            "verse": 17,
+            "observation": "O pai relata a situação do filho que não consegue falar.",
+            "interpretation": "A cena passa a concentrar a atenção na criança e na súplica familiar, descritas dentro do enquadramento espiritual do próprio relato.",
+            "limit": "Não identificar deficiência de fala como possessão."
+          },
+          {
+            "verse": 18,
+            "observation": "O pai descreve sofrimento corporal e tentativa malsucedida dos discípulos.",
+            "interpretation": "A incapacidade dos seguidores contrasta com a esperança de receber auxílio de Jesus, tornando evidente a necessidade de dependência.",
+            "limit": "Convulsões atuais exigem avaliação médica e podem ser urgentes."
+          },
+          {
+            "verse": 19,
+            "observation": "Jesus lamenta a falta de fé e pede que tragam o menino.",
+            "interpretation": "O contraste entre a incredulidade e a ordem de aproximar a criança orienta a narrativa para a autoridade de Jesus diante da necessidade.",
+            "limit": "Não usar a censura para culpar famílias de pessoas doentes."
+          },
+          {
+            "verse": 20,
+            "observation": "O menino sofre nova crise diante de Jesus no relato.",
+            "interpretation": "A cena intensifica a urgência da necessidade e prepara o diálogo entre Jesus e o pai sobre a duração do sofrimento.",
+            "limit": "Não diagnosticar crises similares como ação espiritual."
+          },
+          {
+            "verse": 21,
+            "observation": "Jesus pergunta ao pai há quanto tempo a situação ocorre.",
+            "interpretation": "A atenção à história do sofrimento da criança torna o pai interlocutor e evidencia que a necessidade não é apenas momentânea.",
+            "limit": "Não substituir investigação clínica por analogia narrativa."
+          },
+          {
+            "verse": 22,
+            "observation": "O pai apresenta o perigo enfrentado e suplica misericórdia.",
+            "interpretation": "O pedido revela que a família necessita de ajuda concreta, e sua linguagem condicional prepara a resposta de Jesus sobre confiança.",
+            "limit": "Não transformar a descrição de perigo em instrução de ação."
+          },
+          {
+            "verse": 23,
+            "observation": "Jesus responde à dúvida expressa na súplica sobre sua capacidade.",
+            "interpretation": "O ensino chama à confiança na autoridade daquele a quem o pai recorre, dentro do contexto deste encontro específico.",
+            "limit": "Não promete todo resultado desejado a quem crê."
+          },
+          {
+            "verse": 24,
+            "observation": "O pai confessa confiança e pede auxílio para sua fé.",
+            "interpretation": "A oração reúne fé e reconhecimento da fragilidade, evitando que a dependência se torne ostentação de certeza pessoal autossuficiente.",
+            "limit": "Não condenar quem enfrenta dúvida ou angústia."
+          },
+          {
+            "verse": 25,
+            "observation": "Jesus ordena ao espírito que deixe o menino definitivamente.",
+            "interpretation": "A autoridade restauradora do mestre é o centro do relato, dirigido ao auxílio da criança e não à demonstração de uma fórmula disponível ao leitor.",
+            "limit": "Não copiar o episódio para diagnosticar ou tratar doença."
+          },
+          {
+            "verse": 26,
+            "observation": "O menino fica imóvel e a multidão o considera morto.",
+            "interpretation": "O relato distingue a aparência percebida pelos presentes da condição que o mestre esclarecerá por sua ação subsequente.",
+            "limit": "Emergências médicas não devem ser tratadas por suposições."
+          },
+          {
+            "verse": 27,
+            "observation": "Jesus toma o menino pela mão e o ajuda a levantar-se.",
+            "interpretation": "O gesto encerra a cena mostrando a restauração da criança, em contraste com a impotência dos discípulos e o temor da multidão.",
+            "limit": "Não prometer cura imediata de todo enfermo."
+          },
+          {
+            "verse": 28,
+            "observation": "Os discípulos perguntam em particular por que não conseguiram agir.",
+            "interpretation": "O contraste entre a ação do mestre e sua incapacidade torna-se ocasião de ensino sobre a dependência que os seguidores precisam aprender.",
+            "limit": "Não classificar falhas pessoais automaticamente como demônio."
+          },
+          {
+            "verse": 29,
+            "observation": "A ONBV registra a referência de Jesus à oração e ao jejum.",
+            "interpretation": "A resposta confronta a pretensão autossuficiente dos discípulos e aponta para dependência de Deus, com variante textual referente ao jejum em outras edições.",
+            "limit": "Não é prescrição alimentar ou orientação de jejum."
+          },
+          {
+            "verse": 30,
+            "observation": "Jesus atravessa a Galileia buscando discrição.",
+            "interpretation": "A decisão de evitar publicidade prepara um momento de instrução privada, centrado na compreensão que os discípulos precisam adquirir.",
+            "limit": "Não estabelecer rota geográfica detalhada."
+          },
+          {
+            "verse": 31,
+            "observation": "O anúncio da entrega une morte e ressurreição do Filho do Homem.",
+            "interpretation": "O mestre retoma a realidade de sua missão, impedindo reduzir sua glória aos milagres ou sua paixão ao sofrimento sem esperança.",
+            "limit": "Não sugere que fiéis devam procurar a morte."
+          },
+          {
+            "verse": 32,
+            "observation": "Os discípulos não compreendem e temem perguntar.",
+            "interpretation": "A reação reforça a diferença entre acompanhar Jesus e assimilar seu ensino, preparando outro exemplo de sua incompreensão.",
+            "limit": "Não atribuir a um leitor o mesmo motivo de silêncio."
+          },
+          {
+            "verse": 33,
+            "observation": "Em Cafarnaum, Jesus pergunta sobre a discussão durante o caminho.",
+            "interpretation": "O mestre traz para a instrução cotidiana uma preocupação que revela como os discípulos compreendem sua posição no grupo.",
+            "limit": "Não legitima exposição humilhante de conflitos."
+          },
+          {
+            "verse": 34,
+            "observation": "Eles se calam após disputar quem seria o maior.",
+            "interpretation": "A rivalidade por prestígio contrasta com o ensino imediatamente anterior sobre a entrega do Filho do Homem.",
+            "limit": "Não pressupor a mesma intenção em toda liderança."
+          },
+          {
+            "verse": 35,
+            "observation": "Jesus ensina que a primeira posição implica servir aos outros.",
+            "interpretation": "A inversão confronta a grandeza definida por hierarquia pessoal e coloca o discípulo diante da responsabilidade de servir a todos.",
+            "limit": "Não exige submissão a abuso ou exploração."
+          },
+          {
+            "verse": 36,
+            "observation": "Uma criança é colocada no centro e acolhida nos braços de Jesus.",
+            "interpretation": "O gesto apresenta uma pessoa fora da competição por prestígio como referência concreta para o ensino sobre o serviço.",
+            "limit": "Não idealizar crianças como símbolos sem necessidades reais."
+          },
+          {
+            "verse": 37,
+            "observation": "Receber a criança em seu nome é relacionado a receber Jesus.",
+            "interpretation": "O acolhimento de uma pessoa vulnerável ganha significado na relação com o Filho e com aquele que o enviou.",
+            "limit": "Não permite manipular crianças por autoridade religiosa."
+          },
+          {
+            "verse": 38,
+            "observation": "João relata a proibição imposta a alguém de fora de seu grupo.",
+            "interpretation": "O episódio revela que a disputa por posição também pode aparecer na tentativa de monopolizar ações realizadas em relação ao nome de Jesus.",
+            "limit": "Não aprovar automaticamente toda alegação de milagre."
+          },
+          {
+            "verse": 39,
+            "observation": "Jesus proíbe que os discípulos impeçam essa ação.",
+            "interpretation": "A resposta confronta o exclusivismo deles em torno da pertença ao grupo, reconhecendo a relação entre a ação referida e o nome de Jesus.",
+            "limit": "Não dispensa discernimento, segurança e prestação de contas."
+          },
+          {
+            "verse": 40,
+            "observation": "Jesus afirma que quem não está contra o grupo está a seu favor.",
+            "interpretation": "A máxima amplia a visão dos discípulos sobre cooperação no contexto concreto de alguém que agia em nome do mestre.",
+            "limit": "Não torna irrelevantes todos os conflitos doutrinários."
+          },
+          {
+            "verse": 41,
+            "observation": "Até o gesto de oferecer água em nome de Cristo é valorizado.",
+            "interpretation": "A ação simples de acolhimento é reconhecida por Jesus, contrastando a busca de grandes posições com um serviço de necessidade cotidiana.",
+            "limit": "Não estabelece fórmula de pagamento material pela caridade."
+          },
+          {
+            "verse": 42,
+            "observation": "A advertência severa protege os pequeninos que creem.",
+            "interpretation": "A imagem extrema revela a gravidade de causar tropeço a pessoas vulneráveis e a responsabilidade do discípulo diante do dano que poderia provocar.",
+            "limit": "Nunca interpretar a imagem como instrução de violência."
+          },
+          {
+            "verse": 43,
+            "observation": "Jesus emprega imagem enfática sobre a mão associada ao mal.",
+            "interpretation": "A comparação entre perda e juízo insiste que abandonar práticas pecaminosas vale mais que preservar ocasiões de praticá-las.",
+            "limit": "É linguagem retórica, nunca instrução de automutilação."
+          },
+          {
+            "verse": 44,
+            "observation": "A ONBV registra aqui a repetição da imagem sobre o juízo.",
+            "interpretation": "A expressão ressalta literariamente a gravidade da advertência anterior; algumas tradições textuais não incluem este marcador neste ponto.",
+            "limit": "Não extrair instruções de dano corporal."
+          },
+          {
+            "verse": 45,
+            "observation": "A mesma estrutura enfática é aplicada ao pé ligado ao mal.",
+            "interpretation": "A repetição desloca o foco para a urgência de romper com ações que favorecem o pecado, sem exigir lesão física ou abandono da dignidade corporal.",
+            "limit": "O sentido não autoriza autolesão."
+          },
+          {
+            "verse": 46,
+            "observation": "A ONBV volta a registrar a imagem de juízo do refrão.",
+            "interpretation": "O recurso prolonga a advertência mediante repetição, e a leitura deve respeitar o marcador da edição sem ocultar as diferenças textuais.",
+            "limit": "Não usar a imagem para ameaçar fisicamente alguém."
+          },
+          {
+            "verse": 47,
+            "observation": "Jesus apresenta nova comparação com o olho ligado à prática do mal.",
+            "interpretation": "A repetição de diferentes membros reforça a abrangência da responsabilidade de afastar práticas pecaminosas no discipulado.",
+            "limit": "Nunca realizar ou incentivar dano aos olhos."
+          },
+          {
+            "verse": 48,
+            "observation": "O refrão de juízo encerra as comparações severas.",
+            "interpretation": "A imagem de persistência do juízo comunica a seriedade do alerta e pertence ao ensino figurado sobre escolhas e consequências eternas.",
+            "limit": "Não construir descrição física exaustiva do juízo."
+          },
+          {
+            "verse": 49,
+            "observation": "A imagem de ser salgado com fogo introduz a conclusão.",
+            "interpretation": "As figuras densas convidam à reflexão sobre discipulado, prova e preservação do compromisso, sem que o verso esclareça univocamente cada associação.",
+            "limit": "Não prescreve exposição a fogo ou sofrimento."
+          },
+          {
+            "verse": 50,
+            "observation": "O sal que perde sua qualidade é contraposto à disposição de viver em paz.",
+            "interpretation": "A conclusão aplica a linguagem figurada à vida dos próprios discípulos, transformando o contraste anterior da rivalidade em chamado comunitário de paz.",
+            "limit": "Não confundir paz com ocultação de abuso ou injustiça."
+          }
+        ]
+      }
+    }
+  }
+]

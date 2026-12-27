@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="night"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LABGAME · Teste local de turmas</title></head><body><div id="root"></div>
+<script type="module">
+if(import.meta.env.DEV&&location.origin==="http://127.0.0.1:5176"&&import.meta.env.VITE_SUPABASE_URL===location.origin&&import.meta.env.VITE_SUPABASE_ANON_KEY==="local-smoke"){
+ await import("./cohort-browser-harness.tsx");
+}else{
+ document.getElementById("root").textContent="Harness disponível somente com a configuração local de smoke.";
+}
+</script></body></html>

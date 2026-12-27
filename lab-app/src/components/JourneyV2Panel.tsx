@@ -1,8 +1,9 @@
 import {useCallback,useEffect,useMemo,useRef,useState} from "react";
-import {ArrowLeft,ArrowRight,BookOpen,CheckCircle2,Crown,Flame,RotateCcw,ShieldCheck,Trophy} from "lucide-react";
+import {ArrowLeft,ArrowRight,BookOpen,CheckCircle2,Crown,Flame,Heart,RotateCcw,ShieldCheck,Trophy} from "lucide-react";
 import {NativeHistoricalContext} from "./NativeHistoricalContext";
 import {historicalPlan,historicalChapters} from "../domain/historical-plan";
 import {createNextGamePlan} from "../domain/game-plan-next";
+import {CLOCK_RULES} from "../domain/journey-clock-next";
 import {JourneyHome} from "./JourneyHome";
 import {JourneyTimer,parseJourneyTime,useJourneyNow,useRefreshAtJourneyTime,type JourneyTiming} from "./JourneyTimer";
 import type {BibleProjectResource} from "../domain/bibleproject";
@@ -27,10 +28,12 @@ export function JourneyV2Panel({userId,onState,onVideo,onStudyUnlocked}:Props){
  const [receipt,setReceipt]=useState<ReadingReceipt|null>(null);
  const receiptTitle=useRef<HTMLHeadingElement>(null);
  const submittingReading=useRef(false);
+ const restarting=useRef(false);
  useEffect(()=>{if(receipt)receiptTitle.current?.focus({preventScroll:true})},[receipt]);
  const [game,setGame]=useState<JourneyV2State|null>(null);
  const [chapters,setChapters]=useState<JourneyV2Chapter[]>([]);
  const [checked,setChecked]=useState<string[]>([]);
+ const [checkedScope,setCheckedScope]=useState<string|null>(null);
  const [selected,setSelected]=useState<string|null>(null);
  const [loading,setLoading]=useState(true),[busy,setBusy]=useState(false);
  const [error,setError]=useState(""),[accept,setAccept]=useState(false);
@@ -49,14 +52,14 @@ export function JourneyV2Panel({userId,onState,onVideo,onStudyUnlocked}:Props){
      getJourneyV2Chapters(next.plan_length,next.stage,next.run_id),
      getJourneyV2Checks(next.run_id,next.stage)
     ]);
-    setChapters(stageChapters);setChecked(confirmed);
+    setChapters(stageChapters);setChecked(confirmed);setCheckedScope(next.run_id+":"+next.stage);
     setSelected(prev=>next.plan_key!=="historica-2027-v1"&&stageChapters.some(c=>c.chapter_id===prev&&!confirmed.includes(c.chapter_id))
      ?prev:stageChapters.find(c=>!confirmed.includes(c.chapter_id))?.chapter_id??null);
-   }else{setChapters([]);setChecked([]);setSelected(null)}
+   }else{setChapters([]);setChecked([]);setCheckedScope(null);setSelected(null)}
   }catch(e){setError(e instanceof Error?e.message:"Não foi possível consultar a Jornada V2.")}
   finally{setLoading(false)}
  },[update]);
- useEffect(()=>{setGame(null);setChapters([]);setChecked([]);setAccept(false);setReceipt(null);setLoading(true);void refresh()},[userId,refresh]);
+ useEffect(()=>{setGame(null);setChapters([]);setChecked([]);setCheckedScope(null);setAccept(false);setReceipt(null);setLoading(true);void refresh()},[userId,refresh]);
  useEffect(()=>{
   if(!game||game.status!=="active")return;
   const visible=()=>{if(document.visibilityState==='visible')void refresh()};
@@ -79,6 +82,10 @@ export function JourneyV2Panel({userId,onState,onVideo,onStudyUnlocked}:Props){
  const newStage=game?.status==="active"&&game.stage===null;
  const mapStage=canNext?(game?.stage??0)+1:game?.stage??1;
  const todayChapters=overviewPlan[mapStage-1]?.chapters??[];
+ const todayChecked=game?(canNext||newStage?[]:checkedScope===game.run_id+":"+mapStage?checked:undefined):[];
+ const todayConfirmed=todayChecked===undefined?undefined:todayChapters.filter(ch=>todayChecked.includes(ch.id)).length;
+ const lives=game?.remaining_lives_this_month;
+ const validLives=typeof lives==="number"&&Number.isInteger(lives)&&lives>=0&&lives<=CLOCK_RULES.monthlyLives;
  const normal=parseJourneyTime(game?.normal_deadline_at);
  const grace=parseJourneyTime(game?.grace_deadline_at);
  const activeReading=game?.status==="active"&&!stageFinished&&!newStage;
@@ -100,6 +107,12 @@ export function JourneyV2Panel({userId,onState,onVideo,onStudyUnlocked}:Props){
   catch(e){setError(e instanceof Error?e.message:"Não foi possível confirmar no servidor.")}
   finally{setBusy(false)}
  };
+ const restart=()=>{
+  if(!game||game.status==="active"||busy||restarting.current)return;
+  restarting.current=true;
+  void process(async()=>{const next=await startJourneyV2(selectedPlan);setReaderOpened(false);return next}).finally(()=>{restarting.current=false});
+ };
+ const failedRestart=game?.status==="failed"?{label:"Recomeçar em Gênesis 1",onClick:restart,disabled:busy,detail:"Seu XP acumulado, recorde e conquistas continuam no Perfil."}:undefined;
  const begin=()=>{if(!accept||busy)return;void process(()=>startJourneyV2(selectedPlan,true))};
  const next=()=>{
   if(!game||busy)return;
@@ -155,15 +168,14 @@ export function JourneyV2Panel({userId,onState,onVideo,onStudyUnlocked}:Props){
  }
  if(loading)return <section className="game-panel" aria-live="polite"><p className="muted">Carregando Jornada V2 protegida...</p></section>;
  return <section className={`game-panel journey-v2 journey-viewport${readerOpened?' is-reading':''}`} aria-label={historic?"Jornada Histórica da Bíblia":"Jornada Bíblica V2"}>
-  {!readerOpened&&game&&<div className="journey-mini-status" aria-label="Estado da jornada"><span aria-label={`${confirmedCount} de ${todayChapters.length} capítulos confirmados`}>📖 {confirmedCount}/{todayChapters.length}</span><span aria-label={`${game.remaining_lives_this_month} vidas`}>♥ {game.remaining_lives_this_month}</span>{stageFinished&&<span>✓ {canNext?'Liberada':'Concluída'}</span>}</div>}
-  {!readerOpened&&<><JourneyHome contextAction={historic||historicalSoloEnabled?<NativeHistoricalContext key={mapStage} day={historic?mapStage:undefined}/>:undefined} timedRules onStudyUnlocked={onStudyUnlocked} onVideo={onVideo} stage={mapStage} completedStages={game?.completed_stages??0} chapters={chapters} plan={overviewPlan} onRead={()=>{setReaderOpened(true);if(newStage)void process(()=>activateJourneyV2(game!.run_id,1));else if(canNext)next()}} readingAvailable={!game||(game.status==="active"&&(!stageFinished||canNext)&&!expired)} timing={timing} completedMessage={game?.status==="failed"?"Tentativa encerrada. Inicie uma nova jornada.":game?.status==="completed"?"Você concluiu a Bíblia!":canNext?"Próxima etapa liberada.":expired?"O prazo terminou. Estamos consultando sua jornada.":"Etapa concluída."}/>
-</>}
-  {readerOpened&&<div className="journey-reading-bar">
-   <button type="button" className="secondary-cta journey-reading-back" aria-label="Voltar à jornada" onClick={()=>setReaderOpened(false)}><ArrowLeft size={18} aria-hidden="true"/> <span>Voltar à jornada</span></button>
-   {timing&&<JourneyTimer timing={timing} compact/>}
+  {!readerOpened&&game&&<div className="journey-mini-status" aria-label="Estado da jornada">
+   <span aria-label={todayConfirmed===undefined?"Consultando capítulos":`${todayConfirmed} de ${todayChapters.length} capítulos confirmados`}><BookOpen size={16} aria-hidden="true"/> {todayConfirmed??"—"}/{todayChapters.length}</span>
+   <span className="journey-life-status" aria-label={validLives?`${lives} de ${CLOCK_RULES.monthlyLives} vidas disponíveis no mês`:"Saldo de vidas indisponível"}>
+    {validLives&&<span className="journey-life-icons" aria-hidden="true">{Array.from({length:CLOCK_RULES.monthlyLives},(_,i)=><Heart key={i} size={14} fill={i<lives?"currentColor":"none"} className={i<lives?"life-available":"life-used"}/>)}</span>}
+    {validLives?`${lives}/${CLOCK_RULES.monthlyLives}`:"—"} vidas
+   </span>
+   {game.status==="failed"?<span>Tentativa encerrada</span>:game.status==="completed"?<span>Bíblia completa</span>:stageFinished&&<span>{canNext?"Liberada":"Concluída"}</span>}
   </div>}
-  {readerOpened&&expired&&<p role="status">O prazo terminou. Estamos consultando sua jornada.</p>}
-  {error&&<p role="alert" className="feedback-message">{error}</p>}
   {canChooseLeapPlan&&(!game||game.status!=="active")&&
    <fieldset className="v2-consent" aria-label="Escolher a duração do plano">
     <legend>Plano disponível no início do ano bissexto</legend>
@@ -173,6 +185,15 @@ export function JourneyV2Panel({userId,onState,onVideo,onStudyUnlocked}:Props){
       onChange={()=>setStartPlanLength(366)}/> Calendário bissexto — 366 etapas</label>
     <small>A opção de 366 etapas só pode ser iniciada em 1º de janeiro de um ano bissexto. O servidor valida essa data.</small>
    </fieldset>}
+  {!readerOpened&&error&&<p role="alert" className="feedback-message">{error}</p>}
+  {!readerOpened&&<><JourneyHome confirmedChapterIds={todayChecked} terminalAction={failedRestart} contextAction={historic||historicalSoloEnabled?<NativeHistoricalContext key={mapStage} day={historic?mapStage:undefined}/>:undefined} timedRules onStudyUnlocked={onStudyUnlocked} onVideo={onVideo} stage={mapStage} completedStages={game?.completed_stages??0} chapters={chapters} plan={overviewPlan} onRead={()=>{setReaderOpened(true);if(newStage)void process(()=>activateJourneyV2(game!.run_id,1));else if(canNext)next()}} readingAvailable={!game||(game.status==="active"&&(!stageFinished||canNext)&&!expired)} timing={timing} completedMessage={game?.status==="failed"?"Tentativa encerrada. Inicie uma nova jornada.":game?.status==="completed"?"Você concluiu a Bíblia!":canNext?"Próxima etapa liberada.":expired?"O prazo terminou. Estamos consultando sua jornada.":"Etapa concluída."}/>
+</>}
+  {readerOpened&&<div className="journey-reading-bar">
+   <button type="button" className="secondary-cta journey-reading-back" aria-label="Voltar à jornada" onClick={()=>setReaderOpened(false)}><ArrowLeft size={18} aria-hidden="true"/> <span>Voltar à jornada</span></button>
+   {timing&&<JourneyTimer timing={timing} compact/>}
+  </div>}
+  {readerOpened&&expired&&<p role="status">O prazo terminou. Estamos consultando sua jornada.</p>}
+  {readerOpened&&error&&<p role="alert" className="feedback-message">{error}</p>}
   {readerOpened&&!game&&<div id="journey-current-reading" className="v2-start" aria-label="Iniciar Jornada V2">
    <h2><BookOpen size={23}/> {historicalSoloEnabled?"Começar a Jornada Histórica":"Começar em Gênesis"}</h2>
    <p>O plano contém {selectedPlan} etapas e os 1.189 capítulos da Bíblia. A primeira etapa só começa quando você clicar em ativar.</p>
@@ -180,16 +201,16 @@ export function JourneyV2Panel({userId,onState,onVideo,onStudyUnlocked}:Props){
    <label className="v2-consent"><input type="checkbox" checked={accept} onChange={e=>setAccept(e.target.checked)}/> Entendo que esta tentativa começa no Dia 1. Se houver uma tentativa anterior, ela fica arquivada com seu XP e histórico.</label>
    <button className="primary-cta" disabled={!accept||busy} type="button" onClick={begin}>COMEÇAR NOVA JORNADA</button>
   </div>}
-  {game?.status==="failed"&&<div id="journey-current-reading" className="v2-start" role="status">
+  {readerOpened&&game?.status==="failed"&&<div id="journey-current-reading" className="v2-start" role="status">
    <h2>Essa tentativa terminou.</h2>
    <p>O relógio e as vidas se esgotaram. O seu recorde continua guardado como uma marca a superar.</p>
-   <button type="button" className="primary-cta" disabled={busy} onClick={()=>void process(()=>startJourneyV2(selectedPlan))}><RotateCcw size={18}/> RECOMEÇAR EM GÊNESIS 1</button>
+   <button type="button" className="primary-cta" disabled={busy} onClick={restart}><RotateCcw size={18}/> RECOMEÇAR EM GÊNESIS 1</button>
   </div>}
   {game?.status==="completed"&&<div id="journey-current-reading" className="v2-start" role="status">
    <h2><Crown size={27}/> Bíblia completa!</h2>
    <p>Você concluiu todas as etapas e leu os 1.189 capítulos. O próximo ciclo começará no Dia 1. Seu XP acumulado e sua conquista continuam no Perfil.</p>
    {game.cycle_award&&<p><strong>Coroa {game.cycle_award.cycle_number}</strong> · bônus +{game.cycle_award.bonus_xp.toLocaleString("pt-BR")} XP{game.cycle_award.perfect_constancy?" · Constância perfeita":""}</p>}
-   <button type="button" className="primary-cta" disabled={busy} onClick={()=>void process(()=>startJourneyV2(selectedPlan))}><RotateCcw size={18}/> INICIAR PRÓXIMA BÍBLIA</button>
+   <button type="button" className="primary-cta" disabled={busy} onClick={restart}><RotateCcw size={18}/> INICIAR PRÓXIMA BÍBLIA</button>
   </div>}
   {readerOpened&&game?.status==="active"&&<div className="v2-current" id="journey-current-reading">
    {newStage?<div className="v2-start">

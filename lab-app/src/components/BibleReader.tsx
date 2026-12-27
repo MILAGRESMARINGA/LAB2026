@@ -8,6 +8,7 @@ import {BookOpen,CheckCircle2,ChevronDown,ListChecks,MoreHorizontal,Minus,Plus,R
 import {readBibleChapter,listBibleEditions,readBibleSpeechSpans,splitVerseSpeech,DEFAULT_EDITION,FALLBACK_BIBLE_EDITIONS,OPEN_PORTUGUESE_EDITION,type BibleEdition,type JesusSpeechSpan,type BibleChapter} from "../features/bible";
 import {BookIntroduction} from "./BookIntroduction";
 import {BiblicalContextPanel} from "./BiblicalContextPanel";
+import {culturalReferenceStartVerse,type CulturalReference} from "../domain/biblical-cultural-context";
 import {VerseStudy,type VerseStudySection} from "./VerseStudy";
 import {loadVerseCollection,toggleSavedVerses} from "../features/verse-collection";
 import {getBibleProjectVideoForChapter,type BibleProjectResource} from "../domain/bibleproject";
@@ -92,7 +93,7 @@ function useChapterVoice(chapter:BibleChapter|null){
  return {controls,stop};
 }
 
-export function BibleReader({chapterId,libraryActions,onConfirm,onOpen,busy=false,highlightVerse,onVideo,journeyMode=false}:{chapterId:string;libraryActions?:React.ReactNode;onConfirm?:()=>void;onOpen?:(chapterId:string)=>Promise<unknown>;busy?:boolean;highlightVerse?:number|null;onVideo?:(resource:BibleProjectResource,book:string)=>void;journeyMode?:boolean}){
+export function BibleReader({chapterId,libraryActions,onConfirm,onOpen,busy=false,highlightVerse,onVideo,journeyMode=false,referenceScope,onReferenceChapter,focusReference=false}:{chapterId:string;libraryActions?:React.ReactNode;onConfirm?:()=>void;onOpen?:(chapterId:string)=>Promise<unknown>;busy?:boolean;highlightVerse?:number|null;onVideo?:(resource:BibleProjectResource,book:string)=>void;journeyMode?:boolean;referenceScope?:ReadonlySet<string>;onReferenceChapter?:(chapterId:string,verse:number|null)=>void;focusReference?:boolean;}){
  const settings=useRef<HTMLDialogElement>(null);
  const [videoDismissed,setVideoDismissed]=useState(false);
  const [editions,setEditions]=useState<readonly BibleEdition[]>(FALLBACK_BIBLE_EDITIONS);
@@ -148,6 +149,7 @@ export function BibleReader({chapterId,libraryActions,onConfirm,onOpen,busy=fals
  const [readToEnd,setReadToEnd]=useState(false);
  const [reload,setReload]=useState(0);
  const scrollRef=useRef<HTMLDivElement>(null);
+ const focusedReference=useRef<string|null>(null);
  const onOpenRef=useRef(onOpen);
  onOpenRef.current=onOpen;
  useEffect(()=>{
@@ -174,12 +176,33 @@ export function BibleReader({chapterId,libraryActions,onConfirm,onOpen,busy=fals
   const resize=new ResizeObserver(fit);resize.observe(el);
   return()=>resize.disconnect();
  },[chapter]);
+ const focusReadingReference=(verse:number|null)=>{
+  const container=scrollRef.current;
+  const target=verse?container?.querySelector<HTMLElement>(`[data-verse-number="${verse}"]`):null;
+  if(target){target.tabIndex=-1;target.focus({preventScroll:true});target.scrollIntoView?.({behavior:"auto",block:"center"})}
+  else{container?.focus({preventScroll:true});container?.scrollIntoView?.({behavior:"auto",block:"start"})}
+ };
  useEffect(()=>{
-  if(!chapter||!highlightVerse)return;
+  if(!focusReference)focusedReference.current=null;
+  if(!chapter||(!highlightVerse&&!focusReference))return;
+  if(focusReference&&!journeyMode){
+   const referenceKey=`${chapterId}:${highlightVerse??''}`;
+   if(focusedReference.current!==referenceKey){focusedReference.current=referenceKey;focusReadingReference(highlightVerse??null)}
+   return;
+  }
   const container=scrollRef.current;
   const target=container?.querySelector(`[data-verse-number="${highlightVerse}"]`);
-  if(target instanceof HTMLElement)target.scrollIntoView({behavior:"smooth",block:"center"});
- },[chapter,highlightVerse]);
+  if(target instanceof HTMLElement)target.scrollIntoView?.({behavior:"smooth",block:"center"});
+ },[chapter,chapterId,highlightVerse,focusReference,journeyMode]);
+ const canOpenContextReference=(reference:CulturalReference)=>!journeyMode&&!!referenceScope?.has(reference.chapterId)&&!!onReferenceChapter;
+ const openContextReference=(reference:CulturalReference)=>{
+  if(!canOpenContextReference(reference))return;
+  const verse=culturalReferenceStartVerse(reference);
+  if(reference.chapterId!==chapterId){voice.stop();onReferenceChapter?.(reference.chapterId,verse);return}
+  // Repeated clicks on a reference to the current chapter are never routed through
+  // chapter-start/sign-in handlers or confirmation logic.
+  focusReadingReference(verse);
+ };
  const observe=()=>{
   const el=scrollRef.current;
   if(el&&(el.scrollTop+el.clientHeight>=el.scrollHeight-65))setReadToEnd(true);
@@ -254,7 +277,9 @@ export function BibleReader({chapterId,libraryActions,onConfirm,onOpen,busy=fals
    </button>}
   </div>}
   {studyNotice&&<p role="status" className="reader-study-notice">{studyNotice}</p>}
-  {!journeyMode&&!libraryActions&&chapter.chapter_number===1&&<BookIntroduction book={chapter.book_name} onVideo={onVideo?(resource,book)=>{voice.stop();onVideo(resource,book)}:undefined}/>}<div id="bible-chapter-text" lang={edition==="KJV"?"en-US":"pt-BR"} className="bible-verse-scroll" tabIndex={0} ref={scrollRef} onScroll={observe} style={{fontSize:(fontSize/18)+"rem"}} aria-label={"Texto de "+chapter.book_name+" capítulo "+chapter.chapter_number}>
+  {!journeyMode&&!libraryActions&&chapter.chapter_number===1&&<BookIntroduction book={chapter.book_name} onVideo={onVideo?(resource,book)=>{voice.stop();onVideo(resource,book)}:undefined}/>}
+  {!journeyMode&&<BiblicalContextPanel key={chapterId} chapterId={chapterId} compact includeBookSummary={!!libraryActions||chapter.chapter_number!==1} navigation={referenceScope&&onReferenceChapter?{canOpen:canOpenContextReference,open:openContextReference}:undefined}/>}
+  <div id="bible-chapter-text" lang={edition==="KJV"?"en-US":"pt-BR"} className="bible-verse-scroll" tabIndex={0} ref={scrollRef} onScroll={observe} style={{fontSize:(fontSize/18)+"rem"}} aria-label={"Texto de "+chapter.book_name+" capítulo "+chapter.chapter_number}>
    {!journeyMode&&<h2>{chapter.book_name} {chapter.chapter_number}</h2>}
    {chapter.verses.map((verse,index)=>{
     const second=compared?.verses.find(item=>item.number===verse.number);
@@ -290,7 +315,6 @@ export function BibleReader({chapterId,libraryActions,onConfirm,onOpen,busy=fals
   {verseStudy&&studyVerses.length>0&&<VerseStudy key={`${chapterId}:${edition}`} chapterId={chapterId} edition={edition} verses={studyVerses}
    initialSection={verseStudy.section} onClose={()=>setVerseStudy(null)}/>}
   {libraryActions&&<details><summary>Coleção</summary>{savedHere.length?<div className="reader-selection-actions">{savedHere.map(number=><button key={number} onClick={()=>openVerseStudy([number],"exegesis")}>Versículo {number}</button>)}</div>:<p>Nenhum versículo salvo neste capítulo.</p>}</details>}
-  {!journeyMode&&<BiblicalContextPanel chapterId={chapterId}/>}
   {!journeyMode&&edition!==OPEN_PORTUGUESE_EDITION&&<p className="reader-attribution">{editions.find(item=>item.code===edition)?.license_label}</p>}
   {!journeyMode&&<p className="reader-attribution">Falas de Jesus em vermelho conforme revisão editorial de cada tradução. A ausência de destaque não indica ausência de fala.</p>}
   </>}

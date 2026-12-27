@@ -1,5 +1,5 @@
 import {useId,useState,type ComponentPropsWithoutRef,type ReactNode} from "react";
-import {BookOpen,Check,CheckCircle2,ChevronDown,LockKeyhole} from "lucide-react";
+import {BookOpen,Check,CheckCircle2,ChevronDown,LockKeyhole,RotateCcw,Circle} from "lucide-react";
 import type {GameDay} from "../domain/game-plan";
 import {weekWindow} from "../domain/journey-atlas";
 import {CLOCK_RULES} from "../domain/journey-clock-next";
@@ -8,6 +8,7 @@ import {literaryBlockFor} from "../domain/literary-blocks";
 import {JourneyTimer,type JourneyTiming} from "./JourneyTimer";
 import "./vertical-trail.css";
 
+export type JourneyTerminalAction={label:string;onClick:()=>void;disabled?:boolean;detail?:string};
 type Props={
  plan:ReadonlyArray<GameDay>;
  stage:number;
@@ -22,6 +23,8 @@ type Props={
  timedRules?:boolean;
  readLabel?:string;
  contextAction?:ReactNode;
+ confirmedChapterIds?:readonly string[];
+ terminalAction?:JourneyTerminalAction;
 };
 
 function TrailButton(props:ComponentPropsWithoutRef<"button">){
@@ -41,7 +44,7 @@ function references(item:GameDay){
  return item.chapters.map(ch=>ch.book+" "+ch.chapter).join(" · ");
 }
 
-export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRead,onReread,completedMessage,timing,simple,preview,timedRules,readLabel,contextAction}:Props){
+export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRead,onReread,completedMessage,timing,simple,preview,timedRules,readLabel,contextAction,confirmedChapterIds,terminalAction}:Props){
  const [pastDay,setPastDay]=useState<number|null>(null);
  const pastDaySelect=useId();
  const current=plan[stage-1];
@@ -60,10 +63,20 @@ export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRea
    {contextAction?<div className="vt-context-heading"><span className="vt-eyebrow">Semana {week} · Dia {stage} de {plan.length}</span>{contextAction}</div>
     :<span className="vt-eyebrow">Semana {week} · Dia {stage} de {plan.length}</span>}
    <h2>Leitura de hoje</h2>
-   <p className="vt-references">{references(current)}</p>
+   {confirmedChapterIds===undefined?<p className="vt-references">{references(current)}</p>:
+    <ol className="vt-chapter-list" aria-label="Capítulos da etapa, na ordem de leitura">
+     {current.chapters.map(ch=>{
+      const confirmed=confirmedChapterIds.includes(ch.id);
+      return <li key={ch.id} data-confirmed={confirmed}><span>{ch.book} {ch.chapter}</span>
+       {confirmed?<CheckCircle2 aria-label="Confirmado" role="img"/>:<Circle aria-label="Pendente" role="img"/>}</li>
+     })}
+    </ol>}
    {canRead?<TrailButton className="vt-read" data-testid="trail-read" onClick={onRead}>
     <span className="vt-face"><BookOpen aria-hidden="true" size={23}/>{readLabel||"Ler agora"}</span>
    </TrailButton>:<p className="vt-notice" role="status">{complete?<CheckCircle2 aria-hidden="true"/>:<LockKeyhole aria-hidden="true"/>}{notice}</p>}
+   {terminalAction&&<><p className="vt-tip">{terminalAction.detail}</p><TrailButton className="vt-read" data-testid="trail-restart" disabled={terminalAction.disabled} onClick={terminalAction.onClick}>
+    <span className="vt-face"><RotateCcw aria-hidden="true" size={22}/>{terminalAction.label}</span>
+   </TrailButton></>}
    {canRead&&stage===1&&!timing&&<p className="vt-tip">{preview
     ?"Toque em Ler agora para testar sua primeira conquista."
     :timedRules?"O prazo começa ao ativar a leitura. Confirme cada capítulo ao terminar."
@@ -77,7 +90,13 @@ export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRea
      <li>Leia e confirme cada capítulo. A etapa termina quando todos estiverem confirmados.</li>
      <li>A próxima etapa abre quando for liberada. Quando houver uma contagem regressiva, ela aparece aqui.</li>
     </ol>
-    {timedRules&&<p>Você tem {CLOCK_RULES.normalHours} horas por etapa ativada e {CLOCK_RULES.graceHours} horas de carência com desconto no XP. Depois da carência, o jogo usa as vidas disponíveis. Você recebe {CLOCK_RULES.monthlyLives} por mês.</p>}
+    {timedRules&&<>
+     <p><strong>Prazos:</strong> {CLOCK_RULES.normalHours} horas por etapa ativada, mesmo com o app fechado. A próxima etapa exige o término da leitura e a liberação pelo servidor.</p>
+     <p><strong>Carência:</strong> mais {CLOCK_RULES.graceHours} horas com desconto único de 3 XP nas primeiras 3 horas ou 6 XP depois disso.</p>
+     <p><strong>Vidas:</strong> {CLOCK_RULES.monthlyLives} por mês. Depois da carência, cada vida disponível cobre mais {CLOCK_RULES.lifeExtensionHours} horas de atraso. Renovam na virada do mês, não acumulam e não renovam a proteção de atrasos anteriores.</p>
+     <p><strong>Reinício:</strong> se o prazo e a proteção se esgotarem, a tentativa termina. Recomece no Dia 1, com o XP da nova tentativa zerado; XP acumulado, recordes e conquistas históricas permanecem no Perfil.</p>
+     <p><strong>Releitura:</strong> etapas concluídas podem ser relidas sem receber XP novamente. Estudos e vídeos são opcionais.</p>
+    </>}
    </details>
   </div>
   {onReread&&chosenPastDay!==undefined&&<details className="vt-today vt-past">
@@ -106,7 +125,7 @@ export function VerticalTrail({plan,stage,completedStages,readingAvailable,onRea
       <h3>{dayTitle(item)}</h3>
       <p>{references(item)}</p>
       {reread&&<button type="button" className="vt-reread" onClick={reread}>Reler capítulos</button>}
-      {today&&done&&<p className="vt-notice"><CheckCircle2 size={18} aria-hidden="true"/>{notice}</p>}
+      {today&&done&&!terminalAction&&<p className="vt-notice"><CheckCircle2 size={18} aria-hidden="true"/>{notice}</p>}
      </div>
     </li>;
    })}

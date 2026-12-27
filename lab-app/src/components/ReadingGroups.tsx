@@ -8,6 +8,7 @@ import {currentCupInvite,finishCupInvite} from "../features/cup";
 import {readingCommunity,type ChurchStandings,type CommunityGroup,type GroupsHome,type GroupResult,type GroupStandings,type PendingGroupInvite,type WorkspaceGroup} from "../features/reading-community";
 import {ReaderPerformancePanel} from "./ReadingPerformance";
 import {GroupLeaderDashboard,GroupStatus} from "./GroupLeaderDashboard";
+import {GroupCohorts} from "./GroupCohorts";
 import {GroupPushControl,GroupReaders} from "./GroupReaders";
 import {percentage} from "../features/group-dashboard";
 import {CreateReadingGroup,groupKindLabel} from "./CreateReadingGroup";
@@ -283,6 +284,10 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingG
    <GroupStatus official={Boolean(group.official)} formed={group.formed}/>
   </header>
   <button type="button" className="cup-primary" onClick={onRead}><BookOpen aria-hidden="true"/>Ir para a leitura</button>
+  {group.is_member&&<details className="group-cohort-participant">
+   <summary>Turmas e acompanhamento do grupo</summary>
+   <GroupCohorts key={group.id} group={group}/>
+  </details>}
   <GroupReaders key={group.id} group={group.id} revision={revision}/>
   <GroupPushControl/>
   {error&&<p role="alert">{error}</p>}

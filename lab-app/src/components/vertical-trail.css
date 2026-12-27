@@ -260,3 +260,15 @@
 }
 .vertical-trail .vt-day-study:hover { text-decoration: underline; }
 .vertical-trail .vt-day-study:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+
+.vertical-trail .vt-chapter-list {
+ list-style:none;padding:0;margin:8px 0 0;display:grid;gap:3px;
+}
+.vertical-trail .vt-chapter-list li {
+ display:flex;justify-content:space-between;align-items:center;gap:8px;
+ border-bottom:1px solid color-mix(in srgb,var(--vt-muted) 25%,transparent);
+ padding:5px 0;color:var(--vt-ink);font-size:1.02em;
+}
+.game-app .vertical-trail .vt-chapter-list svg {width:18px;height:18px;color:var(--vt-muted)}
+.game-app .vertical-trail .vt-chapter-list li[data-confirmed=true] svg {color:var(--vt-lime)}
+.game-app .vertical-trail button.vt-read:disabled {opacity:.65;cursor:wait}

@@ -106,6 +106,14 @@ it("mostra cada grupo uma vez e libera convites, pedidos e configurações só d
  await click("Participantes");
  expect(element.textContent).toContain("Convidar pelo WhatsApp");
  expect(element.textContent).toContain("Pedidos pendentes");
+ await click("Turmas");
+ expect(element.querySelector('button[aria-pressed="true"]')?.textContent).toBe("Turmas");
+ expect(element.textContent).toContain("Criar turma (rascunho)");
+ expect(element.textContent).toContain("Acompanhamento do grupo");
+ expect(element.textContent).toContain("Guia da liderança e regras das turmas");
+ expect(element.textContent).not.toContain("Convidar pelo WhatsApp");
+ await click("Participantes");
+ expect(element.textContent).toContain("Convidar pelo WhatsApp");
  await act(async()=>element.querySelector<HTMLButtonElement>('button[aria-label="Configurações"]')?.click());
  expect(element.textContent).toContain("Hierarquia opcional");
  expect(element.textContent).not.toContain("Excluir grupo");
@@ -168,6 +176,12 @@ it("mostra leitura, pontuação e saída discreta para participante, sem gestão
  expect(element.textContent).toContain("Sair do grupo");
  expect(element.textContent).not.toContain("Configurações");
  expect(element.textContent).not.toContain("Convidar");
+ const cohorts=element.querySelector<HTMLDetailsElement>(".group-cohort-participant");
+ expect(cohorts?.open).toBe(false);
+ expect(cohorts?.querySelector("summary")?.textContent).toBe("Turmas e acompanhamento do grupo");
+ await act(()=>{cohorts!.open=true});
+ expect(cohorts?.textContent).toContain("Consultar turmas registradas");
+ expect(cohorts?.textContent).not.toContain("Criar turma (rascunho)");
  await click("Ir para a leitura");
  expect(workspaceProps.onRead).toHaveBeenCalledOnce();
 });

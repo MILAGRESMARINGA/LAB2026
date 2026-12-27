@@ -107,3 +107,29 @@
 .group-reading-notice svg {flex:none}
 .group-reading-notice p {margin:4px 0}
 .group-reading-notice button {min-height:44px}
+
+/* Cohorts reuse the group's original cards, actions and theme. */
+.group-area-nav:has(>button:nth-child(3)) {grid-template-columns:repeat(3,minmax(0,1fr))}
+.groups-workspace .group-area-nav:has(>button:nth-child(3)) button[aria-pressed=true] {background:var(--action);color:var(--action-ink)}
+.group-cohorts h2 svg {flex:none}
+.group-cohorts,.group-cohort-records,.group-cohort-record {display:grid;gap:12px;min-width:0}
+.group-cohort-record {padding-top:12px;border-top:1px solid var(--edge)}
+.group-cohort-record h3,.group-cohort-guide h3 {margin:0;font-size:1rem}
+.group-cohort-caption {font-size:.875rem;color:var(--subtle)}
+.groups-workspace .group-cohort-metrics {grid-template-columns:repeat(2,minmax(0,1fr))}
+.group-cohort-metrics>div:only-child {grid-column:1/-1}
+.group-cohort-guide ul,.group-cohort-guide ol {padding-inline-start:20px;margin:0;line-height:1.5}
+.group-cohort-guide li+li {margin-top:5px}
+.group-cohort-participant>summary,.group-cohort-guide>summary {font-weight:700}
+.group-cohort-participant>summary {padding:10px 12px}
+.group-cohort-participant[open]>.group-cohorts {margin-block-start:12px}
+@media(max-width:460px){
+ .group-area-nav:has(>button:nth-child(3)) button svg {display:none}
+ .groups-workspace .group-area-nav:has(>button:nth-child(3)) button {padding-inline:4px}
+}
+
+@media(max-width:380px){
+ .group-area-nav:has(>button:nth-child(3)) {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .group-area-nav:has(>button:nth-child(3)) button:nth-child(3) {grid-column:1/-1}
+ .game-app .group-cohorts h2 {font-size:1.2rem}
+}

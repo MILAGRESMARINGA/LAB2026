@@ -3,6 +3,7 @@ import React,{act} from 'react';
 import {createRoot} from 'react-dom/client';
 import {it,vi,expect} from 'vitest';
 import {NativeHistoricalContext} from '../src/components/NativeHistoricalContext';
+import {historicalChapters,historicalPlan} from '../src/domain/historical-plan';
 import {historicalReadingFlow,historicalBlocks} from '../src/components/historical-reading-flow';
 
 it('assigns exactly one successive block and distinct notes to all 365 days',()=>{
@@ -36,7 +37,13 @@ it('opens and closes only the relevant context and keeps the eight phases out of
    expect(dialog.open).toBe(false);
    await act(async()=>trigger.click());expect(dialog.open).toBe(true);
    expect(dialog.querySelector('h2')?.textContent).toBe(historicalReadingFlow(day)?.block.title);
-   expect(dialog.querySelector('select')).toBeNull();
+   expect(dialog.querySelector('.historical-block-select select')?.getAttribute('aria-label')).toBeNull();
+   const cultural=dialog.querySelector<HTMLDetailsElement>('.historical-culture')!;
+   expect(cultural.open).toBe(false);
+   const select=cultural.querySelector('select')!;
+   expect([...select.options].map(o=>o.value)).toEqual(historicalChapters(historicalPlan[day-1]).map(ch=>ch.id));
+   expect(dialog.querySelectorAll('select')).toHaveLength(1);
+   expect(cultural.textContent).toContain('Calendário bíblico, festas e colheitas');
    expect(dialog.querySelectorAll('h2')).toHaveLength(1);
    expect(dialog.textContent).toContain('Etapa '+day);
    expect(dialog.querySelector<HTMLDetailsElement>('details:last-of-type')?.open).toBe(false);

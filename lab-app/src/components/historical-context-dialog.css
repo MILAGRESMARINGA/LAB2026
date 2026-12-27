@@ -78,3 +78,7 @@
  width:100%; min-height:44px;color:var(--ink);background:var(--panel);border:1px solid var(--edge);
  border-radius:10px;padding:6px 8px;font:inherit;
 }
+.game-app .historical-culture details {margin:6px 0;border-top:1px solid var(--edge)}
+.game-app .historical-culture article {padding:7px 0;border-bottom:1px solid var(--edge)}
+.game-app .historical-culture h4 {margin:4px 0;font-size:.94rem}
+.game-app .historical-culture small {color:var(--subtle);overflow-wrap:anywhere}
