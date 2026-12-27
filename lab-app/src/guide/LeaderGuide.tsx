@@ -65,6 +65,6 @@ export function LeaderGuide(){
    </section>
    <aside className="leader-guide-care"><Heart size={23} aria-hidden="true"/><div><h2>A leitura vem primeiro.</h2><p>Pontos e indicadores ajudam a acompanhar a caminhada. Acolhimento, comunhão e perseverança na Palavra continuam sendo o propósito.</p></div></aside>
   </main>
-  <footer className="leader-guide-footer"><span><ShieldCheck size={17} aria-hidden="true"/>Guia público · sem acesso aos dados da sua conta</span><a href="/?tab=groups">Voltar ao LABGAME</a></footer>
+  <footer className="leader-guide-footer"><span><ShieldCheck size={17} aria-hidden="true"/>Guia público · sem acesso aos dados da sua conta</span><a href="/sobre">Créditos e fontes</a><a href="/?tab=groups">Voltar ao LABGAME</a></footer>
  </div>;
 }

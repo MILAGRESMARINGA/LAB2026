@@ -1,0 +1,1194 @@
+[
+  {
+    "book_id": 3,
+    "chapter_number": 9,
+    "study": {
+      "literary_context": {
+        "author": "Levítico integra o Pentateuco, tradicionalmente associado a Moisés; neste relato Moisés transmite as instruções do Senhor a Arão e à comunidade.",
+        "audience": "Israel reunido à entrada do Tabernáculo, especialmente sacerdotes e representantes do povo.",
+        "genre": "Narrativa cultual que registra o início do serviço sacerdotal, culminando em manifestação da glória divina.",
+        "setting": "Após sete dias de consagração descritos em Levítico 8, o oitavo dia inaugura o serviço de Arão. Os ritos retomam as ofertas regulamentadas nos capítulos 1–7."
+      },
+      "exegesis": {
+        "structure": "1–7: convocação, ofertas requeridas e promessa; 8–14: ofertas por Arão; 15–21: ofertas pelo povo; 22–24: bênçãos e manifestação da glória.",
+        "terms": [
+          {
+            "term": "Oitavo dia",
+            "explanation": "Designa o momento seguinte à semana de ordenação e não uma data universal de inauguração espiritual."
+          },
+          {
+            "term": "Propiciação",
+            "explanation": "A nota da ONBV em 9:7 apresenta “faça propiciação” como alternativa; no contexto, o sacerdote apresenta ofertas prescritas para tratar dos pecados e manter a comunhão da aliança."
+          },
+          {
+            "term": "Oferta de gratidão",
+            "explanation": "A ONBV também registra comunhão ou paz como traduções alternativas. Trata-se do sacrifício com porções apresentadas ao altar e outras destinadas segundo a legislação de Israel."
+          },
+          {
+            "term": "Glória",
+            "explanation": "Manifestação da presença majestosa do Senhor à comunidade, confirmada no final do relato pelo fogo que consome as ofertas."
+          }
+        ]
+      },
+      "theology": "A iniciativa do Senhor precede tanto a obediência do povo quanto a manifestação de sua glória. Arão precisa oferecer primeiro por si próprio, revelando a humanidade e a dependência dos sacerdotes. A leitura cristã, à luz de Hebreus, reconhece a singularidade de Jesus: ele não precisa de sacrifício por seus próprios pecados e oferece a si mesmo. O culto de Israel possui sentido próprio na história da aliança. Na perspectiva pentecostal arminiana, Deus concede graça, chama à resposta de fé e obediência e capacita pelo Espírito; a presença divina não é efeito mecânico de técnicas humanas. A alegria e a reverência podem coexistir, sem exigir uma manifestação sensível de cada pessoa.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 8,
+          "start": 31,
+          "end": 36,
+          "explanation": "O período de sete dias de consagração precede diretamente a convocação do oitavo dia."
+        },
+        {
+          "book_id": 11,
+          "chapter": 18,
+          "start": 36,
+          "end": 39,
+          "explanation": "No episódio do Carmelo, o fogo e a reação do povo também testemunham a ação soberana de Deus; a situação histórica é outra."
+        },
+        {
+          "book_id": 58,
+          "chapter": 7,
+          "start": 23,
+          "end": 28,
+          "explanation": "A condição dos sacerdotes mortais contrasta com o Filho, que não precisa oferecer por seus pecados e permanece para sempre."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 1,
+          "end": 2,
+          "explanation": "A resposta cristã às misericórdias de Deus é a entrega da vida em culto, não a repetição de ofertas animais."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural para aprofundar a abertura do serviço sacerdotal, as ofertas e a manifestação da glória no Tabernáculo."
+        }
+      ],
+      "reflection": "Antes de abençoar o povo, Arão apresenta ofertas por si próprio. Quem lidera necessita de graça tanto quanto aqueles a quem serve. A presença de Deus inspira alegria e reverência, sem justificar disputas de prestígio entre experiências religiosas.",
+      "tension": "Como esperar a atuação de Deus sem fazer da obediência uma moeda de troca? Como celebrar a presença do Senhor sem medir a fé pela intensidade de reações visíveis?",
+      "learning": "Levítico 9 apresenta a inauguração do serviço de Arão depois da consagração: ofertas por si e pelo povo, bênçãos e manifestação divina. O culto evidencia a iniciativa de Deus e a necessidade de expiação; a leitura cristã distingue a mediação definitiva de Jesus.",
+      "applications": [
+        "Identifique uma responsabilidade em que você precisa reconhecer suas próprias limitações antes de orientar outros.",
+        "Ore em comunidade sem exigir manifestações ou constranger quem expressa reverência de maneira diferente.",
+        "Releia Romanos 12:1–2 e escolha uma forma prática de servir em resposta à misericórdia divina."
+      ],
+      "prayer": "Senhor, reconhecemos tua santidade e nossa necessidade de graça. Por Jesus, orienta-nos no serviço humilde e responsável. Pelo Espírito, ensina-nos a adorar com fé, alegria e reverência, sem manipular pessoas ou pretender controlar tua presença. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "3:9",
+        "edition": "ONBV",
+        "thesis": "O início do serviço sacerdotal de Israel evidencia a necessidade de expiação e a obediência à iniciativa do Senhor, cuja glória é manifestada soberanamente à comunidade.",
+        "summary": "No oitavo dia, Moisés convoca os sacerdotes e líderes de Israel, prescreve ofertas e anuncia a manifestação do Senhor. Arão apresenta as ofertas por si e pelo povo, abençoa a comunidade e entra com Moisés no Tabernáculo. A glória é vista quando os dois saem, e fogo vindo da presença do Senhor consome as ofertas no altar; o povo se alegra e se prostra.",
+        "reading_method": "Leia Levítico 8:31–36 para localizar o oitavo dia. Observe a diferença entre ofertas de Arão e do povo e o modo como a narrativa cumpre as instruções anteriores. Compare a necessidade de expiação do sacerdote com Hebreus 7:23–28, distinguindo os contextos.",
+        "movements": [
+          {
+            "title": "Convocação e promessa",
+            "start": 1,
+            "end": 7,
+            "explanation": "Moisés transmite a ordem divina de apresentar ofertas e anuncia a manifestação do Senhor."
+          },
+          {
+            "title": "Ofertas por Arão",
+            "start": 8,
+            "end": 14,
+            "explanation": "O próprio sacerdote apresenta a oferta pelo pecado e o holocausto, auxiliado pelos filhos."
+          },
+          {
+            "title": "Ofertas pelo povo",
+            "start": 15,
+            "end": 21,
+            "explanation": "Arão apresenta as ofertas pelo pecado, queimada, cereais e paz conforme as prescrições."
+          },
+          {
+            "title": "Bênçãos e glória",
+            "start": 22,
+            "end": 24,
+            "explanation": "O povo recebe a bênção e testemunha a ação do Senhor, respondendo com alegria e prostração."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "O oitavo dia retoma a sequência de consagração do capítulo 8."
+          },
+          {
+            "verse": 7,
+            "insight": "O sacerdote oferece primeiro por si antes de apresentar as ofertas pelo povo."
+          },
+          {
+            "verse": 17,
+            "insight": "A cerimônia inaugural ocorre além da oferta habitual da manhã."
+          },
+          {
+            "verse": 24,
+            "insight": "A origem do fogo é atribuída ao Senhor; o povo reage tanto com alegria quanto com prostração."
+          }
+        ],
+        "biblical_theology": "O oitavo dia dá continuidade à preparação sacerdotal em Levítico 8. A necessidade de expiação por Arão evidencia a diferença entre esses sacerdotes e a mediação definitiva do Filho em Hebreus 7. O fogo narrado aqui e no Carmelo aponta para ações específicas de Deus em Israel, não para uma técnica de culto. Romanos 12 convida os cristãos a oferecer a própria vida em resposta às misericórdias do Senhor, preservando a diferença entre aquele sistema cultual e a prática cristã.",
+        "doctrines": [
+          {
+            "title": "Iniciativa divina",
+            "verse": 6,
+            "teaching": "A promessa da manifestação dirige a obediência da comunidade: Deus toma a iniciativa e determina o contexto da cerimônia.",
+            "limit": "Não fazer da obediência uma técnica para exigir revelações, curas ou prosperidade."
+          },
+          {
+            "title": "Mediação",
+            "verse": 7,
+            "teaching": "A necessidade de ofertas por Arão impede identificar o sacerdote com alguém isento de pecado. Jesus oferece a si mesmo e não precisa de expiação por si.",
+            "limit": "Um ofício religioso não confere superioridade moral nem imunidade à responsabilização."
+          },
+          {
+            "title": "Adoração",
+            "verse": 24,
+            "teaching": "A reação popular reúne júbilo e reverência à ação de Deus, oferecendo um testemunho da grandeza do Senhor.",
+            "limit": "Não determinar a autenticidade da fé ou do Espírito apenas pelo volume de voz, postura ou intensidade emocional."
+          }
+        ],
+        "interpretive_care": "O relato pertence à inauguração do sacerdócio de Israel. Não reproduzir sacrifícios de animais, manipular fogo ou sangue nem pretender instituir um novo sacerdócio levítico na igreja. A promessa dos versos 4 e 6 é dirigida à comunidade naquele momento narrativo. A teologia pentecostal reconhece a liberdade do Espírito, sem vincular sua atuação a sinais físicos obrigatórios ou ao desempenho de líderes. Evite interpretações antijudaicas e não confunda a ausência de experiência sensível com falta de fé.",
+        "questions": [
+          "Por que é importante que Arão apresente ofertas por si antes das ofertas pelo povo?",
+          "Como o capítulo distingue a obediência humana da manifestação soberana de Deus?",
+          "O que a reação do povo no verso 24 ensina sobre alegria e reverência sem impor uma forma única de expressão?"
+        ],
+        "exercise": "Faça duas listas com as ofertas dos versos 8–14 e 15–21. Anote a diferença de destinatários, compare com Hebreus 7:23–28 e descreva uma atitude cristã de serviço coerente com Romanos 12:1–2.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Moisés convoca Arão, seus filhos e as autoridades no oitavo dia.",
+            "interpretation": "O início do serviço segue o período de ordenação, envolvendo sacerdotes e representantes da comunidade.",
+            "limit": "Não atribuir ao oitavo dia poder espiritual inerente."
+          },
+          {
+            "verse": 2,
+            "observation": "Arão deve trazer um bezerro pelo pecado e um carneiro para o holocausto, sem defeito.",
+            "interpretation": "A preparação do sacerdote inclui ofertas distintas, reafirmando a necessidade de expiação e dedicação.",
+            "limit": "A perfeição requerida dos animais não é critério de valor das pessoas."
+          },
+          {
+            "verse": 3,
+            "observation": "O povo deve selecionar um bode pelo pecado e dois animais jovens para a oferta queimada.",
+            "interpretation": "Os ritos do povo são específicos e não confundidos com as ofertas pessoais de Arão.",
+            "limit": "Não exigir animais como condição de perdão cristão."
+          },
+          {
+            "verse": 4,
+            "observation": "A instrução inclui ofertas de gratidão e menciona cereais preparados com azeite, junto à promessa de manifestação.",
+            "interpretation": "A comunidade é convocada a apresentar ofertas conforme a ordem divina, na expectativa daquele acontecimento.",
+            "limit": "Não transformar a promessa específica em garantia de sinais em qualquer reunião."
+          },
+          {
+            "verse": 5,
+            "observation": "A comunidade se reúne à entrada do Tabernáculo com as ofertas solicitadas.",
+            "interpretation": "As prescrições tornam-se ações públicas de culto da aliança.",
+            "limit": "Reunião comunitária não pressupõe exposição da intimidade de participantes."
+          },
+          {
+            "verse": 6,
+            "observation": "Moisés dirige o povo à obediência e anuncia a aparição da glória divina.",
+            "interpretation": "O narrador situa a manifestação na iniciativa e promessa de Deus, mediadas pela instrução de Moisés.",
+            "limit": "Não tratar a obediência como mérito que obriga Deus a agir."
+          },
+          {
+            "verse": 7,
+            "observation": "Arão recebe ordem de oferecer primeiro por si, depois pelo povo.",
+            "interpretation": "A necessidade pessoal do sacerdote é expressa antes da responsabilidade mediadora; a nota da ONBV registra uma variante referente à família.",
+            "limit": "Não especular além da variante nem usar a função para declarar o líder isento de culpa."
+          },
+          {
+            "verse": 8,
+            "observation": "Arão aproxima-se do altar e apresenta o bezerro pelo próprio pecado.",
+            "interpretation": "A primeira ação do sacerdote corresponde à exigência do verso anterior.",
+            "limit": "Não transpor o rito para a ordenação cristã."
+          },
+          {
+            "verse": 9,
+            "observation": "Seus filhos entregam o sangue, que Arão aplica às pontas e à base do altar.",
+            "interpretation": "O gesto realiza uma prescrição cultual de expiação na história de Israel.",
+            "limit": "Não atribuir poderes mágicos a sangue ou objetos."
+          },
+          {
+            "verse": 10,
+            "observation": "Arão queima as porções especificadas da oferta pelo pecado.",
+            "interpretation": "A execução conforme a ordem comunicada a Moisés une o rito inaugural às instruções anteriores.",
+            "limit": "Não atribuir significados secretos a cada órgão sem indicação textual."
+          },
+          {
+            "verse": 11,
+            "observation": "Carne e couro são queimados fora do acampamento.",
+            "interpretation": "O destino dos restos distingue esta oferta das porções reservadas ao altar.",
+            "limit": "Não fazer da localização uma norma de exclusão de pessoas."
+          },
+          {
+            "verse": 12,
+            "observation": "Arão apresenta a oferta queimada, enquanto seus filhos auxiliam com o sangue.",
+            "interpretation": "A oferta seguinte possui finalidade própria e implica cooperação sacerdotal.",
+            "limit": "Não reproduzir o procedimento como prática cristã."
+          },
+          {
+            "verse": 13,
+            "observation": "As partes do animal, inclusive a cabeça, são entregues e queimadas.",
+            "interpretation": "O relato enfatiza a integralidade da oferta queimada.",
+            "limit": "Não confundir dedicação espiritual com obrigação de autolesão ou perda de bens."
+          },
+          {
+            "verse": 14,
+            "observation": "Arão lava as vísceras e pernas e as oferece no altar.",
+            "interpretation": "A preparação específica completa as ações relativas à oferta queimada.",
+            "limit": "Não identificar limpeza ritual com superioridade moral."
+          },
+          {
+            "verse": 15,
+            "observation": "Arão apresenta o bode pelo pecado do povo como fizera por si.",
+            "interpretation": "A transição evidencia a responsabilidade representativa do sacerdote depois de tratar da própria culpa.",
+            "limit": "Não usar a mediação de Arão para reivindicar domínio sobre consciências."
+          },
+          {
+            "verse": 16,
+            "observation": "A oferta queimada pelo povo segue as instruções rituais.",
+            "interpretation": "A fidelidade ao mandamento é reafirmada sem introduzir uma nova categoria de sacrifício.",
+            "limit": "Não deduzir uma obrigatoriedade dos ritos levíticos na igreja."
+          },
+          {
+            "verse": 17,
+            "observation": "Um punhado da oferta de cereais é queimado além da oferta habitual da manhã.",
+            "interpretation": "A inauguração não elimina o culto regular, mas acrescenta a apresentação prescrita para a ocasião.",
+            "limit": "Não estabelecer contribuições financeiras adicionais obrigatórias com base nesse verso."
+          },
+          {
+            "verse": 18,
+            "observation": "O boi e o carneiro são apresentados como ofertas de paz pelo povo, com auxílio dos filhos.",
+            "interpretation": "A oferta expressa comunhão dentro da ordem cultual de Israel.",
+            "limit": "Não vender a promessa de paz espiritual mediante pagamentos."
+          },
+          {
+            "verse": 19,
+            "observation": "As porções de gordura e partes internas são separadas.",
+            "interpretation": "A enumeração prepara a apresentação das parcelas prescritas para o altar.",
+            "limit": "Não inventar correspondências simbólicas entre órgãos e emoções."
+          },
+          {
+            "verse": 20,
+            "observation": "As porções de gordura são postas sobre o peito e queimadas por Arão.",
+            "interpretation": "O verso descreve a disposição para apresentação; o verso seguinte distingue peito e coxa.",
+            "limit": "Não interpretar o consumo como queima indiscriminada de todas as porções da oferta."
+          },
+          {
+            "verse": 21,
+            "observation": "Arão apresenta peito e coxa direita com os gestos rituais determinados.",
+            "interpretation": "O movimento da apresentação obedece à instrução de Moisés e diferencia essas porções.",
+            "limit": "Não transformar o gesto em coreografia obrigatória para culto atual."
+          },
+          {
+            "verse": 22,
+            "observation": "Arão levanta as mãos, abençoa o povo e desce após oferecer os sacrifícios.",
+            "interpretation": "A sequência liga a conclusão das ofertas à bênção pública da comunidade.",
+            "limit": "A bênção não concede ao líder controle sobre a vida ou o destino dos demais."
+          },
+          {
+            "verse": 23,
+            "observation": "Moisés e Arão entram no Tabernáculo; ao saírem, abençoam o povo e a glória aparece.",
+            "interpretation": "A promessa anterior se cumpre diante da comunidade, sem detalhamento do ocorrido dentro da tenda.",
+            "limit": "Não inventar acontecimentos ocultos nem técnicas para reproduzir a manifestação."
+          },
+          {
+            "verse": 24,
+            "observation": "Fogo proveniente da presença do Senhor consome a oferta queimada e as gorduras; o povo se alegra e se prostra.",
+            "interpretation": "A resposta divina encerra a inauguração e provoca alegria e reverência, confirmando o anúncio de Moisés.",
+            "limit": "Não procurar produzir fogo literal, forçar reações físicas ou declarar ausência de fé em quem não as apresenta."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 3,
+    "chapter_number": 10,
+    "study": {
+      "literary_context": {
+        "author": "Levítico integra o Pentateuco, tradicionalmente associado a Moisés, mediador das instruções dadas ao povo na narrativa.",
+        "audience": "Israel e, particularmente, a família sacerdotal de Arão, cuja responsabilidade no santuário é explicitada neste capítulo.",
+        "genre": "Narrativa de crise no culto, intercalada com instruções sacerdotais e diálogo sobre a aplicação das prescrições.",
+        "setting": "Após a ordenação de Levítico 8 e o início do serviço em Levítico 9, o fogo da presença divina que consumira a oferta aparece novamente, desta vez em contexto de juízo."
+      },
+      "exegesis": {
+        "structure": "1–3: transgressão e juízo; 4–7: retirada dos mortos e disposições de luto; 8–11: sobriedade, discernimento e ensino; 12–15: porções sacerdotais; 16–20: questão da oferta pelo pecado e resposta de Arão.",
+        "terms": [
+          {
+            "term": "Fogo profano",
+            "explanation": "Expressão da ONBV para o fogo apresentado contra as instruções divinas. O texto identifica a desobediência, mas não fornece detalhes suficientes para reconstruir toda a motivação ou o procedimento."
+          },
+          {
+            "term": "Santidade",
+            "explanation": "Na declaração do versículo 3, Deus afirma sua santidade perante aqueles que dele se aproximam; o serviço sacerdotal não elimina a responsabilidade diante dele."
+          },
+          {
+            "term": "Puro e impuro",
+            "explanation": "Categorias de discernimento cultual da aliança de Israel. Não são automaticamente equivalentes a inocência ou culpa moral, nem medem dignidade humana."
+          },
+          {
+            "term": "Expiação",
+            "explanation": "Expressão alternativa da nota da ONBV em 10:17; está ligada à função da oferta pelo pecado e à responsabilidade dos sacerdotes perante o Senhor."
+          }
+        ]
+      },
+      "theology": "A santidade divina não pode ser subordinada às preferências humanas. O relato de Nadabe e Abiú é uma afirmação concreta de responsabilidade no início do sacerdócio israelita, não uma explicação geral de mortes e tragédias. A exigência de discernimento e ensino evidencia que o serviço sacerdotal tem finalidade comunitária. O diálogo final mostra que ouvir a pessoa enlutada não contradiz necessariamente a reverência pelas instruções divinas. Na leitura cristã clássica, a aproximação ao Deus santo repousa na mediação de Cristo; a graça que nos chama ao serviço não anula nossa resposta responsável. Em perspectiva pentecostal arminiana, o zelo pelo Espírito deve caminhar com discernimento bíblico, reverência, amor e prestação de contas, sem pretensões de controlar a ação divina.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 9,
+          "start": 22,
+          "end": 24,
+          "explanation": "A bênção e a manifestação da glória culminam no fogo que consome a oferta; o contraste narrativo prepara a crise de Levítico 10."
+        },
+        {
+          "book_id": 3,
+          "chapter": 6,
+          "start": 24,
+          "end": 30,
+          "explanation": "As prescrições sobre a oferta pelo pecado distinguem a carne que deve ser comida e a oferta cujo sangue entra no santuário; esclarecem a pergunta de Moisés no final do capítulo."
+        },
+        {
+          "book_id": 58,
+          "chapter": 12,
+          "start": 25,
+          "end": 29,
+          "explanation": "A exortação cristã à reverência diante de Deus associa o recebimento do reino à gratidão, sem reeditar o rito sacerdotal de Israel."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 9,
+          "end": 16,
+          "explanation": "O amor verdadeiro inclui solidariedade com quem chora, mostrando que o cuidado cristão não pode ser reduzido a regras externas de comportamento."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural para aprofundar o uso dos incensários, o luto e as responsabilidades sacerdotais no antigo Israel."
+        }
+      ],
+      "reflection": "A fidelidade a Deus não dispensa discernimento, humildade e escuta. Quando uma pessoa sofre, a comunidade deve evitar tanto a interpretação apressada de sua dor quanto o uso de normas religiosas para desconsiderá-la. O silêncio de Arão e sua resposta final convidam a ler o capítulo inteiro antes de formular aplicações.",
+      "tension": "Como preservar a reverência pela santidade de Deus e pelo ensino bíblico sem transformar a dor de alguém em motivo de acusação? Que diferença existe entre discernir uma prática religiosa e presumir as intenções de outra pessoa?",
+      "learning": "Levítico 10 narra a morte dos filhos de Arão após uma apresentação contrária às instruções, estabelece deveres de sobriedade, discernimento e ensino e conclui com Moisés acolhendo a explicação de Arão sobre a oferta. A leitura distingue a situação cultual específica de aplicações cristãs de responsabilidade e escuta.",
+      "applications": [
+        "Examine uma prática de culto ou ensino à luz das Escrituras em diálogo com uma comunidade madura, sem confundir preferências pessoais com mandamentos.",
+        "Ao acolher alguém enlutado, ofereça presença, espaço para lamentar e ajuda concreta, sem presumir causa espiritual para sua perda.",
+        "Identifique medidas práticas de responsabilidade e sobriedade para quem exerce liderança, evitando justificativas religiosas para condutas abusivas."
+      ],
+      "prayer": "Deus santo e misericordioso, ensina-nos a servir com reverência, discernimento e humildade. Que a graça de Cristo nos sustente e o Espírito nos capacite a amar, ensinar com fidelidade e escutar quem sofre, sem condenações precipitadas. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "3:10",
+        "edition": "ONBV",
+        "thesis": "A crise no início do sacerdócio mostra a seriedade da santidade e do discernimento, enquanto o desfecho situa a obediência no contexto concreto da perda de Arão.",
+        "summary": "Nadabe e Abiú apresentam fogo contra as instruções divinas e morrem perante o Senhor. Moisés comunica a declaração sobre santidade, providencia a retirada dos corpos e determina limites específicos ao luto dos sacerdotes ungidos. O Senhor então instrui Arão sobre sobriedade, discernimento e ensino. Após normas de alimentação sacerdotal, surge uma questão relativa ao bode da oferta pelo pecado. Arão responde à repreensão de Moisés lembrando a tragédia daquele dia; Moisés aceita sua explicação.",
+        "reading_method": "Compare o fogo de Levítico 9:24 com o de 10:2. Observe o que o narrador afirma e o que não esclarece sobre o ato dos dois filhos. Leia os versículos 16–20 em conjunto com as prescrições anteriores e preste atenção ao desfecho antes de aplicar o capítulo à igreja.",
+        "movements": [
+          {
+            "title": "Juízo e santidade",
+            "start": 1,
+            "end": 3,
+            "explanation": "O relato contrasta a ação não autorizada dos filhos de Arão com a santidade daquele diante de quem serviam."
+          },
+          {
+            "title": "Luto e dever cultual",
+            "start": 4,
+            "end": 7,
+            "explanation": "Os parentes retiram os mortos; disposições específicas regulam a permanência dos sacerdotes ungidos e permitem o lamento de Israel."
+          },
+          {
+            "title": "Discernimento e ensino",
+            "start": 8,
+            "end": 11,
+            "explanation": "Sobriedade, distinções cultuais e ensino ao povo são responsabilidades expressas na instrução dirigida a Arão."
+          },
+          {
+            "title": "Porções das ofertas",
+            "start": 12,
+            "end": 15,
+            "explanation": "Moisés distingue a porção muito sagrada da oferta de cereais e as partes das ofertas de paz compartilhadas pela família."
+          },
+          {
+            "title": "Escuta no conflito",
+            "start": 16,
+            "end": 20,
+            "explanation": "A contestação sobre a oferta queimada leva Arão a apresentar as circunstâncias do dia, e Moisés aceita a resposta."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A desobediência é especificada, mas não há descrição de embriaguez nem explicação completa de sua motivação."
+          },
+          {
+            "verse": 3,
+            "insight": "A declaração divina sobre santidade é seguida pelo silêncio de Arão, cuja emoção não é narrada."
+          },
+          {
+            "verse": 11,
+            "insight": "Ensinar as instruções ao povo acompanha a obrigação de distinguir categorias cultuais."
+          },
+          {
+            "verse": 20,
+            "insight": "Moisés aceita a explicação de Arão depois de ouvir sua resposta à repreensão."
+          }
+        ],
+        "biblical_theology": "O sacerdócio israelita carrega responsabilidades específicas perante a presença do Senhor. O contraste com Levítico 9 torna visível que a proximidade do santuário não torna ministros autônomos. Hebreus 12 exorta os cristãos à gratidão e reverência diante do Deus santo; Romanos 12 destaca a solidariedade com quem sofre. A mediação de Cristo fundamenta a aproximação cristã sem transformar os juízos narrados no antigo culto em regra de diagnóstico das tragédias atuais.",
+        "doctrines": [
+          {
+            "title": "Santidade divina",
+            "verse": 3,
+            "teaching": "O Senhor afirma sua santidade diante dos que dele se aproximam, relativizando o prestígio e o controle humano do culto.",
+            "limit": "Não presumir que uma perda atual seja juízo divino por alguma infração específica."
+          },
+          {
+            "title": "Responsabilidade no serviço",
+            "verse": 11,
+            "teaching": "A responsabilidade sacerdotal de ensinar ao povo vem acompanhada de discernimento e sobriedade no exercício do serviço.",
+            "limit": "Não confundir autoridade religiosa com infalibilidade, coerção ou direito de excluir pessoas arbitrariamente."
+          },
+          {
+            "title": "Discernimento e escuta",
+            "verse": 20,
+            "teaching": "A aceitação da explicação de Arão mostra que a avaliação do ocorrido inclui ouvir quem está envolvido e considerar suas circunstâncias.",
+            "limit": "Não usar o episódio para abolir toda responsabilidade nem para impor silêncio às pessoas enlutadas."
+          }
+        ],
+        "interpretive_care": "O texto afirma que Nadabe e Abiú contrariaram as instruções, mas não estabelece que estavam embriagados; a proibição posterior do vinho não comprova essa hipótese. As restrições ao luto são próprias daquele momento sacerdotal, não mandamentos universais de repressão emocional. Evite associar doenças, acidentes e lutos contemporâneos a juízos específicos de Deus. Não equipare a liderança cristã ao sacerdócio levítico nem trate manifestações emocionais como prova infalível de santidade. Preserve o respeito pela aliança e pelo culto de Israel.",
+        "questions": [
+          "Que contraste existe entre Levítico 9:24 e Levítico 10:2 e quais detalhes o texto não fornece?",
+          "Como as obrigações dos versículos 9–11 relacionam sobriedade, discernimento e ensino?",
+          "O que a resposta de Arão e sua aceitação por Moisés ensinam sobre escuta responsável em situações difíceis?"
+        ],
+        "exercise": "Faça duas colunas: fatos explicitados em Levítico 10 e hipóteses que o capítulo não confirma. Depois leia Romanos 12:9–16 e escreva uma atitude de reverência e uma de solidariedade que podem caminhar juntas na vida comunitária.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Cada um dos filhos de Arão apresenta fogo e incenso contrariando as instruções do Senhor.",
+            "interpretation": "O texto atribui o problema à apresentação indevida, sem estabelecer sua motivação nem detalhar exatamente a origem do fogo.",
+            "limit": "Não atribuir embriaguez, orgulho ou outro motivo específico como fato narrado."
+          },
+          {
+            "verse": 2,
+            "observation": "Fogo sai da presença do Senhor e consome Nadabe e Abiú, que morrem.",
+            "interpretation": "O contraste com o fogo que consumira a oferta no capítulo anterior evidencia a gravidade daquela transgressão no culto de Israel.",
+            "limit": "Não interpretar mortes ou acidentes atuais como punições por faltas religiosas sem fundamento."
+          },
+          {
+            "verse": 3,
+            "observation": "Moisés comunica a declaração sobre santidade divina; Arão permanece em silêncio.",
+            "interpretation": "A declaração vincula a proximidade do Senhor à responsabilidade e à sua glória diante do povo, sem revelar os sentimentos internos do pai.",
+            "limit": "Não exigir silêncio de pessoas enlutadas nem deduzir que Arão não sofreu."
+          },
+          {
+            "verse": 4,
+            "observation": "Moisés chama Misael e Elzafã, filhos de Uziel, para levar os mortos para fora do acampamento.",
+            "interpretation": "A retirada é atribuída a parentes convocados, mostrando a intervenção concreta necessária após o acontecimento.",
+            "limit": "Não transferir automaticamente as prescrições do acampamento a funerais cristãos."
+          },
+          {
+            "verse": 5,
+            "observation": "Os parentes cumprem a ordem e levam os mortos usando os mantos.",
+            "interpretation": "O ato resolve a presença dos corpos diante do Tabernáculo e mantém a continuidade narrativa do serviço.",
+            "limit": "Não imaginar um rito adicional que o relato não descreve."
+          },
+          {
+            "verse": 6,
+            "observation": "Arão e os filhos sobreviventes recebem limites de luto, enquanto os parentes e Israel podem lamentar. A ordem contém advertência de morte e ira contra a comunidade.",
+            "interpretation": "A instrução severa diferencia os deveres dos sacerdotes naquele momento e a possibilidade de choro da comunidade.",
+            "limit": "Não proibir lágrimas nem tratar manifestações do luto como falta de fé."
+          },
+          {
+            "verse": 7,
+            "observation": "Os sacerdotes ungidos não devem sair da entrada do Tabernáculo e obedecem à ordem. Há advertência de morte.",
+            "interpretation": "O óleo já recebido vincula sua permanência à consagração recente e ao serviço particular do santuário.",
+            "limit": "Não obrigar líderes atuais a abandonar sua saúde ou descanso diante de perdas."
+          },
+          {
+            "verse": 8,
+            "observation": "O Senhor dirige uma nova instrução diretamente a Arão.",
+            "interpretation": "A mudança de interlocutor destaca a responsabilidade do sacerdote, que vivera a tragédia narrada.",
+            "limit": "Não transformar qualquer reivindicação contemporânea de revelação em autoridade absoluta."
+          },
+          {
+            "verse": 9,
+            "observation": "Arão e seus descendentes não devem beber vinho ou bebida forte antes de entrar no Tabernáculo. A instrução inclui advertência de morte e vale para suas gerações.",
+            "interpretation": "A sobriedade exigida protege a execução responsável do serviço, mas não estabelece retrospectivamente a condição dos mortos.",
+            "limit": "Não usar essa proibição para acusar Nadabe e Abiú de embriaguez como se fosse fato."
+          },
+          {
+            "verse": 10,
+            "observation": "A instrução exige distinguir santo de profano e impuro de puro.",
+            "interpretation": "O discernimento sacerdotal envolve categorias cultuais próprias da aliança e regula o acesso e a prática no santuário.",
+            "limit": "Não equiparar impureza ritual a inferioridade humana ou a culpa moral automática."
+          },
+          {
+            "verse": 11,
+            "observation": "Os sacerdotes devem ensinar ao povo as instruções comunicadas mediante Moisés.",
+            "interpretation": "Sua responsabilidade não se limita à execução de cerimônias: inclui transmitir ao povo os critérios do culto e da vida na aliança.",
+            "limit": "Não substituir o ensino bíblico por imposição de opiniões privadas."
+          },
+          {
+            "verse": 12,
+            "observation": "Moisés determina aos sobreviventes que comam a porção de cereais sem fermento junto ao altar.",
+            "interpretation": "A porção restante da oferta possui caráter muito sagrado e seu consumo integra o procedimento cultual estabelecido.",
+            "limit": "Não impor aos cristãos a reprodução dessa refeição levítica."
+          },
+          {
+            "verse": 13,
+            "observation": "A porção de pão destinada aos sacerdotes deve ser consumida em lugar sagrado.",
+            "interpretation": "O direito de receber parte da oferta é inseparável da finalidade e do local definidos pelas normas do santuário.",
+            "limit": "Não utilizar o texto como licença para apropriação de bens comunitários."
+          },
+          {
+            "verse": 14,
+            "observation": "Peito e coxa das ofertas de paz podem ser comidos pela família em lugar cerimonialmente limpo.",
+            "interpretation": "A distinção entre as porções e os locais de consumo revela diferentes graus de restrição, e inclui expressamente as filhas nesta refeição.",
+            "limit": "Não projetar as normas sacerdotais sobre a dignidade ou a vocação das mulheres hoje."
+          },
+          {
+            "verse": 15,
+            "observation": "As porções de peito e coxa são apresentadas com a gordura e depois destinadas à família sacerdotal.",
+            "interpretation": "A porção recebida passa pela apresentação cultual prescrita e é reconhecida como direito específico dos descendentes de Arão.",
+            "limit": "Não presumir que toda oferta contemporânea pertença automaticamente a líderes."
+          },
+          {
+            "verse": 16,
+            "observation": "Moisés procura o bode da oferta pelo pecado, descobre que foi queimado e se ira com os sobreviventes.",
+            "interpretation": "A divergência motiva uma investigação e uma repreensão concreta, preparando a explicação de Arão nos últimos versículos.",
+            "limit": "Não confundir indignação inicial com conclusão definitiva sobre a culpa dos questionados."
+          },
+          {
+            "verse": 17,
+            "observation": "Moisés pergunta por que a carne muito sagrada não foi comida e lembra sua finalidade relacionada à culpa do povo.",
+            "interpretation": "A pergunta situa o consumo da oferta no serviço de expiação confiado aos sacerdotes, não em simples benefício alimentar.",
+            "limit": "Não atribuir a líderes cristãos poder de remover pecados independentemente de Cristo."
+          },
+          {
+            "verse": 18,
+            "observation": "Moisés esclarece que o sangue não entrara no Lugar Santo e que a carne devia ser comida ali.",
+            "interpretation": "A distinção retoma Levítico 6:30, em que a entrada do sangue no santuário determina que a oferta seja queimada, não comida. O local consagrado para comer é especificado em Lv6:26 como pátio; não se deve inferir entrada no compartimento interno.",
+            "limit": "Não apagar as particularidades rituais para criar uma regra genérica de consumo."
+          },
+          {
+            "verse": 19,
+            "observation": "Arão recorda as ofertas daquele dia e a tragédia, perguntando se comer teria agradado ao Senhor.",
+            "interpretation": "Sua resposta não nega a santidade da oferta; coloca diante de Moisés as circunstâncias excepcionalmente dolorosas do dia.",
+            "limit": "Não presumir que sofrimentos semelhantes exigem a mesma decisão cultual."
+          },
+          {
+            "verse": 20,
+            "observation": "Moisés aceita a explicação apresentada por Arão.",
+            "interpretation": "O relato termina não com uma nova punição, mas com a reconsideração da questão depois da escuta de Arão.",
+            "limit": "Não transformar a aceitação particular em dispensa universal de responsabilidade."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 52,
+    "study": {
+      "literary_context": {
+        "author": "O título atribui o poema a Davi e o relaciona à denúncia feita por Doegue, o edomita, diante de Saul.",
+        "audience": "A comunidade de Israel recebe um testemunho poético contra a violência e a mentira que ameaçam a vida.",
+        "genre": "Poema de denúncia e confiança, com forte contraste sapiencial entre o perverso e o justo.",
+        "setting": "O título remete ao relato de 1 Samuel 21–22: a informação de Doegue sobre a visita de Davi ao sacerdote antecede a execução dos sacerdotes de Nobe."
+      },
+      "exegesis": {
+        "structure": "1–4: denúncia da linguagem destrutiva; 5–7: juízo e advertência; 8–9: confiança e louvor.",
+        "terms": [
+          {
+            "term": "Língua",
+            "explanation": "Imagem do poder das palavras para causar dano deliberado a outras pessoas."
+          },
+          {
+            "term": "Refúgio",
+            "explanation": "A segurança procurada no Senhor, contrastada com riquezas e maldade."
+          },
+          {
+            "term": "Oliveira",
+            "explanation": "Imagem poética de vida, estabilidade e crescimento sob o cuidado divino."
+          },
+          {
+            "term": "Amor constante",
+            "explanation": "A fidelidade do Senhor que sustenta a esperança mesmo quando o mal parece poderoso."
+          }
+        ]
+      },
+      "theology": "O salmo contrapõe a autossuficiência violenta à fidelidade de Deus. O juízo pertence ao Senhor, e a confiança não depende da prosperidade material. Na leitura cristã, Jesus chama ao arrependimento, à verdade e ao amor ao próximo; o Espírito capacita a perseverança nessa resposta à graça. A esperança de justiça não autoriza vingança.",
+      "connections": [
+        {
+          "book_id": 9,
+          "chapter": 22,
+          "start": 9,
+          "end": 16,
+          "explanation": "A informação de Doegue alimenta a acusação de Saul contra os sacerdotes, situando a denúncia poética."
+        },
+        {
+          "book_id": 20,
+          "chapter": 12,
+          "start": 5,
+          "end": 7,
+          "explanation": "O contraste entre planos perversos, palavras destrutivas e justiça aproxima o salmo da sabedoria de Israel."
+        },
+        {
+          "book_id": 59,
+          "chapter": 3,
+          "start": 5,
+          "end": 10,
+          "explanation": "Tiago descreve o poder da língua e a incoerência entre louvar a Deus e amaldiçoar pessoas."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "Paulo orienta a comunidade a não devolver mal por mal e entregar a Deus a vingança."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP sobre o contexto literário e social."
+        }
+      ],
+      "reflection": "A confiança em Deus permite resistir tanto à manipulação da verdade como à ilusão de que poder econômico ou posição social asseguram a impunidade.",
+      "tension": "O poeta afirma o juízo e a alegria dos justos diante do fim da injustiça. Isso não exige prazer na dor humana nem silêncio diante de crimes.",
+      "learning": "As palavras são atos moralmente relevantes; a fidelidade de Deus oferece uma segurança diferente da obtida com dinheiro, mentira e dominação.",
+      "applications": [
+        "Antes de transmitir uma acusação, verifique os fatos e considere o dano que uma denúncia falsa pode causar.",
+        "Se sofreu ameaça ou abuso, procure proteção e meios legítimos de justiça, sem atribuir a si a obrigação de punir ou reconciliar-se imediatamente.",
+        "Examine onde busca segurança e pratique generosidade e transparência sem confundir riqueza com aprovação de Deus."
+      ],
+      "prayer": "Senhor fiel, guarda nossa língua da mentira e da violência. Dá proteção aos feridos, coragem para agir com justiça e esperança que não dependa do poder humano. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:52",
+        "edition": "ONBV",
+        "thesis": "A fidelidade divina é o refúgio do justo diante da linguagem violenta e da falsa segurança do perverso.",
+        "summary": "O poema abre confrontando a arrogância de alguém que se gloria no mal. A língua tornou-se instrumento de destruição, e a riqueza, em vez de servir ao próximo, ocupa o lugar do refúgio divino. A segunda parte entrega o juízo a Deus e termina com a imagem de uma oliveira cuidada e com o testemunho público de gratidão.",
+        "reading_method": "Leia o título como introdução sem número de verso na ONBV. Compare os retratos do adversário nos versos 1–4 e 7 com a resposta do salmista nos versos 8–9.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 4,
+            "title": "A palavra destrutiva",
+            "explanation": "O poema associa a arrogância à preferência pela falsidade e à violência deliberada."
+          },
+          {
+            "start": 5,
+            "end": 7,
+            "title": "Juízo e aprendizado",
+            "explanation": "O contraste entre a segurança aparente do perverso e seu fim ensina o temor de Deus."
+          },
+          {
+            "start": 8,
+            "end": 9,
+            "title": "Refúgio e louvor",
+            "explanation": "O orante escolhe confiar no amor do Senhor e anunciar publicamente sua bondade."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "O contraste inaugural coloca o amor divino acima do poder reivindicado pelo agressor."
+          },
+          {
+            "verse": 5,
+            "insight": "O agente do julgamento é explicitamente Deus, não o orante."
+          },
+          {
+            "verse": 7,
+            "insight": "A confiança nas riquezas aparece associada à rejeição do refúgio divino."
+          },
+          {
+            "verse": 8,
+            "insight": "A oliveira florescente substitui a imagem de arrancamento do verso 5."
+          }
+        ],
+        "biblical_theology": "A sabedoria bíblica contrasta justiça e violência na linguagem. O Novo Testamento aprofunda a responsabilidade pela fala e entrega a vingança ao Senhor. Cristo acolhe os arrependidos, e o Espírito sustenta uma ética de verdade e justiça que não reproduz o mal combatido.",
+        "doctrines": [
+          {
+            "title": "Fidelidade divina",
+            "verse": 1,
+            "teaching": "A permanência do amor de Deus oferece esperança que independe da força aparente dos ofensores.",
+            "limit": "Não prometer proteção material automática ou ausência de sofrimento."
+          },
+          {
+            "title": "Justiça",
+            "verse": 5,
+            "teaching": "O salmista confia a Deus o julgamento da maldade e não reivindica a autoridade de executá-lo.",
+            "limit": "Não transformar a denúncia poética em autorização de vingança humana."
+          },
+          {
+            "title": "Confiança",
+            "verse": 8,
+            "teaching": "O apego ao caráter fiel do Senhor é a alternativa espiritual à autossuficiência do poder e do dinheiro.",
+            "limit": "Não usar a metáfora da oliveira como garantia de longevidade."
+          }
+        ],
+        "interpretive_care": "O título da ONBV nomeia Abimeleque; a narrativa de 1 Samuel 22 chama o sacerdote Aimeleque. A associação narrativa é clara, mas não se deve inventar uma solução para a diferença de nomes. Não aplicar as palavras de juízo a inimigos pessoais como maldição. Denunciar fatos e buscar proteção não equivale à conduta mentirosa criticada.",
+        "questions": [
+          "Como o título ajuda a entender a gravidade do uso destrutivo das palavras?",
+          "Em que sentido riqueza e poder podem tornar-se falsas formas de segurança?",
+          "Como pedir justiça sem reproduzir a violência que o salmo denuncia?"
+        ],
+        "exercise": "Compare 1 Samuel 22:9–16 com os versos 2–4 e 7 do salmo. Depois escreva duas maneiras de impedir que a linguagem seja usada para destruir injustamente alguém.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O poeta confronta a celebração de um crime pelo homem que se considera poderoso.",
+            "interpretation": "A constância do amor divino relativiza imediatamente a grandeza que o agressor atribui a si mesmo.",
+            "limit": "Não identificar prosperidade ou autoridade com perversidade automaticamente."
+          },
+          {
+            "verse": 2,
+            "observation": "A língua afiada figura palavras falsas e planos de maldade.",
+            "interpretation": "A comparação com uma navalha indica que a comunicação pode funcionar como instrumento intencional de ferimento.",
+            "limit": "Não confundir franqueza responsável com discurso destrutivo."
+          },
+          {
+            "verse": 3,
+            "observation": "O réu poético prefere falsidade à verdade e o mal ao bem.",
+            "interpretation": "O problema não é um lapso isolado, mas a orientação moral de quem escolhe a mentira por vantagem.",
+            "limit": "Não condenar quem errou involuntariamente como inimigo de Deus."
+          },
+          {
+            "verse": 4,
+            "observation": "As palavras são descritas como meio de destruir outras pessoas.",
+            "interpretation": "O verso intensifica a denúncia ao destacar o gosto pela destruição, além da simples incorreção das informações.",
+            "limit": "Não usar essa acusação para silenciar denúncias legítimas."
+          },
+          {
+            "verse": 5,
+            "observation": "Deus é apresentado como aquele que arranca o perverso da sua segurança.",
+            "interpretation": "A reversão da estabilidade pretendida afirma a justiça divina em linguagem poética de destruição e perda.",
+            "limit": "Não reivindicar para si o direito de decretar morte ou punição."
+          },
+          {
+            "verse": 6,
+            "observation": "Os obedientes testemunham o fim da injustiça, com temor e alegria.",
+            "interpretation": "O desfecho revela a fragilidade da maldade e reforça a reverência ao Deus que julga.",
+            "limit": "Não transformar alívio pela justiça em prazer com sofrimento."
+          },
+          {
+            "verse": 7,
+            "observation": "Os justos identificam o erro de confiar nas riquezas e na maldade.",
+            "interpretation": "A advertência revela que a falsa segurança não reside apenas nos bens, mas na rejeição de Deus como refúgio.",
+            "limit": "Não presumir culpa moral a partir da condição financeira."
+          },
+          {
+            "verse": 8,
+            "observation": "O orante compara sua vida a uma oliveira florescente na casa de Deus e afirma a expectativa de longa vida sob sua proteção.",
+            "interpretation": "A imagem exprime segurança e vida sustentadas pelo amor constante do Senhor, em contraste com o desenraizamento do adversário.",
+            "limit": "Não tomar a imagem poética como garantia de saúde ou longevidade."
+          },
+          {
+            "verse": 9,
+            "observation": "O salmista promete louvar e anunciar o nome de Deus diante dos fiéis.",
+            "interpretation": "A resposta final transforma a experiência pessoal de confiança em testemunho comunitário da bondade divina.",
+            "limit": "Não exigir relato público de experiências que precisam de privacidade."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 41,
+    "chapter_number": 3,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente associado a Marcos; o narrador não se apresenta nominalmente no texto.",
+        "audience": "Leitores do Evangelho chamados a discernir a identidade de Jesus, sua autoridade e o custo de segui-lo.",
+        "genre": "Narrativa evangélica com controvérsias, relatos de cura, chamado apostólico e parábolas.",
+        "setting": "O capítulo acompanha Jesus na Galileia, em uma sinagoga no sábado, junto ao mar, no monte e em uma casa. A missão é cercada tanto de procura popular como de oposição."
+      },
+      "exegesis": {
+        "structure": "1–6: cura no sábado; 7–12: multidão e autoridade; 13–19: escolha dos doze; 20–30: acusação e advertência; 31–35: família definida pela vontade de Deus.",
+        "terms": [
+          {
+            "term": "Sábado",
+            "explanation": "Dia de descanso da aliança com Israel; a controvérsia trata do bem que se pode realizar nele."
+          },
+          {
+            "term": "Apóstolo",
+            "explanation": "Enviado, integrante dos doze chamados para estar com Jesus e anunciar sua mensagem."
+          },
+          {
+            "term": "Belzebu",
+            "explanation": "Designação usada pelos acusadores de Jesus ao atribuir sua ação ao chefe dos demônios."
+          },
+          {
+            "term": "Blasfêmia contra o Espírito",
+            "explanation": "Advertência grave situada na atribuição deliberada da ação libertadora de Jesus a um espírito impuro."
+          },
+          {
+            "term": "Família",
+            "explanation": "A imagem de parentesco é ampliada pelo vínculo de quem pratica a vontade divina."
+          }
+        ]
+      },
+      "theology": "O Filho de Deus age com misericórdia, confronta a dureza humana e chama discípulos para estar com ele e participar da missão. A autoridade espiritual pertence a Cristo. O Espírito testemunha a ação de Deus; resistir à graça com a inversão consciente do bem e do mal é uma advertência séria, não uma armadilha para quem sofre com pensamentos involuntários. A igreja é comunidade de obediência e cuidado, sem substituir de modo coercitivo os vínculos familiares.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 20,
+          "start": 8,
+          "end": 11,
+          "explanation": "O sábado integra a ordem da criação e o descanso de Israel, oferecendo contexto para a controvérsia na sinagoga."
+        },
+        {
+          "book_id": 5,
+          "chapter": 5,
+          "start": 12,
+          "end": 15,
+          "explanation": "A memória da libertação do Egito liga o descanso ao bem de toda a casa, inclusive dos servos."
+        },
+        {
+          "book_id": 40,
+          "chapter": 12,
+          "start": 22,
+          "end": 28,
+          "explanation": "A narrativa paralela explicita a acusação de expulsar demônios por Belzebu e a atuação do Espírito na chegada do reino."
+        },
+        {
+          "book_id": 44,
+          "chapter": 1,
+          "start": 4,
+          "end": 8,
+          "explanation": "A missão apostólica posterior é associada ao revestimento pelo Espírito e ao testemunho de Cristo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP sobre o contexto literário e social."
+        }
+      ],
+      "reflection": "A proximidade com Jesus leva a cuidar de pessoas, ouvir a verdade e rever critérios de religiosidade que obscurecem a misericórdia. A missão começa por estar com ele, não pela busca de prestígio.",
+      "tension": "O capítulo contrasta a autoridade restauradora de Jesus com a oposição que pretende destruí-lo. A advertência sobre o Espírito não diminui a amplitude do perdão nem justifica aterrorizar consciências vulneráveis.",
+      "learning": "Discipulado une comunhão com Jesus, anúncio responsável, discernimento e ações de misericórdia. Fazer a vontade divina identifica a nova comunidade sem abolir responsabilidades familiares.",
+      "applications": [
+        "Reflita se uma regra ou costume está sendo utilizado para impedir um cuidado necessário.",
+        "Separe um tempo de oração, escuta bíblica e serviço ao próximo sem buscar títulos espirituais.",
+        "Se a advertência sobre a blasfêmia causa angústia persistente, leia o contexto com alguém de confiança e busque apoio pastoral e profissional quando pertinente."
+      ],
+      "prayer": "Jesus, ensina-nos a praticar o bem e a acolher tua verdade. Espírito Santo, forma em nós discernimento, humildade e perseverança para servir sem medo nem domínio sobre os outros. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "41:3",
+        "edition": "ONBV",
+        "thesis": "Jesus manifesta autoridade misericordiosa, chama discípulos e adverte contra a rejeição deliberada da ação divina.",
+        "summary": "A cura na sinagoga revela o contraste entre o bem realizado por Jesus e o plano de morte formulado por seus opositores. As multidões procuram cura; os doze são escolhidos para uma missão fundada na convivência com ele. Entre dois episódios de sua família, Jesus responde à acusação de estar dominado por um espírito impuro e define o vínculo comunitário pela vontade de Deus.",
+        "reading_method": "Observe a sequência dos lugares e dos interlocutores. Leia os versos 20–21 e 31–35 junto com a controvérsia central dos versos 22–30; distinga as preocupações familiares da acusação dos mestres da lei.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 6,
+            "title": "Misericórdia e oposição",
+            "explanation": "Jesus coloca a possibilidade de fazer o bem no centro da controvérsia sobre o sábado."
+          },
+          {
+            "start": 7,
+            "end": 12,
+            "title": "A multidão e o Filho",
+            "explanation": "Pessoas de diversas regiões procuram Jesus, cuja autoridade não depende da publicidade dos espíritos."
+          },
+          {
+            "start": 13,
+            "end": 19,
+            "title": "Chamado e envio",
+            "explanation": "Os doze são escolhidos para estar com Jesus e receber uma missão de anúncio e libertação."
+          },
+          {
+            "start": 20,
+            "end": 30,
+            "title": "A acusação invertida",
+            "explanation": "Jesus desmascara a incoerência da acusação e adverte contra a atribuição de sua obra a um espírito maligno."
+          },
+          {
+            "start": 31,
+            "end": 35,
+            "title": "A família do discípulo",
+            "explanation": "A relação com Jesus é descrita pelo compromisso de realizar a vontade do Pai."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "A pergunta contrapõe fazer o bem a causar mal, antecipando a conduta dos opositores."
+          },
+          {
+            "verse": 6,
+            "insight": "A trama de morte revela a contradição narrativa com a pergunta sobre salvar vidas."
+          },
+          {
+            "verse": 14,
+            "insight": "Estar com Jesus precede o envio para anunciar o evangelho."
+          },
+          {
+            "verse": 30,
+            "insight": "O narrador explica por que Jesus pronunciou a advertência: a acusação contra a fonte da sua ação."
+          },
+          {
+            "verse": 35,
+            "insight": "A imagem familiar abrange quem realiza a vontade de Deus, sem referência a mérito social."
+          }
+        ],
+        "biblical_theology": "O descanso semanal dado a Israel fornece a moldura para a cura misericordiosa de Jesus. A manifestação do reino revela a autoridade do Filho; os discípulos são enviados por sua iniciativa. A tradição pentecostal arminiana afirma a ação do Espírito e a resposta livre e perseverante à graça, sem tratar dons como mérito ou instrumento de dominação.",
+        "doctrines": [
+          {
+            "title": "Misericórdia",
+            "verse": 5,
+            "teaching": "A restauração do homem é uma ação concreta que evidencia a intenção benéfica da autoridade de Jesus.",
+            "limit": "Não prometer cura imediata ou considerar a falta dela falta de fé."
+          },
+          {
+            "title": "Vocação",
+            "verse": 14,
+            "teaching": "A missão brota do chamado de Jesus, do relacionamento com ele e do envio para anunciar o evangelho.",
+            "limit": "Não confundir o grupo histórico dos doze com cargos e hierarquias atuais."
+          },
+          {
+            "title": "Discernimento espiritual",
+            "verse": 30,
+            "teaching": "A advertência é dirigida ao contexto de atribuição da atuação de Jesus a um espírito impuro, resistindo ao testemunho divino.",
+            "limit": "Não identificar escrúpulos, pensamentos intrusivos ou dúvidas involuntárias com pecado imperdoável."
+          },
+          {
+            "title": "Comunidade",
+            "verse": 35,
+            "teaching": "O parentesco figurado aponta para um povo unido pela resposta à vontade de Deus.",
+            "limit": "Não exigir afastamento familiar como condição de fidelidade cristã."
+          }
+        ],
+        "interpretive_care": "A discussão do sábado acontece dentro da tradição judaica e não justifica estereótipos antijudaicos. O relato de libertação não permite diagnosticar sofrimento psíquico como demônio. Marcos não apresenta o pecado imperdoável como palavra acidental, nem autoriza declarar alguém irrecuperável. A família de Jesus não é descrita como inimiga por natureza; não se usa essa passagem para exigir ruptura de parentesco.",
+        "questions": [
+          "Como a pergunta de Jesus no sábado expõe a distância entre intenção religiosa e ação misericordiosa?",
+          "Qual é a relação entre estar com Jesus e ser enviado por ele segundo os versos 13–15?",
+          "De que modo os versos 28–30 ajudam a distinguir uma advertência séria de um medo sem fundamento?"
+        ],
+        "exercise": "Faça duas colunas para Marcos 3:4–6: o bem que Jesus realiza e a intenção de seus opositores. Compare depois os versos 22–30 e identifique a inversão de valores na acusação.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus volta à sinagoga e percebe um homem com limitação na mão.",
+            "interpretation": "O olhar narrativo de Jesus se dirige à necessidade concreta de uma pessoa no espaço comunitário de culto.",
+            "limit": "Não depreciar pessoas com deficiência ou reduzir sua identidade à condição física."
+          },
+          {
+            "verse": 2,
+            "observation": "Os adversários observam Jesus para encontrar motivo de acusação no sábado.",
+            "interpretation": "A atenção deles está na possibilidade de incriminar Jesus, não na situação do homem que precisa de cuidado.",
+            "limit": "Não generalizar essa postura aos judeus ou ao judaísmo."
+          },
+          {
+            "verse": 3,
+            "observation": "Jesus convida o homem a aproximar-se no meio da assembleia.",
+            "interpretation": "A pessoa antes observada indiretamente torna-se participante visível da cena de misericórdia.",
+            "limit": "Não exigir exposição pública de pessoas enfermas em cultos."
+          },
+          {
+            "verse": 4,
+            "observation": "Jesus pergunta sobre fazer bem ou mal e salvar ou destruir no sábado.",
+            "interpretation": "A pergunta apresenta uma questão moral que torna significativo o silêncio de seus interlocutores.",
+            "limit": "Não usar o texto para desprezar o descanso ou a tradição judaica."
+          },
+          {
+            "verse": 5,
+            "observation": "Jesus entristece-se com a dureza dos interlocutores resistentes e cura a mão do homem.",
+            "interpretation": "O milagre responde à necessidade enquanto manifesta o contraste entre compaixão divina e resistência humana.",
+            "limit": "Não prometer a mesma cura imediata a todas as pessoas."
+          },
+          {
+            "verse": 6,
+            "observation": "Fariseus e herodianos passam a discutir como matar Jesus.",
+            "interpretation": "A trama de morte contrasta ironicamente com a questão de salvar vidas que Jesus acabou de formular.",
+            "limit": "Não atribuir culpa coletiva a grupos religiosos contemporâneos."
+          },
+          {
+            "verse": 7,
+            "observation": "Jesus e os discípulos retiram-se para o mar, seguidos por muita gente.",
+            "interpretation": "A oposição localizada não interrompe o alcance do ministério público de Jesus na Galileia.",
+            "limit": "Não usar popularidade como medida necessária da fidelidade cristã."
+          },
+          {
+            "verse": 8,
+            "observation": "A multidão reúne pessoas de várias regiões por causa das notícias dos milagres.",
+            "interpretation": "A lista geográfica ressalta a amplitude do interesse que ultrapassa o local imediato do ministério.",
+            "limit": "Não presumir que todos os presentes eram discípulos comprometidos."
+          },
+          {
+            "verse": 9,
+            "observation": "Jesus pede aos discípulos que preparem um barco para evitar a compressão da multidão.",
+            "interpretation": "A medida prática mostra que o cuidado com a situação física convive com o exercício de sua missão.",
+            "limit": "Não negligenciar segurança diante de reuniões numerosas."
+          },
+          {
+            "verse": 10,
+            "observation": "Muitos enfermos aproximam-se procurando tocar em Jesus depois das curas.",
+            "interpretation": "O movimento de pessoas evidencia a esperança suscitada pelas ações restauradoras que haviam testemunhado ou ouvido.",
+            "limit": "Não transformar o toque físico em técnica garantida de cura."
+          },
+          {
+            "verse": 11,
+            "observation": "Os espíritos impuros caem e pronunciam a identidade de Jesus como Filho de Deus.",
+            "interpretation": "O reconhecimento revela superioridade da autoridade de Jesus sobre os adversários espirituais, não fé obediente deles.",
+            "limit": "Não identificar automaticamente sofrimento mental com possessão."
+          },
+          {
+            "verse": 12,
+            "observation": "Jesus ordena aos espíritos que não divulguem sua identidade.",
+            "interpretation": "A revelação de sua identidade não fica sob o controle de testemunhas que lhe são hostis.",
+            "limit": "Não criar fórmulas universais de silêncio a partir da ordem narrativa."
+          },
+          {
+            "verse": 13,
+            "observation": "Jesus sobe ao monte, chama determinadas pessoas e elas se aproximam.",
+            "interpretation": "O chamado parte de sua iniciativa e recebe resposta concreta daqueles que comparecem.",
+            "limit": "Não concluir que a escolha dos doze exclua outros discípulos da graça."
+          },
+          {
+            "verse": 14,
+            "observation": "Jesus escolhe doze para estar com ele e os enviar para anunciar o evangelho.",
+            "interpretation": "A convivência e o aprendizado junto a Jesus fundamentam a missão que ele confia aos apóstolos.",
+            "limit": "Não valorizar título ou visibilidade acima do caráter do serviço."
+          },
+          {
+            "verse": 15,
+            "observation": "Os escolhidos recebem autoridade para expulsar demônios.",
+            "interpretation": "A autoridade concedida é derivada de Jesus e participa da missão libertadora que ele exerce.",
+            "limit": "Não legitimar coerção, violência ou abandono de cuidados clínicos."
+          },
+          {
+            "verse": 16,
+            "observation": "A lista começa com Simão, a quem Jesus deu o nome de Pedro.",
+            "interpretation": "O nome recebido identifica individualmente um integrante do grupo escolhido por Jesus.",
+            "limit": "Não deduzir dessa menção todas as doutrinas posteriores de governo eclesiástico."
+          },
+          {
+            "verse": 17,
+            "observation": "Tiago e João são identificados como irmãos e recebem o nome Boanerges.",
+            "interpretation": "A designação fornecida por Jesus distingue os dois dentro da lista, sem explicar aqui a sua razão.",
+            "limit": "Não inventar um diagnóstico de temperamento a partir do apelido."
+          },
+          {
+            "verse": 18,
+            "observation": "Sete nomes são enumerados, com distinções familiares e a referência a Simão Zelote.",
+            "interpretation": "A lista situa a comunidade apostólica em indivíduos concretos e não apenas numa fórmula numérica abstrata.",
+            "limit": "Não reconstruir biografias ou filiações que o verso não detalha."
+          },
+          {
+            "verse": 19,
+            "observation": "Judas Iscariotes aparece como o discípulo que trairia Jesus.",
+            "interpretation": "O narrador indica antecipadamente a traição e mostra que proximidade externa não garante lealdade perseverante.",
+            "limit": "Não tratar uma queda individual como destino inevitável de outros discípulos."
+          },
+          {
+            "verse": 20,
+            "observation": "A multidão volta a cercar Jesus na casa, impedindo até tempo para comer.",
+            "interpretation": "O episódio evidencia a pressão prática que acompanha sua procura pública e prepara a preocupação familiar.",
+            "limit": "Não fazer de privação alimentar um ideal obrigatório de ministério."
+          },
+          {
+            "verse": 21,
+            "observation": "Familiares de Jesus procuram levá-lo consigo, considerando-o fora de si.",
+            "interpretation": "A reação demonstra incompreensão diante da situação descrita, distinta da acusação que surge no verso seguinte.",
+            "limit": "Não interpretar toda preocupação familiar como perseguição espiritual."
+          },
+          {
+            "verse": 22,
+            "observation": "Mestres da lei de Jerusalém atribuem a libertação realizada por Jesus a Belzebu.",
+            "interpretation": "A acusação inverte o caráter da ação que o relato apresentou como libertadora e tenta desqualificar sua origem.",
+            "limit": "Não usar discernimento espiritual para caluniar pessoas."
+          },
+          {
+            "verse": 23,
+            "observation": "Jesus chama a todos e responde em linguagem de parábolas.",
+            "interpretation": "Sua pergunta expõe a incoerência de considerar que o poder maligno esteja destruindo a sua própria ação.",
+            "limit": "Não confundir argumento figurado com descrição técnica do mundo espiritual."
+          },
+          {
+            "verse": 24,
+            "observation": "Um reino dividido contra si mesmo não permanece.",
+            "interpretation": "A primeira imagem torna visível a contradição interna de uma autoridade que atuasse para sua própria ruína.",
+            "limit": "Não usar unidade como desculpa para impedir críticas justas."
+          },
+          {
+            "verse": 25,
+            "observation": "A casa dividida é descrita como incapaz de subsistir.",
+            "interpretation": "A segunda imagem aproxima a lógica do argumento da experiência doméstica reconhecível por seus ouvintes.",
+            "limit": "Não responsabilizar vítimas pela ruptura de relações abusivas."
+          },
+          {
+            "verse": 26,
+            "observation": "Jesus aplica o argumento diretamente à hipótese de Satanás combater-se.",
+            "interpretation": "A hipótese proposta pelos acusadores comprometeria a continuidade do poder que pretendem atribuir às libertações.",
+            "limit": "Não elaborar hierarquias demoníacas que o texto não fornece."
+          },
+          {
+            "verse": 27,
+            "observation": "A parábola apresenta alguém que domina o homem forte antes de retirar seus bens.",
+            "interpretation": "No argumento, a libertação praticada por Jesus aponta para autoridade superior àquela que mantinha pessoas cativas.",
+            "limit": "Não legitimar roubo ou violência por imitação da imagem."
+          },
+          {
+            "verse": 28,
+            "observation": "Jesus introduz a afirmação da amplitude do perdão para pecados e blasfêmias.",
+            "interpretation": "A declaração abre a advertência seguinte destacando que a graça não se limita a faltas leves.",
+            "limit": "Não transformar perdão em imunidade a consequências e reparação."
+          },
+          {
+            "verse": 29,
+            "observation": "A blasfêmia contra o Espírito é apresentada como pecado que não recebe perdão.",
+            "interpretation": "A gravidade da advertência é compreendida em conexão com a inversão da ação divina feita pelos acusadores.",
+            "limit": "Não aplicar a condenação a pensamentos involuntários, ansiedade ou dúvida."
+          },
+          {
+            "verse": 30,
+            "observation": "Marcos explica que a advertência se deve à acusação de espírito impuro.",
+            "interpretation": "O comentário do narrador impede que a frase seja isolada da resistência concreta daqueles mestres da lei.",
+            "limit": "Não declarar uma pessoa sem possibilidade de arrependimento."
+          },
+          {
+            "verse": 31,
+            "observation": "A mãe e os irmãos de Jesus chegam e pedem que ele seja chamado.",
+            "interpretation": "A retomada da situação familiar que precedeu a controvérsia conduz à questão de pertencimento comunitário.",
+            "limit": "Não atribuir malícia a todos os familiares de Jesus."
+          },
+          {
+            "verse": 32,
+            "observation": "As pessoas sentadas ao redor informam que os familiares o procuram.",
+            "interpretation": "A comunicação explicita o contraste espacial entre quem está fora e quem escuta Jesus dentro.",
+            "limit": "Não transformar posição física em prova de condição espiritual."
+          },
+          {
+            "verse": 33,
+            "observation": "Jesus responde perguntando quem são sua mãe e seus irmãos.",
+            "interpretation": "A pergunta prepara uma definição ampliada dos vínculos que caracterizam sua comunidade de discípulos.",
+            "limit": "Não interpretar a pergunta como rejeição definitiva dos parentes."
+          },
+          {
+            "verse": 34,
+            "observation": "Jesus olha para os que estão sentados ao redor e os apresenta como família.",
+            "interpretation": "A relação de escuta em torno de Jesus recebe significado comunitário superior à simples proximidade física.",
+            "limit": "Não usar a imagem para criar dependência de líderes religiosos."
+          },
+          {
+            "verse": 35,
+            "observation": "Jesus identifica como família quem realiza a vontade de Deus.",
+            "interpretation": "O parentesco figurado inclui pessoas pela resposta concreta à vontade divina, para além do laço de sangue.",
+            "limit": "Não contrapor obediência cristã ao cuidado responsável dos parentes."
+          }
+        ]
+      }
+    }
+  }
+]

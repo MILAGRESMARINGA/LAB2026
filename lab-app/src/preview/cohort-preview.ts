@@ -54,7 +54,9 @@ export function reviewPreviewEntry(state:PreviewState,role:PreviewRole,id:string
  if(cohort.status==='ended'||!cohort.accepting)throw Error('As inscrições desta turma estão encerradas.');
  if(approve){
   if(cohort.members.some(m=>m.personId===personId))throw Error('Inscrição anterior preservada.');
-  if(next.cohorts.some(c=>c.status!=='ended'&&c.members.some(m=>m.personId===personId&&m.status==='active')))throw Error('O leitor já tem uma turma em andamento.');
+  // Competition closure does not terminate a late entrant's own reading.
+  // Count that still-active attempt too, or one reader could credit two cohorts.
+  if(next.cohorts.some(c=>c.members.some(m=>m.personId===personId&&mayContinuePreviewReading(c,m))))throw Error('O leitor já tem uma turma em andamento.');
   cohort.members.push({personId,joinedOn:next.date,status:'active',late:next.date>cohort.start,completedDays:0,xp:0,nextOpen:next.date>cohort.start?next.date:cohort.start});
  }
  cohort.requests=cohort.requests.filter(p=>p!==personId);return next;

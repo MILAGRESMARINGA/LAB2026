@@ -60,7 +60,41 @@ Encontros completos incluídos nesta versão da biblioteca:
 - [x] Dia 19: Gênesis 34–35, Salmo 19 e João 19 publicados; 116 comentários conferidos na ONBV. Total: 19 dias, 73 capítulos e 2.107 comentários.
 - [x] Dia 20: Gênesis 36–37, Salmo 20 e João 20 publicados; 119 comentários conferidos na ONBV. Total: 20 dias, 77 capítulos e 2.226 comentários.
 - [x] Dia 21: Gênesis 38–39, Salmo 21 e João 21 publicados; 91 comentários conferidos na ONBV. Total: 21 dias, 81 capítulos e 2.317 comentários. Evangelho de João completo.
-- [ ] Dia 22: Gênesis 40–41, Salmo 22 e Mateus 1.
+- [x] Dia 22: Gênesis 40–41, Salmo 22 e Mateus 1 publicados; 136 comentários conferidos na ONBV. Total: 22 dias, 85 capítulos e 2.453 comentários.
+- [x] Dia 23: Gênesis 42–43, Salmo 23 e Mateus 2 publicados; 101 comentários conferidos na ONBV. Total: 23 dias, 89 capítulos e 2.554 comentários.
+- [x] Dia 24: Gênesis 44–45, Salmo 24 e Mateus 3 publicados; 89 comentários conferidos na ONBV. Total: 24 dias, 93 capítulos e 2.643 comentários.
+- [x] Dia 25: Gênesis 46–47, Salmo 25 e Mateus 4 publicados; 112 comentários conferidos na ONBV. Total: 25 dias, 97 capítulos e 2.755 comentários.
+- [x] Dia 26: Gênesis 48–49, Salmo 26 e Mateus 5 publicados; 115 comentários conferidos na ONBV. Total: 26 dias, 101 capítulos e 2.870 comentários.
+- [x] Dia 27: Gênesis 50, Salmo 27 e Mateus 6 publicados; 74 comentários conferidos na ONBV. Bloco Criação e promessa completo: 27 dias, 104 capítulos e 2.944 comentários.
+- [x] Dia 28: Êxodo 1–2, Salmo 28 e Mateus 7 publicados; 85 comentários conferidos na ONBV. Total: 28 dias, 108 capítulos e 3.029 comentários. Início do bloco Egito, aliança e santidade.
+- [x] Dia 29: Êxodo 3–4, Salmo 29 e Mateus 8 publicados; 98 comentários conferidos na ONBV. Total: 29 dias, 112 capítulos e 3.127 comentários.
+- [x] Dia 30: Êxodo 5–6, Salmo 30 e Mateus 9 publicados; 103 comentários conferidos na ONBV. Total: 30 dias, 116 capítulos e 3.230 comentários.
+- [x] Dia 31: Êxodo 7–8, Salmo 31 e Mateus 10 publicados; 123 comentários conferidos na ONBV. Total: 31 dias, 120 capítulos e 3.353 comentários.
+- [x] Dia 32: Êxodo 9–10, Salmo 32 e Mateus 11 publicados; 105 comentários conferidos na ONBV. Total: 32 dias, 124 capítulos e 3.458 comentários.
+- [x] Dia 33: Êxodo 11–12, Salmo 33 e Mateus 12 publicados; 133 comentários conferidos na ONBV. Total: 33 dias, 128 capítulos e 3.591 comentários.
+- [x] Dia 34: Êxodo 13–14, Salmo 34 e Mateus 13 publicados; 133 comentários conferidos na ONBV. Total: 34 dias, 132 capítulos e 3.724 comentários.
+- [x] Dia 35: Êxodo 15–16, Salmo 35 e Mateus 14 publicados; 127 comentários conferidos na ONBV. Total: 35 dias, 136 capítulos e 3.851 comentários.
+- [x] Dia 36: Êxodo 17–18, Salmo 36 e Mateus 15 publicados; 94 comentários conferidos na ONBV. Total: 36 dias, 140 capítulos e 3.945 comentários.
+- [x] Dia 37: Êxodo 19–20, Salmo 37 e Mateus 16 publicados; 119 comentários conferidos na ONBV. Total: 37 dias, 144 capítulos e 4.064 comentários.
+- [x] Dia 38: Êxodo 21–22, Salmo 38 e Mateus 17 publicados; 116 comentários conferidos na ONBV. Total: 38 dias, 148 capítulos e 4.180 comentários.
+- [x] Dia 39: Êxodo 23–24, Salmo 39 e Mateus 18 publicados; 99 comentários conferidos na ONBV. Total: 39 dias, 152 capítulos e 4.279 comentários.
+- [x] Dia 40: Êxodo 25–26, Salmo 40 e Mateus 19 publicados; 124 comentários conferidos na ONBV. Total: 40 dias, 156 capítulos e 4.403 comentários.
+- [x] Dia 41: Êxodo 27–28, Salmo 41 e Mateus 20 publicados; 111 comentários conferidos na ONBV. Total: 41 dias, 160 capítulos e 4.514 comentários.
+- [x] Dia 42: Êxodo 29–30, Salmo 42 e Mateus 21 publicados; 141 comentários conferidos na ONBV. Total: 42 dias, 164 capítulos e 4.655 comentários.
+- [x] Dia 43: Êxodo 31–32, Salmo 43 e Mateus 22 publicados; 104 comentários conferidos na ONBV. Total: 43 dias, 168 capítulos e 4.759 comentários.
+- [x] Dia 44: Êxodo 33–34, Salmo 44 e Mateus 23 publicados; 123 comentários conferidos na ONBV. Total: 44 dias, 172 capítulos e 4.882 comentários.
+- [x] Dia 45: Êxodo 35–36, Salmo 45 e Mateus 24 publicados; 141 comentários conferidos na ONBV. Total: 45 dias, 176 capítulos e 5.023 comentários.
+- [x] Dia 46: Êxodo 37–38, Salmo 46 e Mateus 25 publicados; 117 comentários conferidos na ONBV. Total: 46 dias, 180 capítulos e 5.140 comentários.
+- [x] Dia 47: Êxodo 39–40, Salmo 47 e Mateus 26 publicados; 165 comentários conferidos na ONBV. Total: 47 dias, 184 capítulos e 5.305 comentários. Livro de Êxodo completo.
+- [x] Dia 48: Levítico 1–2, Salmo 48 e Mateus 27 publicados; 113 comentários conferidos na ONBV. Total: 48 dias, 188 capítulos e 5.418 comentários.
+- [x] Dia 49: Levítico 3–4, Salmo 49 e Mateus 28 publicados; 92 comentários conferidos na ONBV. Total: 49 dias, 192 capítulos e 5.510 comentários. Evangelho de Mateus completo.
+- [x] Dia 50: Levítico 5–6, Salmo 50 e Marcos 1 publicados; 117 comentários conferidos na ONBV. Total: 50 dias, 196 capítulos e 5.627 comentários.
+- [x] Dia 51: Levítico 7–8, Salmo 51 e Marcos 2 publicados; 121 comentários conferidos na ONBV. Total: 51 dias, 200 capítulos e 5.748 comentários.
+- [x] Dia 52: Levítico 9–10, Salmo 52 e Marcos 3 publicados; 88 comentários conferidos na ONBV. Total: 52 dias, 204 capítulos e 5.836 comentários.
+- [x] Dia 53: Levítico 11–12, Salmo 53 e Marcos 4 publicados; 102 comentários conferidos na ONBV. Total: 53 dias, 208 capítulos e 5.938 comentários.
+- [x] Dia 54: Levítico 13–14, Salmo 54 e Marcos 5 publicados; 166 comentários conferidos na ONBV. Total: 54 dias, 212 capítulos e 6.104 comentários.
+- [x] Dia 55: Levítico 15–16, Salmo 55 e Marcos 6 publicados; 146 comentários conferidos na ONBV. Total: 55 dias, 216 capítulos e 6.250 comentários.
+- [ ] Dia 56: Levítico 17–18, Salmo 56 e Marcos 7 — lote editorial completo (96 comentários); inserido e conferido no Supabase de homologação em 26/12. Publicação no banco oficial ainda pendente.
 - [ ] Etapas seguintes: avançar pela ordem da Jornada Histórica, mantendo as ferramentas por versículo separadas dos encontros de formação.
 - [ ] Avaliar busca assistida apenas com conteúdo próprio ou material com direitos confirmados; revisão editorial continua obrigatória.
 

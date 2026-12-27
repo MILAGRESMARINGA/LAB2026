@@ -1,0 +1,1258 @@
+[
+  {
+    "book_id": 3,
+    "chapter_number": 11,
+    "study": {
+      "literary_context": {
+        "author": "Levítico integra o Pentateuco, tradicionalmente associado a Moisés. Neste capítulo a instrução divina é dirigida a Moisés e Arão.",
+        "audience": "Israel, povo resgatado do Egito e chamado a distinguir-se na aliança; a igreja recebe o testemunho no conjunto das Escrituras.",
+        "genre": "Instrução legal cultual, organizada em categorias de animais, situações de contato e disposições sobre purificação.",
+        "setting": "Depois da instalação sacerdotal e do encargo de ensinar discernimento em Levítico 10, o livro entra nas normas que abrangem o cotidiano da comunidade."
+      },
+      "exegesis": {
+        "structure": "1–8: animais terrestres; 9–12: seres aquáticos; 13–23: aves e insetos; 24–40: contato com cadáveres, objetos e alimentos; 41–47: proibição e fundamento da santidade.",
+        "terms": [
+          {
+            "term": "Pureza ritual",
+            "explanation": "Condição regulada pelas instruções da aliança, distinta tanto da inocência moral quanto da higiene segundo a ciência moderna."
+          },
+          {
+            "term": "Impuros",
+            "explanation": "Classificação cultual de determinados animais e de situações de contato; muitas condições são temporárias e não implicam culpa ética."
+          },
+          {
+            "term": "Santidade",
+            "explanation": "Pertença e consagração ao Senhor, que fundamenta o chamado de Israel e orienta sua conduta."
+          },
+          {
+            "term": "Até a tarde",
+            "explanation": "Limite temporal explicitado para determinados estados de impureza, acompanhado em alguns casos de lavagem."
+          }
+        ]
+      },
+      "theology": "A santidade de Deus fundamenta o chamado de Israel. A libertação do Egito precede a consagração; o povo responde à ação divina com obediência. As regras de alimentação e pureza tornam concreta essa pertença na comunidade histórica. Na leitura cristã, Marcos 7 desloca a atenção da contaminação alimentar ao mal que procede do coração; 1 Pedro 1 retoma a convocação à santidade no contexto da esperança e da conduta. Na perspectiva pentecostal arminiana, a graça preveniente e a obra santificadora do Espírito capacitam a resposta responsável da fé; não se obtém perdão por uma dieta. O discernimento cristão inclui liberdade responsável e respeito às convicções judaicas, sem caricaturar a aliança de Israel.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 10,
+          "start": 8,
+          "end": 11,
+          "explanation": "A instrução aos sacerdotes inclui distinguir categorias cultuais e ensiná-las ao povo, preparando a legislação do capítulo seguinte."
+        },
+        {
+          "book_id": 2,
+          "chapter": 19,
+          "start": 3,
+          "end": 6,
+          "explanation": "O chamado à pertença e à santidade de Israel é precedido pelo testemunho da libertação do Egito."
+        },
+        {
+          "book_id": 41,
+          "chapter": 7,
+          "start": 17,
+          "end": 23,
+          "explanation": "O ensino de Jesus distingue o alimento que entra no corpo dos males que procedem do coração."
+        },
+        {
+          "book_id": 60,
+          "chapter": 1,
+          "start": 13,
+          "end": 16,
+          "explanation": "A convocação levítica à santidade é retomada para orientar a esperança e a conduta cristã."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural para estudar as classificações de criaturas, os utensílios e o contexto cultual da alimentação israelita."
+        }
+      ],
+      "reflection": "Discernimento não significa olhar o próximo com desprezo. Reconhecer a iniciativa graciosa de Deus convida a viver em integridade, inclusive em escolhas cotidianas. Diferenças de alimentação e tradição não autorizam superioridade espiritual.",
+      "tension": "Como cultivar uma vida consagrada sem transformar práticas externas em critério de dignidade ou de salvação? Como respeitar convicções diferentes à mesa?",
+      "learning": "Distinga regras cultuais de Israel, estados temporários de impureza e o fundamento da santidade. Na leitura cristã, a graça produz obediência, sem exigir as listas alimentares levíticas como condição para receber Cristo.",
+      "applications": [
+        "Releia os versos 44–45 e registre como a libertação precede o mandamento.",
+        "Em refeições comunitárias, acolha restrições alimentares religiosas, médicas e pessoais sem constrangimento.",
+        "Examine suas atitudes e palavras à luz de Marcos 7, sem substituir a orientação médica ou sanitária por ritos."
+      ],
+      "prayer": "Senhor santo, agradecemos tua graça que nos chama para ti. Concede-nos pelo Espírito discernimento, integridade e amor ao próximo. Que nossa obediência brote da fé e não de orgulho ou medo. Em nome de Jesus, amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "3:11",
+        "edition": "ONBV",
+        "thesis": "O discernimento cultual da alimentação e do contato com cadáveres expressa a pertença do Israel liberto ao Senhor santo.",
+        "summary": "Levítico 11 estabelece critérios alimentares para animais terrestres e aquáticos, enumera aves e insetos e descreve casos de contato com cadáveres. Distingue situações envolvendo roupas, utensílios, fontes e sementes. Encerra fundamentando as regras na santidade do Senhor que resgatou Israel do Egito.",
+        "reading_method": "Separe as listas de alimentos dos casos de contato e observe as condições de reintegração. Leia as notas da ONBV quando houver nomes de animais incertos. Compare a motivação em 44–45 com Êxodo 19 e a retomada no Novo Testamento.",
+        "movements": [
+          {
+            "title": "Animais terrestres",
+            "start": 1,
+            "end": 8,
+            "explanation": "Dois critérios combinados delimitam as espécies terrestres permitidas."
+          },
+          {
+            "title": "Criaturas aquáticas",
+            "start": 9,
+            "end": 12,
+            "explanation": "Barbatanas e escamas constituem critérios para as águas."
+          },
+          {
+            "title": "Aves e insetos",
+            "start": 13,
+            "end": 23,
+            "explanation": "O catálogo identifica restrições e exceções, sem corresponder necessariamente à taxonomia moderna."
+          },
+          {
+            "title": "Contato e objetos",
+            "start": 24,
+            "end": 40,
+            "explanation": "Cadáveres, vestes, utensílios, alimentos e sementes recebem disposições e exceções específicas."
+          },
+          {
+            "title": "Fundamento da santidade",
+            "start": 41,
+            "end": 47,
+            "explanation": "As restrições finais são relacionadas à santidade do Deus que libertou seu povo."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "Os sinais precisam coexistir; os exemplos seguintes mostram o que ocorre quando apenas um está presente."
+          },
+          {
+            "verse": 24,
+            "insight": "A impureza indicada tem duração determinada."
+          },
+          {
+            "verse": 39,
+            "insight": "Até um animal de espécie permitida pode produzir impureza quando morto."
+          },
+          {
+            "verse": 45,
+            "insight": "A motivação remete à libertação do Egito, não a uma recompensa por cumprir regras."
+          }
+        ],
+        "biblical_theology": "Êxodo 19:3–6 situa a vocação de Israel depois da libertação. Levítico 11:44–45 relaciona as disposições cultuais à santidade de Deus. Jesus, em Marcos 7, ensina que o mal humano procede do coração; 1 Pedro 1:13–16 aplica a convocação à santidade à conduta dos crentes. Essa leitura cristã não desautoriza a dignidade judaica nem confunde os contextos da aliança. A graça antecede e sustenta a resposta de fé.",
+        "doctrines": [
+          {
+            "title": "Santidade divina",
+            "verse": 44,
+            "teaching": "A consagração responde à identidade do Senhor santo, que chama seu povo para viver em fidelidade.",
+            "limit": "Não reduzir a santidade a um código de alimentação ou aparência."
+          },
+          {
+            "title": "Graça e obediência",
+            "verse": 45,
+            "teaching": "O resgate do Egito é lembrado como fundamento do chamado à fidelidade.",
+            "limit": "Não usar os mandamentos como forma de comprar o favor divino."
+          },
+          {
+            "title": "Discernimento",
+            "verse": 47,
+            "teaching": "Israel aprende a distinguir categorias cultuais na vida cotidiana; a igreja lê esse testemunho no contexto de Cristo.",
+            "limit": "Não equiparar pureza ritual à dignidade de pessoas nem às classificações da ciência."
+          }
+        ],
+        "interpretive_care": "Evite antijudaísmo e estigmatização de pessoas, animais ou culturas. As normas não constituem um manual moderno de epidemiologia, nutrição ou biologia. As notas de tradução reconhecem incertezas sobre várias espécies. Não iguale impureza temporária à culpa, doença ou possessão. A liberdade cristã não exige que judeus abandonem suas convicções alimentares nem autoriza desrespeitá-las.",
+        "questions": [
+          "Como os versos 24–25 e 39–40 distinguem uma condição cultual da condenação moral?",
+          "Por que o verso 45 menciona a saída do Egito antes de convocar à santidade?",
+          "Como Marcos 7 e 1 Pedro 1 ajudam a pensar a santidade na igreja sem desprezar Israel?"
+        ],
+        "exercise": "Faça duas colunas: alimentos e casos de contato. Identifique critérios, exceções e ações prescritas. Em seguida compare Levítico 11:44–45 com 1 Pedro 1:13–16 e escreva uma aplicação de integridade e respeito.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor comunica as instruções a Moisés e Arão.",
+            "interpretation": "A classificação integra a vida da aliança e envolve a mediação também sacerdotal.",
+            "limit": "Não presumir que toda lista religiosa contemporânea seja revelação divina."
+          },
+          {
+            "verse": 2,
+            "observation": "O povo recebe orientação sobre animais terrestres permitidos como alimento.",
+            "interpretation": "A alimentação cotidiana é incluída no horizonte da obediência de Israel.",
+            "limit": "Não confundir regras de mesa com hierarquia da dignidade humana."
+          },
+          {
+            "verse": 3,
+            "observation": "São requeridas em conjunto a divisão do casco e a ruminação.",
+            "interpretation": "O texto oferece um critério reconhecível na prática, não apenas uma lista de exemplos.",
+            "limit": "Não converter as categorias antigas em taxonomia zoológica moderna."
+          },
+          {
+            "verse": 4,
+            "observation": "O camelo exemplifica a presença de apenas uma das características exigidas.",
+            "interpretation": "A primeira exceção evidencia que um único critério não basta para autorizar o consumo.",
+            "limit": "Não atribuir maldade moral ao animal."
+          },
+          {
+            "verse": 5,
+            "observation": "O coelho, com identificação alternativa na nota, é excluído.",
+            "interpretation": "A descrição antiga corresponde ao modo como o animal era observado e classificado naquele contexto.",
+            "limit": "Não usar a linguagem da ruminação aqui como afirmação científica moderna."
+          },
+          {
+            "verse": 6,
+            "observation": "A lebre é igualmente excluída por não possuir o casco requerido.",
+            "interpretation": "O exemplo reafirma o caráter combinado dos sinais de distinção.",
+            "limit": "Não inventar propriedades patológicas para justificar a regra."
+          },
+          {
+            "verse": 7,
+            "observation": "O porco apresenta a condição do casco, mas não a da ruminação.",
+            "interpretation": "O exemplo inverso encerra a demonstração de que ambos os sinais são necessários.",
+            "limit": "Não desprezar povos que consomem carne suína ou os que a evitam."
+          },
+          {
+            "verse": 8,
+            "observation": "A proibição inclui consumo e contato com cadáveres desses animais.",
+            "interpretation": "A lei distingue a seleção alimentar e as consequências cultuais do contato com a morte.",
+            "limit": "Não extrair daí que tocar ou conviver com uma pessoa a torna indigna."
+          },
+          {
+            "verse": 9,
+            "observation": "Os animais aquáticos permitidos têm barbatanas e escamas.",
+            "interpretation": "O mesmo princípio de reconhecimento recebe critérios específicos para o meio aquático.",
+            "limit": "Não estabelecer critérios universais de segurança alimentar moderna."
+          },
+          {
+            "verse": 10,
+            "observation": "Criaturas aquáticas sem os sinais exigidos são rejeitadas para Israel.",
+            "interpretation": "A expressão de repulsa pertence à disposição alimentar da aliança, não a um juízo sobre o valor da criação.",
+            "limit": "Não legitimar crueldade contra a fauna aquática."
+          },
+          {
+            "verse": 11,
+            "observation": "A carne é proibida e seus cadáveres são considerados impuros.",
+            "interpretation": "A regra de consumo reaparece ao lado da classificação de cadáveres.",
+            "limit": "Não assumir que toda exposição a esses animais seja doença."
+          },
+          {
+            "verse": 12,
+            "observation": "O verso resume as características que delimitam a alimentação aquática.",
+            "interpretation": "A generalização consolida a orientação precedente para a vida cotidiana.",
+            "limit": "Não inferir que todos os alimentos permitidos são necessariamente seguros em qualquer situação."
+          },
+          {
+            "verse": 13,
+            "observation": "A lista de aves proibidas inicia com três nomes na tradução.",
+            "interpretation": "Diferente da regra dos cascos, aqui a identificação é feita pela enumeração de tipos.",
+            "limit": "As identificações antigas nem sempre coincidem com espécies atuais."
+          },
+          {
+            "verse": 14,
+            "observation": "A lista prossegue com o milhano e o falcão.",
+            "interpretation": "As notas de tradução evidenciam alternativas para alguns nomes tradicionais.",
+            "limit": "Não construir simbolismos doutrinários sobre espécies de identificação incerta."
+          },
+          {
+            "verse": 15,
+            "observation": "São incluídos diferentes tipos de corvo.",
+            "interpretation": "A expressão de variedade mostra que a regulamentação não se limita a um espécime.",
+            "limit": "Não concluir que o corvo sempre representa o mal nas Escrituras."
+          },
+          {
+            "verse": 16,
+            "observation": "Mais nomes são enumerados, com alternativas nas notas da edição.",
+            "interpretation": "A lista é um conjunto de designações de criaturas do mundo antigo, cuja precisão lexical pode ser difícil.",
+            "limit": "Não exigir certeza científica onde a própria tradução registra dúvidas."
+          },
+          {
+            "verse": 17,
+            "observation": "São mencionadas outras aves, entre elas a íbis na ONBV.",
+            "interpretation": "A sequência mantém a finalidade prática de reconhecer o que estava interditado.",
+            "limit": "Não derivar uma explicação sanitária universal de cada nome."
+          },
+          {
+            "verse": 18,
+            "observation": "O elenco inclui gralha, pelicano e abutre.",
+            "interpretation": "Embora alguns animais da lista sejam associados à carniça, o capítulo não explica cada interdição por esse comportamento.",
+            "limit": "Não supor uma razão única para todas as espécies."
+          },
+          {
+            "verse": 19,
+            "observation": "A lista termina incluindo morcego entre as criaturas voadoras.",
+            "interpretation": "O agrupamento antigo considera formas de locomoção perceptíveis, sem pretensão de classificação moderna em classes biológicas.",
+            "limit": "Não tratar morcegos como agentes intrinsecamente maus."
+          },
+          {
+            "verse": 20,
+            "observation": "Há uma regra geral de exclusão dos insetos voadores descritos pelo texto como os que andam sobre quatro pés.",
+            "interpretation": "A categoria prepara a exceção que será formulada imediatamente depois.",
+            "limit": "Não exigir que a descrição corresponda a uma contagem anatômica moderna."
+          },
+          {
+            "verse": 21,
+            "observation": "Insetos com pernas traseiras longas adaptadas ao salto constituem a exceção.",
+            "interpretation": "A disposição reconhece diferenças dentro do mesmo conjunto alimentar.",
+            "limit": "Não confundir autorização ritual com recomendação nutricional."
+          },
+          {
+            "verse": 22,
+            "observation": "São nomeados tipos de locustas, gafanhotos e grilos permitidos.",
+            "interpretation": "A escolha é delimitada pelo catálogo, embora algumas identificações permaneçam incertas segundo a nota.",
+            "limit": "Não recomendar ingestão de insetos desconhecidos."
+          },
+          {
+            "verse": 23,
+            "observation": "Os demais insetos voadores descritos ficam fora da exceção.",
+            "interpretation": "O verso fecha a unidade com contraste entre permissão específica e proibição geral.",
+            "limit": "Não descrever esses animais como portadores de culpa moral."
+          },
+          {
+            "verse": 24,
+            "observation": "O contato com determinados cadáveres produz impureza até a tarde.",
+            "interpretation": "A duração estipulada mostra que o estado cultual é temporário, não uma condição definitiva da pessoa.",
+            "limit": "Não equiparar contato involuntário à culpa ética."
+          },
+          {
+            "verse": 25,
+            "observation": "O transporte do cadáver exige lavagem das vestes e espera até a tarde.",
+            "interpretation": "A solução prescrita combina ação concreta com prazo de reintegração cultual.",
+            "limit": "Não criar rituais compulsivos de lavagem na prática cristã."
+          },
+          {
+            "verse": 26,
+            "observation": "O texto retoma a classificação dos cascos e menciona a impureza associada ao contato.",
+            "interpretation": "A descrição reafirma os critérios anteriores no contexto das regras de contato.",
+            "limit": "Não usar a passagem para transmitir medo de animais vivos."
+          },
+          {
+            "verse": 27,
+            "observation": "Cadáveres de quadrúpedes que andam sobre a planta dos pés geram impureza temporária.",
+            "interpretation": "O foco recai sobre os limites do contato com animais mortos nessa classe.",
+            "limit": "Não condenar a convivência atual com animais domésticos."
+          },
+          {
+            "verse": 28,
+            "observation": "Carregar tais cadáveres exige lavar as roupas e esperar até a tarde.",
+            "interpretation": "A repetição sistematiza a resposta prevista para o transporte.",
+            "limit": "O rito não substitui orientações profissionais para manusear animais mortos."
+          },
+          {
+            "verse": 29,
+            "observation": "O texto enumera criaturas pequenas que se movem junto ao solo.",
+            "interpretation": "A categoria organiza a atenção do leitor para animais que se movem junto ao chão, sem restringir a categoria ao ambiente doméstico.",
+            "limit": "Não atribuir características demoníacas a animais rastejantes."
+          },
+          {
+            "verse": 30,
+            "observation": "A enumeração prossegue com nomes de identificação por vezes alternativa.",
+            "interpretation": "O cuidado com as notas impede certeza indevida sobre cada espécie traduzida.",
+            "limit": "Não equiparar a nomenclatura da ONBV a uma classificação biológica exaustiva."
+          },
+          {
+            "verse": 31,
+            "observation": "O toque nas criaturas depois de mortas gera impureza até a tarde.",
+            "interpretation": "A referência explícita à morte esclarece o tipo de contato regulado nesta unidade.",
+            "limit": "Não afirmar que todo encontro com animais vivos contamina espiritualmente."
+          },
+          {
+            "verse": 32,
+            "observation": "Objetos de diversas matérias atingidos por cadáver devem passar pela água e pela espera prescrita.",
+            "interpretation": "As regras alcançam utensílios, não apenas pessoas e alimentos.",
+            "limit": "Não converter a lavagem prescrita em protocolo laboratorial."
+          },
+          {
+            "verse": 33,
+            "observation": "Vasilhas de barro atingidas pelo cadáver devem ser rompidas, e seu conteúdo é impuro.",
+            "interpretation": "O tratamento varia conforme o tipo de objeto; o texto não expõe uma teoria da porosidade ou dos micróbios.",
+            "limit": "Não inutilizar bens alheios com base em analogias religiosas."
+          },
+          {
+            "verse": 34,
+            "observation": "Alimento atingido pela água e líquido da vasilha também entram na classificação.",
+            "interpretation": "O contato indireto é considerado dentro da regulamentação específica.",
+            "limit": "Não substituir recomendações sanitárias atuais por essa regra antiga."
+          },
+          {
+            "verse": 35,
+            "observation": "Fornos e fogões de barro atingidos devem ser quebrados.",
+            "interpretation": "A lei considera também instrumentos de preparação da comida.",
+            "limit": "Não utilizar a prescrição para exigir destruição de objetos por suspeita espiritual."
+          },
+          {
+            "verse": 36,
+            "observation": "Fonte ou poço permanece limpo, ainda que o toque pessoal no cadáver gere impureza.",
+            "interpretation": "A exceção diferencia o reservatório de água da pessoa que toca o cadáver.",
+            "limit": "Não supor que água contendo animal morto seja segura para beber hoje."
+          },
+          {
+            "verse": 37,
+            "observation": "A semente destinada à semeadura permanece limpa quando atingida pelo cadáver nas condições descritas.",
+            "interpretation": "A disposição distingue o uso agrícola e prepara a diferença relativa à água no verso seguinte.",
+            "limit": "Não afirmar ausência de risco biológico numa semente contaminada."
+          },
+          {
+            "verse": 38,
+            "observation": "A água derramada na semente muda a classificação quando nela cai o cadáver.",
+            "interpretation": "A distinção entre os dois casos é textual; sua razão técnica não é declarada.",
+            "limit": "Não deduzir recomendações agrícolas modernas."
+          },
+          {
+            "verse": 39,
+            "observation": "Mesmo um animal de espécie permitida, ao morrer, produz impureza por contato com o cadáver.",
+            "interpretation": "Ser autorizado como alimento não equivale a estar isento de toda restrição cultual.",
+            "limit": "Não confundir morte natural com pecado pessoal."
+          },
+          {
+            "verse": 40,
+            "observation": "Consumo da carne e transporte do cadáver exigem lavagem de vestes e espera até a tarde.",
+            "interpretation": "A lei descreve caminhos concretos para lidar com a impureza temporária.",
+            "limit": "Não interpretar a lavagem como condição cristã para receber perdão."
+          },
+          {
+            "verse": 41,
+            "observation": "As criaturas rastejantes são interditadas como alimento nesta unidade.",
+            "interpretation": "O texto retoma a categoria terrestre antes da motivação de santidade.",
+            "limit": "Não negar o valor dessas criaturas no mundo criado."
+          },
+          {
+            "verse": 42,
+            "observation": "São mencionados animais que se movem pelo ventre, pelas patas ou rente ao chão.",
+            "interpretation": "Os modos de locomoção constituem sinais práticos na classificação antiga.",
+            "limit": "Não forçar correspondência com famílias zoológicas atuais."
+          },
+          {
+            "verse": 43,
+            "observation": "O mandamento requer que Israel não se torne impuro por essas criaturas.",
+            "interpretation": "A insistência dirige a atenção à obediência consciente nas práticas ordinárias.",
+            "limit": "Não transformar essa linguagem em desprezo pessoal ou étnico."
+          },
+          {
+            "verse": 44,
+            "observation": "A convocação à santidade se ancora na santidade do próprio Senhor.",
+            "interpretation": "Os detalhes alimentares são subordinados à pertença ao Deus santo, não apresentados como fim autônomo.",
+            "limit": "Não reduzir a santidade cristã a dieta ou aparência externa."
+          },
+          {
+            "verse": 45,
+            "observation": "O Senhor recorda que libertou Israel do Egito para ser seu Deus.",
+            "interpretation": "A libertação antecede a resposta de consagração: a identidade do povo decorre da iniciativa divina.",
+            "limit": "Não tomar a obediência como preço pago para comprar a graça de Deus."
+          },
+          {
+            "verse": 46,
+            "observation": "O verso identifica os grupos de animais abrangidos pelas leis.",
+            "interpretation": "A síntese relaciona as categorias terrestres, aquáticas e voadoras discutidas ao longo do capítulo.",
+            "limit": "Não ler a síntese como introdução a uma classificação científica universal."
+          },
+          {
+            "verse": 47,
+            "observation": "O fim explicita a função de distinguir pureza ritual e alimentos permitidos.",
+            "interpretation": "O discernimento aprendido em Israel serve à fidelidade da aliança; o Novo Testamento orienta a igreja em sua própria situação.",
+            "limit": "Não fazer das restrições alimentares um teste de salvação ou justificar preconceito religioso."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 3,
+    "chapter_number": 12,
+    "study": {
+      "literary_context": {
+        "author": "Levítico integra o Pentateuco, tradicionalmente associado a Moisés. Neste capítulo, a instrução é apresentada como palavra do Senhor comunicada a Moisés para Israel.",
+        "audience": "As famílias israelitas e os sacerdotes que recebem as ofertas à entrada do Tabernáculo; a igreja lê essa legislação no contexto da história bíblica da aliança.",
+        "genre": "Legislação sobre a pureza cultual após o parto, incluindo períodos de espera e disposições sobre as ofertas.",
+        "setting": "Após as distinções de animais e pureza em Levítico 11, o capítulo 12 aborda o nascimento de crianças e a reintegração da mãe ao culto no santuário. O capítulo 15 tratará de outros fluxos corporais."
+      },
+      "exegesis": {
+        "structure": "1–4: palavra divina, nascimento de um menino, circuncisão e purificação; 5: prazos no nascimento de menina; 6–7: conclusão ritual mediante ofertas; 8: alternativa para mulheres com menos recursos.",
+        "terms": [
+          {
+            "term": "Impureza ritual",
+            "explanation": "Condição regulada pelas normas israelitas de acesso ao sagrado, associada neste capítulo aos fluxos de sangue após o parto. Não equivale automaticamente a culpa moral."
+          },
+          {
+            "term": "Circuncisão",
+            "explanation": "Sinal da aliança com Abraão, prescrito em Gênesis 17 e retomado aqui para o oitavo dia de vida do menino."
+          },
+          {
+            "term": "Holocausto",
+            "explanation": "Oferta queimada, conforme a nota da ONBV em 12:6 e 12:8. Na conclusão da purificação, é distinguida da oferta pelo pecado."
+          },
+          {
+            "term": "Expiação",
+            "explanation": "A ONBV registra em 12:8 a alternativa de tradução expiação ou propiciação. Neste rito sacerdotal está ligada à purificação cultual da mãe; a passagem não identifica o parto como transgressão moral."
+          }
+        ]
+      },
+      "theology": "O capítulo apresenta regras específicas de Israel para tratar os fluxos posteriores ao nascimento e restabelecer o acesso cultual ao Tabernáculo. A linguagem de perdão usada pela ONBV deve ser lida junto com o objetivo expresso de purificação e não convertida em condenação do corpo feminino, da maternidade ou do sexo da criança. Lucas 2:21–24 situa Jesus e sua família na tradição de Israel, recordando a circuncisão e a oferta das duas aves prevista para quem não podia oferecer o cordeiro. Hebreus 10 ensina a suficiência do sacrifício de Cristo e o testemunho do Espírito acerca da nova aliança. A leitura cristã clássica, em perspectiva pentecostal arminiana, afirma a graça que precede a resposta humana, a fé e a santificação pelo Espírito; a mulher não depende de um pagamento ou de um procedimento cultual pós-parto para obter acesso a Deus em Cristo.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 17,
+          "start": 9,
+          "end": 14,
+          "explanation": "Apresenta a circuncisão como sinal da aliança com Abraão e prescreve sua realização no oitavo dia."
+        },
+        {
+          "book_id": 3,
+          "chapter": 15,
+          "start": 19,
+          "end": 24,
+          "explanation": "Regula a impureza associada à menstruação, condição ritual que o capítulo 12 menciona por comparação."
+        },
+        {
+          "book_id": 42,
+          "chapter": 2,
+          "start": 21,
+          "end": 24,
+          "explanation": "Narra a circuncisão de Jesus e a oferta de duas aves na purificação de Maria, em conformidade com a Lei."
+        },
+        {
+          "book_id": 58,
+          "chapter": 10,
+          "start": 11,
+          "end": 18,
+          "explanation": "Contrasta os sacrifícios repetidos com a entrega suficiente de Cristo e relaciona a nova aliança ao testemunho do Espírito."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural para aprofundar as normas de pureza, o santuário e as ofertas israelitas."
+        },
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: comentários sobre a purificação, a circuncisão e a apresentação de Jesus no templo."
+        }
+      ],
+      "reflection": "As mudanças e fragilidades do corpo humano não diminuem a dignidade de quem as atravessa. Em vez de fazer da maternidade ocasião de culpa ou de hierarquia entre meninos e meninas, a comunidade cristã pode acolher famílias com ajuda concreta, respeito à intimidade e oração.",
+      "tension": "Como ler as distinções cultuais e os diferentes prazos dessas instruções antigas com fidelidade ao texto, sem confundir pureza ritual, valor humano e responsabilidade moral?",
+      "learning": "Levítico 12 distingue períodos de purificação pós-parto, relaciona o oitavo dia à circuncisão e prevê o retorno cultual mediante ofertas, inclusive uma alternativa acessível. Lucas 2 testemunha a observância judaica da família de Jesus; Hebreus 10 aponta a suficiência de Cristo.",
+      "applications": [
+        "Leia o capítulo sem presumir que diferenças nos prazos correspondam a diferenças de dignidade entre crianças ou mães.",
+        "Ofereça ajuda prática a uma família no período pós-parto, respeitando suas decisões, privacidade e orientação de saúde.",
+        "Converse sobre acesso ao culto e cuidado pastoral sem cobranças religiosas, pressão para retornar rapidamente às atividades ou imposição de ritos."
+      ],
+      "prayer": "Senhor, agradecemos a vida e a graça que nos acolhe em Cristo. Que pelo Espírito saibamos cuidar de mães, bebês e famílias com paciência, respeito e compaixão. Livra-nos de julgamentos injustos e ensina-nos a praticar amor e santidade. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "3:12",
+        "edition": "ONBV",
+        "thesis": "O nascimento de uma criança é ocasião de prescrições de pureza cultual para a mãe, com prazos, ofertas e alternativa econômica, não de julgamento do valor da mulher ou da criança.",
+        "summary": "O Senhor comunica a Moisés normas de pureza ligadas ao parto. O nascimento de menino tem prazos de sete e trinta e três dias, com circuncisão no oitavo; para menina, duas semanas e sessenta e seis dias. Ao fim do período, a mãe apresenta ofertas, com alternativa de duas aves se não tiver recursos para o cordeiro. O rito sacerdotal conclui a purificação relacionada à perda de sangue.",
+        "reading_method": "Identifique os dois períodos previstos para cada caso e a restrição de acesso ao santuário. Distinga a circuncisão da purificação da mãe. Compare as ofertas com Lucas 2 e o ensino de Hebreus 10, sem atribuir à diferença dos prazos explicações que o texto não fornece.",
+        "movements": [
+          {
+            "title": "Nascimento de menino",
+            "start": 1,
+            "end": 4,
+            "explanation": "A ordem divina estabelece períodos de impureza e purificação da mãe e retoma a circuncisão do menino no oitavo dia."
+          },
+          {
+            "title": "Nascimento de menina",
+            "start": 5,
+            "end": 5,
+            "explanation": "Estabelece períodos diferentes para o nascimento de uma menina, sem apresentar uma razão para essa diferença."
+          },
+          {
+            "title": "Conclusão e acesso ao culto",
+            "start": 6,
+            "end": 8,
+            "explanation": "Após o período previsto, as ofertas são apresentadas ao sacerdote, com alternativa para quem não dispõe de recursos para um cordeiro."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "O texto aproxima a condição da mãe após o parto às normas de pureza menstrual."
+          },
+          {
+            "verse": 4,
+            "insight": "A proibição de tocar o sagrado e frequentar o Tabernáculo delimita o âmbito cultual da norma."
+          },
+          {
+            "verse": 5,
+            "insight": "Os períodos são duplicados no nascimento de menina, mas a passagem não explica a razão."
+          },
+          {
+            "verse": 8,
+            "insight": "A alternativa de duas aves preserva a possibilidade de cumprir o rito quando faltam recursos para o cordeiro."
+          }
+        ],
+        "biblical_theology": "A circuncisão liga a família israelita à história da aliança com Abraão. O retorno cultual da mãe, regulado aqui, é reconhecível na narrativa de Lucas sobre Maria e Jesus. Hebreus proclama a entrega definitiva do Filho e a ação santificadora em favor dos que recebem sua obra. Na leitura cristã, a presença do Espírito não depende de repetir o rito pós-parto do Tabernáculo, e o testemunho de Israel merece ser lido em seu próprio contexto.",
+        "doctrines": [
+          {
+            "title": "Pureza e responsabilidade",
+            "verse": 4,
+            "teaching": "O capítulo regula uma condição corporal em relação ao santuário; suas restrições não equivalem necessariamente a uma acusação de pecado voluntário.",
+            "limit": "Não transformar perda de sangue, maternidade ou condição corporal em inferioridade moral."
+          },
+          {
+            "title": "Graça e acesso",
+            "verse": 8,
+            "teaching": "A legislação prevê meios de cumprir o rito mesmo quando os recursos são limitados; em Cristo, a graça não é adquirida por poder econômico.",
+            "limit": "Não exigir pagamentos religiosos nem reproduzir o ritual como condição de acolhimento na igreja."
+          }
+        ],
+        "interpretive_care": "A ONBV emprega a linguagem de oferta pelo pecado e perdão em 12:6–8, que precisa ser interpretada junto ao propósito declarado da purificação. O texto não identifica como transgressão o ato de dar à luz. A diferença entre os prazos após menino e menina permanece sem explicação no capítulo: não a justifique por hipóteses biológicas, suposta culpa adicional da mulher ou menor valor da filha. Não extrapole os prazos cultuais para protocolos médicos, regras de isolamento social ou impedimentos ao culto cristão. Respeite a tradição judaica e as necessidades concretas de saúde e descanso da mãe.",
+        "questions": [
+          "Que elementos do texto demonstram que a impureza é tratada no âmbito de acesso ao santuário?",
+          "Como Lucas 2 ajuda a compreender a relação da família de Jesus com as prescrições de Levítico 12?",
+          "Como uma comunidade pode apoiar mães e famílias sem impor culpa, cobranças ou restrições indevidas?"
+        ],
+        "exercise": "Compare Gênesis 17:9–14, Levítico 12:1–8 e Lucas 2:21–24. Registre quais ações pertencem à circuncisão e à purificação; depois escreva duas maneiras de exercer cuidado cristão por famílias no pós-parto.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A instrução seguinte é introduzida como palavra do Senhor a Moisés.",
+            "interpretation": "O capítulo integra a sequência de disposições cultuais comunicadas a Israel por meio de Moisés, e deve ser lido nesse contexto.",
+            "limit": "Não equiparar costumes contemporâneos a mandamentos divinos."
+          },
+          {
+            "verse": 2,
+            "observation": "Para o nascimento de um menino, o texto prescreve sete dias de impureza, comparados ao período menstrual.",
+            "interpretation": "A comparação vincula o estado descrito às normas israelitas de pureza relativas ao sangue, não a uma acusação de má conduta da mãe.",
+            "limit": "Não usar a norma para estigmatizar mulheres ou o nascimento."
+          },
+          {
+            "verse": 3,
+            "observation": "A circuncisão do menino é prescrita para o oitavo dia após o nascimento.",
+            "interpretation": "A disposição retoma o sinal da aliança com Abraão de Gênesis 17, distinguindo o rito do menino do período de purificação da mãe.",
+            "limit": "Não impor circuncisão como requisito para salvação cristã."
+          },
+          {
+            "verse": 4,
+            "observation": "A mãe aguarda mais trinta e três dias, sem tocar coisas sagradas nem ir ao Tabernáculo.",
+            "interpretation": "A perda de sangue situa a espera no âmbito da purificação, e a referência expressa ao santuário define as restrições cultuais mencionadas neste verso.",
+            "limit": "Não estabelecer a partir daqui duração de repouso médico ou impedir mulheres de orar."
+          },
+          {
+            "verse": 5,
+            "observation": "Para o nascimento de menina, são indicadas duas semanas e sessenta e seis dias de purificação posterior.",
+            "interpretation": "Os períodos diferem do caso anterior, mas a ausência de uma justificativa textual recomenda reconhecer o dado sem criar uma explicação causal.",
+            "limit": "Não deduzir inferioridade da menina, culpa maior da mãe ou explicação médica não fornecida."
+          },
+          {
+            "verse": 6,
+            "observation": "Ao final de ambos os prazos, a mãe leva um cordeiro de um ano e uma ave à entrada do Tabernáculo.",
+            "interpretation": "As ofertas têm finalidades distintas: uma é queimada integralmente e a outra é designada oferta pelo pecado. O texto prevê o mesmo procedimento após menino ou menina.",
+            "limit": "Não exigir sacrifícios animais ou cobranças pós-parto na igreja."
+          },
+          {
+            "verse": 7,
+            "observation": "O sacerdote apresenta as ofertas, e a ONBV relaciona perdão e purificação da perda de sangue pós-parto.",
+            "interpretation": "A conclusão explicita a finalidade cultual do rito. A linguagem de perdão não permite concluir que dar à luz seja, em si, pecado moral.",
+            "limit": "Não atribuir culpa a mães por processos fisiológicos naturais."
+          },
+          {
+            "verse": 8,
+            "observation": "Caso a mãe não possa oferecer o cordeiro, duas aves são apresentadas em lugar do cordeiro e da ave previstos no verso 6, mantendo as duas finalidades das ofertas.",
+            "interpretation": "O sacerdote conclui o rito de purificação com uma alternativa economicamente acessível, a mesma modalidade registrada em Lucas 2:24 para a família de Jesus.",
+            "limit": "Não tratar a contribuição financeira como medida de fé, dignidade ou condição do perdão."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 53,
+    "study": {
+      "literary_context": {
+        "author": "O título do salmo atribui o poema a Davi e o destina ao responsável pela música; não identifica um episódio preciso.",
+        "audience": "A comunidade de Israel que canta e medita sobre a injustiça humana e a expectativa de restauração divina.",
+        "genre": "Poema sapiencial e denúncia profética em linguagem litúrgica, com súplica final.",
+        "setting": "O salmo apresenta estreita relação literária com o Salmo 14, mas possui formulações próprias, especialmente no verso 5; a indicação mahalath não determina uma ocasião histórica inequívoca."
+      },
+      "exegesis": {
+        "structure": "1–3: Diagnóstico universal da corrupção; 4–5: Opressão e juízo divino; 6: Esperança de libertação e alegria.",
+        "terms": [
+          {
+            "term": "Tolo",
+            "explanation": "Categoria sapiencial que denuncia a disposição moral de viver como se Deus não importasse, não uma classificação intelectual."
+          },
+          {
+            "term": "Buscar Deus",
+            "explanation": "Expressa a orientação da vida para Deus e seus caminhos, em contraste com a autossuficiência denunciada."
+          },
+          {
+            "term": "Sião",
+            "explanation": "Centro simbólico e histórico da esperança de Israel na presença e ação libertadora do Senhor."
+          }
+        ]
+      },
+      "theology": "A rebelião contra Deus é raiz de injustiças concretas, e a universalidade do diagnóstico impede que o leitor se apresente como inerentemente superior. Na perspectiva cristã clássica e arminiana, o pecado torna todos necessitados da graça; Deus chama e capacita a resposta de fé, sem tornar o arrependimento um mérito. O Espírito Santo produz renovação e fruto de justiça. A esperança de Israel não é apagada pela leitura cristã.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 14,
+          "start": 1,
+          "end": 6,
+          "explanation": "O poema paralelo apresenta o mesmo diagnóstico, mas também enfatiza Deus como refúgio dos pobres e justos."
+        },
+        {
+          "book_id": 23,
+          "chapter": 59,
+          "start": 1,
+          "end": 4,
+          "explanation": "Isaías relaciona a separação causada pelas iniquidades a práticas concretas de violência, mentira e injustiça."
+        },
+        {
+          "book_id": 45,
+          "chapter": 3,
+          "start": 9,
+          "end": 12,
+          "explanation": "Paulo emprega linguagem dos salmos para concluir que judeus e gentios estão debaixo do pecado, impedindo a vanglória."
+        },
+        {
+          "book_id": 49,
+          "chapter": 2,
+          "start": 1,
+          "end": 8,
+          "explanation": "A descrição da morte espiritual dá lugar à misericórdia de Deus, à vida em Cristo e à salvação pela graça mediante a fé."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar as circunstâncias literárias e culturais."
+        }
+      ],
+      "reflection": "O salmo convida a examinar o próprio coração antes de acusar os outros. A confiança no Senhor pode alimentar coragem para proteger quem sofre opressão e cultivar relações justas.",
+      "tension": "A denúncia intensa da maldade humana convive com a esperança de restauração. A confiança no juízo de Deus não transfere ao leitor o direito de praticar vingança.",
+      "learning": "Ninguém é autossuficiente diante do pecado. A esperança bíblica aponta para a ação salvadora de Deus e para uma resposta responsável à sua misericórdia.",
+      "applications": [
+        "Examine em oração onde você vive como se a justiça de Deus não tivesse importância.",
+        "Identifique uma prática concreta de justiça e solidariedade que possa exercer nesta semana.",
+        "Escute pessoas de convicções distintas com respeito e testemunhe da graça sem humilhá-las."
+      ],
+      "prayer": "Senhor, livra-nos da autossuficiência e do desprezo pelo próximo. Dá-nos um coração que te busca, defende os oprimidos e espera em tua misericórdia. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:53",
+        "edition": "ONBV",
+        "thesis": "A corrupção humana e a opressão exigem a intervenção do Senhor, em quem Israel encontra esperança de libertação.",
+        "summary": "O poema parte da negação interior de Deus e descreve suas consequências morais, ampliando o diagnóstico para toda a humanidade. A imagem de devorar o povo denuncia a violência da exploração. À expectativa de juízo contrapõe-se a oração para que Israel experimente restauração e alegria.",
+        "reading_method": "Leia o título como indicação litúrgica sem acrescentar um verso na ONBV. Compare os três primeiros versos com Romanos 3:9–12 e os últimos versos com o Salmo 14.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 3,
+            "title": "Diagnóstico universal",
+            "explanation": "A negação interior, o exame divino e o desvio coletivo expõem a necessidade de graça."
+          },
+          {
+            "start": 4,
+            "end": 5,
+            "title": "Opressão e juízo",
+            "explanation": "O retrato dos malfeitores combina a denúncia da exploração e a expectativa da intervenção divina."
+          },
+          {
+            "start": 6,
+            "end": 6,
+            "title": "Esperança em Sião",
+            "explanation": "O desejo de restauração de Israel termina apontando para a alegria que procede da libertação divina."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A fala interior introduz o contraste sapiencial entre reconhecer a Deus e agir como se ele não existisse."
+          },
+          {
+            "verse": 3,
+            "insight": "A abrangência do diagnóstico inclui a humanidade e impede apropriação triunfalista da denúncia."
+          },
+          {
+            "verse": 6,
+            "insight": "A súplica no final não identifica a opressão com uma derrota definitiva do povo de Deus."
+          }
+        ],
+        "biblical_theology": "A denúncia do pecado percorre a Lei, os Profetas e os Salmos, e Paulo a retoma ao expor a necessidade de justificação em Cristo. Na graça de Deus, o ser humano pode responder pela fé ao chamado divino e viver uma obediência sustentada pelo Espírito Santo.",
+        "doctrines": [
+          {
+            "title": "Pecado universal",
+            "verse": 3,
+            "teaching": "A humanidade carece da intervenção de Deus, de modo que a fé não é motivo de superioridade moral.",
+            "limit": "Não afirmar que cada pessoa pratica todos os males imagináveis ou é incapaz de qualquer gesto de bondade."
+          },
+          {
+            "title": "Justiça divina",
+            "verse": 5,
+            "teaching": "A opressão não passa despercebida diante do Senhor, cujo juízo pertence a ele.",
+            "limit": "Não tomar para si a autoridade de punir ou declarar a condenação de indivíduos."
+          },
+          {
+            "title": "Esperança",
+            "verse": 6,
+            "teaching": "A súplica de Israel confia na restauração operada por Deus e na alegria que decorre da libertação.",
+            "limit": "Não estabelecer calendário de vitória nem negar a continuidade do sofrimento humano."
+          }
+        ],
+        "interpretive_care": "O termo tolo pertence ao gênero sapiencial e não autoriza insultar ateus ou pessoas de outras convicções. A imagem dos ossos no verso 5 é linguagem de juízo, não instrução para violência. O verso 6 refere-se à libertação de Israel; não o reduza a uma promessa individual de prosperidade.",
+        "questions": [
+          "Como o verso 3 impede uma leitura de superioridade religiosa?",
+          "Quais formas de exploração estão figuradas na imagem do verso 4?",
+          "Como esperar pela justiça divina sem praticar vingança?"
+        ],
+        "exercise": "Compare os versos 1–3 com Romanos 3:9–12. Registre uma conclusão sobre a necessidade de graça e uma ação para tratar o próximo com dignidade.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A fala interior do tolo é seguida por um retrato de corrupção moral.",
+            "interpretation": "A sabedoria do poema denuncia a disposição de organizar a vida sem considerar a autoridade de Deus e associa essa postura à injustiça.",
+            "limit": "Não usar a categoria sapiencial como insulto à inteligência de descrentes."
+          },
+          {
+            "verse": 2,
+            "observation": "Deus observa a humanidade e procura quem compreenda seus caminhos e o busque.",
+            "interpretation": "O olhar divino põe todo ser humano sob o mesmo exame, deslocando a avaliação da aparência religiosa para a disposição real do coração.",
+            "limit": "Não pressupor que uma profissão religiosa comprove a qualidade moral da pessoa."
+          },
+          {
+            "verse": 3,
+            "observation": "A humanidade inteira é descrita como desviada e corrompida.",
+            "interpretation": "O alcance universal da denúncia relativiza a pretensão de inocência do próprio leitor e evidencia nossa necessidade da graça divina.",
+            "limit": "Não negar a existência de atos concretos de bondade ou responsabilidade humana."
+          },
+          {
+            "verse": 4,
+            "observation": "Os malfeitores são figurados devorando o povo e deixando de orar.",
+            "interpretation": "A imagem do pão torna visível a naturalização cotidiana da exploração: a falta de relação com Deus aparece associada ao desprezo pelo próximo.",
+            "limit": "Não interpretar a metáfora como uma descrição de canibalismo literal."
+          },
+          {
+            "verse": 5,
+            "observation": "O poema descreve terror e humilhação dos opressores, com dispersão de ossos.",
+            "interpretation": "O juízo esperado inverte a relação de poder e expressa confiança de que a violência não terá a última palavra diante do Senhor.",
+            "limit": "Não justificar retaliação humana nem identificar automaticamente tragédias como castigo."
+          },
+          {
+            "verse": 6,
+            "observation": "O orante deseja que a libertação venha de Sião e traga alegria a Israel.",
+            "interpretation": "A esperança final centraliza a iniciativa divina e preserva o horizonte comunitário da restauração que o poema anseia.",
+            "limit": "Não impor uma data ou uma promessa de prosperidade particular."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 41,
+    "chapter_number": 4,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho não nomeia seu autor no corpo do texto; a tradição antiga da igreja o associa a Marcos.",
+        "audience": "A audiência do Evangelho acompanha Jesus formando discípulos e anunciando o Reino; o texto não identifica nominalmente seus primeiros leitores.",
+        "genre": "Narrativa evangélica com parábolas, interpretação de Jesus e relato de milagre.",
+        "setting": "O ministério galileu de Jesus reúne multidões à margem do lago. A transição do ensino à travessia liga a mensagem do Reino à pergunta sobre a identidade de quem o anuncia."
+      },
+      "exegesis": {
+        "structure": "1–9: Parábola do semeador; 10–20: Mistério do Reino e explicação; 21–25: Lâmpada, medida e escuta; 26–32: Crescimento e mostarda; 33–34: Método de ensino; 35–41: Tempestade e autoridade de Jesus.",
+        "terms": [
+          {
+            "term": "Parábola",
+            "explanation": "Comparação narrativa da vida cotidiana que ilumina a mensagem do Reino e solicita uma resposta; não exige equivalência para cada detalhe."
+          },
+          {
+            "term": "Mistério do Reino",
+            "explanation": "Realidade do governo de Deus que Jesus anuncia e cuja compreensão se recebe, não conhecimento esotérico adquirido por mérito."
+          },
+          {
+            "term": "Palavra",
+            "explanation": "Mensagem divina que Jesus identifica explicitamente como a semente na primeira parábola."
+          },
+          {
+            "term": "Fruto",
+            "explanation": "Resultado da escuta receptiva e perseverante da mensagem, sem equivalência automática a êxito financeiro."
+          }
+        ]
+      },
+      "theology": "Jesus anuncia o Reino com autoridade e convoca ouvintes a acolher a Palavra. A receptividade e a perseverança mostram que a graça não dispensa uma resposta responsável; na leitura arminiana, o chamado de Deus pode encontrar resistência humana. O crescimento do Reino depende da ação divina, e o Espírito capacita o testemunho. O poder de Cristo sobre o vento e o mar aponta para sua identidade, sem prometer aos discípulos uma vida livre de aflições.",
+      "connections": [
+        {
+          "book_id": 23,
+          "chapter": 6,
+          "start": 8,
+          "end": 10,
+          "explanation": "O chamado de Isaías inclui a advertência sobre o povo que ouve sem compreender, passagem retomada em Marcos 4:12."
+        },
+        {
+          "book_id": 19,
+          "chapter": 107,
+          "start": 23,
+          "end": 30,
+          "explanation": "O salmo descreve uma tempestade no mar e a resposta do Senhor ao clamor dos navegantes, oferecendo um importante paralelo à travessia de Jesus."
+        },
+        {
+          "book_id": 46,
+          "chapter": 3,
+          "start": 5,
+          "end": 9,
+          "explanation": "Paulo distingue o serviço dos que plantam e regam da ação de Deus que dá crescimento."
+        },
+        {
+          "book_id": 59,
+          "chapter": 1,
+          "start": 21,
+          "end": 25,
+          "explanation": "Tiago insiste em receber a Palavra com mansidão e praticá-la, em vez de limitar-se a escutá-la."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar as circunstâncias literárias e culturais."
+        }
+      ],
+      "reflection": "A maneira como recebemos a Palavra importa tanto quanto a quantidade de mensagens que ouvimos. Podemos semear com fidelidade, esperar com paciência e clamar a Cristo sem esconder nossas aflições.",
+      "tension": "Jesus exige escuta perseverante e ensina que o crescimento ultrapassa o controle humano. Os discípulos enfrentam perigo real ao obedecer sua orientação, embora a narrativa revele sua autoridade sobre a criação.",
+      "learning": "O discípulo aprende a ouvir, acolher, praticar e perseverar, dependendo da iniciativa de Deus. A confiança em Jesus se desenvolve mesmo quando circunstâncias difíceis despertam medo.",
+      "applications": [
+        "Escolha uma preocupação que esteja dificultando colocar a Palavra em prática e procure uma mudança concreta.",
+        "Compartilhe o ensino de Jesus sem tentar controlar a reação das pessoas ou manipular sua decisão.",
+        "Diante de um medo real, ore e também procure os recursos e a ajuda responsáveis disponíveis."
+      ],
+      "prayer": "Jesus, concede-nos ouvidos atentos, raízes profundas e confiança em tua autoridade. Pelo Espírito, ensina-nos a perseverar, servir com humildade e buscar ajuda em meio às dificuldades. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "41:4",
+        "edition": "ONBV",
+        "thesis": "O Reino anunciado por Jesus pede escuta e perseverança, cresce além do controle humano e é proclamado por aquele que exerce autoridade sobre a criação.",
+        "summary": "Marcos reúne parábolas sobre ouvir, receber e frutificar, explicitando o sentido do semeador e destacando o crescimento surpreendente do Reino. Uma travessia interrompida por uma tempestade revela a tensão entre o medo dos discípulos e a autoridade de Jesus, deixando aberta a pergunta sobre sua identidade.",
+        "reading_method": "Compare a narrativa dos versos 3–9 com a interpretação expressa nos versos 14–20. Nas demais parábolas, mantenha a comparação central sem impor alegorias. Observe a pergunta final dos discípulos após a tempestade.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 9,
+            "title": "O semeador",
+            "explanation": "O ensino à margem do lago descreve quatro condições em que a semente pode cair e seus resultados."
+          },
+          {
+            "start": 10,
+            "end": 20,
+            "title": "Ouvintes e resposta",
+            "explanation": "Jesus relaciona a Palavra a diferentes respostas do coração, incluindo resistência, abandono e perseverança."
+          },
+          {
+            "start": 21,
+            "end": 25,
+            "title": "Luz e escuta",
+            "explanation": "A lâmpada e a medida tornam a recepção e a prática da mensagem uma responsabilidade real dos ouvintes."
+          },
+          {
+            "start": 26,
+            "end": 32,
+            "title": "Crescimento do Reino",
+            "explanation": "As duas comparações agrícolas destacam o processo que ultrapassa o lavrador e a expansão a partir de pequenos começos."
+          },
+          {
+            "start": 33,
+            "end": 34,
+            "title": "O modo de ensinar",
+            "explanation": "O narrador resume a linguagem de parábolas e a explicação oferecida aos discípulos em particular."
+          },
+          {
+            "start": 35,
+            "end": 41,
+            "title": "Travessia e revelação",
+            "explanation": "A tempestade expõe a vulnerabilidade dos discípulos e a ação de Jesus conduz à pergunta sobre sua identidade."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 8,
+            "insight": "As três proporções de colheita indicam variedade dentro da fecundidade, não resultados idênticos."
+          },
+          {
+            "verse": 12,
+            "insight": "A citação de Isaías introduz a tensão entre revelação recebida e incompreensão persistente."
+          },
+          {
+            "verse": 27,
+            "insight": "O lavrador não explica nem controla o processo de germinação descrito na parábola."
+          },
+          {
+            "verse": 38,
+            "insight": "O sono de Jesus e o clamor dos discípulos mostram uma situação concreta de sono e perigo."
+          },
+          {
+            "verse": 41,
+            "insight": "A narrativa termina com a identidade de Jesus em primeiro plano, não apenas com o alívio da tempestade."
+          }
+        ],
+        "biblical_theology": "Isaías anuncia uma palavra que encontra resistência; Jesus relaciona o anúncio do Reino à recepção da Palavra. A igreja proclama o evangelho confiando na graça de Deus e no Espírito Santo para produzir fruto, sem coerção. O domínio de Jesus sobre a criação ressoa com a ação divina cantada nos Salmos e integra o testemunho cristão sobre sua identidade.",
+        "doctrines": [
+          {
+            "title": "Graça e perseverança",
+            "verse": 20,
+            "teaching": "A semente vem de fora e é acolhida; escutar, aceitar e frutificar definem a resposta que Jesus valoriza.",
+            "limit": "Não transformar a produção visível em prova infalível da salvação de alguém."
+          },
+          {
+            "title": "Reino de Deus",
+            "verse": 28,
+            "teaching": "O governo divino cresce para além da capacidade de controle dos trabalhadores humanos, que ainda possuem sua responsabilidade.",
+            "limit": "Não prometer crescimento numérico inevitável a toda organização religiosa."
+          },
+          {
+            "title": "Cristologia e fé",
+            "verse": 39,
+            "teaching": "A autoridade de Jesus sobre o vento e o mar é parte do testemunho narrativo que leva os discípulos a perguntar quem ele é.",
+            "limit": "Não confundir a autoridade de Cristo com um poder mágico disponível para controlar fenômenos naturais."
+          }
+        ],
+        "interpretive_care": "Marcos 4:12 cita Isaías e a ONBV nota a possibilidade de traduzir curados por perdoados; não se deve eliminar a tensão entre revelação e juízo nem concluir que Deus recusa todo arrependimento. Só o semeador recebe nesta unidade interpretação pormenorizada. A fé não torna a tempestade irreal, e a autoridade de Jesus não assegura a ausência de acidentes ou substitui cuidados de segurança.",
+        "questions": [
+          "Que obstáculos à escuta perseverante Jesus identifica nos versos 15–19?",
+          "O que as parábolas do crescimento ensinam sobre os limites do nosso controle?",
+          "Por que o capítulo termina com a pergunta dos discípulos sobre Jesus?"
+        ],
+        "exercise": "Faça duas colunas com os versos 3–9 e 14–20, anotando a correspondência que Jesus fornece. Depois compare Marcos 4:38–41 com Salmo 107:23–30.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A multidão se reúne à margem e Jesus se assenta em um barco para ensinar.",
+            "interpretation": "O contexto concreto mostra a adaptação do ensino à audiência, permitindo que a mensagem seja ouvida a partir de uma situação cotidiana.",
+            "limit": "Não tornar a localização física do ensino uma regra litúrgica."
+          },
+          {
+            "verse": 2,
+            "observation": "O narrador apresenta as parábolas como modo habitual de Jesus ensinar.",
+            "interpretation": "A comparação narrativa aproxima a mensagem das experiências conhecidas pelos ouvintes e suscita a necessidade de escuta atenta.",
+            "limit": "Não pressupor que toda parábola seja um código secreto."
+          },
+          {
+            "verse": 3,
+            "observation": "A parábola começa com o chamado à escuta e a atividade de um lavrador.",
+            "interpretation": "A abertura introduz uma ação que alcança vários terrenos; o foco se esclarecerá quando o próprio Jesus explicar a semente.",
+            "limit": "Não antecipar alegorias que o texto não sustenta."
+          },
+          {
+            "verse": 4,
+            "observation": "Parte da semente cai junto ao caminho e é comida pelas aves.",
+            "interpretation": "A primeira situação ilustra perda imediata da semente antes de qualquer crescimento, antecipando a explicação do verso 15.",
+            "limit": "Não identificar aves reais como portadoras de mal espiritual."
+          },
+          {
+            "verse": 5,
+            "observation": "Outra parte cai em terra rasa e brota rapidamente.",
+            "interpretation": "O crescimento inicial parece promissor, mas a condição do solo prepara o leitor para sua fragilidade no verso seguinte.",
+            "limit": "Não julgar o valor de uma pessoa por sua reação inicial."
+          },
+          {
+            "verse": 6,
+            "observation": "O sol seca a planta porque a raiz não é profunda.",
+            "interpretation": "A imagem revela a diferença entre aparência inicial e resistência duradoura diante das condições adversas.",
+            "limit": "Não concluir que todo sofrimento seja consequência de falta de raiz."
+          },
+          {
+            "verse": 7,
+            "observation": "Espinhos crescem e impedem as plantas de produzir fruto.",
+            "interpretation": "O terceiro cenário mostra crescimento concorrente que sufoca a semente, preparando o ensino sobre preocupações e desejos.",
+            "limit": "Não atribuir caráter intrinsecamente maligno a plantas reais."
+          },
+          {
+            "verse": 8,
+            "observation": "A boa terra produz colheitas em proporções diferentes.",
+            "interpretation": "O contraste narrativo mostra fecundidade apesar das perdas anteriores e permite reconhecer diversidade de resultados no terreno produtivo.",
+            "limit": "Não converter as proporções em promessas de retorno financeiro."
+          },
+          {
+            "verse": 9,
+            "observation": "Jesus encerra a comparação conclamando quem ouve a realmente ouvir.",
+            "interpretation": "O imperativo distingue a percepção superficial de uma escuta disposta a acolher o sentido do ensino apresentado.",
+            "limit": "Não reduzir capacidade de ouvir a uma habilidade física."
+          },
+          {
+            "verse": 10,
+            "observation": "Os Doze e outros discípulos perguntam sobre as parábolas em particular.",
+            "interpretation": "O grupo de aprendizes ultrapassa os Doze, e a pergunta manifesta a necessidade de aprofundamento depois de ouvir a comparação.",
+            "limit": "Não desprezar dúvidas sinceras como ausência de fé."
+          },
+          {
+            "verse": 11,
+            "observation": "Jesus distingue o mistério do Reino concedido aos discípulos do ensino por parábolas aos de fora.",
+            "interpretation": "A compreensão aparece como algo permitido e recebido, não conquista autônoma de um círculo intelectualmente superior.",
+            "limit": "Não transformar a distinção em justificativa de elitismo religioso."
+          },
+          {
+            "verse": 12,
+            "observation": "Jesus associa o ensino em parábolas à advertência registrada em Isaías.",
+            "interpretation": "A citação introduz o caráter judicial da incompreensão persistente; a nota ONBV admite perdão no lugar de cura e a tensão permanece.",
+            "limit": "Não usar este verso para desanimar pessoas que desejam arrependimento."
+          },
+          {
+            "verse": 13,
+            "observation": "Jesus questiona como entenderão outras parábolas se não compreenderem esta.",
+            "interpretation": "A pergunta destaca a função introdutória do semeador e prepara a explicação que orientará a leitura do restante do ensino.",
+            "limit": "Não presumir que toda parábola tenha explicação idêntica."
+          },
+          {
+            "verse": 14,
+            "observation": "Jesus identifica explicitamente a semente com a Palavra de Deus.",
+            "interpretation": "O sentido atribuído pelo próprio narrador da parábola orienta a comparação: a mensagem é comunicada aos ouvintes e exige acolhimento.",
+            "limit": "Não substituir a Palavra por ofertas financeiras ou projetos particulares."
+          },
+          {
+            "verse": 15,
+            "observation": "O caminho duro representa ouvintes dos quais Satanás retira a mensagem.",
+            "interpretation": "Jesus atribui à oposição espiritual uma dimensão da perda imediata da Palavra recebida apenas superficialmente.",
+            "limit": "Não diagnosticar ação demoníaca específica em pessoas que discordam."
+          },
+          {
+            "verse": 16,
+            "observation": "O solo pedregoso representa quem recebe a mensagem inicialmente com alegria.",
+            "interpretation": "A alegria inicial não é condenada, mas não esgota a resposta que o discipulado exige ao longo do tempo.",
+            "limit": "Não desprezar emoções legítimas da conversão."
+          },
+          {
+            "verse": 17,
+            "observation": "A falta de raiz leva ao abandono diante de sofrimento e perseguição pela Palavra.",
+            "interpretation": "Jesus distingue entusiasmo passageiro de perseverança; a oposição à mensagem pode testar a continuidade da fé professada.",
+            "limit": "Não culpabilizar vítimas de perseguição ou pessoas que precisam de cuidado."
+          },
+          {
+            "verse": 18,
+            "observation": "As sementes entre espinhos figuram quem chega a ouvir e receber as boas novas.",
+            "interpretation": "O terceiro tipo de ouvinte é caracterizado por uma recepção que encontrará obstáculos concorrentes descritos no próximo verso.",
+            "limit": "Não pressupor que toda dificuldade cotidiana produza abandono."
+          },
+          {
+            "verse": 19,
+            "observation": "Preocupações, ilusão da riqueza e seduções sufocam a mensagem e impedem o fruto.",
+            "interpretation": "O coração dividido permite que pressões e desejos assumam lugar dominante, comprometendo a prática da Palavra.",
+            "limit": "Não confundir necessidade econômica ou transtorno de ansiedade com incredulidade."
+          },
+          {
+            "verse": 20,
+            "observation": "A boa terra representa quem ouve, aceita e produz fruto em proporções diversas.",
+            "interpretation": "A explicação une recepção efetiva da mensagem e consequências na vida, sem exigir rendimento idêntico de todos os discípulos.",
+            "limit": "Não usar números para comparar o valor espiritual das pessoas."
+          },
+          {
+            "verse": 21,
+            "observation": "Jesus descreve a finalidade prática de uma lamparina colocada em pedestal.",
+            "interpretation": "A luz destinada a iluminar contrasta com o gesto absurdo de escondê-la e prepara a afirmação sobre revelação.",
+            "limit": "Não determinar um único equivalente alegórico para cada objeto doméstico."
+          },
+          {
+            "verse": 22,
+            "observation": "O verso anuncia que aquilo que está escondido virá à luz.",
+            "interpretation": "A ocultação não constitui o destino definitivo da revelação, apontando para uma manifestação que ultrapassa a compreensão atual dos ouvintes.",
+            "limit": "Não usar o texto para invadir privacidade ou expor vítimas."
+          },
+          {
+            "verse": 23,
+            "observation": "Jesus volta a chamar quem ouve para uma escuta efetiva.",
+            "interpretation": "A repetição conecta o ensino da luz à responsabilidade de receber e considerar a mensagem, em vez de ouvi-la casualmente.",
+            "limit": "Não confundir escuta espiritual com condição auditiva."
+          },
+          {
+            "verse": 24,
+            "observation": "A ONBV associa a prática do que se ouve à medida usada para julgar.",
+            "interpretation": "A medida destaca a responsabilidade no trato com os outros e com o ensino recebido; a escuta atenta não é mero acúmulo de informação.",
+            "limit": "Não formular uma lei matemática de recompensas materiais."
+          },
+          {
+            "verse": 25,
+            "observation": "Jesus afirma que quem tem receberá mais e quem não tem perderá o pouco.",
+            "interpretation": "No contexto da escuta, a advertência mostra que a receptividade e o descuido possuem consequências no aprendizado do Reino.",
+            "limit": "Não aplicar diretamente a afirmação como legitimação da desigualdade econômica."
+          },
+          {
+            "verse": 26,
+            "observation": "O Reino é comparado ao trabalho de lançar semente na terra.",
+            "interpretation": "Jesus inicia uma nova comparação explicitamente sobre o Reino, cuja sequência enfatizará o crescimento além do controle do lavrador.",
+            "limit": "Não transferir automaticamente todos os elementos da parábola anterior."
+          },
+          {
+            "verse": 27,
+            "observation": "A semente cresce enquanto passam dias e noites sem o lavrador conhecer o processo.",
+            "interpretation": "A comparação destaca que o desenvolvimento descrito não depende da consciência ou da supervisão contínua do trabalhador.",
+            "limit": "Não condenar o planejamento responsável ou a pesquisa científica."
+          },
+          {
+            "verse": 28,
+            "observation": "O desenvolvimento do fruto passa pelo talo, pelas espigas e pelos grãos maduros.",
+            "interpretation": "O percurso gradual representa crescimento que possui processo próprio e não pode ser reduzido ao instante de semear.",
+            "limit": "Não converter os estágios agrícolas em etapas obrigatórias de conversão."
+          },
+          {
+            "verse": 29,
+            "observation": "Quando o fruto amadurece, o lavrador emprega a foice para a colheita.",
+            "interpretation": "A comparação termina no tempo apropriado do fruto; a intervenção do trabalhador não antecipa o processo de maturação.",
+            "limit": "Não estabelecer datas para o juízo final com base nessa imagem."
+          },
+          {
+            "verse": 30,
+            "observation": "Jesus introduz outra comparação sobre o Reino mediante duas perguntas.",
+            "interpretation": "As perguntas orientam o leitor para uma imagem capaz de mostrar uma dimensão do Reino, não para uma definição exaustiva.",
+            "limit": "Não tratar comparações cotidianas como descrição material do céu."
+          },
+          {
+            "verse": 31,
+            "observation": "A semente de mostarda é apresentada entre as menores que se plantam.",
+            "interpretation": "O ponto de partida diminuto estabelece o contraste que permitirá retratar a expansão surpreendente descrita a seguir.",
+            "limit": "Não transformar a comparação em classificação botânica universal."
+          },
+          {
+            "verse": 32,
+            "observation": "A mostarda cresce, desenvolve grandes ramos e oferece abrigo às aves.",
+            "interpretation": "O contraste entre começo pequeno e resultado abrangente comunica a expansão notável do Reino sem detalhar uma alegoria de cada ave.",
+            "limit": "Não prometer que toda comunidade terá grande tamanho ou influência."
+          },
+          {
+            "verse": 33,
+            "observation": "O narrador descreve muitas parábolas conforme a condição de compreensão do público.",
+            "interpretation": "O ensino de Jesus considera a capacidade dos ouvintes, relacionando acessibilidade da mensagem à necessidade de aprendizado.",
+            "limit": "Não presumir que dificuldades de aprendizagem sejam defeitos espirituais."
+          },
+          {
+            "verse": 34,
+            "observation": "Marcos resume o uso público de parábolas e a explicação reservada aos discípulos.",
+            "interpretation": "A diferença entre ouvir e aprofundar aparece no processo de formação, em que Jesus oferece esclarecimentos a seus aprendizes.",
+            "limit": "Não usar o resumo para exigir segredo absoluto sobre o evangelho."
+          },
+          {
+            "verse": 35,
+            "observation": "Ao entardecer, Jesus orienta a travessia para o outro lado do lago.",
+            "interpretation": "A ordem introduz uma situação em que a obediência dos discípulos não os livra da adversidade narrada a seguir.",
+            "limit": "Não imaginar que toda orientação religiosa moderna seja equivalente à palavra de Jesus."
+          },
+          {
+            "verse": 36,
+            "observation": "Os discípulos deixam a multidão e outros barcos acompanham a viagem.",
+            "interpretation": "O detalhe dos barcos insere o episódio em uma travessia real narrada, sem informar o destino de cada embarcação.",
+            "limit": "Não inventar ações ou desfechos atribuídos aos demais navegantes."
+          },
+          {
+            "verse": 37,
+            "observation": "Uma tempestade intensa enche o barco de água e ameaça fazê-lo afundar.",
+            "interpretation": "O perigo é concreto, não uma mera impressão psicológica; a narrativa prepara o contraste com a intervenção de Jesus.",
+            "limit": "Não minimizar riscos físicos em nome da fé."
+          },
+          {
+            "verse": 38,
+            "observation": "Jesus dorme na popa e os discípulos o despertam com um clamor angustiado.",
+            "interpretation": "A cena combina a humanidade de Jesus, que dorme, com a percepção dos discípulos de que correm risco e precisam de socorro.",
+            "limit": "Não acusar quem clama em situações de medo de pecar necessariamente."
+          },
+          {
+            "verse": 39,
+            "observation": "Jesus repreende o vento e ordena que o mar se aquiete, seguindo-se calmaria.",
+            "interpretation": "O acontecimento evidencia sua autoridade sobre a criação e ressoa com relatos bíblicos da ação libertadora do próprio Senhor.",
+            "limit": "Não supor que qualquer cristão possa controlar fenômenos naturais por fórmulas."
+          },
+          {
+            "verse": 40,
+            "observation": "Jesus questiona o medo e a falta de fé dos discípulos após a calmaria.",
+            "interpretation": "A pergunta confronta sua compreensão incompleta de quem está com eles, convidando-os a crescer em confiança nele.",
+            "limit": "Não utilizar a repreensão para humilhar quem sofre ansiedade ou trauma."
+          },
+          {
+            "verse": 41,
+            "observation": "Os discípulos ficam espantados e perguntam quem é Jesus, a quem vento e ondas obedecem.",
+            "interpretation": "O capítulo termina com uma pergunta cristológica que desloca a atenção do milagre isolado para a identidade daquele que o realizou.",
+            "limit": "Não concluir que a fé garanta livramento de todo acidente ou sofrimento."
+          }
+        ]
+      }
+    }
+  }
+]

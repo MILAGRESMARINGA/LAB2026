@@ -1,0 +1,1340 @@
+[
+  {
+    "book_id": 2,
+    "chapter_number": 37,
+    "study": {
+      "literary_context": {
+        "author": "Êxodo pertence ao Pentateuco, tradicionalmente associado a Moisés; neste capítulo o narrador apresenta a fabricação dos móveis do santuário.",
+        "audience": "Israel libertado do Egito, povo da aliança; os cristãos recebem esse testemunho como Escritura e o interpretam à luz de Cristo sem desconsiderar sua origem israelita.",
+        "genre": "Relato de execução das instruções cultuais, com inventário de estruturas, materiais e medidas.",
+        "setting": "Após a oferta voluntária e a fabricação das estruturas da tenda em Êxodo 35–36, começa a execução dos móveis especificados anteriormente em Êxodo 25 e 30."
+      },
+      "exegesis": {
+        "structure": "1–9: arca e tampa; 10–16: mesa e utensílios; 17–24: candelabro e lâmpadas; 25–29: altar de incenso, óleo e incenso.",
+        "terms": [
+          {
+            "term": "Arca",
+            "explanation": "Caixa de madeira revestida de ouro, destinada às tábuas da aliança segundo Êxodo 25:16; os dispositivos de transporte correspondem ao caráter móvel do santuário."
+          },
+          {
+            "term": "Tampa e querubins",
+            "explanation": "Cobertura trabalhada em ouro, com duas figuras aladas integradas. Êxodo 25:22 associa a essa região o encontro e a comunicação de Deus com Moisés; Hebreus 9:5 chama a cobertura de propiciatório."
+          },
+          {
+            "term": "Candelabro",
+            "explanation": "Suporte artesanal destinado às sete lâmpadas de iluminação cultual, com motivos de amêndoa, flores e botões; não se trata de código numérico secreto."
+          },
+          {
+            "term": "Altar de incenso",
+            "explanation": "Móvel distinto do altar de sacrifícios, destinado à queima regular de incenso conforme Êxodo 30:1–8."
+          }
+        ]
+      },
+      "theology": "A fabricação cuidadosa dos móveis mostra a resposta concreta às instruções dadas por Deus, que voluntariamente se aproxima de Israel na aliança. O trabalho artístico tem dignidade e finalidade comunitária. O ouro não causa presença divina; em Êxodo 25:22 é o Senhor quem promete encontrar-se com Moisés. Hebreus contempla o santuário da primeira aliança e apresenta a mediação suficiente de Cristo, que oferece a si mesmo pelo Espírito eterno. Na leitura pentecostal arminiana, o serviço cristão responde à graça pela fé e pela cooperação responsável, sem transformar práticas materiais em instrumentos automáticos de salvação.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 25,
+          "start": 17,
+          "end": 22,
+          "explanation": "A instrução sobre a tampa e as figuras dos querubins culmina na promessa de encontro e comunicação com Moisés, iluminando a função dos objetos agora fabricados."
+        },
+        {
+          "book_id": 2,
+          "chapter": 30,
+          "start": 1,
+          "end": 8,
+          "explanation": "A fabricação do altar corresponde à orientação sobre sua forma, localização e finalidade: a queima regular de incenso diante do Senhor associada ao cuidado das lâmpadas."
+        },
+        {
+          "book_id": 58,
+          "chapter": 9,
+          "start": 1,
+          "end": 5,
+          "explanation": "Hebreus recorda o mobiliário da primeira aliança e nomeia o propiciatório; o autor reconhece o contexto cultual antes de desenvolver o argumento sobre Cristo."
+        },
+        {
+          "book_id": 58,
+          "chapter": 9,
+          "start": 11,
+          "end": 14,
+          "explanation": "O autor contrasta os recursos rituais da primeira aliança com o sacrifício singular de Cristo, que purifica a consciência para o serviço ao Deus vivo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: o comentário de contexto pode auxiliar a compreender técnicas artesanais e a configuração dos santuários no antigo Oriente Próximo."
+        }
+      ],
+      "reflection": "A atenção a detalhes aparentemente repetitivos torna visível a passagem da instrução à execução. A comunidade pode cuidar de seus espaços de culto e valorizar quem trabalha sem visibilidade pública. A ordem do relato lembra que bens e beleza são meios de serviço, não critérios da aprovação divina.",
+      "tension": "Como reconhecer a beleza e o cuidado material no culto sem confundir aparência, riqueza e presença de Deus? Como respeitar instruções próprias da aliança de Israel ao aplicá-las à vida cristã?",
+      "learning": "Os objetos do santuário serviam a propósitos concretos na aliança de Israel. A narrativa destaca obediência artesanal e responsabilidade; a leitura cristã encontra em Cristo a mediação suficiente, não na cópia dos objetos.",
+      "applications": [
+        "Agradeça a quem cuida silenciosamente do ambiente comunitário e contribua de acordo com seus recursos e competências.",
+        "Organize uma tarefa de serviço com finalidade clara, orçamento responsável e cuidado com os materiais, sem competir por prestígio.",
+        "Ao encontrar um símbolo bíblico, leia primeiro sua função no contexto histórico e observe como o Novo Testamento o emprega antes de formular aplicações."
+      ],
+      "prayer": "Senhor, obrigado pela tua iniciativa de te aproximares do teu povo. Ensina-nos a servir com cuidado e humildade, sem confiar em aparências. Pelo Espírito Santo, ajuda-nos a viver pela fé em Cristo e a valorizar o serviço de cada pessoa. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:37",
+        "edition": "ONBV",
+        "thesis": "Os artesãos executam os móveis e substâncias do culto israelita de acordo com as instruções recebidas, revelando a importância do serviço responsável em resposta à iniciativa de Deus.",
+        "summary": "O relato descreve a fabricação da arca, de sua tampa e dos querubins, depois da mesa e de seus utensílios. Detalha o candelabro, sua decoração e as lâmpadas. Finalmente passa ao altar de incenso e à preparação do óleo santo e do incenso especial. Revestimentos, medidas e dispositivos de transporte vinculam a obra ao caráter do santuário e à tarefa concreta de cada móvel.",
+        "reading_method": "Leia o capítulo como relato de execução, comparando as instruções dos capítulos 25 e 30 com o trabalho aqui descrito. Separe a observação dos detalhes artesanais da reflexão sobre a função cultual e das aplicações cristãs.",
+        "movements": [
+          {
+            "title": "Arca e tampa",
+            "start": 1,
+            "end": 9,
+            "explanation": "Bezalel fabrica a arca portátil, sua cobertura dourada e as figuras integradas dos querubins."
+          },
+          {
+            "title": "Mesa e utensílios",
+            "start": 10,
+            "end": 16,
+            "explanation": "A mesa de acácia revestida de ouro recebe moldura, suportes para transporte e utensílios cultuais."
+          },
+          {
+            "title": "Candelabro e iluminação",
+            "start": 17,
+            "end": 24,
+            "explanation": "A peça de ouro incorpora braços e ornamentos, acompanhados de lâmpadas e utensílios para seu cuidado."
+          },
+          {
+            "title": "Incenso e unção",
+            "start": 25,
+            "end": 29,
+            "explanation": "O altar de incenso recebe acabamento e dispositivo de transporte; especialistas preparam o óleo e o incenso prescritos."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 5,
+            "insight": "As varas de transporte correspondem à finalidade prática de mover a arca."
+          },
+          {
+            "verse": 8,
+            "insight": "As figuras ornamentais e a tampa foram fabricadas como uma peça inteira."
+          },
+          {
+            "verse": 24,
+            "insight": "A edição ONBV indica quantidade aproximada em quilos e registra em nota a medida hebraica."
+          },
+          {
+            "verse": 29,
+            "insight": "A fabricação dos componentes do santuário inclui ofício especializado de perfumaria."
+          }
+        ],
+        "biblical_theology": "A presença de Deus junto à arca é promessa da aliança em Êxodo 25, não efeito garantido pelo metal. Hebreus 9 recorda o santuário e usa sua linguagem cultual para afirmar a singularidade do sacrifício de Cristo. Não faz de cada medida ou adorno uma profecia isolada. A igreja serve em resposta à graça, reconhecendo o cuidado nas tarefas e a liberdade responsável de cooperar com os dons concedidos pelo Espírito.",
+        "doctrines": [
+          {
+            "title": "Iniciativa da aliança",
+            "verse": 6,
+            "teaching": "A fabricação da tampa remete à comunicação prometida por Deus em Êxodo 25:22, anterior à execução artesanal.",
+            "limit": "O objeto não produz revelação por si nem dá controle humano da presença divina."
+          },
+          {
+            "title": "Serviço e competência",
+            "verse": 17,
+            "teaching": "O trabalho integrado do candelabro manifesta o emprego da capacidade artística no propósito comum do santuário.",
+            "limit": "Não confundir habilidade técnica, riqueza material e maturidade espiritual."
+          },
+          {
+            "title": "Mediação em Cristo",
+            "verse": 29,
+            "teaching": "Os elementos cultuais são próprios da primeira aliança; Hebreus 9 aponta para a mediação singular e suficiente de Jesus Cristo.",
+            "limit": "Não reduzir a obra de Cristo ao valor de óleos, aromas ou rituais humanos."
+          }
+        ],
+        "interpretive_care": "As medidas métricas da ONBV são aproximadas; por exemplo, a largura e altura da arca em Êxodo 25:10 e 37:1 aparecem com pequenas diferenças na conversão. Não construir explicações místicas dessas variações. Evite atribuir significado obrigatório a números e ornamentos ou inferir poder mágico na matéria. A menção de querubins não resolve sozinha as diferentes convicções cristãs sobre imagens. Hebreus emprega o vocabulário do santuário em seu argumento sobre a mediação de Cristo, sem exigir desprezo pelo culto histórico de Israel.",
+        "questions": [
+          "Como o relato de execução ajuda a perceber a diferença entre uma instrução e sua realização prática?",
+          "O que os detalhes de transporte revelam sobre a realidade histórica da comunidade que usava o tabernáculo?",
+          "Como cuidar da beleza e dos materiais do culto mantendo a confiança em Deus, não em objetos?"
+        ],
+        "exercise": "Escolha um dos móveis e compare sua descrição com a instrução anterior. Anote sua função concreta, o que o texto não afirma sobre ele e uma aplicação responsável para o serviço comunitário.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Bezalel fabrica a arca de madeira de acácia com medidas definidas.",
+            "interpretation": "A obra segue uma finalidade estabelecida antes da ação artesanal, vinculando a habilidade ao serviço da aliança.",
+            "limit": "As medidas métricas aproximadas não são chaves espirituais."
+          },
+          {
+            "verse": 2,
+            "observation": "A arca recebe revestimento de ouro interno e externo e moldura.",
+            "interpretation": "O acabamento alcança tanto superfícies visíveis quanto internas, coerente com as instruções recebidas.",
+            "limit": "Não medir santidade pela quantidade de ouro empregada."
+          },
+          {
+            "verse": 3,
+            "observation": "Quatro argolas de ouro são fundidas para os cantos, duas por lado.",
+            "interpretation": "Os suportes mostram que a construção considera as necessidades concretas de deslocamento da comunidade.",
+            "limit": "Não converter o número de argolas em código profético."
+          },
+          {
+            "verse": 4,
+            "observation": "São feitas varas de acácia recobertas de ouro.",
+            "interpretation": "O artesão prepara os componentes do transporte com materiais compatíveis com a estrutura descrita anteriormente.",
+            "limit": "Não atribuir propriedades sagradas autônomas à madeira."
+          },
+          {
+            "verse": 5,
+            "observation": "Os suportes recebem as varas destinadas a carregar a arca.",
+            "interpretation": "O narrador explicita a utilidade prática de um detalhe técnico, impedindo que seja tratado apenas como ornamento.",
+            "limit": "Não estabelecer regras universais de transporte litúrgico hoje."
+          },
+          {
+            "verse": 6,
+            "observation": "A tampa é feita de ouro nas medidas indicadas.",
+            "interpretation": "A cobertura tem dimensões próprias e está ligada à região de encontro descrita em Êxodo 25:22.",
+            "limit": "Não presumir que uma réplica permita acesso a Deus."
+          },
+          {
+            "verse": 7,
+            "observation": "Dois querubins são trabalhados em ouro batido nas extremidades.",
+            "interpretation": "As figuras pertencem ao arranjo específico da cobertura ordenada para a arca da aliança.",
+            "limit": "Não transformar figuras em seres que o artesão controla."
+          },
+          {
+            "verse": 8,
+            "observation": "Os querubins e a tampa compõem uma peça inteira.",
+            "interpretation": "A unidade material confirma que os detalhes pertencem ao mesmo conjunto artesanal, não a objetos independentes.",
+            "limit": "Não criar alegoria doutrinária obrigatória a partir da fundição."
+          },
+          {
+            "verse": 9,
+            "observation": "As asas abertas cobrem a tampa, para a qual as figuras olham.",
+            "interpretation": "O posicionamento reproduz a descrição anterior do espaço de comunicação divina com Moisés.",
+            "limit": "Não concluir que o formato garante manifestação sobrenatural."
+          },
+          {
+            "verse": 10,
+            "observation": "O artesão faz a mesa de acácia com dimensões determinadas.",
+            "interpretation": "Um móvel distinto é preparado segundo sua função própria no serviço do santuário.",
+            "limit": "Não tornar suas dimensões necessárias à comunhão cristã."
+          },
+          {
+            "verse": 11,
+            "observation": "A mesa recebe ouro puro e moldura ao redor.",
+            "interpretation": "O acabamento da mesa evidencia o cuidado dedicado a esse elemento do conjunto cultual israelita.",
+            "limit": "Não confundir ornamentação com superioridade espiritual."
+          },
+          {
+            "verse": 12,
+            "observation": "Um friso e seu enfeite de ouro complementam a mesa.",
+            "interpretation": "O narrador diferencia o friso da moldura, preservando a especificidade das partes produzidas.",
+            "limit": "Não especular sobre os quatro dedos como número secreto."
+          },
+          {
+            "verse": 13,
+            "observation": "Quatro argolas são fundidas junto aos quatro pés da mesa.",
+            "interpretation": "Os pontos de apoio previstos na fabricação permitem preparar a mesa para deslocamentos posteriores.",
+            "limit": "Não deduzir uma norma sobre o desenho de altares modernos."
+          },
+          {
+            "verse": 14,
+            "observation": "As argolas são colocadas abaixo do friso para sustentar as varas.",
+            "interpretation": "Aqui o texto declara por que os encaixes existem, fornecendo uma interpretação funcional direta.",
+            "limit": "Não atribuir ao encaixe um significado espiritual necessário."
+          },
+          {
+            "verse": 15,
+            "observation": "Varas de acácia revestidas são preparadas para a mesa.",
+            "interpretation": "O meio de transporte é produzido junto ao móvel, revelando planejamento em vez de improvisação.",
+            "limit": "Não equiparar o transporte da mesa a uma ordenança cristã."
+          },
+          {
+            "verse": 16,
+            "observation": "Pratos, talheres, vasilhas e jarras são feitos de ouro.",
+            "interpretation": "A obra abrange utensílios menores destinados às práticas cultuais descritas nessa tradição.",
+            "limit": "Não associar valor dos utensílios à eficácia da oração."
+          },
+          {
+            "verse": 17,
+            "observation": "O candelabro de ouro batido reúne base, haste e ornamentos.",
+            "interpretation": "Sua integridade formal testemunha técnica artesanal aplicada a uma peça de iluminação do santuário.",
+            "limit": "Não confundir os motivos vegetais com uma doutrina secreta."
+          },
+          {
+            "verse": 18,
+            "observation": "Seis braços partem da haste central, três de cada lado.",
+            "interpretation": "O arranjo simétrico explica a disposição física dos suportes do candelabro, não uma escala de salvação.",
+            "limit": "Evitar numerologia dos braços e da haste central."
+          },
+          {
+            "verse": 19,
+            "observation": "Taças semelhantes a amêndoas, flores e botões decoram os braços.",
+            "interpretation": "Os elementos vegetais são descritos como formas do trabalho artístico repetido nos seis braços.",
+            "limit": "Não atribuir promessa individual a cada flor retratada."
+          },
+          {
+            "verse": 20,
+            "observation": "A haste central tem quatro taças com flores e botões.",
+            "interpretation": "O desenho da haste se distingue dos braços laterais sem perder a unidade visual da peça.",
+            "limit": "Não fazer da diferença quantitativa uma revelação oculta."
+          },
+          {
+            "verse": 21,
+            "observation": "Há botões sob os pares de braços saídos da haste.",
+            "interpretation": "O detalhe localiza os adornos junto às junções e permite compreender a configuração concreta do conjunto.",
+            "limit": "Não inferir hierarquias de dons a partir dessas junções."
+          },
+          {
+            "verse": 22,
+            "observation": "Braços, botões e candelabro formam uma peça de ouro batido.",
+            "interpretation": "A repetição da unidade construtiva encerra a descrição do corpo do candelabro antes de seus utensílios.",
+            "limit": "Não identificar a técnica de fabricação com um rito salvífico."
+          },
+          {
+            "verse": 23,
+            "observation": "Sete lâmpadas, cortadores de pavios e apagadores são confeccionados.",
+            "interpretation": "A iluminação cultual depende não só do suporte decorado, mas de elementos próprios de seu uso e manutenção.",
+            "limit": "Não tratar a quantidade de lâmpadas como fórmula de poder."
+          },
+          {
+            "verse": 24,
+            "observation": "A ONBV registra o peso do ouro empregado no conjunto e utensílios.",
+            "interpretation": "O dado material indica os recursos destinados à fabricação; a nota explica a unidade hebraica de um talento.",
+            "limit": "Não interpretar a medida de peso como preço da graça."
+          },
+          {
+            "verse": 25,
+            "observation": "O altar de incenso é feito de acácia, quadrado, com chifres integrados.",
+            "interpretation": "O altar possui configuração própria, distinta do candelabro e da mesa, conforme a finalidade ritual prescrita.",
+            "limit": "Não confundir o altar de incenso com o de sacrifícios."
+          },
+          {
+            "verse": 26,
+            "observation": "O ouro recobre o topo, os lados e os chifres do altar.",
+            "interpretation": "O revestimento e a moldura completam o acabamento do móvel destinado ao serviço de incenso.",
+            "limit": "Não afirmar que o ouro torna a oração mais eficaz."
+          },
+          {
+            "verse": 27,
+            "observation": "Argolas abaixo da moldura recebem as varas de transporte.",
+            "interpretation": "A mobilidade prevista também se aplica ao altar de incenso, coerente com a vida itinerante do santuário.",
+            "limit": "Não impor a arquitetura israelita a todos os espaços de culto."
+          },
+          {
+            "verse": 28,
+            "observation": "As varas do altar são feitas de acácia revestida de ouro.",
+            "interpretation": "A conclusão do dispositivo de transporte retoma uma técnica compartilhada por outros móveis descritos no capítulo.",
+            "limit": "Não atribuir um valor espiritual independente aos materiais."
+          },
+          {
+            "verse": 29,
+            "observation": "O óleo santo e o incenso especial são preparados por meio de trabalho especializado de perfumaria.",
+            "interpretation": "A produção do santuário inclui competências diversas e elementos destinados às práticas prescritas da aliança.",
+            "limit": "Não usar aromas ou óleo como garantia de cura ou favor divino."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 2,
+    "chapter_number": 38,
+    "study": {
+      "literary_context": {
+        "author": "Êxodo integra o Pentateuco, tradicionalmente associado a Moisés. A voz narrativa registra a execução das instruções do Sinai.",
+        "audience": "Israel, comunidade libertada e chamada à aliança. O leitor cristão reconhece a santidade de Deus e a responsabilidade do serviço sem reproduzir o sistema cultual da antiga aliança.",
+        "genre": "Narrativa de execução artesanal e registro de materiais destinados ao santuário.",
+        "setting": "Após a renovação da aliança e a convocação dos trabalhadores nos capítulos 34–35, a construção começa em Êxodo 36, com os móveis internos descritos em 37. O capítulo 38 completa o altar externo, o lavatório, o pátio e o inventário da obra."
+      },
+      "exegesis": {
+        "structure": "1–7: altar das ofertas queimadas; 8: lavatório; 9–20: recinto e entrada do pátio; 21–31: responsáveis e inventário de materiais.",
+        "terms": [
+          {
+            "term": "Altar das ofertas queimadas",
+            "explanation": "Estrutura móvel de acácia revestida de bronze, destinada aos sacrifícios prescritos para Israel. Corresponde ao projeto anterior de Êxodo 27:1–8."
+          },
+          {
+            "term": "Lavatório",
+            "explanation": "Bacia de bronze com suporte, produzida a partir dos espelhos doados pelas mulheres que serviam na entrada da tenda. Êxodo 30:17–21 explica o uso ritual da água pelos sacerdotes."
+          },
+          {
+            "term": "Peso padrão do santuário",
+            "explanation": "Referência usada na pesagem dos metais. As notas da ONBV apresentam unidades hebraicas e conversões aproximadas; a função narrativa é registrar quantidades verificáveis."
+          },
+          {
+            "term": "Recenseamento",
+            "explanation": "Contagem da comunidade a que se associava uma contribuição de prata, conforme Êxodo 30:11–16. Distingue-se das ofertas voluntárias de materiais."
+          }
+        ]
+      },
+      "theology": "A fidelidade ao Senhor aqui se expressa na execução concreta, na diversidade de serviços e na destinação identificável dos recursos. A aliança restaurada conduz Israel à construção do lugar destinado ao culto, não à aquisição da presença divina por mérito ou dinheiro. A contribuição dos espelhos registra a participação concreta de mulheres no serviço, sem fornecer um catálogo completo de suas funções. A capacitação concedida por Deus a Bezalel e Aoliabe nos capítulos anteriores recebe resposta humana de trabalho e cooperação. Na perspectiva pentecostal arminiana clássica, essa iniciativa graciosa e a resposta responsável não são concorrentes. A comunidade cristã aprende com a prestação de contas, corroborada pelo cuidado de Paulo com as ofertas em 2 Coríntios 8, e reconhece a diversidade de dons para o bem comum. Não se deve transferir a cobrança do recenseamento para a igreja ou tornar a contribuição uma condição de perdão.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 27,
+          "start": 1,
+          "end": 8,
+          "explanation": "A descrição do altar móvel retoma instruções dadas antes da execução, esclarecendo a função dos materiais, da grelha e das varas."
+        },
+        {
+          "book_id": 2,
+          "chapter": 30,
+          "start": 11,
+          "end": 16,
+          "explanation": "A contribuição do recenseamento é vinculada na ONBV ao perdão dos pecados e ao serviço do santuário no contexto da aliança israelita; não estabelece cobrança de perdão hoje."
+        },
+        {
+          "book_id": 47,
+          "chapter": 8,
+          "start": 19,
+          "end": 21,
+          "explanation": "Paulo descreve responsabilidade compartilhada e cuidado com a honestidade da administração de uma oferta comunitária destinada a Jerusalém."
+        },
+        {
+          "book_id": 46,
+          "chapter": 12,
+          "start": 4,
+          "end": 11,
+          "explanation": "O Espírito concede dons variados para o bem comum; essa relação entre capacitação e serviço ilumina a aplicação cristã sem identificar cada técnica do santuário com um dom listado por Paulo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: o comentário pode apoiar pesquisa sobre metalurgia, arquitetura móvel e pesos antigos. As aproximações métricas seguem a edição ONBV."
+        }
+      ],
+      "reflection": "O inventário final pode parecer somente uma lista de metais, mas relaciona origem, peso e destino de recursos ofertados. A memória da comunidade inclui o trabalho dos artesãos e os espelhos doados por mulheres. A adoração não dispensa a responsabilidade pública pelo uso de bens confiados. Em nossa comunidade, valorizar o serviço menos visível e oferecer contas inteligíveis são maneiras concretas de respeitar o próximo.",
+      "tension": "Como cultivar excelência material sem identificar a riqueza do espaço com a intensidade da presença divina? Como relacionar uma cobrança prescrita no recenseamento de Israel à generosidade livre e responsável no contexto da igreja, sem confundir as alianças?",
+      "learning": "Deus é honrado por uma resposta fiel, na qual habilidades distintas convergem para o serviço. O registro de bens destinados a uma finalidade definida nos inspira a cuidar de recursos comunitários com integridade, sem pressão financeira ou discriminação.",
+      "applications": [
+        "Registre os materiais ou recursos recebidos para uma tarefa comunitária, sua finalidade e utilização real; permita revisão por outras pessoas responsáveis.",
+        "Reconheça publicamente serviços pouco visíveis e contribuições de homens e mulheres, respeitando suas escolhas e suas condições pessoais.",
+        "Ao propor uma arrecadação, diferencie contribuições livres de obrigações contratuais legítimas; não associe oferta a compra de perdão, favores divinos ou prestígio."
+      ],
+      "prayer": "Senhor, ensina-nos a empregar com sabedoria os recursos e habilidades que recebemos. Livra-nos do desejo de prestígio, da exploração dos que ofertam e da indiferença com o serviço do próximo. Dá-nos integridade, generosidade e humildade ao trabalhar juntos. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:38",
+        "edition": "ONBV",
+        "thesis": "A execução fiel das instruções do santuário inclui Aoliabe, Bezalel, mulheres que serviam e responsáveis pelo inventário; a adoração não exclui trabalho competente e responsabilidade material.",
+        "summary": "O altar das ofertas queimadas é construído com utensílios, grelha e dispositivos de transporte. O lavatório utiliza bronze de espelhos doados por mulheres que serviam na entrada. O pátio recebe cortinas, colunas, bases e uma entrada distinta. A narrativa termina com nomes dos responsáveis e quantidades de ouro, prata e bronze, registrando os usos de cada metal.",
+        "reading_method": "Observe como as instruções de Êxodo 27 e 30 se tornam realidade material no capítulo 38. Distinga a construção, o serviço das pessoas, a contribuição do recenseamento e o inventário final, antes de estabelecer aplicações para a comunidade cristã.",
+        "movements": [
+          {
+            "title": "Altar e utensílios",
+            "start": 1,
+            "end": 7,
+            "explanation": "Bezalel constrói o altar sacrificial, seus acessórios e recursos destinados a seu transporte."
+          },
+          {
+            "title": "Bacia de bronze",
+            "start": 8,
+            "end": 8,
+            "explanation": "O lavatório é feito com material proveniente dos espelhos doados pelas mulheres que serviam na entrada."
+          },
+          {
+            "title": "Pátio",
+            "start": 9,
+            "end": 20,
+            "explanation": "Cortinas, colunas, bases, suportes e estacas delimitam e estruturam o recinto, com uma entrada preparada."
+          },
+          {
+            "title": "Registro de responsáveis",
+            "start": 21,
+            "end": 23,
+            "explanation": "O inventário tem origem identificada, assim como a execução encomendada a artesãos nomeados."
+          },
+          {
+            "title": "Ouro, prata e bronze",
+            "start": 24,
+            "end": 31,
+            "explanation": "A narrativa discrimina os pesos e aplicações dos metais, inclusive a prata da contagem comunitária."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 8,
+            "insight": "A participação feminina é reconhecida na procedência do bronze utilizado no lavatório."
+          },
+          {
+            "verse": 21,
+            "insight": "O inventário é registrado por ordem de Moisés e associado ao serviço levítico sob Itamar."
+          },
+          {
+            "verse": 22,
+            "insight": "A narrativa caracteriza o trabalho de Bezalel como execução do encargo recebido do Senhor."
+          },
+          {
+            "verse": 26,
+            "insight": "A contagem da comunidade é relacionada a uma contribuição de peso individual definido."
+          },
+          {
+            "verse": 31,
+            "insight": "O relato encerra a lista do bronze com elementos concretos do pátio e do Tabernáculo."
+          }
+        ],
+        "biblical_theology": "A finalidade histórica da construção é a habitação divina conforme a aliança. O altar e o lavatório pertencem ao culto de Israel e não constituem mecanismos atuais para conquistar a graça. A variedade do trabalho artesanal, da contribuição e da administração encontra ressonância no ensino de 1 Coríntios 12 sobre o bem comum. A honestidade visível na coleta de 2 Coríntios 8 oferece uma aplicação cristã da responsabilidade comunitária. Essas continuidades não tornam o santuário um código obrigatório de arquitetura ou financiamento eclesiástico.",
+        "doctrines": [
+          {
+            "title": "Resposta fiel",
+            "verse": 22,
+            "teaching": "O mandato recebido do Senhor encontra resposta humana na dedicação a uma obra concreta e determinada.",
+            "limit": "Não atribuir valor salvador à perícia ou à obediência artesanal."
+          },
+          {
+            "title": "Serviço reconhecido",
+            "verse": 8,
+            "teaching": "A contribuição das mulheres integra a memória do trabalho comunitário na construção do santuário.",
+            "limit": "Não inventar funções específicas omitidas pelo texto, nem desvalorizar as mulheres."
+          },
+          {
+            "title": "Responsabilidade comunitária",
+            "verse": 21,
+            "teaching": "A ordem para registrar materiais relaciona o uso de bens coletivos à responsabilidade dos encarregados.",
+            "limit": "Não afirmar que o texto descreve todos os mecanismos contemporâneos de auditoria."
+          },
+          {
+            "title": "Alianças e generosidade",
+            "verse": 26,
+            "teaching": "A contribuição de prata no recenseamento pertence ao encargo prescrito para a comunidade histórica de Israel.",
+            "limit": "Não transformar esse encargo em taxa eclesiástica compulsória ou compra de perdão."
+          }
+        ],
+        "interpretive_care": "Os números e as medidas nesta narrativa comunicam a forma e a destinação concreta das peças. Não extraia códigos ocultos de cores, quantidades ou metais. O texto distingue as ofertas destinadas à obra da contribuição associada ao recenseamento da antiga aliança. As conversões para unidades contemporâneas são aproximadas; não se deve inferir delas uma divergência histórica sem examinar as unidades originais e a edição. A procedência do bronze do lavatório não autoriza impor doações de objetos pessoais às mulheres nem inferir que toda vaidade seja o tema do relato.",
+        "questions": [
+          "Como o inventário ajuda a entender que a administração material também faz parte do serviço comunitário?",
+          "Que diferenças você observa entre as ofertas de materiais e a contribuição relacionada ao recenseamento?",
+          "Como reconhecer o trabalho de pessoas menos visíveis sem impor funções que o relato não determina?"
+        ],
+        "exercise": "Compare Êxodo 38:21–31 e 2 Coríntios 8:19–21. Faça uma lista simples de origem, valor e destino dos recursos de uma tarefa fictícia da comunidade; inclua uma forma de revisão independente, sem exigir informações pessoais de doadores desnecessariamente.",
+        "comments": [
+          {
+            "observation": "Bezalel fabrica o altar quadrado de acácia com dimensões determinadas.",
+            "interpretation": "A execução retoma a especificação anterior para o altar destinado ao serviço sacrificial de Israel.",
+            "limit": "Não reproduzir as medidas como exigência para templos cristãos.",
+            "verse": 1
+          },
+          {
+            "observation": "As quatro pontas fazem parte do altar, que recebe revestimento de bronze.",
+            "interpretation": "A construção integra as pontas à estrutura, indicando cuidado com a forma prescrita do móvel.",
+            "limit": "Não transformar cada ponta em emblema profético obrigatório.",
+            "verse": 2
+          },
+          {
+            "observation": "Vasilhas, pás, bacias, garfos e braseiros são feitos de bronze.",
+            "interpretation": "O serviço requer utensílios específicos para diferentes operações, não apenas a peça central.",
+            "limit": "Não derivar regras litúrgicas modernas dos acessórios antigos.",
+            "verse": 3
+          },
+          {
+            "observation": "Uma grelha de bronze é colocada à meia altura do altar.",
+            "interpretation": "O relato explica a posição definida de uma peça interna, reforçando a concretude da execução.",
+            "limit": "Não atribuir significado místico obrigatório à altura.",
+            "verse": 4
+          },
+          {
+            "observation": "Quatro argolas de bronze são fundidas para sustentar as varas.",
+            "interpretation": "A possibilidade de transportar a estrutura é considerada ainda durante sua fabricação.",
+            "limit": "Não tomar as quatro argolas como código numérico revelado.",
+            "verse": 5
+          },
+          {
+            "observation": "Varas de acácia recebem revestimento de bronze.",
+            "interpretation": "Os recursos de transporte têm materiais definidos em relação ao projeto anterior.",
+            "limit": "Não deduzir superioridade espiritual de um tipo de madeira.",
+            "verse": 6
+          },
+          {
+            "observation": "O altar de tábuas e oco recebe argolas para ser transportado.",
+            "interpretation": "A descrição combina construção e mobilidade, adequadas ao caráter itinerante do santuário.",
+            "limit": "Não entender a mobilidade como proibição de locais fixos hoje.",
+            "verse": 7
+          },
+          {
+            "observation": "O lavatório e seu suporte utilizam bronze dos espelhos doados por mulheres.",
+            "interpretation": "A narrativa conserva a memória desse serviço feminino ao identificar a origem do material transformado.",
+            "limit": "Não supor motivos íntimos ou impor renúncia de objetos a mulheres.",
+            "verse": 8
+          },
+          {
+            "observation": "O lado sul do pátio recebe cortinas de linho e uma extensão definida.",
+            "interpretation": "O recinto externo possui limites materiais e uma configuração especificada anteriormente.",
+            "limit": "Não equiparar a delimitação física à exclusão social moderna.",
+            "verse": 9
+          },
+          {
+            "observation": "Vinte colunas e bases sustentam as cortinas; os acessórios são de prata.",
+            "interpretation": "O sistema de apoio une peças resistentes e elementos de fixação com funções complementares.",
+            "limit": "Não identificar os metais com categorias espirituais de pessoas.",
+            "verse": 10
+          },
+          {
+            "observation": "O lado norte repete a extensão e os elementos de apoio do sul.",
+            "interpretation": "A repetição mostra correspondência entre os lados do recinto e execução coerente.",
+            "limit": "Não inferir que simetria seja condição de culto aceitável.",
+            "verse": 11
+          },
+          {
+            "observation": "O lado oeste mede vinte e dois metros e meio e tem dez colunas e dez bases.",
+            "interpretation": "A extensão menor do lado transversal integra as proporções do pátio descrito.",
+            "limit": "Não extrair normas arquitetônicas universais dessa proporção.",
+            "verse": 12
+          },
+          {
+            "observation": "O lado leste possui a mesma largura que o oeste.",
+            "interpretation": "A correspondência das larguras prepara a descrição diferenciada da entrada no lado oriental.",
+            "limit": "Não fazer da orientação leste uma obrigação para oração.",
+            "verse": 13
+          },
+          {
+            "observation": "Um lado da entrada tem cortinas de extensão menor e três colunas.",
+            "interpretation": "A disposição da entrada deixa um segmento delimitado por cortinas e apoios próprios.",
+            "limit": "Não atribuir poderes às três colunas.",
+            "verse": 14
+          },
+          {
+            "observation": "O outro lado da entrada repete a dimensão e o número de apoios.",
+            "interpretation": "A segunda lateral forma um conjunto organizado em relação ao acesso central.",
+            "limit": "Não extrair uma correspondência trinitária obrigatória da contagem.",
+            "verse": 15
+          },
+          {
+            "observation": "As cortinas que circundam o pátio são todas de linho fino trançado.",
+            "interpretation": "A uniformidade do tecido relaciona os diversos segmentos à mesma finalidade material.",
+            "limit": "Não julgar a espiritualidade de alguém pelo tecido de suas vestes.",
+            "verse": 16
+          },
+          {
+            "observation": "Bases de bronze coexistem com ganchos, suportes e topos revestidos de prata.",
+            "interpretation": "A descrição informa a função e o material de cada componente da sustentação.",
+            "limit": "Não estabelecer hierarquia moral a partir do valor dos metais.",
+            "verse": 17
+          },
+          {
+            "observation": "A cortina da entrada tem linho, fios coloridos e trabalho de bordador.",
+            "interpretation": "O acesso recebe tratamento artesanal distinto, com dimensões ligadas às demais cortinas.",
+            "limit": "Não atribuir significado secreto ou poder espiritual às cores.",
+            "verse": 18
+          },
+          {
+            "observation": "Quatro colunas apoiam a entrada, com bases de bronze e acessórios de prata.",
+            "interpretation": "A cortina bordada depende de elementos estruturais descritos com precisão semelhante aos restantes.",
+            "limit": "Não identificar as quatro colunas com cargos da igreja.",
+            "verse": 19
+          },
+          {
+            "observation": "As estacas do Tabernáculo e do pátio são de bronze.",
+            "interpretation": "Mesmo elementos pequenos de fixação recebem atenção, completando o conjunto construído.",
+            "limit": "Não transformar a variação de tradução estacas ou pregos em doutrina.",
+            "verse": 20
+          },
+          {
+            "observation": "A relação de materiais é registrada por ordem de Moisés, para o ministério levítico sob a direção de Itamar.",
+            "interpretation": "O inventário liga a execução artesanal a responsáveis pela continuidade do serviço levítico.",
+            "limit": "Não presumir que existia auditoria nos moldes contemporâneos.",
+            "verse": 21
+          },
+          {
+            "observation": "Bezalel tem linhagem e tribo identificadas; executa o que o Senhor ordenou.",
+            "interpretation": "O artesão nomeado responde a uma tarefa recebida por intermédio de Moisés, e seu trabalho é reconhecido.",
+            "limit": "Não fazer da linhagem requisito de capacitação cristã.",
+            "verse": 22
+          },
+          {
+            "observation": "Aoliabe, da tribo de Dã, é identificado por suas habilidades de desenho e bordado.",
+            "interpretation": "A colaboração de um profissional de outra tribo testemunha a variedade de competências na mesma obra.",
+            "limit": "Não pressupor competição ou desigualdade de valor entre os artesãos.",
+            "verse": 23
+          },
+          {
+            "observation": "O peso do ouro ofertado e empregado na obra é registrado pelo padrão do santuário.",
+            "interpretation": "A narrativa relaciona a quantidade de material recebido ao uso efetivo na construção.",
+            "limit": "Não interpretar a quantidade de ouro como medida da fé do povo.",
+            "verse": 24
+          },
+          {
+            "observation": "A prata proveniente do recenseamento tem seu peso total registrado.",
+            "interpretation": "O relato distingue sua procedência da oferta de ouro previamente descrita no inventário.",
+            "limit": "Não generalizar o recenseamento para a obrigação de doar hoje.",
+            "verse": 25
+          },
+          {
+            "observation": "Cada pessoa contada a partir dos vinte anos contribui com peso definido de prata.",
+            "interpretation": "A quantia individual está ligada à prescrição histórica anterior, e o total de contados integra o registro.",
+            "limit": "Não usar a cobrança antiga como tarifa de salvação ou bênção.",
+            "verse": 26
+          },
+          {
+            "observation": "A prata é aplicada à fundição de cem bases para o santuário e o véu.",
+            "interpretation": "O relato discrimina uma destinação expressiva e funcional do metal recebido na contagem.",
+            "limit": "Não atribuir ao número cem um segredo espiritual obrigatório.",
+            "verse": 27
+          },
+          {
+            "observation": "Outra parte da prata serve para ganchos, revestimento dos topos e suportes.",
+            "interpretation": "O inventário especifica também a aplicação do restante apresentado, não apenas das peças mais pesadas.",
+            "limit": "Não deduzir valores monetários atuais sem dados pertinentes.",
+            "verse": 28
+          },
+          {
+            "observation": "O peso do bronze doado pelo povo é discriminado no inventário.",
+            "interpretation": "O metal aparece como contribuição comunitária e a descrição seguinte informa sua aplicação específica.",
+            "limit": "Não supor que a quantidade deveria crescer em toda campanha religiosa.",
+            "verse": 29
+          },
+          {
+            "observation": "O bronze é empregado em bases, altar, grelha e utensílios.",
+            "interpretation": "O destino declarado vincula os materiais entregues à finalidade para a qual foram recebidos.",
+            "limit": "Não considerar o bronze um meio de transmitir poder espiritual.",
+            "verse": 30
+          },
+          {
+            "observation": "O bronze também compõe bases do pátio e estacas do conjunto.",
+            "interpretation": "A lista termina com elementos de fixação que sustentam o trabalho comum, inclusive os de menor destaque.",
+            "limit": "Não medir a importância espiritual de um serviço pelo tamanho de suas peças.",
+            "verse": 31
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 46,
+    "study": {
+      "literary_context": {
+        "author": "O título atribui este cântico aos coraítas, sem identificar um autor individual.",
+        "audience": "Israel, comunidade que canta a confiança no Senhor diante de ameaças coletivas.",
+        "genre": "Cântico comunitário de confiança com imagens cósmicas e nacionais.",
+        "setting": "A cidade de Deus figura como lugar de presença divina; o salmo não permite determinar uma batalha específica."
+      },
+      "exegesis": {
+        "structure": "1–3: Refúgio na angústia; 4–7: Presença na cidade; 8–11: Senhor da paz",
+        "terms": [
+          {
+            "term": "Refúgio",
+            "explanation": "Imagem de proteção e amparo na angústia, não ausência de adversidades."
+          },
+          {
+            "term": "Senhor dos Exércitos",
+            "explanation": "Título que exalta a soberania divina sobre as forças que ameaçam o povo."
+          },
+          {
+            "term": "Cidade de Deus",
+            "explanation": "Imagem da comunidade sob presença protetora do Altíssimo."
+          }
+        ]
+      },
+      "theology": "O Senhor é proteção em meio ao caos, e sua presença sustenta a esperança do povo. A vitória sobre as guerras procede dele, não de uma pretensão de invulnerabilidade humana. A promessa de paz encontra horizonte cristológico no Reino e na consumação futura; a confiança responde à graça sem negar o sofrimento presente.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 48,
+          "start": 1,
+          "end": 4,
+          "explanation": "A cidade de Deus é celebrada como expressão da presença e proteção do Senhor."
+        },
+        {
+          "book_id": 23,
+          "chapter": 2,
+          "start": 2,
+          "end": 4,
+          "explanation": "A esperança profética descreve povos abandonando a guerra sob a justiça divina."
+        },
+        {
+          "book_id": 41,
+          "chapter": 4,
+          "start": 35,
+          "end": 41,
+          "explanation": "Jesus acalma a tempestade e confronta o medo dos discípulos com sua autoridade."
+        },
+        {
+          "book_id": 66,
+          "chapter": 21,
+          "start": 1,
+          "end": 4,
+          "explanation": "A consumação reúne presença divina, consolo e superação da morte e da dor."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o ambiente social e literário do texto."
+        }
+      ],
+      "reflection": "Quando ameaças parecem maiores do que nossas forças, recordar o caráter do Senhor pode fundamentar a oração e a solidariedade.",
+      "tension": "O refúgio divino é celebrado enquanto a terra e os reinos se agitam; a fé não exige negar o medo ou impedir toda perda.",
+      "learning": "A presença de Deus dá fundamento à confiança, mesmo quando a segurança material parece ruir.",
+      "applications": [
+        "Nomeie diante de Deus uma situação de angústia, sem ocultar o que sente.",
+        "Procure apoio seguro e concreto se estiver em risco ou enfrentando sofrimento.",
+        "Pratique a paz com uma atitude de reconciliação que não comprometa a segurança de ninguém."
+      ],
+      "prayer": "Senhor, nossa fortaleza, sustenta-nos na angústia e ensina-nos a buscar a paz sem ignorar a dor. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:46",
+        "edition": "ONBV",
+        "thesis": "A presença do Senhor sustenta a comunidade ameaçada e sua soberania supera o caos e a guerra.",
+        "summary": "O cântico começa com a declaração comunitária de confiança mesmo diante de catástrofes. A imagem de um rio junto à cidade de Deus contrasta com a violência das águas e das nações. O refrão proclama a presença divina, e o final convida os povos a reconhecer o Senhor que desfaz os instrumentos de guerra.",
+        "reading_method": "Observe como as imagens de movimento e ruína contrastam com o rio, a cidade e o refrão de segurança; leia cada figura no gênero poético.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 3,
+            "title": "Refúgio na angústia",
+            "explanation": "O salmista celebra a proteção de Deus mesmo quando a terra e as águas sofrem grandes perturbações."
+          },
+          {
+            "start": 4,
+            "end": 7,
+            "title": "Presença na cidade",
+            "explanation": "A tranquilidade do rio contrasta com as nações agitadas, e a voz divina oferece segurança ao povo."
+          },
+          {
+            "start": 8,
+            "end": 11,
+            "title": "Senhor da paz",
+            "explanation": "O convite para contemplar as obras de Deus culmina na cessação da guerra e no reconhecimento universal."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "O refúgio é mencionado precisamente no contexto da angústia."
+          },
+          {
+            "verse": 4,
+            "insight": "O contraste entre as águas ameaçadoras e o rio tranquilo organiza a imagem poética."
+          },
+          {
+            "verse": 9,
+            "insight": "A ação divina tem como horizonte encerrar a guerra, e não perpetuá-la."
+          }
+        ],
+        "biblical_theology": "O Senhor é proteção em meio ao caos, e sua presença sustenta a esperança do povo. A vitória sobre as guerras procede dele, não de uma pretensão de invulnerabilidade humana. A promessa de paz encontra horizonte cristológico no Reino e na consumação futura; a confiança responde à graça sem negar o sofrimento presente.",
+        "doctrines": [
+          {
+            "title": "Providência",
+            "verse": 1,
+            "teaching": "Deus oferece presença e socorro no sofrimento, sem que a fé prometa imunidade contra todo dano.",
+            "limit": "Não interpretar catástrofes como prova de incredulidade das vítimas."
+          },
+          {
+            "title": "Paz",
+            "verse": 9,
+            "teaching": "O Senhor é soberano sobre as guerras e o povo é convocado a reconhecer sua autoridade.",
+            "limit": "Não usar este salmo para legitimar agressões ou campanhas violentas."
+          }
+        ],
+        "interpretive_care": "O salmo emprega imagens intensas de catástrofe e juízo; não identifica a causa de toda tragédia contemporânea. A confiança não dispensa cuidados médicos, proteção contra violência ou apoio psicológico. Não é uma garantia de invulnerabilidade da igreja ou de um governo.",
+        "questions": [
+          "O que significa buscar refúgio quando as circunstâncias não mudaram?",
+          "Como o contraste das águas ajuda a compreender a presença divina?",
+          "Que atitudes de paz podemos praticar sem minimizar injustiças?"
+        ],
+        "exercise": "Compare os versos 1–3 com 4–7; anote duas imagens contrastantes e ore por uma situação real de insegurança.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Deus é apresentado como refúgio na própria angústia.",
+            "interpretation": "A comunidade reconhece no Senhor uma proteção que não depende da ausência de tribulação.",
+            "limit": "Não prometer que quem crê nunca sofrerá."
+          },
+          {
+            "verse": 2,
+            "observation": "O poeta imagina terra e montes em colapso.",
+            "interpretation": "A firmeza da confiança não se apoia na estabilidade do mundo material, mas no caráter divino.",
+            "limit": "Não julgar quem sente pânico diante de desastres."
+          },
+          {
+            "verse": 3,
+            "observation": "O quadro inclui grandes águas e montanhas sacudidas.",
+            "interpretation": "As forças que parecem incontroláveis não têm a última palavra na esperança dos fiéis.",
+            "limit": "Não abandonar medidas concretas de segurança."
+          },
+          {
+            "verse": 4,
+            "observation": "Um rio sereno alegra a cidade do Altíssimo.",
+            "interpretation": "A imagem contrasta a provisão e a presença de Deus com o caos anteriormente descrito.",
+            "limit": "Não exigir identificação geográfica do rio."
+          },
+          {
+            "verse": 5,
+            "observation": "Deus habita na cidade e vem ajudá-la ao amanhecer.",
+            "interpretation": "O auxílio procede da presença divina, não de fortificações ou capacidades militares independentes.",
+            "limit": "Não converter o amanhecer em prazo de milagre."
+          },
+          {
+            "verse": 6,
+            "observation": "As nações se agitam e a voz de Deus as domina.",
+            "interpretation": "A oposição dos reinos não é comparável à autoridade do Criador sobre a história humana.",
+            "limit": "Não inferir julgamento divino sobre nação atual específica."
+          },
+          {
+            "verse": 7,
+            "observation": "O refrão confessa que Deus protege seu povo.",
+            "interpretation": "O título Senhor dos Exércitos reforça a confiança na soberania divina em vez de superioridade humana.",
+            "limit": "Não identificar proteção com licença de guerra."
+          },
+          {
+            "verse": 8,
+            "observation": "O cântico convida a contemplar as obras e juízos divinos.",
+            "interpretation": "A memória da intervenção divina fundamenta o chamado a reconhecer quem governa sobre as nações.",
+            "limit": "Não celebrar sofrimento de populações atuais."
+          },
+          {
+            "verse": 9,
+            "observation": "O Senhor destrói instrumentos de guerra.",
+            "interpretation": "A paz descrita resulta da ação que põe fim aos recursos da violência, não de seu acúmulo.",
+            "limit": "Não aplicar a imagem como comando para destruir propriedade."
+          },
+          {
+            "verse": 10,
+            "observation": "Deus manda cessar a agitação e reconhecer seu senhorio.",
+            "interpretation": "A palavra dirige os povos ao reconhecimento da autoridade que transcende suas disputas e ambições.",
+            "limit": "Não usar o verso para silenciar vítimas ou impedir protesto legítimo."
+          },
+          {
+            "verse": 11,
+            "observation": "O refrão de proteção é repetido no encerramento.",
+            "interpretation": "A repetição transforma a esperança em confissão comunitária após a visão do fim da guerra.",
+            "limit": "Não presumir que o povo esteja imune a toda adversidade."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 40,
+    "chapter_number": 25,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho segundo Mateus apresenta este discurso de Jesus; a tradição o atribui a Mateus.",
+        "audience": "Discípulos de Jesus e comunidades cristãs que aguardam sua vinda e aprendem a perseverar.",
+        "genre": "Discurso escatológico com parábolas e cena de julgamento.",
+        "setting": "Continuação do discurso no monte das Oliveiras a partir de Mateus 24, às vésperas da paixão."
+      },
+      "exegesis": {
+        "structure": "1–13: Prontidão para o noivo; 14–30: Responsabilidade dos servos; 31–46: Juízo e misericórdia",
+        "terms": [
+          {
+            "term": "Vigilância",
+            "explanation": "Prontidão perseverante enquanto a volta de Cristo permanece em tempo desconhecido."
+          },
+          {
+            "term": "Talento",
+            "explanation": "Unidade monetária de grande valor no mundo antigo; a parábola enfatiza a responsabilidade pelos bens confiados."
+          },
+          {
+            "term": "Filho do Homem",
+            "explanation": "Título de Jesus que aqui aparece em sua glória, exercendo autoridade de julgamento."
+          },
+          {
+            "term": "Menores irmãos",
+            "explanation": "Expressão cujo alcance é discutido: discípulos vulneráveis, mensageiros de Jesus ou pessoas necessitadas; não exclui a responsabilidade cristã pelo próximo."
+          }
+        ]
+      },
+      "theology": "As três cenas unem expectativa e fidelidade: aguardar o Senhor, cuidar do que ele confia e reconhecer sua identificação com os vulneráveis. Na leitura cristã clássica, a salvação é graça mediante a fé, que se manifesta na obediência; o juízo revela a realidade da resposta humana. A tradição arminiana enfatiza perseverança responsável mediante a graça, sem comprar a entrada no Reino por obras ou riqueza. Cristo é o juiz, não seus seguidores.",
+      "connections": [
+        {
+          "book_id": 27,
+          "chapter": 7,
+          "start": 13,
+          "end": 14,
+          "explanation": "A visão do governo do Filho do Homem ilumina a autoridade do personagem entronizado."
+        },
+        {
+          "book_id": 23,
+          "chapter": 58,
+          "start": 6,
+          "end": 8,
+          "explanation": "O profeta associa a devoção verdadeira ao cuidado das pessoas oprimidas e famintas."
+        },
+        {
+          "book_id": 40,
+          "chapter": 24,
+          "start": 42,
+          "end": 44,
+          "explanation": "A instrução anterior pede vigilância porque o momento da chegada é desconhecido."
+        },
+        {
+          "book_id": 49,
+          "chapter": 2,
+          "start": 8,
+          "end": 10,
+          "explanation": "A salvação procede da graça mediante a fé e as boas obras são apresentadas como seu caminho de vida."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o ambiente social e literário do texto."
+        }
+      ],
+      "reflection": "A espera por Cristo não deve se tornar paralisia, medo ou disputa de mérito. A vida cotidiana oferece ocasiões concretas de fidelidade e misericórdia.",
+      "tension": "O capítulo descreve uma separação final e exclui a indiferença, mas não autoriza julgamentos antecipados sobre pessoas nem reduz a salvação a contabilidade humana.",
+      "learning": "A esperança cristã se expressa em prontidão, responsabilidade e amor concreto, como resposta à graça divina.",
+      "applications": [
+        "Identifique uma responsabilidade confiada a você e um próximo passo realista para exercê-la.",
+        "Planeje uma forma segura e respeitosa de auxiliar alguém em necessidade.",
+        "Ao orar sobre a volta de Cristo, examine sua fidelidade cotidiana em vez de calcular datas."
+      ],
+      "prayer": "Senhor Jesus, ensina-nos a aguardar-te com fé perseverante, administrar tua graça com fidelidade e servir ao próximo com amor. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "40:25",
+        "edition": "ONBV",
+        "thesis": "Jesus chama seus discípulos à prontidão perseverante, fidelidade responsável e misericórdia enquanto aguardam seu juízo.",
+        "summary": "As dez damas de honra enfrentam a demora do noivo e somente as preparadas entram no banquete. Os servos recebem quantias diferentes, prestam contas após longa ausência do senhor e são avaliados em sua fidelidade. A última cena apresenta o Filho do Homem como Rei e juiz das nações, que reconhece o cuidado concreto ou a omissão em relação aos menores.",
+        "reading_method": "Leia cada unidade como imagem do Reino, observe a demora e o retorno e distinga os detalhes narrativos de suas implicações éticas e escatológicas.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 13,
+            "title": "Prontidão para o noivo",
+            "explanation": "A demora, o chamado noturno e o fechamento da porta destacam a importância de uma preparação perseverante."
+          },
+          {
+            "start": 14,
+            "end": 30,
+            "title": "Responsabilidade dos servos",
+            "explanation": "O senhor confia quantias diferentes e retorna depois de longo tempo para avaliar o uso que seus servos fizeram delas."
+          },
+          {
+            "start": 31,
+            "end": 46,
+            "title": "Juízo e misericórdia",
+            "explanation": "O Filho do Homem reúne as nações, separa as pessoas e revela a importância do cuidado oferecido ou recusado aos menores."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 5,
+            "insight": "Todas as jovens dormem; a diferença não é a ausência de sono, mas a preparação."
+          },
+          {
+            "verse": 23,
+            "insight": "O servo com dois talentos recebe o mesmo elogio fundamental do servo com cinco."
+          },
+          {
+            "verse": 40,
+            "insight": "O Rei relaciona o cuidado oferecido aos menores com a maneira como ele próprio foi recebido."
+          }
+        ],
+        "biblical_theology": "As três cenas unem expectativa e fidelidade: aguardar o Senhor, cuidar do que ele confia e reconhecer sua identificação com os vulneráveis. Na leitura cristã clássica, a salvação é graça mediante a fé, que se manifesta na obediência; o juízo revela a realidade da resposta humana. A tradição arminiana enfatiza perseverança responsável mediante a graça, sem comprar a entrada no Reino por obras ou riqueza. Cristo é o juiz, não seus seguidores.",
+        "doctrines": [
+          {
+            "title": "Perseverança",
+            "verse": 13,
+            "teaching": "A espera pelo retorno de Jesus exige uma fé vigilante, sustentada pela graça no decorrer do tempo.",
+            "limit": "Não calcular a data da volta nem transformar a vigilância em privação de descanso."
+          },
+          {
+            "title": "Mordomia",
+            "verse": 23,
+            "teaching": "A fidelidade é avaliada em relação à responsabilidade confiada, não pelo tamanho da quantia originalmente recebida.",
+            "limit": "Não interpretar lucro financeiro como prova de fé ou exigir retornos de pessoas vulneráveis."
+          },
+          {
+            "title": "Juízo",
+            "verse": 46,
+            "teaching": "A autoridade de Cristo no juízo final revela a seriedade da resposta humana e a esperança da vida eterna.",
+            "limit": "Não atribuir a seres humanos a capacidade de determinar antecipadamente o destino eterno de outros."
+          },
+          {
+            "title": "Misericórdia",
+            "verse": 40,
+            "teaching": "O cuidado concreto testemunha a realidade de uma fé que responde à iniciativa gratuita de Deus.",
+            "limit": "Não reduzir a salvação a uma soma de boas ações ou usar a passagem para coerção."
+          }
+        ],
+        "interpretive_care": "Azeite e talentos pertencem às imagens narrativas; o texto não define cada detalhe simbolicamente. Não use a parábola como manual de investimentos nem presuma que pobreza revele infidelidade. O alcance de menores irmãos é discutido; mesmo a leitura que os identifica com discípulos vulneráveis não autoriza desprezo pelos demais. Não transformar as figuras do juízo final em ameaças de líderes, nem atribuir a seres humanos a sentença divina.",
+        "questions": [
+          "Como perseverar na espera quando o retorno de Cristo parece demorado?",
+          "Por que os dois servos fiéis recebem o mesmo elogio apesar de valores diferentes?",
+          "Qual forma concreta de misericórdia pode acompanhar a nossa profissão de fé?"
+        ],
+        "exercise": "Compare os versos 21 e 23, e depois 35–40. Escreva uma atitude de responsabilidade e outra de cuidado que não dependam de reconhecimento.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Dez damas de honra aguardam o noivo com lamparinas.",
+            "interpretation": "A cena matrimonial oferece uma imagem da expectativa pelo Reino e da chegada do noivo.",
+            "limit": "Não exigir que cada personagem corresponda a um grupo histórico."
+          },
+          {
+            "verse": 2,
+            "observation": "As jovens são divididas entre prudentes e insensatas.",
+            "interpretation": "A narrativa prepara o contraste entre formas diferentes de aguardar o mesmo acontecimento.",
+            "limit": "Não transformar a divisão em rótulos sobre pessoas atuais."
+          },
+          {
+            "verse": 3,
+            "observation": "As insensatas levam luzes, mas não óleo de reserva.",
+            "interpretation": "O preparo aparente se torna insuficiente quando a espera ultrapassa o que haviam previsto.",
+            "limit": "Não inferir que o azeite tenha um significado doutrinário único."
+          },
+          {
+            "verse": 4,
+            "observation": "As prudentes levam também vasilhas com óleo.",
+            "interpretation": "A antecedência de seu preparo contrasta com a improvisação das demais durante a demora.",
+            "limit": "Não tratar prudência como acúmulo material obrigatório."
+          },
+          {
+            "verse": 5,
+            "observation": "O noivo demora e todas adormecem enquanto aguardam.",
+            "interpretation": "O repouso de todas mostra que a prontidão é distinta da insônia e do medo constante.",
+            "limit": "Não condenar o descanso físico."
+          },
+          {
+            "verse": 6,
+            "observation": "Um grito noturno anuncia a chegada do noivo.",
+            "interpretation": "O anúncio repentino torna urgente aquilo para que as jovens deveriam estar preparadas.",
+            "limit": "Não converter meia-noite em horário profético literal."
+          },
+          {
+            "verse": 7,
+            "observation": "Todas despertam e cuidam de suas lamparinas.",
+            "interpretation": "A mesma ocasião de chegada revela preparações diferentes que até então não eram visíveis.",
+            "limit": "Não supor que preparação se reduz a aparência religiosa."
+          },
+          {
+            "verse": 8,
+            "observation": "As lamparinas das insensatas começam a se apagar.",
+            "interpretation": "O pedido tardio evidencia que a falta de reserva é relevante naquele momento decisivo.",
+            "limit": "Não censurar cristãos que pedem ajuda em outras circunstâncias."
+          },
+          {
+            "verse": 9,
+            "observation": "As prudentes dizem que sua reserva é insuficiente para dividir.",
+            "interpretation": "A narrativa indica que o preparo para a chegada não pode simplesmente ser transferido de uma pessoa a outra.",
+            "limit": "Não justificar egoísmo com pessoas necessitadas."
+          },
+          {
+            "verse": 10,
+            "observation": "O noivo chega durante a ausência de cinco jovens e a porta fecha.",
+            "interpretation": "O fechamento do acesso ao banquete expressa a seriedade da chegada e da prontidão anterior.",
+            "limit": "Não deduzir prazos exatos para a conversão de indivíduos."
+          },
+          {
+            "verse": 11,
+            "observation": "As jovens restantes voltam e pedem ingresso.",
+            "interpretation": "O pedido posterior ressalta a diferença entre chamar pelo anfitrião e estar preparado para recebê-lo.",
+            "limit": "Não tratar a busca sincera por Deus hoje como inútil."
+          },
+          {
+            "verse": 12,
+            "observation": "O noivo responde que não as conhece.",
+            "interpretation": "O reconhecimento pelo anfitrião é decisivo para a participação no banquete descrito.",
+            "limit": "Não autorizar líderes a excluir pessoas arbitrariamente do culto."
+          },
+          {
+            "verse": 13,
+            "observation": "Jesus conclui que ninguém conhece o dia ou a hora da volta.",
+            "interpretation": "A vigilância é a aplicação explícita da parábola e orienta a espera dos discípulos.",
+            "limit": "Não prever datas nem promover medo por rumores."
+          },
+          {
+            "verse": 14,
+            "observation": "Um viajante entrega seus bens aos servos antes de partir.",
+            "interpretation": "A segunda parábola apresenta a espera como período de responsabilidade por recursos confiados.",
+            "limit": "Não endossar sistemas históricos de servidão."
+          },
+          {
+            "verse": 15,
+            "observation": "Três servos recebem quantias diferentes segundo sua competência.",
+            "interpretation": "A distribuição desigual prepara uma avaliação de fidelidade que respeita o que foi confiado a cada um.",
+            "limit": "Não associar valor pessoal à capacidade econômica."
+          },
+          {
+            "verse": 16,
+            "observation": "O primeiro servo usa os cinco talentos e ganha outros cinco.",
+            "interpretation": "Sua iniciativa caracteriza o uso responsável dos bens em contraste com a inércia posterior.",
+            "limit": "Não prometer duplicação de dinheiro como recompensa divina."
+          },
+          {
+            "verse": 17,
+            "observation": "O servo dos dois talentos também obtém quantia equivalente.",
+            "interpretation": "A resposta desse segundo servo é fiel embora sua quantidade absoluta seja menor.",
+            "limit": "Não comparar espiritualidade por patrimônio ou produtividade."
+          },
+          {
+            "verse": 18,
+            "observation": "O terceiro esconde o dinheiro recebido em um buraco.",
+            "interpretation": "A guarda passiva preserva a quantia mas deixa de corresponder à finalidade de responsabilidade da narrativa.",
+            "limit": "Não condenar toda decisão financeira conservadora."
+          },
+          {
+            "verse": 19,
+            "observation": "Depois de longo tempo o senhor volta para pedir contas.",
+            "interpretation": "A demora não cancela a expectativa de retorno nem a prestação de contas pelos servos.",
+            "limit": "Não estabelecer calendário para o retorno de Jesus."
+          },
+          {
+            "verse": 20,
+            "observation": "O primeiro servo apresenta ao senhor os cinco talentos extras.",
+            "interpretation": "A prestação de contas reconhece a origem dos bens e evidencia a iniciativa durante a ausência.",
+            "limit": "Não interpretar resultado econômico como mérito salvador."
+          },
+          {
+            "verse": 21,
+            "observation": "O senhor elogia a fidelidade e convida o servo à festa.",
+            "interpretation": "A aprovação aponta para comunhão e confiança ampliada, não apenas para aumento de recursos.",
+            "limit": "Não prometer riqueza terrena a todas as pessoas fiéis."
+          },
+          {
+            "verse": 22,
+            "observation": "O segundo servo apresenta os dois talentos adicionais.",
+            "interpretation": "A narrativa permite avaliar seu serviço por aquilo que lhe fora confiado, sem comparação depreciativa.",
+            "limit": "Não confundir menores oportunidades com inferioridade espiritual."
+          },
+          {
+            "verse": 23,
+            "observation": "O segundo recebe elogio e convite semelhantes aos do primeiro.",
+            "interpretation": "A equivalência do reconhecimento coloca o foco na fidelidade relativa, não na quantidade do lucro.",
+            "limit": "Não criar competição espiritual mediante resultados financeiros."
+          },
+          {
+            "verse": 24,
+            "observation": "O terceiro descreve o senhor como alguém severo e exigente.",
+            "interpretation": "A fala pertence à justificativa do servo e deve ser distinguida da afirmação direta do caráter de Deus.",
+            "limit": "Não atribuir automaticamente exploração econômica a Deus."
+          },
+          {
+            "verse": 25,
+            "observation": "O servo atribui ao medo o fato de esconder a quantia.",
+            "interpretation": "O medo é apresentado aqui como motivo narrativo de uma resposta passiva à responsabilidade recebida.",
+            "limit": "Não culpar pessoas que sofrem transtornos de ansiedade."
+          },
+          {
+            "verse": 26,
+            "observation": "O senhor usa a própria caracterização do servo em sua resposta.",
+            "interpretation": "A justificativa apresentada pelo servo não torna coerente a falta de iniciativa que recebe censura.",
+            "limit": "Não transformar as palavras severas em modelo de liderança abusiva."
+          },
+          {
+            "verse": 27,
+            "observation": "O senhor menciona a possibilidade de depósito com juros.",
+            "interpretation": "Até uma alternativa mínima teria respondido à responsabilidade, segundo a lógica interna da parábola.",
+            "limit": "Não tomar o verso como prescrição financeira ou aprovação universal de juros."
+          },
+          {
+            "verse": 28,
+            "observation": "O talento ocultado é retirado e entregue ao primeiro servo.",
+            "interpretation": "A consequência dramatiza a perda da oportunidade de administrar aquilo que fora confiado.",
+            "limit": "Não justificar confisco de bens por autoridades religiosas."
+          },
+          {
+            "verse": 29,
+            "observation": "O discurso contrasta o uso fiel e a perda do que não foi usado.",
+            "interpretation": "A responsabilidade pelo recebido é apresentada como realidade com consequências na avaliação do senhor.",
+            "limit": "Não dizer que toda perda material é castigo por infidelidade."
+          },
+          {
+            "verse": 30,
+            "observation": "O servo é excluído para um lugar de angústia.",
+            "interpretation": "O encerramento introduz uma consequência escatológica séria para a infidelidade retratada na parábola.",
+            "limit": "Não ameaçar pessoas com exclusão por desempenho em atividades religiosas."
+          },
+          {
+            "verse": 31,
+            "observation": "O Filho do Homem virá em glória e se assentará no trono.",
+            "interpretation": "A última cena identifica Jesus como juiz soberano cuja vinda reúne autoridade e majestade.",
+            "limit": "Não transferir esse trono de julgamento a líderes humanos."
+          },
+          {
+            "verse": 32,
+            "observation": "As nações são reunidas e as pessoas separadas como rebanhos.",
+            "interpretation": "A figura pastoril descreve a distinção efetuada pelo Filho do Homem no juízo universal.",
+            "limit": "Não associar nações ou etnias específicas a um dos grupos."
+          },
+          {
+            "verse": 33,
+            "observation": "O Rei coloca os dois grupos em lados diferentes.",
+            "interpretation": "A disposição espacial comunica o contraste de destinos que o julgamento revelará.",
+            "limit": "Não atribuir valor espiritual a posições físicas ou políticas."
+          },
+          {
+            "verse": 34,
+            "observation": "O Rei convida os benditos a receber o Reino preparado.",
+            "interpretation": "A expressão de preparo anterior à criação ressalta a iniciativa e generosidade divina que precedem a resposta humana.",
+            "limit": "Não dizer que o Reino é comprado com atos de caridade."
+          },
+          {
+            "verse": 35,
+            "observation": "São lembrados alimentos, bebida e acolhimento ao estranho.",
+            "interpretation": "As necessidades ordinárias fazem parte da descrição de uma misericórdia que não é meramente verbal.",
+            "limit": "Não exigir acolhimento doméstico sem considerar segurança e consentimento."
+          },
+          {
+            "verse": 36,
+            "observation": "São lembradas roupas, atenção aos doentes e visita aos presos.",
+            "interpretation": "O cuidado ultrapassa o conforto imediato e se dirige também a pessoas isoladas ou vulneráveis.",
+            "limit": "Não impor visitas inseguras ou sem autorização."
+          },
+          {
+            "verse": 37,
+            "observation": "Os justos perguntam quando alimentaram o próprio Senhor.",
+            "interpretation": "A surpresa revela que a misericórdia não dependia de reconhecer previamente o Rei na pessoa atendida.",
+            "limit": "Não transformar humildade em desprezo por toda obra realizada conscientemente."
+          },
+          {
+            "verse": 38,
+            "observation": "Eles também perguntam quando acolheram ou vestiram o Rei.",
+            "interpretation": "A pergunta prolonga a descoberta da relação entre o serviço cotidiano e o próprio Cristo.",
+            "limit": "Não presumir que hospitalidade exija expor a própria família a risco."
+          },
+          {
+            "verse": 39,
+            "observation": "Os justos perguntam quando visitaram o Senhor doente ou preso.",
+            "interpretation": "A surpresa alcança também o cuidado prestado em situações de isolamento e sofrimento.",
+            "limit": "Não confundir visita cristã com conivência com delitos."
+          },
+          {
+            "verse": 40,
+            "observation": "O Rei declara receber o cuidado dirigido aos menores irmãos.",
+            "interpretation": "Jesus estabelece uma conexão decisiva entre a atenção aos vulneráveis que nomeia e a maneira como ele é tratado.",
+            "limit": "Não usar divergências sobre irmãos para negar misericórdia aos demais."
+          },
+          {
+            "verse": 41,
+            "observation": "O Rei anuncia a exclusão e o fogo eterno ao outro grupo.",
+            "interpretation": "O julgamento é pronunciado pelo próprio Rei e seu caráter definitivo ressalta a seriedade da decisão.",
+            "limit": "Não usar o castigo como justificativa de sofrimento imposto por humanos."
+          },
+          {
+            "verse": 42,
+            "observation": "O Rei identifica a omissão de alimentar e dar de beber.",
+            "interpretation": "A omissão diante da necessidade concreta integra a avaliação do modo como o Senhor foi recebido.",
+            "limit": "Não culpabilizar quem também carece de recursos para ajudar."
+          },
+          {
+            "verse": 43,
+            "observation": "São listadas recusas de hospedagem, vestuário, cuidado e visita.",
+            "interpretation": "A ausência de acolhimento e socorro revela a dimensão relacional da infidelidade descrita.",
+            "limit": "Não condenar limites legítimos de saúde, segurança ou capacidade."
+          },
+          {
+            "verse": 44,
+            "observation": "Os excluídos perguntam quando deixaram de socorrer o Senhor.",
+            "interpretation": "A surpresa mostra que desprezar os menores não é algo separado da relação com o próprio Rei.",
+            "limit": "Não supor conhecer o destino eterno de uma pessoa pela observação externa."
+          },
+          {
+            "verse": 45,
+            "observation": "O Rei relaciona a recusa aos menores com a recusa a ele.",
+            "interpretation": "A declaração torna a indiferença uma questão de resposta ao senhorio de Cristo, não simples falha social neutra.",
+            "limit": "Não reduzir a graça a pontuação por serviços prestados."
+          },
+          {
+            "verse": 46,
+            "observation": "A cena termina contrastando castigo eterno e vida eterna.",
+            "interpretation": "O fechamento enfatiza a consequência final da resposta humana à graça e ao senhorio do Filho do Homem.",
+            "limit": "Não pronunciar a sentença final sobre pessoas concretas."
+          }
+        ]
+      }
+    }
+  }
+]

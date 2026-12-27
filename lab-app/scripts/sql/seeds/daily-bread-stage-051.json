@@ -1,0 +1,1390 @@
+[
+  {
+    "book_id": 3,
+    "chapter_number": 7,
+    "study": {
+      "literary_context": {
+        "author": "O Pentateuco, tradicionalmente associado a Moisés, apresenta estas normas como instruções comunicadas pelo Senhor a Moisés.",
+        "audience": "Israel no deserto e a família sacerdotal de Arão. Os leitores cristãos recebem o texto como parte das Escrituras, sem substituir o seu destinatário histórico.",
+        "genre": "Legislação cultual, com normas sobre refeições sagradas, distribuição de porções e sanções.",
+        "setting": "Levítico 7 encerra o conjunto de instruções iniciado em Levítico 1. A tenda da congregação e o sacerdócio arônico constituem o contexto cultual, e Levítico 8 narrará a consagração dos sacerdotes."
+      },
+      "exegesis": {
+        "structure": "1–10: oferta pela culpa e porções sacerdotais; 11–21: modalidades e consumo das ofertas de paz; 22–27: restrições relativas à gordura e ao sangue; 28–36: porções sacerdotais das ofertas de paz; 37–38: conclusão do conjunto das ofertas.",
+        "terms": [
+          {
+            "term": "Oferta pela culpa",
+            "explanation": "Oferta ligada à responsabilidade por transgressão, explicada anteriormente em Levítico 5 e 6; aqui a ênfase está no procedimento e nas porções."
+          },
+          {
+            "term": "Oferta de paz",
+            "explanation": "Oferta de comunhão; pode expressar gratidão, cumprimento de voto ou disposição voluntária, com regras próprias de consumo."
+          },
+          {
+            "term": "Pureza cerimonial",
+            "explanation": "Condição definida pela legislação de Israel para participar do culto; não equivale necessariamente à condição moral de uma pessoa."
+          },
+          {
+            "term": "Porção sacerdotal",
+            "explanation": "Parte definida da oferta que sustenta os encarregados do serviço cultual, diferenciada da parte entregue ao altar."
+          }
+        ]
+      },
+      "theology": "O culto da aliança integra reconciliação, gratidão, comunhão e responsabilidade. A provisão de alimento para os sacerdotes não significa licença para exploração; a própria norma limita a destinação dos bens. As distinções de pureza e consumo pertencem ao contexto de Israel. Levítico 17 relaciona o sangue à vida e à expiação, enquanto a leitura cristã de Hebreus reconhece em Cristo uma oferta definitiva, não uma obrigação de repetir as cerimônias. Na perspectiva pentecostal arminiana, a graça antecede a resposta humana de fé, gratidão e obediência, e o Espírito capacita o serviço perseverante sem legitimar barganha religiosa.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 3,
+          "start": 14,
+          "end": 17,
+          "explanation": "Resume a porção de gordura e a restrição do sangue na oferta de comunhão."
+        },
+        {
+          "book_id": 3,
+          "chapter": 17,
+          "start": 10,
+          "end": 14,
+          "explanation": "Relaciona expressamente sangue, vida e expiação no contexto cultual."
+        },
+        {
+          "book_id": 46,
+          "chapter": 9,
+          "start": 13,
+          "end": 14,
+          "explanation": "Paulo usa a provisão dos que ministravam no templo como analogia para sustento dos que anunciam o evangelho; não transfere integralmente a legislação sacerdotal."
+        },
+        {
+          "book_id": 58,
+          "chapter": 10,
+          "start": 10,
+          "end": 14,
+          "explanation": "Contrasta a repetição sacerdotal com a oferta única de Cristo, fundamento da compreensão cristã do sacrifício."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural para aprofundar a distribuição das porções e as distinções de pureza no culto israelita."
+        }
+      ],
+      "reflection": "A gratidão e a responsabilidade material pertencem à vida de fé. Levítico 7 organiza a dedicação de bens e a participação na comunidade segundo termos definidos. Hoje podemos expressar gratidão e sustentar o serviço cristão com transparência e liberdade, sem comprar bênçãos nem constranger quem não pode contribuir.",
+      "tension": "Como honrar aqueles que servem à comunidade sem confundir sustento legítimo com poder sobre a consciência dos fiéis? Como valorizar os ritos de Israel sem exigir sua reprodução?",
+      "learning": "O capítulo encerra as instruções acerca das ofertas com diferenças entre porções do altar, porções sacerdotais e refeições de comunhão. O cristão pode aprender responsabilidade e gratidão, mantendo a distinção entre a instituição levítica e a oferta definitiva de Cristo.",
+      "applications": [
+        "Agradeça a Deus por uma provisão concreta sem vinculá-la à promessa de recompensa material.",
+        "Leia a prestação de contas de uma instituição que você apoia e incentive práticas transparentes e voluntárias de contribuição.",
+        "Compare as três modalidades da oferta de paz e reflita sobre como votos, gratidão e generosidade podem ser vividos sem coerção."
+      ],
+      "prayer": "Senhor, ensina-nos a reconhecer tua graça, a agir com responsabilidade e a servir com alegria. Pelo Espírito, torna-nos generosos e honestos, livres de barganhas. Que descansemos na suficiência da obra de Cristo e respeitemos a dignidade de quem nos cerca. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "3:7",
+        "edition": "ONBV",
+        "thesis": "A conclusão das leis das ofertas regula a participação, a dedicação e as porções de modo a preservar a santidade do culto e a responsabilidade comunitária.",
+        "summary": "O capítulo organiza a oferta pela culpa e o destino das porções sacerdotais, distingue as refeições de paz segundo a modalidade, estabelece restrições relativas à gordura e ao sangue e delimita as porções dos sacerdotes. A conclusão reúne as categorias de sacrifícios e situa suas instruções no Sinai.",
+        "reading_method": "Leia primeiro cada conjunto de normas em seu próprio âmbito e compare Levítico 3, 5, 6 e 17. Depois observe como Paulo e Hebreus retomam elementos do culto israelita em argumentos próprios, não como mera reprodução dos ritos.",
+        "movements": [
+          {
+            "title": "Oferta pela culpa e provisão sacerdotal",
+            "start": 1,
+            "end": 10,
+            "explanation": "Define porções e condições de consumo para diferentes ofertas. Distingue os direitos de consumo e a destinação dos bens conforme a modalidade."
+          },
+          {
+            "title": "Refeições das ofertas de paz",
+            "start": 11,
+            "end": 21,
+            "explanation": "Distingue gratidão, voto e oferta voluntária, seus prazos e a pureza requerida."
+          },
+          {
+            "title": "Restrições alimentares",
+            "start": 22,
+            "end": 27,
+            "explanation": "Delimita a gordura e o sangue na legislação de Israel. O texto organiza a prática comunitária da aliança."
+          },
+          {
+            "title": "Porções sacerdotais",
+            "start": 28,
+            "end": 36,
+            "explanation": "Especifica a destinação das partes e a ligação com o ofício."
+          },
+          {
+            "title": "Conclusão no Sinai",
+            "start": 37,
+            "end": 38,
+            "explanation": "Resume as espécies de sacrifício e seu contexto narrativo. A lista prepara o leitor para a narrativa da consagração sacerdotal."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 13,
+            "insight": "O pão fermentado aparece como acompanhamento de uma oferta de gratidão."
+          },
+          {
+            "verse": 16,
+            "insight": "As ofertas de voto ou voluntárias admitem consumo em prazo diferente da gratidão."
+          },
+          {
+            "verse": 31,
+            "insight": "O altar e a família sacerdotal recebem partes distintas."
+          },
+          {
+            "verse": 37,
+            "insight": "O catálogo final menciona a consagração, tema que continuará em Levítico 8."
+          }
+        ],
+        "biblical_theology": "O Senhor regula o culto de Israel com instruções específicas e provisão para o sacerdócio. Essa ordem não é um sistema de enriquecimento de dirigentes. Paulo em 1 Coríntios 9:13–14 retoma o sustento do serviço religioso, e o restante do capítulo mostra que não se trata de um poder de coerção. Hebreus 10:10–14 distingue a repetição dos sacrifícios e a obra consumada de Cristo; a vida da igreja responde em fé, serviço e gratidão.",
+        "doctrines": [
+          {
+            "title": "Reverência e responsabilidade",
+            "verse": 18,
+            "teaching": "A refeição cultual comporta limites e responsabilidade, não se reduzindo à vontade do participante.",
+            "limit": "Não aplicar a sanção ritual a irregularidades alimentares modernas."
+          },
+          {
+            "title": "Sustento ministerial",
+            "verse": 33,
+            "teaching": "A provisão do sacerdote relaciona-se ao serviço definido pela aliança.",
+            "limit": "Não usar o texto para conceder prerrogativas financeiras ilimitadas."
+          },
+          {
+            "title": "Graça e comunhão",
+            "verse": 12,
+            "teaching": "A gratidão integra o culto e reconhece a dádiva recebida. A instrução pertence à ordem definida para o culto de Israel.",
+            "limit": "A oferta não compra salvação, cura ou prosperidade."
+          }
+        ],
+        "interpretive_care": "As normas de Levítico 7 devem ser lidas com respeito às Escrituras e à história religiosa de Israel, sem antissemitismo nem caricaturas. A categoria ritual de impureza não implica automaticamente culpa moral, e suas sanções não legitimam violência, exclusão por condição física ou discriminação. A compreensão cristã da obra definitiva de Cristo não exige reencenação dos sacrifícios e deve distinguir aplicação pastoral de prescrição legal ou sanitária. Não há neste capítulo autorização para proibir tratamento médico ou exigir bens de fiéis sob ameaça espiritual.",
+        "questions": [
+          "Como as modalidades de oferta de paz diferem quanto ao prazo e aos acompanhamentos?",
+          "Qual a diferença entre a parte destinada ao altar e a porção do sacerdote?",
+          "Como Hebreus 10 ajuda a distinguir o sustento responsável e a gratidão cristã da reprodução dos ritos de Israel?"
+        ],
+        "exercise": "Em uma tabela, identifique as porções, destinatários e prazos para cada categoria mencionada. Depois contraste as normas com 1 Coríntios 9:13–14 e Hebreus 10:10–14, distinguindo analogia de repetição do rito.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A lei inicia declarando a oferta pela culpa muito santa.",
+            "interpretation": "Essa classificação determina as restrições de uso das porções que seguem, não o grau de dignidade da pessoa que apresenta o sacrifício.",
+            "limit": "Não confundir santidade ritual com superioridade humana."
+          },
+          {
+            "verse": 2,
+            "observation": "O lugar do sacrifício coincide com o das ofertas queimadas, e o sangue é destinado aos lados do altar.",
+            "interpretation": "O rito da culpa integra a ordem já estabelecida do santuário e tem finalidade própria.",
+            "limit": "Não reproduzir a cerimônia nem transformar o sangue em amuleto."
+          },
+          {
+            "verse": 3,
+            "observation": "A gordura, a cauda e as porções que cobrem as vísceras são destinadas ao altar.",
+            "interpretation": "A oferta distribui partes específicas em vez de queimar necessariamente todo o animal, distinguindo-se do holocausto integral.",
+            "limit": "Não atribuir poder espiritual às partes anatômicas."
+          },
+          {
+            "verse": 4,
+            "observation": "A enumeração continua com os rins, sua gordura e a parte do fígado.",
+            "interpretation": "A precisão das porções manifesta a ordem do culto israelita e delimita o dever sacerdotal.",
+            "limit": "Não interpretar os órgãos como códigos de revelações privadas."
+          },
+          {
+            "verse": 5,
+            "observation": "O sacerdote queima as partes designadas ao Senhor, concluindo a descrição da oferta pela culpa.",
+            "interpretation": "A dedicação a Deus não depende da preferência do oficiante, mas das condições da aliança.",
+            "limit": "Não aplicar essa norma como exigência de sacrifício animal cristão."
+          },
+          {
+            "verse": 6,
+            "observation": "Os homens da família sacerdotal podem consumir o animal em lugar sagrado.",
+            "interpretation": "A porção destinada à alimentação tem restrições de pessoas e lugar, preservando a distinção cultual do rito.",
+            "limit": "A norma histórica não autoriza discriminação atual nem superioridade masculina."
+          },
+          {
+            "verse": 7,
+            "observation": "A oferta pelo pecado e a oferta pela culpa seguem legislação comum quanto à porção do sacerdote oficiante.",
+            "interpretation": "A convergência na destinação sacerdotal não elimina as diferenças entre suas finalidades e casos nos capítulos anteriores.",
+            "limit": "Não tomar a atuação sacerdotal como poder pessoal para comprar ou vender perdão."
+          },
+          {
+            "verse": 8,
+            "observation": "O couro da oferta integral fica com o sacerdote encarregado.",
+            "interpretation": "Mesmo onde a carne é completamente queimada, há provisão material definida para o serviço no santuário.",
+            "limit": "Não conceder aos líderes atuais direito irrestrito aos bens dos fiéis."
+          },
+          {
+            "verse": 9,
+            "observation": "As ofertas de cereais preparadas por calor têm destinação ao sacerdote que as apresenta.",
+            "interpretation": "A regulamentação distingue modalidades de preparo ao estabelecer a distribuição da provisão ministerial.",
+            "limit": "Não usar a regra de distribuição para justificar remuneração arbitrária."
+          },
+          {
+            "verse": 10,
+            "observation": "As ofertas de cereais com ou sem azeite pertencem à descendência sacerdotal de Arão.",
+            "interpretation": "O texto também reconhece direitos coletivos da família sacerdotal, além das porções destinadas ao oficiante no versículo anterior.",
+            "limit": "Não converter descendência biológica em requisito cristão de ministério."
+          },
+          {
+            "verse": 11,
+            "observation": "O texto introduz a legislação das ofertas de paz.",
+            "interpretation": "Essa seção complementa Levítico 3 com regras para acompanhamentos, prazos e condições de consumo.",
+            "limit": "Não confundir todas as ofertas de paz com sacrifícios pelo pecado."
+          },
+          {
+            "verse": 12,
+            "observation": "A oferta de gratidão inclui preparações sem fermento, com farinha e azeite.",
+            "interpretation": "A gratidão se expressa em um rito material definido, que envolve bens ordinários da subsistência.",
+            "limit": "Não interpretar os ingredientes como fórmula para produzir milagres."
+          },
+          {
+            "verse": 13,
+            "observation": "Pão fermentado também acompanha a oferta de paz com gratidão.",
+            "interpretation": "Sua presença mostra que nem toda utilização litúrgica do fermento era proibida; é preciso distinguir acompanhamento e porção queimada no altar.",
+            "limit": "Não estabelecer um simbolismo invariável de que fermento sempre significa pecado."
+          },
+          {
+            "verse": 14,
+            "observation": "Uma parte de cada oferta é destinada ao Senhor e recebida pelo sacerdote que ministra com o sangue.",
+            "interpretation": "O ato de separar reconhece a finalidade cultual da oferta e delimita a provisão do oficiante.",
+            "limit": "Não apresentar a contribuição moderna como pagamento pessoal de acesso à graça."
+          },
+          {
+            "verse": 15,
+            "observation": "A carne da oferta de gratidão é consumida no próprio dia e nada deve permanecer para o seguinte.",
+            "interpretation": "O limite temporal distingue esta modalidade e regula sua refeição sagrada.",
+            "limit": "O texto não ensina que alimentar-se de sobras seja universalmente pecado."
+          },
+          {
+            "verse": 16,
+            "observation": "A carne da oferta de voto ou voluntária pode ser consumida também no dia seguinte.",
+            "interpretation": "Há flexibilidade definida na lei em relação à oferta de gratidão, sem tornar as modalidades intercambiáveis.",
+            "limit": "Não fazer votos sob pressão nem usar promessas para negociar com Deus."
+          },
+          {
+            "verse": 17,
+            "observation": "A carne restante no terceiro dia deve ser queimada.",
+            "interpretation": "O consumo tem um término objetivo que preserva a destinação estabelecida para a oferta.",
+            "limit": "Não transformar três dias em regra mística aplicável a toda situação."
+          },
+          {
+            "verse": 18,
+            "observation": "Comer a carne ao terceiro dia compromete a aceitação da oferta e implica culpa.",
+            "interpretation": "O capítulo atribui responsabilidade à observância da ordem cultual, incluindo o uso posterior da porção.",
+            "limit": "Não afirmar que qualquer irregularidade alimentar contemporânea produz a mesma consequência."
+          },
+          {
+            "verse": 19,
+            "observation": "A carne em contato com impureza deve ser queimada; pessoas cerimonialmente limpas podem comer a oferta de paz.",
+            "interpretation": "O texto distingue a condição do alimento e a da pessoa na participação da refeição sagrada.",
+            "limit": "Impureza ritual não equivale automaticamente a pecado moral ou inferioridade."
+          },
+          {
+            "verse": 20,
+            "observation": "A pessoa cerimonialmente impura que come da oferta incorre na sanção de ser eliminada do meio do povo.",
+            "interpretation": "A gravidade revela a importância dos limites da participação no culto da aliança.",
+            "limit": "Não autoriza expulsões contemporâneas por doença, deficiência ou condição corporal."
+          },
+          {
+            "verse": 21,
+            "observation": "O contato com impureza humana ou animal seguido de consumo da oferta também recebe sanção.",
+            "interpretation": "A norma regula os efeitos do contato na esfera ritual, não uma escala universal de pureza humana.",
+            "limit": "Não tomar a penalidade como permissão de violência ou exclusão de pessoas hoje."
+          },
+          {
+            "verse": 22,
+            "observation": "O Senhor volta a dirigir a palavra a Moisés.",
+            "interpretation": "A fórmula introduz uma nova unidade legislativa, agora sobre gordura e sangue.",
+            "limit": "Não equiparar impressões privadas ao estatuto transmitido no texto."
+          },
+          {
+            "verse": 23,
+            "observation": "Israel recebe a proibição de comer gordura de bovinos, ovinos e caprinos.",
+            "interpretation": "O mandamento delimita espécies relacionadas ao sistema de ofertas e retoma a reserva cultual de Levítico 3.",
+            "limit": "Não confundir o ensino com prescrição nutricional ou julgamento moral do corpo."
+          },
+          {
+            "verse": 24,
+            "observation": "No contexto da gordura, admite-se seu uso não alimentar quando o animal morre naturalmente ou é atacado por fera.",
+            "interpretation": "A distinção entre uso e consumo mostra que a restrição tem um âmbito específico.",
+            "limit": "Não transferir essa norma diretamente a condutas sanitárias sem orientação técnica."
+          },
+          {
+            "verse": 25,
+            "observation": "Consumir a gordura de animal sacrificado como oferta queimada recebe sanção severa.",
+            "interpretation": "A porção reservada ao Senhor não se torna propriedade privada para consumo.",
+            "limit": "Não aplicar a penalidade antiga para impor disciplina ou violência hoje."
+          },
+          {
+            "verse": 26,
+            "observation": "O sangue de aves e gado não deve ser consumido, qualquer que seja a moradia.",
+            "interpretation": "A abrangência territorial estende a norma à vida do povo além do recinto do santuário.",
+            "limit": "Não usar a passagem para proibir procedimentos médicos."
+          },
+          {
+            "verse": 27,
+            "observation": "O consumo de sangue incorre na sanção de ser eliminado do meio do povo.",
+            "interpretation": "Levítico 17 esclarecerá a associação entre sangue, vida e expiação; o mandamento aqui encerra a unidade sobre restrições.",
+            "limit": "Não presumir a modalidade exata da pena nem executá-la na igreja."
+          },
+          {
+            "verse": 28,
+            "observation": "Uma nova comunicação do Senhor a Moisés inicia a seção final sobre porções.",
+            "interpretation": "O texto prossegue da disciplina do consumo à distribuição ordenada de bens provenientes das ofertas.",
+            "limit": "Não transformar a fórmula em chancela de privilégios modernos."
+          },
+          {
+            "verse": 29,
+            "observation": "A apresentação da oferta de paz inclui a separação de uma parte especial.",
+            "interpretation": "O sacrifício envolve destinação definida em relação ao Senhor, antes de a participação humana ser detalhada.",
+            "limit": "Não atribuir a um líder a liberdade de inventar cobranças sagradas."
+          },
+          {
+            "verse": 30,
+            "observation": "O próprio ofertante traz a gordura e o peito para apresentação ritual.",
+            "interpretation": "A participação pessoal mostra o envolvimento do israelita na oferta, sem substituir a tarefa sacerdotal.",
+            "limit": "Não impor gestos religiosos como condição para Deus ouvir alguém."
+          },
+          {
+            "verse": 31,
+            "observation": "O sacerdote queima a gordura; o peito é destinado a Arão e sua descendência.",
+            "interpretation": "As duas destinações explicitam a diferença entre porção do altar e sustento sacerdotal.",
+            "limit": "Não confundir o destino cultual da oferta com enriquecimento privado autorizado."
+          },
+          {
+            "verse": 32,
+            "observation": "A coxa direita da oferta de paz é destinada ao sacerdote.",
+            "interpretation": "A lei especifica qual porção pode ser recebida, limitando a distribuição a termos definidos.",
+            "limit": "Não deduzir porcentagem monetária obrigatória para igrejas atuais."
+          },
+          {
+            "verse": 33,
+            "observation": "O sacerdote que oficia com o sangue e a gordura recebe a coxa direita.",
+            "interpretation": "A provisão está ligada ao serviço desempenhado, e não a uma apropriação incondicional do sacrifício.",
+            "limit": "Não transformar o ministério em direito de exigir vantagens indevidas."
+          },
+          {
+            "verse": 34,
+            "observation": "O peito apresentado ritualmente e a coxa são destinados à linhagem de Arão por ordem permanente.",
+            "interpretation": "A estabilidade da regra organiza a relação entre as famílias israelitas e o sacerdócio no contexto dessa aliança.",
+            "limit": "Não apagar a diferença entre sacerdócio levítico e ministério cristão."
+          },
+          {
+            "verse": 35,
+            "observation": "A porção sacerdotal é associada ao dia de escolha para serviço ao Senhor.",
+            "interpretation": "O direito de receber as porções pertence ao ofício instituído, não à iniciativa particular dos sacerdotes.",
+            "limit": "Não tomar a escolha religiosa como imunidade a prestação de contas."
+          },
+          {
+            "verse": 36,
+            "observation": "A provisão é vinculada à separação e unção de Arão e seus descendentes, como estatuto para Israel.",
+            "interpretation": "O fechamento conecta a ordenação sacerdotal às obrigações comunitárias transmitidas entre gerações.",
+            "limit": "Não usar a linguagem de unção para impedir avaliação ética de lideranças."
+          },
+          {
+            "verse": 37,
+            "observation": "A conclusão reúne diversas espécies de ofertas, incluindo a consagração sacerdotal.",
+            "interpretation": "O catálogo encerra o conjunto legislativo inicial de Levítico e prepara a narrativa de consagração no capítulo seguinte.",
+            "limit": "Não reduzir todas as ofertas a uma única função ou analogia cristológica."
+          },
+          {
+            "verse": 38,
+            "observation": "As instruções são situadas no Sinai, comunicadas por Deus a Moisés para Israel.",
+            "interpretation": "O fechamento reafirma o âmbito narrativo e o destinatário da legislação, integrando culto e aliança.",
+            "limit": "Não converter o relato em prova independente da cronologia ou localização dos eventos."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 3,
+    "chapter_number": 8,
+    "study": {
+      "literary_context": {
+        "author": "Levítico integra o Pentateuco, tradicionalmente associado a Moisés, cuja mediação das instruções do Senhor organiza esta narrativa.",
+        "audience": "Israel reunido diante do Tabernáculo, particularmente Arão e seus filhos; a igreja lê esse testemunho no conjunto das Escrituras.",
+        "genre": "Narrativa de execução de instruções cultuais, com fórmulas repetidas de cumprimento dos mandamentos.",
+        "setting": "O Tabernáculo foi erguido em Êxodo 40 e as ofertas foram regulamentadas em Levítico 1–7. A instalação dos sacerdotes cumpre as instruções de Êxodo 29 e prepara o início do serviço no capítulo 9."
+      },
+      "exegesis": {
+        "structure": "1–5: convocação; 6–13: lavagem, vestes e unção; 14–17: oferta pelo pecado; 18–21: holocausto; 22–30: ordenação; 31–36: refeição e sete dias de consagração.",
+        "terms": [
+          {
+            "term": "Consagração",
+            "explanation": "Separação para o serviço do Senhor. No capítulo abrange pessoas, vestes, instrumentos e o espaço cultual."
+          },
+          {
+            "term": "Unção",
+            "explanation": "Aplicação ritual de óleo conforme as instruções do santuário; aqui distingue objetos e sacerdotes para o serviço."
+          },
+          {
+            "term": "Expiação",
+            "explanation": "Termo alternativo indicado nas notas da ONBV para atos que tratam do pecado e da necessidade de perdão na aliança."
+          },
+          {
+            "term": "Carneiro da ordenação",
+            "explanation": "Segundo carneiro do rito, distinto do primeiro destinado ao holocausto. Sua apresentação integra a instalação sacerdotal."
+          }
+        ]
+      },
+      "theology": "O chamado de Deus precede a atividade dos sacerdotes e exige obediência. A oferta pelo pecado revela que aqueles que servem também necessitam de expiação. O sacerdócio de Arão pertence à história da aliança de Israel; Hebreus apresenta Jesus como sumo sacerdote distinto, santo, que oferece a si mesmo de uma vez por todas. Na tradição cristã clássica, toda autoridade ministerial depende de Cristo e é exercida como serviço, jamais como direito de controlar consciências. A perspectiva pentecostal arminiana reconhece a iniciativa graciosa de Deus, a resposta responsável do crente e a capacitação pelo Espírito para perseverar no serviço. Nenhum rito torna seus participantes infalíveis.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 29,
+          "start": 1,
+          "end": 8,
+          "explanation": "Prescreve os materiais, a lavagem, as vestes e a unção que estruturam a cerimônia narrada em Levítico 8."
+        },
+        {
+          "book_id": 3,
+          "chapter": 9,
+          "start": 1,
+          "end": 7,
+          "explanation": "Depois dos sete dias, Arão e os sacerdotes iniciam o serviço e recebem instrução de apresentar ofertas, inclusive por si mesmos."
+        },
+        {
+          "book_id": 58,
+          "chapter": 7,
+          "start": 23,
+          "end": 28,
+          "explanation": "Contrasta a mortalidade dos sacerdotes anteriores e a condição do Filho, que permanece e oferece a si mesmo de uma vez por todas."
+        },
+        {
+          "book_id": 60,
+          "chapter": 5,
+          "start": 1,
+          "end": 4,
+          "explanation": "Exorta os presbíteros ao cuidado voluntário e exemplar do rebanho, sem dominar as pessoas confiadas a eles."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural para aprofundar as funções das vestimentas, ofertas e ritos de instalação sacerdotal no antigo Israel."
+        }
+      ],
+      "reflection": "Ser separado para uma tarefa não significa possuir maior dignidade do que os demais. O serviço pede preparo, humildade, reconhecimento de limites e disposição para prestar contas. Cristo, e não o prestígio de seus representantes, fundamenta a confiança cristã.",
+      "tension": "Como cultivar reverência e obediência a Deus sem tratar líderes religiosos como infalíveis? O que distingue um chamado ao serviço de uma busca de prestígio ou controle?",
+      "learning": "Levítico 8 narra a instalação dos sacerdotes com lavagem, vestes, unção, ofertas, refeição e sete dias de preparação. A leitura cristã relaciona a necessidade de expiação a Cristo e entende liderança como serviço responsável, sem reeditar o sacerdócio levítico.",
+      "applications": [
+        "Identifique uma tarefa de serviço que exige preparação e acompanhamento de pessoas maduras, sem pressa por títulos.",
+        "Ore por aqueles que lideram, reconhecendo tanto suas responsabilidades quanto sua necessidade de graça e correção.",
+        "Converse sobre mecanismos seguros de prestação de contas e acolhimento de denúncias na comunidade."
+      ],
+      "prayer": "Senhor, agradecemos a graça que nos chama a servir. Pelo Espírito, concede humildade, sabedoria e perseverança. Que nossa confiança esteja em Jesus, nosso mediador, e que nossas responsabilidades sejam exercidas com amor, verdade e respeito. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "3:8",
+        "edition": "ONBV",
+        "thesis": "A ordenação sacerdotal de Israel é apresentada como iniciativa divina executada em obediência, mediante consagração e expiação, diante da comunidade.",
+        "summary": "Moisés reúne o povo e prepara Arão e seus filhos, vestindo-os e ungindo o santuário e Arão. Apresenta a oferta pelo pecado, o holocausto integral e a oferta específica de ordenação. O rito inclui refeição reservada e permanência de sete dias junto à entrada do Tabernáculo. A narrativa termina ressaltando o cumprimento dos mandamentos.",
+        "reading_method": "Leia primeiro Êxodo 29 e observe a correspondência entre instrução e execução. Em Levítico 8, diferencie os três sacrifícios e identifique os atos dirigidos ao santuário e às pessoas. Examine Hebreus e 1 Pedro antes de propor aplicações à liderança cristã.",
+        "movements": [
+          {
+            "title": "Convocação da comunidade",
+            "start": 1,
+            "end": 5,
+            "explanation": "A cerimônia começa por ordem do Senhor, com materiais definidos e presença da assembleia."
+          },
+          {
+            "title": "Preparação e unção",
+            "start": 6,
+            "end": 13,
+            "explanation": "A lavagem, as vestimentas e o óleo distinguem pessoas e espaço para o serviço prescrito."
+          },
+          {
+            "title": "Oferta pelo pecado",
+            "start": 14,
+            "end": 17,
+            "explanation": "O novilho e a purificação do altar expressam a necessidade de expiação na instalação sacerdotal."
+          },
+          {
+            "title": "Holocausto integral",
+            "start": 18,
+            "end": 21,
+            "explanation": "O primeiro carneiro é inteiramente queimado, cumprindo a finalidade daquela oferta."
+          },
+          {
+            "title": "Oferta de ordenação",
+            "start": 22,
+            "end": 30,
+            "explanation": "O segundo carneiro e os pães integram a apresentação específica; óleo e sangue são aplicados aos sacerdotes e vestes."
+          },
+          {
+            "title": "Conclusão da consagração",
+            "start": 31,
+            "end": 36,
+            "explanation": "A refeição reservada e a permanência por sete dias completam o período prescrito de ordenação."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "A comunidade inteira é convocada, pois a instalação sacerdotal diz respeito ao culto comum."
+          },
+          {
+            "verse": 14,
+            "insight": "Os próprios futuros sacerdotes participam de uma oferta pelo pecado."
+          },
+          {
+            "verse": 22,
+            "insight": "O segundo carneiro tem finalidade específica de ordenação, distinta do primeiro."
+          },
+          {
+            "verse": 36,
+            "insight": "A fórmula final de cumprimento retoma o começo do capítulo e unifica o relato."
+          }
+        ],
+        "biblical_theology": "A preparação de Arão evidencia o lugar do sacerdócio na história de Israel e sua dependência da expiação. Hebreus 7:23–28 afirma a permanência e a suficiência de Cristo, que não precisa oferecer repetidamente sacrifícios. O cuidado pastoral em 1 Pedro 5 orienta a igreja a exercer autoridade sem domínio. A leitura canônica distingue esses testemunhos sem negar a realidade histórica do culto israelita.",
+        "doctrines": [
+          {
+            "title": "Vocação",
+            "verse": 2,
+            "teaching": "O serviço de Arão decorre de uma designação e preparação descritas na aliança, não da mera vontade de ocupar o ofício.",
+            "limit": "Não identificar automaticamente toda reivindicação de chamado com a vontade de Deus."
+          },
+          {
+            "title": "Expiação",
+            "verse": 34,
+            "teaching": "Aqueles que serão responsáveis pelo culto também necessitam do tratamento do pecado; a mediação definitiva cristã repousa em Cristo.",
+            "limit": "O cargo ministerial não remove culpa, responsabilidade ou necessidade de arrependimento."
+          },
+          {
+            "title": "Obediência e serviço",
+            "verse": 36,
+            "teaching": "A conclusão da cerimônia evidencia fidelidade à instrução do Senhor; o serviço cristão exige caráter e responsabilidade.",
+            "limit": "Não confundir obediência a Deus com domínio sobre consciências, blindagem de líderes ou tolerância a abusos."
+          }
+        ],
+        "interpretive_care": "O texto narra a ordenação sacerdotal de Israel e não autoriza reconstituir seus sacrifícios para líderes cristãos. A correspondência entre ouvido, mão e pé e aspectos da vida piedosa é aplicação possível, não explicação explicitada pelo capítulo. Respeite a tradição judaica e evite representar seus ritos como superstição. Não vincule unção a infalibilidade, cura garantida, ameaça espiritual ou privilégio financeiro. Denúncias de abuso devem receber acolhimento e encaminhamento adequados, sem coerção religiosa.",
+        "questions": [
+          "Que diferenças há entre a oferta pelo pecado, o holocausto e a oferta de ordenação?",
+          "Em que sentido a necessidade de expiação dos sacerdotes corrige pretensões de superioridade ministerial?",
+          "Como a orientação de 1 Pedro 5 contribui para uma liderança cristã responsável e não dominadora?"
+        ],
+        "exercise": "Compare as instruções de Êxodo 29:1–8 com Levítico 8:1–13. Depois leia 1 Pedro 5:1–4 e escreva três atitudes de serviço responsável, distinguindo o rito de Israel da liderança na igreja.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor torna a dirigir a palavra a Moisés.",
+            "interpretation": "A cerimônia que se segue é narrada como cumprimento de uma iniciativa divina, não como invenção dos futuros sacerdotes.",
+            "limit": "Não confundir toda iniciativa ministerial contemporânea com revelação divina infalível."
+          },
+          {
+            "verse": 2,
+            "observation": "Moisés deve reunir Arão, seus filhos e os materiais necessários para a cerimônia.",
+            "interpretation": "A designação dos sacerdotes inclui preparação concreta: vestes, unção e ofertas pertencem ao conjunto da instalação sacerdotal.",
+            "limit": "Não converter essa lista em requisito para ordenação pastoral atual."
+          },
+          {
+            "verse": 3,
+            "observation": "Toda a comunidade é convocada à entrada do Tabernáculo.",
+            "interpretation": "A instalação dos sacerdotes interessa à comunidade inteira, pois suas funções dizem respeito ao culto de Israel.",
+            "limit": "Publicidade da cerimônia não implica exposição de informações íntimas dos ministros."
+          },
+          {
+            "verse": 4,
+            "observation": "Moisés executa a ordem e a comunidade se reúne.",
+            "interpretation": "A correspondência entre mandamento e execução estabelece o padrão de obediência que atravessa o relato.",
+            "limit": "Obediência ao Senhor não equivale a submissão incondicional a autoridades humanas."
+          },
+          {
+            "verse": 5,
+            "observation": "Moisés explica à assembleia que o ato corresponde à ordem do Senhor.",
+            "interpretation": "A declaração situa a responsabilidade de Moisés dentro das prescrições comunicadas a Israel.",
+            "limit": "Não usar reivindicação de autoridade divina para impedir questionamentos legítimos."
+          },
+          {
+            "verse": 6,
+            "observation": "Arão e seus filhos aproximam-se e são lavados com água.",
+            "interpretation": "A lavagem integra a preparação cultual daqueles que exercerão funções especiais no santuário.",
+            "limit": "Não atribuir à água poder automático de eliminar culpa moral."
+          },
+          {
+            "verse": 7,
+            "observation": "Moisés coloca em Arão as vestes sacerdotais e respectivos cinturões.",
+            "interpretation": "As vestes distinguem a função específica de Arão e dão forma visível à sua instalação.",
+            "limit": "Roupas e títulos ministeriais não demonstram por si mesmos maturidade espiritual."
+          },
+          {
+            "verse": 8,
+            "observation": "O peitoral recebe o Urim e o Tumim, cuja utilização a nota da tradução explica de modo provável.",
+            "interpretation": "O equipamento pertence ao ofício sacerdotal antigo e está ligado à busca de orientação divina.",
+            "limit": "A forma material e o procedimento não devem ser reconstruídos por conjectura ou usados para adivinhação."
+          },
+          {
+            "verse": 9,
+            "observation": "O turbante de Arão recebe uma placa de ouro, apresentada como coroa sagrada.",
+            "interpretation": "O sinal visível de ordenação corresponde ao que já fora estipulado em Êxodo 28 para o serviço do sacerdote.",
+            "limit": "Não confundir distinção de função com superioridade humana ou imunidade à crítica."
+          },
+          {
+            "verse": 10,
+            "observation": "O óleo é aplicado ao Tabernáculo e a tudo que nele havia.",
+            "interpretation": "Consagrar, nesse contexto, significa destinar o espaço e seus objetos ao serviço do Senhor.",
+            "limit": "Não ensinar que objetos ungidos possuem poder espiritual autônomo."
+          },
+          {
+            "verse": 11,
+            "observation": "A unção alcança o altar, os utensílios e a bacia; o altar recebe óleo sete vezes.",
+            "interpretation": "A atenção ao equipamento revela que a consagração abrange o ambiente e os instrumentos do culto, não apenas as pessoas.",
+            "limit": "O número de aplicações não é fórmula para garantir bênçãos."
+          },
+          {
+            "verse": 12,
+            "observation": "O óleo da unção é derramado sobre a cabeça de Arão.",
+            "interpretation": "A consagração pessoal distingue Arão para o ofício regulado pela aliança, em continuidade com a preparação do santuário.",
+            "limit": "Não supor que o ato confira impecabilidade ou autoridade ilimitada."
+          },
+          {
+            "verse": 13,
+            "observation": "Os filhos de Arão são vestidos conforme a instrução do Senhor.",
+            "interpretation": "O ministério desses sacerdotes também é instalado por ato prescrito, com vestimentas próprias de sua função.",
+            "limit": "Não transformar a sucessão familiar levítica em norma de liderança cristã."
+          },
+          {
+            "verse": 14,
+            "observation": "Arão e seus filhos põem as mãos sobre o novilho da oferta pelo pecado.",
+            "interpretation": "Antes de exercerem o serviço sacerdotal, eles mesmos são envolvidos num rito que trata do pecado e da necessidade de expiação.",
+            "limit": "O gesto não estabelece uma transferência mágica de culpa para objetos ou pessoas."
+          },
+          {
+            "verse": 15,
+            "observation": "Moisés aplica sangue às pontas do altar e derrama o restante à sua base.",
+            "interpretation": "A purificação e consagração do altar vinculam a instalação dos sacerdotes ao tratamento cultual do pecado; a nota admite o termo expiação.",
+            "limit": "Não tratar o sangue animal como recurso religioso necessário na igreja hoje."
+          },
+          {
+            "verse": 16,
+            "observation": "Partes de gordura, fígado e rins são destinadas ao fogo do altar.",
+            "interpretation": "A destinação segue categorias das ofertas já regulamentadas e integra a purificação prescrita para a instalação.",
+            "limit": "Não buscar significados ocultos nos órgãos enumerados."
+          },
+          {
+            "verse": 17,
+            "observation": "O restante do novilho é queimado fora do acampamento conforme a ordem.",
+            "interpretation": "A distinção entre porções queimadas no altar e fora do acampamento situa o rito dentro da regulamentação sacerdotal.",
+            "limit": "Não associar moradores de áreas externas ou pessoas marginalizadas à culpa espiritual."
+          },
+          {
+            "verse": 18,
+            "observation": "Arão e seus filhos impõem as mãos sobre o primeiro carneiro, destinado ao holocausto.",
+            "interpretation": "A nova oferta tem finalidade distinta daquela pelo pecado: o carneiro será entregue integralmente no altar.",
+            "limit": "Não interpretar a variedade de sacrifícios como obrigação ritual cristã."
+          },
+          {
+            "verse": 19,
+            "observation": "Moisés sacrifica o carneiro e apresenta o sangue nos lados do altar.",
+            "interpretation": "O ato continua sob a condução de Moisés, enquanto os sacerdotes ainda estão sendo instalados.",
+            "limit": "Não reproduzir sacrifícios animais como parte da ordenação de líderes cristãos."
+          },
+          {
+            "verse": 20,
+            "observation": "O carneiro é dividido e suas partes são queimadas.",
+            "interpretation": "O procedimento prepara a entrega integral própria do holocausto, em contraste com o rito anterior.",
+            "limit": "Não aplicar o ato físico do sacrifício a seres humanos."
+          },
+          {
+            "verse": 21,
+            "observation": "Moisés lava vísceras e pernas e queima todo o carneiro como aroma agradável.",
+            "interpretation": "A linguagem de aceitação diz respeito à oferta realizada segundo o mandamento da aliança, não ao controle do favor divino.",
+            "limit": "O cheiro, o fogo e a lavagem não compram aceitação divina."
+          },
+          {
+            "verse": 22,
+            "observation": "O segundo carneiro é apresentado especificamente para a ordenação; os sacerdotes põem nele as mãos.",
+            "interpretation": "O relato distingue agora o rito próprio de instalação sacerdotal do holocausto e da oferta pelo pecado.",
+            "limit": "Não confundir esse sacrifício com a imposição de mãos ministerial neotestamentária."
+          },
+          {
+            "verse": 23,
+            "observation": "O sangue atinge a extremidade da orelha, o polegar da mão e o dedo maior do pé de Arão, todos à direita.",
+            "interpretation": "O corpo de Arão é marcado no rito de consagração; a passagem não explica separadamente o simbolismo de cada parte.",
+            "limit": "Escutar, trabalhar e caminhar em obediência são aplicações possíveis, não a decodificação obrigatória do rito."
+          },
+          {
+            "verse": 24,
+            "observation": "Os filhos recebem a mesma aplicação; o restante do sangue é apresentado no altar.",
+            "interpretation": "Todos os sacerdotes participantes são incluídos nesse rito de instalação, que os relaciona ao serviço do altar.",
+            "limit": "O gesto não autoriza marcar ou ferir candidatos ao ministério."
+          },
+          {
+            "verse": 25,
+            "observation": "Moisés separa as porções determinadas do segundo carneiro, incluindo a coxa direita.",
+            "interpretation": "A coxa compõe a oferta de ordenação e terá destinação particular neste relato, além das porções de gordura habituais.",
+            "limit": "Não tomar o inventário como receita para um rito moderno."
+          },
+          {
+            "verse": 26,
+            "observation": "Três tipos de pão da cesta são postos sobre a gordura e a coxa.",
+            "interpretation": "Os alimentos preparados no início do capítulo voltam à narrativa, compondo com as porções animais a apresentação de consagração.",
+            "limit": "Não atribuir a esses pães um código fixo de prosperidade."
+          },
+          {
+            "verse": 27,
+            "observation": "Moisés põe as porções nas mãos de Arão e seus filhos e faz a oferta movida.",
+            "interpretation": "O gesto envolve aqueles que estão sendo ordenados na apresentação cultual, sem tornar a cerimônia uma autopromoção.",
+            "limit": "Não inventar coreografias obrigatórias com base nesse gesto."
+          },
+          {
+            "verse": 28,
+            "observation": "Moisés recolhe as porções das mãos deles e as queima no altar.",
+            "interpretation": "O destino das porções confirma sua dedicação ao Senhor; a cerimônia não se reduz à posse de insígnias pelos futuros sacerdotes.",
+            "limit": "Não medir dedicação religiosa pela capacidade financeira de oferecer bens."
+          },
+          {
+            "verse": 29,
+            "observation": "O peito é apresentado e reservado a Moisés conforme a ordem.",
+            "interpretation": "A participação de Moisés na cerimônia recebe uma porção expressamente determinada, distinta do fogo do altar.",
+            "limit": "Não usar esta provisão regulada para justificar apropriação irrestrita de recursos por ministros."
+          },
+          {
+            "verse": 30,
+            "observation": "Óleo e sangue do altar são aspergidos sobre os sacerdotes e suas vestes.",
+            "interpretation": "A ação conclui essa sequência de dedicação pessoal e do equipamento do ofício, ligando os sacerdotes ao culto que desempenharão.",
+            "limit": "Não usar materiais consagrados como amuletos ou garantia de poder."
+          },
+          {
+            "verse": 31,
+            "observation": "Arão e seus filhos recebem ordem de comer a carne e o pão junto à entrada do Tabernáculo.",
+            "interpretation": "A refeição pertence à instalação sacerdotal e tem participantes e lugar determinados; não é simples celebração particular.",
+            "limit": "Não equiparar automaticamente essa refeição à Ceia do Senhor."
+          },
+          {
+            "verse": 32,
+            "observation": "A carne e o pão restantes devem ser queimados.",
+            "interpretation": "O alimento reservado à cerimônia não é tratado como sobra de uso livre, pois permanece submetido à destinação prescrita.",
+            "limit": "Não transformar essa regra antiga em justificativa para desperdício alimentar cotidiano."
+          },
+          {
+            "verse": 33,
+            "observation": "Os dias de ordenação completam-se durante sete dias junto à entrada do Tabernáculo.",
+            "interpretation": "A instalação possui duração definida, mostrando que a entrada no ofício passa por um processo e não somente por um ato instantâneo.",
+            "limit": "Não impor isolamento forçado ou privação de liberdade a candidatos modernos."
+          },
+          {
+            "verse": 34,
+            "observation": "Moisés relaciona os atos do dia à expiação pelos sacerdotes.",
+            "interpretation": "A instalação pressupõe necessidade de perdão; os responsáveis pelo culto não são apresentados como independentes da graça divina.",
+            "limit": "Não ensinar que exercício de cargo religioso cancela culpa ou dispensa arrependimento."
+          },
+          {
+            "verse": 35,
+            "observation": "Eles devem permanecer dia e noite e cumprir as prescrições para não morrer.",
+            "interpretation": "A advertência sublinha a seriedade da responsabilidade no santuário, dentro da ordem de Israel.",
+            "limit": "Não ameaçar discípulos com morte ou punição divina para obter submissão pessoal."
+          },
+          {
+            "verse": 36,
+            "observation": "Arão e seus filhos fazem tudo conforme as ordens transmitidas por Moisés.",
+            "interpretation": "O encerramento confirma a execução do rito e prepara a narrativa do início de seu serviço em Levítico 9.",
+            "limit": "A conclusão não garante que os ministros jamais voltarão a falhar."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 51,
+    "study": {
+      "literary_context": {
+        "author": "O título associa a oração a Davi após a intervenção de Natã por causa do episódio de Bate-Seba.",
+        "audience": "A assembleia que canta os salmos em Israel recebe uma oração de arrependimento, que também instrui a comunidade cristã.",
+        "genre": "Lamento penitencial e oração de restauração, com súplica comunitária no final.",
+        "setting": "O título remete à narrativa de 2 Samuel 11–12, que envolve adultério, abuso do poder real e morte de Urias. A oração final amplia o horizonte para Jerusalém."
+      },
+      "exegesis": {
+        "structure": "1–6: Confissão e apelo à misericórdia; 7–12: Purificação e renovação interior; 13–17: Testemunho e coração contrito; 18–19: Restauração comunitária e culto.",
+        "terms": [
+          {
+            "term": "Misericórdia",
+            "explanation": "A compaixão de Deus, fundamento do pedido do culpado e não um pagamento pela confissão."
+          },
+          {
+            "term": "Hissopo",
+            "explanation": "Planta associada a ritos de purificação da antiga aliança, empregada aqui como imagem poética da limpeza da culpa."
+          },
+          {
+            "term": "Coração puro",
+            "explanation": "Interioridade renovada, envolvendo desejos, pensamentos e disposições, não somente reputação exterior."
+          },
+          {
+            "term": "Quebrantamento",
+            "explanation": "Humildade que reconhece o pecado e não tenta substituir o arrependimento por uma performance religiosa."
+          }
+        ]
+      },
+      "theology": "A oração reconhece a realidade do pecado, invoca o amor misericordioso de Deus e pede transformação que o próprio Senhor opera. A graça não elimina a responsabilidade de quem causou danos. Na leitura cristã, a obra reconciliadora de Jesus fundamenta o perdão, e o Espírito Santo sustenta a santificação. A resposta arrependida é acolhimento da graça, não compra da salvação.",
+      "connections": [
+        {
+          "book_id": 10,
+          "chapter": 12,
+          "start": 7,
+          "end": 13,
+          "explanation": "Natã confronta Davi com sua responsabilidade e o rei reconhece o pecado; o perdão anunciado não apaga as consequências narradas."
+        },
+        {
+          "book_id": 26,
+          "chapter": 36,
+          "start": 25,
+          "end": 28,
+          "explanation": "A promessa de purificação e novo coração apresenta a ação de Deus como fundamento da obediência."
+        },
+        {
+          "book_id": 62,
+          "chapter": 1,
+          "start": 7,
+          "end": 10,
+          "explanation": "A comunhão com Deus inclui andar na luz, confessar pecados e confiar na fidelidade divina para purificar."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 1,
+          "end": 2,
+          "explanation": "A resposta à misericórdia de Deus consiste em oferecer a própria vida e renovar a mente."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar os aspectos literários e culturais."
+        }
+      ],
+      "reflection": "É possível cessar a defesa da própria imagem e pedir que Deus transforme a vida. A confissão verdadeira não transfere a culpa às pessoas feridas, mas assume responsabilidade e busca reparação segura.",
+      "tension": "O salmo une a gravidade do pecado à confiança na misericórdia. O perdão não nega a justiça nem torna obrigatória uma reaproximação que ponha vítimas em risco.",
+      "learning": "O arrependimento reconhece o mal cometido, recebe a graça e busca novo modo de viver. Deus deseja verdade no interior e restauração que alcance também o próximo.",
+      "applications": [
+        "Identifique em oração uma atitude pela qual você é de fato responsável, sem tomar para si a culpa de quem o feriu.",
+        "Quando for seguro e pertinente, procure corrigir o dano causado, aceitando limites e consequências; busque ajuda responsável diante de abusos.",
+        "Pratique uma mudança verificável de comportamento e peça ao Espírito perseverança na obediência."
+      ],
+      "prayer": "Deus de misericórdia, ensina-nos a reconhecer nossas próprias faltas, reparar danos e viver pela tua graça. Renova nossos desejos e sustenta-nos no caminho da justiça. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:51",
+        "edition": "ONBV",
+        "thesis": "O culpado busca na misericórdia divina a purificação e a renovação interior que fundamentam uma vida verdadeira.",
+        "summary": "O salmista não reivindica a inocência, mas apela ao caráter compassivo de Deus e reconhece a justiça do seu julgamento. Passa da confissão ao pedido de purificação e renovação, desejando recuperar a alegria e ensinar os caminhos divinos. A oração associa o culto ao coração humilde e termina com a esperança de restauração da comunidade.",
+        "reading_method": "Leia o título sem numerá-lo como verso na ONBV e compare os pedidos de limpeza dos versos 1–9 com os de renovação dos versos 10–12. Observe a passagem do indivíduo para Jerusalém.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 6,
+            "title": "Confissão sem disfarces",
+            "explanation": "O apelo à compaixão precede a confissão da responsabilidade e o desejo de verdade interior."
+          },
+          {
+            "start": 7,
+            "end": 12,
+            "title": "Renovação pela graça",
+            "explanation": "As imagens de purificação dão lugar à súplica por um coração novo e pela alegria da salvação."
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "title": "Testemunho e humildade",
+            "explanation": "O testemunho e o louvor esperados brotam da ação salvadora divina e do arrependimento sincero."
+          },
+          {
+            "start": 18,
+            "end": 19,
+            "title": "Restauração e culto",
+            "explanation": "O horizonte comunitário do poema vincula a esperança para Jerusalém ao culto de dedicação."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "O primeiro pedido se apoia no caráter misericordioso de Deus, não no mérito do orante."
+          },
+          {
+            "verse": 10,
+            "insight": "A renovação interior exige ação criadora de Deus, além de reconhecimento da culpa."
+          },
+          {
+            "verse": 14,
+            "insight": "A referência aos crimes de sangue aproxima a súplica do contexto narrativo de Davi e Urias."
+          },
+          {
+            "verse": 19,
+            "insight": "O salmo não termina com rejeição absoluta das ofertas, mas com sua aceitação no horizonte da restauração."
+          }
+        ],
+        "biblical_theology": "Os ritos de purificação de Israel oferecem imagens para a súplica de renovação, enquanto os profetas anunciam a ação transformadora de Deus. Em Cristo, a igreja recebe perdão pela graça mediante a fé e busca a santificação na dependência do Espírito, respondendo à sua ação.",
+        "doctrines": [
+          {
+            "title": "Graça e arrependimento",
+            "verse": 1,
+            "teaching": "A misericórdia do Senhor é fundamento do pedido e possibilita o reconhecimento honesto da culpa.",
+            "limit": "A confissão não funciona como pagamento e não autoriza livrar o agressor das consequências."
+          },
+          {
+            "title": "Renovação interior",
+            "verse": 10,
+            "teaching": "A santificação envolve a ação de Deus no interior e uma resposta de obediência perseverante.",
+            "limit": "O texto não exige perfeição emocional instantânea nem legitima um controle espiritual abusivo."
+          },
+          {
+            "title": "Culto sincero",
+            "verse": 17,
+            "teaching": "O culto agradável não se separa da contrição e da disposição de abandonar o mal cometido.",
+            "limit": "Quebrantamento não equivale a humilhação pública, violência ou autodepreciação."
+          }
+        ],
+        "interpretive_care": "O pecado confessado é do orante. Não se aplica essa culpa a Bate-Seba, a vítimas de abuso ou a qualquer pessoa em sofrimento. O título remete à responsabilidade de Davi. O verso 4 destaca a ofensa contra Deus sem excluir os danos humanos; o verso 5 não condena o nascimento ou a maternidade. O pedido sobre o Espírito no verso 11 pertence à experiência narrada de Israel e não resolve sozinho todos os debates cristãos sobre perseverança.",
+        "questions": [
+          "Como o primeiro verso orienta o restante da oração?",
+          "Qual é a diferença entre reconhecer culpa e aceitar uma acusação injusta?",
+          "Como a renovação interior pode produzir reparação e obediência concreta?"
+        ],
+        "exercise": "Compare 2 Samuel 12:7–13 com os versos 1, 4 e 14 do salmo. Anote o que Davi reconhece e por que a misericórdia não elimina sua responsabilidade.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O orante pede misericórdia com base no amor e na compaixão divinos.",
+            "interpretation": "A esperança de restauração repousa no caráter de Deus, anterior a qualquer mérito de quem confessa.",
+            "limit": "Não tratar a oração como fórmula que compra perdão."
+          },
+          {
+            "verse": 2,
+            "observation": "A culpa e os pecados são figurados como sujeira a ser lavada.",
+            "interpretation": "A imagem dupla revela a necessidade de libertação da culpa e de purificação concedida pelo Senhor.",
+            "limit": "Não confundir pecado com impureza corporal ou enfermidade."
+          },
+          {
+            "verse": 3,
+            "observation": "O salmista reconhece seu pecado e descreve sua lembrança persistente.",
+            "interpretation": "A confissão abandona a tentativa de esconder a própria responsabilidade e a apresenta diante de Deus.",
+            "limit": "Não atribuir a toda memória dolorosa a origem em culpa pessoal."
+          },
+          {
+            "verse": 4,
+            "observation": "O poeta confessa que pecou contra Deus e reconhece a justiça do seu julgamento.",
+            "interpretation": "A ênfase vertical situa a injustiça cometida contra pessoas também como ofensa ao Senhor da aliança.",
+            "limit": "Não apagar o dano causado a Urias e Bate-Seba."
+          },
+          {
+            "verse": 5,
+            "observation": "O orante descreve a condição pecaminosa desde o nascimento.",
+            "interpretation": "A súplica aprofunda o diagnóstico para além de um ato isolado, reconhecendo a necessidade radical de graça.",
+            "limit": "Não culpar a mãe nem tratar o nascimento como pecado."
+          },
+          {
+            "verse": 6,
+            "observation": "O poeta afirma que Deus deseja verdade no interior e pede sabedoria.",
+            "interpretation": "O arrependimento requerido envolve sinceridade profunda e aprendizado, não somente uma declaração exterior.",
+            "limit": "Não exigir exposição pública de informações íntimas."
+          },
+          {
+            "verse": 7,
+            "observation": "O salmista recorre ao hissopo e à imagem da neve para pedir purificação.",
+            "interpretation": "O simbolismo ritual serve à expectativa de limpeza concedida por Deus à consciência culpada.",
+            "limit": "Não transformar o hissopo em amuleto ou prescrição física."
+          },
+          {
+            "verse": 8,
+            "observation": "O poeta deseja recuperar a alegria e fala de ossos esmagados.",
+            "interpretation": "A linguagem corporal dá intensidade ao lamento e à esperança de restauração do próprio orante.",
+            "limit": "Não concluir que toda doença seja castigo por pecado."
+          },
+          {
+            "verse": 9,
+            "observation": "A oração pede que Deus não fixe o olhar nos pecados e apague as faltas.",
+            "interpretation": "O pedido retoma o primeiro verso e manifesta esperança de perdão, sem negar a gravidade do que ocorreu.",
+            "limit": "Não apagar registros ou evidências de crimes."
+          },
+          {
+            "verse": 10,
+            "observation": "O orante pede que Deus crie nele coração puro e desejos sinceros.",
+            "interpretation": "O verbo criar ressalta uma renovação que depende da ação divina e não apenas da determinação humana.",
+            "limit": "Não exigir transformação emocional instantânea."
+          },
+          {
+            "verse": 11,
+            "observation": "O salmista pede para permanecer na presença divina e conservar o Espírito Santo.",
+            "interpretation": "A súplica valoriza a presença de Deus como essencial à sua vida e missão, em vez de apenas recuperar status.",
+            "limit": "Não decidir toda a doutrina da segurança eterna por este verso."
+          },
+          {
+            "verse": 12,
+            "observation": "O poeta pede novamente alegria da salvação e disposição obediente.",
+            "interpretation": "O fruto esperado da restauração inclui alegria diante de Deus e vontade renovada para responder à sua graça.",
+            "limit": "Não medir a salvação por uma emoção constante."
+          },
+          {
+            "verse": 13,
+            "observation": "O orante espera ensinar caminhos divinos a outros pecadores.",
+            "interpretation": "O testemunho é fruto esperado da restauração e aponta para Deus, em vez de exaltar o próprio erro.",
+            "limit": "Não presumir retorno automático a cargos de liderança."
+          },
+          {
+            "verse": 14,
+            "observation": "Davi pede livramento da culpa de crimes de sangue e promete louvar.",
+            "interpretation": "A referência intensifica a confissão de responsabilidade e faz do louvor resposta à ação salvadora divina.",
+            "limit": "Não confundir perdão espiritual com imunidade judicial."
+          },
+          {
+            "verse": 15,
+            "observation": "O poeta solicita que Deus lhe dê as palavras do louvor.",
+            "interpretation": "Até a possibilidade de louvar aparece como dom divino, contrapondo-se à pretensão autossuficiente.",
+            "limit": "Não exigir espontaneidade verbal de todo fiel."
+          },
+          {
+            "verse": 16,
+            "observation": "O salmista afirma que multiplicar ofertas não satisfaria a justiça divina.",
+            "interpretation": "A crítica impede que o culto exterior seja usado para substituir o arrependimento que o próprio poema busca.",
+            "limit": "Não desprezar os ritos de Israel como intrinsecamente vazios."
+          },
+          {
+            "verse": 17,
+            "observation": "O poeta identifica a contrição como sacrifício que Deus não despreza.",
+            "interpretation": "A aceitação do coração humilde oferece esperança a quem responde com sinceridade à misericórdia divina.",
+            "limit": "Não identificar humildade com submissão a abuso."
+          },
+          {
+            "verse": 18,
+            "observation": "A súplica passa do indivíduo à proteção de Jerusalém e de Israel.",
+            "interpretation": "O horizonte comunitário mostra que a esperança do culto pode ultrapassar a situação pessoal do orante.",
+            "limit": "Não impor uma data única ao desenvolvimento do poema."
+          },
+          {
+            "verse": 19,
+            "observation": "O verso final associa a aceitação das ofertas à humildade e ao arrependimento do coração.",
+            "interpretation": "O desfecho reconcilia o valor do culto com a necessidade de integridade interior, em contraste com o verso 16; a restauração de Jerusalém é o pedido do verso 18.",
+            "limit": "Não tornar sacrifícios animais obrigatórios para cristãos."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 41,
+    "chapter_number": 2,
+    "study": {
+      "literary_context": {
+        "author": "O evangelho é tradicionalmente atribuído a Marcos; a própria narrativa não identifica seu autor pelo nome.",
+        "audience": "Leitores cristãos recebem a narrativa para compreender a identidade de Jesus e as exigências do discipulado.",
+        "genre": "Evangelho narrativo, com relatos de controvérsias, cura e chamado ao discipulado.",
+        "setting": "Após a apresentação do ministério de Jesus em Marcos 1, Cafarnaum e os campos da Galileia são cenários de debates sobre perdão, convivência, jejum e sábado, no judaísmo do primeiro século."
+      },
+      "exegesis": {
+        "structure": "1–12: Perdão e cura; 13–17: Chamado e mesa de Levi; 18–22: Presença do noivo e novidade; 23–28: Sábado e autoridade do Filho do Homem.",
+        "terms": [
+          {
+            "term": "Filho do Homem",
+            "explanation": "Título que Jesus aplica a si mesmo em conexão com sua autoridade para perdoar e sua autoridade sobre o sábado."
+          },
+          {
+            "term": "Pecadores",
+            "explanation": "Designação religiosa e social usada no contexto, também com referência a pessoas vistas como não conformes a certas expectativas religiosas; não define a dignidade humana."
+          },
+          {
+            "term": "Noivo",
+            "explanation": "Imagem que explica a alegria da presença de Jesus e antecipa o tempo em que será tirado dos discípulos."
+          },
+          {
+            "term": "Sábado",
+            "explanation": "Dia de descanso da tradição de Israel, em cujo contexto se discute o sentido das ações dos discípulos."
+          }
+        ]
+      },
+      "theology": "Jesus manifesta autoridade para perdoar, chama pessoas marginalizadas e suscita debates sobre práticas religiosas. A graça toma a iniciativa e chama a uma resposta de fé e discipulado. A cura visível serve ao propósito expresso de revelar a autoridade do Filho do Homem, sem converter a fé em garantia de cura imediata. A perspectiva cristã clássica reconhece essa autoridade em relação à identidade de Cristo, e a espiritualidade pentecostal valoriza a oração e o cuidado integral sem culpabilizar os enfermos.",
+      "connections": [
+        {
+          "book_id": 9,
+          "chapter": 21,
+          "start": 1,
+          "end": 6,
+          "explanation": "O relato de Davi e do pão consagrado é invocado na discussão sobre o sábado; observe o nome Aimeleque na narrativa."
+        },
+        {
+          "book_id": 2,
+          "chapter": 20,
+          "start": 8,
+          "end": 11,
+          "explanation": "O mandamento do sábado está situado na memória da criação e inclui descanso para membros e trabalhadores da casa."
+        },
+        {
+          "book_id": 42,
+          "chapter": 5,
+          "start": 27,
+          "end": 32,
+          "explanation": "O relato paralelo do chamado de Levi inclui a finalidade de chamar pecadores ao arrependimento."
+        },
+        {
+          "book_id": 43,
+          "chapter": 20,
+          "start": 30,
+          "end": 31,
+          "explanation": "O evangelho de João relaciona os sinais narrados à fé na identidade de Jesus e à vida em seu nome."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar os aspectos literários e culturais."
+        }
+      ],
+      "reflection": "Quem segue Jesus pode ajudar a remover barreiras de acesso, acolher pessoas sem exigir respeitabilidade prévia e examinar se práticas religiosas servem à vida e à misericórdia.",
+      "tension": "O capítulo une graça e autoridade, misericórdia e chamado. Jesus não se limita a confirmar os critérios de prestígio social e também não apresenta acolhimento como indiferença diante do mal.",
+      "learning": "A autoridade de Jesus para perdoar fundamenta uma fé que se aproxima dele, acolhe a graça e responde com discipulado e cuidado pelo próximo.",
+      "applications": [
+        "Identifique uma barreira física ou social de acesso à sua comunidade e proponha uma melhoria concreta.",
+        "Convide alguém à convivência respeitosa, sem usar a religião para reduzir essa pessoa a um rótulo.",
+        "Examine suas práticas de descanso e jejum e priorize um exercício espiritual seguro e voluntário."
+      ],
+      "prayer": "Senhor Jesus, ensina-nos a acolher tua graça, seguir teu chamado e servir aos que precisam de ajuda. Dá-nos discernimento para praticar misericórdia sem desprezar tua Palavra. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "41:2",
+        "edition": "ONBV",
+        "thesis": "A autoridade do Filho do Homem revela-se no perdão, no chamado aos pecadores e no sentido das práticas religiosas diante de sua presença.",
+        "summary": "Quatro homens aproximam um paralítico de Jesus apesar da multidão, e a declaração de perdão provoca uma objeção que a cura subsequente responde. O chamado de Levi leva a uma refeição contestada, enquanto a pergunta sobre o jejum recebe imagens de casamento e novidade. Por fim, Jesus lê a história de Davi e declara sua autoridade sobre o sábado.",
+        "reading_method": "Observe as perguntas de cada controvérsia e as palavras com que Jesus responde. Leia os versos 9–12 em conexão para perceber a função da cura e compare os versos 27–28.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 12,
+            "title": "Autoridade para perdoar",
+            "explanation": "A cura pública confirma na narrativa a autoridade de Jesus, expressa antes na declaração de perdão."
+          },
+          {
+            "start": 13,
+            "end": 17,
+            "title": "Chamado e convivência",
+            "explanation": "Jesus chama Levi e explica sua presença à mesa com pessoas socialmente contestadas como parte de sua missão."
+          },
+          {
+            "start": 18,
+            "end": 22,
+            "title": "A presença do noivo",
+            "explanation": "O sentido do jejum depende da relação dos discípulos com Jesus, enquanto as imagens de novidade pedem discernimento."
+          },
+          {
+            "start": 23,
+            "end": 28,
+            "title": "O sábado e a vida",
+            "explanation": "Jesus usa a Escritura no debate sobre o sábado e afirma a prioridade do bem humano e sua própria autoridade."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 5,
+            "insight": "Jesus vê a fé do grupo antes de declarar perdoados os pecados do paralítico."
+          },
+          {
+            "verse": 10,
+            "insight": "O relato explicita a função do sinal: tornar conhecida a autoridade do Filho do Homem para perdoar."
+          },
+          {
+            "verse": 17,
+            "insight": "A imagem médica interpreta a convivência de Jesus à mesa a partir da sua missão de chamar pecadores."
+          },
+          {
+            "verse": 27,
+            "insight": "O sábado é apresentado em relação ao benefício humano, preparando a declaração de autoridade no verso seguinte."
+          }
+        ],
+        "biblical_theology": "A autoridade de Deus para perdoar, reconhecida na Escritura de Israel, é o pano de fundo das controvérsias sobre Jesus. Sua missão de chamar pecadores revela a iniciativa da graça, e sua morte e ressurreição aprofundam o sentido do perdão. O discipulado cristão responde livremente, pela fé, ao chamado e vive no Espírito em amor e santidade.",
+        "doctrines": [
+          {
+            "title": "Autoridade de Cristo",
+            "verse": 10,
+            "teaching": "A narrativa vincula o sinal da cura ao poder do Filho do Homem de perdoar pecados, uma prerrogativa divina reconhecida pelos interlocutores.",
+            "limit": "Não atribuir cada enfermidade a pecados individuais nem prometer cura a todo enfermo."
+          },
+          {
+            "title": "Graça que chama",
+            "verse": 17,
+            "teaching": "A convivência de Jesus com pessoas marginalizadas manifesta a iniciativa da graça que chama à fé e à transformação.",
+            "limit": "Acolhimento não autoriza tolerar violência, exploração ou abuso."
+          },
+          {
+            "title": "Descanso e misericórdia",
+            "verse": 27,
+            "teaching": "A discussão acerca do sábado recorda que o dom do descanso serve ao bem humano sob a autoridade do Senhor.",
+            "limit": "Não desqualificar o judaísmo nem usar o texto para justificar exploração do trabalho."
+          }
+        ],
+        "interpretive_care": "Marcos apresenta debates específicos no interior do judaísmo, e não uma condenação de todos os judeus ou de sua tradição. O paralítico não é declarado doente por causa de pecado. O jejum deve ser praticado com prudência e não imposto. A referência a Abiatar em Mc 2:26 está em tensão com o nome Aimeleque em 1 Samuel 21; o texto não oferece uma explicação inequívoca dessa diferença. Não se deve inventar harmonização.",
+        "questions": [
+          "Por que Jesus liga a cura à declaração de autoridade para perdoar?",
+          "Como a refeição com Levi ilumina o sentido do chamado cristão?",
+          "O que as palavras acerca do sábado ensinam sobre descanso e misericórdia?"
+        ],
+        "exercise": "Leia os versos 5–12 e 24–28. Registre em cada unidade a objeção, a resposta de Jesus e a função da afirmação de autoridade.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus retorna a Cafarnaum e a notícia se espalha depressa.",
+            "interpretation": "A recepção pública dá continuidade à apresentação do seu ministério na Galileia desde o primeiro capítulo.",
+            "limit": "Não identificar a casa sem evidência textual."
+          },
+          {
+            "verse": 2,
+            "observation": "A casa fica lotada enquanto Jesus anuncia a palavra.",
+            "interpretation": "O ensino é central no encontro, mesmo quando a narrativa introduzir uma necessidade urgente de cuidado.",
+            "limit": "Não confundir grande público com maturidade espiritual."
+          },
+          {
+            "verse": 3,
+            "observation": "Quatro homens chegam transportando um paralítico até Jesus.",
+            "interpretation": "A solidariedade concreta precede a cura e favorece o acesso de quem enfrenta uma barreira.",
+            "limit": "Não presumir diagnóstico médico ou culpa do enfermo."
+          },
+          {
+            "verse": 4,
+            "observation": "Impedidos pela multidão, os homens abrem o teto e baixam a esteira.",
+            "interpretation": "A iniciativa expressa perseverança coletiva em procurar Jesus diante de um obstáculo real.",
+            "limit": "Não tomar a ação como licença geral para danificar bens."
+          },
+          {
+            "verse": 5,
+            "observation": "Jesus vê a fé do grupo e declara perdoados os pecados do homem.",
+            "interpretation": "O perdão vem primeiro e prepara o debate sobre autoridade que iluminará a cura subsequente.",
+            "limit": "Não inferir causalidade entre sua paralisia e pecado."
+          },
+          {
+            "verse": 6,
+            "observation": "Alguns mestres da lei presentes refletem em seu íntimo.",
+            "interpretation": "A narrativa introduz interlocutores cuja avaliação questionará o significado da declaração de Jesus.",
+            "limit": "Não generalizar sua reação a todos os mestres judeus."
+          },
+          {
+            "verse": 7,
+            "observation": "Eles consideram a declaração blasfêmia e reafirmam que Deus perdoa.",
+            "interpretation": "A objeção ressalta a dimensão divina do perdão e prepara a revelação da autoridade de Jesus.",
+            "limit": "Não negar que a preocupação religiosa tenha fundamento na Escritura."
+          },
+          {
+            "verse": 8,
+            "observation": "Jesus percebe os pensamentos e pergunta por que eles se perturbam.",
+            "interpretation": "O diálogo torna explícita a questão que inicialmente permanecia no íntimo dos ouvintes.",
+            "limit": "Não reivindicar acesso infalível às intenções de terceiros."
+          },
+          {
+            "verse": 9,
+            "observation": "Jesus compara duas declarações, a de perdão e a ordem de levantar-se.",
+            "interpretation": "A pergunta distingue o perdão cuja realidade não é imediatamente visível da ordem cuja consequência será observável.",
+            "limit": "Não sugerir que perdoar seja trivial ou sem custo."
+          },
+          {
+            "verse": 10,
+            "observation": "Jesus declara o propósito de mostrar a autoridade do Filho do Homem para perdoar.",
+            "interpretation": "O sentido da cura seguinte é explicitamente revelador: tornar conhecida sua autoridade na terra.",
+            "limit": "Não reduzir a identidade de Jesus à de um curador."
+          },
+          {
+            "verse": 11,
+            "observation": "Jesus ordena que o homem pegue a esteira e volte para casa.",
+            "interpretation": "A ordem particular prepara a demonstração pública anunciada por Jesus no versículo anterior.",
+            "limit": "Não transformar a ordem em técnica universal de cura."
+          },
+          {
+            "verse": 12,
+            "observation": "O homem se levanta e sai, e os presentes glorificam a Deus.",
+            "interpretation": "A cura observada responde à controvérsia e leva a multidão a reconhecer a novidade do acontecimento.",
+            "limit": "Não culpabilizar quem não experimenta cura imediata."
+          },
+          {
+            "verse": 13,
+            "observation": "Jesus ensina novamente à multidão junto à praia.",
+            "interpretation": "A volta ao ensino público desloca a narrativa para a próxima demonstração de sua missão.",
+            "limit": "Não exigir que o ensino ocorra num espaço específico."
+          },
+          {
+            "verse": 14,
+            "observation": "Jesus chama Levi no local de cobrança e ele o segue.",
+            "interpretation": "O chamado interrompe a atividade de Levi e apresenta o discipulado como resposta concreta à iniciativa de Jesus.",
+            "limit": "Não afirmar detalhes biográficos ausentes da narrativa."
+          },
+          {
+            "verse": 15,
+            "observation": "Levi oferece uma refeição com Jesus, discípulos e pessoas contestadas.",
+            "interpretation": "A mesa aproxima Jesus de pessoas cuja posição social ou religiosa era objeto de suspeita e crítica.",
+            "limit": "Não supor que todos os convidados fossem moralmente idênticos."
+          },
+          {
+            "verse": 16,
+            "observation": "Mestres da lei perguntam aos discípulos por que Jesus come com cobradores de impostos e pecadores.",
+            "interpretation": "A pergunta evidencia a disputa sobre os limites da convivência religiosa e social nesse episódio.",
+            "limit": "Não retratar todos os judeus como excludentes."
+          },
+          {
+            "verse": 17,
+            "observation": "Jesus compara sua missão à do médico que atende aos doentes.",
+            "interpretation": "A metáfora justifica sua presença entre pecadores como ação de misericórdia e chamado, não aprovação irrestrita de condutas.",
+            "limit": "Não usar a figura para estigmatizar doenças físicas."
+          },
+          {
+            "verse": 18,
+            "observation": "Algumas pessoas perguntam pela diferença nas práticas de jejum.",
+            "interpretation": "O contraste introduz uma discussão sobre o significado do jejum para quem acompanha Jesus naquele momento.",
+            "limit": "Não desqualificar o jejum de outros grupos religiosos."
+          },
+          {
+            "verse": 19,
+            "observation": "Jesus evoca a presença do noivo para explicar a ausência de jejum.",
+            "interpretation": "A alegria própria do casamento figura a ocasião singular da presença de Jesus junto aos discípulos.",
+            "limit": "Não concluir que a alegria cristã dispense toda disciplina."
+          },
+          {
+            "verse": 20,
+            "observation": "Jesus anuncia a retirada do noivo e um tempo futuro de jejum.",
+            "interpretation": "A imagem antecipa a perda da presença imediata de Jesus e situa a prática do jejum nessa relação.",
+            "limit": "Não impor jejum alimentar a pessoas em risco de saúde."
+          },
+          {
+            "verse": 21,
+            "observation": "A figura do remendo novo mostra seu efeito sobre a roupa velha.",
+            "interpretation": "O exemplo denuncia a inadequação de simplesmente encaixar a novidade trazida por Jesus em uma configuração incompatível.",
+            "limit": "Não equiparar tudo que é antigo ao mal."
+          },
+          {
+            "verse": 22,
+            "observation": "O vinho novo exige recipientes capazes de contê-lo sem perdas.",
+            "interpretation": "A segunda figura desenvolve a necessidade de discernir como responder à novidade da presença de Jesus.",
+            "limit": "Não reduzir Israel ou seu culto a algo descartável."
+          },
+          {
+            "verse": 23,
+            "observation": "Os discípulos colhem espigas enquanto atravessam o campo no sábado.",
+            "interpretation": "A situação concreta de alimentação introduz a discussão sobre a aplicação do descanso sabático.",
+            "limit": "Não confundir o episódio com colheita comercial."
+          },
+          {
+            "verse": 24,
+            "observation": "Alguns fariseus questionam se aquela ação dos discípulos é lícita no sábado.",
+            "interpretation": "A objeção diz respeito à compreensão de uma prática específica, dentro de um debate judaico sobre o mandamento.",
+            "limit": "Não caricaturar a observância judaica do sábado."
+          },
+          {
+            "verse": 25,
+            "observation": "Jesus recorda a fome de Davi e de seus companheiros.",
+            "interpretation": "Sua resposta argumenta mediante a própria Escritura de Israel, relacionando necessidade humana e disposições cultuais.",
+            "limit": "Não usar a comparação para justificar qualquer desobediência."
+          },
+          {
+            "verse": 26,
+            "observation": "Jesus recorda o pão consagrado e cita o tempo de Abiatar.",
+            "interpretation": "O exemplo demonstra a prioridade da necessidade humana no argumento, embora a identificação do sacerdote suscite uma questão interpretativa.",
+            "limit": "Não ocultar a diferença de nome em 1 Samuel 21."
+          },
+          {
+            "verse": 27,
+            "observation": "Jesus explica que o sábado foi instituído para o bem humano.",
+            "interpretation": "O descanso é apresentado como benefício divino, não como finalidade que dispensa a consideração das pessoas.",
+            "limit": "Não anular o valor do descanso nem justificar exploração."
+          },
+          {
+            "verse": 28,
+            "observation": "Jesus conclui afirmando a autoridade do Filho do Homem sobre o sábado.",
+            "interpretation": "O desfecho faz convergir a interpretação do mandamento e a questão central da identidade e autoridade de Jesus.",
+            "limit": "Não converter sua afirmação em licença arbitrária para líderes."
+          }
+        ]
+      }
+    }
+  }
+]

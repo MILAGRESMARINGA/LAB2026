@@ -49,3 +49,8 @@
 .api-reading-text [data-usx-style="q1"], .api-reading-text [data-usx-style="li1"] { margin-inline-start: 1em; }
 .api-reading-text [data-usx-style="q2"], .api-reading-text [data-usx-style="li2"] { margin-inline-start: 2em; }
 .api-reading-text [data-usx-style="d"], .api-reading-text [data-usx-style="sp"], .api-reading-text [data-usx-style="qa"] { font-style: italic; }
+
+.api-reading-credits { border-top: 1px solid var(--edge, #b0c8c6); margin-top: 1.5rem; padding-top: 1rem; line-height: 1.65; overflow-wrap: anywhere; }
+.api-reading-credits h2 { font-size: 1.35rem; }
+.api-reading-credits h3 { font-size: 1.1rem; margin-top: 1.25rem; }
+.api-reading-credits p { margin-block: .55rem .85rem; }

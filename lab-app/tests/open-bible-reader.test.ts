@@ -90,3 +90,19 @@ it("opens in Portuguese and offers King James as the only secondary translation"
   expect(host.querySelector(".api-reading-text")?.textContent).toContain("In the beginning");
  });
 });
+
+it("centralizes public source credits without claiming that every lexical resource is published", async () => {
+ vi.stubGlobal("fetch", vi.fn(async () => Response.json(Array(50).fill([{style: "p", parts: [{text: "Exemplo"}]}]))));
+ await withReader(async (host, renderAbout) => {
+  await renderAbout();
+  const section = host.querySelector('[aria-labelledby="credits-title"]')!;
+  const links = [...section.querySelectorAll("a")].map(a => a.getAttribute("href"));
+  expect(links).toContain("https://github.com/STEPBible/STEPBible-Data");
+  expect(links).toContain("https://creativecommons.org/licenses/by/4.0/");
+  expect(links).toContain("https://bibleproject.com/pt-br/");
+  expect(links).toContain("mailto:suporte@institutoavivamento.com.br");
+  expect(section.textContent).toContain("não confirma a publicação integral");
+  expect(section.textContent).toContain("hipóteses, não como certezas");
+  expect(host.querySelector("footer")?.textContent).toContain("Copyright © 2007, 2010 by Biblica, Inc.");
+ });
+});

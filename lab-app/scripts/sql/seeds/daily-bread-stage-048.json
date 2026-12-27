@@ -1,0 +1,1342 @@
+[
+  {
+    "book_id": 3,
+    "chapter_number": 1,
+    "study": {
+      "literary_context": {
+        "author": "Levítico integra o Pentateuco, tradicionalmente relacionado a Moisés. Neste capítulo a comunicação cultual é narrada como palavra do Senhor transmitida por meio dele.",
+        "audience": "Os israelitas da comunidade da aliança do Sinai, incluindo os descendentes de Arão responsáveis pelo serviço sacerdotal; a igreja reconhece o texto como parte de sua Escritura.",
+        "genre": "Instruções cultuais organizadas segundo a espécie de animal oferecido, com fórmulas recorrentes de aceitação da oferta.",
+        "setting": "Êxodo termina com a glória do Senhor enchendo o Tabernáculo. Levítico começa com a palavra que procede desse lugar e orienta o acesso cultual de Israel à presença divina. O primeiro capítulo descreve especificamente a oferta queimada."
+      },
+      "exegesis": {
+        "structure": "1–2: chamado de Moisés e instrução a Israel; 3–9: oferta de gado; 10–13: oferta de carneiros ou cabritos; 14–17: oferta de aves.",
+        "terms": [
+          {
+            "term": "Oferta queimada",
+            "explanation": "Também chamada holocausto na nota da ONBV. Trata-se de uma oferta que se faz subir no altar pelo fogo, com procedimentos definidos no culto israelita."
+          },
+          {
+            "term": "Sem defeito",
+            "explanation": "A ausência de defeito físico é condição apresentada para os animais de gado e de rebanho desta oferta; não é uma regra sobre o valor de pessoas."
+          },
+          {
+            "term": "Aceitação e expiação",
+            "explanation": "O versículo 4 associa a imposição da mão, a aceitação do ofertante e a expiação. A ONBV explicita em sua tradução a dimensão substitutiva; sua nota emprega a palavra propiciação."
+          },
+          {
+            "term": "Aroma agradável",
+            "explanation": "Fórmula cultual que encerra as três descrições e indica que a oferta é acolhida pelo Senhor no contexto das instruções recebidas, não que aromas controlem sua vontade."
+          }
+        ]
+      },
+      "theology": "O Senhor toma a iniciativa de instruir seu povo sobre o culto. A oferta queimada relaciona entrega, aceitação do ofertante e expiação, como explicita a ONBV no versículo 4. O capítulo não descreve toda a doutrina israelita dos sacrifícios, que será desenvolvida adiante. Hebreus 10 interpreta o significado cristão dessas instituições destacando a entrega voluntária de Jesus, uma vez por todas, e o acesso a Deus que decorre dela. Romanos 12 apresenta uma resposta distinta, não uma nova morte ritual: a vida inteira oferecida em gratidão pelas misericórdias de Deus. Na leitura pentecostal arminiana clássica, a expiação de Cristo fundamenta o perdão recebido pela graça mediante a fé; a consagração capacitada pelo Espírito é resposta responsável a essa graça, jamais o preço da salvação.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 40,
+          "start": 34,
+          "end": 38,
+          "explanation": "A glória do Senhor ocupa o Tabernáculo no encerramento de Êxodo; Levítico começa com a instrução que orientará o culto nesse contexto da presença divina."
+        },
+        {
+          "book_id": 3,
+          "chapter": 17,
+          "start": 10,
+          "end": 12,
+          "explanation": "A passagem associa explicitamente o sangue à vida e ao perdão no altar, situando a expiação no contexto das prescrições cultuais de Israel."
+        },
+        {
+          "book_id": 58,
+          "chapter": 10,
+          "start": 5,
+          "end": 10,
+          "explanation": "Hebreus apresenta Jesus fazendo a vontade divina mediante sua entrega corporal, uma vez por todas, articulando a compreensão cristã do sacrifício e do perdão."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 1,
+          "end": 2,
+          "explanation": "Paulo convoca os irmãos, em vista das misericórdias de Deus, a oferecer uma vida consagrada e renovada, não a repetir o sacrifício animal."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: o contexto histórico do santuário, dos sacrifícios e das práticas sacerdotais pode ser aprofundado em comentário especializado."
+        }
+      ],
+      "reflection": "A primeira oferta descrita em Levítico começa com uma palavra recebida, não com uma técnica inventada para dominar o sagrado. A pessoa que se aproxima reconhece sua dependência de Deus e a seriedade do pecado. Para o cristão, a entrega cotidiana não tenta repetir a obra redentora de Jesus, mas responde a ela com gratidão e fé.",
+      "tension": "Como manter a seriedade do pecado e da consagração sem transformar a graça de Deus em mercadoria? Como ler uma instrução sobre sacrifícios animais em seu próprio contexto sem transportá-la indevidamente para a vida cristã?",
+      "learning": "A oferta queimada era apresentada conforme instruções para diferentes animais, com aceitação, expiação e atuação sacerdotal no contexto de Israel. Hebreus aponta para a oferta única de Cristo, e Romanos convida à consagração da vida.",
+      "applications": [
+        "Leia o final de Êxodo 40 e o começo de Levítico 1, percebendo como a presença divina precede a orientação do culto.",
+        "Em oração, reconheça a dependência da graça de Cristo e examine uma atitude concreta que precisa de transformação.",
+        "Escolha um ato de serviço discreto em favor de alguém, sem esperar pagamento espiritual ou reconhecimento público."
+      ],
+      "prayer": "Senhor, reconhecemos nossa necessidade de perdão e tua iniciativa graciosa de nos chamar à comunhão. Obrigado pela entrega suficiente de Jesus. Ensina-nos pelo Espírito a oferecer-te a vida com fé, gratidão, responsabilidade e amor ao próximo. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "3:1",
+        "edition": "ONBV",
+        "thesis": "O Senhor instrui Israel sobre a oferta queimada, em diferentes modalidades de animais, relacionando culto, expiação e aceitação diante de sua presença.",
+        "summary": "A instrução vem do Senhor por meio de Moisés no Tabernáculo. A oferta queimada de gado, de animal pequeno ou de ave possui procedimentos específicos, com funções distribuídas entre o ofertante e os sacerdotes. A aceitação e a expiação aparecem explicitamente na descrição do gado; as três modalidades terminam com a fórmula do aroma agradável. O capítulo dá início à organização cultual de Levítico.",
+        "reading_method": "Leia os três conjuntos de instruções lado a lado e observe as diferenças de espécie, as funções sacerdotais e as fórmulas finais. Distinga a descrição do rito na antiga aliança da interpretação cristã da entrega redentora de Jesus.",
+        "movements": [
+          {
+            "title": "Iniciativa divina",
+            "start": 1,
+            "end": 2,
+            "explanation": "O Senhor chama Moisés e lhe dá instruções a transmitir aos israelitas acerca das ofertas."
+          },
+          {
+            "title": "Oferta de gado",
+            "start": 3,
+            "end": 9,
+            "explanation": "A modalidade estabelece condições do animal, aceitação e expiação, e distingue funções do ofertante e do sacerdote."
+          },
+          {
+            "title": "Oferta de rebanho",
+            "start": 10,
+            "end": 13,
+            "explanation": "A oferta de animal pequeno possui disposições semelhantes à de gado, com especificidade quanto ao lugar do altar."
+          },
+          {
+            "title": "Oferta de aves",
+            "start": 14,
+            "end": 17,
+            "explanation": "A espécie muda e o sacerdote assume a execução do procedimento, culminando na mesma fórmula de acolhimento."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A palavra do Senhor procede do Tabernáculo, em continuidade narrativa com o final de Êxodo."
+          },
+          {
+            "verse": 4,
+            "insight": "A ONBV enfatiza a aceitação substitutiva e a expiação na descrição da imposição da mão."
+          },
+          {
+            "verse": 17,
+            "insight": "A oferta de ave recebe a mesma fórmula final de aroma agradável das outras duas modalidades."
+          }
+        ],
+        "biblical_theology": "A presença do Senhor entre os israelitas constitui o contexto da aproximação cultual que ele mesmo ordena. A expiação não resulta de magia ou controle humano. Hebreus 10 interpreta a entrega de Cristo como suficiente e irrepetível; Romanos 12 associa a consagração da vida às misericórdias divinas. Essa leitura cristã não dispensa o respeito pelo sentido próprio da prática israelita narrada no capítulo.",
+        "doctrines": [
+          {
+            "title": "Iniciativa divina",
+            "verse": 1,
+            "teaching": "O acesso cultual é orientado pela palavra do Senhor, que tomou a iniciativa de habitar entre seu povo.",
+            "limit": "Não presumir que toda orientação humana reivindicada como divina seja revelação."
+          },
+          {
+            "title": "Expiação",
+            "verse": 4,
+            "teaching": "A ONBV relaciona a aceitação do ofertante à ação substitutiva do sacrifício; para a fé cristã, Hebreus 10 ilumina a entrega suficiente de Jesus.",
+            "limit": "Não ensinar que contribuições materiais, sofrimento pessoal ou sacrifícios atuais compram perdão."
+          },
+          {
+            "title": "Aceitação",
+            "verse": 17,
+            "teaching": "A fórmula de aroma agradável finaliza também a oferta de aves, mostrando que a resposta cultual não se resume ao maior valor material.",
+            "limit": "Não prometer favor divino em troca de ofertas ou reduzir a adoração a uma experiência sensorial."
+          }
+        ],
+        "interpretive_care": "O capítulo descreve práticas históricas de Israel no santuário; não oferece orientação operacional para o sacrifício de animais no presente. O detalhe da espécie, do material e da disposição ritual não precisa ser convertido em código alegórico. A tradução ONBV do versículo 4 explicita a dimensão de substituição, e sua nota emprega propiciação; não se deve impor ao termo toda uma sistematização posterior. A leitura cristológica de Hebreus deve ser distinguida da prática histórica descrita em Levítico, sem depreciar judeus ou tradições judaicas. Nenhuma prática religiosa legitima crueldade contra pessoas ou animais.",
+        "questions": [
+          "Qual é a relação entre a glória narrada em Êxodo 40 e a palavra do Senhor em Levítico 1:1?",
+          "Como os versículos 3–4 relacionam condições da oferta, aceitação e expiação?",
+          "Como a oferta irrepetível de Jesus em Hebreus 10 se distingue da consagração da vida em Romanos 12?"
+        ],
+        "exercise": "Compare as frases finais de Levítico 1:9, 13 e 17 e leia Romanos 12:1–2. Registre o que se repete no rito e escreva uma ação de gratidão para a semana sem promessa de recompensa nem culpabilização.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor chama Moisés ao Tabernáculo e lhe dirige a palavra.",
+            "interpretation": "A instrução do culto continua a narrativa da presença divina do final de Êxodo.",
+            "limit": "Não equiparar toda experiência interior à palavra divina recebida por Moisés."
+          },
+          {
+            "verse": 2,
+            "observation": "Moisés deve transmitir a Israel instruções sobre ofertas provenientes do gado ou do rebanho.",
+            "interpretation": "A aproximação cultual possui formas públicas e conhecidas na comunidade da aliança.",
+            "limit": "Não converter a instrução sobre os rebanhos em cobrança religiosa atual."
+          },
+          {
+            "verse": 3,
+            "observation": "A oferta de gado deve ser macho sem defeito, apresentado à entrada da tenda.",
+            "interpretation": "O lugar e as condições expressam a ordem cultual da aliança, e sua aceitação depende do Senhor.",
+            "limit": "Não estender a condição física do animal à dignidade ou aceitação de pessoas."
+          },
+          {
+            "verse": 4,
+            "observation": "O ofertante põe a mão sobre a cabeça do animal; a ONBV explicita a aceitação e a expiação ligada à substituição.",
+            "interpretation": "O gesto vincula a pessoa ofertante ao sentido expiatório que a tradução apresenta.",
+            "limit": "Não extrair desse gesto uma técnica de transferência espiritual disponível hoje."
+          },
+          {
+            "verse": 5,
+            "observation": "O texto distingue a participação do ofertante e dos sacerdotes na apresentação sacrificial.",
+            "interpretation": "O sangue e o altar constituem elementos do culto institucional de Israel.",
+            "limit": "Não aplicar o procedimento de morte ritual a práticas religiosas contemporâneas."
+          },
+          {
+            "verse": 6,
+            "observation": "A descrição inclui a preparação das partes do animal após o ato sacrificial.",
+            "interpretation": "A oferta possui uma sequência própria, não se reduzindo à intenção subjetiva de quem a oferece.",
+            "limit": "Não entender a descrição histórica como autorização para crueldade."
+          },
+          {
+            "verse": 7,
+            "observation": "A preparação do altar e do fogo é atribuída aos descendentes de Arão.",
+            "interpretation": "O serviço sacerdotal demanda competências e responsabilidades definidas na aliança.",
+            "limit": "Não presumir que líderes cristãos tenham as mesmas funções rituais."
+          },
+          {
+            "verse": 8,
+            "observation": "As partes, a cabeça e a gordura são dispostas sobre o altar.",
+            "interpretation": "O material preparado pertence à finalidade cultual estabelecida, não ao uso arbitrário.",
+            "limit": "Não atribuir significados espirituais ocultos a cada parte do animal."
+          },
+          {
+            "verse": 9,
+            "observation": "A preparação termina com lavagem ritual e a fórmula do aroma agradável.",
+            "interpretation": "A fórmula comunica a aceitação cultual diante do Senhor conforme a ordem recebida.",
+            "limit": "Não interpretar a linguagem do aroma como poder mágico de agradar a Deus."
+          },
+          {
+            "verse": 10,
+            "observation": "A modalidade de carneiro ou cabrito também requer animal macho sem defeito.",
+            "interpretation": "A existência de outra modalidade distingue a espécie sem abolir as condições desta oferta.",
+            "limit": "Não estabelecer a pureza humana por saúde, aparência ou capacidade econômica."
+          },
+          {
+            "verse": 11,
+            "observation": "O lugar ao norte do altar e a participação sacerdotal são especificados na modalidade de rebanho.",
+            "interpretation": "A regularidade do culto inclui disposições próprias para o espaço e para o sacerdócio.",
+            "limit": "Não tomar pontos cardeais como fontes de poder espiritual."
+          },
+          {
+            "verse": 12,
+            "observation": "O ofertante e o sacerdote possuem funções distintas na preparação da oferta de rebanho.",
+            "interpretation": "O encadeamento das funções mostra uma prática comunitária organizada, não um ato independente do santuário.",
+            "limit": "Não reproduzir essa divisão como hierarquia indispensável à oração cristã."
+          },
+          {
+            "verse": 13,
+            "observation": "A modalidade de rebanho também conclui com lavagem e fórmula de aroma agradável.",
+            "interpretation": "A aceitação indicada não se restringe à modalidade de gado apresentada anteriormente.",
+            "limit": "Não vincular favor divino ao preço de uma oferta material."
+          },
+          {
+            "verse": 14,
+            "observation": "A oferta de aves admite rolinhas ou pombinhas.",
+            "interpretation": "A terceira modalidade amplia o repertório de espécies dentro da mesma categoria de oferta queimada.",
+            "limit": "Não presumir que todo ofertante de ave fosse necessariamente pobre."
+          },
+          {
+            "verse": 15,
+            "observation": "O sacerdote assume a execução da oferta de ave no altar; seu sangue integra a apresentação.",
+            "interpretation": "A modalidade possui responsabilidades próprias e preserva a vinculação ao altar do santuário.",
+            "limit": "Não transformar a narrativa em orientação prática para matar animais."
+          },
+          {
+            "verse": 16,
+            "observation": "O texto distingue o papo e as penas da oferta de ave e o espaço destinado às cinzas.",
+            "interpretation": "A organização espacial testemunha o cuidado com a finalidade de cada componente do culto.",
+            "limit": "Não projetar simbolismos de condenação sobre os resíduos ou a direção leste."
+          },
+          {
+            "verse": 17,
+            "observation": "A oferta da ave termina com a mesma fórmula de aroma agradável.",
+            "interpretation": "A conclusão reconhece a modalidade de ave como oferta queimada, assim como as modalidades anteriores.",
+            "limit": "Não afirmar que o sacrifício animal seja uma obrigação cristã atual."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 3,
+    "chapter_number": 2,
+    "study": {
+      "literary_context": {
+        "author": "Levítico integra o Pentateuco, tradicionalmente associado a Moisés. As instruções de culto são apresentadas no contexto da palavra do Senhor dirigida ao povo através dele (Lv 1:1).",
+        "audience": "Israel, povo da aliança que vive junto ao santuário recém-instalado. Os cristãos recebem este testemunho como Escritura sem confundir as práticas de Israel com as obrigações do culto cristão.",
+        "genre": "Instruções cultuais sobre a apresentação e destinação de ofertas de cereais.",
+        "setting": "Depois das orientações sobre o holocausto no capítulo 1, Levítico 2 apresenta uma oferta vegetal que pode assumir formas diversas, reservando uma parte ao altar e outra aos sacerdotes."
+      },
+      "exegesis": {
+        "structure": "1–3: farinha com azeite e incenso; 4–10: formas preparadas e sua destinação; 11–13: restrições e sal da aliança; 14–16: primeiros frutos em grãos tostados.",
+        "terms": [
+          {
+            "term": "Oferta de cereais",
+            "explanation": "Contribuição vegetal preparada com produtos do cultivo, em formas determinadas no capítulo. Diferentemente do holocausto do capítulo anterior, parte permanece como porção sacerdotal."
+          },
+          {
+            "term": "Parte representativa",
+            "explanation": "Porção da oferta que o sacerdote queima sobre o altar e que representa a contribuição apresentada, sem reduzir a importância ritual do restante."
+          },
+          {
+            "term": "Aroma agradável",
+            "explanation": "Expressão cultual que aponta para a recepção da oferta pelo Senhor conforme a ordenança, não para uma técnica sensorial de influenciar Deus."
+          },
+          {
+            "term": "Sal da aliança",
+            "explanation": "Elemento que o próprio texto associa à memória da aliança entre Deus e Israel. Não é descrito como objeto dotado de poder espiritual autônomo."
+          }
+        ]
+      },
+      "theology": "O Senhor ordena a oferta de cereais no contexto histórico de uma relação estabelecida com Israel. A oferta expressa reverência e dedicação de bens materiais ao culto e sustenta o serviço sacerdotal dentro daquela aliança. A abordagem cristã clássica entende, à luz de Cristo, que a resposta de adoração procede da graça recebida e não do preço investido. Hebreus 13 apresenta o louvor por Jesus e a partilha como sacrifícios agradáveis a Deus. Na perspectiva pentecostal arminiana, a graça do Senhor capacita uma resposta voluntária de fé, amor e generosidade, e o Espírito Santo forma um coração agradecido que serve sem coerção. A contribuição não compra perdão, prosperidade, cura ou autoridade espiritual.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 6,
+          "start": 14,
+          "end": 18,
+          "explanation": "As instruções complementares explicam a parte que vai ao altar e as condições em que descendentes de Arão comem a porção considerada santa."
+        },
+        {
+          "book_id": 4,
+          "chapter": 18,
+          "start": 19,
+          "end": 20,
+          "explanation": "O sustento sacerdotal pelas ofertas está associado à aliança e à condição peculiar de Arão em relação à herança territorial. A ONBV destaca o caráter permanente da aliança."
+        },
+        {
+          "book_id": 47,
+          "chapter": 9,
+          "start": 6,
+          "end": 8,
+          "explanation": "Paulo exorta à generosidade voluntária e alegre e relaciona a provisão de Deus à possibilidade de repartir mais, não a uma fórmula automática de lucro."
+        },
+        {
+          "book_id": 58,
+          "chapter": 13,
+          "start": 15,
+          "end": 16,
+          "explanation": "O louvor oferecido por Jesus, o bem praticado e a partilha com necessitados são sacrifícios agradáveis a Deus na orientação cristã de Hebreus."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: o comentário pode auxiliar na contextualização das ofertas de cereais, do altar e das porções sacerdotais. A exposição se apoia na ONBV e nas referências bíblicas verificadas."
+        }
+      ],
+      "reflection": "O capítulo situa os frutos do cultivo no âmbito da adoração. A apresentação de alimentos comuns com cuidado, a destinação da parte representativa ao altar e o reconhecimento da porção sacerdotal lembram que o trabalho e os recursos materiais não estão fora da vida de fé. Ao ler essa instrução como cristão, considere primeiro seu lugar na aliança de Israel e, em seguida, a palavra de Hebreus 13 sobre louvar por Jesus e fazer o bem. A gratidão floresce quando a dedicação deixa de ser moeda de troca e se torna resposta à graça.",
+      "tension": "Como reconhecer o valor do cuidado com aquilo que se oferece sem avaliar a espiritualidade pelo custo dos bens? Como sustentar um ministério com transparência, sem confundir a porção sacerdotal levítica com um direito de líderes contemporâneos de extrair recursos?",
+      "learning": "A oferta de cereais integra o culto estabelecido para Israel. A variedade de preparos, a destinação das porções e a lembrança da aliança pelo sal apontam para uma adoração cuidadosa e comunitária. Na prática cristã, o louvor e a partilha brotam da graça de Deus em Cristo, sem exigir a reprodução desse rito.",
+      "applications": [
+        "Reconheça em oração a provisão de Deus por meio do trabalho e da ajuda de outras pessoas, sem tratar sua condição financeira como medida da bênção divina.",
+        "Escolha uma maneira de repartir recursos ou tempo que respeite suas possibilidades e responsabilidades, com alegria e liberdade, sem assumir dívida por pressão religiosa.",
+        "Se participar da administração de contribuições de uma comunidade, incentive prestação de contas, destino claro e respeito às necessidades de quem contribui."
+      ],
+      "prayer": "Senhor, agradecemos por tua graça e pelos recursos que recebemos. Dá-nos um coração disposto a servir e repartir com sabedoria e alegria, sem buscar comprar teus favores. Que nossa adoração por Cristo se manifeste em amor e no cuidado com as pessoas. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "3:2",
+        "edition": "ONBV",
+        "thesis": "A oferta de cereais dedica os frutos do trabalho ao Senhor, com procedimentos de culto e destinação de porções vinculados à aliança de Israel.",
+        "summary": "As orientações contemplam farinha acompanhada de azeite e incenso, preparos assados ou em recipientes, e primeiros frutos tostados. Em cada modalidade, o sacerdote leva uma parte representativa ao altar; o restante das ofertas descritas nos primeiros blocos é destinado aos sacerdotes. O capítulo especifica restrições quanto a fermento e mel e vincula expressamente o sal à memória da aliança.",
+        "reading_method": "Leia as diferentes formas de oferta, observando o que cada preparação tem em comum e onde o texto estabelece diferenças. Identifique as porções, a função do sacerdote e os limites que dizem respeito ao altar. Compare com Levítico 6:14–18 antes de aplicar o tema à vida cristã; nesse segundo momento, considere Hebreus 13:15–16.",
+        "movements": [
+          {
+            "title": "Farinha e representação",
+            "start": 1,
+            "end": 3,
+            "explanation": "Farinha, azeite e incenso são apresentados; o sacerdote queima uma porção representativa e conserva o restante para o serviço sacerdotal."
+          },
+          {
+            "title": "Alimentos preparados",
+            "start": 4,
+            "end": 10,
+            "explanation": "São especificadas modalidades de preparo e a ação sacerdotal que destina as partes ao altar e aos descendentes de Arão."
+          },
+          {
+            "title": "Limites e aliança",
+            "start": 11,
+            "end": 13,
+            "explanation": "A passagem limita o uso de fermento e mel nas ofertas queimadas, distingue os primeiros frutos e relaciona a presença do sal à aliança."
+          },
+          {
+            "title": "Primeiros frutos tostados",
+            "start": 14,
+            "end": 16,
+            "explanation": "Os grãos verdes são preparados e apresentados com azeite e incenso; a queima representativa encerra as instruções desta modalidade."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "A parte queimada é explicitamente representativa da oferta trazida."
+          },
+          {
+            "verse": 6,
+            "insight": "O texto conserva a classificação de oferta de cereais mesmo quando esta tem forma de alimento preparado."
+          },
+          {
+            "verse": 10,
+            "insight": "A porção que não é queimada não perde sua condição de santidade."
+          },
+          {
+            "verse": 13,
+            "insight": "O próprio texto associa o sal à lembrança da aliança."
+          }
+        ],
+        "biblical_theology": "As contribuições vegetais de Levítico 2 pertencem à ordenação do culto de Israel, cuja divisão de porções é aprofundada em Levítico 6 e Números 18. A igreja não está obrigada à mesma configuração sacerdotal nem à sua alimentação ritual. Em Hebreus 13 a linguagem sacrificial é aplicada ao louvor por meio de Jesus e à partilha, enquanto Paulo em 2 Coríntios 9 orienta a generosidade voluntária. A continuidade está na gratidão e dedicação ao Senhor, não na identidade de todos os pormenores do rito.",
+        "doctrines": [
+          {
+            "title": "Adoração e dedicação",
+            "verse": 1,
+            "teaching": "O culto de Israel incorpora bens produzidos pela terra e pelo trabalho, dedicando-os ao Senhor segundo a ordenança.",
+            "limit": "Não converter a qualidade dos ingredientes em medida universal da fé ou do valor de cada fiel."
+          },
+          {
+            "title": "Sustento e santidade",
+            "verse": 3,
+            "teaching": "A destinação da porção restante está prevista no culto e sua santidade não depende de ter sido consumida pelo fogo.",
+            "limit": "Não transferir automaticamente os direitos do sacerdócio levítico à liderança eclesiástica atual."
+          },
+          {
+            "title": "Fidelidade da aliança",
+            "verse": 13,
+            "teaching": "O sal é expressamente ligado à aliança divina, de modo que os procedimentos de culto recordam a relação estabelecida com o povo.",
+            "limit": "Não atribuir ao sal propriedades de proteção, cura ou expulsão de forças espirituais."
+          }
+        ],
+        "interpretive_care": "Distinguir o que o texto prescreve para Israel das aplicações cristãs fundamentadas no Novo Testamento. Não identificar fermento, mel ou outros ingredientes com vícios de modo invariável, e não deduzir significados obrigatórios de cada etapa de preparo. O capítulo não afirma que esta oferta vegetal, por si, estabeleça absolvição dos pecados; não confundir suas funções com as de outras ofertas de Levítico. Não afirmar que dar mais torna alguém superior diante de Deus nem coagir pessoas a sustentar instituições religiosas.",
+        "questions": [
+          "Que relação existe entre a parte levada ao altar e a porção destinada aos sacerdotes nos versículos 2–3?",
+          "Que diferença o capítulo estabelece entre a apresentação de primeiros frutos e as restrições quanto à queima no altar?",
+          "Como Hebreus 13:15–16 e 2 Coríntios 9:6–8 ajudam a aplicar o tema da dedicação sem comprar favor divino?"
+        ],
+        "exercise": "Faça duas listas enquanto lê: procedimentos cultuais específicos desta oferta israelita e temas que os textos do Novo Testamento conectam à adoração cristã. Escolha uma ação de gratidão ou solidariedade livre e proporcional às suas possibilidades para realizar nesta semana.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A oferta de cereais é apresentada com farinha de boa qualidade, azeite e incenso.",
+            "interpretation": "A produção agrícola participa do culto e é preparada conforme a orientação recebida.",
+            "limit": "Não exigir ingredientes caros para que Deus ouça a oração."
+          },
+          {
+            "verse": 2,
+            "observation": "O sacerdote queima um punhado da oferta que representa a contribuição total.",
+            "interpretation": "A parte representativa cumpre a função ritual da apresentação perante o Senhor.",
+            "limit": "Não transformar a fumaça ou o perfume em mecanismos de acesso a Deus."
+          },
+          {
+            "verse": 3,
+            "observation": "O restante fica com Arão e seus descendentes e é classificado como a parte mais sagrada.",
+            "interpretation": "A distribuição no culto une a dedicação ao Senhor ao sustento estabelecido para os sacerdotes.",
+            "limit": "Não deduzir daí um direito irrestrito de líderes sobre os bens de fiéis."
+          },
+          {
+            "verse": 4,
+            "observation": "A oferta assada no forno pode tomar duas formas sem fermento, preparadas com azeite.",
+            "interpretation": "A ordenança acolhe modalidades diferentes dentro dos limites apresentados para aquele culto.",
+            "limit": "Não tomar cada formato como representação obrigatória de uma doutrina cristã."
+          },
+          {
+            "verse": 5,
+            "observation": "A preparação na assadeira também utiliza farinha de boa qualidade sem fermento e azeite.",
+            "interpretation": "A alternativa de preparo mantém elementos centrais da oferta, ainda que o recipiente seja diferente.",
+            "limit": "Não exigir o mesmo equipamento para a adoração cristã."
+          },
+          {
+            "verse": 6,
+            "observation": "A oferta preparada é dividida em pedaços e recebe azeite; continua sendo oferta de cereais.",
+            "interpretation": "A explicitação da categoria indica que sua preparação como alimento não altera sua função cultual.",
+            "limit": "Não atribuir ao número ou tamanho dos pedaços significado profético."
+          },
+          {
+            "verse": 7,
+            "observation": "A frigideira constitui outra modalidade de preparo com farinha da melhor qualidade e azeite.",
+            "interpretation": "A finalidade ritual é preservada na diversidade de meios de preparação admitidos nesta passagem.",
+            "limit": "Não concluir que toda diferença de prática religiosa é indiferente."
+          },
+          {
+            "verse": 8,
+            "observation": "A pessoa apresenta a oferta ao Senhor e o sacerdote a conduz ao altar.",
+            "interpretation": "A participação do ofertante e a responsabilidade sacerdotal são distinguidas no procedimento.",
+            "limit": "Não exigir um intermediário humano para cada oração cristã."
+          },
+          {
+            "verse": 9,
+            "observation": "O sacerdote queima no altar a parte representativa da preparação de cereais.",
+            "interpretation": "O texto conserva o mesmo princípio de apresentação mesmo para as modalidades cozidas.",
+            "limit": "Não confundir essa queima vegetal com o derramamento de sangue."
+          },
+          {
+            "verse": 10,
+            "observation": "A porção restante destina-se novamente a Arão e seus descendentes como parte mais sagrada.",
+            "interpretation": "A repetição reforça que os bens destinados ao serviço sacerdotal também permanecem no âmbito do culto.",
+            "limit": "Não equiparar essa porção à remuneração contemporânea sem outras considerações."
+          },
+          {
+            "verse": 11,
+            "observation": "O texto proíbe fermento na farinha das ofertas de cereais e fermento e mel nas ofertas queimadas ao Senhor.",
+            "interpretation": "A restrição regula os ingredientes da queima no altar, e não toda a alimentação do povo.",
+            "limit": "Não atribuir sentido negativo universal ao fermento ou ao mel."
+          },
+          {
+            "verse": 12,
+            "observation": "A apresentação como primeiros frutos é permitida, porém não como oferta de aroma agradável sobre o altar.",
+            "interpretation": "O texto diferencia o que pode ser apresentado do que pode assumir aquela modalidade de queima.",
+            "limit": "Não identificar todas as ofertas dos primeiros frutos como proibidas; os versos seguintes especificam outra modalidade."
+          },
+          {
+            "verse": 13,
+            "observation": "A oferta recebe sal porque ele recorda a aliança do Senhor com o povo.",
+            "interpretation": "O próprio relato oferece uma interpretação relacional deste ingrediente dentro da prática de Israel.",
+            "limit": "Não usar sal como amuleto ou promessa de proteção sobrenatural."
+          },
+          {
+            "verse": 14,
+            "observation": "Os primeiros frutos são apresentados na forma de grãos verdes esmagados e tostados.",
+            "interpretation": "A colheita em seu início também pode ser dedicada mediante o preparo descrito nesta instrução.",
+            "limit": "Não inferir calendário de campanhas financeiras obrigatório para a igreja."
+          },
+          {
+            "verse": 15,
+            "observation": "Azeite e incenso acompanham os grãos, reconhecidos como oferta de cereais.",
+            "interpretation": "A presença destes elementos aproxima a modalidade de primeiros frutos da apresentação inicial do capítulo.",
+            "limit": "Não interpretar o azeite como condição indispensável para experimentar o Espírito Santo."
+          },
+          {
+            "verse": 16,
+            "observation": "O sacerdote queima parte dos grãos com azeite e todo o incenso como representação.",
+            "interpretation": "A última modalidade reforça a distinção entre a contribuição trazida e a porção levada ao fogo.",
+            "limit": "Não confundir a conclusão da oferta com garantia automática de prosperidade."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 48,
+    "study": {
+      "literary_context": {
+        "author": "O título associa este salmo à tradição dos coraítas.",
+        "audience": "A comunidade de Israel celebra a fidelidade do Senhor e transmite sua memória às novas gerações.",
+        "genre": "Cântico litúrgico de Sião e louvor comunitário.",
+        "setting": "O cenário é Jerusalém, com templo, palácios e fortificações; o poema recorda uma ameaça repelida, sem datar o episódio."
+      },
+      "exegesis": {
+        "structure": "1–3: Louvor ao grande Rei; 4–8: Memória de livramento; 9–11: Meditação na justiça e no amor; 12–14: Transmissão da fé.",
+        "terms": [
+          {
+            "term": "Sião",
+            "explanation": "Monte associado a Jerusalém e à presença do Rei divino no culto israelita."
+          },
+          {
+            "term": "Fortaleza",
+            "explanation": "Imagem da proteção do Senhor, distinguida das próprias estruturas defensivas."
+          },
+          {
+            "term": "Amor constante",
+            "explanation": "Fidelidade de Deus que sustenta a confiança comunitária."
+          },
+          {
+            "term": "Julgamentos",
+            "explanation": "Atos de justiça divina celebrados pelo povo de Judá."
+          }
+        ]
+      },
+      "theology": "O poema não diviniza Jerusalém: celebra o Deus que ali se manifesta. Sua fidelidade é lembrada mediante livramentos concretos e justiça. Na leitura cristã, o encontro com Deus e a esperança da cidade futura convocam à fé e à paz, não à dominação territorial.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 46,
+          "start": 4,
+          "end": 7,
+          "explanation": "O salmo anterior celebra a cidade de Deus e a presença que sustenta seu povo."
+        },
+        {
+          "book_id": 19,
+          "chapter": 122,
+          "start": 6,
+          "end": 9,
+          "explanation": "O peregrino ora pela paz de Jerusalém e pelo bem de seus habitantes."
+        },
+        {
+          "book_id": 58,
+          "chapter": 12,
+          "start": 22,
+          "end": 24,
+          "explanation": "Hebreus usa a imagem de Sião celestial e da assembleia reunida junto ao mediador Jesus."
+        },
+        {
+          "book_id": 66,
+          "chapter": 21,
+          "start": 1,
+          "end": 4,
+          "explanation": "A nova Jerusalém aponta para a presença definitiva de Deus e o fim do sofrimento."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o contexto da passagem."
+        }
+      ],
+      "reflection": "Recordar a fidelidade divina pode renovar a confiança sem negar a realidade das dificuldades.",
+      "tension": "A cidade foi palco de livramento, mas nem a poesia nem a história bíblica autorizam supor invulnerabilidade militar de qualquer Estado.",
+      "learning": "A fé confia no caráter do Senhor, celebra sua justiça e transmite essa esperança mediante testemunhos responsáveis.",
+      "applications": [
+        "Reserve um tempo para meditar na fidelidade de Deus.",
+        "Conte uma experiência de cuidado a alguém, sem prometer que todas as situações terão o mesmo desfecho.",
+        "Ore por paz e justiça em Jerusalém e entre todos os povos."
+      ],
+      "prayer": "Deus fiel, orienta nossa caminhada, dá-nos coragem nas dificuldades e ensina-nos a buscar a paz. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:48",
+        "edition": "ONBV",
+        "thesis": "O Senhor se faz conhecer como fortaleza e guia permanente; sua fidelidade desperta louvor, justiça e memória comunitária.",
+        "summary": "O salmo inicia com a exaltação do Senhor na cidade de Deus. A beleza de Sião é relacionada à presença do grande Rei, não à grandeza autônoma de fortalezas. A derrota dos adversários provoca gratidão. No templo, a comunidade contempla o amor fiel e a justiça divina, e recebe o chamado de transmitir essa memória à geração seguinte.",
+        "reading_method": "Distinga o cenário histórico de Sião, a linguagem poética de vitória e a confissão de fé que fundamenta a gratidão comunitária.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 3,
+            "title": "O Rei em Sião",
+            "explanation": "A descrição da cidade conduz ao louvor do Senhor e ao reconhecimento de sua proteção."
+          },
+          {
+            "start": 4,
+            "end": 8,
+            "title": "Memória de livramento",
+            "explanation": "A retirada dos adversários e a comparação marítima descrevem a força do Deus que sustenta a cidade."
+          },
+          {
+            "start": 9,
+            "end": 11,
+            "title": "Amor e justiça",
+            "explanation": "A meditação no templo amplia o horizonte para o louvor universal e a alegria diante dos juízos divinos."
+          },
+          {
+            "start": 12,
+            "end": 14,
+            "title": "Memória e futuro",
+            "explanation": "O convite a percorrer as fortificações dá lugar à responsabilidade de transmitir às próximas gerações a fidelidade do Senhor."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "A fortaleza de Sião é interpretada como manifestação do próprio Deus."
+          },
+          {
+            "verse": 9,
+            "insight": "O centro da reflexão litúrgica é a fidelidade do amor divino."
+          },
+          {
+            "verse": 14,
+            "insight": "A conclusão desloca a lembrança da cidade para a confiança pessoal e comunitária em seu Guia eterno."
+          }
+        ],
+        "biblical_theology": "Na história de Israel, Sião tornou-se lugar de adoração e memória da presença de Deus. Hebreus relaciona Sião à assembleia celestial junto a Jesus; Apocalipse amplia a esperança para a habitação definitiva de Deus com seu povo, sem eliminar a realidade histórica de Jerusalém.",
+        "doctrines": [
+          {
+            "title": "Presença",
+            "verse": 3,
+            "teaching": "O fundamento da segurança confessada no poema é o caráter do Senhor, conhecido em sua ação histórica.",
+            "limit": "Não significa imunidade de cidades ou instituições religiosas contra sofrimento."
+          },
+          {
+            "title": "Justiça",
+            "verse": 10,
+            "teaching": "O alcance universal do louvor é associado à justiça, não à expansão de poder humano.",
+            "limit": "Não identifica automaticamente a ação de um governo com o juízo justo de Deus."
+          },
+          {
+            "title": "Memória",
+            "verse": 14,
+            "teaching": "A transmissão entre gerações sustenta a confiança no Deus que guia e permanece fiel.",
+            "limit": "Não obriga os filhos a reproduzirem experiências religiosas idênticas."
+          }
+        ],
+        "interpretive_care": "O salmo pertence à tradição de Sião, e a memória de livramento não estabelece promessa de invulnerabilidade geopolítica. Na leitura cristã, as imagens da cidade futura não justificam desprezo por judeus, outros povos ou suas experiências de sofrimento.",
+        "questions": [
+          "Como o verso 3 distingue a segurança de Deus da segurança dos palácios?",
+          "Qual a relação entre o amor fiel e a justiça celebrados no templo?",
+          "Como podemos transmitir experiências de fé sem impor expectativas irreais?"
+        ],
+        "exercise": "Compare Sl 48:12–14 e Ap 21:1–4, anotando como memória e esperança se relacionam à presença divina.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor é exaltado na cidade de Deus.",
+            "interpretation": "O louvor se dirige ao próprio Deus, que dá sentido ao espaço de adoração.",
+            "limit": "Não restringe a ação de Deus a uma cidade."
+          },
+          {
+            "verse": 2,
+            "observation": "A beleza de Sião é associada ao grande Rei.",
+            "interpretation": "A alegria do povo é vinculada ao governo divino percebido no lugar de culto.",
+            "limit": "Não estabelece superioridade humana por localização geográfica."
+          },
+          {
+            "verse": 3,
+            "observation": "Deus se revela como fortaleza nos palácios.",
+            "interpretation": "A confiança apoia-se na presença do Senhor, antes que na obra das defesas humanas.",
+            "limit": "Não promete segurança física absoluta."
+          },
+          {
+            "verse": 4,
+            "observation": "Reis adversários se unem contra Jerusalém.",
+            "interpretation": "A ameaça coletiva constitui o pano de fundo concreto da gratidão do povo.",
+            "limit": "Não permite identificar adversários modernos com esses reis."
+          },
+          {
+            "verse": 5,
+            "observation": "A cidade provoca espanto e a retirada dos reis.",
+            "interpretation": "O relato poético celebra a reversão de uma ameaça que parecia relevante para Israel.",
+            "limit": "Não exige confirmação de um episódio histórico preciso."
+          },
+          {
+            "verse": 6,
+            "observation": "O medo dos adversários é comparado à dor do parto.",
+            "interpretation": "A imagem expressa a intensidade repentina do temor na narrativa de derrota.",
+            "limit": "Não apresenta o parto como maldição ou falha espiritual."
+          },
+          {
+            "verse": 7,
+            "observation": "O vento que destrói navios ilustra o poder divino.",
+            "interpretation": "O exemplo marítimo amplia a percepção da força do Senhor além das muralhas da cidade.",
+            "limit": "Não atribui automaticamente catástrofes a castigos divinos."
+          },
+          {
+            "verse": 8,
+            "observation": "A comunidade relaciona o que ouviu a seu testemunho.",
+            "interpretation": "A fé celebrada no poema combina memória recebida e experiência histórica de preservação.",
+            "limit": "Não garante ausência de futuras crises em Jerusalém."
+          },
+          {
+            "verse": 9,
+            "observation": "No templo, o povo medita no amor fiel de Deus.",
+            "interpretation": "O espaço de culto favorece reflexão sobre o caráter divino que dá sentido ao livramento.",
+            "limit": "Não limita a oração ao interior do templo."
+          },
+          {
+            "verse": 10,
+            "observation": "O nome de Deus alcança a terra e sua mão é justa.",
+            "interpretation": "A extensão do louvor decorre de uma soberania caracterizada pela justiça divina.",
+            "limit": "Não identifica fama pública com aprovação divina."
+          },
+          {
+            "verse": 11,
+            "observation": "Jerusalém e cidades de Judá celebram os julgamentos.",
+            "interpretation": "A gratidão comunitária se vincula à convicção de que o Senhor age justamente.",
+            "limit": "Não legitima celebração cruel da dor alheia."
+          },
+          {
+            "verse": 12,
+            "observation": "O povo recebe convite a percorrer Sião e contar torres.",
+            "interpretation": "A observação concreta da cidade preservada serve à memória do que o poema celebra.",
+            "limit": "Não atribui poder espiritual à contagem de torres."
+          },
+          {
+            "verse": 13,
+            "observation": "Muros e palácios devem ser vistos e lembrados.",
+            "interpretation": "O exame cuidadoso se torna oportunidade de ensinar a história da fé aos descendentes.",
+            "limit": "Não torna fortificação militar sinal obrigatório de bênção."
+          },
+          {
+            "verse": 14,
+            "observation": "Deus é confessado como Guia eterno da comunidade.",
+            "interpretation": "A conclusão reafirma uma relação permanente com o Senhor, para além dos edifícios observados.",
+            "limit": "Não garante discernimento infalível das próprias decisões."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 40,
+    "chapter_number": 27,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído a Mateus; este capítulo não identifica nominalmente seu autor.",
+        "audience": "A comunidade cristã recebe o testemunho da paixão de Jesus no contexto das Escrituras de Israel.",
+        "genre": "Narrativa da paixão, com julgamento, morte, sinais e sepultamento.",
+        "setting": "Jerusalém no período da Páscoa judaica, sob governo romano; a narrativa distingue autoridades, multidão, soldados e discípulos."
+      },
+      "exegesis": {
+        "structure": "1–10: Entrega ao governador e desfecho de Judas; 11–26: Julgamento; 27–44: Zombaria e crucificação; 45–54: Morte e sinais; 55–66: Testemunhas e sepultamento.",
+        "terms": [
+          {
+            "term": "Pilatos",
+            "explanation": "Governador romano que exerce poder judicial e autoriza a execução."
+          },
+          {
+            "term": "Cristo",
+            "explanation": "Título messiânico que identifica Jesus como o Ungido."
+          },
+          {
+            "term": "Gólgota",
+            "explanation": "Local de execução cujo nome o evangelista explica."
+          },
+          {
+            "term": "Clamor",
+            "explanation": "O grito de Jesus remete ao início do Salmo 22."
+          },
+          {
+            "term": "Cortina",
+            "explanation": "Elemento do templo associado à separação do Lugar Santíssimo."
+          }
+        ]
+      },
+      "theology": "Jesus, inocente, é condenado e entrega sua vida. Mateus narra a injustiça humana e a ação redentora divina sem dissolver a responsabilidade dos agentes. O clamor revela sofrimento real, não perda da divindade. A morte de Cristo e a abertura do acesso a Deus iluminam a esperança da ressurreição, recebida pela fé e testemunhada em graça.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 22,
+          "start": 1,
+          "end": 6,
+          "explanation": "O salmo empresta linguagem ao clamor de Jesus e articula angústia e memória da fidelidade divina."
+        },
+        {
+          "book_id": 38,
+          "chapter": 11,
+          "start": 12,
+          "end": 13,
+          "explanation": "A avaliação em trinta peças de prata e o destino do dinheiro evocam o conjunto profético que Mateus atribui a Jeremias."
+        },
+        {
+          "book_id": 58,
+          "chapter": 10,
+          "start": 19,
+          "end": 25,
+          "explanation": "Hebreus relaciona o acesso confiante a Deus à obra de Jesus e ao chamado à perseverança comunitária."
+        },
+        {
+          "book_id": 46,
+          "chapter": 15,
+          "start": 3,
+          "end": 8,
+          "explanation": "Paulo apresenta a morte, o sepultamento, a ressurreição e a aparição de Jesus como centrais ao testemunho cristão."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o contexto da passagem."
+        }
+      ],
+      "reflection": "A cruz confronta nossa tendência de justificar a injustiça e nos convida a receber a graça do Cristo que sofre e entrega sua vida.",
+      "tension": "A condenação de Jesus é narrada como decisão de responsáveis concretos; não há base para atribuir culpa aos judeus coletivamente, nem para afirmar que pessoas em sofrimento sejam rejeitadas por Deus.",
+      "learning": "A esperança cristã reconhece a violência sofrida por Jesus e anuncia sua obra salvadora sem tornar a dor um ideal ou uma condição de mérito.",
+      "applications": [
+        "Considere uma situação na qual você pode defender com prudência uma pessoa injustiçada.",
+        "Busque apoio pastoral e profissional se estiver vivendo sofrimento intenso; não enfrente a angústia sozinho.",
+        "Ore em gratidão pela entrega de Jesus e pela esperança da ressurreição."
+      ],
+      "prayer": "Senhor Jesus, agradecemos tua entrega; ajuda-nos a receber tua graça com fé, acolher os que sofrem e viver em esperança. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "40:27",
+        "edition": "ONBV",
+        "thesis": "A injustiça da condenação contrasta com a inocência e a entrega de Jesus; os sinais de sua morte anunciam esperança e a narrativa prepara o testemunho da ressurreição.",
+        "summary": "Depois da entrega de Jesus ao governo romano, Mateus descreve o remorso de Judas e a reação dos responsáveis. O julgamento perante Pilatos conduz à condenação, apesar de sinais de inocência, e à execução. A zombaria contrapõe-se à dignidade messiânica de Jesus. Sua morte é acompanhada de sinais, da declaração do centurião e das testemunhas que permanecem presentes. O sepultamento e a guarda do túmulo compõem o cenário narrativo do capítulo seguinte.",
+        "reading_method": "Leia acompanhando a agência dos diferentes personagens, a linguagem das Escrituras e a confissão sobre quem é Jesus, sem generalizar a culpa histórica.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 10,
+            "title": "Entrega e remorso",
+            "explanation": "O episódio da entrega a Pilatos é interrompido pela reação de Judas e pelo destino do dinheiro recebido."
+          },
+          {
+            "start": 11,
+            "end": 26,
+            "title": "Julgamento romano",
+            "explanation": "O governador interroga Jesus, mas a pressão pública prevalece sobre os questionamentos acerca de sua culpa."
+          },
+          {
+            "start": 27,
+            "end": 44,
+            "title": "Humilhação pública",
+            "explanation": "A realeza de Jesus é ridicularizada e as provocações exigem uma demonstração de poder que evitasse a cruz."
+          },
+          {
+            "start": 45,
+            "end": 54,
+            "title": "Morte e sinais",
+            "explanation": "O clamor, a morte e os sinais associados dão lugar à confissão do centurião e de seus companheiros."
+          },
+          {
+            "start": 55,
+            "end": 61,
+            "title": "Testemunhas e sepultura",
+            "explanation": "As mulheres observam de longe, e José de Arimateia solicita o corpo e providencia a sepultura."
+          },
+          {
+            "start": 62,
+            "end": 66,
+            "title": "Guarda do túmulo",
+            "explanation": "Autoridades solicitam vigilância sobre o sepulcro por receio de que o anúncio de ressurreição se difundisse."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "O próprio Judas reconhece que traiu alguém inocente."
+          },
+          {
+            "verse": 24,
+            "insight": "O gesto de Pilatos contrasta com sua ordem de execução no verso 26."
+          },
+          {
+            "verse": 46,
+            "insight": "O clamor remete à oração de angústia do Salmo 22."
+          },
+          {
+            "verse": 51,
+            "insight": "A cortina rasgada e o terremoto acompanham a morte de Jesus."
+          },
+          {
+            "verse": 61,
+            "insight": "As mulheres permanecem como testemunhas do local do sepultamento."
+          }
+        ],
+        "biblical_theology": "A linguagem do Salmo 22 permite à comunidade reconhecer a experiência real de sofrimento de Jesus. O Novo Testamento interpreta sua morte como entrega redentora e seu sepultamento e ressurreição como núcleo da boa notícia. O acesso a Deus é graça em Cristo, não privilégio de poder, etnia ou desempenho humano. O Espírito sustenta a resposta de fé e testemunho.",
+        "doctrines": [
+          {
+            "title": "Inocência e responsabilidade",
+            "verse": 24,
+            "teaching": "O governador não se desvincula moralmente da decisão de condenar Jesus simplesmente mediante um gesto público.",
+            "limit": "Não transfere culpa do ato a toda a comunidade judaica."
+          },
+          {
+            "title": "Entrega salvadora",
+            "verse": 50,
+            "teaching": "A morte de Jesus é real e integra o propósito salvador anunciado por ele antes do julgamento.",
+            "limit": "Não faz da violência humana algo bom nem exige que vítimas se mantenham expostas ao abuso."
+          },
+          {
+            "title": "Acesso a Deus",
+            "verse": 51,
+            "teaching": "Hebreus relaciona a obra de Cristo ao acesso confiante ao Pai; a imagem do véu em Mateus dialoga com essa esperança.",
+            "limit": "Não autoriza desprezo pelo templo ou pela tradição judaica."
+          },
+          {
+            "title": "Esperança",
+            "verse": 53,
+            "teaching": "O testemunho de Mateus associa os sinais à morte e ressurreição de Cristo, apontando para a vitória de Deus sobre a morte.",
+            "limit": "Não prevê a data da ressurreição final nem exige sinais idênticos hoje."
+          }
+        ],
+        "interpretive_care": "O relato distingue pessoas e grupos responsáveis e jamais fundamenta antissemitismo. A tragédia de Judas não oferece diagnóstico clínico nem sentença sobre a condição eterna de pessoas que morrem por suicídio. Em risco de autolesão, a prioridade é proteção, ajuda imediata e acompanhamento qualificado. A cruz não glorifica violência nem exige passividade diante de abuso. Os sinais de Mateus devem ser lidos como testemunho teológico sem pretender detalhes históricos que o texto não fornece.",
+        "questions": [
+          "Como a narrativa põe em contraste os sinais de inocência e a condenação de Jesus?",
+          "O que o clamor do Salmo 22 nos ensina sobre oração em sofrimento?",
+          "Como a esperança da cruz orienta o cuidado concreto de pessoas injustiçadas?"
+        ],
+        "exercise": "Leia Mt 27:45–54 com Sl 22:1–6; registre a relação entre o clamor e a confissão de fé, distinguindo sentimentos de culpa.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Autoridades se reúnem pela manhã para buscar a condenação.",
+            "interpretation": "A entrega ao governo romano aparece como iniciativa de responsáveis identificados na narrativa.",
+            "limit": "Não generaliza essa intenção a todo o povo judeu."
+          },
+          {
+            "verse": 2,
+            "observation": "Jesus é levado amarrado a Pilatos, governador romano.",
+            "interpretation": "A narrativa passa ao exercício concreto do poder judicial imperial sobre o acusado.",
+            "limit": "Não exclui a responsabilidade da autoridade que decide."
+          },
+          {
+            "verse": 3,
+            "observation": "Judas sente remorso e devolve o dinheiro recebido.",
+            "interpretation": "A reação de Judas revela o reconhecimento doloroso das consequências de sua escolha.",
+            "limit": "Não permite concluir que toda culpa resulte em desespero."
+          },
+          {
+            "verse": 4,
+            "observation": "Judas declara a inocência de Jesus e é rejeitado.",
+            "interpretation": "O diálogo destaca a injustiça da traição e a falta de acolhimento dos interlocutores.",
+            "limit": "Não justifica afastar pessoas em crise de consciência."
+          },
+          {
+            "verse": 5,
+            "observation": "Judas abandona as moedas e morre por suicídio.",
+            "interpretation": "O relato registra uma tragédia humana, sem oferecer um modelo de resposta à culpa.",
+            "limit": "Não estigmatiza suicídio nem determina o destino eterno de outras pessoas."
+          },
+          {
+            "verse": 6,
+            "observation": "Sacerdotes consideram impróprio destinar as moedas à coleta.",
+            "interpretation": "O contraste entre a preocupação legal e o uso anterior do dinheiro evidencia incoerência ética.",
+            "limit": "Não caracteriza toda prática religiosa judaica como hipócrita."
+          },
+          {
+            "verse": 7,
+            "observation": "Os responsáveis destinam o recurso à compra de um campo funerário.",
+            "interpretation": "A decisão insere no relato o destino concreto do dinheiro recebido por Judas.",
+            "limit": "Não trata uma obra assistencial como compensação automática de injustiça."
+          },
+          {
+            "verse": 8,
+            "observation": "O campo recebe um nome ligado ao sangue.",
+            "interpretation": "A memória ligada ao local conserva de maneira pública a associação com o episódio narrado.",
+            "limit": "Não recomenda explorar locais trágicos por curiosidade."
+          },
+          {
+            "verse": 9,
+            "observation": "Mateus introduz a citação profética nomeando Jeremias.",
+            "interpretation": "A referência às trinta moedas também evoca Zacarias 11, e a citação combina imagens proféticas.",
+            "limit": "Não resolver dogmaticamente questões de composição da citação."
+          },
+          {
+            "verse": 10,
+            "observation": "A citação menciona o campo dos oleiros.",
+            "interpretation": "O elemento do campo aproxima a narrativa de temas proféticos de avaliação, obediência e juízo.",
+            "limit": "Não torna o ato injusto uma ordem de Deus aos agentes."
+          },
+          {
+            "verse": 11,
+            "observation": "Pilatos pergunta pela condição de rei dos judeus.",
+            "interpretation": "A pergunta constrói a tensão entre a identidade messiânica de Jesus e o juízo político romano.",
+            "limit": "Não reduz o senhorio de Cristo a poder estatal."
+          },
+          {
+            "verse": 12,
+            "observation": "Jesus permanece calado diante de numerosas acusações.",
+            "interpretation": "A postura de Jesus revela sua dignidade em meio aos procedimentos que o ameaçam.",
+            "limit": "Não obriga os injustiçados a silenciar diante de abusos."
+          },
+          {
+            "verse": 13,
+            "observation": "O governador estranha a ausência de defesa.",
+            "interpretation": "O questionamento torna explícita a expectativa de resposta daquele que exerce poder judicial.",
+            "limit": "Não apresenta a autodefesa como falta de fé."
+          },
+          {
+            "verse": 14,
+            "observation": "O silêncio de Jesus surpreende o governador.",
+            "interpretation": "A reação registra que o comportamento do acusado não corresponde ao que Pilatos esperava no julgamento.",
+            "limit": "Não exige reproduzir literalmente o silêncio de Jesus."
+          },
+          {
+            "verse": 15,
+            "observation": "Mateus descreve um costume de libertar um prisioneiro na Páscoa.",
+            "interpretation": "A prática narrada situa a decisão judicial diante de uma escolha pública oferecida pelo governador.",
+            "limit": "Não atribui caráter universal a esse costume local."
+          },
+          {
+            "verse": 16,
+            "observation": "Barrabás é apresentado como prisioneiro notório.",
+            "interpretation": "O contraste prepara a escolha posterior entre ele e Jesus, acusado no processo.",
+            "limit": "Não inventa crimes não especificados pelo verso."
+          },
+          {
+            "verse": 17,
+            "observation": "Pilatos oferece a escolha entre Barrabás e Jesus.",
+            "interpretation": "O título Cristo identifica a dignidade de Jesus no interior de uma alternativa marcada pelo poder romano.",
+            "limit": "Não trata a decisão coletiva como referendo sobre todo Israel."
+          },
+          {
+            "verse": 18,
+            "observation": "O governador percebe a inveja das lideranças envolvidas.",
+            "interpretation": "O narrador ressalta que Pilatos conhece um motivo injusto das acusações apesar de prosseguir no processo.",
+            "limit": "Não permite presumir motivações ocultas de todas as autoridades."
+          },
+          {
+            "verse": 19,
+            "observation": "A esposa de Pilatos envia uma advertência em favor de Jesus.",
+            "interpretation": "Seu testemunho introduz outro elemento narrativo de reconhecimento da inocência do acusado.",
+            "limit": "Não estabelece sonhos como fonte infalível de decisões."
+          },
+          {
+            "verse": 20,
+            "observation": "Lideranças persuadem a multidão a escolher Barrabás e pedir a morte de Jesus.",
+            "interpretation": "A cena apresenta a influência concreta por trás da manifestação pública naquele julgamento.",
+            "limit": "Não atribui responsabilidade a descendentes ou comunidades inteiras."
+          },
+          {
+            "verse": 21,
+            "observation": "A multidão responde à escolha reiterada pedindo Barrabás.",
+            "interpretation": "A pressão pública confirma a alternativa que o governador havia tornado disponível.",
+            "limit": "Não legitima decisões injustas por serem majoritárias."
+          },
+          {
+            "verse": 22,
+            "observation": "Pilatos pergunta pelo destino de Jesus e recebe pedido de crucificação.",
+            "interpretation": "A pergunta explicita a responsabilidade de quem decide em meio à hostilidade crescente.",
+            "limit": "Não legitima agressões contra grupos identificados pelo texto."
+          },
+          {
+            "verse": 23,
+            "observation": "O governador questiona que crime Jesus teria cometido.",
+            "interpretation": "A ausência de justificativa apresentada realça o contraste entre acusação e necessidade de julgamento justo.",
+            "limit": "Não torna toda pergunta judicial demonstração de inocência moral."
+          },
+          {
+            "verse": 24,
+            "observation": "Pilatos lava as mãos e tenta afastar a responsabilidade.",
+            "interpretation": "O gesto público contrasta com a autoridade que ele exercerá na decisão seguinte.",
+            "limit": "Não converte símbolo externo em absolvição de injustiça."
+          },
+          {
+            "verse": 25,
+            "observation": "A multidão presente invoca sobre si e seus filhos a responsabilidade.",
+            "interpretation": "A declaração pertence a uma cena particular e não concede direito de condenar coletivamente descendentes.",
+            "limit": "Não autoriza antissemitismo nem maldição hereditária."
+          },
+          {
+            "verse": 26,
+            "observation": "Pilatos liberta Barrabás e manda entregar Jesus à execução.",
+            "interpretation": "O governador exerce concretamente o poder que sua declaração anterior havia tentado negar.",
+            "limit": "Não legitima punição arbitrária ou violência estatal."
+          },
+          {
+            "verse": 27,
+            "observation": "Os soldados conduzem Jesus ao quartel e reúnem a tropa.",
+            "interpretation": "A humilhação começa no espaço de autoridade militar que detém o condenado.",
+            "limit": "Não transforma a violência de funcionários em prática legítima."
+          },
+          {
+            "verse": 28,
+            "observation": "Os soldados vestem Jesus com um manto vermelho.",
+            "interpretation": "O objeto é utilizado na encenação depreciativa da realeza que lhe atribuem.",
+            "limit": "Não atribui poder espiritual especial à cor do manto."
+          },
+          {
+            "verse": 29,
+            "observation": "Os soldados simulam homenagem régia com coroa e vara.",
+            "interpretation": "A encenação de homenagem funciona como insulto e contrapõe-se à realeza professada pela fé cristã.",
+            "limit": "Não idealiza a violência como devoção."
+          },
+          {
+            "verse": 30,
+            "observation": "Jesus sofre agressões e desprezo dos soldados.",
+            "interpretation": "Mateus inclui a dimensão corporal da humilhação, impedindo que a paixão seja reduzida a ideia abstrata.",
+            "limit": "Não normaliza agressão física em contextos religiosos."
+          },
+          {
+            "verse": 31,
+            "observation": "Terminada a zombaria, Jesus é levado para a execução.",
+            "interpretation": "A transição do quartel à execução revela a continuidade entre humilhação e condenação.",
+            "limit": "Não exige que vítimas permaneçam em ambientes violentos."
+          },
+          {
+            "verse": 32,
+            "observation": "Simão de Cirene é forçado a carregar a cruz.",
+            "interpretation": "A presença de um homem coagido evidencia o alcance das decisões do aparato de execução sobre outras pessoas.",
+            "limit": "Não confunde coerção com serviço cristão voluntário."
+          },
+          {
+            "verse": 33,
+            "observation": "Mateus identifica e explica o nome do lugar de execução.",
+            "interpretation": "O nome concreto situa a paixão no espaço narrativo de uma morte real e pública.",
+            "limit": "Não atribui propriedades mágicas ao lugar."
+          },
+          {
+            "verse": 34,
+            "observation": "Jesus prova e rejeita a bebida oferecida.",
+            "interpretation": "O gesto integra a narrativa do sofrimento e preserva a ação do próprio Jesus naquele contexto.",
+            "limit": "Não condena quem busca alívio médico da dor."
+          },
+          {
+            "verse": 35,
+            "observation": "Os soldados repartem entre si as roupas de Jesus.",
+            "interpretation": "A repartição evoca a linguagem do Salmo 22 e evidencia o despojamento do condenado.",
+            "limit": "Não legitima exploração de pessoas vulneráveis."
+          },
+          {
+            "verse": 36,
+            "observation": "Os soldados permanecem de guarda diante da cruz.",
+            "interpretation": "O relato retém a presença dos executores como parte do cenário público da condenação.",
+            "limit": "Não romantiza o ambiente de execução."
+          },
+          {
+            "verse": 37,
+            "observation": "A acusação escrita identifica Jesus como rei dos judeus.",
+            "interpretation": "O título aparece publicamente ligado à execução e assume importância para a confissão cristã da realeza.",
+            "limit": "Não transforma acusação política em desprezo do povo judeu."
+          },
+          {
+            "verse": 38,
+            "observation": "Dois outros condenados são crucificados ao lado de Jesus.",
+            "interpretation": "O cenário aproxima Jesus daqueles sujeitos à mesma modalidade de pena romana.",
+            "limit": "Não iguala a culpa moral dos três condenados."
+          },
+          {
+            "verse": 39,
+            "observation": "Passantes insultam Jesus e balançam a cabeça.",
+            "interpretation": "A exposição pública acrescenta desprezo social ao sofrimento físico narrado.",
+            "limit": "Não permite ridicularizar o sofrimento de alguém."
+          },
+          {
+            "verse": 40,
+            "observation": "Os passantes desafiam Jesus a demonstrar poder descendo da cruz.",
+            "interpretation": "O desafio condiciona a identidade filial a uma demonstração espetacular que evitasse o sofrimento.",
+            "limit": "Não mede a fidelidade a Deus pela ausência de dor."
+          },
+          {
+            "verse": 41,
+            "observation": "Sacerdotes principais e mestres da lei também zombam.",
+            "interpretation": "A presença de interlocutores identificados mostra que a zombaria assume dimensão religiosa naquele episódio.",
+            "limit": "Não generaliza o comportamento a todos os mestres judeus."
+          },
+          {
+            "verse": 42,
+            "observation": "Os zombadores contrapõem salvar outros e salvar a si mesmo.",
+            "interpretation": "A ironia da fala contrasta com a entrega salvadora de Cristo que o Evangelho anuncia.",
+            "limit": "Não condiciona fé autêntica a sinais sensacionais."
+          },
+          {
+            "verse": 43,
+            "observation": "A confiança de Jesus em Deus torna-se motivo de provocação.",
+            "interpretation": "A fala ecoa a linguagem do Salmo 22 e pressupõe incorretamente que aprovação divina exige livramento imediato.",
+            "limit": "Não culpa sofredores por suposta falta de fé."
+          },
+          {
+            "verse": 44,
+            "observation": "Os outros crucificados participam das ofensas descritas.",
+            "interpretation": "Mateus registra a amplitude da hostilidade que cerca Jesus na ocasião da execução.",
+            "limit": "Não força harmonização de todos os diálogos dos Evangelhos."
+          },
+          {
+            "verse": 45,
+            "observation": "Mateus narra um período de escuridão durante a execução.",
+            "interpretation": "A mudança na paisagem acompanha o clímax teológico da narrativa da paixão.",
+            "limit": "Não permite atribuir causas astronômicas sem evidência."
+          },
+          {
+            "verse": 46,
+            "observation": "Jesus clama usando a linguagem inicial do Salmo 22.",
+            "interpretation": "O clamor expressa o sofrimento real do Filho encarnado e dá voz à dor em relação ao Pai.",
+            "limit": "Não implica ruptura da essência divina ou falta de fé."
+          },
+          {
+            "verse": 47,
+            "observation": "Alguns espectadores entendem o clamor como chamado a Elias.",
+            "interpretation": "A incompreensão dos presentes contrasta com o significado que o evangelista traduz ao leitor.",
+            "limit": "Não presume que todos ouviram ou interpretaram igualmente."
+          },
+          {
+            "verse": 48,
+            "observation": "Uma pessoa oferece vinho azedo a Jesus.",
+            "interpretation": "A resposta concreta ao clamor integra o testemunho narrativo da vulnerabilidade corporal de Jesus.",
+            "limit": "Não especula sobre intenção individual não declarada."
+          },
+          {
+            "verse": 49,
+            "observation": "Outros aguardam para ver se Elias o livrará.",
+            "interpretation": "A expectativa de intervenção espetacular continua mesmo no momento extremo da paixão.",
+            "limit": "Não exige que Deus responda ao desejo de demonstrações."
+          },
+          {
+            "verse": 50,
+            "observation": "Jesus clama novamente, entrega o espírito e morre.",
+            "interpretation": "A narrativa afirma a realidade da morte de Jesus, cuja entrega será anunciada como salvadora.",
+            "limit": "Não incentiva sacrificarmos nossa vida como mérito redentor."
+          },
+          {
+            "verse": 51,
+            "observation": "A cortina do templo se rasga, acompanhada de terremoto.",
+            "interpretation": "Os sinais associam a morte de Jesus a um acontecimento de alcance teológico que ultrapassa a cena da execução.",
+            "limit": "Não legitima desprezo pelo templo ou sua tradição."
+          },
+          {
+            "verse": 52,
+            "observation": "O Evangelho relata abertura de túmulos e ressurreição de piedosos.",
+            "interpretation": "O sinal comunica esperança quanto ao poder de Deus sobre a morte no contexto da paixão.",
+            "limit": "Não fornece detalhes sobre a condição posterior dessas pessoas."
+          },
+          {
+            "verse": 53,
+            "observation": "Mateus situa a saída dos túmulos após a ressurreição de Jesus.",
+            "interpretation": "A relação temporal do relato põe o testemunho dos ressuscitados no horizonte da vitória de Cristo.",
+            "limit": "Não exige conjecturas de cronologia além do que está narrado."
+          },
+          {
+            "verse": 54,
+            "observation": "O centurião e soldados confessam Jesus como Filho de Deus.",
+            "interpretation": "A declaração de agentes romanos contrasta com a zombaria anterior e ocupa lugar decisivo no testemunho do capítulo.",
+            "limit": "Não conclui detalhes sobre a fé posterior dos soldados."
+          },
+          {
+            "verse": 55,
+            "observation": "Mulheres que haviam acompanhado Jesus observam de longe.",
+            "interpretation": "A continuidade da presença dessas discípulas destaca sua participação no cuidado e no testemunho.",
+            "limit": "Não mede fidelidade pelo grau de proximidade física."
+          },
+          {
+            "verse": 56,
+            "observation": "Mateus identifica algumas mulheres presentes na cena.",
+            "interpretation": "A preservação dos nomes permite acompanhar testemunhas concretas que reaparecerão no relato seguinte.",
+            "limit": "Não diminui a importância das mulheres não nomeadas."
+          },
+          {
+            "verse": 57,
+            "observation": "José de Arimateia é apresentado como rico e seguidor de Jesus.",
+            "interpretation": "O discípulo entra no relato no momento em que sua intervenção pode favorecer o sepultamento.",
+            "limit": "Não trata riqueza como prova de salvação."
+          },
+          {
+            "verse": 58,
+            "observation": "José solicita o corpo e Pilatos autoriza sua entrega.",
+            "interpretation": "O pedido evidencia uma ação de cuidado concreto diante das circunstâncias impostas pela autoridade romana.",
+            "limit": "Não exige agir sozinho diante de autoridades ameaçadoras."
+          },
+          {
+            "verse": 59,
+            "observation": "José envolve o corpo em linho limpo.",
+            "interpretation": "O gesto de José comunica cuidado com o corpo morto e prepara o sepultamento narrado.",
+            "limit": "Não transforma um costume funerário em obrigação universal."
+          },
+          {
+            "verse": 60,
+            "observation": "José coloca o corpo em seu túmulo e fecha sua entrada.",
+            "interpretation": "O relato identifica a sepultura concreta, preparando a continuidade da narrativa do Evangelho.",
+            "limit": "Não fundamenta alegorias obrigatórias sobre a pedra ou o túmulo."
+          },
+          {
+            "verse": 61,
+            "observation": "Duas mulheres permanecem diante do túmulo.",
+            "interpretation": "A presença delas estabelece continuidade de testemunho entre morte, sepultamento e acontecimentos posteriores.",
+            "limit": "Não trata mulheres como testemunhas de importância inferior."
+          },
+          {
+            "verse": 62,
+            "observation": "Sacerdotes principais e fariseus procuram Pilatos no dia seguinte.",
+            "interpretation": "A narrativa descreve iniciativa de autoridades específicas para manter controle sobre o sepulcro.",
+            "limit": "Não transforma grupos religiosos inteiros em inimigos permanentes."
+          },
+          {
+            "verse": 63,
+            "observation": "Os interlocutores recordam a afirmação de ressurreição de Jesus.",
+            "interpretation": "A promessa lembrada pelos adversários mostra que o tema da ressurreição integra a narrativa antes do testemunho do próximo capítulo.",
+            "limit": "Não identifica o insulto de seus interlocutores com a voz do narrador."
+          },
+          {
+            "verse": 64,
+            "observation": "Autoridades pedem vigilância temendo um suposto roubo do corpo.",
+            "interpretation": "O motivo alegado antecipa a controvérsia sobre o anúncio cristão descrita no capítulo seguinte.",
+            "limit": "Não presume que o roubo alegado tenha acontecido."
+          },
+          {
+            "verse": 65,
+            "observation": "Pilatos autoriza um destacamento para vigiar o sepulcro.",
+            "interpretation": "A autorização mostra a tentativa institucional de assegurar o fechamento do lugar de sepultura.",
+            "limit": "Não especula sobre a composição ou número dos guardas."
+          },
+          {
+            "verse": 66,
+            "observation": "A pedra é lacrada e o túmulo recebe guardas.",
+            "interpretation": "O encerramento prepara o contraste narrativo com a abertura do sepulcro e o testemunho da ressurreição.",
+            "limit": "Não transforma a guarda em prova isolada de todo o anúncio cristão."
+          }
+        ]
+      }
+    }
+  }
+]

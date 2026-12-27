@@ -1,0 +1,1390 @@
+[
+  {
+    "book_id": 2,
+    "chapter_number": 25,
+    "study": {
+      "literary_context": {
+        "author": "Êxodo integra o Pentateuco, tradicionalmente associado a Moisés. Neste capítulo Moisés recebe do Senhor instruções para o povo e para a construção.",
+        "audience": "Israel, povo libertado, agora vinculado ao Senhor pela aliança no Sinai; leitores cristãos recebem esse testemunho preservando seu contexto israelita.",
+        "genre": "Discurso instrutivo sobre materiais, finalidade e construção de utensílios do santuário.",
+        "setting": "Após a ratificação de Êxodo 24, inicia-se no Sinai a sequência de instruções sobre o Tabernáculo, antes de sua construção efetiva e da manifestação final de Êxodo 40."
+      },
+      "exegesis": {
+        "structure": "1–9: ofertas e finalidade da presença; 10–22: arca, cobertura e encontro; 23–30: mesa e pães; 31–40: candelabro, lâmpadas e padrão revelado.",
+        "terms": [
+          {
+            "term": "Tabernáculo",
+            "explanation": "Santuário móvel em que Deus promete habitar entre os israelitas; o nome evoca a finalidade da morada, não um limite para Deus."
+          },
+          {
+            "term": "Arca da aliança",
+            "explanation": "Recipiente destinado às tábuas que testemunham a aliança, preparado para acompanhar o povo."
+          },
+          {
+            "term": "Propiciatório",
+            "explanation": "Nome associado à cobertura de ouro da arca, utilizado em Hebreus 9:5. O encontro é anunciado em Êxodo 25; o rito de expiação será detalhado em Levítico 16."
+          },
+          {
+            "term": "Pães da Presença",
+            "explanation": "Pães colocados continuamente diante do Senhor; Levítico 24 descreve a ordem e a renovação semanal."
+          },
+          {
+            "term": "Candelabro",
+            "explanation": "Peça de iluminação de ouro com sete lâmpadas; as instruções ressaltam sua unidade artesanal e função cultual."
+          }
+        ]
+      },
+      "theology": "A graça de Deus precede o serviço do povo. O mesmo Senhor que libertou Israel decide habitar no meio dele, chama pessoas dispostas a ofertar e regula a aproximação pela palavra da aliança. O santuário é sinal da presença concedida, não mecanismo que controla o Deus santo. Na leitura pentecostal arminiana, a iniciativa divina suscita uma resposta livre e responsável de fé e serviço, capacitada pelo Espírito, sem compra do favor de Deus. Hebreus relaciona o modelo terreno ao ministério superior de Cristo, nosso sumo sacerdote. A Igreja não precisa reconstruir os utensílios ou deduzir significados secretos de suas medidas para acolher a santidade e proximidade de Deus.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 40,
+          "start": 34,
+          "end": 38,
+          "explanation": "A construção terminada recebe a manifestação da glória e a nuvem orienta a peregrinação de Israel, desenvolvendo a promessa de Êxodo 25:8."
+        },
+        {
+          "book_id": 3,
+          "chapter": 24,
+          "start": 5,
+          "end": 9,
+          "explanation": "Levítico apresenta a preparação de doze pães, sua disposição contínua diante de Deus, renovação semanal e destinação sacerdotal."
+        },
+        {
+          "book_id": 58,
+          "chapter": 9,
+          "start": 1,
+          "end": 5,
+          "explanation": "Hebreus recorda o santuário da primeira aliança e seus compartimentos, incluindo mesa, candelabro, arca e cobertura chamada propiciatório."
+        },
+        {
+          "book_id": 58,
+          "chapter": 8,
+          "start": 1,
+          "end": 5,
+          "explanation": "O autor apresenta Cristo como sumo sacerdote no verdadeiro tabernáculo e cita a ordem de seguir o modelo mostrado a Moisés."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: o comentário de contexto antigo pode auxiliar na comparação dos materiais, práticas artesanais e espaços de culto, sem substituir as instruções bíblicas."
+        }
+      ],
+      "reflection": "Deus não pede ao povo riqueza como condição de sua presença; propõe uma obra comunitária a partir de sua própria iniciativa. A oferta voluntária e o trabalho cuidadoso se unem à escuta de sua palavra. A generosidade e o serviço cristão podem nascer da gratidão, não do medo ou da competição por reconhecimento.",
+      "tension": "Como valorizar a beleza e o cuidado no serviço comunitário sem medir a fé pela riqueza dos objetos? Como compreender a presença divina em um local histórico específico sem supor que as construções atuais aprisionem a ação de Deus?",
+      "learning": "O Deus da aliança decide aproximar-se de Israel e orienta o culto; a oferta de coração e a precisão do trabalho são respostas a essa iniciativa. A mediação de Cristo não depende da reprodução do santuário terreno.",
+      "applications": [
+        "Examine se sua contribuição à comunidade é livre, responsável e compatível com as necessidades da família, sem promessas de retorno financeiro divino.",
+        "Identifique uma habilidade prática que pode oferecer ao serviço comunitário com zelo e humildade, sem buscar posição ou reconhecimento.",
+        "Leia Êxodo 25:8–9 e Hebreus 8:1–5; agradeça pela aproximação concedida por Deus em Cristo e valorize a escuta da palavra."
+      ],
+      "prayer": "Senhor, obrigado porque desejaste habitar entre teu povo e nos aproximas de ti por meio de Cristo. Ensina-nos a oferecer com alegria, servir com responsabilidade e respeitar a liberdade do próximo. Que teu Espírito nos conduza à reverência e à fidelidade. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:25",
+        "edition": "ONBV",
+        "thesis": "O Senhor convoca Israel a preparar um santuário conforme o modelo revelado, para habitar entre o povo e comunicar sua palavra.",
+        "summary": "O discurso começa com a contribuição de coração e os materiais necessários para a obra. A finalidade é a morada do Senhor no meio de Israel. Em seguida, descreve-se a arca, com varas permanentes, destinada às tábuas da aliança, e a cobertura com querubins, onde o Senhor promete apresentar-se a Moisés. A mesa dos pães e o candelabro são instruídos com detalhes funcionais e artísticos. A última ordem reafirma o modelo revelado no monte.",
+        "reading_method": "Leia a lista de materiais à luz da finalidade dos versículos 8–9. Distingua os três móveis e suas funções, e observe como a palavra e o encontro se articulam nos versículos 16–22. Compare a conclusão do capítulo com Hebreus 8.",
+        "movements": [
+          {
+            "title": "Oferta e presença",
+            "start": 1,
+            "end": 9,
+            "explanation": "Os materiais oferecidos voluntariamente servirão à construção cuja finalidade é a presença do Senhor no meio do povo."
+          },
+          {
+            "title": "Arca e palavra",
+            "start": 10,
+            "end": 22,
+            "explanation": "A arca guarda o testemunho da aliança; sobre sua cobertura Deus promete encontrar Moisés e comunicar sua instrução."
+          },
+          {
+            "title": "Mesa e pães",
+            "start": 23,
+            "end": 30,
+            "explanation": "A mesa móvel e seus utensílios são destinados ao serviço em que os pães permanecem diante do Senhor."
+          },
+          {
+            "title": "Luz e modelo",
+            "start": 31,
+            "end": 40,
+            "explanation": "O candelabro recebe forma e função definidas, e a exortação final reafirma a execução conforme o modelo do monte."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "A disposição de coração do ofertante é condição explicitada para receber a oferta dessa obra."
+          },
+          {
+            "verse": 8,
+            "insight": "O verbo morar explica a finalidade do santuário e orienta o sentido das instruções materiais."
+          },
+          {
+            "verse": 16,
+            "insight": "O conteúdo da arca é identificado com as tábuas que testemunham a aliança."
+          },
+          {
+            "verse": 22,
+            "insight": "A promessa do encontro entre os querubins está ligada à transmissão dos mandamentos."
+          },
+          {
+            "verse": 40,
+            "insight": "A advertência retoma a indicação do modelo no versículo 9, funcionando como moldura do discurso."
+          }
+        ],
+        "biblical_theology": "A promessa de habitação em Êxodo 25:8 desenvolve-se na glória que enche o Tabernáculo em Êxodo 40. O Deus que se aproxima permanece santo e comunica sua palavra. A memória dos móveis em Hebreus 9 serve à reflexão sobre a primeira aliança, enquanto o capítulo 8 identifica o ministério de Cristo com o verdadeiro tabernáculo. A continuidade bíblica não exige a reprodução literal dos objetos nem a substituição do significado histórico israelita por equivalências alegóricas.",
+        "doctrines": [
+          {
+            "title": "Presença concedida",
+            "verse": 8,
+            "teaching": "A presença divina é iniciativa graciosa do Senhor no meio de seu povo e está vinculada à relação de aliança.",
+            "limit": "Não aprisionar Deus em objetos, espaços religiosos ou autoridades humanas."
+          },
+          {
+            "title": "Oferta de coração",
+            "verse": 2,
+            "teaching": "A contribuição solicitada para o santuário deve ser recebida de quem deseja ofertar de coração.",
+            "limit": "Não usar a construção do Tabernáculo para pressionar doações ou assegurar prosperidade."
+          },
+          {
+            "title": "Palavra e comunhão",
+            "verse": 22,
+            "teaching": "O Senhor estabelece o lugar do encontro e comunica os mandamentos de sua aliança; serviço e escuta não se separam.",
+            "limit": "Não tratar o objeto como oráculo mágico ou substituir a palavra por conjecturas pessoais."
+          }
+        ],
+        "interpretive_care": "Preserve a finalidade explícita dos utensílios e não faça correspondências místicas a partir de suas formas, cores e números. A cobertura é chamada propiciatório em Hebreus, mas os ritos próprios aparecem em outros capítulos. A instrução do Sinai não torna obrigatória uma arquitetura eclesiástica, um culto a figuras angelicais ou a exploração financeira de fiéis. Diferencie o modelo histórico do ministério celestial de Cristo descrito em Hebreus.",
+        "questions": [
+          "Como a finalidade do versículo 8 ajuda a interpretar a lista inicial de materiais?",
+          "Por que presença e mandamentos aparecem juntos na instrução sobre a arca e seu encontro?",
+          "Como a leitura de Hebreus 8 orienta o serviço cristão sem exigir que se reconstruam os utensílios históricos?"
+        ],
+        "exercise": "Separe os versículos 10–22, 23–30 e 31–40 em uma tabela de três móveis: materiais, função explícita e uma atitude de serviço que você pode aplicar, distinguindo aplicação de significado original.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor volta a falar diretamente a Moisés.",
+            "interpretation": "A iniciativa das instruções cultuais pertence ao Deus que acabara de ratificar a aliança com Israel.",
+            "limit": "Não presumir que toda ideia religiosa pessoal seja revelação divina."
+          },
+          {
+            "verse": 2,
+            "observation": "A oferta deve ser recebida dos israelitas dispostos a contribuir de coração.",
+            "interpretation": "O chamado ao compartilhamento de bens distingue a generosidade desejada de uma mera extração por obrigação.",
+            "limit": "Não coagir ninguém a contribuir nem explorar sua vulnerabilidade econômica."
+          },
+          {
+            "verse": 3,
+            "observation": "Ouro, prata e bronze figuram entre os materiais solicitados.",
+            "interpretation": "O valor e a diversidade dos materiais correspondem à obra coletiva específica descrita nas instruções seguintes.",
+            "limit": "Não tomar a riqueza de objetos como medida de santidade."
+          },
+          {
+            "verse": 4,
+            "observation": "Fios coloridos, linho fino e pelos de cabra integram a lista.",
+            "interpretation": "A variedade de fibras e cores prepara o trabalho têxtil necessário para a estrutura e suas funções cultuais.",
+            "limit": "Não inventar significado espiritual obrigatório para cada cor."
+          },
+          {
+            "verse": 5,
+            "observation": "Peles, couro e madeira de acácia também são solicitados.",
+            "interpretation": "A lista combina materiais diversos para a construção de um santuário que acompanhará o povo na peregrinação.",
+            "limit": "Não determinar com certeza a espécie do couro a partir desta tradução."
+          },
+          {
+            "verse": 6,
+            "observation": "O azeite, as especiarias do óleo da unção e o incenso têm destinações diferentes.",
+            "interpretation": "A instrução contempla tanto a construção quanto o funcionamento posterior do espaço de culto.",
+            "limit": "Não atribuir poderes sobrenaturais intrínsecos a óleos ou aromas."
+          },
+          {
+            "verse": 7,
+            "observation": "As pedras preciosas destinam-se a peças do vestuário sacerdotal.",
+            "interpretation": "O planejamento inclui instrumentos que servirão às funções sacerdotais da comunidade.",
+            "limit": "Não transferir ao vestuário de ministros atuais a autoridade desse sacerdócio."
+          },
+          {
+            "verse": 8,
+            "observation": "A finalidade expressa da construção é Deus morar no meio de Israel.",
+            "interpretation": "A presença do Senhor é o eixo do santuário: não é o edifício que força Deus a habitar, mas ele quem toma essa iniciativa.",
+            "limit": "Não limitar a presença divina a uma construção ou instituição."
+          },
+          {
+            "verse": 9,
+            "observation": "Deus promete mostrar o modelo da estrutura e de seus utensílios.",
+            "interpretation": "A execução deve corresponder à instrução recebida, subordinando a criatividade humana ao propósito revelado.",
+            "limit": "Não usar este texto para impor um estilo arquitetônico às igrejas."
+          },
+          {
+            "verse": 10,
+            "observation": "A arca de madeira de acácia recebe dimensões especificadas na instrução.",
+            "interpretation": "O objeto central da aliança é descrito como uma peça concreta, sujeita a medidas e trabalho artesanal.",
+            "limit": "Não fazer das dimensões um código oculto para prever acontecimentos."
+          },
+          {
+            "verse": 11,
+            "observation": "A arca deve ser revestida de ouro dentro e fora e receber uma moldura.",
+            "interpretation": "O acabamento cuidadoso integra a dignidade da peça destinada a guardar o testemunho da aliança.",
+            "limit": "Não concluir que materiais caros produzam por si mesmos presença divina."
+          },
+          {
+            "verse": 12,
+            "observation": "Quatro argolas devem ser distribuídas pelos cantos, duas de cada lado.",
+            "interpretation": "A disposição prepara um modo ordenado de sustentar a arca durante seus deslocamentos.",
+            "limit": "Não atribuir sentido místico ao número de argolas."
+          },
+          {
+            "verse": 13,
+            "observation": "As varas combinam madeira de acácia e revestimento de ouro.",
+            "interpretation": "Os suportes recebem materiais compatíveis com a arca, integrando utilidade prática e cuidado artesanal.",
+            "limit": "Não supor que madeira ou ouro possuam propriedades espirituais automáticas."
+          },
+          {
+            "verse": 14,
+            "observation": "As varas serão inseridas nas argolas para carregar a arca.",
+            "interpretation": "A mobilidade prevista mostra que a peça é destinada a acompanhar a comunidade em caminho.",
+            "limit": "Não reproduzir a arca como amuleto de proteção nas viagens."
+          },
+          {
+            "verse": 15,
+            "observation": "As varas devem permanecer nas argolas sem ser retiradas.",
+            "interpretation": "O modo de transporte faz parte permanente da preparação do objeto, não de uma decisão improvisada.",
+            "limit": "Não transformar a regra da arca em norma universal sobre objetos religiosos."
+          },
+          {
+            "verse": 16,
+            "observation": "A arca guardará as tábuas da aliança, testemunho da Lei que Deus concede.",
+            "interpretation": "A palavra ocupa o centro da relação de Israel com seu Deus, unindo presença e responsabilidade da aliança.",
+            "limit": "Não confundir o recipiente com a autoridade da palavra que nele será guardada."
+          },
+          {
+            "verse": 17,
+            "observation": "A tampa será fabricada em ouro puro nas dimensões especificadas.",
+            "interpretation": "Ela prepara a cobertura da arca e o local da manifestação anunciada adiante, sob ordem divina.",
+            "limit": "Não derivar doutrinas da diferença das medidas arredondadas da tradução."
+          },
+          {
+            "verse": 18,
+            "observation": "Dois querubins de ouro batido ocuparão as extremidades da tampa.",
+            "interpretation": "As figuras fazem parte da composição prescrita para o lugar da manifestação da glória divina.",
+            "limit": "Não supor que sejam imagens do próprio Deus nem objetos de adoração."
+          },
+          {
+            "verse": 19,
+            "observation": "A tampa e as figuras devem formar uma peça integrada.",
+            "interpretation": "A unidade artesanal integra os querubins à cobertura, subordinando as imagens ao conjunto descrito.",
+            "limit": "Não alegorizar cada detalhe como se fosse uma profecia explícita."
+          },
+          {
+            "verse": 20,
+            "observation": "Os querubins têm asas elevadas sobre a tampa e rostos voltados para ela.",
+            "interpretation": "Sua posição direciona a atenção ao espaço onde Deus anunciará seu encontro com Moisés.",
+            "limit": "Não criar um ritual de invocação dos querubins a partir da disposição."
+          },
+          {
+            "verse": 21,
+            "observation": "A tampa fica sobre a arca, e as tábuas da aliança ficam em seu interior.",
+            "interpretation": "A montagem associa a cobertura ao testemunho dado pelo próprio Senhor, que não deve ser deslocado do centro do pacto.",
+            "limit": "Não identificar a tampa com uma divindade nem tratá-la como fonte autônoma da graça."
+          },
+          {
+            "verse": 22,
+            "observation": "Deus promete apresentar-se a Moisés acima da tampa, entre os querubins, para comunicar seus mandamentos.",
+            "interpretation": "A promessa de encontro une comunhão e palavra: é Deus quem fala e determina o conteúdo da instrução a Israel.",
+            "limit": "Não presumir que reproduzir objetos garanta ouvir uma mensagem divina."
+          },
+          {
+            "verse": 23,
+            "observation": "A mesa de acácia tem dimensões fixadas na instrução.",
+            "interpretation": "Depois da arca, outro móvel recebe uma descrição funcional, preparando seu uso na presença do Senhor.",
+            "limit": "Não fazer da medida da mesa uma fórmula de prosperidade."
+          },
+          {
+            "verse": 24,
+            "observation": "O revestimento da mesa é de ouro puro, com moldura de ouro.",
+            "interpretation": "A mesa é construída com atenção ao serviço para o qual foi destinada no santuário.",
+            "limit": "Não inferir que a adoração dos pobres seja menos digna."
+          },
+          {
+            "verse": 25,
+            "observation": "Um friso de quatro dedos e sua moldura completam a mesa.",
+            "interpretation": "O detalhe demonstra que a forma do objeto inclui bordas e acabamentos próprios de seu desenho.",
+            "limit": "Não buscar ensinamento esotérico no número de dedos."
+          },
+          {
+            "verse": 26,
+            "observation": "As quatro argolas ficam distribuídas nos quatro cantos da mesa.",
+            "interpretation": "A construção já considera como o móvel será transportado no contexto da caminhada do povo.",
+            "limit": "Não fixar uma regra de mobiliário sagrado para a comunidade cristã."
+          },
+          {
+            "verse": 27,
+            "observation": "As argolas ficam próximas ao friso para sustentar as varas.",
+            "interpretation": "A posição prevista possui finalidade funcional, explicitamente relacionada ao transporte da mesa.",
+            "limit": "Não eliminar o sentido prático do texto em favor de simbolismos arbitrários."
+          },
+          {
+            "verse": 28,
+            "observation": "Varas de madeira revestidas de ouro servirão para carregar a mesa.",
+            "interpretation": "O desenho móvel do santuário é reafirmado mediante o conjunto de suportes preparados para essa finalidade.",
+            "limit": "Não atribuir bênção especial a utensílios semelhantes hoje."
+          },
+          {
+            "verse": 29,
+            "observation": "Pratos, talheres, vasilhas de incenso e jarras sacrificiais serão de ouro puro.",
+            "interpretation": "Cada recipiente se relaciona a um aspecto distinto do serviço cultual, previsto antes da utilização.",
+            "limit": "Não transportar o aparato sacrificial da antiga aliança como obrigação cristã."
+          },
+          {
+            "verse": 30,
+            "observation": "Os pães da Presença devem ficar continuamente sobre a mesa diante do Senhor.",
+            "interpretation": "Sua permanência expressa a continuidade do serviço comunitário perante Deus, regulamentado mais adiante em Levítico 24.",
+            "limit": "Não identificar automaticamente esses pães com a Ceia do Senhor."
+          },
+          {
+            "verse": 31,
+            "observation": "O candelabro, sua haste, base e adornos formarão uma peça de ouro puro.",
+            "interpretation": "A instrução inaugura a descrição de uma fonte de iluminação que reúne função e unidade artística.",
+            "limit": "Não equiparar o candelabro a uma imagem que deva receber culto."
+          },
+          {
+            "verse": 32,
+            "observation": "Seis braços saem simetricamente dos dois lados da haste central.",
+            "interpretation": "A organização dos braços prepara a estrutura que sustentará o conjunto de lâmpadas mencionado adiante.",
+            "limit": "Não impor uma numerologia dos seis braços ao texto."
+          },
+          {
+            "verse": 33,
+            "observation": "Cada braço possui taças em forma de flor de amêndoa e outros adornos.",
+            "interpretation": "O desenho vegetal é parte explícita do trabalho artesanal; a repetição assegura unidade visual entre os braços.",
+            "limit": "Não atribuir uma doutrina diferente a cada flor ou botão."
+          },
+          {
+            "verse": 34,
+            "observation": "A haste central distingue-se por quatro taças com botões e flores.",
+            "interpretation": "O desenho da parte central possui identidade dentro do conjunto harmonioso, sem deixar de compartilhar o mesmo motivo floral.",
+            "limit": "Não fazer da assimetria numérica uma chave secreta de interpretação."
+          },
+          {
+            "verse": 35,
+            "observation": "Botões e flores aparecem nas junções e acima e abaixo dos braços.",
+            "interpretation": "A decoração se articula com os pontos de conexão, dando acabamento ao conjunto projetado.",
+            "limit": "Não construir uma cosmologia a partir da quantidade de adornos."
+          },
+          {
+            "verse": 36,
+            "observation": "Braços e botões formam com o candelabro uma única peça batida.",
+            "interpretation": "A repetição da unidade da peça destaca a precisão da execução, não uma montagem ao acaso.",
+            "limit": "Não afirmar que um método artesanal seja superior em santidade a outros."
+          },
+          {
+            "verse": 37,
+            "observation": "Sete lâmpadas devem ser colocadas para iluminar a frente do candelabro.",
+            "interpretation": "A função do conjunto é declarada pelo próprio texto: produzir luz no espaço de serviço cultual.",
+            "limit": "Não identificar as lâmpadas com sete entidades espirituais sem apoio textual."
+          },
+          {
+            "verse": 38,
+            "observation": "Os instrumentos de cuidado das lâmpadas devem ser feitos de ouro puro.",
+            "interpretation": "O serviço exige não só o objeto principal, mas ferramentas que permitem sua manutenção adequada.",
+            "limit": "Não confundir cuidado com objetos e pureza do coração."
+          },
+          {
+            "verse": 39,
+            "observation": "A quantidade aproximada de ouro abrange o candelabro e suas peças.",
+            "interpretation": "O planejamento especifica recursos para a obra completa, relacionando a oferta inicial a uma finalidade definida.",
+            "limit": "Não usar a quantidade antiga para exigir um valor de doação hoje."
+          },
+          {
+            "verse": 40,
+            "observation": "A última advertência retoma o modelo mostrado no monte.",
+            "interpretation": "O fechamento liga a execução dos utensílios ao padrão revelado, confirmando a autoridade da instrução sobre o culto.",
+            "limit": "Não equiparar preferências pessoais de arquitetura à ordem do Sinai."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 2,
+    "chapter_number": 26,
+    "study": {
+      "literary_context": {
+        "author": "Êxodo integra o Pentateuco tradicionalmente associado a Moisés. As instruções são apresentadas como palavras dadas pelo Senhor a Moisés no monte.",
+        "audience": "Israel, povo libertado do Egito e chamado à aliança; os leitores cristãos recebem o relato canônico respeitando sua destinação histórica.",
+        "genre": "Instruções de construção e organização do santuário móvel, em linguagem técnica e cultual.",
+        "setting": "Após a ratificação da aliança no Sinai e as instruções sobre os utensílios em Êxodo 25, o Senhor orienta como será construída e organizada a tenda de sua morada."
+      },
+      "exegesis": {
+        "structure": "1–6: cortinas de linho; 7–14: cobertura da tenda; 15–25: armações e bases; 26–30: travessões e modelo; 31–35: véu e compartimentos; 36–37: cortina da entrada.",
+        "terms": [
+          {
+            "term": "Tabernáculo",
+            "explanation": "Santuário móvel, lugar da morada de Deus entre Israel, conforme a finalidade explicitada no capítulo anterior."
+          },
+          {
+            "term": "Querubins",
+            "explanation": "Figuras celestiais representadas artisticamente nas cortinas internas e no véu. O texto não exige que sejam veneradas."
+          },
+          {
+            "term": "Véu",
+            "explanation": "Cortina interna que separa os dois espaços sagrados; não se confunde com a cortina da entrada da tenda."
+          },
+          {
+            "term": "Lugar Santíssimo",
+            "explanation": "Compartimento interno onde a arca e sua tampa são colocadas. A ONBV registra também a expressão Santo dos Santos."
+          }
+        ]
+      },
+      "theology": "O Deus que libertou Israel deseja habitar no meio do povo e determina a forma do santuário. Sua presença é dádiva graciosa; as instruções convocam Israel à obediência concreta, sem reduzir a santidade à ornamentação. O véu demarca a distinção entre espaços de culto da antiga aliança. Hebreus reconhece esse arranjo e anuncia o acesso a Deus aberto pelo sangue e pelo corpo de Jesus. Na perspectiva pentecostal arminiana, a aproximação é possível pela graça de Cristo, recebida com fé sincera e perseverante, e não pela fabricação de objetos sagrados. O Espírito conduz à reverência e à vida santa; a igreja não precisa reproduzir a arquitetura do Sinai. A leitura cristológica não cancela a significação histórica do tabernáculo para Israel.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 25,
+          "start": 8,
+          "end": 9,
+          "explanation": "A finalidade do santuário é a morada divina no meio de Israel; o modelo dado pelo Senhor antecede as instruções detalhadas de montagem."
+        },
+        {
+          "book_id": 2,
+          "chapter": 36,
+          "start": 8,
+          "end": 13,
+          "explanation": "A execução posterior retoma os materiais, dimensões, laços e prendedores do primeiro conjunto de cortinas, mostrando a correspondência entre instrução e trabalho."
+        },
+        {
+          "book_id": 58,
+          "chapter": 9,
+          "start": 1,
+          "end": 5,
+          "explanation": "Hebreus recorda as normas da primeira aliança, os dois compartimentos, a cortina e os utensílios no desenvolvimento de seu argumento sobre a mediação."
+        },
+        {
+          "book_id": 58,
+          "chapter": 10,
+          "start": 19,
+          "end": 22,
+          "explanation": "O acesso ao Santo dos Santos é apresentado em relação ao sangue de Jesus e ao caminho aberto por seu corpo, convocando o leitor à aproximação com fé sincera."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: o comentário de contexto antigo pode auxiliar no estudo dos tecidos, técnicas artesanais e espaços de culto, sem converter reconstruções em certezas."
+        }
+      ],
+      "reflection": "Ao lermos um capítulo cheio de medidas e materiais, somos tentados a ignorá-lo ou a procurar códigos ocultos. A narrativa nos convida antes a perceber a intenção de Deus em estar com o povo e a seriedade com que Israel recebe suas orientações. A beleza do trabalho e a organização servem ao culto; não substituem a confiança no Senhor.",
+      "tension": "Como acolher a linguagem de proximidade da morada divina e a linguagem de limite presente no véu? Como compreender a leitura de Hebreus sem inventar correspondências simbólicas para cada cor, medida ou peça?",
+      "learning": "O santuário é organizado conforme a palavra do Senhor em favor da comunhão de Israel com Deus. A leitura cristã identifica em Cristo o fundamento da aproximação a Deus e não exige recuperar os materiais ou limites arquitetônicos da antiga aliança.",
+      "applications": [
+        "Organize seu tempo e sua atenção para a oração, reconhecendo que o acesso depende da graça de Cristo, não da decoração do lugar.",
+        "Valorize o trabalho cuidadoso e discreto de quem serve na comunidade, evitando medir sua fé pelo custo dos objetos ou pela visibilidade de seu serviço.",
+        "Ao estudar passagens simbólicas, procure primeiro os elementos que o próprio texto identifica e as conexões explicitadas no Novo Testamento."
+      ],
+      "prayer": "Senhor, obrigado porque desejas comunhão conosco. Ensina-nos a ouvir tua palavra com diligência e a nos aproximarmos pela fé em Jesus, com reverência e liberdade. Que o Espírito Santo nos livre da ostentação e nos conduza ao serviço humilde. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:26",
+        "edition": "ONBV",
+        "thesis": "O Senhor estabelece o modelo de sua morada entre Israel, ordenando materiais, estrutura e espaços de aproximação em harmonia com a aliança.",
+        "summary": "As primeiras instruções organizam cortinas internas de linho com querubins e seus prendedores de ouro. A cobertura de pelos de cabra recebe dimensões e junções próprias, além de camadas de peles. Armações de acácia, bases de prata e travessões compõem a estrutura que deve seguir o modelo mostrado no monte. O véu interno separa os lugares Santo e Santíssimo, enquanto a disposição dos utensílios e a cortina da entrada completam a organização da tenda.",
+        "reading_method": "Leia Êxodo 26 depois de Êxodo 25:8–9. Distinga as camadas de tecido do suporte de madeira, o véu interno da cortina da entrada, e a disposição dos utensílios; só então observe a conexão expressa em Hebreus.",
+        "movements": [
+          {
+            "title": "Cortinas internas",
+            "start": 1,
+            "end": 6,
+            "explanation": "Dez cortinas cuidadosamente trabalhadas são agrupadas e unidas para formar um conjunto."
+          },
+          {
+            "title": "Coberturas externas",
+            "start": 7,
+            "end": 14,
+            "explanation": "A cobertura de pelos de cabra e as camadas de peles envolvem a estrutura interna com instruções próprias."
+          },
+          {
+            "title": "Armações e bases",
+            "start": 15,
+            "end": 25,
+            "explanation": "Madeira de acácia e bases de prata são organizadas pelos lados e cantos da tenda."
+          },
+          {
+            "title": "Travessões e padrão",
+            "start": 26,
+            "end": 30,
+            "explanation": "Os elementos transversais ligam a estrutura, que deve ser montada segundo o modelo revelado a Moisés."
+          },
+          {
+            "title": "Véu e lugares sagrados",
+            "start": 31,
+            "end": 35,
+            "explanation": "O véu separa dois compartimentos e orienta a posição da arca, da mesa e do candelabro."
+          },
+          {
+            "title": "Entrada da tenda",
+            "start": 36,
+            "end": 37,
+            "explanation": "A entrada recebe cortina bordada, colunas revestidas de ouro e bases de bronze."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 6,
+            "insight": "O narrador destaca que os dois conjuntos de cortinas unidos se tornam um só."
+          },
+          {
+            "verse": 14,
+            "insight": "A ONBV registra incerteza sobre o tipo de pele da camada externa, indicando possível origem marinha."
+          },
+          {
+            "verse": 30,
+            "insight": "A autoridade do modelo é atribuída à palavra divina comunicada no monte."
+          },
+          {
+            "verse": 33,
+            "insight": "A função do véu é definida expressamente: separar os dois compartimentos sagrados."
+          },
+          {
+            "verse": 35,
+            "insight": "O texto distingue as posições da mesa e do candelabro fora do véu interno."
+          }
+        ],
+        "biblical_theology": "Êxodo 25 apresenta o propósito do santuário, Êxodo 26 organiza a tenda e Êxodo 36 narra a execução. Hebreus relembra a distinção dos compartimentos da primeira aliança antes de anunciar a aproximação aberta por Jesus. A santidade de Deus continua séria, mas os cristãos recebem acesso pela obra do mediador, respondendo em fé sustentada pelo Espírito, e não pela reconstrução do santuário.",
+        "doctrines": [
+          {
+            "title": "Presença divina",
+            "verse": 6,
+            "teaching": "A tenda unificada serve à finalidade anteriormente anunciada de habitação divina entre o povo da aliança.",
+            "limit": "Não confinar a essência do Senhor a uma estrutura material."
+          },
+          {
+            "title": "Palavra e obediência",
+            "verse": 30,
+            "teaching": "A resposta de Israel ao Deus libertador inclui seguir as orientações específicas que ele comunica por Moisés.",
+            "limit": "Não identificar preferências arquitetônicas atuais com mandamentos revelados."
+          },
+          {
+            "title": "Santidade e mediação",
+            "verse": 33,
+            "teaching": "O véu exprime a separação cultual instituída no santuário; Hebreus desenvolve a imagem em relação à mediação de Cristo.",
+            "limit": "Não fazer de objetos ou autoridades humanas mediadores salvadores."
+          }
+        ],
+        "interpretive_care": "O capítulo não explica um código espiritual secreto para os números, materiais ou cores. As dimensões na ONBV são conversões aproximadas de medidas antigas; não trate reconstruções modernas como fotografias do original. A descrição de peles contém incerteza lexical, preservada na nota da tradução. O véu interno e a cortina da entrada exercem funções distintas. As normas são destinadas a Israel na antiga aliança; sua leitura em Cristo não autoriza desprezar judeus ou impor edifícios e ornamentos à igreja.",
+        "questions": [
+          "O que a união das várias peças ensina sobre a finalidade concreta do trabalho de construção, sem transformá-las em símbolos arbitrários?",
+          "Por que é importante distinguir a cortina da entrada do véu interno e reconhecer o significado histórico de cada um?",
+          "Como as palavras de Hebreus sobre a aproximação de Deus esclarecem a diferença entre o santuário do Sinai e o acesso cristão pela fé?"
+        ],
+        "exercise": "Trace um desenho simples, sem pretensão de reconstrução exata, com os dois compartimentos, o véu, a entrada e os utensílios mencionados nos versos 33–37. Depois leia Hebreus 10:19–22 e identifique a base explícita do acesso a Deus.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Dez cortinas de linho trançado recebem fios coloridos e desenhos de querubins.",
+            "interpretation": "A montagem começa com um tecido elaborado para o espaço interno da tenda, valorizando habilidade artística a serviço do culto.",
+            "limit": "Não atribuir poder espiritual às cores ou imagens."
+          },
+          {
+            "verse": 2,
+            "observation": "Cada cortina possui dimensões iguais, expressas pela ONBV em metros.",
+            "interpretation": "A uniformidade facilita a composição dos conjuntos; a nota da tradução informa as medidas antigas em côvados, com conversão aproximada.",
+            "limit": "Não tratar equivalência métrica como precisão arqueológica absoluta."
+          },
+          {
+            "verse": 3,
+            "observation": "As dez cortinas se distribuem em dois conjuntos de cinco peças unidas.",
+            "interpretation": "A divisão organiza a fabricação de grandes superfícies a partir de unidades menores que podem ser conectadas.",
+            "limit": "Não transformar o número cinco em código de graça."
+          },
+          {
+            "verse": 4,
+            "observation": "Laços azuis serão colocados nas bordas externas correspondentes dos dois conjuntos.",
+            "interpretation": "As bordas recebem elementos de conexão para permitir que os dois painéis de tecido se encontrem.",
+            "limit": "Não tomar a cor dos laços como amuleto."
+          },
+          {
+            "verse": 5,
+            "observation": "Cinquenta laços em cada borda devem ficar contrapostos.",
+            "interpretation": "A correspondência das fixações explicita a necessidade de alinhamento entre as duas partes da cortina interna.",
+            "limit": "Não inferir calendário profético a partir de cinquenta."
+          },
+          {
+            "verse": 6,
+            "observation": "Prendedores de ouro unem os conjuntos para formar uma peça única.",
+            "interpretation": "O texto explicita o resultado pretendido da montagem: os vários elementos de tecido passam a constituir uma superfície integrada.",
+            "limit": "Não confundir unidade material com fusão entre Deus e a criação."
+          },
+          {
+            "verse": 7,
+            "observation": "Onze cortinas de pelos de cabra compõem a cobertura.",
+            "interpretation": "A instrução distingue a cobertura do tecido interno de linho, atribuindo-lhe material e quantidade específicos.",
+            "limit": "Não transformar pelo de cabra em símbolo moral do pecado."
+          },
+          {
+            "verse": 8,
+            "observation": "A cobertura recebe dimensões uniformes maiores em comprimento que as cortinas internas.",
+            "interpretation": "A largura permanece a mesma, mas o comprimento maior contribui para envolver lateralmente a tenda, conforme os versos seguintes.",
+            "limit": "Não converter medidas em regra para edifícios atuais."
+          },
+          {
+            "verse": 9,
+            "observation": "Cinco cortinas são ligadas em um conjunto e seis no outro; a sexta fica dobrada à frente.",
+            "interpretation": "A divisão desigual da camada de cobertura explica a sobra destinada à configuração frontal da tenda.",
+            "limit": "Não alegorizar a diferença entre cinco e seis."
+          },
+          {
+            "verse": 10,
+            "observation": "Cada borda correspondente da cobertura recebe cinquenta laços.",
+            "interpretation": "A técnica de ligação das peças repete a lógica anterior, agora aplicada ao tecido de pelos de cabra.",
+            "limit": "Não confundir estes laços com os do tecido interno."
+          },
+          {
+            "verse": 11,
+            "observation": "Prendedores de bronze ligam os dois conjuntos da cobertura.",
+            "interpretation": "O bronze, em contraste com o ouro dos prendedores internos, caracteriza a conexão desta segunda camada.",
+            "limit": "Não deduzir uma escala universal de valor espiritual dos metais."
+          },
+          {
+            "verse": 12,
+            "observation": "A parte excedente do que a ONBV aqui chama de cortinas internas fica pendurada nos fundos.",
+            "interpretation": "A instrução destina a sobra de tecido ao fechamento posterior, em continuidade com as medidas maiores da cobertura.",
+            "limit": "Não fixar uma reconstrução além dos dados narrados."
+          },
+          {
+            "verse": 13,
+            "observation": "Sobras laterais de quarenta e cinco centímetros, chamadas de cortinas internas na ONBV, cobrem os dois lados.",
+            "interpretation": "O verso explicita a utilidade da extensão adicional, favorecendo a cobertura das laterais da tenda.",
+            "limit": "Não impor medidas do antigo santuário a igrejas."
+          },
+          {
+            "verse": 14,
+            "observation": "Uma camada de peles de carneiro vermelhas e outra de peles finas ficam sobre a cobertura.",
+            "interpretation": "O conjunto de camadas completa a proteção externa; a nota da ONBV apresenta como provável, não certa, a origem marinha das últimas peles.",
+            "limit": "Não afirmar com certeza a espécie animal."
+          },
+          {
+            "verse": 15,
+            "observation": "Armações verticais serão confeccionadas com madeira de acácia.",
+            "interpretation": "A descrição passa do revestimento têxtil para os suportes estruturais da morada móvel de Israel.",
+            "limit": "Não declarar sagrado todo objeto dessa madeira."
+          },
+          {
+            "verse": 16,
+            "observation": "As armações possuem dimensões especificadas na tradução em metros e centímetros.",
+            "interpretation": "A medida estabelece o padrão das unidades verticais que se repetem nas paredes da tenda.",
+            "limit": "Não tomar medidas convertidas como códigos numerológicos."
+          },
+          {
+            "verse": 17,
+            "observation": "Cada armação recebe dois encaixes paralelos para sua ligação.",
+            "interpretation": "Os encaixes indicam que a estrutura de madeira depende de peças ajustadas entre si, não de unidades isoladas.",
+            "limit": "Não inventar mecanismo que o texto não descreve."
+          },
+          {
+            "verse": 18,
+            "observation": "Vinte armações compõem a lateral sul do tabernáculo.",
+            "interpretation": "A orientação cardinal organiza a distribuição das unidades de suporte em uma das paredes longitudinais.",
+            "limit": "Não atribuir superioridade religiosa ao sul."
+          },
+          {
+            "verse": 19,
+            "observation": "Duas bases de prata sustentam cada armação, uma sob cada encaixe.",
+            "interpretation": "A sustentação inferior é prevista de modo regular para as duas conexões de cada unidade de madeira.",
+            "limit": "Não inferir que prata produz proteção sobrenatural."
+          },
+          {
+            "verse": 20,
+            "observation": "O lado norte recebe vinte armações, como o sul.",
+            "interpretation": "A repetição estabelece correspondência entre os lados longitudinais da estrutura, garantindo a continuidade do padrão.",
+            "limit": "Não atribuir significado oculto ao número vinte."
+          },
+          {
+            "verse": 21,
+            "observation": "Quarenta bases de prata correspondem às vinte armações do norte.",
+            "interpretation": "A quantidade total resulta da proporção de duas bases por armação já explicitada nas orientações anteriores.",
+            "limit": "Não transformar essa contagem em exigência de oferta."
+          },
+          {
+            "verse": 22,
+            "observation": "Seis armações são destinadas à parede posterior, a oeste.",
+            "interpretation": "A parede de fundo recebe distribuição distinta das laterais, conforme sua posição na configuração da tenda.",
+            "limit": "Não atribuir ao oeste um valor místico independente."
+          },
+          {
+            "verse": 23,
+            "observation": "Mais duas armações são reservadas aos cantos posteriores.",
+            "interpretation": "O projeto contempla os encontros das paredes, distinguindo as peças de canto das seis da parte posterior.",
+            "limit": "Não inventar pormenores de encaixe não informados."
+          },
+          {
+            "verse": 24,
+            "observation": "Armações duplas dos cantos são ligadas em cima pela primeira argola.",
+            "interpretation": "O tratamento particular dos cantos indica que a junção entre os lados exige arranjo próprio de união.",
+            "limit": "Não forçar uma única interpretação gráfica da técnica."
+          },
+          {
+            "verse": 25,
+            "observation": "A parede posterior tem oito armações e dezesseis bases de prata.",
+            "interpretation": "O verso consolida a contagem anterior e mantém a relação de duas bases sob cada unidade de suporte.",
+            "limit": "Não deduzir promessas espirituais da soma."
+          },
+          {
+            "verse": 26,
+            "observation": "Cinco travessões de acácia são previstos para um lado da tenda.",
+            "interpretation": "As instruções acrescentam elementos horizontais que conectam as armações verticais ao longo das paredes.",
+            "limit": "Não converter os travessões em cargos eclesiásticos."
+          },
+          {
+            "verse": 27,
+            "observation": "O outro lado e o fundo recebem também cinco travessões cada.",
+            "interpretation": "A distribuição abrange as três paredes com elementos transversais próprios, unindo suas respectivas armações.",
+            "limit": "Não atribuir significado secreto às três séries."
+          },
+          {
+            "verse": 28,
+            "observation": "O travessão central se estende a meia altura de uma extremidade à outra.",
+            "interpretation": "Este elemento contínuo reforça a ligação longitudinal do conjunto de armações, distinguindo sua posição dos demais.",
+            "limit": "Não inventar detalhes das outras travessas."
+          },
+          {
+            "verse": 29,
+            "observation": "Armações e travessões recebem revestimento de ouro; as argolas também são de ouro.",
+            "interpretation": "O acabamento e as argolas integram o desenho da estrutura, em que valor material e função de ligação coexistem.",
+            "limit": "Não equiparar riqueza material à presença divina."
+          },
+          {
+            "verse": 30,
+            "observation": "Moisés deve montar a tenda segundo o modelo mostrado no monte.",
+            "interpretation": "A ordem situa as decisões técnicas no contexto da revelação divina do Sinai, reafirmando o critério estabelecido em Êxodo 25.",
+            "limit": "Não reivindicar autoridade divina para projetos arquitetônicos pessoais."
+          },
+          {
+            "verse": 31,
+            "observation": "Um véu de linho e fios coloridos recebe bordados de querubins.",
+            "interpretation": "O trabalho artístico retoma elementos das cortinas internas, agora numa peça que exercerá função espacial própria.",
+            "limit": "Não pressupor significados individuais das cores."
+          },
+          {
+            "verse": 32,
+            "observation": "Quatro colunas de acácia revestidas de ouro sustentam o véu, sobre bases de prata.",
+            "interpretation": "A cortina interna tem suporte próprio com prendedores e bases correspondentes, distintos da estrutura da entrada.",
+            "limit": "Não transformar as quatro colunas em lista de virtudes."
+          },
+          {
+            "verse": 33,
+            "observation": "O véu delimita o Lugar Santo e o Santíssimo; a arca fica atrás dele.",
+            "interpretation": "O texto define diretamente a função cultual do véu e a posição da arca no compartimento reservado da aliança.",
+            "limit": "Não usar a separação antiga para negar acesso a Deus em Cristo."
+          },
+          {
+            "verse": 34,
+            "observation": "A tampa é colocada sobre a arca no Lugar Santíssimo.",
+            "interpretation": "A localização final da peça retoma as instruções do capítulo anterior para a arca e sua cobertura.",
+            "limit": "Não confundir essa tampa com o próprio véu."
+          },
+          {
+            "verse": 35,
+            "observation": "Mesa e candelabro ficam fora do véu interno, respectivamente ao norte e ao sul.",
+            "interpretation": "A disposição face a face dos utensílios distingue seu lugar de serviço do compartimento que guarda a arca.",
+            "limit": "Não prescrever a mesma orientação cardinal para todo culto."
+          },
+          {
+            "verse": 36,
+            "observation": "A entrada recebe uma cortina bordada de linho e fios coloridos.",
+            "interpretation": "O acesso externo à tenda é organizado por uma peça têxtil distinta do véu que divide seu interior.",
+            "limit": "Não igualar entrada e Lugar Santíssimo."
+          },
+          {
+            "verse": 37,
+            "observation": "Cinco colunas revestidas de ouro sustentam a cortina da entrada, sobre bases de bronze.",
+            "interpretation": "A descrição conclui a montagem distinguindo as bases de bronze da entrada das bases de prata do suporte do véu.",
+            "limit": "Não reduzir o culto cristão ao valor de seus materiais."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 40,
+    "study": {
+      "literary_context": {
+        "author": "O título associa este salmo a Davi e prevê seu uso musical.",
+        "audience": "Israel recebe a experiência pessoal de livramento como testemunho público e oração comunitária.",
+        "genre": "Salmo de gratidão e súplica individual.",
+        "setting": "Não sabemos qual crise específica motivou o poema, que passa da memória do socorro a uma necessidade renovada."
+      },
+      "exegesis": {
+        "structure": "1–5: Memória do socorro; 6–10: Vontade e testemunho; 11–17: Nova súplica",
+        "terms": [
+          {
+            "term": "Poço e rocha",
+            "explanation": "Imagens contrastantes de desamparo e firmeza que expressam a ação libertadora de Deus."
+          },
+          {
+            "term": "Ouvidos preparados",
+            "explanation": "Imagem de disposição em ouvir e obedecer, superior ao ritual sem a entrega do coração."
+          },
+          {
+            "term": "Livro",
+            "explanation": "Referência ao testemunho escrito da vontade divina, sem identificar precisamente o documento neste contexto."
+          }
+        ]
+      },
+      "theology": "A iniciativa misericordiosa do Senhor sustenta a confiança, que responde com obediência e testemunho. O movimento do poema da gratidão ao lamento mostra que a fidelidade de Deus não depende de uma experiência contínua de triunfo. Hebreus lê a disposição de cumprir a vontade divina em relação à entrega de Cristo, sem negar o sentido original do salmo para Israel.",
+      "connections": [
+        {
+          "book_id": 9,
+          "chapter": 15,
+          "start": 22,
+          "end": 23,
+          "explanation": "Samuel confronta a substituição da obediência por ofertas religiosas no episódio de Saul."
+        },
+        {
+          "book_id": 19,
+          "chapter": 69,
+          "start": 29,
+          "end": 33,
+          "explanation": "O sofrimento e o compromisso de louvar se associam à prioridade da gratidão sobre ofertas de animais."
+        },
+        {
+          "book_id": 58,
+          "chapter": 10,
+          "start": 5,
+          "end": 10,
+          "explanation": "Hebreus emprega a forma grega do salmo, que menciona um corpo preparado, para interpretar a entrega única de Cristo."
+        },
+        {
+          "book_id": 19,
+          "chapter": 70,
+          "start": 1,
+          "end": 5,
+          "explanation": "A súplica final reúne motivos e palavras também presentes em Salmo 70, com pedido de socorro urgente."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o contexto literário e histórico da passagem."
+        }
+      ],
+      "reflection": "A memória da ajuda anterior pode sustentar a oração presente sem obrigar o fiel a esconder novas dificuldades.",
+      "tension": "O mesmo orante que canta um livramento reconhece culpa, desânimo e necessidade. Sua experiência não permite reduzir o sofrimento a fracasso espiritual nem transformar cada súplica em promessa de solução imediata.",
+      "learning": "O louvor e a obediência nascem da graça recebida e continuam sendo possíveis em meio à vulnerabilidade.",
+      "applications": [
+        "Recorde uma ajuda recebida e agradeça sem fazer dela uma fórmula para os outros.",
+        "Escolha uma forma concreta de praticar a justiça que você anuncia.",
+        "Apresente a Deus uma dificuldade atual e procure apoio responsável."
+      ],
+      "prayer": "Senhor, fortalece nossa confiança e abre nossos ouvidos à tua vontade. Sustenta quem espera socorro e guia nossa gratidão para uma vida de amor e justiça. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:40",
+        "edition": "ONBV",
+        "thesis": "A memória da libertação conduz à obediência, à proclamação e à renovação da súplica diante do Senhor.",
+        "summary": "O poeta relembra o socorro que o colocou em terreno firme e despertou louvor. Reconhece a grandeza das obras divinas, responde com disposição para obedecer e anuncia publicamente a salvação. Ainda enfrenta dificuldades, culpa e inimigos, por isso pede misericórdia e uma nova intervenção, confessando a própria necessidade.",
+        "reading_method": "Observe a transição de memória agradecida a resposta de obediência e a súplica urgente nos versículos finais.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 5,
+            "title": "Memória do socorro",
+            "explanation": "A experiência de livramento produz segurança, renovação do louvor e convite comunitário à confiança."
+          },
+          {
+            "start": 6,
+            "end": 10,
+            "title": "Vontade e testemunho",
+            "explanation": "A obediência interior ganha prioridade sobre o gesto ritual e se torna proclamação pública da justiça divina."
+          },
+          {
+            "start": 11,
+            "end": 17,
+            "title": "Nova súplica",
+            "explanation": "A lembrança da fidelidade não elimina os problemas presentes; o orante espera misericórdia e proteção."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "As imagens do atoleiro e da rocha expressam uma mudança de condição operada por Deus."
+          },
+          {
+            "verse": 6,
+            "insight": "A ONBV fala de ouvidos dispostos a obedecer, enquanto Hebreus emprega a forma grega com corpo preparado."
+          },
+          {
+            "verse": 12,
+            "insight": "O poema admite a gravidade de problemas e culpas sem apagar a memória do socorro."
+          }
+        ],
+        "biblical_theology": "A tradição de Israel atribui prioridade à obediência sincera sobre o sacrifício isolado. Hebreus 10:5–10 recorre a uma forma textual grega do salmo, aplicando a disposição obediente à oferta corporal de Cristo. Essa leitura cristológica pressupõe a graça de Deus e não transforma a adesão humana em compra de perdão.",
+        "doctrines": [
+          {
+            "title": "Graça e resposta",
+            "verse": 8,
+            "teaching": "A alegria em cumprir a vontade de Deus expressa uma resposta pessoal ao cuidado recebido, com a instrução acolhida interiormente.",
+            "limit": "Não sugere que a obediência compra ou obriga a intervenção divina."
+          },
+          {
+            "title": "Oferta de Cristo",
+            "verse": 6,
+            "teaching": "A entrega voluntária de Cristo é lida em Hebreus como cumprimento definitivo que supera a insuficiência do sacrifício repetido.",
+            "limit": "Não apaga o sentido primeiro do salmo nem despreza a história de Israel."
+          }
+        ],
+        "interpretive_care": "Não transforme as imprecações contra inimigos em autorização de vingança, nem diagnostique toda crise como consequência de pecado. Respeite a diferença textual entre as formas do salmo.",
+        "questions": [
+          "Como a memória de um livramento pode alimentar a confiança presente?",
+          "De que maneira a obediência se distingue do ritual sem compromisso?",
+          "O que aprendemos com a passagem da gratidão a uma nova súplica?"
+        ],
+        "exercise": "Leia os versículos 1–3, 6–10 e 11–17. Escreva uma gratidão, uma resposta prática e um pedido de socorro para hoje.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O orante espera pelo Senhor e relembra a escuta do seu clamor.",
+            "interpretation": "A confiança se apoia no cuidado divino e não na capacidade de controlar o momento da resposta.",
+            "limit": "Não fixa prazo para a resposta de Deus."
+          },
+          {
+            "verse": 2,
+            "observation": "O Senhor o resgata do atoleiro e torna firmes seus passos sobre a rocha.",
+            "interpretation": "A mudança de imagens apresenta o socorro como ação divina que restaura condições para caminhar.",
+            "limit": "Não identifica um acontecimento histórico específico."
+          },
+          {
+            "verse": 3,
+            "observation": "Uma nova canção nasce do livramento e outros são chamados a confiar.",
+            "interpretation": "O bem recebido ganha dimensão comunitária quando o testemunho dirige a atenção ao Senhor.",
+            "limit": "Não exige relato público de experiências íntimas."
+          },
+          {
+            "verse": 4,
+            "observation": "O poeta contrasta a confiança em Deus com a dependência de orgulhosos e mentirosos. A nota ONBV apresenta também a leitura de afastar-se para seguir deuses falsos.",
+            "interpretation": "A confiança inclui discernimento ético acerca de quem orienta nossas escolhas e expectativas.",
+            "limit": "Não condena a ajuda humana responsável."
+          },
+          {
+            "verse": 5,
+            "observation": "O orante reconhece obras e planos divinos numerosos e incomparáveis.",
+            "interpretation": "A impossibilidade de enumerar todos os benefícios expressa gratidão e reconhecimento do limite humano.",
+            "limit": "Não promete entendimento de todos os acontecimentos."
+          },
+          {
+            "verse": 6,
+            "observation": "O texto antepõe a disposição para ouvir a oferta de sacrifícios.",
+            "interpretation": "A imagem dos ouvidos preparados expressa obediência; a forma grega citada em Hebreus fala de um corpo preparado.",
+            "limit": "Não rejeita indistintamente toda prática de culto."
+          },
+          {
+            "verse": 7,
+            "observation": "O poeta se apresenta disposto conforme o testemunho escrito no Livro.",
+            "interpretation": "A entrega pessoal é orientada pela palavra divina, não por mera iniciativa arbitrária.",
+            "limit": "Não identifica com certeza o livro referido."
+          },
+          {
+            "verse": 8,
+            "observation": "O salmista encontra alegria na vontade divina e guarda a lei no coração.",
+            "interpretation": "A obediência envolve a interiorização da instrução e a adesão voluntária de quem responde à graça.",
+            "limit": "Não exige ausência de conflitos interiores."
+          },
+          {
+            "verse": 9,
+            "observation": "O orante comunica boas notícias de justiça diante do povo.",
+            "interpretation": "O anúncio público reconhece o agir justo do Senhor como parte do compromisso do fiel.",
+            "limit": "Não autoriza expor outros sem consentimento."
+          },
+          {
+            "verse": 10,
+            "observation": "A fidelidade, salvação, graça e verdade são anunciadas à comunidade.",
+            "interpretation": "A proclamação compartilha a memória do cuidado de Deus em vez de centralizar o mérito pessoal.",
+            "limit": "Não obriga testemunho de circunstâncias sensíveis."
+          },
+          {
+            "verse": 11,
+            "observation": "O poeta pede misericórdia e proteção do amor e da verdade divina.",
+            "interpretation": "A gratidão anterior não dispensa a dependência diária do Senhor e a busca renovada de socorro.",
+            "limit": "Não transforma oração em mecanismo automático."
+          },
+          {
+            "verse": 12,
+            "observation": "Problemas e culpas cercam o orante, que se sente incapaz e desanimado.",
+            "interpretation": "A sinceridade do lamento reconhece o peso da própria condição sem ocultar a necessidade de ajuda.",
+            "limit": "Não atribui toda enfermidade a culpa pessoal."
+          },
+          {
+            "verse": 13,
+            "observation": "Ele pede que o Senhor intervenha para libertá-lo depressa.",
+            "interpretation": "A urgência da súplica é compatível com a confiança demonstrada na primeira parte do poema.",
+            "limit": "Não estabelece obrigação de resposta instantânea."
+          },
+          {
+            "verse": 14,
+            "observation": "O orante pede que fracassem os planos de inimigos que desejam sua ruína.",
+            "interpretation": "A súplica entrega a Deus o conflito e busca a interrupção das ações destrutivas do adversário.",
+            "limit": "Não permite agredir ou perseguir inimigos."
+          },
+          {
+            "verse": 15,
+            "observation": "Ele pede que os zombadores sejam confrontados com sua própria desgraça.",
+            "interpretation": "O verso expressa a expectativa de reversão da humilhação, em linguagem intensa de lamento.",
+            "limit": "Não autoriza desejar sofrimento por vingança pessoal."
+          },
+          {
+            "verse": 16,
+            "observation": "Os que buscam o Senhor são convidados à alegria e ao louvor.",
+            "interpretation": "A comunidade partilha uma esperança orientada à grandeza divina, ainda que o poeta permaneça aflito.",
+            "limit": "Não exige alegria emocional constante."
+          },
+          {
+            "verse": 17,
+            "observation": "O salmista se reconhece necessitado e pede que seu Salvador venha depressa.",
+            "interpretation": "A conclusão une confiança no cuidado pessoal de Deus e a confissão humilde de fragilidade.",
+            "limit": "Não condena a busca de ajuda profissional."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 40,
+    "chapter_number": 19,
+    "study": {
+      "literary_context": {
+        "author": "O evangelho é tradicionalmente atribuído a Mateus e organiza os ensinos de Jesus no caminho para Jerusalém.",
+        "audience": "Os discípulos e a comunidade que recebe o evangelho aprendem o caráter do Reino de Deus.",
+        "genre": "Narrativa evangélica com diálogos de controvérsia, bênção e instrução.",
+        "setting": "Jesus deixa a Galileia, segue para a região da Judeia e enfrenta perguntas sobre casamento e vida eterna."
+      },
+      "exegesis": {
+        "structure": "1–2: Caminho e acolhimento; 3–12: Fidelidade e vocação; 13–15: Acolhimento das crianças; 16–26: A riqueza e a salvação; 27–30: Herança do Reino",
+        "terms": [
+          {
+            "term": "Uma só carne",
+            "explanation": "Expressão de Gênesis para a união matrimonial que Jesus recoloca no centro da discussão."
+          },
+          {
+            "term": "Dureza de coração",
+            "explanation": "Resistência humana ao propósito divino, que Jesus invoca ao explicar a concessão mosaica."
+          },
+          {
+            "term": "Perfeição",
+            "explanation": "Na conversa com o rico, aponta para a entrega integral expressa no abandono da riqueza como segurança última."
+          },
+          {
+            "term": "Vida eterna",
+            "explanation": "Herança do Reino cuja possibilidade depende da ação de Deus, não de mérito acumulado."
+          }
+        ]
+      },
+      "theology": "Jesus apresenta a fidelidade matrimonial e a acolhida aos pequenos como aspectos do Reino, enquanto a conversa com o jovem rico expõe a insuficiência da segurança humana. Na leitura pentecostal arminiana, a possibilidade de salvação nasce da graça divina, que possibilita e convoca uma resposta de fé e transformação; o convite pode ser recusado. A entrega não compra a vida eterna.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 2,
+          "start": 21,
+          "end": 24,
+          "explanation": "A narrativa da criação apresenta a união entre homem e mulher retomada por Jesus."
+        },
+        {
+          "book_id": 5,
+          "chapter": 24,
+          "start": 1,
+          "end": 4,
+          "explanation": "A lei de Moisés regulamenta uma situação de divórcio e impede determinado retorno matrimonial; não é a instituição do ideal de separação."
+        },
+        {
+          "book_id": 49,
+          "chapter": 2,
+          "start": 8,
+          "end": 10,
+          "explanation": "A salvação é dom recebido pela fé, e as boas obras são fruto da vida nova dada por Deus."
+        },
+        {
+          "book_id": 54,
+          "chapter": 6,
+          "start": 17,
+          "end": 19,
+          "explanation": "Os ricos são chamados a trocar a confiança no dinheiro pela confiança em Deus e pela generosidade."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o contexto literário e histórico da passagem."
+        }
+      ],
+      "reflection": "O amor a Deus envolve relações responsáveis, acolhimento e desprendimento. Reconhecer a necessidade da graça permite responder ao chamado sem converter o compromisso em competição moral.",
+      "tension": "A compreensão cristã da exceção matrimonial e do novo casamento varia entre tradições; o texto combate banalização do vínculo, mas não deve obrigar vítima a conviver com violência. Também a exigência dirigida ao rico é radical sem instituir uma tarifa para salvação.",
+      "learning": "A vida do Reino une fidelidade nas relações, acolhimento dos pequenos e seguimento de Jesus acima das seguranças materiais.",
+      "applications": [
+        "Promova relações seguras e responsáveis, sem pressionar quem enfrenta abuso a permanecer em perigo.",
+        "Abra espaço para crianças e pessoas frequentemente ignoradas.",
+        "Examine como seus bens podem servir ao próximo e pratique generosidade consciente."
+      ],
+      "prayer": "Jesus, ajuda-nos a confiar na graça de Deus, a acolher os pequenos e a cultivar fidelidade e generosidade. Dá-nos coragem para buscar proteção e justiça. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "40:19",
+        "edition": "ONBV",
+        "thesis": "Jesus chama à fidelidade, ao acolhimento e à entrega integral sustentada pela possibilidade que só Deus concede.",
+        "summary": "Após deixar a Galileia, Jesus responde a uma pergunta sobre divórcio recorrendo ao princípio da criação. Distingue a concessão mosaica da intenção divina e reconhece vocações distintas quanto ao casamento. Abençoa crianças contra a exclusão dos discípulos. Um jovem rico se entristece diante da convocação a seguir Jesus, que ensina a impossibilidade humana da salvação e a inversão das posições no Reino.",
+        "reading_method": "Observe como as perguntas de fariseus, discípulos e jovem rico recebem respostas que deslocam o centro da segurança humana para Deus.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 2,
+            "title": "Caminho e acolhimento",
+            "explanation": "A mudança de região introduz uma nova etapa da caminhada, acompanhada por multidões e curas."
+          },
+          {
+            "start": 3,
+            "end": 12,
+            "title": "Fidelidade e vocação",
+            "explanation": "Jesus responde à controvérsia mediante a criação e distingue o ideal matrimonial da dureza humana, reconhecendo também a vida sem casamento."
+          },
+          {
+            "start": 13,
+            "end": 15,
+            "title": "Acolhimento das crianças",
+            "explanation": "Jesus corrige os discípulos e abençoa aqueles que estavam sendo afastados dele."
+          },
+          {
+            "start": 16,
+            "end": 26,
+            "title": "A riqueza e a salvação",
+            "explanation": "A conversa expõe o apego aos bens e culmina no contraste entre impossibilidade humana e poder de Deus."
+          },
+          {
+            "start": 27,
+            "end": 30,
+            "title": "Herança do Reino",
+            "explanation": "Jesus responde a Pedro com a esperança da renovação e a reversão das hierarquias atuais."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 8,
+            "insight": "Jesus explica a concessão mosaica pela dureza do coração e não como ideal da criação."
+          },
+          {
+            "verse": 14,
+            "insight": "Os discípulos tentam restringir o acesso das crianças, mas Jesus o assegura."
+          },
+          {
+            "verse": 26,
+            "insight": "O contraste entre incapacidade humana e possibilidade divina orienta toda a conversa sobre salvação."
+          }
+        ],
+        "biblical_theology": "A união matrimonial remete à criação em Gênesis, e a discussão legal recorda a acomodação mosaica à ruptura. Jesus interpreta a vida do Reino como fidelidade e entrega. Efésios 2:8–10 esclarece que a ação graciosa de Deus funda as obras de amor e não é comprada pela renúncia a bens.",
+        "doctrines": [
+          {
+            "title": "Fidelidade",
+            "verse": 6,
+            "teaching": "A união matrimonial recebe dignidade e exige cuidado mútuo contra a banalização do rompimento.",
+            "limit": "Não obriga convivência com agressor nem resolve toda situação pastoral."
+          },
+          {
+            "title": "Salvação pela graça",
+            "verse": 26,
+            "teaching": "Somente a ação de Deus torna possível a salvação, à qual o ser humano responde pela fé e pelo seguimento.",
+            "limit": "Não transforma a venda de bens em preço da vida eterna."
+          }
+        ],
+        "interpretive_care": "Não use a passagem para legitimar violência conjugal, coerção sexual, negligência dos filhos ou exploração financeira. Examine as divergências sobre divórcio e novo casamento com cuidado pastoral e sem substituir proteção e assistência profissional.",
+        "questions": [
+          "O que muda quando a fidelidade e o cuidado substituem a procura por justificativas para romper o vínculo?",
+          "Como tornar nossa comunidade acolhedora às pessoas pequenas e vulneráveis?",
+          "Por que a resposta de Jesus ao jovem rico não estabelece mérito para a salvação?"
+        ],
+        "exercise": "Leia 19:13–15 e 19:21–26. Identifique uma barreira a remover na comunidade e um gesto de generosidade que você pode praticar sem comprometer suas responsabilidades.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus encerra o discurso e muda de região para além do Jordão.",
+            "interpretation": "A indicação geográfica faz avançar a narrativa da caminhada que se aproxima de Jerusalém.",
+            "limit": "Não permite reconstruir um itinerário moderno exato."
+          },
+          {
+            "verse": 2,
+            "observation": "Multidões seguem Jesus e ele cura os doentes presentes.",
+            "interpretation": "As curas narradas manifestam a compaixão e autoridade de Jesus na chegada à nova região.",
+            "limit": "Não promete cura imediata em todas as ocasiões."
+          },
+          {
+            "verse": 3,
+            "observation": "Fariseus propõem uma pergunta sobre divórcio por qualquer motivo para testá-lo.",
+            "interpretation": "A controvérsia examina a legitimidade de romper o vínculo por causas variadas, e não uma consulta neutra.",
+            "limit": "Não atribui a todos os judeus a intenção descrita."
+          },
+          {
+            "verse": 4,
+            "observation": "Jesus remete seus interlocutores ao relato da criação nas Escrituras.",
+            "interpretation": "Ele desloca o debate legal para a intenção divina apresentada no princípio da existência humana.",
+            "limit": "Não cria uma hierarquia de dignidade humana."
+          },
+          {
+            "verse": 5,
+            "observation": "Jesus relembra a saída da casa paterna e a unidade dos cônjuges.",
+            "interpretation": "A união matrimonial inaugura vínculo próprio e compromisso de vida que não se reduz a conveniência.",
+            "limit": "Não exige abandonar familiares que necessitam de apoio."
+          },
+          {
+            "verse": 6,
+            "observation": "A unidade dos dois funda a advertência contra separar o que Deus uniu.",
+            "interpretation": "Jesus coloca a permanência e a fidelidade do compromisso acima da arbitrariedade do rompimento.",
+            "limit": "Não proíbe buscar segurança diante de violência."
+          },
+          {
+            "verse": 7,
+            "observation": "Os interlocutores invocam a documentação mosaica de divórcio.",
+            "interpretation": "A pergunta tenta opor a norma jurídica que regula uma ruptura à intenção criacional evocada por Jesus.",
+            "limit": "Não confunde regulamentação com ordem de divorciar."
+          },
+          {
+            "verse": 8,
+            "observation": "Jesus explica a concessão por causa dos corações endurecidos.",
+            "interpretation": "O ideal da criação é distinto da provisão legal que trata consequências de falhas nas relações humanas.",
+            "limit": "Não acusa toda pessoa divorciada de dureza."
+          },
+          {
+            "verse": 9,
+            "observation": "Jesus menciona infidelidade, com a nota ONBV “Ou imoralidade sexual”, como exceção e adverte contra adultério no novo casamento.",
+            "interpretation": "A advertência trata do divórcio seguido de outro casamento e da exceção enunciada; tradições cristãs divergem sobre o alcance da exceção e do novo casamento.",
+            "limit": "Não impõe permanência com agressor nem decisão pastoral automática."
+          },
+          {
+            "verse": 10,
+            "observation": "Os discípulos reagem sugerindo que seria melhor não casar.",
+            "interpretation": "A reação revela o peso que eles percebem na exigência de fidelidade colocada por Jesus.",
+            "limit": "Não declara o matrimônio inferior por natureza."
+          },
+          {
+            "verse": 11,
+            "observation": "Jesus reconhece que nem todos conseguem aceitar a afirmação.",
+            "interpretation": "A resposta introduz diversidade de vocações e capacidades, evitando impor a todos o mesmo caminho.",
+            "limit": "Não estabelece superioridade automática dos solteiros."
+          },
+          {
+            "verse": 12,
+            "observation": "Jesus distingue diferentes condições e a escolha de renunciar ao casamento pelo Reino.",
+            "interpretation": "A vida não matrimonial pode corresponder a circunstâncias ou vocação voluntária, sem diminuir a dignidade de ninguém.",
+            "limit": "Não legitima mutilação nem celibato coercitivo."
+          },
+          {
+            "verse": 13,
+            "observation": "Pessoas trazem crianças para oração e os discípulos as rechaçam.",
+            "interpretation": "O contraste expõe barreiras criadas pelos próprios seguidores no acesso de pessoas vulneráveis a Jesus.",
+            "limit": "Não atribui má intenção a toda liderança."
+          },
+          {
+            "verse": 14,
+            "observation": "Jesus ordena que não impeçam as crianças de chegar a ele.",
+            "interpretation": "A imagem associa o Reino àqueles que são como crianças e corrige a lógica de exclusão.",
+            "limit": "Não torna crianças responsáveis por sua própria proteção."
+          },
+          {
+            "verse": 15,
+            "observation": "Jesus impõe as mãos nas crianças e as abençoa antes de sair.",
+            "interpretation": "O acolhimento anunciado torna-se gesto concreto de atenção aos que haviam sido afastados.",
+            "limit": "Não legitima contato físico sem segurança e consentimento."
+          },
+          {
+            "verse": 16,
+            "observation": "Um homem pergunta a Jesus o que fazer para herdar a vida eterna.",
+            "interpretation": "A formulação inicia uma conversa sobre a relação entre ação humana e herança do Reino.",
+            "limit": "Não supõe que a pergunta já seja má-fé."
+          },
+          {
+            "verse": 17,
+            "observation": "Jesus aponta a bondade de Deus e chama o homem à observância dos mandamentos.",
+            "interpretation": "Ele contesta a segurança na própria avaliação moral e remete à vontade revelada pelo Deus bom.",
+            "limit": "Não ensina salvação por desempenho isolado."
+          },
+          {
+            "verse": 18,
+            "observation": "O homem pergunta quais mandamentos e Jesus enumera proibições de males contra o próximo.",
+            "interpretation": "As ordens ilustram que a vida ética envolve ações concretas e o respeito aos direitos alheios.",
+            "limit": "Não reduz toda instrução divina a essa lista."
+          },
+          {
+            "verse": 19,
+            "observation": "Jesus continua com honra aos pais e amor ao próximo.",
+            "interpretation": "O amor reúne deveres concretos de cuidado e não se esgota no cumprimento exterior de regras.",
+            "limit": "Não exige submissão a abuso familiar."
+          },
+          {
+            "verse": 20,
+            "observation": "O jovem afirma obedecer e pergunta o que ainda lhe falta.",
+            "interpretation": "Sua declaração revela uma busca por completude que a continuação do diálogo põe à prova.",
+            "limit": "Não comprova perfeição moral objetiva."
+          },
+          {
+            "verse": 21,
+            "observation": "Jesus convoca o jovem a vender seus bens, repartir aos pobres e segui-lo.",
+            "interpretation": "O convite identifica a riqueza como obstáculo concreto à entrega indivisa e desloca a segurança para o Reino.",
+            "limit": "Não autoriza exploração financeira por líderes."
+          },
+          {
+            "verse": 22,
+            "observation": "O jovem se afasta triste porque possuía muitos bens.",
+            "interpretation": "A reação mostra que o apego aos recursos pode dificultar a resposta livre ao chamado de Jesus.",
+            "limit": "Não afirma seu destino eterno definitivo."
+          },
+          {
+            "verse": 23,
+            "observation": "Jesus ensina aos discípulos sobre a dificuldade de um rico entrar no Reino.",
+            "interpretation": "A riqueza pode produzir confiança autossuficiente que resiste ao senhorio de Deus e à generosidade.",
+            "limit": "Não declara todos os ricos condenados."
+          },
+          {
+            "verse": 24,
+            "observation": "A comparação com o camelo e a agulha intensifica a dificuldade.",
+            "interpretation": "A hipérbole prepara a afirmação da impossibilidade humana, em vez de propor uma maneira engenhosa de alcançar mérito.",
+            "limit": "Não transforma a imagem em cálculo literal."
+          },
+          {
+            "verse": 25,
+            "observation": "Os discípulos se admiram e perguntam quem pode ser salvo.",
+            "interpretation": "A perplexidade evidencia que a dificuldade não é apenas econômica, mas alcança a condição humana.",
+            "limit": "Não conclui que Deus não deseja salvar."
+          },
+          {
+            "verse": 26,
+            "observation": "Jesus contrasta a impossibilidade humana com o poder divino.",
+            "interpretation": "A passagem coloca a ação graciosa de Deus como fundamento da salvação e da resposta de fé.",
+            "limit": "Não promete realização de todo desejo pessoal."
+          },
+          {
+            "verse": 27,
+            "observation": "Pedro recorda que os discípulos deixaram tudo e pergunta pela recompensa.",
+            "interpretation": "A pergunta permite que Jesus instrua sobre a esperança daqueles que se comprometem com o seguimento.",
+            "limit": "Não cria uma escala de mérito entre discípulos."
+          },
+          {
+            "verse": 28,
+            "observation": "Jesus anuncia renovação, seu trono e doze tronos para os discípulos julgarem Israel.",
+            "interpretation": "A promessa pertence ao horizonte escatológico da restauração sob a autoridade do Filho do Homem.",
+            "limit": "Não concede hoje poder político irrestrito aos seguidores."
+          },
+          {
+            "verse": 29,
+            "observation": "Jesus promete ampla recompensa e vida eterna aos que enfrentam perdas por segui-lo.",
+            "interpretation": "A esperança do Reino relativiza as perdas do discipulado sem transformar a promessa em retorno financeiro contratual.",
+            "limit": "Não autoriza abandonar deveres familiares ou negligenciar filhos."
+          },
+          {
+            "verse": 30,
+            "observation": "Jesus encerra anunciando a inversão entre primeiros e últimos.",
+            "interpretation": "As posições reconhecidas no presente não determinam a avaliação de Deus na consumação do Reino.",
+            "limit": "Não substitui um sistema de status por outro."
+          }
+        ]
+      }
+    }
+  }
+]

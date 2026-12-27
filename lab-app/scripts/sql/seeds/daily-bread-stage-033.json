@@ -1,0 +1,1490 @@
+[
+  {
+    "book_id": 2,
+    "chapter_number": 11,
+    "study": {
+      "literary_context": {
+        "author": "Êxodo pertence ao Pentateuco, tradicionalmente associado a Moisés; o relato em terceira pessoa não identifica nominalmente o narrador deste trecho.",
+        "audience": "As gerações de Israel recordam a ação do Senhor na sua libertação; a comunidade cristã recebe esse testemunho como parte da história da redenção, sem apagar sua origem israelita.",
+        "genre": "Narrativa de anúncio profético, confronto com o poder opressor e transição para o relato da Páscoa.",
+        "setting": "A recusa do faraó em liberar Israel persiste depois de nove pragas. O capítulo 10 termina com uma ruptura da audiência entre Moisés e o rei; o capítulo 11 articula a instrução recebida pelo mensageiro, sua última advertência e um balanço do conflito. O capítulo seguinte narrará a instituição da Páscoa e a saída. A identificação histórica do faraó não é fornecida no texto."
+      },
+      "exegesis": {
+        "structure": "1–3: promessa da partida e instruções ao povo; 4–8: anúncio do último juízo e da mudança de posição dos oficiais; 9–10: retomada da palavra anterior e balanço da resistência do faraó.",
+        "terms": [
+          {
+            "term": "Primogênito",
+            "explanation": "O filho mais velho ocupava posição especial no âmbito familiar e sucessório. O anúncio retoma de maneira grave Êxodo 4:22–23, quando Israel é chamado filho mais velho do Senhor e o governante é advertido sobre as consequências da recusa de libertá-lo. A categoria não equivale a uma faixa etária."
+          },
+          {
+            "term": "Praga",
+            "explanation": "O último golpe anunciado constitui o clímax dos sinais de juízo sobre o Egito. O texto o atribui à atuação do Senhor, sem encomendar sua realização a um grupo humano."
+          },
+          {
+            "term": "Clamor",
+            "explanation": "O sofrimento anunciado para o Egito prolonga o tema do grito humano já presente na opressão de Israel. A linguagem intensa do versículo 6 não permite tratar as perdas de outras famílias como motivo de escárnio."
+          },
+          {
+            "term": "Distinção",
+            "explanation": "O texto descreve a proteção de Israel naquela intervenção histórica. A pertença à aliança não autoriza concluir que pessoas de outra origem tenham menor dignidade."
+          },
+          {
+            "term": "Endurecimento",
+            "explanation": "O balanço final insiste na ação divina e na negativa do governante. Na leitura pentecostal arminiana, podemos entender o endurecimento como juízo sobre resistência responsável, sem negar que o texto atribua ao Senhor mais que mera observação dos acontecimentos."
+          }
+        ]
+      },
+      "theology": "O Senhor permanece fiel ao seu povo em face da obstinação do faraó, porém a libertação anunciada neste momento está cercada de luto. A Escritura não oculta a extrema gravidade do juízo: ele ultrapassa a corte e atinge famílias que não figuram como autoras da política opressora. A advertência de Êxodo 4:22–23 explica o lugar narrativo do anúncio, mas não oferece uma explicação individual do sofrimento de cada primogênito. É necessário distinguir soberania divina, responsabilidade humana e a dignidade das pessoas atingidas. Em perspectiva arminiana, a persistente recusa do rei corresponde a uma resistência moral real ao chamado, e a ação judicial de Deus não torna inocente essa resistência. Cristãos são chamados a confiar na justiça do Senhor e praticar misericórdia, não a imitar atos de juízo soberano.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 4,
+          "start": 20,
+          "end": 23,
+          "explanation": "A comissão anterior apresenta Israel como filho mais velho do Senhor e associa a perda do primogênito do faraó à negativa de libertar Israel para prestar culto."
+        },
+        {
+          "book_id": 2,
+          "chapter": 12,
+          "start": 29,
+          "end": 32,
+          "explanation": "O capítulo seguinte narra a morte dos primogênitos, o clamor e a ordem de partida dada pelo faraó, cumprindo o anúncio."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 27,
+          "end": 29,
+          "explanation": "A carta destaca a perseverança de Moisés e a celebração da Páscoa pela fé, conectando a confiança em Deus à obediência e à libertação."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "Paulo instrui a comunidade a abandonar a vingança pessoal, confiar o juízo a Deus e praticar o bem inclusive para o inimigo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: o comentário IVP pode auxiliar no aprofundamento do contexto egípcio, da sucessão familiar, dos bens e dos costumes domésticos. Não se atribui à obra qualquer reconstrução específica do acontecimento."
+        }
+      ],
+      "reflection": "Êxodo 11 é um texto difícil, sobretudo para quem conhece a perda de um filho. A esperança de Israel e a dor do Egito não precisam ser tratadas como sentimentos incompatíveis. O narrador anuncia que o Senhor fará cessar a sujeição de Israel e, ao mesmo tempo, prevê um clamor de proporções incomuns. Levar essa tensão a sério nos impede de falar levianamente sobre sofrimentos alheios. A história mostra ainda o alcance de decisões obstinadas de liderança, que afetam pessoas vulneráveis.",
+      "tension": "Como reconhecer a libertação do povo oprimido e o juízo narrado sem reduzir cada vida perdida a uma explicação simplista? O texto identifica a autoria divina do juízo e a resistência do governante, mas não esclarece todas as perguntas éticas que a morte dos primogênitos suscita.",
+      "learning": "A fidelidade do Senhor à aliança não significa aprovação de crueldade humana. É preciso responder à correção com humildade e defender os vulneráveis, reconhecendo que não podemos reivindicar para nós a autoridade de Deus para executar punições religiosas.",
+      "applications": [
+        "Faça uma oração de intercessão por pessoas enlutadas, sem especular sobre a razão pela qual passaram por perdas.",
+        "Examine se alguma decisão sua, por orgulho ou apego à posição, produz prejuízo a terceiros; disponha-se a ouvir a crítica e reparar o dano.",
+        "Quando confrontar uma injustiça, busque meios legítimos de proteção, justiça e cuidado, sem transformar a convicção religiosa em vingança."
+      ],
+      "prayer": "Senhor, diante dos textos difíceis e da dor que não compreendemos, ensina-nos a permanecer humildes. Liberta-nos da dureza do coração, dá-nos coragem para proteger os oprimidos e compaixão por todos os que choram. Ajuda-nos a confiar em tua justiça e seguir Jesus no caminho da misericórdia. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:11",
+        "edition": "ONBV",
+        "thesis": "Deus anuncia o último juízo contra o poder que retém Israel e a reversão da resistência do faraó; a promessa de libertação permanece inseparável da extrema gravidade do sofrimento anunciado.",
+        "summary": "O Senhor dirige Moisés a preparar o povo, pois uma última praga conduzirá à partida forçada de Israel. Homens e mulheres devem pedir bens de prata e ouro, e os egípcios mostram disposição favorável ao povo. Moisés transmite ao rei a advertência de morte dos primogênitos e do grande clamor no Egito, em contraste com a segurança de Israel. Ele prevê que os oficiais solicitarão a saída e retira-se da presença do faraó muito irado. A narrativa retoma a previsão divina da resistência humana: o Senhor endureceu o coração do rei, que continuou recusando a libertação mesmo depois dos sinais.",
+        "reading_method": "Leia primeiro Êxodo 4:20–23 e depois este capítulo. Distinga a promessa de saída, a descrição do juízo ainda futuro e o balanço retrospectivo dos versículos 9 e 10. Observe o contraste de respostas entre faraó e egípcios favoráveis, bem como a abrangência da dor anunciada. Leia Êxodo 12 para acompanhar a concretização sem confundir anúncio com execução.",
+        "movements": [
+          {
+            "title": "Preparação para a partida",
+            "start": 1,
+            "end": 3,
+            "explanation": "O anúncio do último golpe e as instruções sobre bens sinalizam o fim próximo da sujeição dos israelitas."
+          },
+          {
+            "title": "A derradeira advertência",
+            "start": 4,
+            "end": 8,
+            "explanation": "A palavra profética diante do faraó anuncia o sofrimento do Egito, a segurança de Israel e a atitude futura dos oficiais."
+          },
+          {
+            "title": "A resistência e os sinais",
+            "start": 9,
+            "end": 10,
+            "explanation": "A retomada da palavra anterior liga a persistência do governante à multiplicação dos sinais sob a soberania divina."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A antecipação da expulsão mostra uma inversão completa da posição do rei que não permitia a partida."
+          },
+          {
+            "verse": 3,
+            "insight": "A disposição favorável de outros egípcios contrasta com a negativa do governante; o relato não os trata como coletividade indiferenciada."
+          },
+          {
+            "verse": 5,
+            "insight": "O alcance do anúncio desde a corte até a família da serva chama atenção para a extensão da dor além dos responsáveis políticos."
+          },
+          {
+            "verse": 7,
+            "insight": "O contraste entre clamor e segurança dá expressão concreta à proteção de Israel nessa noite."
+          },
+          {
+            "verse": 10,
+            "insight": "O texto atribui ao Senhor o endurecimento e mantém a recusa do rei como ação humana, ligadas no mesmo versículo."
+          }
+        ],
+        "biblical_theology": "O anúncio realiza uma etapa do compromisso do Senhor com Israel e retoma a advertência dada em Êxodo 4. A celebração da Páscoa, narrada no capítulo subsequente, marcará a memória da proteção e saída do povo. Hebreus 11 relembra a obediência de Moisés como expressão de fé. Para o cristão, essa história é lida no conjunto da redenção e da entrega de Jesus, não como uma autorização para replicar o juízo. Romanos 12 distingue confiança na retribuição divina da conduta da igreja, chamada a vencer o mal com o bem.",
+        "doctrines": [
+          {
+            "title": "Fidelidade divina",
+            "verse": 1,
+            "teaching": "A promessa de libertação não depende da vontade do faraó; o Senhor sustenta a missão de Moisés e anuncia o seu desfecho.",
+            "limit": "A promessa específica de Israel não estabelece um prazo universal para terminar o sofrimento dos fiéis."
+          },
+          {
+            "title": "Justiça e lamento",
+            "verse": 5,
+            "teaching": "O texto coloca o juízo sob a autoridade de Deus e apresenta a sua extensão dolorosa. A história não atribui culpa pessoal a cada filho atingido.",
+            "limit": "Não reinterpretar o juízo como licença para ação violenta contra crianças, famílias ou inimigos religiosos."
+          },
+          {
+            "title": "Aliança e proteção",
+            "verse": 7,
+            "teaching": "A distinção anunciada demonstra o cuidado de Deus em libertar o povo que lhe pertence naquele acontecimento histórico.",
+            "limit": "Não inferir privilégios étnicos para cristãos nem ausência garantida de perdas e doenças."
+          },
+          {
+            "title": "Soberania e responsabilidade",
+            "verse": 10,
+            "teaching": "O Senhor endurece o coração do faraó e o governante permanece em recusa. A leitura arminiana procura manter a justiça da ação divina junto da responsabilidade humana.",
+            "limit": "O trecho não esgota os debates sobre predestinação, graça e liberdade."
+          }
+        ],
+        "interpretive_care": "Distinga o anúncio de Êxodo 11 da execução narrada em Êxodo 12. Não identifique a dinastia ou a data do acontecimento sem evidência nem converta o juízo em teoria médica, arqueológica ou científica moderna. O texto não informa idades dos primogênitos, culpa individual das vítimas ou todos os motivos da ira de Moisés. Reconheça o sofrimento sem hostilidade contra egípcios, sem minimizar a dor dos enlutados e sem legitimar violência religiosa, racismo ou vingança.",
+        "questions": [
+          "Que mudança de posição do faraó é anunciada e como isso se relaciona com a finalidade da libertação?",
+          "Por que a disposição favorável dos egípcios no verso 3 é importante para interpretar o conflito sem generalizações?",
+          "Como podemos reconhecer a gravidade do juízo narrado e praticar a misericórdia ensinada por Jesus diante da dor alheia?"
+        ],
+        "exercise": "Leia Êxodo 4:20–23, Êxodo 11 e Romanos 12:17–21. Anote três distinções: a ação anunciada do Senhor, a responsabilidade do governante e a atuação exigida dos discípulos de Cristo. Conclua escrevendo uma atitude concreta de apoio a uma pessoa que sofre, sem especular sobre a culpa da pessoa por seu sofrimento.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor anuncia mais uma praga, após a qual o faraó permitirá e até exigirá a saída do povo.",
+            "interpretation": "A inversão anunciada é decisiva: a libertação antes negada será exigida por quem retinha os israelitas. A palavra coloca o desfecho nas mãos de Deus e prepara a passagem da opressão para a jornada de Israel.",
+            "limit": "Não tomar a previsão histórica como garantia de livramento imediato em todo sofrimento atual."
+          },
+          {
+            "verse": 2,
+            "observation": "Moisés deve instruir homens e mulheres a pedirem objetos de prata e ouro aos seus vizinhos.",
+            "interpretation": "A ordem prepara o povo para sair de uma condição de trabalho compulsório com bens recebidos dos egípcios. A participação de homens e mulheres mostra a instrução chegando às famílias, e Êxodo 12 narrará seu cumprimento.",
+            "limit": "Não transformar o episódio em autorização para tomar bens de terceiros ou promessa de riqueza material."
+          },
+          {
+            "verse": 3,
+            "observation": "O Senhor torna os egípcios favoráveis aos israelitas; Moisés é reconhecido pelo povo e por oficiais.",
+            "interpretation": "A posição do mensageiro muda diante da corte e da sociedade, mesmo enquanto a resistência do faraó persiste. A boa disposição de egípcios em relação aos israelitas impede tratar todos como um bloco de idêntica hostilidade.",
+            "limit": "O texto não apresenta fama pública como prova universal da aprovação divina de um líder."
+          },
+          {
+            "verse": 4,
+            "observation": "Moisés anuncia ao faraó que o próprio Senhor passará por todo o Egito perto da meia-noite.",
+            "interpretation": "A atuação anunciada não consiste em uma ordem para Moisés atacar os habitantes. A fórmula profética identifica o Senhor como aquele que fala e age; o rompimento descrito ao final do capítulo anterior não elimina a mensagem registrada aqui.",
+            "limit": "A narrativa não autoriza alguém a reivindicar missão semelhante nem resolve todos os detalhes da sequência das audiências."
+          },
+          {
+            "verse": 5,
+            "observation": "O anúncio abrange os filhos mais velhos, desde a casa do faraó até a da serva do moinho, e também as primeiras crias dos animais.",
+            "interpretation": "A extensão social e doméstica do golpe exprime a gravidade do clímax narrativo. A advertência ao faraó em Êxodo 4 fornece a ligação com Israel, filho mais velho do Senhor, mas a dor de famílias egípcias não é reduzida à culpa pessoal de cada atingido.",
+            "limit": "Não culpabilizar os mortos, banalizar a perda de filhos ou justificar violência contra civis."
+          },
+          {
+            "verse": 6,
+            "observation": "A palavra anuncia que haverá no Egito um clamor sem precedente e que não se repetirá.",
+            "interpretation": "A intensidade da linguagem caracteriza a singularidade daquele sofrimento dentro do relato. O grito dos egípcios passará a ocupar o centro da cena em Êxodo 12:30, exigindo que o leitor não celebre a tristeza humana como espetáculo.",
+            "limit": "O clamor não é pretexto para comparar ou hierarquizar a dor de pessoas enlutadas hoje."
+          },
+          {
+            "verse": 7,
+            "observation": "A segurança dos israelitas, expressa até pela imagem do cão que não latirá, contrasta com o clamor do Egito.",
+            "interpretation": "A distinção evidencia a proteção específica do Senhor no acontecimento anunciado. O contraste sonoro, entre gritos e segurança, intensifica a diferença das experiências. Êxodo 12 explicitará as instruções da Páscoa. O propósito declarado é que se reconheça o Senhor como aquele que faz essa distinção.",
+            "limit": "Não inferir imunidade permanente ao sofrimento para os crentes nem superioridade racial ou nacional."
+          },
+          {
+            "verse": 8,
+            "observation": "Moisés prevê que os oficiais pedirão a partida do povo e deixa a presença do faraó profundamente irado.",
+            "interpretation": "A inclinação dos oficiais anuncia a reversão do confronto diante da negativa do rei. A saída irada do mensageiro pertence à cena e manifesta sua intensidade; a causa precisa de sua ira não é explicitada.",
+            "limit": "Não legitimar agressões nem atribuir ao texto motivações psicológicas que ele não descreve."
+          },
+          {
+            "verse": 9,
+            "observation": "A narrativa retoma a palavra anterior do Senhor de que o faraó não ouviria e os sinais se multiplicariam.",
+            "interpretation": "O relato conecta a resistência anunciada ao conjunto de sinais já ocorridos. A negativa humana não impediu a manifestação do poder de Deus, mas os sinais não funcionam como coerção automática de uma vontade.",
+            "limit": "O verso não permite concluir que toda recusa ou dúvida atual seja um endurecimento judicial."
+          },
+          {
+            "verse": 10,
+            "observation": "Moisés e Arão realizaram os sinais diante do rei; o Senhor endureceu seu coração e ele recusou liberar Israel.",
+            "interpretation": "O balanço encerra a sequência anterior preservando duas afirmações juntas: a ação soberana do Senhor e a negativa real do faraó. Uma interpretação arminiana considera o endurecimento em relação à repetida resistência culpável, reconhecendo as dificuldades da linguagem judicial.",
+            "limit": "Não reduzir o texto a fatalismo ou pretender resolver toda a questão da liberdade e soberania divinas."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 2,
+    "chapter_number": 12,
+    "study": {
+      "literary_context": {
+        "author": "Êxodo integra o Pentateuco, tradicionalmente associado a Moisés; a narração do capítulo não identifica nominalmente o narrador.",
+        "audience": "Israel recebe a memória de sua libertação como fundamento de identidade e culto. Os cristãos recebem esse testemunho nas Escrituras, sem apagar o significado próprio da Páscoa judaica.",
+        "genre": "Narrativa de libertação e juízo, entrelaçada com legislação ritual, memória comunitária e instruções familiares.",
+        "setting": "Após o anúncio da última praga em Êxodo 11, a narrativa situa Moisés e Arão ainda no Egito. Antes da saída, Deus instrui Israel a preparar uma refeição ritual e marcar as casas; depois do juízo, o povo parte de Ramessés para Sucote. Não é possível determinar a dinastia ou a rota exata apenas por estes versos."
+      },
+      "exegesis": {
+        "structure": "1–13: preparação da Páscoa e promessa de proteção; 14–20: festa dos pães sem fermento; 21–28: transmissão das instruções e ensino aos filhos; 29–36: juízo e permissão de saída; 37–42: partida e memorial; 43–51: pertencimento e celebração.",
+        "terms": [
+          {
+            "term": "Páscoa",
+            "explanation": "A nota da ONBV em 12:11 relaciona a festa à ação de passar por cima ou poupar as casas marcadas. Não se trata originalmente da celebração cristã da ressurreição, embora o Novo Testamento use imagens pascais para interpretar Cristo."
+          },
+          {
+            "term": "Memorial",
+            "explanation": "Comemoração instituída para que as gerações se recordem da ação libertadora de Deus. O gesto ritual associa o ensino da palavra à participação familiar e comunitária."
+          },
+          {
+            "term": "Pães sem fermento",
+            "explanation": "A festa recorda a partida apressada, sem tempo para a massa crescer. Paulo reelabora a imagem em 1 Coríntios 5 para falar de sinceridade e abandono da maldade."
+          },
+          {
+            "term": "Primogênitos",
+            "explanation": "A morte dos filhos mais velhos retoma a advertência dada ao faraó em Êxodo 4:22–23; Israel, chamado filho mais velho do Senhor, tinha sido submetido à opressão. É um juízo singular da narrativa, não um método humano de justiça."
+          },
+          {
+            "term": "Circuncisão",
+            "explanation": "Sinal de pertencimento à aliança em Israel, exigido aqui para participação de homens e famílias estrangeiras na Páscoa; não deve ser imposto a cristãos gentios como condição de salvação."
+          }
+        ]
+      },
+      "theology": "O relato apresenta a libertação como iniciativa graciosa do Senhor, não conquista militar israelita. O povo responde à promessa mediante obediência, sem transformar a proteção em poder mágico. A ação divina contra o Egito remete à opressão persistente e à advertência sobre Israel como primeiro filho; a amplitude das mortes produz uma tensão moral que o leitor não deve banalizar. A tradição cristã, em diálogo com 1 Coríntios 5 e João 19, reconhece no cordeiro e na libertação uma figura da obra redentora de Cristo. Na compreensão pentecostal arminiana, a graça precede e capacita a resposta da fé, que se expressa em obediência; a analogia não transforma o rito de Êxodo em fórmula de salvação cristã nem torna a fé causa meritória da graça.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 4,
+          "start": 22,
+          "end": 23,
+          "explanation": "A exigência de libertar Israel, chamado primeiro filho de Deus, e a advertência ao faraó antecedem o juízo que ocorre agora."
+        },
+        {
+          "book_id": 5,
+          "chapter": 16,
+          "start": 1,
+          "end": 3,
+          "explanation": "O memorial reaparece ligado ao mês de abibe e à lembrança da aflição e da saída apressada do Egito."
+        },
+        {
+          "book_id": 46,
+          "chapter": 5,
+          "start": 6,
+          "end": 8,
+          "explanation": "Paulo usa a linguagem pascal para afirmar o sacrifício de Cristo e exortar a comunidade a abandonar a maldade e cultivar sinceridade."
+        },
+        {
+          "book_id": 43,
+          "chapter": 19,
+          "start": 31,
+          "end": 37,
+          "explanation": "A ausência de ossos quebrados em Jesus crucificado é lida por João como cumprimento das Escrituras; a linguagem lembra a ordenança de Êxodo 12:46."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: o comentário IVP trata do pano de fundo das festas, das famílias, do calendário e das refeições rituais. Não atribuímos à obra hipóteses cronológicas ou arqueológicas específicas."
+        }
+      ],
+      "reflection": "Israel recebe instruções para recordar a libertação antes mesmo de sair. Essa antecipação ensina a confiar na promessa sem transformar o memorial em superstição. As famílias são convidadas a compartilhar a refeição e responder às perguntas dos filhos, de modo que a esperança não se encerre com uma geração. O grito dos egípcios, porém, exige uma leitura que não celebre a dor humana. A gratidão pela salvação pode coexistir com o lamento pelos que sofrem.",
+      "tension": "Como celebrar a libertação dos oprimidos sem banalizar o sofrimento de outras famílias atingidas pelo juízo? O texto apresenta a intervenção como ação divina singular, não autorização para repetir violência. A leitura cristã contempla a graça de Cristo sem desrespeitar a memória pascal judaica.",
+      "learning": "A salvação narrada nasce da iniciativa divina e é recebida em fé obediente. A memória mantém vivas a gratidão e a responsabilidade comunitária. Em Cristo, a leitura cristã reconhece redenção e uma vida renovada pela graça, sem apagar o acontecimento próprio da história de Israel.",
+      "applications": [
+        "Converse com alguém da família sobre uma experiência real de cuidado de Deus e escute sua história sem exigir uma interpretação idêntica à sua.",
+        "Organize uma ação de partilha que acolha pessoas de recursos ou famílias diferentes, respeitando suas necessidades e convicções.",
+        "Ao refletir sobre o sacrifício de Cristo, identifique uma atitude de orgulho ou maldade que deve ser abandonada; procure reparar o dano causado e pratique sinceridade."
+      ],
+      "prayer": "Senhor de justiça e misericórdia, agradecemos pela tua iniciativa salvadora. Ensina-nos a guardar a memória de teus atos, a acolher com generosidade, a lamentar o sofrimento humano e a responder à graça com fé, humildade e amor. Em nome de Jesus, amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:12",
+        "edition": "ONBV",
+        "thesis": "O Senhor liberta Israel, institui a Páscoa como memória da graça recebida e forma uma comunidade chamada a transmitir essa história às gerações seguintes.",
+        "summary": "Moisés e Arão recebem instruções para a refeição pascal, a marca de sangue nas portas e a celebração dos pães sem fermento. Os líderes transmitem essas ordens; Israel se inclina em adoração e executa o que foi mandado. O juízo da última praga atinge o Egito, produz um grande clamor e leva o faraó a permitir a saída de Israel. O povo parte com recursos recebidos e acompanhado por estrangeiros, em grande pressa. A noite da libertação é instituída como memorial, e as ordenanças finais explicitam as condições de participação na festa.",
+        "reading_method": "Acompanhe a sequência promessa, instruções, obediência, juízo, libertação e memorial. Observe como o relato alterna narrativa e leis, compare os versos 14, 26–27 e 42, e só depois leia as referências do Novo Testamento. Distinga o sentido histórico do evento de sua recepção cristológica.",
+        "movements": [
+          {
+            "title": "Preparação e proteção",
+            "start": 1,
+            "end": 13,
+            "explanation": "A palavra do Senhor define a refeição, o sinal nas portas e a esperança de proteção antes da saída."
+          },
+          {
+            "title": "Memória em forma de festa",
+            "start": 14,
+            "end": 20,
+            "explanation": "A celebração anual faz da libertação uma história lembrada e transmitida por todas as gerações."
+          },
+          {
+            "title": "Ensino e obediência",
+            "start": 21,
+            "end": 28,
+            "explanation": "Moisés comunica as ordens às famílias por meio dos líderes, e a resposta inclui adoração, prática e ensino aos filhos."
+          },
+          {
+            "title": "Juízo e saída autorizada",
+            "start": 29,
+            "end": 36,
+            "explanation": "O grande clamor do Egito acompanha a decisão do faraó de deixar Israel partir; o povo recebe recursos para a jornada."
+          },
+          {
+            "title": "A partida lembrada",
+            "start": 37,
+            "end": 42,
+            "explanation": "O deslocamento iniciado em Ramessés, acompanhado de outros povos, é recordado como ação libertadora do Senhor."
+          },
+          {
+            "title": "A comunidade da Páscoa",
+            "start": 43,
+            "end": 51,
+            "explanation": "As condições de participação explicitam a relação entre aliança, pertencimento e refeição, e a conclusão confirma a saída de Israel."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "A refeição admite a cooperação entre famílias pequenas e vizinhos, e não exige desperdício de um animal inteiro por casa."
+          },
+          {
+            "verse": 13,
+            "insight": "O sinal de sangue é vinculado à palavra de Deus e à sua promessa de poupar as casas; não tem força autônoma."
+          },
+          {
+            "verse": 27,
+            "insight": "O ensino às crianças liga a prática celebrada ao acontecimento histórico recordado, e a resposta do povo é adoração."
+          },
+          {
+            "verse": 38,
+            "insight": "A presença de estrangeiros na saída é explicitada pelo narrador; as regras de participação ritual aparecem nos versos finais."
+          },
+          {
+            "verse": 49,
+            "insight": "A lei da Páscoa é comum ao israelita e ao estrangeiro residente que participa conforme as condições indicadas."
+          }
+        ],
+        "biblical_theology": "A Páscoa fundamenta a memória de Israel no ato libertador do Senhor. Deuteronômio renova a lembrança da aflição e da saída. Na leitura cristã da Bíblia, 1 Coríntios 5 emprega a imagem do cordeiro sacrificado e dos pães sem fermento para falar de Cristo e santidade comunitária; João 19 destaca a ausência de ossos quebrados no crucificado. A leitura canônica reconhece continuidade e novidade sem declarar que a Páscoa judaica tenha perdido seu próprio sentido. Cristo é a base da salvação pela graça, e a obediência decorre da fé, não de mérito ritual.",
+        "doctrines": [
+          {
+            "title": "Graça e fé obediente",
+            "verse": 13,
+            "teaching": "Deus promete proteção antes da resposta de Israel. O gesto ordenado expressa confiança na promessa e não produz poder independente de Deus.",
+            "limit": "Não usar sangue, objetos ou gestos religiosos como amuletos ou garantia automática de proteção."
+          },
+          {
+            "title": "Memória e discipulado",
+            "verse": 27,
+            "teaching": "A festa transmite a história da libertação mediante perguntas, respostas e adoração; a fé é ensinada numa vida comunitária que recorda a ação divina.",
+            "limit": "Não impor coerção religiosa às crianças, nem tratar perguntas sinceras como desobediência."
+          },
+          {
+            "title": "Juízo e libertação",
+            "verse": 29,
+            "teaching": "O narrador atribui o juízo ao Senhor e o liga ao confronto com o poder opressor do faraó. A gravidade das mortes exige sobriedade diante do relato.",
+            "limit": "Não transportar o juízo histórico para uma licença de vingança, hostilidade étnica ou violência religiosa."
+          },
+          {
+            "title": "Redenção em Cristo",
+            "verse": 46,
+            "teaching": "Na recepção cristã, o cordeiro sem ossos quebrados encontra ressonância na morte de Jesus, e Paulo associa a linguagem pascal à obra do Salvador.",
+            "limit": "Não substituir a memória judaica por alegorias para todos os detalhes do rito nem exigir seu cumprimento para receber a graça cristã."
+          }
+        ],
+        "interpretive_care": "Não identificar o faraó com uma figura histórica específica, calcular a população total, inferir itinerário moderno ou fixar a cronologia a partir dos 430 anos sem considerar as questões textuais e históricas. Não recusar a gravidade da morte de primogênitos, nem a transformar em justificativa para violência ou culpa coletiva de povos modernos. Distinguir a Páscoa judaica da leitura cristológica do Novo Testamento; não apresentar a circuncisão ou a refeição judaica como condição para a salvação do cristão. O texto descreve a escravidão em seu mundo antigo; isso não a legitima como norma contemporânea.",
+        "questions": [
+          "Como a preparação antes da libertação expressa confiança na palavra de Deus sem reduzir a fé a uma técnica de proteção?",
+          "O que os versos 26–27 ensinam sobre transmitir a fé por meio de diálogo, memória e prática comunitária?",
+          "Como podemos reconhecer a dimensão salvadora de Cristo ao ler este capítulo e, ao mesmo tempo, respeitar Israel e lamentar a dor narrada?"
+        ],
+        "exercise": "Leia Êxodo 12:12–14, 26–30 e 40–49. Escreva três frases: o que Deus promete, o que o povo faz e o que a geração seguinte deve recordar. Compare então 1 Coríntios 5:6–8 e destaque uma aplicação concreta de sinceridade e serviço para esta semana.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor dirige sua palavra a Moisés e Arão ainda no Egito.",
+            "interpretation": "A libertação começa com uma instrução divina aos mediadores, antes que o povo possa deixar o território de opressão.",
+            "limit": "Não confundir a comissão singular com autorização ilimitada aos líderes."
+          },
+          {
+            "verse": 2,
+            "observation": "O mês da libertação passa a abrir o calendário dos hebreus.",
+            "interpretation": "A identidade coletiva é reorganizada pela memória da ação salvadora de Deus; o tempo também torna-se ocasião de gratidão.",
+            "limit": "Não usar este verso para determinar datas modernas sem estudo adicional."
+          },
+          {
+            "verse": 3,
+            "observation": "A comunidade deve separar no décimo dia um animal para cada família.",
+            "interpretation": "O cuidado divino é apresentado de modo comunitário e doméstico; a preparação envolve as famílias concretas de Israel.",
+            "limit": "Não prescrever a adoção do ritual a toda família cristã."
+          },
+          {
+            "verse": 4,
+            "observation": "Uma família pequena deve compartilhar a refeição com o vizinho próximo.",
+            "interpretation": "A ordenança considera a capacidade real de cada casa, favorecendo uma participação proporcional às necessidades e evitando excesso.",
+            "limit": "Não supor que a divisão doméstica seja a única forma legítima de comunidade."
+          },
+          {
+            "verse": 5,
+            "observation": "O animal deve ser macho de um ano, sem defeito, cordeiro ou cabrito.",
+            "interpretation": "As características prescritas ressaltam o cuidado na separação da oferta; o rito possui critérios próprios definidos pela palavra divina.",
+            "limit": "Não associar defeito físico humano à falta de valor espiritual."
+          },
+          {
+            "verse": 6,
+            "observation": "O animal é guardado até o dia catorze e sacrificado no fim da tarde.",
+            "interpretation": "A preparação e a hora comum unem as famílias em torno de um acontecimento coletivo de aliança.",
+            "limit": "Não inferir desta instrução uma data exata para a crucificação."
+          },
+          {
+            "verse": 7,
+            "observation": "O sangue marca o alto e as laterais das portas das casas da refeição.",
+            "interpretation": "A promessa de proteção recebe um sinal visível ligado àquele contexto; a ação não é apresentada como mágica independente de Deus.",
+            "limit": "Não aplicar sangue em casas como fórmula de segurança."
+          },
+          {
+            "verse": 8,
+            "observation": "A refeição reúne carne assada, pães sem fermento e ervas amargas.",
+            "interpretation": "A memória da libertação envolve uma experiência concreta e partilhada. Os alimentos compõem o rito tal como ordenado.",
+            "limit": "O verso não explica separadamente o simbolismo de cada ingrediente."
+          },
+          {
+            "verse": 9,
+            "observation": "A carne deve ser assada integralmente, não crua ou cozida em água.",
+            "interpretation": "O modo específico de preparo conserva a singularidade daquela refeição ritual; não se trata de regra geral de alimentação.",
+            "limit": "Não extrair recomendações médicas do modo ritual de preparo."
+          },
+          {
+            "verse": 10,
+            "observation": "O que restar da refeição até a manhã deve ser queimado.",
+            "interpretation": "A refeição é situada naquela noite e seu uso delimitado; o animal não é destinado a uma reserva doméstica indefinida.",
+            "limit": "Não generalizar a ordem para justificar desperdício contemporâneo."
+          },
+          {
+            "verse": 11,
+            "observation": "Israel deve comer vestido, calçado e com cajado, pronto para partir.",
+            "interpretation": "A refeição celebra uma libertação ainda esperada. A prontidão material traduz confiança na palavra que anuncia a saída.",
+            "limit": "Não exigir precipitação em decisões pessoais em nome da fé."
+          },
+          {
+            "verse": 12,
+            "observation": "O Senhor anuncia a morte dos primogênitos e juízo sobre os deuses do Egito.",
+            "interpretation": "O enfrentamento alcança a pretensão de poder que sustenta a opressão; a narrativa atribui o juízo ao próprio Senhor.",
+            "limit": "Não identificar automaticamente deuses específicos nem legitimar violência religiosa."
+          },
+          {
+            "verse": 13,
+            "observation": "O sangue é sinal nas casas; Deus promete poupá-las da destruição.",
+            "interpretation": "A eficácia da proteção é atribuída à fidelidade da palavra divina. Israel responde realizando o gesto instituído.",
+            "limit": "Não transformar o sinal em amuleto ou garantia universal de invulnerabilidade."
+          },
+          {
+            "verse": 14,
+            "observation": "Aquele dia será uma festa memorial para as gerações de Israel.",
+            "interpretation": "A gratidão recebe lugar durável no tempo; a comunidade não deve esquecer a história que fundamenta sua existência.",
+            "limit": "Não apagar a continuidade histórica da Páscoa judaica."
+          },
+          {
+            "verse": 15,
+            "observation": "Por sete dias não se come pão fermentado, sob pena de exclusão da comunidade.",
+            "interpretation": "A disciplina ritual expressa a seriedade do pertencimento e da memória da libertação no contexto da aliança israelita.",
+            "limit": "Não aplicar a penalidade diretamente à igreja cristã."
+          },
+          {
+            "verse": 16,
+            "observation": "O primeiro e o último dias terão reunião santa e trabalho restrito à comida.",
+            "interpretation": "O tempo comunitário é separado para a comemoração. A preparação necessária da refeição permanece permitida.",
+            "limit": "Não impor todas as regras festivas antigas a trabalhadores modernos."
+          },
+          {
+            "verse": 17,
+            "observation": "A festa dos pães sem fermento recorda a retirada de Israel do Egito.",
+            "interpretation": "A celebração constitui testemunho do que Deus fez, não apenas atividade humana recorrente sem relação com a história.",
+            "limit": "Não confundir participação em festa com mérito salvador."
+          },
+          {
+            "verse": 18,
+            "observation": "A instrução delimita a festa da tarde do dia catorze ao dia vinte e um.",
+            "interpretation": "A delimitação temporal ajuda famílias e gerações sucessivas a compartilhar a mesma memória ritual.",
+            "limit": "Não calcular equivalência atual de datas sem verificar os calendários."
+          },
+          {
+            "verse": 19,
+            "observation": "A ausência de fermento vale para residentes estrangeiros e israelitas nativos.",
+            "interpretation": "As exigências da festa abrangem a comunidade, não apenas uma origem familiar. O pertencimento envolve responsabilidades comuns.",
+            "limit": "Não usar sanções rituais como licença de hostilidade a estrangeiros."
+          },
+          {
+            "verse": 20,
+            "observation": "Todas as casas devem evitar comida fermentada e comer pão sem fermento.",
+            "interpretation": "O memorial chega à rotina doméstica, tornando concreta a lembrança da partida e a unidade da comunidade.",
+            "limit": "Não declarar o fermento intrinsecamente impuro para todo uso."
+          },
+          {
+            "verse": 21,
+            "observation": "Moisés reúne os líderes de Israel e orienta a separação dos cordeiros.",
+            "interpretation": "A ordem recebida é comunicada aos responsáveis pelas famílias, tornando a liderança instrumento de serviço à comunidade.",
+            "limit": "Não presumir imunidade de líderes a correção ou prestação de contas."
+          },
+          {
+            "verse": 22,
+            "observation": "O hissopo leva sangue às portas e as famílias permanecem dentro até a manhã.",
+            "interpretation": "O sinal e a permanência correspondem à instrução específica da noite da Páscoa, expressando confiança obediente.",
+            "limit": "Não converter hissopo ou sangue em objetos mágicos."
+          },
+          {
+            "verse": 23,
+            "observation": "O Senhor vê as marcas e não permite que o destruidor entre nas casas.",
+            "interpretation": "A narrativa descreve proteção sob a autoridade do Senhor, que determina os limites da ação destruidora naquela noite.",
+            "limit": "Não elaborar uma angelologia completa a partir do termo destruidor."
+          },
+          {
+            "verse": 24,
+            "observation": "A ordem deve ser observada também pelos descendentes dos israelitas.",
+            "interpretation": "A história da graça recebida torna-se responsabilidade intergeracional, preservada em práticas e ensino.",
+            "limit": "Não fazer da observância ritual judaica condição de salvação cristã."
+          },
+          {
+            "verse": 25,
+            "observation": "A celebração deve continuar quando Israel habitar na terra prometida.",
+            "interpretation": "O memorial não se restringe ao cenário da crise: em nova situação, o povo deve recordar a origem de sua liberdade.",
+            "limit": "Não usar a promessa territorial para resolver conflitos geopolíticos atuais."
+          },
+          {
+            "verse": 26,
+            "observation": "Os filhos perguntarão o significado daquela comemoração familiar.",
+            "interpretation": "A pergunta da criança abre espaço para explicar a fé com atenção e clareza; o rito convida à compreensão e não só à repetição.",
+            "limit": "Não silenciar dúvidas legítimas com exigências de obediência cega."
+          },
+          {
+            "verse": 27,
+            "observation": "A resposta recorda a proteção das casas israelitas; o povo adora.",
+            "interpretation": "Memória e adoração se unem: a ação do Senhor é explicada como fundamento da celebração e da gratidão.",
+            "limit": "Não ensinar a celebrar a dor de outros povos."
+          },
+          {
+            "verse": 28,
+            "observation": "Israel executa as instruções que chegaram por Moisés e Arão.",
+            "interpretation": "A comunidade não mantém a promessa apenas no discurso; sua preparação concreta constitui uma resposta de fé à palavra recebida.",
+            "limit": "Não tratar obediência como conquista meritória da graça."
+          },
+          {
+            "verse": 29,
+            "observation": "O juízo da meia-noite atinge os primeiros filhos de todas as posições e as primeiras crias.",
+            "interpretation": "A narrativa cumpre a advertência anterior e mostra a extensão trágica da crise, da casa real à prisão. Exige sobriedade, não júbilo diante da morte.",
+            "limit": "Não reproduzir o juízo nem imputar culpa pessoal aos primogênitos atingidos."
+          },
+          {
+            "verse": 30,
+            "observation": "O Egito se levanta durante a noite em meio a um grande clamor.",
+            "interpretation": "A dor atravessa o relato de libertação. A expressão coletiva destaca a catástrofe sem oferecer um inventário de cada família.",
+            "limit": "Não banalizar luto humano ou convertê-lo em triunfo religioso."
+          },
+          {
+            "verse": 31,
+            "observation": "Faraó manda chamar os enviados e ordena que Israel parta para servir ao Senhor.",
+            "interpretation": "A demanda recusada desde o início é agora concedida; a autoridade que impedia o culto deixa de manter o povo no país.",
+            "limit": "Não equiparar a permissão forçada a um arrependimento comprovado."
+          },
+          {
+            "verse": 32,
+            "observation": "O rei concede a saída com os rebanhos e pede uma bênção.",
+            "interpretation": "A resistência a liberar as posses de Israel é vencida, e o próprio rei agora solicita bênção aos que expulsava.",
+            "limit": "Não afirmar que o pedido representa conversão do faraó."
+          },
+          {
+            "verse": 33,
+            "observation": "Os egípcios pressionam Israel a sair, temendo novas mortes.",
+            "interpretation": "A ordem de partida também recebe impulso do medo da população; a saída não é descrita como simples negociação pacífica.",
+            "limit": "Não generalizar a atitude de egípcios da narrativa aos povos atuais."
+          },
+          {
+            "verse": 34,
+            "observation": "O povo leva a massa sem fermentar, amassadeiras e roupas em trouxas.",
+            "interpretation": "Os detalhes domésticos concretizam a urgência da saída e ajudam o leitor a entender a memória dos pães sem fermento.",
+            "limit": "Não inferir a logística completa da viagem por esses objetos."
+          },
+          {
+            "verse": 35,
+            "observation": "Os israelitas pedem prata, ouro e roupas conforme orientação de Moisés.",
+            "interpretation": "A partida inclui recursos materiais recebidos dos egípcios, aspecto da história de libertação de trabalhadores explorados.",
+            "limit": "Não usar o relato como regra de enriquecimento mediante fé."
+          },
+          {
+            "verse": 36,
+            "observation": "Os egípcios concedem os bens de boa vontade pela ação do Senhor.",
+            "interpretation": "A inversão da condição servil manifesta-se também no recebimento de recursos, sem que Israel seja apresentado como conquistador militar.",
+            "limit": "Não prometer restituição financeira automática aos oprimidos."
+          },
+          {
+            "verse": 37,
+            "observation": "Israel parte de Ramessés para Sucote com uma multidão descrita como seiscentos mil homens.",
+            "interpretation": "A linguagem de multidão ressalta a dimensão coletiva da saída. Mulheres e crianças também são mencionadas na comunidade em movimento.",
+            "limit": "Não extrapolar uma população exata nem fixar a rota por conjectura."
+          },
+          {
+            "verse": 38,
+            "observation": "Uma multidão de estrangeiros e grandes rebanhos acompanha os israelitas.",
+            "interpretation": "A libertação narrada não envolve somente pessoas de origem israelita; o grupo que parte inclui gente de outras origens.",
+            "limit": "Não declarar o estatuto religioso de cada pessoa que acompanhou a saída."
+          },
+          {
+            "verse": 39,
+            "observation": "A massa é assada sem fermento porque a expulsão impediu preparativos demorados.",
+            "interpretation": "O pão da festa corresponde à experiência narrada da partida apressada, como o memorial posterior explicita em Deuteronômio.",
+            "limit": "Não atribuir significado alegórico universal a todos os alimentos."
+          },
+          {
+            "verse": 40,
+            "observation": "A ONBV registra quatrocentos e trinta anos de habitação israelita no Egito.",
+            "interpretation": "A duração sublinha a longa história que precede a libertação. A tradição textual e questões cronológicas requerem estudo próprio.",
+            "limit": "Não fixar a data do êxodo mediante cálculo isolado deste número."
+          },
+          {
+            "verse": 41,
+            "observation": "No fim daquele período, todas as tribos do povo saem do Egito.",
+            "interpretation": "A narrativa destaca o cumprimento da libertação coletiva ao fim do tempo recordado, e não apenas a fuga de alguns indivíduos.",
+            "limit": "Não reconstruir a composição exata de cada tribo nesse momento."
+          },
+          {
+            "verse": 42,
+            "observation": "A noite da libertação é lembrada como noite do Senhor por Israel.",
+            "interpretation": "A vigília memorial conserva a ação divina no centro da identidade comunitária: o povo lembra que foi Deus quem o tirou.",
+            "limit": "Não declarar que toda celebração judaica deve assumir sentido cristão."
+          },
+          {
+            "verse": 43,
+            "observation": "A regra da Páscoa começa proibindo a participação do estrangeiro.",
+            "interpretation": "O rito possui fronteiras de pertencimento à aliança; os versos seguintes esclarecem condições distintas de participação.",
+            "limit": "Não isolar o verso das exceções nem justificar xenofobia."
+          },
+          {
+            "verse": 44,
+            "observation": "O escravo comprado poderá participar depois de circuncidado.",
+            "interpretation": "A condição ritual inclui pessoas em situação social subordinada, mas o relato ainda pertence a uma sociedade onde havia escravidão.",
+            "limit": "Não justificar escravidão nem impor circuncisão a cristãos."
+          },
+          {
+            "verse": 45,
+            "observation": "Estrangeiros de passagem e trabalhadores assalariados não participarão da refeição.",
+            "interpretation": "A ordenança diferencia circunstâncias de residência e pertencimento ritual, não descrevendo uma avaliação do valor humano dos grupos.",
+            "limit": "Não retirar direitos civis ou dignidade de visitantes ou trabalhadores."
+          },
+          {
+            "verse": 46,
+            "observation": "A carne deve ser comida numa casa, sem sair dela nem quebrar os ossos.",
+            "interpretation": "A unidade da refeição é preservada, e João posteriormente emprega a linguagem dos ossos não quebrados para interpretar a morte de Jesus.",
+            "limit": "Não afirmar que todos os detalhes rituais são previsões diretas."
+          },
+          {
+            "verse": 47,
+            "observation": "Toda a comunidade israelita deve celebrar a Páscoa.",
+            "interpretation": "A libertação é memória compartilhada, não privilégio de sacerdotes ou de poucas famílias; a participação reúne Israel.",
+            "limit": "Não impor observância pascal judaica para ingresso na igreja."
+          },
+          {
+            "verse": 48,
+            "observation": "O estrangeiro residente que quiser participar deve seguir a circuncisão dos homens de sua casa.",
+            "interpretation": "A ordenança oferece acesso ritual mediante o sinal da aliança; aquele participante é considerado como um israelita de origem.",
+            "limit": "Não praticar coerção corporal ou transformar o rito em condição cristã de salvação."
+          },
+          {
+            "verse": 49,
+            "observation": "Uma mesma lei é aplicada ao israelita de nascimento e ao estrangeiro residente.",
+            "interpretation": "O pertencimento à comunidade ritual traz normas comuns aos participantes, sem que a diferença de origem justifique critérios duplos.",
+            "limit": "Não presumir que o verso esgote o tema da cidadania moderna."
+          },
+          {
+            "verse": 50,
+            "observation": "Os israelitas cumprem o que Deus ordenou por meio dos dois enviados.",
+            "interpretation": "A obediência coletiva fecha o conjunto das instruções e corresponde ao memorial recebido desde o começo do capítulo.",
+            "limit": "Não usar a resposta de Israel para exigir submissão abusiva a autoridades."
+          },
+          {
+            "verse": 51,
+            "observation": "Naquele dia o Senhor retira Israel do Egito segundo suas tribos.",
+            "interpretation": "A conclusão atribui a libertação ao Senhor e prepara a jornada posterior, na qual o povo aprenderá a viver como comunidade libertada.",
+            "limit": "Não prometer que toda libertação contemporânea ocorra no mesmo prazo."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 33,
+    "study": {
+      "literary_context": {
+        "author": "O salmo não identifica seu autor na ONBV; a atribuição pessoal deve permanecer aberta.",
+        "audience": "A congregação de Israel é chamada a louvar, mas o convite ao temor reverente alcança toda a humanidade.",
+        "genre": "Hino de louvor comunitário ao Criador e Soberano.",
+        "setting": "O poeta contempla a criação e contrapõe a confiança no Senhor aos recursos militares de reis e nações; nenhum episódio particular é identificado."
+      },
+      "exegesis": {
+        "structure": "1–5: Convocação ao louvor; 6–9: Poder criador; 10–15: Soberania sobre povos; 16–22: Limites do poder humano e esperança.",
+        "terms": [
+          {
+            "term": "Palavra",
+            "explanation": "A expressão designa o pronunciamento eficaz e verdadeiro do Senhor, que cria e sustenta a confiança de seu povo."
+          },
+          {
+            "term": "Justiça",
+            "explanation": "A conduta divina fiel e reta serve de fundamento ao julgamento e ao louvor."
+          },
+          {
+            "term": "Amor constante",
+            "explanation": "A bondade comprometida de Deus, na qual o povo deposita sua esperança."
+          },
+          {
+            "term": "Temor",
+            "explanation": "Reverência que reconhece a diferença entre o Criador e as criaturas."
+          }
+        ]
+      },
+      "theology": "O Senhor é digno de louvor não apenas por sua força, mas por sua bondade e justiça. O poder que cria não se confunde com poder militar. A graça chama o povo a responder com reverência e fé, enquanto a esperança cristã permanece firme mesmo quando a proteção não assume a forma de livramento imediato.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 1,
+          "start": 1,
+          "end": 5,
+          "explanation": "O início de Gênesis relaciona a criação à palavra eficaz de Deus, fundamento da admiração do salmista."
+        },
+        {
+          "book_id": 23,
+          "chapter": 40,
+          "start": 27,
+          "end": 31,
+          "explanation": "Isaías consola Israel recordando que o Criador não se cansa e sustenta os que esperam nele."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 1,
+          "end": 3,
+          "explanation": "A fé reconhece o mundo como obra da ordem divina, mesmo sem testemunhar sua origem."
+        },
+        {
+          "book_id": 45,
+          "chapter": 8,
+          "start": 35,
+          "end": 39,
+          "explanation": "O amor de Cristo permanece mesmo em fome, perigo e morte; a esperança não é imunidade às crises."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para aprofundar o ambiente social e literário da passagem."
+        }
+      ],
+      "reflection": "O louvor amadurece quando reconhecemos a fidelidade de Deus antes de medir nossa segurança por recursos visíveis.",
+      "tension": "O mundo apresenta poder militar e planos políticos como garantias; o salmo declara seus limites sem negar a necessidade de agir responsavelmente.",
+      "learning": "A esperança nasce no caráter do Criador e se manifesta em gratidão, temor e dependência, não em passividade.",
+      "applications": [
+        "Separe um momento para louvar a Deus por sua justiça e bondade, não somente por benefícios recebidos.",
+        "Identifique um recurso no qual deposita confiança absoluta; use-o com responsabilidade sem tratá-lo como salvador.",
+        "Partilhe alimento ou outra ajuda com alguém em necessidade e ore com essa pessoa."
+      ],
+      "prayer": "Senhor, tua palavra é firme e tua bondade sustenta nossa esperança. Ensina-nos a louvar com sinceridade, agir com justiça e esperar em ti. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:33",
+        "edition": "ONBV",
+        "thesis": "A palavra fiel do Criador fundamenta a alegria e a esperança de um povo que não confunde força humana com salvação.",
+        "summary": "A comunidade é chamada a renovar seu louvor diante da fidelidade e da justiça de Deus. O poeta contempla os céus e as águas como obra de sua palavra e, a partir daí, convoca a terra ao temor. Os planos humanos e as armas revelam seus limites diante daquele que conhece cada coração. O hino conclui com confiança e súplica pelo amor constante do Senhor.",
+        "reading_method": "Observe a sequência entre louvor, criação, governo e esperança. Leia a advertência contra a confiança militar à luz do clamor final por misericórdia.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 5,
+            "title": "Louvor e caráter",
+            "explanation": "A alegria, a música e a nova canção respondem à fidelidade e bondade de Deus."
+          },
+          {
+            "start": 6,
+            "end": 9,
+            "title": "Criação pela palavra",
+            "explanation": "O universo e suas águas testemunham o poder da ordem divina, evocando temor reverente."
+          },
+          {
+            "start": 10,
+            "end": 15,
+            "title": "Governo do Criador",
+            "explanation": "O Senhor conhece os corações e não está sujeito aos projetos das nações."
+          },
+          {
+            "start": 16,
+            "end": 22,
+            "title": "Esperança e dependência",
+            "explanation": "A confiança deixa de repousar no poder bélico e se volta ao cuidado do Senhor."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "A palavra verdadeira e as obras fiéis constituem a razão explícita do louvor."
+          },
+          {
+            "verse": 6,
+            "insight": "A correspondência entre palavra e sopro intensifica a imagem do poder criador."
+          },
+          {
+            "verse": 12,
+            "insight": "O bem do povo escolhido é ter o Senhor como seu Deus."
+          },
+          {
+            "verse": 17,
+            "insight": "O recurso militar mais promissor não tem poder autônomo de salvar."
+          },
+          {
+            "verse": 22,
+            "insight": "O hino termina em súplica: a esperança é relação de dependência, não autossuficiência."
+          }
+        ],
+        "biblical_theology": "Gênesis apresenta o Deus que cria por sua palavra; os profetas lembram que o mesmo Criador sustenta os fracos. Hebreus confessa essa origem pela fé. Em Cristo, a esperança persiste em meio a sofrimentos, como Paulo testemunha, pois nenhuma calamidade externa torna insuficiente o amor de Deus.",
+        "doctrines": [
+          {
+            "title": "Criação",
+            "verse": 6,
+            "teaching": "A existência do universo depende do Criador e manifesta a eficácia de sua palavra.",
+            "limit": "A linguagem poética não fornece uma descrição técnica de cosmologia."
+          },
+          {
+            "title": "Providência",
+            "verse": 18,
+            "teaching": "O Senhor conhece e cuida daqueles que depositam sua esperança em seu amor fiel.",
+            "limit": "O cuidado não deve ser interpretado como promessa de ausência de fome ou sofrimento."
+          }
+        ],
+        "interpretive_care": "A linguagem de criação é poética e teológica, não uma proposta científica sobre oceanos ou astronomia. A eleição de Israel não autoriza nacionalismo religioso moderno. Os versos sobre livramento devem ser lidos em diálogo com outros textos bíblicos que narram sofrimento de pessoas fiéis; não culpabilize vítimas da fome.",
+        "questions": [
+          "Qual é a ligação entre caráter divino e louvor nos primeiros versos?",
+          "Que diferenças existem entre usar recursos humanos e depositar neles a esperança última?",
+          "Como o verso 22 ensina a orar em períodos de insegurança?"
+        ],
+        "exercise": "Faça duas colunas no diário: motivos de louvor pelo caráter de Deus e preocupações que precisa entregar a ele; escolha uma ação de cuidado ao próximo.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O poeta chama os justos à alegria diante do Senhor.",
+            "interpretation": "A adoração corresponde à vida orientada pela justiça; não é mero espetáculo emocional.",
+            "limit": "Não exige que o adorador esconda a tristeza."
+          },
+          {
+            "verse": 2,
+            "observation": "A gratidão é cantada com instrumentos de cordas.",
+            "interpretation": "O louvor coletivo mobiliza dons e recursos culturais disponíveis para honrar a Deus.",
+            "limit": "Não fixa uma instrumentação obrigatória para igrejas."
+          },
+          {
+            "verse": 3,
+            "observation": "Pede-se uma nova canção executada com alegria.",
+            "interpretation": "A gratidão encontra expressão renovada e cuidadosamente preparada, sem reduzir a adoração à rotina.",
+            "limit": "Não desqualifica hinos antigos nem exige habilidade profissional."
+          },
+          {
+            "verse": 4,
+            "observation": "A palavra verdadeira e a fidelidade divina motivam o canto.",
+            "interpretation": "O caráter do Senhor confere fundamento objetivo à adoração, mesmo quando as emoções variam.",
+            "limit": "Não garante que toda impressão devocional seja verdadeira."
+          },
+          {
+            "verse": 5,
+            "observation": "Deus ama a justiça e a terra está cheia de sua bondade.",
+            "interpretation": "O poder divino não é arbitrário: está ligado à retidão e ao cuidado que se manifesta na criação.",
+            "limit": "Não nega a existência de injustiças na terra."
+          },
+          {
+            "verse": 6,
+            "observation": "Céus e corpos celestes são obra da palavra e do sopro divinos.",
+            "interpretation": "A imagem poética afirma a dependência de toda a criação em relação ao Deus que fala eficazmente.",
+            "limit": "Não descreve processo astronômico detalhado."
+          },
+          {
+            "verse": 7,
+            "observation": "Os oceanos e águas são reunidos pelo Criador.",
+            "interpretation": "O domínio de Deus sobre as águas comunica ordem onde o ser humano percebe forças indomáveis.",
+            "limit": "A metáfora não é engenharia literal."
+          },
+          {
+            "verse": 8,
+            "observation": "Todos os habitantes são convocados a temer o Senhor.",
+            "interpretation": "O alcance da convocação é universal porque a autoridade do Criador não se limita a Israel.",
+            "limit": "Reverência não equivale a pânico religioso."
+          },
+          {
+            "verse": 9,
+            "observation": "A ordem divina basta para que o universo apareça.",
+            "interpretation": "O poeta realça a eficácia incomparável da palavra de Deus, distinta das ordens humanas limitadas.",
+            "limit": "Não promete poder criador às palavras do crente."
+          },
+          {
+            "verse": 10,
+            "observation": "Deus frustra os planos das nações desobedientes.",
+            "interpretation": "A soberania do Senhor delimita as pretensões de poderes políticos que se opõem a sua justiça.",
+            "limit": "Não identifica automaticamente toda derrota política como castigo."
+          },
+          {
+            "verse": 11,
+            "observation": "Os planos do Senhor permanecem por todas as gerações.",
+            "interpretation": "Em contraste com projetos mutáveis, o propósito divino inspira confiança duradoura em sua fidelidade.",
+            "limit": "Não elimina a responsabilidade das escolhas humanas."
+          },
+          {
+            "verse": 12,
+            "observation": "Feliz é o povo escolhido que tem o Senhor como Deus.",
+            "interpretation": "A bem-aventurança repousa na relação de pertencimento ao Senhor, não no tamanho de um território.",
+            "limit": "Não autoriza superioridade étnica ou nacional."
+          },
+          {
+            "verse": 13,
+            "observation": "Do céu o Senhor contempla toda humanidade.",
+            "interpretation": "O alcance universal do olhar divino impede que algum povo seja considerado invisível ao Criador.",
+            "limit": "Não indica localização física mensurável de Deus."
+          },
+          {
+            "verse": 14,
+            "observation": "Do seu santo lugar Deus observa todos os habitantes.",
+            "interpretation": "A nota alternativa de trono reforça a imagem do governo que conhece a vida terrestre.",
+            "limit": "Não define a forma material da habitação divina."
+          },
+          {
+            "verse": 15,
+            "observation": "O Criador conhece os corações e as ações de cada um.",
+            "interpretation": "O conhecimento divino alcança motivações e atos, convocando à sinceridade e à responsabilidade.",
+            "limit": "Não autoriza presumir intenções alheias."
+          },
+          {
+            "verse": 16,
+            "observation": "Nem exércitos nem guerreiros asseguram a vida do rei.",
+            "interpretation": "A insuficiência da força humana desafia a pretensão militar de exercer controle absoluto sobre o destino.",
+            "limit": "Não condena toda medida legítima de proteção."
+          },
+          {
+            "verse": 17,
+            "observation": "O cavalo preparado para a guerra não garante vitória.",
+            "interpretation": "Um recurso poderoso continua limitado e não deve receber a confiança que pertence ao Senhor.",
+            "limit": "Não impede planejamento ou uso responsável de recursos."
+          },
+          {
+            "verse": 18,
+            "observation": "O olhar protetor do Senhor volta-se aos que dependem de seu amor.",
+            "interpretation": "A reverência e a esperança são respostas relacionais ao cuidado divino, não técnicas de autoproteção.",
+            "limit": "Não mede a fé pelo sucesso material."
+          },
+          {
+            "verse": 19,
+            "observation": "O poeta declara livramento em perigo mortal e fome.",
+            "interpretation": "A promessa poética testemunha o poder e a bondade do Senhor nas crises que ameaçam a vida.",
+            "limit": "Não garante que nenhum fiel sofrerá ou morrerá."
+          },
+          {
+            "verse": 20,
+            "observation": "A comunidade chama Deus de ajuda e proteção.",
+            "interpretation": "O plural envolve toda a comunidade em uma esperança compartilhada que reconhece sua necessidade.",
+            "limit": "Não torna dispensável socorrer quem enfrenta perigo."
+          },
+          {
+            "verse": 21,
+            "observation": "A confiança no nome santo gera alegria interior.",
+            "interpretation": "O caráter revelado do Senhor sustenta o coração e dá sentido à alegria da comunidade.",
+            "limit": "Não torna a depressão sinal de incredulidade."
+          },
+          {
+            "verse": 22,
+            "observation": "O salmo termina pedindo amor constante e expressando esperança.",
+            "interpretation": "O louvor desemboca em dependência renovada; o povo não considera a misericórdia uma dívida que Deus precisa pagar.",
+            "limit": "Não condiciona a graça a mérito pessoal."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 40,
+    "chapter_number": 12,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente associado a Mateus; o narrador não se identifica nominalmente neste capítulo.",
+        "audience": "Leitores interessados na identidade messiânica de Jesus à luz das Escrituras de Israel e na vida de seus discípulos.",
+        "genre": "Narrativas de controvérsia, cura, citações proféticas e discursos de Jesus.",
+        "setting": "Os conflitos a respeito do sábado, dos sinais e do Reino situam-se no ambiente judaico do século I; o texto distingue reações concretas de diferentes grupos."
+      },
+      "exegesis": {
+        "structure": "1–14: Sábado e misericórdia; 15–21: Servo; 22–37: Libertação, Espírito e palavras; 38–45: Sinal e resposta; 46–50: Família dos discípulos.",
+        "terms": [
+          {
+            "term": "Sábado",
+            "explanation": "Dia consagrado ao descanso e culto na tradição de Israel; Jesus o interpreta com autoridade messiânica e misericórdia."
+          },
+          {
+            "term": "Filho do Homem",
+            "explanation": "Título usado por Jesus em relação à sua autoridade, missão e destino."
+          },
+          {
+            "term": "Servo",
+            "explanation": "Figura profética de Isaías cuja missão de justiça e mansidão Mateus reconhece em Jesus."
+          },
+          {
+            "term": "Blasfêmia",
+            "explanation": "Fala injuriosa contra Deus; no contexto a acusação atribui ao mal a obra libertadora do Espírito."
+          },
+          {
+            "term": "Reino",
+            "explanation": "O governo salvador de Deus manifestado na ação de Jesus pelo Espírito."
+          }
+        ]
+      },
+      "theology": "Jesus tem autoridade sobre o sábado e manifesta o Reino pelo Espírito. A misericórdia confronta condenações que ignoram a necessidade humana. O Servo não oprime os frágeis, mas chama os ouvintes a reconhecer a obra de Deus e abandonar a resistência. A advertência contra blasfemar do Espírito é séria; não descreve pensamentos intrusivos, dúvidas sinceras ou arrependimento. A graça convida à fé e à obediência.",
+      "connections": [
+        {
+          "book_id": 9,
+          "chapter": 21,
+          "start": 1,
+          "end": 6,
+          "explanation": "A narrativa do pão consagrado oferecido a Davi constitui precedente evocado por Jesus no debate sobre a fome."
+        },
+        {
+          "book_id": 28,
+          "chapter": 6,
+          "start": 4,
+          "end": 6,
+          "explanation": "O profeta confronta a superficialidade do culto que perde o amor e o conhecimento de Deus."
+        },
+        {
+          "book_id": 23,
+          "chapter": 42,
+          "start": 1,
+          "end": 4,
+          "explanation": "A missão do Servo escolhido explica a justiça, mansidão e esperança universal reconhecidas em Jesus."
+        },
+        {
+          "book_id": 41,
+          "chapter": 3,
+          "start": 28,
+          "end": 30,
+          "explanation": "O paralelo de Marcos explicita que a advertência sobre blasfêmia responde à atribuição da obra de Jesus a um espírito maligno."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para aprofundar o ambiente social e literário da passagem."
+        }
+      ],
+      "reflection": "A misericórdia não dispensa discernimento nem obediência; mostra que a autoridade de Jesus alcança o interior e as relações concretas.",
+      "tension": "Os sinais de compaixão despertam admiração e também acusações. A resistência aos sinais revela que a evidência não obriga a fé.",
+      "learning": "Reconhecer Jesus como Senhor implica praticar misericórdia, discernir a obra do Espírito e responder com arrependimento e obediência.",
+      "applications": [
+        "Reveja um hábito religioso que possa estar impedindo o cuidado com alguém necessitado.",
+        "Examine suas palavras em um conflito e procure corrigir acusações ou boatos injustos.",
+        "Quando houver dúvida ou temor espiritual, converse com alguém pastoralmente confiável e busque apoio clínico se houver sofrimento persistente."
+      ],
+      "prayer": "Jesus, Senhor misericordioso, ensina-nos a reconhecer tua obra, cuidar dos frágeis e responder ao Espírito com fé e arrependimento. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "40:12",
+        "edition": "ONBV",
+        "thesis": "Jesus manifesta a autoridade do Reino pela misericórdia e pelo Espírito, convocando as pessoas a uma resposta que se evidencia na palavra e na obediência.",
+        "summary": "O capítulo começa com controvérsias sobre alimento e cura no sábado. Jesus interpreta as Escrituras e afirma sua autoridade, enquanto seus opositores planejam sua morte. Mateus reconhece nele o Servo manso de Isaías. Uma libertação suscita a acusação de aliança com Satanás e Jesus denuncia a resistência ao Espírito e as palavras que a revelam. O sinal de Jonas aponta para sua morte e vindicação; a advertência da casa vazia e a nova família dos discípulos concluem o chamado à resposta.",
+        "reading_method": "Acompanhe as perguntas e acusações, observando como Jesus responde com Escritura, raciocínio e imagens. Compare as atitudes dos interlocutores com as do Servo de Isaías.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 14,
+            "title": "O sábado e a misericórdia",
+            "explanation": "Os conflitos sobre fome e cura revelam o sentido da Lei e a autoridade de Jesus."
+          },
+          {
+            "start": 15,
+            "end": 21,
+            "title": "O Servo manso",
+            "explanation": "A retirada de Jesus e seu cuidado pelos enfermos cumprem a figura profética do Servo."
+          },
+          {
+            "start": 22,
+            "end": 37,
+            "title": "O Reino pelo Espírito",
+            "explanation": "A libertação evidencia o Reino e a acusação injusta revela a necessidade de discernir e examinar as palavras."
+          },
+          {
+            "start": 38,
+            "end": 45,
+            "title": "O sinal de Jonas",
+            "explanation": "A busca de provas é confrontada pelo anúncio do sinal e pela necessidade de arrependimento."
+          },
+          {
+            "start": 46,
+            "end": 50,
+            "title": "A família do discípulo",
+            "explanation": "Jesus aponta a obediência ao Pai como característica de seu novo vínculo comunitário."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 7,
+            "insight": "A citação de Oseias relaciona a misericórdia à inocência dos discípulos condenados."
+          },
+          {
+            "verse": 18,
+            "insight": "A referência ao Espírito vincula a identidade do Servo ao anúncio do Reino no verso 28."
+          },
+          {
+            "verse": 28,
+            "insight": "A libertação realizada pelo Espírito é apresentada como evidência da chegada do Reino."
+          },
+          {
+            "verse": 31,
+            "insight": "A advertência responde à acusação de atribuir a obra divina ao poder maligno."
+          },
+          {
+            "verse": 50,
+            "insight": "O novo vínculo familiar é descrito em relação à vontade do Pai."
+          }
+        ],
+        "biblical_theology": "As Escrituras de Israel fundamentam os argumentos de Jesus: a narrativa de Davi, a misericórdia de Oseias e a missão do Servo de Isaías. O Reino já se manifesta pelo Espírito, mas a justiça alcançará seu cumprimento pleno. O sinal de Jonas é relacionado no próprio Evangelho à morte e ressurreição de Jesus. A graça abre caminho a uma resposta de arrependimento e fidelidade, sem coerção.",
+        "doctrines": [
+          {
+            "title": "Cristologia",
+            "verse": 8,
+            "teaching": "Jesus se apresenta como Senhor do sábado, capaz de interpretar a finalidade do mandamento com autoridade.",
+            "limit": "Não autoriza desprezo contra o sábado judaico nem contra quem o observa."
+          },
+          {
+            "title": "Espírito Santo",
+            "verse": 28,
+            "teaching": "A ação libertadora do Espírito manifesta a chegada do governo de Deus na missão de Jesus.",
+            "limit": "Não permite classificar automaticamente doenças como ações demoníacas."
+          },
+          {
+            "title": "Arrependimento",
+            "verse": 31,
+            "teaching": "A blasfêmia contra o Espírito é advertência grave no contexto de uma atribuição hostil da obra divina ao mal.",
+            "limit": "Não deve ser diagnosticada pela presença de dúvidas, ansiedade ou pensamentos intrusivos."
+          }
+        ],
+        "interpretive_care": "Jesus, seus discípulos e seus interlocutores pertencem ao contexto judaico; as divergências não autorizam antissemitismo ou desprezo pela Torá. A blasfêmia contra o Espírito exige atenção ao contexto dos versos 24–32 e ao paralelo de Marcos; não é um rótulo a aplicar a pessoas ansiosas ou arrependidas. Discernimento espiritual não substitui cuidado médico nem legitima violência. O verso 40 não resolve isoladamente toda questão cronológica da paixão.",
+        "questions": [
+          "Como Jesus relaciona misericórdia, sábado e sua própria autoridade?",
+          "O que o contexto da acusação esclarece sobre a advertência de blasfêmia contra o Espírito?",
+          "De que modo a família definida no verso 50 pode acolher pessoas sem apagar seus vínculos familiares?"
+        ],
+        "exercise": "Leia novamente os versos 18–21 e identifique um gesto de misericórdia que possa realizar nesta semana; examine se suas palavras ajudam a cuidar ou agravam a fragilidade alheia.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Os discípulos arrancam espigas e comem por estarem com fome no sábado.",
+            "interpretation": "A necessidade alimentar concreta desencadeia o conflito sobre os limites da atividade permitida naquele dia.",
+            "limit": "Não equivale a autorização genérica de furto."
+          },
+          {
+            "verse": 2,
+            "observation": "Alguns fariseus condenam a ação como transgressão do sábado.",
+            "interpretation": "A objeção revela uma disputa interpretativa sobre o mandamento, não uma rejeição universal de Jesus por judeus.",
+            "limit": "Não atribui essa posição a todo fariseu."
+          },
+          {
+            "verse": 3,
+            "observation": "Jesus pergunta se conhecem o episódio em que Davi sentiu fome.",
+            "interpretation": "A resposta se inicia com um recurso às Escrituras compartilhadas, deslocando a discussão para um precedente reconhecido.",
+            "limit": "Não apresenta Davi como impecável."
+          },
+          {
+            "verse": 4,
+            "observation": "Jesus recorda que Davi e seus companheiros comeram pão consagrado.",
+            "interpretation": "O exemplo coloca necessidades humanas em tensão com regras cultuais e prepara o argumento pela misericórdia.",
+            "limit": "Não apaga todas as distinções cultuais de Israel."
+          },
+          {
+            "verse": 5,
+            "observation": "Sacerdotes trabalham no templo aos sábados sem culpa.",
+            "interpretation": "A própria Lei contempla atividades necessárias em um dia consagrado, de modo que interpretação requer atenção à finalidade.",
+            "limit": "Não justifica toda exploração laboral."
+          },
+          {
+            "verse": 6,
+            "observation": "Jesus afirma que ali está alguém maior que o templo.",
+            "interpretation": "A autoridade messiânica apresentada excede a do centro cultual que fundamentava o argumento precedente.",
+            "limit": "Não autoriza desprezar a história do templo."
+          },
+          {
+            "verse": 7,
+            "observation": "A citação de Oseias denuncia condenação de inocentes sem misericórdia.",
+            "interpretation": "O amor requerido por Deus orienta a leitura do mandamento e desafia um culto indiferente à necessidade humana.",
+            "limit": "Não afirma que toda disciplina seja incompatível com misericórdia."
+          },
+          {
+            "verse": 8,
+            "observation": "O Filho do Homem se declara Senhor do sábado.",
+            "interpretation": "Jesus fundamenta sua interpretação do descanso na própria identidade e autoridade sobre a instituição.",
+            "limit": "Não determina isoladamente a prática cristã semanal."
+          },
+          {
+            "verse": 9,
+            "observation": "Jesus passa dos campos para a sinagoga.",
+            "interpretation": "O deslocamento continua a discussão do sábado em um espaço comunitário de ensino e adoração.",
+            "limit": "Não identifica a sinagoga pelo nome."
+          },
+          {
+            "verse": 10,
+            "observation": "Um homem tem a mão atrofiada; os fariseus interrogam Jesus para acusá-lo.",
+            "interpretation": "A necessidade humana é convertida em instrumento de controvérsia; a intenção de acusar é explicitada pelo narrador.",
+            "limit": "Não explica a causa clínica da condição."
+          },
+          {
+            "verse": 11,
+            "observation": "Jesus pergunta sobre salvar uma ovelha caída num poço.",
+            "interpretation": "O exemplo cotidiano reconhece que uma ação necessária pode ser apropriada no sábado, desafiando os acusadores.",
+            "limit": "Não fornece um código completo de observância."
+          },
+          {
+            "verse": 12,
+            "observation": "Jesus afirma que fazer o bem no sábado é legítimo.",
+            "interpretation": "O valor humano torna ainda mais forte o argumento de compaixão, em coerência com a finalidade do mandamento.",
+            "limit": "Não ensina desprezo pelos animais."
+          },
+          {
+            "verse": 13,
+            "observation": "Ao estender o braço conforme a ordem, o homem recupera a mão.",
+            "interpretation": "A restauração pública confirma a prioridade da misericórdia e torna visível a autoridade de Jesus.",
+            "limit": "Não garante cura automática por um gesto."
+          },
+          {
+            "verse": 14,
+            "observation": "Os fariseus presentes passam a planejar a morte de Jesus.",
+            "interpretation": "A reação hostil contrasta com a preservação da vida que Jesus acaba de realizar no sábado.",
+            "limit": "Não atribui culpa coletiva a judeus."
+          },
+          {
+            "verse": 15,
+            "observation": "Jesus se retira ao perceber o plano e cura os enfermos que o seguem.",
+            "interpretation": "A retirada prudente não interrompe o cuidado; a missão prossegue sem confronto desnecessário.",
+            "limit": "Não prescreve evitar toda defesa pública."
+          },
+          {
+            "verse": 16,
+            "observation": "Ele recomenda silêncio sobre a identidade do curador.",
+            "interpretation": "A missão messiânica não é construída pela divulgação indiscriminada dos sinais realizados em favor de pessoas frágeis.",
+            "limit": "Não impõe silêncio a vítimas de abuso."
+          },
+          {
+            "verse": 17,
+            "observation": "Mateus relaciona essa conduta a uma profecia de Isaías.",
+            "interpretation": "A leitura canônica oferece uma chave para compreender a retirada e a misericórdia de Jesus.",
+            "limit": "Não reduz a profecia a mera previsão isolada."
+          },
+          {
+            "verse": 18,
+            "observation": "O Servo é amado por Deus, recebe o Espírito e julga as nações.",
+            "interpretation": "A escolha e a capacitação do Servo vinculam a justiça divina à ação messiânica no mundo.",
+            "limit": "Não autoriza domínio coercitivo dos discípulos."
+          },
+          {
+            "verse": 19,
+            "observation": "O Servo não guerreia nem grita; sua voz não é ouvida nas ruas.",
+            "interpretation": "A mansidão caracteriza seu modo de realizar a missão, em contraste com a agitação dos poderes humanos.",
+            "limit": "Não significa que toda denúncia pública seja errada."
+          },
+          {
+            "verse": 20,
+            "observation": "O galho quebrado e a luz fraca não são destruídos pelo Servo.",
+            "interpretation": "A delicadeza com os frágeis não enfraquece a justiça; a missão persevera até seu triunfo.",
+            "limit": "Não confunde mansidão com tolerância da violência."
+          },
+          {
+            "verse": 21,
+            "observation": "Os povos encontram esperança no nome do Servo.",
+            "interpretation": "O horizonte da missão atravessa fronteiras, ampliando o chamado de confiança para as nações.",
+            "limit": "Não apaga a identidade dos povos."
+          },
+          {
+            "verse": 22,
+            "observation": "Jesus cura um homem descrito como possesso, cego e sem fala.",
+            "interpretation": "A narrativa associa essa libertação específica à recuperação de fala e visão como sinal de autoridade.",
+            "limit": "Não permite atribuir toda deficiência à possessão."
+          },
+          {
+            "verse": 23,
+            "observation": "A multidão pergunta se Jesus é Filho de Davi.",
+            "interpretation": "O sinal provoca uma questão messiânica; os presentes consideram a relação entre o ato e a promessa davídica.",
+            "limit": "Não afirma conversão de toda a multidão."
+          },
+          {
+            "verse": 24,
+            "observation": "Os fariseus atribuem a expulsão de demônios a Belzebu.",
+            "interpretation": "O conflito chega à interpretação da origem da obra: acusadores atribuem ao mal o que Jesus apresenta como libertação.",
+            "limit": "Não identifica religião ou etnia com poder maligno."
+          },
+          {
+            "verse": 25,
+            "observation": "Jesus recorre à imagem de um reino, cidade ou casa divididos.",
+            "interpretation": "A resposta testa a consistência interna da acusação mostrando como a divisão desestabiliza um poder organizado.",
+            "limit": "Não proíbe toda discordância comunitária."
+          },
+          {
+            "verse": 26,
+            "observation": "Satanás destruiria o próprio domínio se expulsasse a si mesmo.",
+            "interpretation": "A lógica de Jesus evidencia a incoerência de explicar uma libertação que combate o domínio maligno como sua própria estratégia.",
+            "limit": "Não é teoria sobre toda ação espiritual."
+          },
+          {
+            "verse": 27,
+            "observation": "Jesus pergunta por qual poder outros expulsam demônios.",
+            "interpretation": "A pergunta denuncia critérios duplos na avaliação das ações de Jesus e devolve a acusação aos seus interlocutores.",
+            "limit": "Não certifica todas as práticas de exorcismo."
+          },
+          {
+            "verse": 28,
+            "observation": "A libertação pelo Espírito significa a chegada do Reino de Deus.",
+            "interpretation": "O ato revela concretamente a autoridade salvadora de Deus sobre o poder maligno por meio da missão de Jesus.",
+            "limit": "Não implica que todo sofrimento já tenha terminado."
+          },
+          {
+            "verse": 29,
+            "observation": "A imagem de amarrar o homem forte precede tomar seus bens.",
+            "interpretation": "A comparação apresenta a libertação como vitória sobre um poder adversário, não uma aliança com ele.",
+            "limit": "Não recomenda invasão ou violência literal."
+          },
+          {
+            "verse": 30,
+            "observation": "Quem não coopera com Jesus é descrito como alguém que dispersa.",
+            "interpretation": "A afirmação confronta a neutralidade diante de sua missão e exige uma resposta responsável ao Reino manifestado.",
+            "limit": "Não permite perseguir pessoas de outras crenças."
+          },
+          {
+            "verse": 31,
+            "observation": "Jesus distingue pecados perdoáveis da blasfêmia contra o Espírito.",
+            "interpretation": "A advertência grave responde à rejeição hostil que chama de mal a ação libertadora divina, resistindo ao testemunho que conduz ao arrependimento.",
+            "limit": "Não define dúvida sincera como pecado imperdoável."
+          },
+          {
+            "verse": 32,
+            "observation": "Jesus distingue palavras contra o Filho do Homem da blasfêmia contra o Espírito.",
+            "interpretation": "A expressão sobre este mundo e o futuro enfatiza a gravidade de rejeitar a obra divina, em contraste com a amplitude do perdão anunciado.",
+            "limit": "Não diagnostique pensamentos intrusivos como condenação."
+          },
+          {
+            "verse": 33,
+            "observation": "A qualidade de uma árvore se manifesta em seus frutos.",
+            "interpretation": "A imagem estabelece correspondência entre disposição interior e resultado visível, preparando a discussão sobre a fala.",
+            "limit": "Não reduz o caráter a um único erro."
+          },
+          {
+            "verse": 34,
+            "observation": "Jesus usa linguagem severa para confrontar a maldade expressa na fala.",
+            "interpretation": "A acusação contra os opositores denuncia a fonte interior de suas palavras, e não uma origem étnica inferior.",
+            "limit": "Não autoriza insultos indiscriminados."
+          },
+          {
+            "verse": 35,
+            "observation": "As palavras revelam o tesouro bom ou mau do coração.",
+            "interpretation": "O discurso torna perceptíveis disposições que poderiam permanecer ocultas e oferece ocasião para exame pessoal.",
+            "limit": "Não permite conhecer completamente outro coração."
+          },
+          {
+            "verse": 36,
+            "observation": "Jesus afirma que palavras vãs serão objeto de prestação de contas.",
+            "interpretation": "O Juízo alcança a responsabilidade moral da fala, incluindo aquilo que parece dispensável ou inconsequente.",
+            "limit": "Não exige vigilância obsessiva de cada pensamento."
+          },
+          {
+            "verse": 37,
+            "observation": "As palavras revelam o destino e serão consideradas no julgamento.",
+            "interpretation": "O fruto verbal evidencia a orientação da vida diante de Deus; não se trata de adquirir salvação por eloquência.",
+            "limit": "Não exclui perdão e transformação pela graça."
+          },
+          {
+            "verse": 38,
+            "observation": "Alguns mestres da lei e fariseus pedem um sinal comprobatório.",
+            "interpretation": "O pedido ocorre depois de sinais e controvérsias, o que prepara a resposta sobre resistência e prova adicional.",
+            "limit": "Não condena toda investigação ou pergunta sincera."
+          },
+          {
+            "verse": 39,
+            "observation": "Jesus anuncia que o sinal concedido será o do profeta Jonas.",
+            "interpretation": "A resposta confronta a infidelidade de seus interlocutores e aponta para um sinal decisivo de sua missão.",
+            "limit": "Não rotula o povo judeu como inerentemente infiel."
+          },
+          {
+            "verse": 40,
+            "observation": "Os três dias e noites de Jonas ilustram o período do Filho do Homem no fundo da terra.",
+            "interpretation": "A comparação relaciona o destino de Jesus à experiência de Jonas e prepara o anúncio de sua morte e vindicação. A comparação aponta para sua morte, sepultamento e vindicação.",
+            "limit": "Não resolve sozinho todas as contagens cronológicas."
+          },
+          {
+            "verse": 41,
+            "observation": "Os habitantes de Nínive são lembrados por seu arrependimento diante de Jonas.",
+            "interpretation": "O contraste destaca a responsabilidade de responder àquele que Jesus declara maior que o profeta, sem recorrer à origem dos ouvintes.",
+            "limit": "Não justifica hostilidade contra uma etnia."
+          },
+          {
+            "verse": 42,
+            "observation": "A rainha de Sabá veio ouvir Salomão; Jesus afirma ser maior.",
+            "interpretation": "O exemplo de uma visitante de longe ilumina a disposição para buscar a sabedoria e a responsabilidade diante de Jesus.",
+            "limit": "Não estabelece hierarquia racial ou nacional."
+          },
+          {
+            "verse": 43,
+            "observation": "Um espírito maligno que sai procura repouso em lugares desertos.",
+            "interpretation": "A imagem introduz uma advertência sobre a fragilidade de uma mudança que não resulta em compromisso duradouro.",
+            "limit": "Não fornece uma geografia dos demônios."
+          },
+          {
+            "verse": 44,
+            "observation": "O espírito retorna e encontra a casa vazia e arrumada.",
+            "interpretation": "A casa aparentemente organizada ainda está desocupada; a nota da ONBV indica o coração humano como referência figurada.",
+            "limit": "Não é manual clínico de saúde mental."
+          },
+          {
+            "verse": 45,
+            "observation": "O retorno de espíritos deixa o homem em situação pior.",
+            "interpretation": "Jesus aplica a imagem à geração resistente: a oportunidade de libertação requer resposta persistente, não apenas melhoria exterior.",
+            "limit": "Não autoriza atribuir recaídas médicas a demônios."
+          },
+          {
+            "verse": 46,
+            "observation": "A mãe e os irmãos de Jesus procuram falar com ele do lado de fora.",
+            "interpretation": "A cena familiar sucede os conflitos públicos e prepara uma definição mais ampla de pertencimento ao redor de Jesus.",
+            "limit": "Não informa o motivo particular da visita."
+          },
+          {
+            "verse": 47,
+            "observation": "Um interlocutor informa que os parentes desejam falar com Jesus.",
+            "interpretation": "A mensagem oferece a ocasião narrativa para questionar como seu vínculo comunitário é compreendido.",
+            "limit": "Não prova que os familiares rejeitassem Jesus."
+          },
+          {
+            "verse": 48,
+            "observation": "Jesus pergunta quem são sua mãe e seus irmãos.",
+            "interpretation": "A pergunta desloca a atenção da simples proximidade biológica para a relação constituída por sua missão.",
+            "limit": "Não é repúdio automático da própria família."
+          },
+          {
+            "verse": 49,
+            "observation": "Apontando aos discípulos, Jesus os identifica como família.",
+            "interpretation": "O gesto torna concreta a comunidade de pessoas reunidas em torno de sua palavra e de sua missão.",
+            "limit": "Não dissolve obrigações familiares legítimas."
+          },
+          {
+            "verse": 50,
+            "observation": "Quem obedece ao Pai celestial é chamado irmão, irmã e mãe.",
+            "interpretation": "A identificação amplia os vínculos de pertencimento pela resposta de obediência à graça e à vontade divina.",
+            "limit": "Não legitima controle abusivo por líderes religiosos."
+          }
+        ]
+      }
+    }
+  }
+]

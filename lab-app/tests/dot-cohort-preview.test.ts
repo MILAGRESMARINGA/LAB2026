@@ -117,3 +117,16 @@ it('não debita vida antes da abertura da turma ou do ingresso',()=>{
  expect(()=>recordPreviewIncident(state,id,demoReaderId,'antes-abertura')).toThrow('não iniciou');
  const late=enrolled();expect(()=>recordPreviewIncident(late,group,demoReaderId,'antes-ingresso','2027-01-02')).toThrow('não iniciou');
 });
+
+it('impede duas inscrições simultâneas mesmo após fechamento competitivo para leitores tardios',()=>{
+ let state=enrolled();state=leavePreviewCohort(state,group,'demo-bruno');
+ state.cohorts[0].members[0].completedDays=364;state.date='2027-12-31';
+ state=confirmPreviewDay(state,group,demoLeaderId);
+ expect(state.cohorts[0].status).toBe('ended');
+ state=createPreviewCohort(state,'leader','Novo ciclo',state.date);
+ const newId=state.cohorts[0].id;
+ state=requestPreviewEntry(state,newId,demoReaderId);
+ expect(()=>reviewPreviewEntry(state,'leader',newId,demoReaderId,true)).toThrow('já tem uma turma');
+ const left=leavePreviewCohort(state,group,demoReaderId);
+ expect(reviewPreviewEntry(left,'leader',newId,demoReaderId,true).cohorts[0].members[0]).toMatchObject({personId:demoReaderId,status:'active',completedDays:0,xp:0});
+});

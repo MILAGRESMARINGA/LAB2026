@@ -1,0 +1,1316 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 46,
+    "study": {
+      "literary_context": {
+        "author": "A tradição relaciona o Pentateuco a Moisés; o capítulo não nomeia individualmente seu narrador.",
+        "audience": "Israel recorda a origem das suas famílias tribais e a mudança para o Egito; leitores cristãos acompanham a continuidade da revelação bíblica.",
+        "genre": "Narrativa patriarcal, oráculo divino e genealogia familiar",
+        "setting": "Após a revelação de José aos irmãos, a fome ainda ameaça Canaã. Jacó parte de Berseba, ao sul, em direção ao Egito; Gósen aparece como região de estabelecimento, sem coordenadas precisas no relato."
+      },
+      "exegesis": {
+        "structure": "1–7: adoração, promessa e viagem; 8–27: genealogia dos quatro núcleos familiares e totais; 28–30: reencontro em Gósen; 31–34: preparação da audiência com faraó.",
+        "terms": [
+          {
+            "term": "Israel",
+            "explanation": "O nome do patriarca Jacó também identifica a coletividade cuja origem está sendo narrada."
+          },
+          {
+            "term": "Berseba",
+            "explanation": "Local associado às memórias de Abraão e Isaque, onde Jacó oferece sacrifícios e escuta a promessa."
+          },
+          {
+            "term": "Grande nação",
+            "explanation": "A promessa de multiplicação passa da família patriarcal à futura coletividade de Israel."
+          },
+          {
+            "term": "Gósen",
+            "explanation": "Região de instalação pastoril geralmente associada ao delta oriental do Nilo, sem localização exata demonstrada pelo texto."
+          }
+        ]
+      },
+      "theology": "Deus toma a iniciativa de confirmar sua presença e sua promessa a Jacó em uma decisão cercada de incertezas. Jacó responde mediante adoração, escuta e ação responsável. A promessa da aliança pode atravessar mudanças de território e gerações, sem eliminar fome, morte ou sofrimento. O cuidado de Deus não torna os agentes humanos infalíveis; a graça divina e a responsabilidade humana não se excluem.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 15,
+          "start": 13,
+          "end": 16,
+          "explanation": "A palavra dada a Abrão prevê residência em terra estrangeira, sofrimento e retorno dos descendentes. A migração de Jacó inicia o cenário em que se desenrolará essa história."
+        },
+        {
+          "book_id": 2,
+          "chapter": 1,
+          "start": 1,
+          "end": 7,
+          "explanation": "Êxodo retoma os nomes e o total setenta, distinguindo José já residente no Egito, e relata a multiplicação depois da morte da geração fundadora."
+        },
+        {
+          "book_id": 44,
+          "chapter": 7,
+          "start": 14,
+          "end": 15,
+          "explanation": "O discurso de Estêvão relembra a mudança ao Egito com o total setenta e cinco. Ele preserva uma tradição antiga de contagem diferente da forma hebraica de Gênesis, sem alterar o núcleo do episódio."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 13,
+          "end": 16,
+          "explanation": "Hebreus interpreta a vida dos patriarcas como peregrinação na fé, voltada para promessas não inteiramente recebidas em vida. A aplicação cristã não consiste em apagar a promessa histórica de Israel."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura complementar indicada, não consultada nesta redação: o comentário IVP de contexto histórico do Antigo Testamento para avaliar migração pastoril, relações com o Egito e genealogias patriarcais; as coordenadas antigas não devem ser apresentadas como certas."
+        }
+      ],
+      "reflection": "A família que conheceu disputas e uma longa separação encontra abrigo em território estrangeiro. O Deus que chama Jacó pelo nome também acompanha gerações cujos nomes ficariam esquecidos se não fossem preservados na genealogia. Em meio à incerteza, a fé é capaz de reconhecer dor e acolher alegria sem fabricar garantias de prosperidade.",
+      "tension": "Como seguir para outra terra sem abandonar a esperança vinculada à terra prometida? A palavra divina em Berseba e a memória de Abrão dão sentido à migração, enquanto a fome e as diferenças sociais egípcias exigem decisões práticas.",
+      "learning": "A presença de Deus não se confunde com estabilidade geográfica. A fidelidade de Deus sustenta a confiança; a resposta humana inclui escuta, decisões prudentes, honestidade e cuidado com os vulneráveis.",
+      "applications": [
+        "Diante de uma mudança familiar ou profissional, ore e identifique necessidades concretas, buscando conselhos confiáveis sem exigir sinais extraordinários.",
+        "Aprenda a escutar histórias de pessoas que migraram, oferecendo ajuda material ou acolhimento sem preconceitos.",
+        "Converse com familiares sobre nomes, memórias e dificuldades de gerações anteriores; registre essas histórias com respeito e consentimento."
+      ],
+      "prayer": "Senhor, dá-nos confiança na tua presença quando o futuro parece incerto. Ensina-nos a acolher quem necessita de abrigo, honrar nossa memória sem esconder suas dores e agir com honestidade nas decisões de cada dia.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:46",
+        "edition": "ONBV",
+        "thesis": "Deus acompanha a família de Jacó na mudança ao Egito, preservando a promessa enquanto a narrativa registra a identidade e a continuidade das gerações.",
+        "summary": "Em Berseba Jacó oferece sacrifícios e recebe de Deus a confirmação da viagem, da multiplicação de seus descendentes e do retorno. A família leva seus bens e rebanhos para o Egito. A lista genealógica registra quatro ramos maternos e resume os totais de descendentes. Judá segue à frente para preparar a chegada a Gósen; o reencontro de José e Israel é marcado pelo abraço e pelas lágrimas. José prepara a família para explicar ao faraó sua atividade pastoril e procurar morada apropriada.",
+        "reading_method": "Leia primeiro a promessa em 3–4 e compare com Gênesis 15:13–16. Observe os recortes dos totais em 26–27 e compare com Êxodo 1 e Atos 7:14, distinguindo narrativa e tradição textual. Releia 28–34 em atenção ao acolhimento e à honestidade.",
+        "movements": [
+          {
+            "title": "A viagem sob a promessa",
+            "start": 1,
+            "end": 7,
+            "explanation": "O Deus de Isaque fala ao patriarca antes da saída, prometendo presença e futuro; os recursos humanos da viagem são utilizados pela família."
+          },
+          {
+            "title": "Memória das famílias",
+            "start": 8,
+            "end": 27,
+            "explanation": "Os vínculos familiares registram raízes e nomes das futuras tribos; subtotais e totais expressam a lógica genealógica do relato."
+          },
+          {
+            "title": "Reencontro em Gósen",
+            "start": 28,
+            "end": 30,
+            "explanation": "A chegada é preparada por Judá e culmina no encontro emocionado entre o pai e o filho que julgava perdido."
+          },
+          {
+            "title": "Preparar a instalação",
+            "start": 31,
+            "end": 34,
+            "explanation": "José orienta a família a declarar sua profissão ao governo para estabelecer uma residência compatível com sua subsistência."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "A preservação da promessa não exige que Jacó permaneça em Canaã durante a fome."
+          },
+          {
+            "verse": 20,
+            "insight": "Os filhos de José nascidos no Egito são incluídos no registro familiar."
+          },
+          {
+            "verse": 27,
+            "insight": "O total genealógico setenta deve ser lido em conjunto com a contagem anterior e as tradições textuais."
+          },
+          {
+            "verse": 29,
+            "insight": "O momento em que governar já não é a ação principal de José revela a importância do afeto filial."
+          }
+        ],
+        "biblical_theology": "A narrativa acompanha uma promessa dada aos patriarcas que não termina na experiência individual de Jacó. A mudança ao Egito prepara a multiplicação de Israel e, posteriormente, a necessidade de libertação. Êxodo retoma a genealogia e Hebreus destaca a esperança além do que os patriarcas puderam receber em vida. A confiança cristã na presença de Deus não cancela esse horizonte histórico da aliança.",
+        "doctrines": [
+          {
+            "title": "Fidelidade da aliança",
+            "verse": 3,
+            "teaching": "O Deus de Isaque reafirma a promessa a Jacó e anuncia sua continuidade em território estrangeiro. A ação divina antecede a resposta do patriarca.",
+            "limit": "A promessa específica a Israel não garante a toda família crescimento ou sucesso econômico."
+          },
+          {
+            "title": "Providência e responsabilidade",
+            "verse": 5,
+            "teaching": "A família prossegue usando as carruagens oferecidas pelo faraó, integrando recursos humanos ao desdobramento da narrativa de providência.",
+            "limit": "Não significa que toda decisão do faraó ou toda migração tenha aprovação divina."
+          },
+          {
+            "title": "Dignidade de cada pessoa",
+            "verse": 17,
+            "teaching": "O registro nomeia pessoas de diversos ramos familiares, incluindo mulheres, sem exigir que tenham protagonizado as ações narradas.",
+            "limit": "A genealogia não constitui por si só um programa moderno de organização social."
+          }
+        ],
+        "interpretive_care": "O texto apresenta genealogia narrativa, não lista administrativa contemporânea. Atos 7:14 registra uma tradição de contagem associada ao texto grego antigo de setenta e cinco, enquanto Gênesis e Êxodo na ONBV registram setenta; não impor uma solução exata para todos os subtotais. Não usar as relações de servidão nem o desprezo por pastores como justificação de opressão.",
+        "questions": [
+          "Por que a adoração de Jacó em Berseba antes de seguir viagem é importante no relato?",
+          "Como a genealogia modifica nossa forma de perceber a promessa de Deus para além de Jacó?",
+          "Que relação há entre a confiança de Jacó e as providências práticas de José para acolher sua família?"
+        ],
+        "exercise": "Desenhe quatro colunas para Lia, Zilpa, Raquel e Bila. Registre os subtotais, compare o total familiar com 26–27 e Atos 7:14, e anote quais diferenças o texto permite reconhecer sem forçar uma harmonização.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Israel chega a Berseba antes de sair em direção ao Egito.",
+            "interpretation": "A adoração no limiar da migração insere a decisão econômica e familiar na relação de aliança com Deus, lembrando a fé de Isaque.",
+            "limit": "O sacrifício não é pagamento por proteção divina."
+          },
+          {
+            "verse": 2,
+            "observation": "Deus chama Jacó duas vezes durante uma visão noturna e ele responde.",
+            "interpretation": "A iniciativa pertence a Deus; Jacó se apresenta disponível para escutar antes de continuar a viagem.",
+            "limit": "A narrativa não ensina a procurar visões antes de toda decisão."
+          },
+          {
+            "verse": 3,
+            "observation": "Deus se identifica como o Deus de seu pai e manda Jacó não temer.",
+            "interpretation": "A promessa de uma grande nação não fica encerrada nos limites presentes de Canaã; Deus afirma que a mudança ao Egito está incluída em seu propósito.",
+            "limit": "Não se promete crescimento numérico a toda família cristã."
+          },
+          {
+            "verse": 4,
+            "observation": "Deus promete acompanhar a viagem, trazer Jacó de volta e ter José ao seu lado na morte.",
+            "interpretation": "A presença divina inclui a jornada, o futuro de Israel e a consolação pessoal na velhice. O retorno deve ser lido em relação ao sepultamento de Jacó e à futura história de seus descendentes.",
+            "limit": "Não significa que Jacó voltaria vivo nem que a estadia seria indolor."
+          },
+          {
+            "verse": 5,
+            "observation": "Os filhos transportam Jacó e os familiares nas carruagens do faraó.",
+            "interpretation": "A resposta à promessa acontece com recursos concretos de transporte providos pelas autoridades egípcias; a dependência de Deus não exclui ajuda humana.",
+            "limit": "Não se deve confundir ajuda política com aprovação divina irrestrita."
+          },
+          {
+            "verse": 6,
+            "observation": "A família leva consigo rebanhos e bens adquiridos em Canaã.",
+            "interpretation": "A decisão tem consequências materiais e não apenas sentimentais; a migração envolve o sustento de uma família que precisará se estabelecer.",
+            "limit": "Os bens não medem a fé nem garantem segurança."
+          },
+          {
+            "verse": 7,
+            "observation": "Filhos, netos, filhas e netas são incluídos no relato da partida.",
+            "interpretation": "A expressão abrangente revela que o futuro prometido abarca uma comunidade de gerações, não apenas o indivíduo Jacó.",
+            "limit": "Não é uma relação nominal completa de cada viajante."
+          },
+          {
+            "verse": 8,
+            "observation": "A lista começa identificando a família que parte, por Rúben, o primogênito.",
+            "interpretation": "Os nomes individuais conectam os patriarcas às famílias tribais de Israel; descendência e memória são elementos essenciais do relato.",
+            "limit": "Primogenitura não equivale a superioridade espiritual."
+          },
+          {
+            "verse": 9,
+            "observation": "A genealogia de Rúben inclui quatro descendentes identificados pelo nome.",
+            "interpretation": "O inventário situa seu ramo familiar dentro da história comum, de modo que a promessa abrange também os que não têm episódios narrados.",
+            "limit": "Não convém atribuir significados secretos aos quatro nomes."
+          },
+          {
+            "verse": 10,
+            "observation": "Os filhos de Simeão são listados, com referência à mãe cananeia de Saul.",
+            "interpretation": "A composição familiar registrada inclui uma origem materna externa ao círculo patriarcal; a genealogia não oculta esse elemento.",
+            "limit": "A menção não permite inferir sua crença nem sua conduta."
+          },
+          {
+            "verse": 11,
+            "observation": "Três filhos de Levi são identificados: Gérson, Coate e Merari.",
+            "interpretation": "Os nomes introduzem a ancestralidade das futuras famílias levíticas, ampliando a visão da história desde Jacó até a organização posterior de Israel.",
+            "limit": "Aqui ainda não são distribuídos ofícios sacerdotais."
+          },
+          {
+            "verse": 12,
+            "observation": "Judá tem filhos arrolados, incluindo mortos em Canaã, e netos de Perez.",
+            "interpretation": "O registro conserva tanto perdas quanto continuidade, vinculando a família de Judá a sua história anterior em Gênesis 38.",
+            "limit": "A inclusão dos mortos não indica que tenham viajado ao Egito."
+          },
+          {
+            "verse": 13,
+            "observation": "São relacionados os quatro filhos de Issacar pelo nome.",
+            "interpretation": "A enumeração dá lugar ao ramo familiar sem condicionar sua importância ao quanto o narrador conta sobre cada pessoa.",
+            "limit": "O verso não descreve profissões nem caráter desses descendentes."
+          },
+          {
+            "verse": 14,
+            "observation": "A lista de Zebulom menciona três nomes de filhos.",
+            "interpretation": "O texto completa outro ramo do grupo de Lia, registrando raízes históricas antes de narrar a multiplicação do povo.",
+            "limit": "O relato não atribui território a esses filhos nesse momento."
+          },
+          {
+            "verse": 15,
+            "observation": "O grupo associado a Lia inclui Diná e é resumido em trinta e três.",
+            "interpretation": "O subtotal organiza a genealogia por vínculo materno; a inclusão nominal de Diná recorda que a história envolve também as mulheres da família.",
+            "limit": "O subtotal genealógico não deve ser tratado como lista moderna de passageiros."
+          },
+          {
+            "verse": 16,
+            "observation": "Sete filhos de Gade são lembrados nominalmente.",
+            "interpretation": "O ramo de Gade ocupa lugar na família ampliada, indicando que a promessa não se restringe à linhagem de José, protagonista da sequência.",
+            "limit": "Não há dados biográficos suficientes para caracterizar esses filhos."
+          },
+          {
+            "verse": 17,
+            "observation": "A descendência de Aser inclui Sera, além de filhos e netos.",
+            "interpretation": "Sera não recebe uma narrativa própria aqui, mas sua presença nominal impede reduzir a memória da família somente aos homens mencionados.",
+            "limit": "Não são conhecidos pelo verso os detalhes da vida de Sera."
+          },
+          {
+            "verse": 18,
+            "observation": "A genealogia associa dezesseis descendentes de Jacó a Zilpa, serva de Lia.",
+            "interpretation": "A lista recorda a ascendência de filhos de uma mulher em condição subordinada, incorporados à família que dará origem a Israel.",
+            "limit": "Registrar essa estrutura não significa justificar escravidão ou poligamia."
+          },
+          {
+            "verse": 19,
+            "observation": "José e Benjamim são identificados como os filhos de Raquel.",
+            "interpretation": "O foco retorna ao ramo que esteve no centro do conflito familiar; ambos têm posição reconhecida na genealogia, sem apagar os demais irmãos.",
+            "limit": "A referência a Raquel não legitima o favoritismo paternal."
+          },
+          {
+            "verse": 20,
+            "observation": "Os filhos egípcios de José são apresentados com a ascendência de Azenate.",
+            "interpretation": "Efraim e Manassés pertencem à família mesmo tendo nascido fora de Canaã; sua inclusão antecipa o reconhecimento posterior de ambos.",
+            "limit": "A ligação com sacerdote egípcio não prova adesão religiosa de José a esse culto."
+          },
+          {
+            "verse": 21,
+            "observation": "O texto nomeia dez descendentes associados a Benjamim.",
+            "interpretation": "O irmão que estivera sob ameaça no Egito aparece agora como parte de uma linhagem preservada; a lista tem interesse genealógico, não cronologia biográfica detalhada.",
+            "limit": "Não se pode deduzir a idade de cada um na migração."
+          },
+          {
+            "verse": 22,
+            "observation": "O ramo de Raquel é condensado no total de catorze pessoas.",
+            "interpretation": "O subtotal reúne descendentes ligados a essa mãe, inclusive os nascidos no Egito, mostrando a amplitude familiar da enumeração.",
+            "limit": "Não significa que os catorze tenham chegado na mesma caravana."
+          },
+          {
+            "verse": 23,
+            "observation": "Dã aparece com um filho identificado como Husim.",
+            "interpretation": "A brevidade da entrada contrasta com outros ramos mais extensos, mas não exclui essa família do conjunto de Israel.",
+            "limit": "Quantidade de descendentes listados não mede dignidade."
+          },
+          {
+            "verse": 24,
+            "observation": "Quatro filhos são associados a Naftali no registro.",
+            "interpretation": "A genealogia continua incluindo famílias que ocuparão lugar próprio na história israelita, sem antecipar suas experiências individuais.",
+            "limit": "O texto não especifica o futuro de cada nome."
+          },
+          {
+            "verse": 25,
+            "observation": "A lista resume em sete o grupo descendente associado a Bila.",
+            "interpretation": "O subtotal conclui o quarto núcleo materno. Os filhos de Bila são parte da mesma memória de aliança registrada para todos os demais.",
+            "limit": "O número designa o grupo genealógico, não sete filhos diretos de Bila."
+          },
+          {
+            "verse": 26,
+            "observation": "O verso informa sessenta e seis entre os descendentes que foram com Jacó.",
+            "interpretation": "O número é apresentado sob um recorte próprio, em contraste com o total familiar mais amplo do verso seguinte; a redação exige atenção às inclusões.",
+            "limit": "Não se deve forçar uma recontagem a partir de categorias atuais."
+          },
+          {
+            "verse": 27,
+            "observation": "O registro acrescenta os dois filhos de José nascidos no Egito e declara o total de setenta.",
+            "interpretation": "A forma hebraica tradicional de Gênesis e Êxodo conserva o total setenta; Atos 7:14 registra setenta e cinco, em consonância com outra tradição antiga de contagem, representada na Septuaginta.",
+            "limit": "A diferença exige reconhecer tradições textuais, não inventar cinco viajantes."
+          },
+          {
+            "verse": 28,
+            "observation": "Jacó envia Judá até José para orientar o trajeto rumo a Gósen.",
+            "interpretation": "Judá assume uma função de mediação prática na aproximação final da família; o reencontro é preparado com deslocamento e comunicação.",
+            "limit": "Não se identifica com certeza a rota exata seguida."
+          },
+          {
+            "verse": 29,
+            "observation": "José se desloca em carruagem, abraça o pai e chora demoradamente.",
+            "interpretation": "A autoridade de José dá lugar ao encontro filial; a duração do abraço mostra que o poder adquirido não suprime a experiência da perda e da saudade.",
+            "limit": "A expressão da dor não indica fraqueza espiritual."
+          },
+          {
+            "verse": 30,
+            "observation": "Israel expressa que agora pode morrer, pois viu o filho vivo.",
+            "interpretation": "A frase comunica alívio profundo após anos em que julgava José perdido; o cumprimento dessa esperança modifica a compreensão do restante de sua vida.",
+            "limit": "Não é um mandamento para buscar a morte."
+          },
+          {
+            "verse": 31,
+            "observation": "José planeja informar o faraó de que os parentes chegaram.",
+            "interpretation": "A reunião familiar necessita também da integração em uma ordem pública; José dirige-se à autoridade de modo transparente quanto à origem dos migrantes.",
+            "limit": "Ter acesso ao governante não equipara José à autoridade do faraó."
+          },
+          {
+            "verse": 32,
+            "observation": "A profissão pastoril e os animais da família devem ser comunicados ao faraó.",
+            "interpretation": "A explicação preserva sua atividade econômica, permitindo buscar uma região compatível com a subsistência em vez de ocultar sua condição.",
+            "limit": "O verso não estabelece superioridade moral de uma profissão."
+          },
+          {
+            "verse": 33,
+            "observation": "José antecipa que o faraó perguntará sobre a profissão dos irmãos.",
+            "interpretation": "O conselho prepara os familiares para a entrevista e evidencia a importância de responder com clareza sobre as necessidades reais do grupo.",
+            "limit": "Não se deve usar o episódio como licença para enganar autoridades."
+          },
+          {
+            "verse": 34,
+            "observation": "Os irmãos devem declarar sua tradição pastoril, buscando moradia em Gósen diante do desprezo egípcio.",
+            "interpretation": "A orientação procura uma convivência possível em meio a diferenças sociais: Gósen, geralmente associada ao leste do delta do Nilo, oferece uma solução narrativa para a instalação da família.",
+            "limit": "O desprezo relatado não autoriza preconceitos étnicos atuais nem fixa localização exata."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 1,
+    "chapter_number": 47,
+    "study": {
+      "literary_context": {
+        "author": "O Pentateuco é tradicionalmente relacionado a Moisés; o narrador da história de José não identifica seu nome individualmente.",
+        "audience": "A história conserva para Israel a memória de sua instalação no Egito; leitores cristãos acompanham a fidelidade divina e as responsabilidades humanas.",
+        "genre": "Narrativa patriarcal, audiência real e relato administrativo de uma crise alimentar",
+        "setting": "A família de Jacó chega ao Egito em meio à fome. José obtém do faraó autorização de assentamento em Gósen e administra as reservas de cereal enquanto a população perde seus bens. O capítulo também encaminha a despedida de Jacó."
+      },
+      "exegesis": {
+        "structure": "1–6 audiência dos irmãos; 7–12 encontro de Jacó com o rei e sustento; 13–22 crise, perdas e aquisição de terras; 23–26 sementes e tributo; 27–31 multiplicação da família e juramento funerário.",
+        "terms": [
+          {
+            "term": "Gósen",
+            "explanation": "Região de assentamento concedida à família pastoril em território egípcio."
+          },
+          {
+            "term": "Peregrinação",
+            "explanation": "Imagem usada por Jacó para avaliar sua vida marcada por deslocamentos e dificuldades."
+          },
+          {
+            "term": "Quinta parte",
+            "explanation": "Fração da colheita atribuída ao faraó no decreto, equivalente a vinte por cento do produto."
+          },
+          {
+            "term": "Bondade e lealdade",
+            "explanation": "A fidelidade concreta solicitada por Jacó a José, expressa no compromisso com seu sepultamento."
+          }
+        ]
+      },
+      "theology": "A providência sustenta Israel no Egito sem apagar a dor de Jacó nem a vulnerabilidade dos famintos. O cuidado com a vida exigido nas Escrituras não autoriza considerar justas todas as relações de poder descritas. A graça de Deus chama a uma resposta responsável, misericordiosa e fiel; sua promessa ultrapassa a segurança material de um momento.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 46,
+          "start": 1,
+          "end": 4,
+          "explanation": "Deus promete presença na descida ao Egito, multiplicação e retorno; o assentamento em Gósen retoma o começo desse percurso."
+        },
+        {
+          "book_id": 1,
+          "chapter": 50,
+          "start": 24,
+          "end": 26,
+          "explanation": "O juramento sobre os ossos de José prolonga a esperança de retorno à terra prometida, como o pedido funerário de Jacó."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 13,
+          "end": 16,
+          "explanation": "Hebreus lê a condição de peregrinos dos patriarcas como espera por uma pátria melhor; não reduz a fé à posse atual de terras."
+        },
+        {
+          "book_id": 59,
+          "chapter": 2,
+          "start": 14,
+          "end": 17,
+          "explanation": "Tiago mostra que palavras religiosas sem alimento ou vestuário para os necessitados não expressam fé viva."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário IVP de contexto do Antigo Testamento, para investigar assentamentos pastorais, instituições agrárias e sistemas de tributos no ambiente de Gênesis 47."
+        }
+      ],
+      "reflection": "É possível agradecer uma provisão sem confundir sobrevivência com plenitude de justiça. Jacó encontra abrigo, mas reconhece os sofrimentos de sua vida e olha para além do presente. A condição dos egípcios recorda que o cuidado com a própria família precisa conviver com sensibilidade aos que atravessam a mesma crise.",
+      "tension": "A família de José se estabelece e cresce enquanto outros perdem dinheiro, rebanhos, terras e liberdade. O capítulo relata a eficácia da provisão imediata e sua contrapartida social. A voz de gratidão do povo deve ser ouvida juntamente com a urgência das súplicas anteriores.",
+      "learning": "A fé reconhece a provisão, não legitima a exploração da fragilidade e expressa lealdade nos compromissos concretos. Governantes e pessoas com recursos devem considerar a dignidade de quem depende de suas decisões.",
+      "applications": [
+        "Organize ajuda prática a alguém que enfrenta escassez, sem condicionar alimento ou apoio à submissão pessoal.",
+        "Examine se as decisões que toma em posição de autoridade protegem também quem tem menor capacidade de negociação.",
+        "Converse com a família sobre seus compromissos de cuidado e escuta, respeitando a dignidade de cada pessoa."
+      ],
+      "prayer": "Senhor, agradecemos tua presença nas peregrinações da vida. Dá-nos misericórdia para socorrer quem sofre, discernimento para exercer autoridade com justiça e fidelidade para cumprir compromissos de amor. Que a segurança presente não nos faça esquecer tua promessa.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:47",
+        "edition": "ONBV",
+        "thesis": "Deus preserva a família de Israel em terra estrangeira; o relato da fome e da concentração econômica exige distinguir provisão, responsabilidade e justiça.",
+        "summary": "José apresenta irmãos e pai ao faraó, recebe autorização de assentamento em Gósen e sustenta seus parentes. Jacó fala de sua peregrinação difícil. Enquanto isso a fome obriga a população a trocar dinheiro, animais, terras e a própria liberdade por alimento. José oferece sementes e regula uma quinta parte da produção para o faraó, preservando a exceção dos sacerdotes. A família cresce, e Jacó solicita a José que, quando morrer, o sepulte junto de seus antepassados.",
+        "reading_method": "Compare os benefícios recebidos pela família nos versos 6 e 12 com a crescente vulnerabilidade popular nos versos 13–26. Observe a peregrinação de Jacó no verso 9 e seu pedido nos versos 29–31. Distinga o relato de ações da prescrição divina.",
+        "movements": [
+          {
+            "title": "Acolhimento da família",
+            "start": 1,
+            "end": 6,
+            "explanation": "Os irmãos obtêm autorização para exercer sua atividade pastoril em Gósen, depois de explicar as consequências da escassez."
+          },
+          {
+            "title": "Jacó diante do faraó",
+            "start": 7,
+            "end": 12,
+            "explanation": "A apresentação do patriarca reúne memória da peregrinação, saudação ao rei e provisão concreta para a família."
+          },
+          {
+            "title": "Uma crise que esgota recursos",
+            "start": 13,
+            "end": 22,
+            "explanation": "O povo passa do pagamento em dinheiro à venda de animais e terras, até sujeitar-se ao domínio do faraó."
+          },
+          {
+            "title": "Sementes e nova ordem agrária",
+            "start": 23,
+            "end": 26,
+            "explanation": "José restabelece a possibilidade de plantio, mas com um tributo e uma estrutura de propriedade que beneficiam a coroa."
+          },
+          {
+            "title": "Esperança e despedida",
+            "start": 27,
+            "end": 31,
+            "explanation": "Israel cresce em Gósen; diante da morte Jacó confia a José um compromisso que mantém viva a memória da promessa."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 9,
+            "insight": "A vida longa de Jacó é descrita por ele como curta e difícil."
+          },
+          {
+            "verse": 15,
+            "insight": "A falta de dinheiro leva os egípcios a pedir diretamente alimento para não morrer."
+          },
+          {
+            "verse": 20,
+            "insight": "A venda das terras é ligada explicitamente à gravidade da fome."
+          },
+          {
+            "verse": 25,
+            "insight": "A gratidão dos sobreviventes coexiste com o reconhecimento de sua sujeição."
+          },
+          {
+            "verse": 29,
+            "insight": "O pedido de sepultamento fora do Egito introduz a esperança além do assentamento atual."
+          }
+        ],
+        "biblical_theology": "Gênesis 46:1–4 anuncia a presença de Deus e a multiplicação da família no Egito, mas também o retorno; Gênesis 50:24–26 reforça essa esperança. Hebreus 11:13–16 amplia o tema da peregrinação e da pátria aguardada pela fé. Tiago 2:14–17 chama a uma fé que se manifesta em auxílio efetivo. A ação graciosa de Deus não torna irresistivelmente virtuosas as decisões humanas: preservação e responsabilidade seguem distintas.",
+        "doctrines": [
+          {
+            "title": "Providência e peregrinação",
+            "verse": 27,
+            "teaching": "A multiplicação de Israel retoma a promessa divina apesar da situação de estrangeiros, sem exigir que toda a existência seja livre de aflições.",
+            "limit": "Não há promessa de riqueza ou imunidade à fome para cada fiel."
+          },
+          {
+            "title": "Justiça e responsabilidade",
+            "verse": 19,
+            "teaching": "A extrema escassez revela a necessidade de avaliar relações econômicas pela dignidade das pessoas; o relato não contém aprovação moral explícita de todas as medidas.",
+            "limit": "Não use a administração de José para legitimar escravidão ou exploração."
+          },
+          {
+            "title": "Fidelidade e esperança",
+            "verse": 30,
+            "teaching": "O pedido de Jacó demonstra lealdade à história da promessa e confiança no compromisso de José em uma situação que não pode controlar.",
+            "limit": "O local do sepultamento não determina a salvação de ninguém."
+          }
+        ],
+        "interpretive_care": "Não trate a taxa egípcia, a aquisição de terras ou a submissão do povo como modelo obrigatório de política econômica. Evite transformar a gratidão dos necessitados em prova de consentimento irrestrito. Preserve a tensão narrativa sem imputar ao texto condenação ou aprovação divina explícita que ele não formula. Não estigmatize pessoas em dificuldade financeira.",
+        "questions": [
+          "Como o testemunho de Jacó no verso 9 corrige a ideia de que a fé exclui dificuldades?",
+          "Que diferença há entre o sustento concedido pelo administrador e as consequências econômicas narradas nos versos 13–26?",
+          "Como expressar fidelidade à esperança de Deus e cuidado prático ao próximo, sem explorar a vulnerabilidade alheia?"
+        ],
+        "exercise": "Escreva duas colunas sobre os versos 13–26: provisões concretas e perdas sofridas. Leia Tiago 2:14–17 e identifique uma ação de misericórdia que seja possível nesta semana, sem condicionar ajuda à obediência pessoal.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "José informa ao faraó que sua família chegou de Canaã e está em Gósen.",
+            "interpretation": "A comunicação oficial inicia a integração da família refugiada, cuja chegada dá continuidade à promessa divina apesar da escassez.",
+            "limit": "O relato não exige que toda migração receba igual acolhimento."
+          },
+          {
+            "verse": 2,
+            "observation": "José seleciona cinco irmãos para apresentá-los pessoalmente ao rei.",
+            "interpretation": "A apresentação de uma pequena delegação prepara uma negociação pública na qual José atua como mediador da família.",
+            "limit": "O narrador não explica por que exatamente esses cinco foram escolhidos."
+          },
+          {
+            "verse": 3,
+            "observation": "O faraó pergunta sobre a ocupação profissional dos irmãos de José.",
+            "interpretation": "A pergunta permite que os viajantes exponham sua identidade social e a continuidade de seu trabalho como pastores.",
+            "limit": "A passagem não atribui superioridade espiritual a uma profissão."
+          },
+          {
+            "verse": 4,
+            "observation": "Os irmãos expõem a falta de pastagem em Canaã e pedem autorização para viver em Gósen.",
+            "interpretation": "A crise alimentar fundamenta um pedido de acolhimento para enfrentar a fome: não se trata de uma conquista da terra por força.",
+            "limit": "Não se pode extrair daí uma legislação migratória universal."
+          },
+          {
+            "verse": 5,
+            "observation": "O faraó confirma a José a chegada do pai e dos irmãos.",
+            "interpretation": "A confirmação real demonstra que o pedido familiar é ouvido pela autoridade responsável pelo território.",
+            "limit": "O versículo não revela os pensamentos íntimos do governante."
+          },
+          {
+            "verse": 6,
+            "observation": "O rei autoriza a melhor terra em Gósen e oferece função aos pastores competentes.",
+            "interpretation": "A permissão permite conservar os meios de subsistência da família e reconhece a utilidade de suas habilidades.",
+            "limit": "O benefício não significa que todos os irmãos receberam cargo público."
+          },
+          {
+            "verse": 7,
+            "observation": "Jacó comparece perante o faraó e o abençoa ou saúda, segundo a nota da edição.",
+            "interpretation": "O encontro inverte expectativas de status: o patriarca estrangeiro não é apresentado apenas como receptor passivo de favores.",
+            "limit": "A possível tradução como saudação não permite impor uma leitura ritual."
+          },
+          {
+            "verse": 8,
+            "observation": "O faraó pergunta a Jacó quantos anos viveu.",
+            "interpretation": "O diálogo sobre a idade introduz a avaliação pessoal de Jacó acerca de uma existência longa e marcada por perdas.",
+            "limit": "Não há indicação de que a idade conferisse autoridade política."
+          },
+          {
+            "verse": 9,
+            "observation": "Jacó identifica seus cento e trinta anos como peregrinação curta e difícil em relação aos antepassados.",
+            "interpretation": "Ele reconhece a transitoriedade e os sofrimentos de um percurso mesmo dentro da história da aliança; longevidade não equivale a ausência de aflição.",
+            "limit": "Não se deve transformar seu testemunho em avaliação negativa de toda velhice."
+          },
+          {
+            "verse": 10,
+            "observation": "Jacó volta a abençoar o governante antes de sair.",
+            "interpretation": "A repetição delimita a audiência de Jacó e sugere uma despedida digna, marcada por uma relação respeitosa.",
+            "limit": "O gesto não prova conversão do faraó ao Deus de Israel."
+          },
+          {
+            "verse": 11,
+            "observation": "José estabelece a família na região de Ramessés, seguindo a autorização do faraó.",
+            "interpretation": "O assentamento concretiza a permissão e cria condições de sobrevivência; a designação geográfica faz parte da memória narrativa.",
+            "limit": "O topônimo não permite datar de modo preciso todos os acontecimentos."
+          },
+          {
+            "verse": 12,
+            "observation": "José sustenta o pai, os irmãos e os dependentes conforme o tamanho das famílias.",
+            "interpretation": "A atenção ao número de filhos e netos mostra provisão ajustada à necessidade concreta e não simples distribuição abstrata.",
+            "limit": "O cuidado familiar não autoriza ignorar os demais necessitados."
+          },
+          {
+            "verse": 13,
+            "observation": "A fome grave atinge conjuntamente Egito e Canaã, debilitando suas populações.",
+            "interpretation": "A mudança de foco da casa de Jacó para as duas regiões coloca a preservação familiar dentro de uma crise coletiva.",
+            "limit": "A narrativa não informa a etiologia climática detalhada dessa fome."
+          },
+          {
+            "verse": 14,
+            "observation": "José reúne o dinheiro da venda dos cereais na casa do faraó.",
+            "interpretation": "O administrador canaliza a receita do abastecimento ao tesouro real, ampliando a concentração de recursos durante a emergência.",
+            "limit": "O registro da medida não representa aprovação divina de cada transação."
+          },
+          {
+            "verse": 15,
+            "observation": "Com o dinheiro esgotado, egípcios suplicam a José por mantimento para não morrer.",
+            "interpretation": "A súplica evidencia que a sobrevivência deixou de depender de uma troca monetária ordinária e que o povo tem poucas alternativas.",
+            "limit": "A necessidade extrema não equivale a consentimento plenamente livre."
+          },
+          {
+            "verse": 16,
+            "observation": "José propõe que o povo troque seus rebanhos por mantimentos.",
+            "interpretation": "O sistema de troca muda do dinheiro para os bens produtivos, revelando a deterioração das condições econômicas.",
+            "limit": "Não é mandamento para cobrar patrimônio de pessoas famintas."
+          },
+          {
+            "verse": 17,
+            "observation": "Cavalos, rebanhos, bois e jumentos são entregues em troca do sustento daquele ano.",
+            "interpretation": "O relato enumera bens perdidos enquanto reconhece a provisão imediata de alimento; ambos os aspectos devem ser mantidos juntos.",
+            "limit": "Não se conhece pelo texto a situação individual de cada proprietário."
+          },
+          {
+            "verse": 18,
+            "observation": "No ano seguinte, o povo reconhece que já perdeu dinheiro e rebanhos.",
+            "interpretation": "A declaração apresenta o estágio final da vulnerabilidade: restam somente as pessoas e as terras, agora ameaçadas pela escassez.",
+            "limit": "O reconhecimento da pobreza não torna o povo moralmente culpado."
+          },
+          {
+            "verse": 19,
+            "observation": "Os egípcios propõem entregar a si mesmos e suas terras, solicitando alimento e sementes.",
+            "interpretation": "A urgência exige também capacidade de voltar a cultivar e impedir o abandono da terra; a proposta nasce da ameaça de morte.",
+            "limit": "Não justifica escravizar necessitados ou negociar sob coação."
+          },
+          {
+            "verse": 20,
+            "observation": "José compra as terras para o faraó porque seus donos vendem diante da fome.",
+            "interpretation": "O narrador liga a transferência da propriedade à crise, mostrando o crescimento do poder econômico do rei.",
+            "limit": "Não apresenta a centralização fundiária como modelo universal de governo."
+          },
+          {
+            "verse": 21,
+            "observation": "Na ONBV, José torna o povo escravo de uma extremidade do Egito à outra.",
+            "interpretation": "A medida corresponde à sujeição proposta pelos egípcios: a preservação material acontece ao lado de dependência política e perda de liberdade.",
+            "limit": "Não confundir a descrição com autorização cristã da escravidão."
+          },
+          {
+            "verse": 22,
+            "observation": "As terras dos sacerdotes são exceção porque recebem sustento regular do faraó.",
+            "interpretation": "O narrador expõe diferenças de proteção social: o grupo sustentado pelo rei não precisa vender seu patrimônio.",
+            "limit": "Não há aqui instituição de privilégio econômico obrigatório para clérigos cristãos."
+          },
+          {
+            "verse": 23,
+            "observation": "José anuncia a aquisição das pessoas e terras para o faraó e fornece sementes.",
+            "interpretation": "As sementes possibilitam retomar a produção, mas a nova ordem coloca o trabalho sob uma autoridade econômica centralizada.",
+            "limit": "O auxílio produtivo não torna toda condição imposta moralmente justa."
+          },
+          {
+            "verse": 24,
+            "observation": "O administrador estabelece uma quinta parte para o rei e quatro para semear e alimentar as famílias.",
+            "interpretation": "A divisão prevê renovação da produção e manutenção doméstica ao mesmo tempo que institui tributo sobre futuras colheitas.",
+            "limit": "A proporção não é uma taxa ordenada por Deus para outras sociedades."
+          },
+          {
+            "verse": 25,
+            "observation": "O povo agradece a preservação da vida e declara sujeição ao faraó.",
+            "interpretation": "A resposta reconhece o valor da sobrevivência, mas não elimina as perdas nem a pressão que condicionou a decisão.",
+            "limit": "Gratidão em situação de extrema dependência não prova justiça integral."
+          },
+          {
+            "verse": 26,
+            "observation": "A quinta parte torna-se decreto duradouro no Egito, com exceção sacerdotal.",
+            "interpretation": "O relato identifica uma consequência institucional continuada da administração da crise, mostrando como medidas emergenciais podem permanecer.",
+            "limit": "A expressão temporal do narrador não afirma que o decreto persiste no Egito moderno."
+          },
+          {
+            "verse": 27,
+            "observation": "Israel habita Gósen, adquire terras e torna-se muito numeroso.",
+            "interpretation": "A família floresce dentro de uma terra estrangeira, retomando o tema da promessa de multiplicação feita em Berseba.",
+            "limit": "A prosperidade familiar não cancela o sofrimento das populações vizinhas."
+          },
+          {
+            "verse": 28,
+            "observation": "Jacó vive mais dezessete anos no Egito e chega aos cento e quarenta e sete anos.",
+            "interpretation": "A soma dos anos conclui a etapa de peregrinação iniciada em Canaã e prepara a narrativa de sua despedida.",
+            "limit": "Não se deve tomar essa longevidade como promessa individual de fé."
+          },
+          {
+            "verse": 29,
+            "observation": "Jacó chama José, pede lealdade por meio de um gesto de juramento e não quer ser sepultado no Egito.",
+            "interpretation": "O pedido associa a fidelidade filial ao destino de seu corpo e mostra que o bom acolhimento egípcio não esgota a identidade familiar.",
+            "limit": "O gesto antigo não constitui obrigação litúrgica cristã."
+          },
+          {
+            "verse": 30,
+            "observation": "Jacó deseja repousar no lugar sepulcral dos pais, e José promete atender.",
+            "interpretation": "A memória da família e a relação com a terra da promessa dão sentido à despedida, para além das vantagens do presente.",
+            "limit": "Não significa que sepultamentos longe da terra natal sejam infiéis."
+          },
+          {
+            "verse": 31,
+            "observation": "José confirma a promessa com juramento, e Israel inclina-se sobre a cabeceira da cama.",
+            "interpretation": "O encerramento desloca a atenção da administração de terras para a confiança entre pai e filho diante da morte.",
+            "limit": "A posição descrita não fundamenta uma postura obrigatória de oração."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 25,
+    "study": {
+      "literary_context": {
+        "author": "O título não numerado atribui o salmo a Davi; a situação específica não é identificada no poema.",
+        "audience": "Israel, cuja oração comunitária incorpora a experiência pessoal de culpa, perigo e esperança.",
+        "genre": "Salmo de súplica e confiança, com forma alfabética aproximada no hebraico.",
+        "setting": "A súplica individual se desenvolve no horizonte da aliança de Deus com Israel, sem indicar uma guerra ou episódio específico."
+      },
+      "exegesis": {
+        "structure": "1–7: Confiança, direção e perdão; 8–14: Deus ensina o seu povo; 15–22: Refúgio na adversidade",
+        "terms": [
+          {
+            "term": "Caminhos",
+            "explanation": "Conduta moldada pela verdade de Deus, não apenas a escolha de itinerários ou projetos."
+          },
+          {
+            "term": "Misericórdia",
+            "explanation": "Compaixão que acolhe o pecador arrependido e não ignora a gravidade do mal."
+          },
+          {
+            "term": "Aliança",
+            "explanation": "Relação estabelecida por Deus, que fundamenta a esperança e a resposta de obediência."
+          },
+          {
+            "term": "Temor",
+            "explanation": "Reverência perante Deus que se expressa em humildade, confiança e obediência."
+          }
+        ]
+      },
+      "theology": "A graça de Deus é anterior ao mérito humano: o salmista pede perdão por causa do nome do Senhor e deseja aprender a obedecer. A direção divina não dispensa a resposta humilde da fé. Em Cristo, a comunidade cristã reconhece a plenitude da misericórdia e da reconciliação com Deus, sem reduzir o salmo a uma promessa de prosperidade.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 34,
+          "start": 6,
+          "end": 7,
+          "explanation": "A revelação a Moisés reúne misericórdia, perdão, fidelidade e justiça, esclarecendo o fundamento do apelo do salmista."
+        },
+        {
+          "book_id": 5,
+          "chapter": 30,
+          "start": 15,
+          "end": 20,
+          "explanation": "A aliança de Israel relaciona amor, obediência e vida na terra, contexto importante para compreender o verso 13."
+        },
+        {
+          "book_id": 59,
+          "chapter": 1,
+          "start": 5,
+          "end": 8,
+          "explanation": "Tiago associa a busca de sabedoria à confiança em Deus, sem reduzir a oração a uma técnica para obter respostas."
+        },
+        {
+          "book_id": 62,
+          "chapter": 1,
+          "start": 8,
+          "end": 9,
+          "explanation": "A confissão sincera encontra perdão na fidelidade de Deus, não na negação da própria culpa."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para ampliar o estudo do contexto, costumes e ambiente literário da passagem."
+        }
+      ],
+      "reflection": "Leve ao Senhor tanto o medo das dificuldades atuais quanto a necessidade de mudar atitudes. Sua bondade permite confessar sem desesperar.",
+      "tension": "O salmista não escolhe entre combater o pecado e procurar socorro: pede ambos, diante de um Deus justo e misericordioso.",
+      "learning": "A fé aprende continuamente os caminhos do Senhor e espera nele mesmo quando a situação ainda não mudou.",
+      "applications": [
+        "Confesse a Deus uma falta concreta e repare, quando possível e seguro, o dano causado.",
+        "Antes de uma decisão difícil, compare suas opções aos ensinos bíblicos e procure conselho responsável.",
+        "Ore por alguém que esteja sozinho, oferecendo presença e ajuda prática."
+      ],
+      "prayer": "Senhor, ensina-nos a andar em tua verdade. Perdoa nossos pecados, ampara os aflitos e torna nossa esperança perseverante.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:25",
+        "edition": "ONBV",
+        "thesis": "O Deus fiel e misericordioso ensina, perdoa e sustenta quem o procura em humildade.",
+        "summary": "O salmo começa com entrega pessoal e confiança em meio aos inimigos. A busca por direção anda junto com a lembrança das antigas misericórdias e a confissão de pecados. No centro, a bondade do Senhor explica por que ele ensina pecadores e conduz os humildes. A oração volta à aflição, à solidão e à ameaça, mas termina ampliada à comunidade inteira de Israel.",
+        "reading_method": "Leia os pedidos junto das afirmações sobre o caráter divino. Observe a passagem do eu aflito ao povo inteiro no verso final.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 7,
+            "title": "Confiança, direção e perdão",
+            "explanation": "O adorador oferece a vida ao Senhor e une a procura de direção ao pedido de misericórdia."
+          },
+          {
+            "start": 8,
+            "end": 14,
+            "title": "Deus ensina o seu povo",
+            "explanation": "A bondade e a justiça divinas fundamentam o ensino, o perdão e a fidelidade à aliança."
+          },
+          {
+            "start": 15,
+            "end": 22,
+            "title": "Refúgio na adversidade",
+            "explanation": "O clamor por livramento inclui a dor pessoal, o compromisso com a integridade e a redenção coletiva."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "A busca dos caminhos de Deus é expressa como pedido de ensino."
+          },
+          {
+            "verse": 11,
+            "insight": "O perdão solicitado se fundamenta no nome do Senhor."
+          },
+          {
+            "verse": 16,
+            "insight": "A solidão é verbalizada diante de Deus, sem ocultar a dor."
+          },
+          {
+            "verse": 22,
+            "insight": "O último verso passa da necessidade individual à redenção de Israel."
+          }
+        ],
+        "biblical_theology": "O Deus que se revelou misericordioso e justo na aliança ensina seus caminhos a pessoas que não podem se justificar por si mesmas. Na perspectiva cristã, a confissão e a graça se aprofundam na obra reconciliadora de Jesus e na caminhada de fé obediente.",
+        "doctrines": [
+          {
+            "title": "Graça e perdão",
+            "verse": 11,
+            "teaching": "O pecado reconhecido não é tratado como leve, mas a esperança do perdão repousa na fidelidade do Senhor.",
+            "limit": "A confissão não compra o perdão nem elimina automaticamente consequências humanas."
+          },
+          {
+            "title": "Direção e santificação",
+            "verse": 9,
+            "teaching": "A humildade é a disposição de quem aceita ser ensinado e corrigido pelo Deus justo.",
+            "limit": "O verso não garante revelação imediata sobre toda decisão cotidiana."
+          }
+        ],
+        "interpretive_care": "Não transforme a promessa territorial de Israel em garantia de riqueza pessoal. Não suponha também que o sofrimento de toda pessoa decorra de um pecado específico.",
+        "questions": [
+          "Em que sentido pedir direção é diferente de pedir apenas sucesso?",
+          "Como a bondade de Deus sustenta a confissão sincera?",
+          "De que maneira a oração por Israel amplia nossa intercessão?"
+        ],
+        "exercise": "Em dois momentos do dia, leia os versos 4–7 e 16–22. Anote uma decisão que precisa de sabedoria e uma pessoa pela qual você deseja interceder.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O adorador apresenta sua alma ao Senhor em oração.",
+            "interpretation": "A entrega inicial põe a pessoa inteira diante de Deus, reconhecendo que a orientação e o amparo vêm dele.",
+            "limit": "O gesto poético não exige uma postura física determinada."
+          },
+          {
+            "verse": 2,
+            "observation": "O pedido menciona confiança, derrota e inimigos.",
+            "interpretation": "A fé permite pedir proteção contra a vergonha e a celebração maliciosa dos adversários sem fingir que eles não existem.",
+            "limit": "Não promete vitória em toda disputa pessoal."
+          },
+          {
+            "verse": 3,
+            "observation": "O poema contrapõe quem espera e quem se revolta.",
+            "interpretation": "A esperança do fiel está no caráter de Deus, enquanto a infidelidade não é caminho de segurança verdadeira.",
+            "limit": "Não exclui decepções temporárias na experiência humana."
+          },
+          {
+            "verse": 4,
+            "observation": "O salmista solicita conhecer os caminhos do Senhor.",
+            "interpretation": "A direção buscada não é controlar o futuro, mas aprender a agir de acordo com aquilo que Deus ensina.",
+            "limit": "Não é fórmula para adivinhar acontecimentos."
+          },
+          {
+            "verse": 5,
+            "observation": "O pedido de ensino se une à espera no Salvador.",
+            "interpretation": "A verdade de Deus orienta a conduta, e a espera contínua reconhece a dependência de quem precisa ser salvo.",
+            "limit": "Não dispensa estudo bíblico, conselho ou responsabilidade."
+          },
+          {
+            "verse": 6,
+            "observation": "A oração recorda a compaixão divina desde a antiguidade.",
+            "interpretation": "A memória do cuidado de Deus fundamenta o pedido presente e impede que o medo seja a única lente da aflição.",
+            "limit": "Não significa que Deus tenha esquecido o fiel."
+          },
+          {
+            "verse": 7,
+            "observation": "O salmista pede perdão pelas faltas da juventude.",
+            "interpretation": "Ele não esconde a culpa e apela à bondade do Senhor em vez de apresentar uma vida de mérito perfeito.",
+            "limit": "Não autoriza minimizar danos praticados anteriormente."
+          },
+          {
+            "verse": 8,
+            "observation": "A bondade e a justiça explicam o ensino aos pecadores.",
+            "interpretation": "A iniciativa graciosa de Deus chama pessoas falhas para um caminho de transformação, sem tornar indiferente o pecado.",
+            "limit": "Não ensina que o pecado seja desejável."
+          },
+          {
+            "verse": 9,
+            "observation": "O Senhor conduz os humildes e lhes ensina.",
+            "interpretation": "A disposição humilde acolhe a correção e faz da orientação divina uma escola de justiça.",
+            "limit": "Humildade não é submissão a abuso humano."
+          },
+          {
+            "verse": 10,
+            "observation": "O verso relaciona mandamentos, aliança e fidelidade.",
+            "interpretation": "A obediência é a resposta concreta à relação com Deus e torna visível a confiança em sua bondade fiel.",
+            "limit": "Não ensina salvação comprada mediante obras."
+          },
+          {
+            "verse": 11,
+            "observation": "A súplica apela ao nome divino diante de pecado grande.",
+            "interpretation": "O fundamento do perdão está na identidade misericordiosa do Senhor, não na capacidade de justificar a própria falta.",
+            "limit": "O pecado não é tornado pequeno pelo perdão."
+          },
+          {
+            "verse": 12,
+            "observation": "O verso descreve o ensino a quem obedece, ou teme.",
+            "interpretation": "A reverência diante de Deus inclui abertura para conhecer sua vontade em vez de impor os próprios critérios.",
+            "limit": "Não significa infalibilidade moral do adorador."
+          },
+          {
+            "verse": 13,
+            "observation": "A bênção inclui a vida e a posse da terra pelos descendentes.",
+            "interpretation": "A linguagem remete à esperança de continuidade de Israel sob a aliança, com bens recebidos como dom.",
+            "limit": "Não é garantia universal de propriedades ou riqueza."
+          },
+          {
+            "verse": 14,
+            "observation": "O Senhor é próximo dos que o respeitam e revela a aliança.",
+            "interpretation": "O temor reverente não elimina a comunhão; o Deus santo acolhe aqueles que aprendem a confiar nele.",
+            "limit": "Não promete segredos sobrenaturais exclusivos ao leitor."
+          },
+          {
+            "verse": 15,
+            "observation": "Os olhos permanecem voltados ao Senhor diante de armadilhas.",
+            "interpretation": "A vigilância espiritual nasce da confiança naquele que pode libertar, e não da pretensão de dominar todos os riscos.",
+            "limit": "Não dispensa precauções concretas diante do perigo."
+          },
+          {
+            "verse": 16,
+            "observation": "O salmista declara estar sozinho e aflito.",
+            "interpretation": "A oração legitima a voz de quem sofre e não apresenta solidão como prova de fracasso espiritual.",
+            "limit": "Não exige isolamento de amigos ou profissionais."
+          },
+          {
+            "verse": 17,
+            "observation": "O peso interior cresce e ele pede libertação.",
+            "interpretation": "A súplica nomeia as necessidades emocionais e as circunstâncias difíceis sem disfarçar a intensidade do sofrimento.",
+            "limit": "Não prescreve prazo para o alívio da angústia."
+          },
+          {
+            "verse": 18,
+            "observation": "O pedido reúne dores, sofrimento e perdão.",
+            "interpretation": "A pessoa pode levar sofrimento e responsabilidade moral ao mesmo Deus sem confundir automaticamente as duas realidades.",
+            "limit": "Não permite culpar toda vítima por sua dor."
+          },
+          {
+            "verse": 19,
+            "observation": "Os inimigos são numerosos e desejam a destruição do salmista.",
+            "interpretation": "A ameaça concreta impede que a oração seja reduzida a um exercício abstrato de tranquilidade interior.",
+            "limit": "Não identifica qualquer discordante como inimigo de Deus."
+          },
+          {
+            "verse": 20,
+            "observation": "Ele pede proteção porque confia no Senhor.",
+            "interpretation": "A fé encontra refúgio na ação divina, mas a oração revela que o livramento ainda é aguardado.",
+            "limit": "Não promete imunidade contra morte ou violência."
+          },
+          {
+            "verse": 21,
+            "observation": "A esperança é acompanhada por sinceridade e dedicação.",
+            "interpretation": "A integridade é coerente com a espera no Senhor e contrasta com a revolta condenada no início.",
+            "limit": "Não significa que a virtude garanta invulnerabilidade."
+          },
+          {
+            "verse": 22,
+            "observation": "O final pede libertação para todo Israel.",
+            "interpretation": "A súplica pessoal amadurece em intercessão coletiva, unindo a vida do adorador à esperança da comunidade.",
+            "limit": "Não apaga as necessidades individuais anteriores."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 40,
+    "chapter_number": 4,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído a Mateus; o texto narrativo não apresenta uma assinatura autoral.",
+        "audience": "Leitores chamados a reconhecer Jesus como Messias, Filho de Deus e cumprimento das Escrituras de Israel.",
+        "genre": "Narrativa evangélica composta por tentação, início da missão pública e chamado de discípulos.",
+        "setting": "O deserto sucede ao batismo de Jesus; após a prisão de João, a missão toma forma na região da Galileia."
+      },
+      "exegesis": {
+        "structure": "1–11: O Filho fiel no deserto; 12–17: A luz chega à Galileia; 18–22: Os primeiros chamados; 23–25: A missão se expande",
+        "terms": [
+          {
+            "term": "Tentação",
+            "explanation": "Proposta de desviar Jesus da obediência ao Pai, explorando necessidades e sua identidade filial."
+          },
+          {
+            "term": "Reino dos céus",
+            "explanation": "O governo salvador de Deus que se aproxima na pessoa e missão de Jesus."
+          },
+          {
+            "term": "Arrependimento",
+            "explanation": "Mudança de direção que abandona o pecado e se volta para Deus."
+          },
+          {
+            "term": "Discípulo",
+            "explanation": "Pessoa chamada a seguir Jesus, aprender dele e participar de sua missão."
+          }
+        ]
+      },
+      "theology": "Jesus, verdadeiro homem e verdadeiro Filho de Deus, enfrenta tentação real e permanece sem pecado. Sua fidelidade contrasta com os fracassos de Israel no deserto. A proximidade do Reino é iniciativa divina que chama à resposta de arrependimento e fé, e a missão do discípulo decorre do chamado gracioso do Senhor.",
+      "connections": [
+        {
+          "book_id": 5,
+          "chapter": 8,
+          "start": 2,
+          "end": 5,
+          "explanation": "A experiência de Israel no deserto e a provisão do maná iluminam a resposta de Jesus à primeira tentação."
+        },
+        {
+          "book_id": 5,
+          "chapter": 6,
+          "start": 13,
+          "end": 16,
+          "explanation": "O contexto da aliança proíbe tanto testar o Senhor quanto adorar outros deuses, iluminando duas respostas de Jesus."
+        },
+        {
+          "book_id": 23,
+          "chapter": 9,
+          "start": 1,
+          "end": 2,
+          "explanation": "A esperança de luz na terra antes castigada de Zebulom e Naftali é retomada por Mateus na atuação de Jesus."
+        },
+        {
+          "book_id": 58,
+          "chapter": 4,
+          "start": 14,
+          "end": 16,
+          "explanation": "O Filho provado sem pecado compreende nossas fraquezas e dá acesso à graça que socorre nas tentações."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para ampliar o estudo do contexto, costumes e ambiente literário da passagem."
+        }
+      ],
+      "reflection": "Considere se você tem buscado segurança, reconhecimento ou poder por meios que contradizem o ensino de Jesus.",
+      "tension": "O Filho amado entra num deserto real e rejeita atalhos para sua missão; fidelidade e sofrimento não são incompatíveis.",
+      "learning": "A graça do Reino chama a uma confiança obediente, que não exige provas nem negocia a adoração devida a Deus.",
+      "applications": [
+        "Diante de uma tentação, leia o contexto bíblico relevante e escolha uma resposta concreta de fidelidade.",
+        "Revise uma prioridade que esteja competindo com o seguimento de Jesus.",
+        "Pratique cuidado integral com uma pessoa em necessidade, sem prometer cura automática."
+      ],
+      "prayer": "Pai, concede-nos graça para resistir às tentações, seguir teu Filho com fidelidade e servir aqueles que sofrem.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "40:4",
+        "edition": "ONBV",
+        "thesis": "Jesus vence a tentação em fidelidade ao Pai e inaugura a missão do Reino, chamando discípulos.",
+        "summary": "O capítulo começa no deserto, onde o Filho declarado no batismo enfrenta três propostas do Diabo. Jesus responde a cada uma com as Escrituras e permanece fiel. Com a prisão de João, retorna à Galileia e se estabelece em Cafarnaum, onde Mateus vê o cumprimento da promessa de luz de Isaías. Jesus anuncia o Reino, chama pescadores ao discipulado e percorre a região ensinando, proclamando e curando.",
+        "reading_method": "Leia cada resposta de Jesus junto ao contexto de Deuteronômio. Depois observe como a fidelidade do Filho se desdobra no anúncio, no chamado e no cuidado das multidões.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 11,
+            "title": "O Filho fiel no deserto",
+            "explanation": "Jesus rejeita as propostas do tentador pela obediência ao Pai conforme as Escrituras."
+          },
+          {
+            "start": 12,
+            "end": 17,
+            "title": "A luz chega à Galileia",
+            "explanation": "A mudança para Cafarnaum é interpretada à luz de Isaías, e Jesus anuncia a proximidade do Reino."
+          },
+          {
+            "start": 18,
+            "end": 22,
+            "title": "Os primeiros chamados",
+            "explanation": "Jesus toma a iniciativa de chamar trabalhadores a segui-lo numa missão que transforma suas prioridades."
+          },
+          {
+            "start": 23,
+            "end": 25,
+            "title": "A missão se expande",
+            "explanation": "Ensino, anúncio e cura testemunham o Reino, atraindo pessoas de muitas regiões."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "O Espírito conduz Jesus; o Diabo é identificado como tentador."
+          },
+          {
+            "verse": 7,
+            "insight": "Jesus responde à citação anterior com outra passagem das Escrituras."
+          },
+          {
+            "verse": 17,
+            "insight": "O anúncio do Reino vem acompanhado por chamado ao arrependimento."
+          },
+          {
+            "verse": 23,
+            "insight": "Ensino, proclamação e cura constituem ações distintas na missão."
+          }
+        ],
+        "biblical_theology": "Jesus recapitula a experiência de Israel no deserto sem repetir a desobediência do povo. A promessa profética ganha forma em sua missão na Galileia. Como Filho fiel e sem pecado, ele chama pessoas à conversão e dá acesso à graça para perseverar na fé.",
+        "doctrines": [
+          {
+            "title": "Cristologia",
+            "verse": 2,
+            "teaching": "A fome real após o jejum evidencia a humanidade do Filho, que permanece sem pecado na obediência ao Pai.",
+            "limit": "A resposta não condena a alimentação nem exige que os discípulos reproduzam o jejum."
+          },
+          {
+            "title": "Adoração exclusiva",
+            "verse": 10,
+            "teaching": "A lealdade da fé é incompatível com obter autoridade por meio da adoração do adversário.",
+            "limit": "O ensino não condena por si só toda autoridade exercida de maneira justa."
+          },
+          {
+            "title": "Discipulado",
+            "verse": 19,
+            "teaching": "Jesus toma a iniciativa de chamar os discípulos a uma vida com ele e a uma missão que ele mesmo ensina.",
+            "limit": "A resposta imediata dos pescadores não impõe abandono irresponsável do sustento a todos."
+          }
+        ],
+        "interpretive_care": "A tentação não demonstra pecado em Jesus nem identifica Deus como tentador moral. As curas narradas testemunham o Reino; não culpabilizam quem continua doente nem prometem cura instantânea a todos.",
+        "questions": [
+          "Qual a diferença entre confiar no Pai e exigir que ele prove seu cuidado?",
+          "Por que Jesus não aceita alcançar poder pelo caminho da idolatria?",
+          "Que prioridades o chamado de Jesus transforma em nossa vida?"
+        ],
+        "exercise": "Compare as respostas dos versos 4, 7 e 10 com Deuteronômio 8:2–5 e 6:13–16. Registre como o contexto impede o uso manipulador dos textos.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Espírito conduz Jesus ao deserto, onde o Diabo o tentará.",
+            "interpretation": "A direção do Espírito não torna o mal desejável; a prova revela a fidelidade do Filho diante de propostas do adversário.",
+            "limit": "Deus não é apresentado como autor moral do pecado."
+          },
+          {
+            "verse": 2,
+            "observation": "O jejum de quarenta dias termina em intensa fome.",
+            "interpretation": "A fraqueza física confirma a humanidade real de Jesus e evoca a memória bíblica da experiência de Israel no deserto.",
+            "limit": "Não prescreve jejum prolongado a todo cristão."
+          },
+          {
+            "verse": 3,
+            "observation": "O tentador usa a identidade do Filho ao sugerir pão.",
+            "interpretation": "A proposta tenta transformar a relação filial em instrumento de satisfação imediata, desviando a confiança das prioridades do Pai.",
+            "limit": "Não considera a fome ou o alimento pecaminosos."
+          },
+          {
+            "verse": 4,
+            "observation": "Jesus cita a palavra divina acerca do pão.",
+            "interpretation": "Deuteronômio relembra que Israel depende de Deus mesmo para o sustento; Jesus recusa tornar a necessidade material senhor de sua obediência.",
+            "limit": "O texto não opõe alimento necessário e vida espiritual."
+          },
+          {
+            "verse": 5,
+            "observation": "A segunda prova ocorre no ponto alto do templo.",
+            "interpretation": "A cidade santa e o templo tornam a proposta especialmente sedutora, pois o perigo é apresentado dentro de um cenário religioso.",
+            "limit": "Não exige identificar o ponto arquitetônico exato."
+          },
+          {
+            "verse": 6,
+            "observation": "O tentador cita a promessa de proteção dos anjos de Salmo 91:11–12.",
+            "interpretation": "Uma promessa bíblica verdadeira pode ser empregada de modo enganoso quando isolada para justificar a fabricação de um perigo desnecessário.",
+            "limit": "Não autoriza testar Deus para obter demonstrações públicas."
+          },
+          {
+            "verse": 7,
+            "observation": "Jesus responde que não se deve pôr Deus à prova.",
+            "interpretation": "A confiança recebe a promessa sem exigir que o Pai valide a fé mediante uma situação artificial, como na advertência sobre Massá.",
+            "limit": "Não proíbe pedidos sinceros de socorro."
+          },
+          {
+            "verse": 8,
+            "observation": "O terceiro cenário apresenta nações e sua glória.",
+            "interpretation": "A visão introduz a sedução do poder e do prestígio como recompensa aparentemente superior à obediência.",
+            "limit": "Não estabelece a altitude ou localização de um monte."
+          },
+          {
+            "verse": 9,
+            "observation": "A promessa exige que Jesus adore o adversário.",
+            "interpretation": "A oferta de autoridade revela seu custo espiritual: trocar a lealdade ao Pai por domínio recebido em idolatria.",
+            "limit": "Não prova que o tentador tenha autoridade absoluta."
+          },
+          {
+            "verse": 10,
+            "observation": "Jesus ordena que Satanás saia e reafirma a adoração única.",
+            "interpretation": "A missão do Filho não pode ser realizada por meios que contradigam a própria soberania do Deus a quem ele serve.",
+            "limit": "Não promete sucesso terreno a quem rejeita idolatria."
+          },
+          {
+            "verse": 11,
+            "observation": "O tentador parte e os anjos cuidam de Jesus.",
+            "interpretation": "O cuidado chega sem que Jesus force sua ocorrência; a narrativa confirma a confiança obediente que sustentou suas respostas.",
+            "limit": "Não promete manifestação visível de anjos a todo fiel."
+          },
+          {
+            "verse": 12,
+            "observation": "A notícia da prisão de João precede a ida à Galileia.",
+            "interpretation": "A missão de Jesus avança num contexto de oposição real e não depende da ausência de conflito ou perigo.",
+            "limit": "O verso não fornece detalhes do processo contra João."
+          },
+          {
+            "verse": 13,
+            "observation": "Jesus se estabelece em Cafarnaum, perto de Zebulom e Naftali.",
+            "interpretation": "A localização dá concretude geográfica à missão, preparando a interpretação profética das antigas terras tribais.",
+            "limit": "Não fornece itinerário completo das viagens de Jesus."
+          },
+          {
+            "verse": 14,
+            "observation": "Mateus indica o cumprimento da palavra de Isaías.",
+            "interpretation": "A narrativa interpreta a mudança geográfica dentro do horizonte da esperança anunciada às antigas regiões atingidas por sofrimento.",
+            "limit": "Não torna dispensável o contexto original de Isaías."
+          },
+          {
+            "verse": 15,
+            "observation": "A citação enumera a região com presença de estrangeiros.",
+            "interpretation": "A luz messiânica chega a territórios historicamente marcados por vulnerabilidade e diversidade, e não somente ao centro religioso de Jerusalém.",
+            "limit": "Não apaga o lugar histórico de Israel na promessa."
+          },
+          {
+            "verse": 16,
+            "observation": "A profecia contrapõe escuridão e luz junto à sombra da morte.",
+            "interpretation": "Mateus reconhece na chegada de Jesus a intervenção esperançosa de Deus em favor de pessoas envolvidas em profunda aflição.",
+            "limit": "Não implica fim imediato de toda forma de sofrimento."
+          },
+          {
+            "verse": 17,
+            "observation": "Jesus anuncia a proximidade do Reino e chama à conversão.",
+            "interpretation": "A iniciativa do governo de Deus exige resposta pessoal: abandonar o pecado e orientar a vida para aquele que se aproxima.",
+            "limit": "Não ensina que arrependimento seja pagamento pela graça."
+          },
+          {
+            "verse": 18,
+            "observation": "Jesus encontra Simão Pedro e André em seu trabalho.",
+            "interpretation": "O chamado alcança pessoas concretas em sua atividade cotidiana, antes de qualquer demonstração de competência religiosa especial.",
+            "limit": "Não despreza o valor do trabalho dos pescadores."
+          },
+          {
+            "verse": 19,
+            "observation": "Jesus convida os irmãos a segui-lo e aprender uma nova pesca.",
+            "interpretation": "A imagem da profissão aponta para uma missão de alcançar pessoas, cuja aprendizagem começa na relação com o próprio Mestre.",
+            "limit": "Não legitima manipular pessoas ou tratar conversões como números."
+          },
+          {
+            "verse": 20,
+            "observation": "Os irmãos deixam as redes e acompanham Jesus imediatamente.",
+            "interpretation": "A narrativa ressalta a prontidão da resposta ao chamado, que assume prioridade sobre a rotina profissional anterior.",
+            "limit": "Não ordena demissão universal dos cristãos."
+          },
+          {
+            "verse": 21,
+            "observation": "Tiago e João são chamados enquanto reparam redes com o pai.",
+            "interpretation": "A vocação de Jesus entra também no espaço familiar e econômico, convidando pessoas a uma lealdade que reordena vínculos.",
+            "limit": "Não desvaloriza vínculos familiares ou trabalho manual."
+          },
+          {
+            "verse": 22,
+            "observation": "Os irmãos interrompem o trabalho e seguem Jesus.",
+            "interpretation": "O seguimento implica disposição para mudanças concretas e não apenas admiração distante pelo Mestre.",
+            "limit": "Não autoriza negligenciar dependentes ou responsabilidades familiares."
+          },
+          {
+            "verse": 23,
+            "observation": "Jesus ensina, anuncia o Reino e cura na Galileia.",
+            "interpretation": "Sua missão integra palavra e cuidado corporal, tornando visível a compaixão e a autoridade do Reino que proclama.",
+            "limit": "Não reduz o evangelho a curas ou sinais."
+          },
+          {
+            "verse": 24,
+            "observation": "Pessoas de regiões distantes chegam com doenças e sofrimentos.",
+            "interpretation": "A diversidade de condições mencionadas revela a amplitude do cuidado de Jesus, incluindo enfermidades e opressão espiritual sem torná-las idênticas.",
+            "limit": "Não permite diagnosticar doença neurológica como possessão."
+          },
+          {
+            "verse": 25,
+            "observation": "Multidões chegam de várias partes da região e além do Jordão.",
+            "interpretation": "A fama do ministério atravessa fronteiras locais e prepara o leitor para o ensino público que sucede à narrativa.",
+            "limit": "Seguir na multidão não prova conversão ou discipulado perseverante."
+          }
+        ]
+      }
+    }
+  }
+]

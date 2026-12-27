@@ -1,0 +1,1192 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 44,
+    "study": {
+      "literary_context": {
+        "author": "A tradição cristã e judaica associa o Pentateuco a Moisés; o narrador do episódio não se identifica.",
+        "audience": "Israel recebe a memória de suas origens e das rupturas familiares; leitores cristãos reconhecem a necessidade de arrependimento e solidariedade.",
+        "genre": "Narrativa patriarcal com ironia dramática e discurso de intercessão",
+        "setting": "Durante a fome na região, os filhos de Jacó compram mantimentos no Egito. Após o banquete de Gênesis 43, José ainda não se revelou aos irmãos. O leitor conhece sua identidade e a origem da taça escondida, ao contrário dos viajantes."
+      },
+      "exegesis": {
+        "structure": "1–13: armadilha, perseguição, busca e retorno; 14–17: defesa e proposta de separação; 18–34: intercessão de Judá fundamentada no sofrimento do pai e em sua promessa de proteger Benjamim.",
+        "terms": [
+          {
+            "term": "Taça de prata",
+            "explanation": "Objeto de prestígio escondido por ordem de José: funciona como peça da acusação encenada, não como prova legítima de crime."
+          },
+          {
+            "term": "Fazer previsões",
+            "explanation": "Expressão usada na acusação atribuída ao administrador, integrada à apresentação de José como oficial egípcio. Não estabelece aprovação divina da adivinhação."
+          },
+          {
+            "term": "Culpa",
+            "explanation": "Judá reconhece que Deus pôs à luz os pecados do grupo, sem especificar a ofensa. A leitura junto de Gênesis 42:21 associa essa fala à história da venda de José, não a um furto real."
+          },
+          {
+            "term": "Responsabilidade",
+            "explanation": "Compromisso de Judá perante Jacó de trazer consigo Benjamim. Aqui se torna disposição concreta de assumir o custo de protegê-lo."
+          }
+        ]
+      },
+      "theology": "A narrativa mostra a transformação da responsabilidade fraterna: Judá, antes envolvido na venda de José, agora intercede para que o irmão mais novo seja libertado. Deus atua providencialmente na história sem transformar a injustiça humana em virtude; a graça não cancela a responsabilidade de responder com arrependimento, verdade e cuidado.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 37,
+          "start": 26,
+          "end": 28,
+          "explanation": "Judá propõe vender José, em contraste com sua oferta de permanecer no lugar de Benjamim."
+        },
+        {
+          "book_id": 1,
+          "chapter": 43,
+          "start": 8,
+          "end": 10,
+          "explanation": "A garantia dada ao pai explica por que Judá se dispõe a responder por Benjamim."
+        },
+        {
+          "book_id": 1,
+          "chapter": 45,
+          "start": 4,
+          "end": 8,
+          "explanation": "José revelará sua identidade e reconhecerá a providência divina na preservação da família, sem negar que os irmãos o venderam."
+        },
+        {
+          "book_id": 43,
+          "chapter": 15,
+          "start": 12,
+          "end": 13,
+          "explanation": "Jesus ensina amor que se entrega pelo bem do outro. O gesto de Judá permite refletir sobre solidariedade, sem equivaler à obra redentora de Cristo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura complementar indicada, não consultada nesta redação: comentário IVP do Antigo Testamento para a contextualização de objetos da corte, procedimentos de investigação e dependência econômica no Egito antigo."
+        }
+      ],
+      "reflection": "Judá não pode mudar o passado, mas pode escolher cuidar de outra pessoa quando a repetição da antiga violência se torna possível. Sua transformação aparece em atos e não apenas em palavras. A cena convida a reconhecer injustiças passadas e assumir compromissos seguros de reparação.",
+      "tension": "A liberdade dos irmãos pode custar novamente a perda de um filho de Jacó. A alternativa oferecida pelo governador expõe se o grupo abandonará o mais novo para preservar a própria liberdade.",
+      "learning": "Arrependimento implica mudança de postura e responsabilidade pelo próximo. A solidariedade cristã comporta compaixão e compromisso, sem autorizar que alguém use coerção ou sofrimento alheio para produzir mudança moral.",
+      "applications": [
+        "Reveja uma atitude em que sua conveniência prejudicou alguém e, se for seguro, proponha reparação concreta e responsável.",
+        "Cumpra um compromisso assumido com outra pessoa usando meios justos, sem prometer resultados que não controla.",
+        "Ao testemunhar uma acusação, escute e procure evidências verdadeiras; defenda a dignidade do acusado sem inventar provas."
+      ],
+      "prayer": "Senhor, revela o que precisamos corrigir e concede coragem para agir com verdade e misericórdia. Que a lembrança de nossas faltas produza transformação e cuidado pelo próximo. Protege os vulneráveis e ajuda-nos a buscar a reconciliação sem encobrir injustiças.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:44",
+        "edition": "ONBV",
+        "thesis": "O discurso de Judá revela uma mudança concreta de responsabilidade fraterna quando ele se dispõe a assumir o custo da liberdade de Benjamim, em vez de abandoná-lo.",
+        "summary": "José manda esconder sua taça entre os mantimentos de Benjamim e faz os irmãos retornarem sob acusação de furto. Eles são confrontados com a perspectiva de que apenas o caçula permaneça como escravo. Judá recorda a história familiar, a perda do irmão mais velho de Benjamim e a angústia de Jacó. Apoiado no compromisso que assumira perante o pai, pede para ficar no lugar do jovem. A crise fica aberta até o capítulo seguinte.",
+        "reading_method": "Observe o conhecimento antecipado do leitor sobre a taça e compare a conduta de Judá aqui com sua proposta em Gênesis 37. Acompanhe a argumentação do discurso sem confundir fatos, acusações e temores dos personagens.",
+        "movements": [
+          {
+            "title": "Acusação encenada",
+            "start": 1,
+            "end": 13,
+            "explanation": "O objeto plantado, a busca e a descoberta produzem uma crise artificial; os irmãos voltam juntos, mesmo sabendo que o suposto culpado poderia ficar sozinho."
+          },
+          {
+            "title": "Escolha difícil",
+            "start": 14,
+            "end": 17,
+            "explanation": "Judá reconhece a culpa dos irmãos diante de Deus, e José oferece liberdade a todos exceto Benjamim."
+          },
+          {
+            "title": "Memória familiar",
+            "start": 18,
+            "end": 29,
+            "explanation": "Judá recapitula as exigências do governador, a escassez de alimento e o sofrimento de Jacó após perder um filho."
+          },
+          {
+            "title": "Intercessão e responsabilidade",
+            "start": 30,
+            "end": 34,
+            "explanation": "Ao recordar sua promessa, Judá pede assumir o lugar do caçula para poupá-lo e evitar a dor do pai."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "O esconderijo é conhecido do leitor antes da acusação, tornando inequívoca a inocência de Benjamim neste caso."
+          },
+          {
+            "verse": 13,
+            "insight": "Todos entram novamente na cidade; o grupo não abandona Benjamim diante da ameaça."
+          },
+          {
+            "verse": 16,
+            "insight": "Judá reconhece culpa diante de Deus, embora a acusação específica do furto seja falsa."
+          },
+          {
+            "verse": 33,
+            "insight": "A oferta de Judá constitui o contraste mais evidente com sua antiga proposta de vender o irmão José."
+          }
+        ],
+        "biblical_theology": "O conflito entre irmãos, presente desde Gênesis, encontra aqui sinais de mudança em vez de repetição inevitável. A providência, explicitada no capítulo 45, preserva a família apesar do mal humano. Na perspectiva cristã, o amor de Cristo orienta a entrega responsável em favor de outros; a singularidade da cruz não se reduz à proposta de Judá.",
+        "doctrines": [
+          {
+            "title": "Arrependimento",
+            "verse": 16,
+            "teaching": "O reconhecimento de pecados anteriores encontra uma expressão concreta na mudança de atitude diante de um novo perigo familiar.",
+            "limit": "A confissão de Judá não prova que qualquer sofrimento seja punição de Deus."
+          },
+          {
+            "title": "Amor ao próximo",
+            "verse": 33,
+            "teaching": "A responsabilidade pelo irmão leva Judá a defender sua liberdade quando o caminho mais conveniente seria regressar sem ele.",
+            "limit": "Não transformar o cuidado solidário em obrigação de aceitar abuso ou servidão."
+          },
+          {
+            "title": "Providência e escolhas",
+            "verse": 34,
+            "teaching": "A continuação do relato mostrará como Deus preserva a família; a decisão de Judá importa como resposta humana real.",
+            "limit": "A providência não converte automaticamente todo meio humano em ação moralmente aceitável."
+          }
+        ],
+        "interpretive_care": "Os irmãos não conhecem a identidade do governador, enquanto o leitor sabe que Benjamim é inocente da acusação. Não moralizar todos os procedimentos de José; a cena descreve pressão exercida por uma autoridade superior, adivinhação alegada e escravidão, não regras para liderança cristã. A comparação com Cristo é temática, não identificação direta.",
+        "questions": [
+          "Como o conhecimento que o leitor possui muda a compreensão da acusação feita contra Benjamim?",
+          "Que diferença entre o Judá de Gênesis 37 e o Judá deste capítulo revela a transformação de sua conduta?",
+          "Como podemos praticar solidariedade responsável sem recorrer a coerção, falsa acusação ou aceitação de abuso?"
+        ],
+        "exercise": "Compare Gênesis 37:26–28, 43:8–10 e 44:32–34; anote uma mudança de atitude de Judá e escolha uma ação possível de reparação ou cuidado.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "José manda abastecer os sacos ao máximo e devolver o dinheiro de cada comprador.",
+            "interpretation": "A generosidade visível precede uma intervenção secreta, criando uma situação cujo significado os irmãos desconhecem.",
+            "limit": "A devolução não torna justo o plano seguinte."
+          },
+          {
+            "verse": 2,
+            "observation": "O administrador esconde a taça de prata no saco do irmão mais novo, por ordem de José.",
+            "interpretation": "O leitor sabe de antemão que Benjamim não furtou a taça, o que estabelece a ironia dramática e a injustiça da acusação.",
+            "limit": "Não transformar fraude ou armadilha em disciplina legítima."
+          },
+          {
+            "verse": 3,
+            "observation": "Os irmãos partem cedo com os seus animais de carga.",
+            "interpretation": "A viagem parecia encerrar a missão de comprar alimento; o retorno forçado inverterá essa expectativa.",
+            "limit": "O texto não indica a duração da viagem."
+          },
+          {
+            "verse": 4,
+            "observation": "José ordena que o administrador alcance os homens e os confronte por suposta ingratidão.",
+            "interpretation": "A pergunta acusa quem recebeu benefício de devolver maldade em resposta, embora a falta imputada não tenha ocorrido.",
+            "limit": "Não confundir a acusação planejada com um juízo verdadeiro."
+          },
+          {
+            "verse": 5,
+            "observation": "A taça é apresentada como utensílio de bebida e de previsões do governador.",
+            "interpretation": "A fala reforça a imagem do oficial egípcio perante os irmãos, assustando-os com a alegação de acesso privilegiado ao oculto.",
+            "limit": "A fala não aprova adivinhação nem comprova seu exercício."
+          },
+          {
+            "verse": 6,
+            "observation": "O administrador alcança os viajantes e repete a acusação de José.",
+            "interpretation": "A execução da ordem faz os irmãos responderem à encenação sem conhecerem o verdadeiro responsável pelo aparecimento da taça.",
+            "limit": "Obediência hierárquica não justifica acusar falsamente."
+          },
+          {
+            "verse": 7,
+            "observation": "Os irmãos rejeitam a acusação e repudiam a conduta que lhes é atribuída.",
+            "interpretation": "Pela primeira vez nesta cena, ouvimos a própria defesa dos acusados, que ignoram o objeto escondido em sua bagagem.",
+            "limit": "Sua inocência aqui não apaga a ofensa anterior contra José."
+          },
+          {
+            "verse": 8,
+            "observation": "Os acusados lembram que voltaram de Canaã com o dinheiro encontrado anteriormente.",
+            "interpretation": "Eles recorrem a uma ação verificável de honestidade para sustentar a improbabilidade de terem roubado objetos preciosos do governador.",
+            "limit": "Conduta passada não é prova absoluta de toda inocência."
+          },
+          {
+            "verse": 9,
+            "observation": "Os irmãos oferecem a morte do culpado e a escravidão de todos os demais.",
+            "interpretation": "A defesa confiante torna-se uma promessa perigosa; quem desconhece a armadilha se expõe a consequências extremas.",
+            "limit": "Não imitar a proposta de punição desproporcional."
+          },
+          {
+            "verse": 10,
+            "observation": "O administrador reduz a pena proposta à escravidão daquele em cujo saco a taça aparece.",
+            "interpretation": "A proposta concentra a ameaça no portador do objeto e cria para os demais uma possibilidade de liberdade sem o irmão.",
+            "limit": "O acordo não legitima a escravização humana."
+          },
+          {
+            "verse": 11,
+            "observation": "Cada homem descarrega rapidamente e abre seu saco de mantimentos.",
+            "interpretation": "A disposição para a busca expressa confiança na própria defesa e intensifica a surpresa diante da descoberta iminente.",
+            "limit": "Não tomar a busca como procedimento judicial justo."
+          },
+          {
+            "verse": 12,
+            "observation": "A busca segue a ordem dos mais velhos aos mais novos até achar a taça com Benjamim.",
+            "interpretation": "O ritmo prolonga a tensão até o resultado já conhecido pelo leitor; encontrar o objeto não comprova autoria do suposto furto.",
+            "limit": "O próprio narrador revela que a prova foi plantada."
+          },
+          {
+            "verse": 13,
+            "observation": "Os irmãos rasgam as roupas, recarregam os animais e regressam à cidade.",
+            "interpretation": "Em contraste com o abandono de José, todos agora compartilham a aflição de Benjamim e não aproveitam a saída oferecida.",
+            "limit": "O gesto de luto não permite avaliar todas as motivações interiores."
+          },
+          {
+            "verse": 14,
+            "observation": "Judá e os demais chegam à casa do governador e se lançam ao chão.",
+            "interpretation": "Judá recebe destaque na apresentação do grupo; a postura submissa evidencia a desigualdade de poder na cena.",
+            "limit": "Submissão forçada não é norma para relações de liderança."
+          },
+          {
+            "verse": 15,
+            "observation": "José questiona os irmãos e invoca sua capacidade de perceber o que acontece.",
+            "interpretation": "A pergunta sustenta a identidade desconhecida do governador e o cenário em que os irmãos se julgam desmascarados.",
+            "limit": "Não tomar a insinuação como ensino sobre práticas divinatórias."
+          },
+          {
+            "verse": 16,
+            "observation": "Judá não encontra defesa e relaciona a situação à culpa pelos pecados dos irmãos.",
+            "interpretation": "A fala alarga o horizonte da culpa além da taça e é coerente com o remorso anterior pela violência contra José, em Gênesis 42:21.",
+            "limit": "A confissão não demonstra que Benjamim seja ladrão ou que Deus tenha ordenado a fraude."
+          },
+          {
+            "verse": 17,
+            "observation": "José insiste que somente o suposto ladrão ficará escravo e que os outros poderão regressar.",
+            "interpretation": "A oportunidade de abandonar Benjamim testa narrativamente o comportamento dos irmãos; aceitar seria repetir o padrão de separação familiar.",
+            "limit": "A promessa de paz não torna moralmente justa aquela coerção."
+          },
+          {
+            "verse": 18,
+            "observation": "Judá aproxima-se com humildade e pede autorização para falar sem provocar ira.",
+            "interpretation": "Seu discurso nasce sob grande risco, diante de uma autoridade poderosa, e buscará transformar a decisão por meio de um apelo.",
+            "limit": "A deferência não exige silêncio diante de abuso."
+          },
+          {
+            "verse": 19,
+            "observation": "Judá recorda uma pergunta do governante sobre o pai e outro irmão.",
+            "interpretation": "Em vez de debater a taça, o discurso reconstrói os acontecimentos que levaram a família a trazer Benjamim ao Egito.",
+            "limit": "Não tratar a recapitulação como transcrição de todas as palavras anteriores."
+          },
+          {
+            "verse": 20,
+            "observation": "Judá expõe a idade do pai, o vínculo com o filho mais novo e a perda do irmão deste.",
+            "interpretation": "As relações familiares explicam o peso da ameaça atual; o ouvinte sabe ser ele próprio o filho cuja perda é evocada.",
+            "limit": "O amor particular de Jacó não estabelece modelo de favoritismo."
+          },
+          {
+            "verse": 21,
+            "observation": "Judá lembra a exigência de apresentar o filho mais novo.",
+            "interpretation": "A presença de Benjamim foi condição imposta por José, e não simples escolha de viajar feita pela família.",
+            "limit": "O pedido de apresentação não implica consentimento à prisão."
+          },
+          {
+            "verse": 22,
+            "observation": "Judá recorda a preocupação de que a separação do jovem pudesse levar o pai à morte.",
+            "interpretation": "A vulnerabilidade de Jacó torna a decisão sobre Benjamim inseparável das consequências para um terceiro ausente.",
+            "limit": "A afirmação expressa temor narrativo, não diagnóstico médico."
+          },
+          {
+            "verse": 23,
+            "observation": "Judá relembra que o governador não receberia os irmãos sem o caçula.",
+            "interpretation": "O acesso à presença do governador e aos alimentos ficou condicionado a uma viagem que o pai temia autorizar.",
+            "limit": "Não aplicar essa pressão como método de obter obediência."
+          },
+          {
+            "verse": 24,
+            "observation": "Os irmãos, segundo Judá, transmitiram ao pai as condições da visita.",
+            "interpretation": "A narrativa evidencia a ponte entre o poder egípcio e a família em Canaã por meio do relato dos viajantes.",
+            "limit": "A transmissão da mensagem não elimina a pressão sofrida."
+          },
+          {
+            "verse": 25,
+            "observation": "Judá cita a nova instrução do pai de comprar mantimentos.",
+            "interpretation": "O motivo imediato para a segunda viagem é a necessidade de subsistência da família, não o desejo de confronto.",
+            "limit": "A necessidade alimentar não significa ausência de escolhas morais."
+          },
+          {
+            "verse": 26,
+            "observation": "Os irmãos respondem que só poderiam voltar ao governador acompanhados de Benjamim.",
+            "interpretation": "A escassez e a condição do oficial convergem para criar uma situação em que a família sente não ter alternativa fácil.",
+            "limit": "Não confundir necessidade econômica com consentimento plenamente livre."
+          },
+          {
+            "verse": 27,
+            "observation": "Judá cita Jacó, que recorda os dois filhos nascidos de sua mulher.",
+            "interpretation": "O discurso focaliza José e Benjamim, filhos de Raquel, para explicar a angústia singular de um pai marcado pela perda.",
+            "limit": "A fala não diminui a dignidade dos outros filhos."
+          },
+          {
+            "verse": 28,
+            "observation": "Jacó recorda o desaparecimento do filho e acredita que um animal o matou.",
+            "interpretation": "O leitor conhece o engano anterior dos irmãos ao apresentar a roupa ensanguentada, enquanto o pai ainda interpreta a ausência segundo essa falsa explicação.",
+            "limit": "Não confundir a crença de Jacó com o ocorrido de fato."
+          },
+          {
+            "verse": 29,
+            "observation": "Jacó teme que um segundo dano o leve à sepultura em tristeza.",
+            "interpretation": "A possibilidade de nova perda desperta o luto anterior, mostrando as consequências duradouras da violência e da mentira familiar.",
+            "limit": "Não declarar que o destino temido seja inevitável."
+          },
+          {
+            "verse": 30,
+            "observation": "Judá considera a volta sem o jovem diante do forte apego de Jacó.",
+            "interpretation": "A perspectiva deixa de ser apenas a liberdade dos viajantes e passa a incluir o sofrimento de quem os aguarda em Canaã.",
+            "limit": "Não fazer de dependência emocional um ideal de relação."
+          },
+          {
+            "verse": 31,
+            "observation": "Judá prevê a morte do pai e reconhece a responsabilidade coletiva dos servos por tal tristeza.",
+            "interpretation": "O argumento mostra sua disposição de considerar as consequências da perda para o pai, em contraste com o antigo ocultamento sobre José.",
+            "limit": "Não atribuir automaticamente culpa por morte de outra pessoa a quem não pode evitá-la."
+          },
+          {
+            "verse": 32,
+            "observation": "Judá recorda o compromisso pessoal de devolver Benjamim ao pai.",
+            "interpretation": "O pedido de intercessão adquire força porque Judá se comprometeu anteriormente a responder pela segurança do irmão.",
+            "limit": "Não exigir promessas impossíveis de outras pessoas."
+          },
+          {
+            "verse": 33,
+            "observation": "Judá pede que o governador o retenha como escravo e deixe Benjamim regressar.",
+            "interpretation": "A disposição de assumir o custo no lugar do irmão contrasta fortemente com sua antiga proposta de vender José e revela solidariedade concreta.",
+            "limit": "Não confundir este apelo narrativo com a expiação singular de Cristo nem normalizar escravidão."
+          },
+          {
+            "verse": 34,
+            "observation": "Judá encerra com a impossibilidade de suportar o sofrimento do pai sem Benjamim.",
+            "interpretation": "O discurso culmina na compaixão pelo pai e prepara a revelação de José no capítulo seguinte, sem ainda resolver a crise.",
+            "limit": "O amor responsável não exige permanecer em situação abusiva."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 1,
+    "chapter_number": 45,
+    "study": {
+      "literary_context": {
+        "author": "A tradição atribui o Pentateuco a Moisés; a narrativa não nomeia o autor deste episódio.",
+        "audience": "Israel recebe a história de sua família ancestral preservada durante uma fome; a igreja aprende a ler essa memória no horizonte das promessas de Deus.",
+        "genre": "Narrativa patriarcal de revelação da identidade, reencontro e preparação de uma mudança familiar",
+        "setting": "José governa o Egito em meio à fome. Seus irmãos estão diante dele após a defesa de Benjamim feita por Judá no capítulo anterior. A identidade finalmente revelada abre o caminho para a mudança de Jacó e de sua casa."
+      },
+      "exegesis": {
+        "structure": "1–8: revelação e interpretação providencial; 9–13: convite e promessa de sustento; 14–15: reencontro afetivo; 16–24: acolhimento do faraó, recursos e partida; 25–28: notícia recebida por Jacó.",
+        "terms": [
+          {
+            "term": "Preservação da vida",
+            "explanation": "Expressão que organiza o discurso de José: a autoridade adquirida no Egito permite socorrer uma família ameaçada pela fome."
+          },
+          {
+            "term": "Grande livramento",
+            "explanation": "A sobrevivência da descendência de Jacó é apresentada como finalidade do envio de José por Deus; trata-se de um livramento concreto, não de uma promessa automática de prosperidade."
+          },
+          {
+            "term": "Ministro do faraó",
+            "explanation": "A nota da ONBV informa que o hebraico emprega a expressão pai; no contexto ela descreve a posição elevada de José junto ao soberano, não uma relação biológica."
+          },
+          {
+            "term": "Gósen",
+            "explanation": "Região indicada por José para a permanência da família e de seus rebanhos no Egito. O capítulo enfatiza proximidade e sustento, sem detalhar a localização exata."
+          }
+        ]
+      },
+      "theology": "Deus pode agir soberanamente em meio às escolhas humanas sem tornar o pecado moralmente necessário ou inocentar quem o pratica. José nomeia a venda como ato de seus irmãos e interpreta sua própria sobrevivência e autoridade como instrumentos de preservação. A graça que permite uma resposta misericordiosa não elimina a responsabilidade, nem exige reconciliação imediata de toda pessoa ferida.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 50,
+          "start": 15,
+          "end": 21,
+          "explanation": "José volta a distinguir a intenção má dos irmãos do propósito divino de preservar vidas, recusando vingança e continuando a prover sustento."
+        },
+        {
+          "book_id": 1,
+          "chapter": 46,
+          "start": 1,
+          "end": 7,
+          "explanation": "O encontro prometido progride para uma viagem real em que Deus assegura sua presença a Jacó e reafirma a promessa de uma grande nação."
+        },
+        {
+          "book_id": 44,
+          "chapter": 7,
+          "start": 9,
+          "end": 14,
+          "explanation": "Estêvão relembra a inveja dos patriarcas, a presença de Deus com José e a entrada da família no Egito, integrando o episódio à história de Israel."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "Paulo orienta os cristãos a não retribuir o mal com o mal e a viver em paz tanto quanto possível, perspectiva que dialoga com a misericórdia concreta de José."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário IVP de contexto histórico sobre Gênesis 45, para investigar a organização administrativa egípcia, os recursos reais e a região de Gósen."
+        }
+      ],
+      "reflection": "José não precisa fingir que a venda nunca aconteceu para oferecer alimento e acolhimento. Sua confiança em Deus aparece no modo como recusa usar o novo poder para retribuir a violência. A notícia também encontra Jacó profundamente marcado pela perda: a esperança cresce diante da palavra e de sinais concretos.",
+      "tension": "O irmão antes vendido agora possui autoridade para decidir o futuro material da família. A revelação produz medo antes de abrir espaço para aproximação, e o reencontro ainda não resolve o período de fome.",
+      "learning": "A misericórdia não apaga a verdade. Reconhecer a ação de Deus em meio ao sofrimento pode sustentar um caminho livre e responsável de bondade, sem negar a necessidade de segurança, reparação e limites.",
+      "applications": [
+        "Quando tiver poder para ajudar ou prejudicar alguém, escolha agir com justiça e não por vingança.",
+        "Ofereça apoio concreto a pessoas em privação, identificando necessidades reais e respeitando sua dignidade.",
+        "Se você sofreu violência, procure apoio seguro e não se obrigue a retomar contato; confiança e reconciliação exigem condições responsáveis."
+      ],
+      "prayer": "Senhor, ensina-nos a confiar em tua providência sem encobrir injustiças. Dá-nos coragem para agir com misericórdia, sabedoria para estabelecer limites e disposição para cuidar de quem enfrenta necessidade.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:45",
+        "edition": "ONBV",
+        "thesis": "A providência de Deus abre um caminho de preservação e esperança, enquanto José responde à injustiça de seus irmãos com verdade, misericórdia e cuidado concreto.",
+        "summary": "Após ouvir Judá, José pede privacidade e revela sua identidade aos irmãos, que ficam assustados. Ele recorda a venda e interpreta sua posição no Egito à luz da preservação da família durante a fome. Convida Jacó a morar em Gósen, promete sustento e abraça os irmãos. O faraó oferece transporte e recursos; José os envia a Canaã com provisões e pede que não briguem no caminho. Jacó inicialmente não acredita na notícia de que o filho está vivo, mas recupera a esperança ao ouvir sua mensagem e ver as carruagens.",
+        "reading_method": "Acompanhe o movimento da palavra de José desde a identificação do mal sofrido até a providência, o reencontro e os recursos enviados. Observe as reações diferentes dos irmãos e de Jacó, sem presumir que todos os conflitos já desapareceram.",
+        "movements": [
+          {
+            "title": "José se revela",
+            "start": 1,
+            "end": 8,
+            "explanation": "A revelação leva do choro ao medo e à interpretação da trajetória de José como caminho de preservação."
+          },
+          {
+            "title": "Convite e sustento",
+            "start": 9,
+            "end": 13,
+            "explanation": "José propõe que a família venha ao Egito e especifica a necessidade, a região e a assistência material."
+          },
+          {
+            "title": "Reencontro e palavra",
+            "start": 14,
+            "end": 15,
+            "explanation": "O afeto manifesta uma disposição de aproximação e os irmãos finalmente conseguem falar."
+          },
+          {
+            "title": "Recursos para a mudança",
+            "start": 16,
+            "end": 24,
+            "explanation": "O faraó autoriza a transferência familiar e José concretiza a oferta com transporte, alimento e presentes."
+          },
+          {
+            "title": "Esperança renovada",
+            "start": 25,
+            "end": 28,
+            "explanation": "A notícia chega a Canaã, onde a incredulidade de Jacó cede diante das palavras e dos sinais enviados."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "José identifica os irmãos como autores da venda, sem esconder o passado ao buscar uma aproximação."
+          },
+          {
+            "verse": 7,
+            "insight": "A preservação da descendência situa a história pessoal de José dentro da sobrevivência da família da promessa."
+          },
+          {
+            "verse": 11,
+            "insight": "O cuidado anunciado não fica apenas no discurso; considera os cinco anos de fome ainda esperados."
+          },
+          {
+            "verse": 15,
+            "insight": "A fala dos irmãos só se torna possível depois dos gestos de acolhimento de José."
+          },
+          {
+            "verse": 27,
+            "insight": "A esperança de Jacó se renova quando a notícia verbal é acompanhada de evidência material."
+          }
+        ],
+        "biblical_theology": "Gênesis acompanha a promessa divina de uma descendência a Abraão, Isaque e Jacó. A preservação dessa casa prepara a etapa egípcia da história de Israel, cuja continuação inclui escravidão e êxodo. No Novo Testamento, a história é retomada por Estêvão como testemunho da presença de Deus apesar da rejeição de José. A leitura cristã pode reconhecer analogias de rejeição e misericórdia sem transformar cada gesto em profecia ou igualar José a Cristo.",
+        "doctrines": [
+          {
+            "title": "Providência",
+            "verse": 8,
+            "teaching": "O governo divino se reconhece na preservação de vidas mesmo em meio à violência que José sofreu.",
+            "limit": "A intenção má dos irmãos permanece deles; o episódio não autoriza causar sofrimento para alcançar um bem."
+          },
+          {
+            "title": "Misericórdia",
+            "verse": 15,
+            "teaching": "José oferece aproximação e diálogo em vez de usar a posição de poder para destruir seus irmãos.",
+            "limit": "O gesto voluntário não institui dever universal de restaurar convivência com agressores."
+          },
+          {
+            "title": "Cuidado do próximo",
+            "verse": 11,
+            "teaching": "A responsabilidade pelo bem alheio aparece na organização do sustento durante uma ameaça material conhecida.",
+            "limit": "O texto não garante enriquecimento como resultado inevitável da fé cristã."
+          }
+        ],
+        "interpretive_care": "O discurso de José não encerra uma explicação universal do sofrimento nem legitima a venda de um ser humano. A precedência da ação de Deus em seu testemunho deve ser lida juntamente com a agência dos irmãos e com os temores narrados em Gênesis 50. Não impor a experiência de José a quem enfrenta abuso.",
+        "questions": [
+          "Por que José nomeia o que os irmãos fizeram antes de falar da preservação da vida?",
+          "Que diferença existe entre acolhimento em palavras e o sustento que José promete e entrega?",
+          "Como reconhecer a providência sem atribuir bondade moral a uma ação humana injusta?"
+        ],
+        "exercise": "Em duas colunas, registre as ações humanas no capítulo e o propósito que José atribui a Deus. Identifique uma atitude concreta de cuidado possível nesta semana e um limite necessário para não confundir misericórdia com tolerância de abuso.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "José manda que todos os demais presentes saiam antes de se revelar aos irmãos.",
+            "interpretation": "A privacidade limita inicialmente a exposição dos irmãos e dá espaço ao momento familiar que encerra a ocultação de José.",
+            "limit": "Não é um mandamento de tratar injustiças graves apenas em segredo."
+          },
+          {
+            "verse": 2,
+            "observation": "O choro de José é tão alto que alcança os ouvidos dos egípcios e do palácio.",
+            "interpretation": "A emoção rompe as barreiras que a posição pública de José e sua reserva anterior mantinham entre ele e a família.",
+            "limit": "O texto não determina uma forma obrigatória de expressar a emoção."
+          },
+          {
+            "verse": 3,
+            "observation": "José declara quem é e pergunta pelo pai; os irmãos ficam sem resposta pelo susto.",
+            "interpretation": "A inversão da situação torna vulneráveis aqueles que outrora tinham poder sobre José. Seu interesse imediato se concentra também em Jacó.",
+            "limit": "A narrativa não descreve individualmente a consciência ou o arrependimento de cada irmão."
+          },
+          {
+            "verse": 4,
+            "observation": "José convida os irmãos a se aproximar e identifica a venda como ato deles.",
+            "interpretation": "A aproximação proposta por quem foi vítima não depende de ocultar o mal cometido; a verdade faz parte do reencontro.",
+            "limit": "Essa escolha pessoal não obriga vítimas a se aproximarem de seus ofensores."
+          },
+          {
+            "verse": 5,
+            "observation": "José pede que não se recriminem e explica a finalidade da preservação da vida.",
+            "interpretation": "Sua palavra desloca o olhar da autocondenação paralisante para a possibilidade de cuidado e futuro sob a providência divina.",
+            "limit": "A consolação não elimina a responsabilidade moral pela venda."
+          },
+          {
+            "verse": 6,
+            "observation": "Dois anos de fome já decorreram e José anuncia outros cinco anos sem colheita.",
+            "interpretation": "A urgência da mudança decorre de uma crise material com duração conhecida por José dentro da narrativa.",
+            "limit": "O anúncio particular não permite datar crises atuais por analogia."
+          },
+          {
+            "verse": 7,
+            "observation": "Deus é apresentado como aquele que enviou José para preservar uma descendência.",
+            "interpretation": "A sobrevivência da família de Jacó dá à trajetória de José uma dimensão coletiva ligada à continuidade das promessas divinas.",
+            "limit": "Não se deve deduzir que toda tragédia seja uma etapa necessária de um livramento."
+          },
+          {
+            "verse": 8,
+            "observation": "José contrapõe o envio dos irmãos à ação de Deus e menciona sua autoridade no Egito.",
+            "interpretation": "A formulação realça a primazia da providência no desfecho, não nega a ação humana que José acaba de nomear no verso 4.",
+            "limit": "A nota sobre pai no hebraico não torna José pai biológico do faraó."
+          },
+          {
+            "verse": 9,
+            "observation": "José solicita retorno rápido a Jacó com a notícia de sua posição e o convite.",
+            "interpretation": "A revelação exige uma ação responsável dos irmãos para que a proteção se estenda ao pai ausente.",
+            "limit": "A urgência pertence à situação de fome e reencontro descrita."
+          },
+          {
+            "verse": 10,
+            "observation": "Gósen é indicado para a moradia de Jacó, dos descendentes e dos animais.",
+            "interpretation": "A proximidade familiar proposta por José considera também os meios de subsistência de uma casa numerosa.",
+            "limit": "O verso não permite fixar sozinho uma localização arqueológica precisa."
+          },
+          {
+            "verse": 11,
+            "observation": "José promete sustentar Jacó durante os anos de fome que ainda virão.",
+            "interpretation": "Seu poder administrativo se transforma em responsabilidade concreta diante do risco de pobreza e privação familiar.",
+            "limit": "Não é promessa universal de imunidade à pobreza para os fiéis."
+          },
+          {
+            "verse": 12,
+            "observation": "Os irmãos e Benjamim podem ver pessoalmente José enquanto ele fala.",
+            "interpretation": "A identidade agora se apoia no contato direto e não no relato indireto que chegará depois a Jacó.",
+            "limit": "Não se detalham todos os meios pelos quais reconheceram José."
+          },
+          {
+            "verse": 13,
+            "observation": "Os irmãos devem relatar a honra recebida por José e o que testemunharam.",
+            "interpretation": "O pedido reúne testemunho verificável e urgência; a informação precisa sustentar a decisão de Jacó de viajar.",
+            "limit": "A honra específica de José não é norma de ascensão social de todo cristão."
+          },
+          {
+            "verse": 14,
+            "observation": "José e Benjamim se abraçam e choram juntos.",
+            "interpretation": "A proximidade entre os dois irmãos aparece como momento de afeto recíproco antes da extensão dos gestos aos demais.",
+            "limit": "A narrativa não especifica o que cada um pensou ou disse."
+          },
+          {
+            "verse": 15,
+            "observation": "José beija cada irmão e chora com eles; só então os irmãos conseguem falar.",
+            "interpretation": "Os gestos conciliadores aliviam o medo que havia silenciado o grupo e abrem possibilidade de conversa.",
+            "limit": "O reencontro não comprova por si que toda desconfiança futura foi resolvida."
+          },
+          {
+            "verse": 16,
+            "observation": "O palácio recebe a notícia da chegada dos irmãos e se alegra.",
+            "interpretation": "A descoberta deixa de ser apenas assunto familiar e recebe acolhida no círculo político de que depende a transferência.",
+            "limit": "O favor da corte naquele momento não caracteriza a política futura do Egito."
+          },
+          {
+            "verse": 17,
+            "observation": "O faraó manda José orientar os irmãos a carregar os animais e regressar a Canaã.",
+            "interpretation": "A autorização do soberano transforma o plano de José em operação concreta de ida e retorno.",
+            "limit": "A ordem não revela todos os detalhes administrativos da viagem."
+          },
+          {
+            "verse": 18,
+            "observation": "O faraó pede a mudança da família e oferece boas terras e alimento.",
+            "interpretation": "A hospitalidade oficial oferece condições materiais para a permanência dos estrangeiros durante a crise de abastecimento.",
+            "limit": "A promessa não garante privilégios permanentes a todas as gerações de Israel."
+          },
+          {
+            "verse": 19,
+            "observation": "Carruagens devem ser levadas para transportar mulheres, filhos e o pai.",
+            "interpretation": "O transporte atende pessoas e necessidades diversas da família, demonstrando planejamento além de um convite verbal.",
+            "limit": "O texto não informa a quantidade ou a construção das carruagens."
+          },
+          {
+            "verse": 20,
+            "observation": "O faraó afirma que os bens no Egito reduzem a preocupação com os bens deixados.",
+            "interpretation": "A oferta busca tornar a mudança viável diante do custo de transportar uma casa extensa em tempo de escassez.",
+            "limit": "Não se ordena a todo leitor abandonar bens ou confiar em governantes sem critério."
+          },
+          {
+            "verse": 21,
+            "observation": "José entrega carruagens e provisões segundo a instrução do faraó.",
+            "interpretation": "O cuidado prometido começa a ser cumprido antes mesmo de Jacó aceitar o convite, por meio de recursos disponíveis.",
+            "limit": "Não é necessário pressupor meios que o capítulo não descreve."
+          },
+          {
+            "verse": 22,
+            "observation": "Cada irmão recebe roupa de festa; Benjamim recebe mais roupas e prata.",
+            "interpretation": "O narrador registra uma diferença de presentes que admite comparação com a história anterior de preferências familiares.",
+            "limit": "Não explica aqui a razão, nem transforma a diferença em modelo obrigatório de imparcialidade."
+          },
+          {
+            "verse": 23,
+            "observation": "José envia a Jacó animais carregados de produtos e alimentos para o percurso.",
+            "interpretation": "Os presentes sustentam a mensagem de boa acolhida e fornecem auxílio prático para uma viagem em ambiente de escassez.",
+            "limit": "A descrição não estabelece que toda dádiva generosa produza reconciliação."
+          },
+          {
+            "verse": 24,
+            "observation": "José recomenda que os irmãos não briguem durante a viagem.",
+            "interpretation": "A partida requer dos irmãos uma postura de cooperação; a recomendação reconhece a possibilidade de tensão mesmo após o abraço.",
+            "limit": "A causa específica de uma eventual discussão não é informada."
+          },
+          {
+            "verse": 25,
+            "observation": "Os irmãos deixam o Egito e chegam de volta à casa de Jacó em Canaã.",
+            "interpretation": "A missão anunciada por José avança concretamente até a pessoa cuja sobrevivência e reencontro motivaram o convite.",
+            "limit": "Não conhecemos o itinerário exato nem a duração da viagem."
+          },
+          {
+            "verse": 26,
+            "observation": "A notícia de que José vive e governa causa incredulidade em Jacó.",
+            "interpretation": "O anúncio contradiz profundamente a experiência de perda vivida por Jacó; o relato não trata sua dificuldade como falha moral.",
+            "limit": "A reação descrita não autoriza diagnóstico médico retrospectivo."
+          },
+          {
+            "verse": 27,
+            "observation": "Palavras de José e carruagens vistas por Jacó renovam seu espírito.",
+            "interpretation": "A esperança toma forma quando um testemunho surpreendente encontra sinais observáveis de uma realidade antes inimaginável.",
+            "limit": "O verso não promete recuperação emocional instantânea a toda pessoa enlutada."
+          },
+          {
+            "verse": 28,
+            "observation": "Israel decide ver o filho vivo antes da própria morte.",
+            "interpretation": "O desejo de reencontro encerra a espera e abre o movimento da família rumo ao Egito narrado a seguir.",
+            "limit": "A fala não contém sozinha os detalhes da confirmação divina que virá no próximo capítulo."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 24,
+    "study": {
+      "literary_context": {
+        "author": "O título não numerado atribui o salmo a Davi; o poema não fixa uma ocasião histórica.",
+        "audience": "A comunidade de Israel reunida para celebrar a soberania e a santidade do Senhor.",
+        "genre": "Hino de louvor com perguntas litúrgicas e proclamação da entrada do Rei.",
+        "setting": "O monte santo, os portões e a linguagem de procissão sugerem ambiente de culto; não é possível identificar um evento único apenas pelo texto."
+      },
+      "exegesis": {
+        "structure": "1–2: Deus possui a criação; 3–6: O adorador íntegro; 7–10: Entrada do Rei da glória",
+        "terms": [
+          {
+            "term": "Terra",
+            "explanation": "A totalidade do mundo criado pertence ao Senhor, incluindo seus habitantes."
+          },
+          {
+            "term": "Mãos e coração",
+            "explanation": "A conduta externa e a intenção interna devem corresponder na integridade do adorador."
+          },
+          {
+            "term": "Rei da glória",
+            "explanation": "Título que celebra a majestade e a força vitoriosa do Senhor."
+          },
+          {
+            "term": "Senhor dos Exércitos",
+            "explanation": "Nome que exprime o domínio divino, sem legitimar guerras particulares."
+          }
+        ]
+      },
+      "theology": "O Criador possui o mundo inteiro, e sua santidade exige uma resposta íntegra. A justiça recebida do Deus Salvador não é comprada por desempenho religioso; a graça conduz o povo a buscar sua presença com ações e intenções coerentes. A esperança cristã reconhece em Cristo o Senhor vitorioso, sem reduzir o sentido original do hino.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 1,
+          "start": 1,
+          "end": 5,
+          "explanation": "A criação por Deus fundamenta seu domínio sobre o mundo e sobre as águas."
+        },
+        {
+          "book_id": 19,
+          "chapter": 15,
+          "start": 1,
+          "end": 5,
+          "explanation": "O salmo companheiro pergunta quem habita no santuário e descreve a integridade concreta do adorador."
+        },
+        {
+          "book_id": 40,
+          "chapter": 5,
+          "start": 3,
+          "end": 10,
+          "explanation": "Jesus associa o Reino à humildade, à justiça e à pureza de coração."
+        },
+        {
+          "book_id": 66,
+          "chapter": 19,
+          "start": 11,
+          "end": 16,
+          "explanation": "A visão do Rei dos Reis apresenta a vitória justa de Cristo, em consonância com o louvor ao domínio divino."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para aprofundar o contexto da passagem."
+        }
+      ],
+      "reflection": "Examine se suas mãos e seu coração contam a mesma história. O culto não se separa do modo como você trata os outros.",
+      "tension": "Como criaturas, dependemos do Senhor; como adoradores, somos chamados à integridade, sem converter a graça em mérito.",
+      "learning": "O Deus que reina sobre toda a terra deseja a resposta sincera e íntegra do seu povo.",
+      "applications": [
+        "Revise uma promessa feita e cumpra o que estiver ao seu alcance.",
+        "Confesse a Deus uma intenção que precisa mudar e procure reparar um dano concreto.",
+        "Separe um tempo para agradecer ao Criador pela vida e tratar seus recursos com responsabilidade."
+      ],
+      "prayer": "Senhor, Rei da glória, ensina-nos a viver com mãos limpas e coração sincero, reconhecendo que toda a criação te pertence. Que nossa adoração corresponda à nossa conduta.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:24",
+        "edition": "ONBV",
+        "thesis": "O Senhor é Criador soberano, Salvador justo e Rei da glória diante de quem o adorador responde com integridade.",
+        "summary": "O poema parte da criação, proclamando a propriedade universal do Senhor. Em seguida, pergunta quem pode aproximar-se de seu lugar santo e descreve a integridade das ações e das intenções. A bênção vem do próprio Deus Salvador. Na conclusão, perguntas e respostas solenes convocam os portões a receber o Rei da glória. A amplitude da criação e a intimidade do culto convergem no mesmo Senhor.",
+        "reading_method": "Observe as perguntas dos versos 3, 8 e 10 e as respostas correspondentes. Relacione a soberania proclamada no início com a responsabilidade ética do centro e o louvor final.",
+        "movements": [
+          {
+            "title": "Deus possui a criação",
+            "start": 1,
+            "end": 2,
+            "explanation": "O Senhor é apresentado como proprietário universal e fundador da terra firme."
+          },
+          {
+            "title": "O adorador íntegro",
+            "start": 3,
+            "end": 6,
+            "explanation": "A pergunta sobre a aproximação do lugar santo recebe resposta ética, acompanhada da bênção e justiça de Deus."
+          },
+          {
+            "title": "Entrada do Rei da glória",
+            "start": 7,
+            "end": 10,
+            "explanation": "O chamado repetido aos portões e as respostas sobre a identidade do Rei culminam no nome do Senhor dos Exércitos."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A declaração universal inclui tanto o mundo quanto seus habitantes."
+          },
+          {
+            "verse": 4,
+            "insight": "As mãos e o coração representam a unidade da ação e da intenção."
+          },
+          {
+            "verse": 5,
+            "insight": "A bênção e a justiça são recebidas do próprio Deus Salvador."
+          },
+          {
+            "verse": 10,
+            "insight": "A última resposta identifica inequivocamente o Senhor como Rei da glória."
+          }
+        ],
+        "biblical_theology": "O domínio do Criador fundamenta a responsabilidade humana. Salmo 15 relaciona culto e justiça; Jesus destaca a pureza de coração nas bem-aventuranças. A visão de Apocalipse 19 apresenta Cristo como Rei dos Reis e juiz justo. A fé cristã não transforma esse salmo em certificado de perfeição humana: Deus toma a iniciativa salvadora e a graça chama à resposta perseverante de fé, santidade e justiça.",
+        "doctrines": [
+          {
+            "title": "Criação e senhorio",
+            "verse": 1,
+            "teaching": "Tudo pertence ao Senhor, o que relativiza nossas pretensões de posse e nos chama à mordomia responsável.",
+            "limit": "Não confere direito de apropriação da terra ou de domínio sobre outras pessoas."
+          },
+          {
+            "title": "Santidade e graça",
+            "verse": 5,
+            "teaching": "O adorador procura a presença santa e recebe bênção e justiça do próprio Deus Salvador.",
+            "limit": "Não ensina que boas obras compram a salvação ou que a fragilidade exclui o arrependido."
+          },
+          {
+            "title": "O Rei vitorioso",
+            "verse": 10,
+            "teaching": "O nome do Senhor dos Exércitos celebra sua força incomparável e sua autoridade sobre a criação.",
+            "limit": "Não identifica sua guerra com a agenda política ou militar de um grupo humano."
+          }
+        ],
+        "interpretive_care": "Não fixe uma data ou procissão específica como certeza do salmo, nem use a pureza do coração como motivo para exclusão arbitrária. Integridade exige arrependimento e reparação; não equivale à ausência de lutas.",
+        "questions": [
+          "Que aspecto da vida muda quando reconhecemos que tudo pertence ao Senhor?",
+          "Como a integridade das mãos e do coração pode ser cultivada na vida diária?",
+          "Como celebrar o Rei da glória sem confundir seu poder com projetos humanos?"
+        ],
+        "exercise": "Escreva uma ação de justiça e uma de sinceridade que expressem hoje sua adoração ao Senhor. Ore antes de realizá-las.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O salmo declara que o mundo e todos os seres nele pertencem ao Senhor.",
+            "interpretation": "A soberania divina é universal, anterior às fronteiras e às posses que os seres humanos reivindicam.",
+            "limit": "Não autoriza a posse injusta dos recursos alheios."
+          },
+          {
+            "verse": 2,
+            "observation": "A terra firme é apresentada como estabelecida sobre as águas pelo próprio Deus.",
+            "interpretation": "A imagem poética salienta o poder criador do Senhor, que dá estabilidade ao mundo habitado.",
+            "limit": "Não é exposição de um modelo geológico."
+          },
+          {
+            "verse": 3,
+            "observation": "Duas perguntas indagam quem pode subir ao monte e entrar no lugar santo.",
+            "interpretation": "A aproximação cultual não é tratada como simples acesso físico; ela suscita uma questão de santidade.",
+            "limit": "Não delimita sozinho as regras de acesso ao templo."
+          },
+          {
+            "verse": 4,
+            "observation": "A resposta menciona mãos, coração, verdade e compromisso sem falsidade.",
+            "interpretation": "A adoração íntegra envolve intenção e conduta, sobretudo o uso honesto da palavra.",
+            "limit": "Não exige uma vida sem falhas para buscar arrependimento."
+          },
+          {
+            "verse": 5,
+            "observation": "O Deus Salvador concede bênção e faz justiça ao adorador descrito.",
+            "interpretation": "O salmo liga a integridade à bênção e à ação vindicadora e benéfica de Deus, não à justiça autossuficiente do adorador.",
+            "limit": "Não promete prosperidade financeira automática."
+          },
+          {
+            "verse": 6,
+            "observation": "O poema caracteriza a comunidade que procura agradar ao Deus de Jacó.",
+            "interpretation": "Buscar a presença divina é uma orientação comunitária de vida, ancorada na relação de Deus com seu povo.",
+            "limit": "Não transforma pertencimento étnico em garantia de retidão."
+          },
+          {
+            "verse": 7,
+            "observation": "O apelo convoca as portas a se abrirem para receber o Rei da glória.",
+            "interpretation": "A personificação dos portões dramatiza a dignidade daquele cuja entrada se celebra em louvor.",
+            "limit": "Não especifica qual procissão histórica ocorreu."
+          },
+          {
+            "verse": 8,
+            "observation": "A pergunta pela identidade do Rei recebe a resposta de que é o Senhor forte.",
+            "interpretation": "A força vitoriosa pertence ao Senhor; o poder humano não ocupa o centro da aclamação.",
+            "limit": "Não legitima qualquer campanha militar humana."
+          },
+          {
+            "verse": 9,
+            "observation": "O chamado aos portões é retomado com insistência e amplitude.",
+            "interpretation": "A repetição eleva a solenidade da entrada e oferece à comunidade nova ocasião de proclamar louvor.",
+            "limit": "Não estabelece uma fórmula ritual obrigatória."
+          },
+          {
+            "verse": 10,
+            "observation": "O hino termina identificando o Rei da glória com o Senhor dos Exércitos.",
+            "interpretation": "A identidade do Rei reúne majestade, poder e o senhorio proclamado sobre toda a criação.",
+            "limit": "Não transfere autoridade divina a líderes religiosos."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 40,
+    "chapter_number": 3,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído ao apóstolo Mateus; o capítulo não identifica seu autor pelo nome.",
+        "audience": "Leitores convidados a reconhecer Jesus como Messias e a responder à chegada do Reino.",
+        "genre": "Narrativa evangélica com proclamação profética e manifestação da identidade de Jesus.",
+        "setting": "O cenário passa de Nazaré ao deserto da Judeia e ao rio Jordão, onde João prepara o caminho para o ministério público de Jesus."
+      },
+      "exegesis": {
+        "structure": "1–6: A voz no deserto; 7–12: Frutos e juízo; 13–17: Jesus e o batismo",
+        "terms": [
+          {
+            "term": "Arrependimento",
+            "explanation": "Mudança de direção em resposta ao chamado de Deus; envolve abandonar o pecado e voltar-se para ele."
+          },
+          {
+            "term": "Reino dos céus",
+            "explanation": "O governo divino que se aproxima na missão de Jesus, convocando resposta e obediência."
+          },
+          {
+            "term": "Frutos",
+            "explanation": "Atitudes coerentes com a mudança de vida; evidenciam arrependimento em vez de comprar perdão."
+          },
+          {
+            "term": "Batismo",
+            "explanation": "O sinal com água de João expressa arrependimento; Jesus recebe esse batismo para cumprir a vontade de Deus, não para confessar pecado próprio."
+          },
+          {
+            "term": "Espírito e fogo",
+            "explanation": "A ação do Messias com o Espírito é distinta do banho com água de João; o contexto também enfatiza o juízo."
+          }
+        ]
+      },
+      "theology": "João prepara o povo para o Messias, chamando-o ao arrependimento verdadeiro. Jesus se submete à vontade do Pai sem precisar arrepender-se de pecado próprio. No batismo, Filho, Espírito e voz do Pai são distinguidos; a narrativa sustenta a leitura trinitária. Jesus é aquele que batiza com o Espírito Santo, e sua chegada exige resposta responsável à graça.",
+      "connections": [
+        {
+          "book_id": 23,
+          "chapter": 40,
+          "start": 1,
+          "end": 5,
+          "explanation": "Isaías anuncia consolo a Jerusalém e prepara o caminho da manifestação do Senhor; Mateus identifica a voz com João."
+        },
+        {
+          "book_id": 12,
+          "chapter": 1,
+          "start": 7,
+          "end": 8,
+          "explanation": "A roupa e o cinto que identificam Elias ajudam a reconhecer o perfil profético de João."
+        },
+        {
+          "book_id": 40,
+          "chapter": 7,
+          "start": 15,
+          "end": 20,
+          "explanation": "Jesus também emprega a imagem da árvore e de seus frutos para distinguir genuinidade e falsidade."
+        },
+        {
+          "book_id": 43,
+          "chapter": 1,
+          "start": 29,
+          "end": 34,
+          "explanation": "João testemunha a descida do Espírito sobre Jesus e o identifica como Filho de Deus e aquele que batiza com o Espírito."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para aprofundar o contexto da passagem."
+        }
+      ],
+      "reflection": "Antes de procurar experiências religiosas, pergunte em que área da vida o chamado de Deus pede mudança concreta e sincera.",
+      "tension": "O Batista convoca ao arrependimento, mas reconhece que Jesus é maior que ele; o batismo do próprio Jesus não implica culpa pessoal.",
+      "learning": "O Reino chama à fé responsiva e ao arrependimento; o Messias realiza o que João apenas anuncia.",
+      "applications": [
+        "Identifique uma prática da qual precisa se afastar e escolha uma forma responsável de reparar danos.",
+        "Peça ao Espírito Santo direção para agir com integridade, sem confiar em títulos religiosos.",
+        "Converse com uma liderança cristã confiável sobre o significado do batismo e da vida de discipulado."
+      ],
+      "prayer": "Pai, dá-nos sinceridade para reconhecer o pecado e disposição para seguir teu Filho. Espírito Santo, conduz-nos à obediência e a frutos que correspondam à nossa fé.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "40:3",
+        "edition": "ONBV",
+        "thesis": "João prepara o caminho do Reino; Jesus cumpre a vontade do Pai e é identificado como o Filho amado sobre quem repousa o Espírito.",
+        "summary": "O capítulo abre com a voz de João no deserto, interpretada à luz de Isaías e voltada ao arrependimento. Os encontros no Jordão revelam tanto a resposta popular quanto a advertência contra a confiança na descendência ou na aparência religiosa. João anuncia alguém maior e descreve sua autoridade sobre o Espírito e o juízo. Jesus chega para ser batizado, obedece à vontade de Deus e é publicamente identificado pela voz celeste e pela descida do Espírito.",
+        "reading_method": "Separe o propósito do batismo dos que confessam pecados do propósito declarado por Jesus. Observe o contraste entre João e aquele que vem, e leia a citação de Isaías no horizonte da promessa de consolo.",
+        "movements": [
+          {
+            "title": "A voz no deserto",
+            "start": 1,
+            "end": 6,
+            "explanation": "A pregação de João prepara o caminho do Senhor, e os ouvintes confessam pecados e recebem batismo."
+          },
+          {
+            "title": "Frutos e juízo",
+            "start": 7,
+            "end": 12,
+            "explanation": "A advertência contra a presunção religiosa exige vida coerente e aponta para a superioridade do Messias."
+          },
+          {
+            "title": "Jesus e o batismo",
+            "start": 13,
+            "end": 17,
+            "explanation": "Jesus realiza a vontade divina; o Espírito desce e a voz celeste o identifica como Filho amado."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "Mateus associa João à voz de Isaías 40, originalmente situada numa promessa de consolo e restauração."
+          },
+          {
+            "verse": 8,
+            "insight": "O critério anunciado é a coerência entre arrependimento e obras, não o rito isolado."
+          },
+          {
+            "verse": 11,
+            "insight": "João distingue seu batismo com água da ação superior daquele que vem."
+          },
+          {
+            "verse": 15,
+            "insight": "Jesus explica seu batismo por referência à vontade de Deus, não por confissão de pecados."
+          },
+          {
+            "verse": 17,
+            "insight": "A voz celeste declara a identidade e o agrado do Pai em relação ao Filho."
+          }
+        ],
+        "biblical_theology": "A preparação de um caminho para o Senhor em Isaías 40 ganha nova aplicação na missão de João. O arrependimento é resposta ao Reino próximo, não compra da salvação. Na leitura cristã, a graça precede e convoca uma resposta real de fé e mudança. A missão do Filho e a descida do Espírito aparecem em relação com a voz paterna; a recepção pentecostal reconhece a obra viva do Espírito Santo sem ignorar a imagem de juízo nos versos 10–12.",
+        "doctrines": [
+          {
+            "title": "Arrependimento",
+            "verse": 8,
+            "teaching": "O chamado de Deus requer mudança real, manifesta em práticas coerentes com a fé confessada.",
+            "limit": "Não transforma a santidade em mérito com que se compra o amor de Deus."
+          },
+          {
+            "title": "O Espírito Santo",
+            "verse": 11,
+            "teaching": "Jesus é anunciado como aquele que tem autoridade para batizar com o Espírito, além da ação preparatória de João.",
+            "limit": "A menção do fogo não deve ser isolada dos avisos de juízo nem reduzida a euforia emocional."
+          },
+          {
+            "title": "O Filho obediente",
+            "verse": 15,
+            "teaching": "Jesus submete-se à vontade do Pai e entra publicamente na missão para a qual veio.",
+            "limit": "Seu batismo não supõe pecado pessoal ou necessidade de purificação."
+          },
+          {
+            "title": "Trindade",
+            "verse": 17,
+            "teaching": "O Filho é batizado, o Espírito desce e a voz do Pai se faz ouvir, distinguindo-os na mesma cena.",
+            "limit": "A passagem contribui para a doutrina trinitária, mas não apresenta sozinha sua formulação completa."
+          }
+        ],
+        "interpretive_care": "Não generalize a advertência de João contra todos os judeus ou toda liderança religiosa. Seu confronto é situado e denuncia presunção e falta de frutos. Não confunda o batismo preparatório de João com toda a doutrina cristã do batismo, nem a obediência singular de Jesus com culpa pessoal.",
+        "questions": [
+          "Que frutos concretos distinguem arrependimento sincero de aparência religiosa?",
+          "O que o contraste entre João e Jesus revela sobre a missão do Messias?",
+          "Como a cena do batismo contribui para compreender Pai, Filho e Espírito Santo?"
+        ],
+        "exercise": "Leia Isaías 40:1–5 e Mateus 3:1–17 em sequência; escreva uma diferença de contexto e uma continuidade de mensagem. Escolha uma resposta de obediência.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Enquanto Jesus e sua família ainda moravam em Nazaré, João começou a pregar no deserto da Judeia.",
+            "interpretation": "A transição da infância de Jesus ao anúncio público do Reino desloca a atenção para a preparação de sua missão.",
+            "limit": "O versículo não informa a duração precisa desse intervalo."
+          },
+          {
+            "verse": 2,
+            "observation": "A mensagem de João convoca os ouvintes a abandonar o pecado e voltar-se a Deus.",
+            "interpretation": "A proximidade do Reino torna urgente a mudança de direção, como resposta à iniciativa divina.",
+            "limit": "Não anuncia salvação por mérito humano."
+          },
+          {
+            "verse": 3,
+            "observation": "Mateus apresenta a voz do deserto como anúncio profético de Isaías acerca de João.",
+            "interpretation": "A promessa de consolo e da preparação do caminho do Senhor é relida em relação à chegada de Jesus.",
+            "limit": "Não apaga o horizonte de restauração de Jerusalém em Isaías."
+          },
+          {
+            "verse": 4,
+            "observation": "A roupa de pelos, o cinto e a dieta descrevem o modo de vida de João.",
+            "interpretation": "O perfil austero e a semelhança com Elias reforçam seu caráter profético, não seu prestígio institucional.",
+            "limit": "Não obriga todos os ministros a repetir sua dieta."
+          },
+          {
+            "verse": 5,
+            "observation": "As pessoas de Jerusalém, Judeia e vale do Jordão saem para ouvir João.",
+            "interpretation": "A procura ampla mostra o alcance da convocação para além de um círculo local restrito.",
+            "limit": "Não significa que cada morador individualmente foi convertido."
+          },
+          {
+            "verse": 6,
+            "observation": "Os ouvintes confessam pecados e recebem batismo no Jordão.",
+            "interpretation": "O rito de João é resposta pública à pregação de arrependimento e não uma ação desvinculada da disposição interior.",
+            "limit": "Não resolve sozinho o sentido completo do batismo cristão."
+          },
+          {
+            "verse": 7,
+            "observation": "João adverte os fariseus e saduceus que se aproximam para o batismo.",
+            "interpretation": "A pergunta confronta a presunção de escapar do juízo sem apresentar frutos de arrependimento.",
+            "limit": "Não autoriza hostilidade contra judeus ou grupos religiosos."
+          },
+          {
+            "verse": 8,
+            "observation": "João requer obras condizentes com o abandono do pecado, antes do rito.",
+            "interpretation": "O fruto visível corresponde à mudança interior e permite avaliar a seriedade da confissão.",
+            "limit": "Não estabelece uma tabela de méritos para recebimento da graça."
+          },
+          {
+            "verse": 9,
+            "observation": "O Batista contesta a confiança automática na descendência abraâmica.",
+            "interpretation": "A liberdade do agir divino supera a presunção baseada em linhagem ou privilégios herdados.",
+            "limit": "Não cancela o valor das promessas feitas a Abraão."
+          },
+          {
+            "verse": 10,
+            "observation": "A figura do machado junto à raiz anuncia juízo sobre árvores sem bons frutos.",
+            "interpretation": "A urgência da advertência evidencia que nenhuma aparência religiosa torna irrelevante a resposta ética.",
+            "limit": "Não delega aos discípulos a execução física do juízo."
+          },
+          {
+            "verse": 11,
+            "observation": "João distingue sua ação com água da autoridade superior do que vem com Espírito e fogo.",
+            "interpretation": "O Batista reconhece sua limitação; o Messias comunica o Espírito e exerce autoridade que não pertence a João.",
+            "limit": "Não fixa sozinho uma interpretação exclusiva do fogo."
+          },
+          {
+            "verse": 12,
+            "observation": "A imagem da separação entre palha e grão inclui acolhimento e fogo de juízo.",
+            "interpretation": "A figura agrícola comunica discernimento e responsabilidade diante do Messias que vem.",
+            "limit": "Não autoriza determinar o destino eterno de pessoas particulares."
+          },
+          {
+            "verse": 13,
+            "observation": "Jesus chega da Galileia ao Jordão para ser batizado por João.",
+            "interpretation": "Sua iniciativa liga o início do ministério à preparação profética já em curso.",
+            "limit": "Não significa que Jesus tenha confessado pecados próprios."
+          },
+          {
+            "verse": 14,
+            "observation": "João resiste e reconhece precisar ele mesmo do batismo por Jesus.",
+            "interpretation": "A objeção ressalta a superioridade do Messias e prepara a explicação singular do seu batismo.",
+            "limit": "Não torna João igual em autoridade ao Filho."
+          },
+          {
+            "verse": 15,
+            "observation": "Jesus justifica o batismo pela necessidade de cumprir aquilo que Deus quer.",
+            "interpretation": "Sua obediência expressa solidariedade com a missão de Deus sem atribuir-lhe culpa pessoal.",
+            "limit": "Não implica que Jesus precisasse ser purificado de pecado."
+          },
+          {
+            "verse": 16,
+            "observation": "Ao sair da água, Jesus vê os céus abertos e o Espírito descer sobre ele como pomba.",
+            "interpretation": "O sinal manifesta a relação do Espírito com a missão pública do Filho e acompanha sua obediência.",
+            "limit": "Não ensina que o Espírito seja literalmente uma ave."
+          },
+          {
+            "verse": 17,
+            "observation": "A voz celeste identifica Jesus como seu Filho amado e declara alegria nele.",
+            "interpretation": "A declaração do Pai confirma quem Jesus é; o relato distingue Pai, Filho e Espírito na mesma ação.",
+            "limit": "Não afirma que Jesus passou a ser Filho somente naquele momento."
+          }
+        ]
+      }
+    }
+  }
+]

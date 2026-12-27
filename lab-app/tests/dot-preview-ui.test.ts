@@ -18,6 +18,11 @@ it('inicia na Jornada e abre o capítulo com ajuste de leitura, sem usar Auth',a
  await act(async()=>root.render(createElement(DotPreview)));
  expect(host.textContent).toContain('PRÉVIA INTERATIVA');expect(host.textContent).toContain('Etapa 13 de 365');
  await click('Ler esta etapa');expect(host.querySelector('dialog[open]')?.textContent).toContain('Texto de teste');
+ const context=host.querySelector<HTMLDetailsElement>('.dot-reader-cultural')!;
+ expect(context.open).toBe(false);
+ expect(context.textContent).toContain('Calendário bíblico, festas e colheitas');
+ expect(context.textContent).toContain('As sete festas anuais de Levítico 23');
+ expect(context.textContent).toContain('Adar I e Adar II');
  await act(async()=>host.querySelector<HTMLButtonElement>('[aria-label="Ajustar fonte"]')!.click());
  expect(host.textContent).toContain('28 px');await click('+');expect(host.textContent).toContain('30 px');
 });

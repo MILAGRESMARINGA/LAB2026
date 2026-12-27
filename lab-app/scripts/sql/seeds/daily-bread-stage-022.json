@@ -1,0 +1,1478 @@
+[
+  {
+    "book_id": 1,
+    "chapter_number": 40,
+    "study": {
+      "literary_context": {
+        "author": "A tradição associa o Pentateuco a Moisés; a identidade do narrador deste episódio não é explicitada no texto.",
+        "audience": "A comunidade de Israel recebe a memória da preservação de sua família ancestral no Egito; leitores cristãos aprendem fidelidade e esperança em condições de injustiça.",
+        "genre": "Narrativa patriarcal de prisão, sonhos e cumprimento de anúncios",
+        "setting": "José está no Egito, preso após acusação injusta. Dois servidores ligados diretamente à alimentação do faraó são detidos no mesmo recinto. O capítulo faz a ponte entre o serviço de José na prisão e sua futura apresentação ao faraó."
+      },
+      "exegesis": {
+        "structure": "1–8: chegada dos oficiais, sonhos e disposição para ouvir; 9–15: sonho do copeiro, interpretação e pedido de José; 16–19: sonho do padeiro e anúncio contrário; 20–23: cumprimento dos anúncios e esquecimento de José.",
+        "terms": [
+          {
+            "term": "Copeiro real",
+            "explanation": "Oficial encarregado de servir a bebida do rei; a narrativa destaca seu acesso pessoal ao faraó, condição que torna compreensível o pedido de José."
+          },
+          {
+            "term": "Interpretação de sonhos",
+            "explanation": "José atribui a Deus a compreensão do significado de sonhos particulares. Não reivindica uma técnica autônoma para decifrar sinais ou controlar o futuro."
+          },
+          {
+            "term": "Lembrar-se",
+            "explanation": "No pedido de José, a memória deveria produzir uma ação concreta: apresentar sua causa ao faraó para obter a liberdade."
+          },
+          {
+            "term": "Restauração ao cargo",
+            "explanation": "O retorno do copeiro à sua antiga função contrasta com o destino do padeiro; a diferença configura o cumprimento de duas interpretações distintas."
+          }
+        ]
+      },
+      "theology": "O Deus que esteve com José na prisão continua soberano sobre a revelação, ainda que o capítulo não apresente uma libertação imediata. A providência não elimina os atos responsáveis das pessoas: José serve, pergunta, fala com verdade e busca justiça; o copeiro o esquece. A esperança cristã aprende a confiar sem negar a liberdade e os efeitos reais de nossas escolhas.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 39,
+          "start": 21,
+          "end": 23,
+          "explanation": "O capítulo anterior informa a presença bondosa de Deus e a responsabilidade de José na prisão, o que explica seu serviço aos oficiais."
+        },
+        {
+          "book_id": 1,
+          "chapter": 41,
+          "start": 9,
+          "end": 13,
+          "explanation": "O copeiro finalmente se recorda de José diante do faraó e confirma o cumprimento das duas interpretações, desenvolvendo o desfecho ainda aberto."
+        },
+        {
+          "book_id": 27,
+          "chapter": 2,
+          "start": 27,
+          "end": 30,
+          "explanation": "Daniel também distingue a revelação de Deus da capacidade dos especialistas e recusa atribuir a si mesmo uma sabedoria superior."
+        },
+        {
+          "book_id": 60,
+          "chapter": 3,
+          "start": 14,
+          "end": 17,
+          "explanation": "Pedro distingue sofrimento pelo bem de sofrimento pelo mal e ensina testemunho respeitoso; a fidelidade não exclui a possibilidade de acusações injustas."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário IVP de contexto histórico sobre Gênesis 40, para aprofundar as funções dos oficiais da corte e os costumes egípcios relativos a sonhos e punições."
+        }
+      ],
+      "reflection": "José poderia concentrar toda sua atenção na própria ferida. Em vez disso, percebe o sofrimento de dois presos e lhes oferece escuta. O capítulo termina, porém, com a dor de ser esquecido: Deus não deixa de ser digno de confiança quando a gratidão de alguém tarda.",
+      "tension": "A interpretação favorável ao copeiro e a solicitação de ajuda criam expectativa de liberdade para José, mas a restauração do oficial não resulta naquele momento em justiça para o prisioneiro.",
+      "learning": "Fidelidade e esperança incluem a coragem de servir, falar a verdade e buscar meios justos de reparação sem exigir que Deus satisfaça os nossos prazos. Gratidão verdadeira não se limita a recordar um benefício: torna-se solidariedade concreta.",
+      "applications": [
+        "Perceba uma pessoa abatida ao seu redor e ofereça escuta respeitosa sem pressupor que conhece a causa do sofrimento.",
+        "Quando tiver oportunidade de ajudar alguém injustiçado, cumpra o compromisso de forma responsável, recorrendo a canais adequados.",
+        "Em meio à espera, apresente a Deus sua dor e procure apoio confiável; não confunda perseverança com aceitar abuso ou calar diante da injustiça."
+      ],
+      "prayer": "Senhor, dá-nos atenção para perceber a dor alheia, sinceridade para falar a verdade e coragem para buscar justiça. Sustenta nossa esperança quando somos esquecidos e ajuda-nos a lembrar, com ações concretas, daqueles que nos fizeram o bem.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:40",
+        "edition": "ONBV",
+        "thesis": "A revelação pertence a Deus, e a fidelidade de José se manifesta em serviço, verdade e busca de justiça mesmo enquanto sua própria liberdade permanece adiada.",
+        "summary": "Dois oficiais do faraó são presos e confiados aos cuidados de José. Ambos têm sonhos na mesma noite e ficam abatidos por não encontrar interpretação. José reconhece a autoridade de Deus e os ouve. O sonho do copeiro recebe anúncio de restauração em três dias, e José pede que ele interceda por sua liberdade. O sonho do padeiro recebe anúncio de morte no mesmo prazo. As duas interpretações se cumprem na festa do faraó. O copeiro volta ao cargo, mas esquece José, que permanece preso.",
+        "reading_method": "Observe o contraste entre as cenas dos sonhos e os destinos dos oficiais. Relacione o pedido dos versos 14–15 ao esquecimento do verso 23; não encerre a tensão antes de ler a continuação da narrativa.",
+        "movements": [
+          {
+            "title": "Escuta na prisão",
+            "start": 1,
+            "end": 8,
+            "explanation": "Dois oficiais compartilham a situação de José; a perturbação causada pelos sonhos suscita sua oferta de escuta e o reconhecimento de Deus."
+          },
+          {
+            "title": "Esperança e pedido",
+            "start": 9,
+            "end": 15,
+            "explanation": "O sonho do copeiro anuncia restauração próxima, ocasião em que José pede ajuda para sair de uma prisão que considera injusta."
+          },
+          {
+            "title": "Palavra desfavorável",
+            "start": 16,
+            "end": 19,
+            "explanation": "O segundo oficial espera notícia igualmente positiva, mas a interpretação de José anuncia um destino diverso."
+          },
+          {
+            "title": "Cumprimento e espera",
+            "start": 20,
+            "end": 23,
+            "explanation": "A festa do rei confirma os dois anúncios, sem que o sucesso do copeiro produza imediatamente a libertação esperada por José."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 6,
+            "insight": "José dirige atenção ao sofrimento de outros presos, mesmo submetido à própria perda de liberdade."
+          },
+          {
+            "verse": 8,
+            "insight": "A pergunta de José desloca a autoridade interpretativa de especialistas humanos para Deus."
+          },
+          {
+            "verse": 15,
+            "insight": "José identifica tanto sua remoção forçada da terra de origem como a injustiça da prisão."
+          },
+          {
+            "verse": 23,
+            "insight": "A repetição da falta de memória do copeiro enfatiza o atraso da ajuda solicitada."
+          }
+        ],
+        "biblical_theology": "A história conecta a presença divina descrita em Gênesis 39 à futura atuação de José diante do faraó. Assim como Daniel atribuirá a Deus os segredos revelados, José não reivindica para si a origem da sabedoria. A perspectiva cristã reconhece a possibilidade de sofrimento injusto sem confundir cada detalhe da história com profecia sobre Cristo.",
+        "doctrines": [
+          {
+            "title": "Revelação divina",
+            "verse": 8,
+            "teaching": "Deus é a fonte da compreensão concedida a José, e o servo não tem domínio autônomo sobre o conhecimento dos acontecimentos ocultos.",
+            "limit": "O texto não autoriza tratar todo sonho como revelação ou buscar adivinhação."
+          },
+          {
+            "title": "Fidelidade e justiça",
+            "verse": 15,
+            "teaching": "A confiança em Deus é compatível com reconhecer injustiças e recorrer a meios responsáveis de buscar a própria liberdade.",
+            "limit": "Não se exige das vítimas silêncio nem se garante reparação imediata."
+          },
+          {
+            "title": "Providência e responsabilidade",
+            "verse": 23,
+            "teaching": "A continuidade do relato mostra que o esquecimento humano não encerra a história de José; ainda assim, o ato do copeiro tem consequências na espera.",
+            "limit": "Não atribuir a Deus a culpa moral pela omissão humana."
+          }
+        ],
+        "interpretive_care": "As interpretações são específicas destes sonhos e confirmadas pela sequência narrativa. Não converter números, alimentos ou aves em um manual universal de símbolos; não inferir culpa, inocência ou destino eterno dos oficiais além do texto e não legitimar a violência real.",
+        "questions": [
+          "Que diferença existe entre compartilhar o sofrimento de alguém e presumir conhecer suas causas?",
+          "Como José combina confiança na revelação divina e iniciativa para buscar justiça?",
+          "Que compromissos concretos podemos assumir para não esquecer quem nos ajudou?"
+        ],
+        "exercise": "Releia os versos 6–8, 14–15 e 23; anote uma ação de escuta, um pedido legítimo de ajuda e uma forma concreta de cumprir um compromisso de gratidão.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Dois servidores reais ofendem o rei do Egito.",
+            "interpretation": "O episódio introduz pessoas próximas ao poder, agora vulneráveis ao desagrado do soberano e à perda de sua posição.",
+            "limit": "O texto não informa qual foi a ofensa."
+          },
+          {
+            "verse": 2,
+            "observation": "O faraó se indigna com os dois oficiais responsáveis pelo serviço de bebida e pão.",
+            "interpretation": "O paralelismo inicial entre os cargos e a reação do rei prepara a diferença inesperada entre seus destinos.",
+            "limit": "Não concluir que ambos mereciam a mesma punição."
+          },
+          {
+            "verse": 3,
+            "observation": "Os oficiais são presos no mesmo lugar que José, sob a autoridade do comandante da guarda.",
+            "interpretation": "A prisão, anteriormente cenário de sofrimento, torna-se ponto de encontro entre José e funcionários com acesso potencial à corte.",
+            "limit": "A identidade do comandante não é explicitada aqui."
+          },
+          {
+            "verse": 4,
+            "observation": "José recebe a incumbência de cuidar dos presos, que permanecem detidos algum tempo.",
+            "interpretation": "Sua responsabilidade anterior na prisão tem agora uma expressão pessoal no atendimento aos recém-chegados.",
+            "limit": "Não determinar a duração desse período sem informação."
+          },
+          {
+            "verse": 5,
+            "observation": "Os dois sonham na mesma noite e consideram distintos os significados dos sonhos.",
+            "interpretation": "O narrador cria expectativa quanto ao sentido particular de cada experiência, apesar da circunstância comum.",
+            "limit": "Não inferir que todo sonho tenha origem revelatória."
+          },
+          {
+            "verse": 6,
+            "observation": "Na manhã seguinte, José identifica o abatimento dos oficiais.",
+            "interpretation": "A atenção a seus companheiros demonstra que José não limita seu serviço à execução mecânica das incumbências.",
+            "limit": "Não diagnosticar sofrimento psicológico a partir de uma expressão."
+          },
+          {
+            "verse": 7,
+            "observation": "José pergunta aos dois oficiais por que estão tristes.",
+            "interpretation": "Antes de responder, ele abre espaço para que os próprios homens descrevam sua perturbação, tornando a escuta parte da ajuda.",
+            "limit": "A pergunta não autoriza intromissão na privacidade alheia."
+          },
+          {
+            "verse": 8,
+            "observation": "Os presos lamentam a ausência de intérprete; José atribui a interpretação a Deus e pede que relatem os sonhos.",
+            "interpretation": "A resposta afasta a ideia de habilidade autônoma e situa a interpretação concreta sob a autoridade divina, sem negar o diálogo humano.",
+            "limit": "Não tomar José como licença para práticas de adivinhação."
+          },
+          {
+            "verse": 9,
+            "observation": "O copeiro começa a narrar um sonho com uma videira à sua frente.",
+            "interpretation": "O elemento vegetal dá início a uma sequência de produção que se relacionará com a antiga atividade do oficial.",
+            "limit": "A videira não possui aqui significado universal."
+          },
+          {
+            "verse": 10,
+            "observation": "Três ramos florescem e produzem cachos de uvas maduras no sonho.",
+            "interpretation": "A progressão rápida do crescimento prepara a contagem de três dias que José indicará e a perspectiva de uma mudança próxima.",
+            "limit": "Não transformar a imagem numa promessa geral de prosperidade."
+          },
+          {
+            "verse": 11,
+            "observation": "O copeiro espreme uvas numa taça e volta a entregá-la ao faraó em seu sonho.",
+            "interpretation": "A ação recorda a função interrompida do servidor e torna inteligível a interpretação de retorno ao cargo.",
+            "limit": "O episódio não descreve um procedimento obrigatório de vinificação."
+          },
+          {
+            "verse": 12,
+            "observation": "José anuncia que os três ramos correspondem a três dias.",
+            "interpretation": "A equivalência é dada na interpretação daquele sonho específico, estabelecendo um prazo verificável na narrativa.",
+            "limit": "Não estabelecer uma regra numerológica para outros textos."
+          },
+          {
+            "verse": 13,
+            "observation": "José prevê a libertação e a restauração do copeiro à função anterior.",
+            "interpretation": "O anúncio positivo não se restringe à saída da prisão: inclui novamente o acesso pessoal do servidor ao rei.",
+            "limit": "Não prometer promoção semelhante a todo leitor fiel."
+          },
+          {
+            "verse": 14,
+            "observation": "José pede que o copeiro se lembre dele e exponha sua situação ao faraó.",
+            "interpretation": "A ajuda esperada exige mais que gratidão sentimental, pois José solicita uma intercessão concreta perante quem tem autoridade sobre a prisão.",
+            "limit": "Não presumir um acordo formal não registrado."
+          },
+          {
+            "verse": 15,
+            "observation": "José afirma ter sido removido à força da terra dos hebreus e não ter merecido a prisão.",
+            "interpretation": "O pedido de intervenção tem fundamento na injustiça que ele sofreu; José não trata sua condição como punição merecida.",
+            "limit": "A declaração de inocência é relativa às injustiças narradas."
+          },
+          {
+            "verse": 16,
+            "observation": "O padeiro encoraja-se com a interpretação favorável e conta seu sonho de três cestas na cabeça.",
+            "interpretation": "Sua esperança nasce da notícia recebida pelo outro oficial, mas o paralelismo do número não garante um resultado equivalente.",
+            "limit": "Não inferir que seu entusiasmo prove arrependimento ou culpa."
+          },
+          {
+            "verse": 17,
+            "observation": "Na cesta superior há alimentos do rei que aves consomem no sonho.",
+            "interpretation": "Ao contrário do copeiro que entrega a bebida, o padeiro vê os alimentos destinados ao rei serem consumidos antes da entrega.",
+            "limit": "As aves não estabelecem um símbolo universal de condenação."
+          },
+          {
+            "verse": 18,
+            "observation": "José interpreta as três cestas como três dias.",
+            "interpretation": "O prazo comum às interpretações ressalta que a diferença decisiva estará no destino dos oficiais, não na duração da espera.",
+            "limit": "Não usar o número como código profético geral."
+          },
+          {
+            "verse": 19,
+            "observation": "José anuncia que o faraó mandará decapitar e expor o padeiro, cujo corpo será devorado pelas aves.",
+            "interpretation": "A notícia contraria as esperanças do ouvinte e evidencia que José não alterou a interpretação para agradar a quem o escutava.",
+            "limit": "O anúncio não aprova a prática da pena do faraó."
+          },
+          {
+            "verse": 20,
+            "observation": "No aniversário do faraó, após três dias, os dois oficiais são soltos e trazidos ao banquete por ordem do rei.",
+            "interpretation": "A ocasião pública reúne novamente os presos diante do rei, permitindo verificar o prazo anunciado por José.",
+            "limit": "Não pressupor que ambos tenham recebido soltura definitiva."
+          },
+          {
+            "verse": 21,
+            "observation": "O copeiro recupera o cargo e volta a servir o faraó.",
+            "interpretation": "A ação de servir pessoalmente ao rei corresponde à imagem do sonho e confirma concretamente a interpretação anterior.",
+            "limit": "Não confundir restauração profissional com absolvição espiritual."
+          },
+          {
+            "verse": 22,
+            "observation": "O corpo do padeiro é exposto, conforme José havia anunciado.",
+            "interpretation": "O segundo cumprimento confirma o contraste entre os destinos dos oficiais e a precisão dos anúncios, sem esconder a tragédia.",
+            "limit": "Não inferir condenação eterna nem justificar crueldade."
+          },
+          {
+            "verse": 23,
+            "observation": "O copeiro não se lembra de José, apesar do pedido de ajuda.",
+            "interpretation": "A narrativa adia a expectativa de libertação e mantém visível a omissão do beneficiado, preparando a continuação do relato.",
+            "limit": "A demora não prova abandono de José por Deus."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 1,
+    "chapter_number": 41,
+    "study": {
+      "literary_context": {
+        "author": "Gênesis integra o Pentateuco tradicionalmente associado a Moisés; o episódio não identifica individualmente seu redator.",
+        "audience": "Israel reconhece aqui elementos da história de seus antepassados e da permanência da família de Jacó no Egito; a Igreja lê o episódio na continuidade da redenção.",
+        "genre": "Narrativa patriarcal de sonhos, revelação, administração e preservação da vida em crise.",
+        "setting": "Dois anos após o episódio dos oficiais presos, José comparece diante do faraó, assume funções de governo e organiza reservas para uma fome regional. Não há identificação histórica segura do faraó pelo próprio texto."
+      },
+      "exegesis": {
+        "structure": "1–13: sonhos e lembrança do copeiro; 14–24: convocação e relato ao hebreu; 25–36: interpretação e proposta; 37–46: investidura e inspeção; 47–52: reservas e família; 53–57: fome e venda dos cereais.",
+        "terms": [
+          {
+            "term": "Sonhos",
+            "explanation": "Neste episódio específico, as duas visões têm a mesma mensagem, cuja interpretação o texto atribui à revelação de Deus, não à técnica de José."
+          },
+          {
+            "term": "Quinta parte",
+            "explanation": "A proposta de recolhimento durante a fartura especifica um quinto da produção, associado a armazenamento sob a autoridade real."
+          },
+          {
+            "term": "Espírito de Deus",
+            "explanation": "Na ONBV, a expressão aparece na pergunta do faraó ao reconhecer a singularidade de José; não se pode inferir daí uma confissão cristã do governante."
+          },
+          {
+            "term": "Manassés e Efraim",
+            "explanation": "Os nomes dos filhos expressam, conforme as notas ONBV, esquecimento do sofrimento e fecundidade em terra de aflição."
+          }
+        ]
+      },
+      "theology": "A iniciativa divina em revelar o futuro não dispensa José de interpretar, aconselhar e agir prudentemente. Na perspectiva pentecostal arminiana, a providência e a capacitação de Deus sustentam a resposta responsável sem transformar as injustiças anteriores em virtudes ou impor uma teoria fatalista a toda decisão humana. O capítulo descreve um livramento concreto, não promete riqueza universal.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 40,
+          "start": 14,
+          "end": 15,
+          "explanation": "José havia pedido que o copeiro o lembrasse diante do faraó, declarando a injustiça de sua prisão; o pedido ilumina a demora até a convocação."
+        },
+        {
+          "book_id": 1,
+          "chapter": 45,
+          "start": 5,
+          "end": 8,
+          "explanation": "José interpretará sua presença no Egito como ação providencial para conservar a vida da família, durante uma fome que ainda não terminara."
+        },
+        {
+          "book_id": 44,
+          "chapter": 7,
+          "start": 9,
+          "end": 10,
+          "explanation": "Estêvão distingue a inveja dos irmãos da presença divina e associa a sabedoria dada por Deus à responsabilidade de José no Egito."
+        },
+        {
+          "book_id": 59,
+          "chapter": 1,
+          "start": 5,
+          "end": 6,
+          "explanation": "Tiago convida os cristãos a buscar a sabedoria de Deus com confiança; o vínculo temático não promete acesso à previsão de futuras calamidades."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para investigar o Nilo, as práticas de armazenamento de cereais e a investidura administrativa egípcia."
+        }
+      ],
+      "reflection": "O dom recebido por José se manifesta em serviço concreto, na preparação de reservas que reduzem a vulnerabilidade à fome. O reconhecimento da graça não elimina a necessidade de decisões transparentes e responsáveis que cuidem dos necessitados.",
+      "tension": "O homem esquecido na prisão torna-se autoridade na corte, mas a mudança de posição não elimina a calamidade anunciada. A promessa de alimento convive com a realidade de uma crise severa e com a concentração do controle dos estoques.",
+      "learning": "A confiança em Deus pode produzir planejamento e solidariedade em vez de passividade. A fidelidade do Senhor não deve ser confundida com promessa de sucesso pessoal, nem usada para dispensar avaliação justa dos meios adotados.",
+      "applications": [
+        "Planeje recursos e reserva segundo sua capacidade, sem sacrificar necessidades essenciais presentes ou culpabilizar quem não dispõe de renda suficiente.",
+        "Reconheça as contribuições de outras pessoas e procure sabedoria antes de assumir decisões que afetam uma comunidade.",
+        "Em tempos de abundância, organize ações transparentes de assistência para crises, priorizando acesso digno a alimentos e cuidado com os mais vulneráveis."
+      ],
+      "prayer": "Senhor, ensina-nos a reconhecer os dons que recebemos e a colocá-los a serviço da vida. Concede sabedoria para planejar com prudência e justiça, consolo aos esquecidos e auxílio aos que enfrentam fome. Livra-nos da arrogância e da indiferença.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "1:41",
+        "edition": "ONBV",
+        "thesis": "Deus revela a crise vindoura e capacita José para responder com sabedoria e ações destinadas à preservação da vida.",
+        "summary": "Após dois anos, o faraó sonha com vacas e espigas em duas imagens de devoração. Seus especialistas não conseguem explicá-las; o copeiro então recorda José. Convocado da prisão, José atribui a Deus a resposta: sete anos de fartura antecedem sete anos de fome. Propõe reservar parte das colheitas e o faraó lhe confia a administração. José organiza estoques, constitui família e vende cereais quando chega a fome regional.",
+        "reading_method": "Compare o relato inicial dos sonhos com a repetição pelo faraó. Distinga a interpretação atribuída a Deus, a proposta administrativa de José e os atos posteriores da corte. Observe a finalidade da reserva, o significado dos nomes e o caráter comercial da distribuição final.",
+        "movements": [
+          {
+            "title": "Sonhos e lembrança",
+            "start": 1,
+            "end": 13,
+            "explanation": "A perturbação do faraó e a insuficiência dos especialistas levam o copeiro a recordar a interpretação recebida na prisão."
+          },
+          {
+            "title": "José diante do faraó",
+            "start": 14,
+            "end": 24,
+            "explanation": "Convocado da prisão, José atribui a Deus a capacidade de responder e ouve o governante descrever as duas imagens."
+          },
+          {
+            "title": "Revelação e planejamento",
+            "start": 25,
+            "end": 36,
+            "explanation": "José identifica uma só mensagem em ambos os sonhos e propõe nomear administradores e organizar reservas."
+          },
+          {
+            "title": "Autoridade concedida",
+            "start": 37,
+            "end": 46,
+            "explanation": "O faraó reconhece a sabedoria de José, concede autoridade sob o trono, integra-o à corte e José percorre o território."
+          },
+          {
+            "title": "Abundância e filhos",
+            "start": 47,
+            "end": 52,
+            "explanation": "O volume excepcional das colheitas permite armazenar cereais nas cidades, e os nomes dos filhos testemunham a experiência de José."
+          },
+          {
+            "title": "Crise e acesso ao cereal",
+            "start": 53,
+            "end": 57,
+            "explanation": "A fome começa como anunciado; José abre os armazéns e vende cereal a egípcios e compradores de outras regiões."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "Dois anos completos separam a experiência dos oficiais da nova oportunidade de José."
+          },
+          {
+            "verse": 16,
+            "insight": "José recusa assumir como capacidade própria a interpretação que o faraó lhe solicita."
+          },
+          {
+            "verse": 34,
+            "insight": "A preparação tem forma administrativa e inclui uma fração explícita da colheita durante a abundância."
+          },
+          {
+            "verse": 52,
+            "insight": "O nascimento de Efraim é interpretado por José à luz da ação divina na própria terra de sofrimento."
+          },
+          {
+            "verse": 56,
+            "insight": "O fornecimento de alimento é descrito como venda dos cereais armazenados, não distribuição gratuita."
+          }
+        ],
+        "biblical_theology": "Em Atos 7:9–10, a retrospectiva da vida de José aproxima presença divina, sabedoria e responsabilidade governamental, sem absolver a inveja dos irmãos. Gênesis 45:5–8 dará sentido à antecipação providencial em favor da família de Jacó. A preservação concreta de vidas não equivale à redenção universal por Cristo nem transforma José em salvador espiritual. Tiago 1:5–6 convida a buscar sabedoria divina em circunstâncias que exigem ação responsável.",
+        "doctrines": [
+          {
+            "title": "Revelação e humildade",
+            "verse": 16,
+            "teaching": "José não reivindica a interpretação como domínio próprio; ele testemunha que a resposta vem de Deus, não de prestígio pessoal.",
+            "limit": "O episódio não estabelece método universal para decifrar sonhos nem garante revelações privadas infalíveis."
+          },
+          {
+            "title": "Providência e responsabilidade",
+            "verse": 36,
+            "teaching": "O aviso de Deus motiva um plano concreto de preservação, integrando dependência divina e decisões humanas prudentes.",
+            "limit": "A narrativa não converte o plano do faraó em legislação econômica universal para todos os governos."
+          },
+          {
+            "title": "Graça em terra de aflição",
+            "verse": 52,
+            "teaching": "José reconhece a ação de Deus na fecundidade de sua família, ao mesmo tempo que identifica o Egito como terra onde sofreu.",
+            "limit": "A graça não promete a todas as pessoas vítimas de injustiça restauração material ou filhos."
+          }
+        ],
+        "interpretive_care": "Não identificar o faraó sem evidência nem derivar calendário profético universal de sete anos. A narrativa informa reserva e venda, não avalia todos os efeitos econômicos das medidas. A posição social de José não constitui medida da fé de quem permanece pobre ou sofre. A referência à presença do Espírito de Deus em José deve ser lida na fala do faraó.",
+        "questions": [
+          "Como a resposta de José ao faraó distingue dependência de Deus e pretensão pessoal?",
+          "Que diferenças existem entre a interpretação dos sonhos, a proposta administrativa e a execução?",
+          "Como uma comunidade pode transformar períodos de abundância em cuidado justo durante crises?"
+        ],
+        "exercise": "Trace duas colunas com o anúncio dos versos 25–32 e as ações dos versos 33–36 e 47–57; identifique o que é revelação e o que é decisão humana, depois proponha uma ação comunitária de preparação para necessidades futuras.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O faraó sonha dois anos completos depois dos acontecimentos anteriores, à margem do Nilo.",
+            "interpretation": "A nova cena retoma a espera de José por uma mudança que não estava sob seu controle e introduz a preocupação da corte.",
+            "limit": "O prazo narrado não é promessa de que toda espera termine em dois anos."
+          },
+          {
+            "verse": 2,
+            "observation": "Sete vacas belas e gordas saem do Nilo e pastam em um capinzal.",
+            "interpretation": "A imagem de vigor e sustento inaugura a sequência que receberá sentido de fartura na interpretação posterior.",
+            "limit": "O narrador ainda não fornece o significado isoladamente."
+          },
+          {
+            "verse": 3,
+            "observation": "Sete vacas magras saem do rio e se posicionam perto das primeiras.",
+            "interpretation": "A proximidade contrasta duas condições e anuncia a substituição ameaçadora da abundância pela escassez.",
+            "limit": "Não é descrição literal de um fenômeno zoológico."
+          },
+          {
+            "verse": 4,
+            "observation": "As vacas magras devoram as gordas antes de o faraó despertar.",
+            "interpretation": "A inversão da imagem de alimento produz estranhamento e antecipa a gravidade da fome que virá.",
+            "limit": "O sonho não é manual de símbolos repetível."
+          },
+          {
+            "verse": 5,
+            "observation": "O segundo sonho apresenta sete espigas boas num único talo.",
+            "interpretation": "A imagem agrícola reforça o tema da produção alimentar por outra linguagem, paralela à imagem do rebanho.",
+            "limit": "Não se deve definir os anos antes da explicação de José."
+          },
+          {
+            "verse": 6,
+            "observation": "Outras sete espigas aparecem miúdas e ressequidas pelo vento leste.",
+            "interpretation": "A condição deteriorada do cereal contrasta com a plenitude anterior e prepara a leitura de escassez agrícola.",
+            "limit": "O texto não oferece relatório meteorológico da crise futura."
+          },
+          {
+            "verse": 7,
+            "observation": "As espigas pequenas devoram as boas, e o faraó desperta novamente.",
+            "interpretation": "A segunda devoração repete a estrutura do primeiro sonho, sugerindo sua unidade, explicada depois.",
+            "limit": "As imagens não são apresentadas como fatos naturais."
+          },
+          {
+            "verse": 8,
+            "observation": "O faraó procura magos e sábios, mas nenhum consegue interpretar.",
+            "interpretation": "O fracasso das autoridades consultadas abre espaço para a resposta divina mediada por José.",
+            "limit": "Não implica que todo saber humano seja inútil."
+          },
+          {
+            "verse": 9,
+            "observation": "O copeiro se lembra de José e reconhece ter errado.",
+            "interpretation": "Seu reconhecimento tardio reabre o caminho para apresentar o preso à autoridade real, sem apagar o tempo de abandono.",
+            "limit": "O relato não detalha toda a motivação do copeiro."
+          },
+          {
+            "verse": 10,
+            "observation": "O copeiro recorda a prisão imposta pelo faraó a ele e ao padeiro.",
+            "interpretation": "Sua própria experiência fornece o contexto para o testemunho sobre a capacidade interpretativa de José.",
+            "limit": "Não se revela qual foi a falta dos oficiais."
+          },
+          {
+            "verse": 11,
+            "observation": "Os dois oficiais haviam sonhado na mesma noite e recebido sentidos distintos.",
+            "interpretation": "Esse caso anterior contrasta com o sonho duplo de significado único que o faraó traz agora.",
+            "limit": "A coincidência temporal não determina a interpretação."
+          },
+          {
+            "verse": 12,
+            "observation": "O copeiro identifica José como jovem hebreu e servo do comandante.",
+            "interpretation": "Uma pessoa socialmente submetida, de origem estrangeira, torna-se referência para solucionar a inquietação do governante.",
+            "limit": "A identificação não resolve a injustiça de sua condição."
+          },
+          {
+            "verse": 13,
+            "observation": "O copeiro confirma sua reintegração e o destino fatal do colega.",
+            "interpretation": "A correspondência entre interpretação e acontecimentos explica por que seu relato convence a corte a procurar José.",
+            "limit": "A nota ONBV oferece alternativa para o modo de exposição; não é necessário fixar detalhes."
+          },
+          {
+            "verse": 14,
+            "observation": "José é retirado rapidamente, barbeia-se, muda de roupa e comparece diante do faraó.",
+            "interpretation": "A transição do cárcere à audiência evidencia a rapidez da mudança de circunstâncias após a espera prolongada.",
+            "limit": "Os preparativos não são rito espiritual de obtenção de favor."
+          },
+          {
+            "verse": 15,
+            "observation": "O faraó relata sua incapacidade de obter interpretação e a reputação de José.",
+            "interpretation": "O governante formula a expectativa de que uma pessoa específica consiga dar sentido ao que os especialistas não explicaram.",
+            "limit": "A expectativa do faraó ainda não é o fundamento da resposta."
+          },
+          {
+            "verse": 16,
+            "observation": "José declara sua incapacidade própria e confia a resposta a Deus.",
+            "interpretation": "Ao recusar a glória pessoal, José distingue a revelação divina da habilidade atribuída a ele pelo faraó.",
+            "limit": "Resposta favorável não significa ausência de notícia dolorosa."
+          },
+          {
+            "verse": 17,
+            "observation": "O faraó recomeça o relato situando-se na margem do Nilo.",
+            "interpretation": "A repetição por sua própria voz permite comparar o acontecimento sonhado com o relato inicial do narrador.",
+            "limit": "A localização não permite deduzir data absoluta."
+          },
+          {
+            "verse": 18,
+            "observation": "O faraó recorda as sete vacas belas e gordas saindo do rio.",
+            "interpretation": "Ele enfatiza a condição saudável dos animais, que será interpretada como sete anos de produção abundante.",
+            "limit": "A associação vale aqui pelo significado revelado."
+          },
+          {
+            "verse": 19,
+            "observation": "O faraó destaca a feiura sem precedentes das vacas magras.",
+            "interpretation": "O modo de contar intensifica a perturbação que sente e acentua o contraste com o primeiro grupo.",
+            "limit": "A fala descreve sua percepção, não uma pesquisa sobre todos os rebanhos."
+          },
+          {
+            "verse": 20,
+            "observation": "As sete vacas debilitadas consomem as primeiras sete.",
+            "interpretation": "A cena central reafirma que a escassez sobrepujará o período de abundância, com efeitos severos.",
+            "limit": "Não é uma previsão literal sobre animais."
+          },
+          {
+            "verse": 21,
+            "observation": "Mesmo após devorar as gordas, as vacas permanecem magras.",
+            "interpretation": "O detalhe acrescentado na fala do faraó dramatiza a futura crise, que fará esquecer a fartura anterior.",
+            "limit": "O texto não quantifica sozinho a perda econômica."
+          },
+          {
+            "verse": 22,
+            "observation": "O faraó descreve o novo grupo de espigas cheias e boas.",
+            "interpretation": "A segunda imagem confirma a preocupação com o sustento, desta vez expressa por cereal abundante.",
+            "limit": "Não identificar variedade agrícola além do que a narrativa diz."
+          },
+          {
+            "verse": 23,
+            "observation": "Surgem sete espigas debilitadas no mesmo talo.",
+            "interpretation": "O contraste vegetal corresponde ao contraste animal e reforça o padrão de abundância seguida por privação.",
+            "limit": "Não é explicação botânica do desenvolvimento de espigas."
+          },
+          {
+            "verse": 24,
+            "observation": "O faraó relata a devoração das espigas e o fracasso dos magos.",
+            "interpretation": "O fim da repetição devolve a narrativa ao problema da interpretação, que José enfrentará em dependência de Deus.",
+            "limit": "Não autoriza desprezo geral pela formação intelectual."
+          },
+          {
+            "verse": 25,
+            "observation": "José afirma que os dois sonhos comunicam uma única revelação divina.",
+            "interpretation": "A unidade da mensagem é explicitada antes da decifração, e Deus é apresentado como aquele que anuncia sua ação.",
+            "limit": "Não se pode extrapolar que todo sonho repetido seja revelação divina."
+          },
+          {
+            "verse": 26,
+            "observation": "José associa as vacas e espigas boas a sete anos.",
+            "interpretation": "Duas imagens convergem no mesmo período, em vez de representar quatorze anos sucessivos de prosperidade.",
+            "limit": "O numeral não é código universal de riqueza."
+          },
+          {
+            "verse": 27,
+            "observation": "As imagens debilitadas representam sete anos de fome.",
+            "interpretation": "A escassez não é um sonho independente, mas a segunda fase da única mensagem recebida pelo faraó.",
+            "limit": "Não é cronograma para qualquer outra calamidade."
+          },
+          {
+            "verse": 28,
+            "observation": "José reafirma que Deus mostrou ao faraó sua ação vindoura.",
+            "interpretation": "A revelação é tratada como aviso verdadeiro que prepara a possibilidade de resposta administrativa.",
+            "limit": "Não torna Deus autor moral das injustiças anteriores contra José."
+          },
+          {
+            "verse": 29,
+            "observation": "José anuncia sete anos de grande fartura no Egito.",
+            "interpretation": "O período favorável oferece tempo e recursos para preparar o país antes da escassez que se aproxima.",
+            "limit": "Não promete prosperidade a cada leitor fiel."
+          },
+          {
+            "verse": 30,
+            "observation": "José adverte que a fome seguinte arruinará a terra.",
+            "interpretation": "A memória da fartura é ameaçada pela intensidade da crise, tornando a preparação uma necessidade urgente.",
+            "limit": "A previsão não especifica cada consequência social."
+          },
+          {
+            "verse": 31,
+            "observation": "A severidade da fome faria a abundância anterior ser esquecida.",
+            "interpretation": "A repetição da advertência esclarece a imagem das vacas que permanecem magras depois da devoração.",
+            "limit": "Não exige que cada pessoa literalmente perca suas lembranças."
+          },
+          {
+            "verse": 32,
+            "observation": "A repetição do sonho confirma a determinação e proximidade da ação de Deus.",
+            "interpretation": "A mensagem ganha urgência narrativa, convocando o governante a decidir antes da chegada da calamidade.",
+            "limit": "Não sustenta fatalismo universal ou elimina responsabilidade humana."
+          },
+          {
+            "verse": 33,
+            "observation": "José propõe a escolha de um administrador criterioso e sábio.",
+            "interpretation": "A interpretação conduz a uma proposta prática que exige discernimento e capacidade, distinta da revelação em si.",
+            "limit": "Não estabelece um cargo político obrigatório para toda sociedade."
+          },
+          {
+            "verse": 34,
+            "observation": "A proposta inclui nomear administradores e recolher a quinta parte da colheita.",
+            "interpretation": "A fração explícita organiza uma reserva durante os anos de abundância, sob planejamento coordenado.",
+            "limit": "Não é mandamento universal de imposto ou dízimo."
+          },
+          {
+            "verse": 35,
+            "observation": "O cereal dos anos bons deve ser guardado nas cidades sob controle real.",
+            "interpretation": "O verso detalha a logística de concentração e armazenamento do recolhimento proposto, para disponibilizá-lo durante a crise.",
+            "limit": "Não afirmar confisco integral ignorando a quinta parte do verso anterior."
+          },
+          {
+            "verse": 36,
+            "observation": "A reserva visa manter a nação durante os sete anos de escassez.",
+            "interpretation": "A finalidade declarada da política é preservação de vidas, não simplesmente acumular riqueza em benefício da corte.",
+            "limit": "A intenção não resolve por si todos os problemas éticos da execução."
+          },
+          {
+            "verse": 37,
+            "observation": "O faraó e seus oficiais aprovam o conselho de José.",
+            "interpretation": "O reconhecimento humano da proposta permite passar da advertência e planejamento à organização de medidas concretas.",
+            "limit": "A aprovação não equivale a juízo divino sobre cada decisão futura."
+          },
+          {
+            "verse": 38,
+            "observation": "O faraó reconhece em José a presença do Espírito de Deus.",
+            "interpretation": "A pergunta expressa a singularidade da sabedoria que o governante observa e atribui à atuação divina.",
+            "limit": "Não prova conversão do faraó nem formula toda a doutrina cristã do Espírito."
+          },
+          {
+            "verse": 39,
+            "observation": "O faraó associa a sabedoria de José ao conhecimento dado por Deus.",
+            "interpretation": "O discernimento reconhecido torna plausível a escolha do próprio conselheiro para administrar o plano.",
+            "limit": "Não se deve identificar sabedoria espiritual com superioridade absoluta."
+          },
+          {
+            "verse": 40,
+            "observation": "José recebe autoridade sobre a casa real e o povo, sob o trono.",
+            "interpretation": "A delegação explicita a amplitude do cargo e preserva a hierarquia na qual o faraó continua superior.",
+            "limit": "Não significa independência política de José."
+          },
+          {
+            "verse": 41,
+            "observation": "O faraó declara conceder autoridade a José sobre o Egito.",
+            "interpretation": "A declaração amplia publicamente a responsabilidade de quem até então vivia em condição de dependência.",
+            "limit": "O poder recebido não é autorização moral irrestrita."
+          },
+          {
+            "verse": 42,
+            "observation": "José recebe anel de selo, linho fino e colar de ouro.",
+            "interpretation": "Os objetos marcam a investidura pública e a posição administrativa concedida pela autoridade da corte.",
+            "limit": "Não constituem símbolos bíblicos obrigatórios de unção."
+          },
+          {
+            "verse": 43,
+            "observation": "José sobe na segunda carruagem e recebe homenagens anunciadas.",
+            "interpretation": "A encenação pública sinaliza aos habitantes a autoridade que lhe foi delegada e a necessidade de reconhecer seu novo cargo.",
+            "limit": "Não confundir homenagem política com adoração devida a Deus."
+          },
+          {
+            "verse": 44,
+            "observation": "O faraó afirma sua posição e reforça a autoridade operacional de José.",
+            "interpretation": "A expressão sobre mão e pé destaca a extensão da autoridade delegada para executar as decisões do governo.",
+            "limit": "Não deve ser tomada como descrição de cada movimento físico controlado."
+          },
+          {
+            "verse": 45,
+            "observation": "José recebe nome egípcio, casa-se com Azenate e inicia inspeção.",
+            "interpretation": "A integração à vida da corte e o trabalho de reconhecimento territorial preparam a administração dos anos de fartura.",
+            "limit": "Não inferir adesão religiosa de José ou Azenate apenas pelo casamento."
+          },
+          {
+            "verse": 46,
+            "observation": "José tem trinta anos ao comparecer ao faraó e percorre o Egito.",
+            "interpretation": "A informação de idade situa a nova fase da vida e a viagem evidencia o exercício concreto da função.",
+            "limit": "Não é idade normativa para início de ministério."
+          },
+          {
+            "verse": 47,
+            "observation": "A terra produz abundantemente nos sete anos anunciados.",
+            "interpretation": "O cumprimento da primeira fase cria a possibilidade material de executar a proposta de armazenamento.",
+            "limit": "A abundância específica não é garantia econômica para todas as nações."
+          },
+          {
+            "verse": 48,
+            "observation": "José armazena cereais nas cidades próximos às respectivas áreas de colheita.",
+            "interpretation": "A organização territorial reduz a distância entre produção e estoque, correspondendo à preparação da reserva pública.",
+            "limit": "Não informa inventário pormenorizado ou toda a política de aquisição."
+          },
+          {
+            "verse": 49,
+            "observation": "O montante armazenado é comparado à areia do mar e excede as medidas usuais.",
+            "interpretation": "A linguagem de abundância ressalta a dimensão extraordinária da reserva reunida antes da crise.",
+            "limit": "A comparação não fornece quantidade matemática exata."
+          },
+          {
+            "verse": 50,
+            "observation": "Azenate dá dois filhos a José antes do período de fome.",
+            "interpretation": "Em meio à preparação econômica, a narrativa acompanha a formação da família que participará da história de Israel.",
+            "limit": "Não é recompensa garantida pela fidelidade pessoal."
+          },
+          {
+            "verse": 51,
+            "observation": "José nomeia Manassés em agradecimento pelo alívio de sofrimentos anteriores.",
+            "interpretation": "O nome associa a memória da experiência dolorosa à capacidade concedida por Deus de viver uma nova fase.",
+            "limit": "Não afirma amnésia literal, nem manda esquecer injustiças sem elaborar a dor."
+          },
+          {
+            "verse": 52,
+            "observation": "Efraim recebe nome ligado à fecundidade na terra onde José sofreu.",
+            "interpretation": "O testemunho mantém juntas a ação divina benéfica e a memória da aflição experimentada naquele lugar.",
+            "limit": "Não converter a fecundidade de José em promessa de riqueza material."
+          },
+          {
+            "verse": 53,
+            "observation": "O período de sete anos de fartura chega ao fim.",
+            "interpretation": "A narrativa marca a transição exata entre as duas fases anunciadas e a hora de usar as reservas.",
+            "limit": "Não sugere que toda prosperidade identicamente dure sete anos."
+          },
+          {
+            "verse": 54,
+            "observation": "A fome inicia como anunciado e atinge outras terras, mas há alimento no Egito.",
+            "interpretation": "O cumprimento da previsão mostra a relevância da reserva para responder a uma crise regional severa.",
+            "limit": "A extensão narrada não precisa ser convertida em afirmação planetária."
+          },
+          {
+            "verse": 55,
+            "observation": "Os egípcios clamam ao faraó, que os encaminha a José.",
+            "interpretation": "A necessidade real do povo aciona o sistema preparado, e a delegação passa a ter efeito sobre o acesso ao pão.",
+            "limit": "Não significa que o povo esteja livre de insegurança ou sofrimento."
+          },
+          {
+            "verse": 56,
+            "observation": "José abre os armazéns e vende cereal aos egípcios durante a fome.",
+            "interpretation": "O estoque acumulado torna possível abastecer a população, sob um regime explícito de venda que o texto descreve.",
+            "limit": "Não tratar a operação como distribuição gratuita nem aprovar automaticamente todo preço."
+          },
+          {
+            "verse": 57,
+            "observation": "Compradores chegam de muitos lugares, atingidos pela fome regional.",
+            "interpretation": "O efeito do planejamento ultrapassa as fronteiras egípcias e prepara a futura aproximação da família de Jacó.",
+            "limit": "Não afirma que todos os povos tenham recebido o mesmo benefício."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 22,
+    "study": {
+      "literary_context": {
+        "author": "A inscrição litúrgica não numerada atribui a composição a Davi, sem datar a ocasião.",
+        "audience": "Israel, reunido para orar em meio ao sofrimento e louvar pela libertação.",
+        "genre": "Lamento individual que se transforma em louvor público.",
+        "setting": "O orante enfrenta desprezo, ameaças e sensação de abandono; o desfecho amplia o louvor para gerações e povos."
+      },
+      "exegesis": {
+        "structure": "1–11: Clamor e memória; 12–21: Cerco e súplica; 22–31: Louvor e esperança",
+        "terms": [
+          {
+            "term": "Lamento",
+            "explanation": "Oração franca que apresenta a aflição ao próprio Deus, sem esconder a dor."
+          },
+          {
+            "term": "Basã",
+            "explanation": "Região célebre pelo gado; seus touros figuram a força dos adversários."
+          },
+          {
+            "term": "Temor",
+            "explanation": "Reverência ao Senhor que se expressa em adoração e obediência."
+          },
+          {
+            "term": "Justiça",
+            "explanation": "A ação fiel de Deus é anunciada aos povos e às futuras gerações."
+          }
+        ]
+      },
+      "theology": "O Deus santo acolhe a oração angustiada e não despreza o aflito. O poema davídico tem primeiro seu próprio horizonte de sofrimento e esperança; no Novo Testamento, Jesus assume seu clamor e os evangelistas reconhecem na cruz o cumprimento de seus motivos. A libertação cristã encontra sua plenitude na ressurreição, não na promessa de evitar toda dor.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 13,
+          "start": 1,
+          "end": 6,
+          "explanation": "Outro lamento davídico conduz a sensação de demora à renovação da confiança."
+        },
+        {
+          "book_id": 40,
+          "chapter": 27,
+          "start": 35,
+          "end": 42,
+          "explanation": "A distribuição das vestes e as zombarias na crucificação evocam os motivos do poema."
+        },
+        {
+          "book_id": 40,
+          "chapter": 27,
+          "start": 45,
+          "end": 50,
+          "explanation": "O próprio Jesus assume o clamor inicial do salmo na cruz."
+        },
+        {
+          "book_id": 58,
+          "chapter": 2,
+          "start": 11,
+          "end": 12,
+          "explanation": "Hebreus aplica o louvor entre irmãos ao Filho, que se identifica com os santificados."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para aprofundamento do contexto."
+        }
+      ],
+      "reflection": "Podemos dirigir a Deus a pergunta que nos assusta sem fingir estar bem. O sofrimento não cancela o valor da pessoa nem torna sua oração indigna.",
+      "tension": "O poeta confessa o cuidado fiel de Deus ao mesmo tempo que experimenta silêncio e ameaça. A fé bíblica não precisa ocultar essa tensão.",
+      "learning": "O lamento é parte da fé: orar, recordar a fidelidade divina e esperar com a comunidade são caminhos de perseverança.",
+      "applications": [
+        "Escreva honestamente uma oração de lamento e recorde uma expressão de cuidado já recebida.",
+        "Procure uma pessoa segura e ajuda adequada se estiver enfrentando violência ou sofrimento intenso.",
+        "Compartilhe um testemunho de esperança sem exigir da pessoa aflita que já esteja alegre."
+      ],
+      "prayer": "Senhor, acolhe os gemidos que não conseguimos explicar. Sustenta-nos diante do desprezo e ensina tua comunidade a ouvir, proteger e anunciar tua esperança.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:22",
+        "edition": "ONBV",
+        "thesis": "O aflito dirige sua angústia ao Deus santo e passa do clamor ao louvor que alcança todos os povos.",
+        "summary": "O salmo inicia com sensação de abandono, intercala memória da fidelidade divina com imagens de desprezo e perigo mortal, e termina com louvor comunitário que se estende às nações e à posteridade. A leitura cristã reconhece na paixão de Jesus a realização culminante de motivos desse lamento, sem apagar sua voz histórica.",
+        "reading_method": "Acompanhe as alternâncias entre clamor, memória e louvor. Compare as imagens da aflição com Mateus 27, preservando tanto o sentido poético original quanto sua releitura cristológica.",
+        "movements": [
+          {
+            "title": "Clamor e memória",
+            "start": 1,
+            "end": 11,
+            "explanation": "O salmista oscila entre a angústia presente e a lembrança do cuidado divino desde a infância."
+          },
+          {
+            "title": "Cerco e súplica",
+            "start": 12,
+            "end": 21,
+            "explanation": "Imagens de animais e de fragilidade física descrevem o perigo e culminam no pedido de livramento."
+          },
+          {
+            "title": "Louvor e esperança",
+            "start": 22,
+            "end": 31,
+            "explanation": "A gratidão do aflito se expande da comunidade de Israel para os povos e as futuras gerações."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "A confissão da santidade divina ocorre dentro do lamento, não depois de sua solução."
+          },
+          {
+            "verse": 18,
+            "insight": "A partilha das vestes mostra a humilhação do aflito e reaparece na narrativa da paixão."
+          },
+          {
+            "verse": 24,
+            "insight": "O louvor interpreta retrospectivamente o sofrimento: Deus ouviu o aflito e não o desprezou."
+          }
+        ],
+        "biblical_theology": "O Deus santo acolhe a oração angustiada e não despreza o aflito. O poema davídico tem primeiro seu próprio horizonte de sofrimento e esperança; no Novo Testamento, Jesus assume seu clamor e os evangelistas reconhecem na cruz o cumprimento de seus motivos. A libertação cristã encontra sua plenitude na ressurreição, não na promessa de evitar toda dor. Outro lamento davídico conduz a sensação de demora à renovação da confiança. A distribuição das vestes e as zombarias na crucificação evocam os motivos do poema. O próprio Jesus assume o clamor inicial do salmo na cruz. Hebreus aplica o louvor entre irmãos ao Filho, que se identifica com os santificados.",
+        "doctrines": [
+          {
+            "title": "Fé no sofrimento",
+            "verse": 2,
+            "teaching": "O clamor persistente mostra que a ausência de resposta imediata pode coexistir com uma oração autêntica.",
+            "limit": "Não deduza que a demora seja punição pela falta de fé."
+          },
+          {
+            "title": "Cristologia",
+            "verse": 1,
+            "teaching": "Jesus toma o clamor do justo sofredor como seu na cruz, assumindo verdadeiramente a profundidade da aflição humana.",
+            "limit": "Não conclua que a união do Pai e do Filho deixou de existir."
+          },
+          {
+            "title": "Adoração universal",
+            "verse": 28,
+            "teaching": "O senhorio de Deus ultrapassa Israel e fundamenta a esperança de adoração de todos os povos.",
+            "limit": "Não é autorização para coerção religiosa ou conquista política."
+          }
+        ],
+        "interpretive_care": "A inscrição não identifica uma ocasião biográfica. A linguagem corporal e animal é poética; a releitura messiânica cristã não obriga a converter todos os detalhes em previsões isoladas nem invalida a experiência original.",
+        "questions": [
+          "O que a lembrança da fidelidade divina acrescenta ao clamor?",
+          "Como o sofrimento de Jesus ilumina a oração dos aflitos?",
+          "Que ação concreta de acolhimento nasce do louvor comunitário?"
+        ],
+        "exercise": "Faça duas colunas: palavras de lamento e palavras de esperança do salmo. Transforme-as em oração e planeje uma atitude de cuidado com alguém.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O orante chama Deus duas vezes e pergunta pela distância de seu socorro.",
+            "interpretation": "A repetição revela intensidade da dor, mas o possessivo mantém a relação com aquele a quem ele suplica; Jesus assume este clamor em Mateus 27:46.",
+            "limit": "Não faça da sensação de abandono uma prova de rejeição divina."
+          },
+          {
+            "verse": 2,
+            "observation": "O clamor se prolonga durante o dia e também durante a noite.",
+            "interpretation": "A oração pode persistir sem resposta percebida, e o texto legitima dizer a Deus que a espera nos custa.",
+            "limit": "Não estabeleça um prazo obrigatório para a resposta."
+          },
+          {
+            "verse": 3,
+            "observation": "Ainda na aflição, o poeta confessa o Deus santo e louvado por Israel.",
+            "interpretation": "A memória litúrgica ancora a fé na identidade de Deus, não somente nas circunstâncias que mudam.",
+            "limit": "A confissão não exige negar a realidade da dor."
+          },
+          {
+            "verse": 4,
+            "observation": "O testemunho dos antepassados recorda sua confiança e libertação.",
+            "interpretation": "O salmista traz a história da comunidade para dentro de sua oração pessoal como fundamento de esperança.",
+            "limit": "Não transforme a história passada em garantia de um resultado idêntico."
+          },
+          {
+            "verse": 5,
+            "observation": "A súplica atendida e a confiança dos antigos são lembradas juntas.",
+            "interpretation": "A memória da aliança proporciona linguagem para pedir ajuda sem ter de fabricar a própria segurança.",
+            "limit": "Não afirme que todo sofrimento termina imediatamente."
+          },
+          {
+            "verse": 6,
+            "observation": "O poeta se compara a um verme e descreve desprezo social.",
+            "interpretation": "A metáfora denuncia a desumanização que sofre, não define sua dignidade diante do Criador.",
+            "limit": "Não repita essa imagem como insulto ao aflito."
+          },
+          {
+            "verse": 7,
+            "observation": "Os observadores zombam e balançam a cabeça contra o aflito.",
+            "interpretation": "A hostilidade pública amplia sua dor; a narrativa de Mateus 27 reconhece motivos semelhantes na paixão de Jesus.",
+            "limit": "Não atribua culpa coletiva a um povo."
+          },
+          {
+            "verse": 8,
+            "observation": "Os adversários ridicularizam a confiança do orante no Senhor.",
+            "interpretation": "A zombaria tenta transformar a espera por Deus em desmentido da fé; a cruz revela a gravidade dessa redução.",
+            "limit": "Não julgue a fé de alguém pelo livramento imediato."
+          },
+          {
+            "verse": 9,
+            "observation": "O salmista rememora o cuidado do Senhor desde seu nascimento.",
+            "interpretation": "A vulnerabilidade da infância contrasta com a hostilidade presente e sustenta a confiança no cuidado anterior.",
+            "limit": "Não negue a existência de experiências infantis traumáticas."
+          },
+          {
+            "verse": 10,
+            "observation": "A linguagem de pertencimento alcança o próprio ventre materno.",
+            "interpretation": "O poeta celebra a precedência do cuidado divino sobre seu próprio esforço consciente; a graça antecede nossa resposta.",
+            "limit": "Não derive daqui uma teoria completa sobre a condição espiritual infantil."
+          },
+          {
+            "verse": 11,
+            "observation": "A aflição se aproxima enquanto falta socorro humano.",
+            "interpretation": "A petição une franqueza sobre a solidão e expectativa da presença do Senhor; a comunidade deveria notar essa necessidade.",
+            "limit": "Não use a oração para dispensar ajuda humana disponível."
+          },
+          {
+            "verse": 12,
+            "observation": "O cerco é comparado aos poderosos touros de Basã.",
+            "interpretation": "A força proverbial do gado da região intensifica poeticamente a desigualdade entre o orante e seus perseguidores.",
+            "limit": "Não se trata de identificar uma batalha específica."
+          },
+          {
+            "verse": 13,
+            "observation": "A ameaça recebe a imagem de leão que ruge e rasga.",
+            "interpretation": "O símile expressa ferocidade predatória e sensação de estar indefeso e exposto à violência alheia.",
+            "limit": "Não legitima chamar qualquer adversário de fera."
+          },
+          {
+            "verse": 14,
+            "observation": "Água derramada, ossos soltos e cera derretida figuram o colapso.",
+            "interpretation": "A aflição alcança o corpo, a coragem e a força interior; a oração incorpora essa realidade física.",
+            "limit": "Não transforme figuras poéticas em diagnóstico médico."
+          },
+          {
+            "verse": 15,
+            "observation": "Secura, sede e pó compõem a imagem da proximidade da morte.",
+            "interpretation": "O aflito fala a Deus de seu limite extremo; na leitura cristã, a cena dialoga com a sede e a morte de Jesus.",
+            "limit": "Não conclua que Deus cause diretamente toda enfermidade."
+          },
+          {
+            "verse": 16,
+            "observation": "Cães, criminosos e mãos e pés feridos descrevem o cerco.",
+            "interpretation": "A ONBV apresenta a perfuração; a tradição cristã lê o motivo à luz da cruz, embora existam dificuldades textuais no hebraico deste verso.",
+            "limit": "Não apresente a variante textual como consenso indiscutível."
+          },
+          {
+            "verse": 17,
+            "observation": "O orante percebe a própria fragilidade e os olhares de desprezo.",
+            "interpretation": "O sofrimento corporal é agravado pela exposição pública, que retira do aflito a sensação de segurança.",
+            "limit": "Não trate a exposição como espetáculo educativo."
+          },
+          {
+            "verse": 18,
+            "observation": "Os inimigos repartem as roupas e sorteiam a capa do aflito.",
+            "interpretation": "A perda das vestes dramatiza a humilhação; na paixão, Mateus 27:35 registra a repartição por sorteio.",
+            "limit": "Não reduza todo o sentido do salmo a um único detalhe."
+          },
+          {
+            "verse": 19,
+            "observation": "O poeta pede ao Senhor, chamado sua força, que venha logo.",
+            "interpretation": "Esta oração retoma a distância do início e dirige a urgência ao único socorro que continua buscando.",
+            "limit": "Não prometa uma cronologia da intervenção divina."
+          },
+          {
+            "verse": 20,
+            "observation": "O pedido de livramento menciona espada e cães ameaçadores.",
+            "interpretation": "O salmista deseja preservar a vida diante do perigo real, dando ao sofrimento linguagem concreta de súplica.",
+            "limit": "Não trate suportar agressões como dever espiritual."
+          },
+          {
+            "verse": 21,
+            "observation": "Leões e touros reaparecem no pedido final de livramento.",
+            "interpretation": "O clamor reúne imagens anteriores e prepara a mudança para o compromisso de louvor dos versos seguintes.",
+            "limit": "A ONBV deste verso termina em súplica."
+          },
+          {
+            "verse": 22,
+            "observation": "O orante promete anunciar o nome divino entre seus irmãos.",
+            "interpretation": "A experiência de socorro se torna testemunho público; Hebreus 2:12 aplica esta linguagem ao Filho junto aos irmãos.",
+            "limit": "Não faça do testemunho uma cobrança sobre todo aflito."
+          },
+          {
+            "verse": 23,
+            "observation": "Israel é convocado a louvar, glorificar e respeitar o Senhor.",
+            "interpretation": "A voz individual se torna chamada comunitária, pois o cuidado divino tem significado para todo o povo.",
+            "limit": "Não confunda reverência com terror manipulador."
+          },
+          {
+            "verse": 24,
+            "observation": "O salmo afirma que Deus ouviu e não desprezou o aflito.",
+            "interpretation": "A declaração responde ao sentimento inicial de abandono, distinguindo a experiência de desamparo da fidelidade do Senhor.",
+            "limit": "Não minimize a angústia descrita anteriormente."
+          },
+          {
+            "verse": 25,
+            "observation": "O louvor comunitário inclui o cumprimento das promessas feitas.",
+            "interpretation": "Gratidão e responsabilidade caminham juntas; o adorador responde publicamente ao amor recebido, sem comprar a graça.",
+            "limit": "Não transforme votos em negociação obrigatória."
+          },
+          {
+            "verse": 26,
+            "observation": "Os pobres são convidados à fartura e os que buscam Deus louvam.",
+            "interpretation": "O horizonte da celebração acolhe materialmente necessitados; a esperança de vida expressa a plenitude desejada aos fiéis.",
+            "limit": "Não prometa prosperidade financeira a todos."
+          },
+          {
+            "verse": 27,
+            "observation": "O movimento de retorno ao Senhor alcança as famílias das nações.",
+            "interpretation": "A esperança de adoração se expande para além de Israel e ilumina a missão cristã entre todos os povos.",
+            "limit": "Não justifica coerção de consciência."
+          },
+          {
+            "verse": 28,
+            "observation": "O poema fundamenta a esperança universal no reinado do Senhor.",
+            "interpretation": "O governo de Deus não se limita a fronteiras locais; sua autoridade sustenta a esperança de justiça e adoração.",
+            "limit": "Não identifique o reino de Deus com um governo humano."
+          },
+          {
+            "verse": 29,
+            "observation": "O texto reúne ricos e mortais na adoração ao Senhor.",
+            "interpretation": "A condição econômica não elimina a fragilidade comum diante de Deus, cuja mesa e senhorio superam distinções sociais.",
+            "limit": "Não derive uma doutrina detalhada do estado dos mortos."
+          },
+          {
+            "verse": 30,
+            "observation": "O testemunho dos feitos divinos chega aos filhos e netos.",
+            "interpretation": "A fé comunitária se comunica entre gerações pelo relato da fidelidade divina, convidando à resposta pessoal.",
+            "limit": "Não presuma fé automática por parentesco."
+          },
+          {
+            "verse": 31,
+            "observation": "A justiça e a bondade de Deus serão anunciadas aos ainda não nascidos.",
+            "interpretation": "O poema termina projetando o testemunho para o futuro: a dor do presente não é a última palavra da comunidade.",
+            "limit": "Não transforme esperança em previsão de acontecimentos individuais."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 40,
+    "chapter_number": 1,
+    "study": {
+      "literary_context": {
+        "author": "A tradição cristã atribui o evangelho a Mateus; o texto não identifica nominalmente o narrador.",
+        "audience": "Leitores chamados a reconhecer Jesus como Messias de Israel e Salvador, em conexão com as Escrituras.",
+        "genre": "Evangelho: narrativa teológica que abre com genealogia e nascimento.",
+        "setting": "A memória das promessas a Abraão, do reinado davídico e do exílio prepara a apresentação do nascimento de Jesus."
+      },
+      "exegesis": {
+        "structure": "1–6: Promessa e reino; 7–11: Reis e exílio; 12–17: Retorno e Cristo; 18–25: Nascimento e obediência",
+        "terms": [
+          {
+            "term": "Cristo",
+            "explanation": "Título grego correspondente a Messias, o ungido esperado."
+          },
+          {
+            "term": "Filho de Davi",
+            "explanation": "Designação de Jesus como herdeiro das promessas reais davídicas."
+          },
+          {
+            "term": "Genealogia",
+            "explanation": "Apresentação seletiva de ancestrais que comunica continuidade histórica e identidade teológica."
+          },
+          {
+            "term": "Emanuel",
+            "explanation": "Nome-sinal que Mateus interpreta como Deus conosco."
+          },
+          {
+            "term": "Jesus",
+            "explanation": "Nome associado à salvação concedida pelo Senhor, explicitada em sua missão contra o pecado."
+          }
+        ]
+      },
+      "theology": "Jesus cumpre as promessas de Deus a Abraão e Davi, atravessando uma história marcada por pecado, juízo e esperança. A concepção pelo Espírito Santo afirma a iniciativa divina, a verdadeira humanidade do Filho nascido de Maria e sua missão salvadora. A graça de Deus não depende de pedigree moral; chama a uma resposta real de fé e obediência, exemplificada por José.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 12,
+          "start": 1,
+          "end": 3,
+          "explanation": "A promessa a Abraão inclui bênção para as famílias da terra e ilumina a abertura da genealogia."
+        },
+        {
+          "book_id": 10,
+          "chapter": 7,
+          "start": 12,
+          "end": 16,
+          "explanation": "A palavra a Davi promete continuidade de sua casa e estabelece o horizonte do rei messiânico."
+        },
+        {
+          "book_id": 23,
+          "chapter": 7,
+          "start": 10,
+          "end": 14,
+          "explanation": "O sinal anunciado a Acaz em contexto de crise é retomado por Mateus na apresentação de Emanuel."
+        },
+        {
+          "book_id": 42,
+          "chapter": 3,
+          "start": 23,
+          "end": 27,
+          "explanation": "A genealogia de Lucas apresenta outra sequência, incluindo nomes divergentes; o texto não explica diretamente como as listas se relacionam."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para aprofundamento do contexto."
+        }
+      ],
+      "reflection": "A genealogia convida a reconhecer a fidelidade divina mesmo em histórias familiares marcadas por fragilidade; José mostra que justiça e misericórdia podem caminhar juntas.",
+      "tension": "A promessa real atravessa reinados bons e maus e o exílio. O cumprimento em Jesus não transforma todos os ancestrais em exemplos de conduta.",
+      "learning": "O Filho prometido nasce pela iniciativa do Espírito e vem salvar do pecado; a fé responde à graça por obediência misericordiosa.",
+      "applications": [
+        "Leia os três blocos da genealogia identificando um episódio de promessa, um de crise e um de esperança.",
+        "Pratique justiça e misericórdia em uma decisão difícil, procurando os fatos antes de condenar.",
+        "Agradeça a Deus pela presença de Cristo e identifique uma área em que precisa responder à sua graça."
+      ],
+      "prayer": "Deus conosco, obrigado pela fidelidade de tuas promessas. Que a graça de Jesus nos conduza à fé, ao arrependimento e à obediência, com respeito e misericórdia pelo próximo.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "40:1",
+        "edition": "ONBV",
+        "thesis": "Mateus apresenta Jesus como herdeiro das promessas a Abraão e Davi, concebido pelo Espírito, Salvador dos pecados e Deus conosco.",
+        "summary": "A genealogia organiza a história de Israel em três blocos: promessa e reinado, monarquia e exílio, retorno e Messias. Inclui mulheres e figuras de trajetórias difíceis. A narrativa do nascimento enfatiza a concepção pelo Espírito, a atitude justa de José e sua resposta à revelação, culminando nos nomes de Jesus e Emanuel.",
+        "reading_method": "Observe as três divisões da genealogia e a mudança da fórmula no verso 16. Compare as promessas do Antigo Testamento com a interpretação de Mateus, sem forçar harmonização especulativa com a genealogia de Lucas.",
+        "movements": [
+          {
+            "title": "Promessa e reino",
+            "start": 1,
+            "end": 6,
+            "explanation": "De Abraão até Davi e Salomão, a linhagem liga a promessa patriarcal ao reinado."
+          },
+          {
+            "title": "Reis e exílio",
+            "start": 7,
+            "end": 11,
+            "explanation": "A sequência davídica inclui a crise da monarquia e culmina na deportação babilônica."
+          },
+          {
+            "title": "Retorno e Cristo",
+            "start": 12,
+            "end": 17,
+            "explanation": "A genealogia prossegue depois da catástrofe até José, Maria e Jesus, com estrutura em três grupos."
+          },
+          {
+            "title": "Nascimento e obediência",
+            "start": 18,
+            "end": 25,
+            "explanation": "A concepção pelo Espírito, a revelação a José e sua obediência apresentam Jesus como Salvador e Emanuel."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 6,
+            "insight": "A ONBV continua o marcador do verso 6 na linha seguinte, com Salomão e a viúva de Urias."
+          },
+          {
+            "verse": 16,
+            "insight": "A lista identifica José como marido de Maria, sem chamá-lo pai biológico de Jesus."
+          },
+          {
+            "verse": 21,
+            "insight": "O nome Jesus recebe interpretação voltada à salvação dos pecados."
+          },
+          {
+            "verse": 23,
+            "insight": "Mateus interpreta o sinal de Emanuel em relação ao nascimento de Jesus."
+          }
+        ],
+        "biblical_theology": "Jesus cumpre as promessas de Deus a Abraão e Davi, atravessando uma história marcada por pecado, juízo e esperança. A concepção pelo Espírito Santo afirma a iniciativa divina, a verdadeira humanidade do Filho nascido de Maria e sua missão salvadora. A graça de Deus não depende de pedigree moral; chama a uma resposta real de fé e obediência, exemplificada por José. A promessa a Abraão inclui bênção para as famílias da terra e ilumina a abertura da genealogia. A palavra a Davi promete continuidade de sua casa e estabelece o horizonte do rei messiânico. O sinal anunciado a Acaz em contexto de crise é retomado por Mateus na apresentação de Emanuel. A genealogia de Lucas apresenta outra sequência, incluindo nomes divergentes; o texto não explica diretamente como as listas se relacionam.",
+        "doctrines": [
+          {
+            "title": "Cumprimento",
+            "verse": 1,
+            "teaching": "A apresentação do Messias pressupõe a fidelidade de Deus à promessa patriarcal e à esperança real davídica.",
+            "limit": "Não restrinja a missão de Cristo a um reino político nacional."
+          },
+          {
+            "title": "Encarnação",
+            "verse": 18,
+            "teaching": "Jesus assume humanidade real ao nascer de Maria, sendo sua concepção atribuída à ação do Espírito Santo.",
+            "limit": "Não confunda a ação divina com uma relação sexual ou biológica."
+          },
+          {
+            "title": "Salvação",
+            "verse": 21,
+            "teaching": "O nome Jesus anuncia sua missão de salvar do pecado; a graça divina convoca à fé e ao arrependimento.",
+            "limit": "Não reduza salvação à prosperidade ou libertação política."
+          },
+          {
+            "title": "Obediência",
+            "verse": 24,
+            "teaching": "José age em resposta à palavra recebida, manifestando uma justiça que inclui misericórdia e fé ativa.",
+            "limit": "Não trate os sonhos pessoais como autorização para contrariar as Escrituras."
+          }
+        ],
+        "interpretive_care": "A genealogia de Mateus é seletiva e organizada; Lucas segue uma série distinta. Não é possível provar a partir dos textos que uma lista seja de Maria e outra de José. A ambiguidade deve permanecer explícita. Leia Isaías primeiro no contexto de Acaz, depois na interpretação cristológica de Mateus, sem apagar o sentido histórico.",
+        "questions": [
+          "Por que Mateus liga Jesus a Davi e Abraão no início?",
+          "O que a presença de pessoas com histórias complexas ensina sobre a fidelidade de Deus?",
+          "Como José exemplifica uma resposta de fé que une justiça e misericórdia?"
+        ],
+        "exercise": "Faça uma linha do tempo com Abraão, Davi, exílio e Jesus; anote ao lado de cada marco a promessa ou crise narrada e uma razão concreta de gratidão.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O título identifica Jesus como Cristo, filho de Davi e de Abraão.",
+            "interpretation": "A abertura situa a identidade messiânica de Jesus dentro da história da promessa e do reinado, antes de relatar seu nascimento.",
+            "limit": "Não reduza esses títulos a simples parentesco imediato."
+          },
+          {
+            "verse": 2,
+            "observation": "A lista reúne Abraão, Isaque, Jacó, Judá e seus irmãos.",
+            "interpretation": "A linha segue os patriarcas e destaca Judá dentro da família da aliança, preparando o caminho davídico do Messias.",
+            "limit": "Não afirme que os irmãos perderam toda participação na promessa."
+          },
+          {
+            "verse": 3,
+            "observation": "Tamar é nomeada junto a Judá, Perez e Zerá.",
+            "interpretation": "O episódio de Gênesis 38 integra a história da linhagem, mostrando que a fidelidade divina atravessa conflitos e injustiças familiares.",
+            "limit": "Não legitime a injustiça sofrida por Tamar."
+          },
+          {
+            "verse": 4,
+            "observation": "A cadeia passa por Arão, Aminadabe, Naassom e Salmom.",
+            "interpretation": "Nomes pouco conhecidos de muitos leitores unem as grandes etapas da história; a continuidade não depende apenas de figuras famosas.",
+            "limit": "O Arão da lista não deve ser confundido automaticamente com o irmão de Moisés."
+          },
+          {
+            "verse": 5,
+            "observation": "Raabe e Rute são mencionadas entre os ancestrais de Davi.",
+            "interpretation": "A lista inclui mulheres cujas histórias atravessam fronteiras de origem e pertencimento, recordando a amplitude da ação divina.",
+            "limit": "Não especule sobre motivações não declaradas para a inclusão."
+          },
+          {
+            "verse": 6,
+            "observation": "Davi é nomeado rei e Salomão nasce da viúva de Urias.",
+            "interpretation": "A identidade real é afirmada sem apagar a memória da grave injustiça de Davi contra Urias e Bate-Seba.",
+            "limit": "Não trate o pecado do rei como necessário ou aprovado."
+          },
+          {
+            "verse": 7,
+            "observation": "A sequência inclui Salomão, Roboão, Abias e Asa.",
+            "interpretation": "O reinado davídico continua após a divisão do reino, mas sua história revela instabilidade e necessidade de um rei fiel.",
+            "limit": "Não iguale continuidade dinástica a aprovação de cada rei."
+          },
+          {
+            "verse": 8,
+            "observation": "Josafá, Jorão e Uzias sucedem a Asa na lista.",
+            "interpretation": "Mateus condensa a sucessão conhecida dos livros históricos, mostrando o caráter seletivo da apresentação e sua finalidade teológica.",
+            "limit": "Não presuma que cada nome indique sucessão imediata sem omissões."
+          },
+          {
+            "verse": 9,
+            "observation": "Jotão, Acaz e Ezequias aparecem na genealogia real.",
+            "interpretation": "Reis com trajetórias espirituais distintas pertencem à linha narrada, e o episódio de Acaz oferece o contexto antigo de Emanuel.",
+            "limit": "Não transforme a linhagem em atestado de retidão pessoal."
+          },
+          {
+            "verse": 10,
+            "observation": "Manassés, Amom e Josias são lembrados na sequência.",
+            "interpretation": "A inclusão de monarcas associados a escolhas distintas impede imaginar uma história uniforme de fidelidade humana.",
+            "limit": "Não conclua que pertencer à linhagem torna alguém justo."
+          },
+          {
+            "verse": 11,
+            "observation": "O texto relaciona Jeconias e seus irmãos ao exílio babilônico.",
+            "interpretation": "A genealogia incorpora a catástrofe nacional, condensando a sequência real para mostrar continuidade através da interrupção política.",
+            "limit": "Não trate a lista como registro civil exaustivo."
+          },
+          {
+            "verse": 12,
+            "observation": "Jeconias, Salatiel e Zorobabel marcam a etapa após o exílio.",
+            "interpretation": "A casa davídica prossegue mesmo sem o exercício contínuo da monarquia; Zorobabel pertence à história da restauração.",
+            "limit": "Não atribua a Zorobabel um reinado independente."
+          },
+          {
+            "verse": 13,
+            "observation": "Abiúde, Eliaquim e Azor continuam a sequência pós-exílica.",
+            "interpretation": "A lista preserva a ligação narrativa com gerações cuja biografia não é detalhada nas Escrituras utilizadas aqui.",
+            "limit": "Não invente ações ou datas para esses nomes."
+          },
+          {
+            "verse": 14,
+            "observation": "Sadoque, Aquim e Eliúde aparecem depois de Azor.",
+            "interpretation": "A memória genealógica registra gerações ordinárias entre a restauração e a chegada do Messias, sem oferecer biografias.",
+            "limit": "Não identifique Sadoque com o sacerdote davídico sem evidência."
+          },
+          {
+            "verse": 15,
+            "observation": "Eleazar, Matã e Jacó preparam o aparecimento de José.",
+            "interpretation": "O evangelista encaminha o leitor à família em que Jesus será recebido, mantendo o fio da promessa real.",
+            "limit": "Não harmonize nomes de Mateus e Lucas por conjectura."
+          },
+          {
+            "verse": 16,
+            "observation": "Jacó é pai de José, marido de Maria, mãe de Jesus.",
+            "interpretation": "A fórmula muda no nascimento de Jesus: José é identificado por seu vínculo com Maria, e ela como mãe do Messias.",
+            "limit": "Não afirme que José seja pai biológico de Jesus."
+          },
+          {
+            "verse": 17,
+            "observation": "Mateus sintetiza a lista em três grupos de quatorze gerações.",
+            "interpretation": "A organização realça os marcos Abraão, Davi, exílio e Cristo e expressa um esquema literário seletivo, não uma cronologia completa.",
+            "limit": "Não derive previsões numéricas ou datas dessa estrutura."
+          },
+          {
+            "verse": 18,
+            "observation": "Maria está prometida a José e concebe pelo Espírito Santo.",
+            "interpretation": "A narrativa atribui a concepção virginal à iniciativa divina e afirma a origem humana de Jesus em Maria.",
+            "limit": "Não descreva a obra do Espírito como relação física."
+          },
+          {
+            "verse": 19,
+            "observation": "José é justo e pretende romper o noivado reservadamente.",
+            "interpretation": "Seu propósito de poupar Maria da exposição pública mostra que a justiça pode ser exercida com misericórdia, mesmo diante de informação incompleta.",
+            "limit": "Não conclua que Maria tenha cometido infidelidade."
+          },
+          {
+            "verse": 20,
+            "observation": "O anjo chama José filho de Davi e explica a concepção.",
+            "interpretation": "A revelação desfaz o temor e orienta José a acolher Maria; o vínculo davídico ganha expressão em sua obediência.",
+            "limit": "Não use qualquer sonho como revelação infalível."
+          },
+          {
+            "verse": 21,
+            "observation": "O nome Jesus é indicado junto à missão de salvar dos pecados.",
+            "interpretation": "O evangelista define a salvação messiânica em seu centro espiritual e moral: libertação do pecado pela ação do próprio Salvador.",
+            "limit": "Não reduza o pecado a mera dificuldade psicológica."
+          },
+          {
+            "verse": 22,
+            "observation": "O narrador relaciona o acontecimento à palavra profética do Senhor.",
+            "interpretation": "O cumprimento situa a concepção e o nascimento na continuidade das Escrituras, segundo a interpretação teológica de Mateus.",
+            "limit": "Não despreze o contexto histórico do profeta."
+          },
+          {
+            "verse": 23,
+            "observation": "O sinal de Emanuel é explicado como Deus conosco.",
+            "interpretation": "Mateus retoma Isaías 7:14, originalmente situado na crise de Acaz, para apresentar a presença divina realizada em Jesus.",
+            "limit": "Não confunda Emanuel com obrigação de um segundo nome civil."
+          },
+          {
+            "verse": 24,
+            "observation": "José acorda e acolhe Maria conforme a instrução recebida.",
+            "interpretation": "A fé se manifesta em decisão concreta: José supera o temor e cumpre a palavra que recebeu, protegendo Maria e a criança.",
+            "limit": "Não interprete obediência como aprovação cega de qualquer ordem humana."
+          },
+          {
+            "verse": 25,
+            "observation": "José não tem relações com Maria até o nascimento e nomeia Jesus.",
+            "interpretation": "Mateus confirma a concepção virginal e o reconhecimento de Jesus por José no ato de dar-lhe o nome indicado.",
+            "limit": "O termo até não resolve sozinho o debate posterior sobre Maria."
+          }
+        ]
+      }
+    }
+  }
+]

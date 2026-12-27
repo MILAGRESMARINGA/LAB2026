@@ -1,0 +1,1190 @@
+[
+  {
+    "book_id": 2,
+    "chapter_number": 1,
+    "study": {
+      "literary_context": {
+        "author": "O Pentateuco é tradicionalmente associado a Moisés; Êxodo narra esta transição em terceira pessoa e não nomeia o narrador.",
+        "audience": "Israel relembra sua formação como povo e a situação da qual Deus o libertará. A Igreja lê a narrativa de modo atento à história particular de Israel e ao testemunho da fidelidade divina.",
+        "genre": "Narrativa histórica e teológica de transição geracional, opressão e resistência.",
+        "setting": "A família que veio ao Egito em Gênesis tem agora descendentes numerosos. Após a morte de José e de sua geração, um novo rei promove trabalho compulsório e violência contra os filhos de Israel. Pitom e Ramessés aparecem como cidades-celeiro, mas o capítulo não oferece uma identificação conclusiva do faraó."
+      },
+      "exegesis": {
+        "structure": "1–7 memória da família e multiplicação; 8–14 mudança do governo e trabalho forçado; 15–19 ordem violenta e resistência das parteiras; 20–22 favor divino e extensão da ameaça.",
+        "terms": [
+          {
+            "term": "Filhos de Israel",
+            "explanation": "Expressão que vincula o povo à família de Jacó, também chamado Israel; o relato passa da escala familiar à coletiva."
+          },
+          {
+            "term": "Cidades-celeiro",
+            "explanation": "Pitom e Ramessés são apresentadas na ONBV como cidades de armazenamento construídas sob trabalho imposto pelo governo."
+          },
+          {
+            "term": "Temer a Deus",
+            "explanation": "Reverência que reconhece a autoridade moral do Senhor acima das exigências injustas do rei; no episódio, manifesta-se pela defesa da vida."
+          },
+          {
+            "term": "Escravidão severa",
+            "explanation": "A expressão descreve a perda de liberdade e o regime de exploração que tornou amarga a vida do povo."
+          }
+        ]
+      },
+      "theology": "Deus não abandona sua promessa com a morte dos patriarcas. A multiplicação de Israel, porém, não impede a perseguição. O texto responsabiliza o governante pela injustiça e dá destaque à resposta moral das parteiras, que temem a Deus. Sua coragem evidencia que a fidelidade ao Senhor envolve decisões humanas reais e responsáveis, não fatalismo nem aceitação passiva do mal.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 50,
+          "start": 24,
+          "end": 26,
+          "explanation": "José morre no Egito confessando a esperança de que Deus conduzirá a família de volta. Êxodo abre com essa mesma família, agora numerosa sob um rei que desconhece José."
+        },
+        {
+          "book_id": 1,
+          "chapter": 46,
+          "start": 1,
+          "end": 5,
+          "explanation": "Na viagem de Jacó ao Egito, Deus promete formar ali uma grande nação. A multiplicação narrada em Êxodo se lê nesse horizonte."
+        },
+        {
+          "book_id": 44,
+          "chapter": 7,
+          "start": 17,
+          "end": 22,
+          "explanation": "Estêvão retoma a multiplicação, a mudança do rei, a violência contra os recém-nascidos e o nascimento de Moisés como parte da memória de Israel."
+        },
+        {
+          "book_id": 44,
+          "chapter": 5,
+          "start": 27,
+          "end": 32,
+          "explanation": "Diante da proibição de ensinar sobre Jesus, os apóstolos reconhecem que a obediência a Deus tem primazia sobre a ordem humana contrária à missão recebida."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário IVP de contexto do Antigo Testamento, para estudar trabalho estatal e ambiente histórico egípcio e avaliar hipóteses de localização dos topônimos sem atribuir-lhes certeza indevida."
+        }
+      ],
+      "reflection": "A passagem começa com uma família reconhecível e termina com seus filhos expostos a um decreto mortal. O rei sem nome ganha contraste com Sifrá e Puá, cujos nomes são preservados na memória bíblica. O poder do Estado não coincide necessariamente com a autoridade moral. A coragem das parteiras nasce da reverência a Deus e se traduz em preservar a vida concreta de quem não podia se defender.",
+      "tension": "A família cresce conforme a palavra de Deus, mas a opressão também aumenta. Como sustentar a confiança na promessa quando a realidade parece apontar para a derrota? O texto não resolve a dor de uma vez; a história prossegue, dando espaço à iniciativa do Senhor e às escolhas responsáveis de pessoas vulneráveis.",
+      "learning": "A fé reconhece a fidelidade de Deus além da segurança imediata. A coragem cristã pode incluir estabelecer limites claros diante de ordens injustas, sem desprezar indiscriminadamente autoridades nem agir de modo imprudente. Defender a vida e buscar justiça não são alternativas à oração, mas respostas concretas à reverência ao Senhor.",
+      "applications": [
+        "Identifique uma situação em que uma pessoa vulnerável necessita de proteção e procure uma forma segura e legítima de ajudar.",
+        "Examine se você tem reproduzido suspeitas e preconceitos contra grupos inteiros, e aprenda a avaliar pessoas pelos fatos.",
+        "Ore por quem sofre exploração e apoie, conforme suas possibilidades, iniciativas responsáveis de cuidado e justiça."
+      ],
+      "prayer": "Senhor, tu conheces aqueles que sofrem debaixo da injustiça. Guarda nosso coração da indiferença, da covardia e do preconceito. Dá-nos sabedoria e coragem para proteger a vida, respeitar as pessoas e obedecer à tua justiça. Sustenta nossa esperança na tua fidelidade. Em nome de Jesus, amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:1",
+        "edition": "ONBV",
+        "thesis": "A promessa divina atravessa gerações diante da opressão e suscita respostas humanas de reverência, coragem e proteção da vida.",
+        "summary": "Êxodo começa onde a história de Gênesis deixou a família de Jacó: no Egito, aguardando a ação de Deus. José e sua geração morrem, enquanto o povo se torna numeroso. Um novo rei apresenta Israel como ameaça e institui trabalho severo. Depois exige que as parteiras matem os meninos hebreus. Sifrá e Puá recusam a ordem por temor de Deus, e o povo continua crescendo. O faraó então generaliza sua ordem violenta, preparando o cenário do capítulo seguinte.",
+        "reading_method": "Acompanhe a sucessão dos grupos e das ações: famílias em 1–7, rei e trabalhadores em 8–14, parteiras em 15–21, todo o povo egípcio convocado em 22. Compare quem teme quem, o que cada personagem deseja e quais consequências são explicitamente narradas.",
+        "movements": [
+          {
+            "title": "A família torna-se povo",
+            "start": 1,
+            "end": 7,
+            "explanation": "Os descendentes de Jacó são enumerados, José e sua geração morrem, e Israel continua a multiplicar-se."
+          },
+          {
+            "title": "O poder impõe servidão",
+            "start": 8,
+            "end": 14,
+            "explanation": "O novo rei teme a presença israelita, usa suspeitas de guerra e transforma esse temor em trabalho compulsório e cruel."
+          },
+          {
+            "title": "O temor de Deus preserva vidas",
+            "start": 15,
+            "end": 19,
+            "explanation": "Sifrá e Puá recusam a ordem de eliminar os meninos; o rei as interroga, e elas apresentam uma resposta."
+          },
+          {
+            "title": "Bênção e intensificação da ameaça",
+            "start": 20,
+            "end": 22,
+            "explanation": "O favor divino acompanha as parteiras e o povo segue crescendo, enquanto o soberano estende sua ordem de morte."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 5,
+            "insight": "O pequeno grupo familiar do passado contrasta com o crescimento posterior."
+          },
+          {
+            "verse": 8,
+            "insight": "A ausência de conhecimento de José assinala uma mudança na relação do governo com Israel."
+          },
+          {
+            "verse": 12,
+            "insight": "O crescimento do povo contraria a finalidade declarada das medidas opressivas."
+          },
+          {
+            "verse": 17,
+            "insight": "O temor de Deus é a motivação expressa da atitude das parteiras."
+          },
+          {
+            "verse": 22,
+            "insight": "A última ordem amplia a ameaça e prepara o relato do nascimento de Moisés."
+          }
+        ],
+        "biblical_theology": "A saída anunciada por José em Gênesis 50 é a esperança que ilumina a abertura de Êxodo. O crescimento de Israel recorda a promessa de Gênesis 46, mas a injustiça do rei mostra que a presença da promessa não elimina automaticamente a dor. Estêvão, em Atos 7, recorda essa história como parte do caminho de Israel. A primazia da obediência a Deus diante de ordens contrárias a ele reaparece na resposta apostólica de Atos 5, em circunstâncias distintas. A libertação de Israel é um acontecimento particular e não deve ser dissolvida numa alegoria ou confundida diretamente com cada experiência cristã.",
+        "doctrines": [
+          {
+            "title": "Fidelidade de Deus",
+            "verse": 7,
+            "teaching": "A multiplicação de Israel retoma a promessa feita a Jacó; a duração da esperança ultrapassa a vida de uma geração.",
+            "limit": "A promessa à família patriarcal não torna crescimento numérico uma garantia oferecida a toda igreja."
+          },
+          {
+            "title": "Responsabilidade humana",
+            "verse": 10,
+            "teaching": "O rei transforma o temor de uma ameaça em política opressiva. Seus atos são escolhas humanas injustas e não são legitimados pela esperança da libertação futura.",
+            "limit": "Não inferir que toda decisão política ou todo temor de segurança seja equivalente ao decreto do faraó."
+          },
+          {
+            "title": "Temor de Deus",
+            "verse": 17,
+            "teaching": "A prioridade dada ao Senhor leva as mulheres a preservar vidas. A reverência se manifesta por uma recusa responsável diante de uma ordem moralmente injusta.",
+            "limit": "Não extrair uma licença geral de desobediência civil ou de engano. Em risco atual, buscar proteção e apoio apropriados."
+          }
+        ],
+        "interpretive_care": "A nota ONBV em 1:8 oferece uma indicação aproximada de tempo, mas não substitui uma demonstração histórica da cronologia ou identidade do rei. A violência imperial não pode justificar preconceito contra egípcios ou povos modernos. O texto não certifica toda afirmação das parteiras nem transforma sua resposta em norma universal. Examine a motivação que o próprio narrador explicita: o temor de Deus que protege os vulneráveis.",
+        "questions": [
+          "Como a abertura de Êxodo conserva a esperança anunciada por José no fim de Gênesis?",
+          "Que diferença aparece entre o medo político do rei e o temor de Deus das parteiras?",
+          "Como agir em favor da vida sem reproduzir a violência que se deseja combater?"
+        ],
+        "exercise": "Faça duas colunas com as ações do rei e das parteiras. Anote as motivações expressamente registradas e as consequências narradas. Em seguida, escreva uma atitude responsável de proteção da vida que está ao seu alcance.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A abertura identifica os descendentes de Israel que vieram ao Egito acompanhados de suas famílias.",
+            "interpretation": "O início de Êxodo é continuação da história de Gênesis, e não a apresentação de um povo sem passado: os nomes carregam a memória da promessa.",
+            "limit": "Não supor que a lista reproduza todas as pessoas que integraram a viagem."
+          },
+          {
+            "verse": 2,
+            "observation": "Rúben, Simeão, Levi e Judá encabeçam a enumeração dos filhos.",
+            "interpretation": "A referência às famílias concretas prepara o leitor para entender Israel como comunidade que cresce ao longo das gerações.",
+            "limit": "A posição na lista não estabelece uma hierarquia espiritual permanente."
+          },
+          {
+            "verse": 3,
+            "observation": "A enumeração inclui Issacar, Zebulom e Benjamim na sequência.",
+            "interpretation": "O registro mantém os diversos ramos da família de Jacó dentro de uma história comum, preservando os nomes de seus antepassados.",
+            "limit": "Os nomes não precisam receber significados alegóricos para o relato ensinar."
+          },
+          {
+            "verse": 4,
+            "observation": "São mencionados Dã, Naftali, Gade e Aser ao concluir a lista.",
+            "interpretation": "A presença desses quatro filhos evita reduzir Israel a apenas um ramo familiar; a narrativa retoma o conjunto dos descendentes.",
+            "limit": "Não derivar superioridade étnica ou valor humano distinto da genealogia."
+          },
+          {
+            "verse": 5,
+            "observation": "A família de Jacó é contabilizada em setenta pessoas, com José já no Egito.",
+            "interpretation": "A contagem contrasta o grupo familiar inicial com a posterior multiplicação do povo. O narrador conecta as duas situações por meio da memória de José.",
+            "limit": "A ONBV registra setenta aqui; não forçar uniformidade com outras tradições textuais."
+          },
+          {
+            "verse": 6,
+            "observation": "José, seus irmãos e a geração correspondente morrem com o passar do tempo.",
+            "interpretation": "A transição geracional prepara a mudança das condições políticas; a proteção que existia na vida de José não é garantia institucional para seus descendentes.",
+            "limit": "A passagem não informa por si só a duração precisa entre os acontecimentos."
+          },
+          {
+            "verse": 7,
+            "observation": "Os israelitas crescem em número e força, enchendo aquela terra.",
+            "interpretation": "A expansão recorda a promessa a Jacó de que sua família se tornaria uma grande nação no Egito, mesmo fora da terra dos antepassados.",
+            "limit": "Não transformar crescimento demográfico em medida universal de aprovação divina."
+          },
+          {
+            "verse": 8,
+            "observation": "Um novo rei governa o Egito sem conhecer José.",
+            "interpretation": "A ruptura da memória do passado marca a passagem de uma situação de acolhimento para outra de hostilidade. O relato não nomeia o rei.",
+            "limit": "Não identificar um faraó específico nem converter a nota editorial de tempo em cronologia demonstrada."
+          },
+          {
+            "verse": 9,
+            "observation": "O rei apresenta o tamanho e a força de Israel como ameaça ao seu próprio povo.",
+            "interpretation": "A fala do governante converte a presença dos descendentes de Jacó em motivo de medo coletivo, preparando a política de opressão.",
+            "limit": "A acusação do rei não prova que os israelitas realmente planejassem atacar."
+          },
+          {
+            "verse": 10,
+            "observation": "O rei imagina uma aliança entre Israel e inimigos externos em caso de guerra.",
+            "interpretation": "Uma hipótese de conflito é usada para legitimar antecipadamente medidas contra toda uma população. A narrativa expõe a lógica do poder que teme perder controle.",
+            "limit": "Não tratar suspeitas políticas como autorização para discriminação ou violência."
+          },
+          {
+            "verse": 11,
+            "observation": "Supervisores impõem trabalho pesado na construção de Pitom e Ramessés, cidades de armazenamento do faraó.",
+            "interpretation": "A opressão toma forma institucional, subordinando o trabalho de pessoas aos projetos do soberano. Os topônimos situam a cena narrativa sem resolver todos os debates históricos.",
+            "limit": "Os nomes das cidades, isoladamente, não demonstram a data, identidade do rei ou itinerário do Êxodo."
+          },
+          {
+            "verse": 12,
+            "observation": "O povo continua a crescer apesar dos maus-tratos, aumentando o medo egípcio.",
+            "interpretation": "O efeito narrado contraria a intenção dos opressores e mantém o tema da multiplicação. O sofrimento não consegue cancelar o horizonte da promessa.",
+            "limit": "Não afirmar que sofrimento seja necessário ao crescimento ou sempre produza resultados visíveis."
+          },
+          {
+            "verse": 13,
+            "observation": "A opressão passa a ser descrita como escravidão severa.",
+            "interpretation": "A linguagem intensifica a gravidade da situação: o problema ultrapassa um episódio isolado e envolve a dominação sistemática da vida de Israel.",
+            "limit": "A exploração descrita não é sancionada por estar registrada nas Escrituras."
+          },
+          {
+            "verse": 14,
+            "observation": "A fabricação de tijolos e o trabalho no campo tornam amarga a existência dos israelitas.",
+            "interpretation": "O sofrimento aparece em atividades materiais concretas. A repetição da crueldade acentua a necessidade de libertação, não apenas de alívio emocional.",
+            "limit": "Não espiritualizar o texto de modo a ignorar a injustiça física e econômica."
+          },
+          {
+            "verse": 15,
+            "observation": "O rei dirige suas ordens às parteiras hebreias, nomeando Sifrá e Puá.",
+            "interpretation": "A narrativa desloca o foco do rei para duas mulheres identificadas. O trabalho de assistir nascimentos se torna espaço decisivo de responsabilidade diante da violência.",
+            "limit": "Não inferir o número total de parteiras nem os detalhes de sua organização."
+          },
+          {
+            "verse": 16,
+            "observation": "O soberano ordena que recém-nascidos do sexo masculino sejam mortos e as meninas preservadas.",
+            "interpretation": "O projeto de controle populacional passa da exploração à tentativa de eliminar vidas. O critério estabelecido pelo rei revela a violência de sua política.",
+            "limit": "A distinção feita pelo tirano não estabelece valor diferente entre meninos e meninas."
+          },
+          {
+            "verse": 17,
+            "observation": "As parteiras temem a Deus e recusam obedecer à ordem de matar.",
+            "interpretation": "O temor de Deus orienta uma escolha concreta: preservar a vida apesar da pressão do governante. A autoridade humana encontra um limite moral diante do Senhor.",
+            "limit": "Não generalizar essa recusa a toda lei, nem confundir temor divino com medo paralisante."
+          },
+          {
+            "verse": 18,
+            "observation": "O rei interroga as parteiras porque os meninos permanecem vivos.",
+            "interpretation": "A pergunta revela que a ação das mulheres frustrou o resultado exigido. Elas precisam responder diante de uma autoridade que não renunciou à violência.",
+            "limit": "O texto não informa todos os riscos pessoais nem medidas legais à disposição delas."
+          },
+          {
+            "verse": 19,
+            "observation": "As parteiras afirmam que as mulheres hebreias dão à luz antes de sua chegada.",
+            "interpretation": "A resposta registrada apresenta ao rei uma explicação para o resultado. O relato não resolve todos os detalhes factuais da fala; seu foco moral explícito permanece na proteção da vida.",
+            "limit": "Não usar o episódio como autorização universal para mentir, nem afirmar fatos que o narrador não confirma."
+          },
+          {
+            "verse": 20,
+            "observation": "Deus favorece as parteiras, e o povo continua a multiplicar-se e fortalecer-se.",
+            "interpretation": "A aprovação divina contrasta com a intenção do faraó: o bem recebido pelas mulheres acompanha a preservação dos nascimentos e a continuidade de Israel.",
+            "limit": "A bênção narrada não é receita para obter prosperidade por atos de coragem."
+          },
+          {
+            "verse": 21,
+            "observation": "O narrador relaciona o temor das parteiras ao favor de Deus, que lhes dá famílias.",
+            "interpretation": "O destaque recai sobre a reverência ao Senhor e a fidelidade moral das mulheres diante da ordem assassina, não sobre uma técnica de escapar de autoridades.",
+            "limit": "Não prometer filhos a toda pessoa obediente nem reduzir a bênção ao casamento ou à maternidade."
+          },
+          {
+            "verse": 22,
+            "observation": "O faraó estende ao seu povo a ordem de lançar os meninos hebreus no Nilo.",
+            "interpretation": "O fracasso da ordem anterior antecede a ampliação da violência pelo governante. O capítulo termina com a ameaça aberta que dá contexto ao nascimento de Moisés.",
+            "limit": "Não responsabilizar indistintamente cada egípcio ou seus descendentes pelas ações do rei."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 2,
+    "chapter_number": 2,
+    "study": {
+      "literary_context": {
+        "author": "O Pentateuco é tradicionalmente atribuído a Moisés; o narrador de Êxodo 2 fala em terceira pessoa e não declara sua identidade no capítulo.",
+        "audience": "Israel recorda a origem de seu libertador e os fundamentos da aliança; os cristãos leem a história de sua redenção sem apagar o sentido original.",
+        "genre": "Narrativa do nascimento, juventude, exílio de Moisés e clamor de Israel.",
+        "setting": "Sob o decreto de morte dos meninos hebreus, uma família levita protege seu bebê. A filha do faraó o acolhe. Adulto, Moisés encontra a violência da escravidão, foge do Egito e constitui família em Midiã. O sofrimento de Israel persiste."
+      },
+      "exegesis": {
+        "structure": "1–10 nascimento, proteção e adoção; 11–15 identificação, homicídio, rejeição e fuga; 16–22 defesa das mulheres, hospitalidade e família em Midiã; 23–25 clamor coletivo e fidelidade divina à aliança.",
+        "terms": [
+          {
+            "term": "Moisés",
+            "explanation": "O relato associa o nome à retirada das águas; a nota da ONBV indica que pode significar tirado para fora."
+          },
+          {
+            "term": "Gérson",
+            "explanation": "A nota da ONBV explica estrangeiro; o nome conserva a experiência de Moisés como forasteiro."
+          },
+          {
+            "term": "Midiã",
+            "explanation": "Terra para a qual Moisés escapa da ameaça do faraó; a narrativa não oferece coordenadas de uma rota precisa."
+          },
+          {
+            "term": "Aliança",
+            "explanation": "Compromisso divino com Abraão, Isaque e Jacó que fundamenta a atenção de Deus ao sofrimento de seus descendentes."
+          }
+        ]
+      },
+      "theology": "A libertação começa a tomar forma quando pessoas vulneráveis e pessoas com poder agem para preservar a vida. Deus não é indiferente ao clamor de Israel: sua atenção à aliança precede o envio de Moisés. Na perspectiva cristã, a graça não é licença para violência nem garantia de que toda dificuldade cessará imediatamente. Ela suscita respostas humanas de fé, coragem, proteção e responsabilidade.",
+      "connections": [
+        {
+          "book_id": 1,
+          "chapter": 15,
+          "start": 13,
+          "end": 16,
+          "explanation": "A promessa a Abrão reconhece a opressão futura dos seus descendentes e anuncia o livramento, situando o gemido de Israel na história da aliança."
+        },
+        {
+          "book_id": 2,
+          "chapter": 3,
+          "start": 7,
+          "end": 10,
+          "explanation": "A atenção divina ao sofrimento reaparece na sarça e se concretiza no envio de Moisés para libertar Israel."
+        },
+        {
+          "book_id": 58,
+          "chapter": 11,
+          "start": 23,
+          "end": 27,
+          "explanation": "Hebreus destaca a fé dos pais de Moisés e sua identificação com o povo maltratado; não declara virtuoso todo ato praticado pelo libertador."
+        },
+        {
+          "book_id": 44,
+          "chapter": 7,
+          "start": 23,
+          "end": 29,
+          "explanation": "Estêvão relata a intenção de Moisés de socorrer seus irmãos, a morte do egípcio, a rejeição e o exílio; a releitura não é autorização geral de vingança."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário IVP do Antigo Testamento, para investigar a ambientação do Nilo, a corte e a descrição de Midiã."
+        }
+      ],
+      "reflection": "Aquele que um dia defenderá Israel começa como criança incapaz de se defender. Uma mãe, uma irmã, a filha do soberano e uma serva participam de sua sobrevivência. Depois, Moisés se depara com a injustiça e reage de maneiras diferentes: no Egito mata um homem; em Midiã defende mulheres e dá de beber ao rebanho. O chamado divino surgirá adiante, não como aprovação automática de seus atos. O clamor do povo encontra o Deus que se mantém fiel.",
+      "tension": "Como resistir à violência sem repetir sua lógica? O relato põe diante do leitor o sofrimento do hebreu espancado, a morte escondida, a vulnerabilidade de mulheres e o clamor coletivo. A intervenção responsável exige discernimento, respeito pela vida e procura de justiça.",
+      "learning": "A fé aprecia ações concretas de proteção, mesmo quando elas vêm de pessoas inesperadas. O serviço futuro de Moisés não apaga seu passado. A atenção de Deus aos oprimidos convida a Igreja a escutar, amparar e procurar justiça, sem se atribuir o direito de vingança.",
+      "applications": [
+        "Identifique uma pessoa exposta a risco e ofereça ajuda responsável, recorrendo à rede de proteção apropriada quando necessário.",
+        "Examine uma situação de indignação em que você pode agir pela justiça sem vingança, e procure orientação confiável antes de agir.",
+        "Reserve um momento para orar pelos oprimidos e escolha uma ação concreta de cuidado que possa realizar nesta semana."
+      ],
+      "prayer": "Senhor fiel, ouve o clamor dos aflitos. Dá-nos coragem para proteger a vida, sabedoria para agir com justiça e humildade para reconhecer nossos erros. Que a tua graça produza compaixão e ações responsáveis diante do sofrimento. Em Jesus, amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:2",
+        "edition": "ONBV",
+        "thesis": "Deus permanece fiel à aliança em meio à opressão; a preservação de Moisés prepara sua futura missão sem legitimar a violência humana.",
+        "summary": "A mãe de Moisés protege a criança do decreto do faraó e depois a coloca num cesto à margem do Nilo. Sua irmã acompanha o acontecimento e intervém quando a filha do faraó decide acolher o bebê. Adulto, Moisés visita seus irmãos hebreus, mata um egípcio que espancava um deles e foge quando o caso chega ao conhecimento do faraó. Em Midiã, defende mulheres junto ao poço, recebe hospitalidade e constitui família. Israel continua a sofrer, porém Deus ouve seu clamor e atenta para a aliança patriarcal.",
+        "reading_method": "Observe a sucessão de personagens que protegem a vida nos versículos 1–10. Compare a ação de Moisés em 11–14 com a de 16–17, sem supor que a narrativa aprova cada decisão. Termine lendo 23–25 como ponte para o envio no capítulo seguinte.",
+        "movements": [
+          {
+            "title": "Proteção na fragilidade",
+            "start": 1,
+            "end": 10,
+            "explanation": "A sobrevivência da criança levita se relaciona com a criatividade materna, a vigilância da irmã e a compaixão da princesa."
+          },
+          {
+            "title": "Violência e fuga",
+            "start": 11,
+            "end": 15,
+            "explanation": "A identificação de Moisés com os hebreus revela a escravidão, mas sua reação fatal conduz ao medo, à rejeição e ao exílio."
+          },
+          {
+            "title": "Defesa e hospitalidade",
+            "start": 16,
+            "end": 22,
+            "explanation": "Em Midiã, Moisés protege as filhas do sacerdote, recebe acolhimento e permanece como estrangeiro."
+          },
+          {
+            "title": "O clamor ouvido",
+            "start": 23,
+            "end": 25,
+            "explanation": "O foco retorna à comunidade oprimida; a atenção do Senhor se fundamenta na sua fidelidade aos patriarcas."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 6,
+            "insight": "A princesa reconhece a identidade hebreia do menino e ainda assim se compadece dele."
+          },
+          {
+            "verse": 12,
+            "insight": "A morte do egípcio é ocultada; o narrador não apresenta uma ordem divina para esse ato."
+          },
+          {
+            "verse": 17,
+            "insight": "A defesa das mulheres inclui uma tarefa concreta de serviço: dar água aos animais."
+          },
+          {
+            "verse": 24,
+            "insight": "A aliança dos patriarcas dá continuidade à história entre Gênesis e Êxodo."
+          }
+        ],
+        "biblical_theology": "Gênesis 15 anuncia opressão e libertação dos descendentes de Abraão; Êxodo 2 apresenta sua condição e a atenção divina. No capítulo seguinte, o clamor ouvido se liga à missão de Moisés. Hebreus 11 interpreta a proteção e a identificação com o povo pela fé. Em Cristo, a Igreja reconhece a salvação graciosa e o chamado a servir ao próximo, sem transformar cada detalhe do libertador em alegoria.",
+        "doctrines": [
+          {
+            "title": "Fidelidade da aliança",
+            "verse": 24,
+            "teaching": "Deus mantém seu compromisso com a família patriarcal e não ignora o sofrimento de seus descendentes.",
+            "limit": "A fidelidade divina não implica livramento instantâneo nem elimina a responsabilidade humana."
+          },
+          {
+            "title": "Valor da vida",
+            "verse": 6,
+            "teaching": "A compaixão pela criança exposta atravessa a divisão entre a corte egípcia e os hebreus.",
+            "limit": "Não exige repetir a estratégia materna nem expor crianças a perigo."
+          },
+          {
+            "title": "Responsabilidade humana",
+            "verse": 12,
+            "teaching": "A indignação ante a opressão não confere autoridade ilimitada para tirar uma vida; é necessário discernimento e justiça.",
+            "limit": "O texto não resolve todas as questões de defesa legítima nem autoriza vingança."
+          }
+        ],
+        "interpretive_care": "A narrativa não nomeia o faraó nem define uma cronologia arqueológica precisa. Não transforme a proteção da criança em receita de risco calculado, o homicídio em norma de resistência ou a prosperidade posterior em desculpa para o sofrimento. A atenção de Deus em 23–25 não significa que ele antes desconhecesse os fatos.",
+        "questions": [
+          "Que pessoas participam da preservação de Moisés e o que suas ações revelam sobre compaixão?",
+          "Como distinguir uma intervenção responsável contra a injustiça de uma reação movida pela vingança?",
+          "De que modo a aliança dá sentido ao clamor de Israel sem diminuir sua dor?"
+        ],
+        "exercise": "Faça duas colunas: ações humanas que preservam ou ameaçam a vida e ações de Deus explicitamente mencionadas. Escolha uma atitude de cuidado praticável e escreva uma oração por uma pessoa vulnerável.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Um casal da tribo de Levi contrai matrimônio.",
+            "interpretation": "A identificação tribal situa o futuro libertador dentro do povo submetido à opressão, e não acima dele.",
+            "limit": "Não se deduzem regras matrimoniais universais desta identificação tribal."
+          },
+          {
+            "verse": 2,
+            "observation": "A mãe esconde por três meses o filho recém-nascido.",
+            "interpretation": "A decisão familiar responde à ameaça já apresentada no capítulo anterior e reconhece o valor da vida vulnerável.",
+            "limit": "A beleza da criança não determina seu valor diante de Deus."
+          },
+          {
+            "verse": 3,
+            "observation": "A mãe prepara um cesto vedado e o coloca à margem do Nilo.",
+            "interpretation": "A iniciativa combina engenho e esperança diante de alternativas cada vez menores; o texto descreve uma medida de sobrevivência.",
+            "limit": "Não é um procedimento seguro a ser repetido na criação de filhos."
+          },
+          {
+            "verse": 4,
+            "observation": "A irmã observa de longe o destino da criança.",
+            "interpretation": "A vigilância mostra que a entrega do cesto não equivale a indiferença e prepara sua intervenção em favor do irmão.",
+            "limit": "O texto não revela todos os seus pensamentos."
+          },
+          {
+            "verse": 5,
+            "observation": "A filha do faraó vê o cesto e envia uma serva para buscá-lo.",
+            "interpretation": "A descoberta aproxima a fragilidade da criança do ambiente de poder que havia ordenado a morte dos meninos.",
+            "limit": "Não se identifica a princesa com personagem histórico específico."
+          },
+          {
+            "verse": 6,
+            "observation": "A princesa vê o choro, reconhece um hebreu e se compadece.",
+            "interpretation": "Sua resposta contrasta com a política opressora do pai, mostrando que a compaixão pode romper fronteiras sociais.",
+            "limit": "Não significa que toda a corte rejeitou o decreto."
+          },
+          {
+            "verse": 7,
+            "observation": "A irmã propõe buscar uma ama hebreia.",
+            "interpretation": "Sua palavra respeitosa e oportuna abre uma possibilidade concreta de cuidado para o bebê naquela situação.",
+            "limit": "Não presume que toda negociação com autoridades produza resultado favorável."
+          },
+          {
+            "verse": 8,
+            "observation": "A princesa autoriza a proposta e a irmã chama a mãe.",
+            "interpretation": "A ação permite que a própria família volte a participar do cuidado da criança ameaçada, de modo inesperado.",
+            "limit": "Não se descreve toda a conversa entre mãe e filha."
+          },
+          {
+            "verse": 9,
+            "observation": "A princesa oferece pagamento para que a mulher crie o bebê.",
+            "interpretation": "O sustento concedido pela corte favorece a preservação do filho; a proteção recebe também uma dimensão material.",
+            "limit": "Não transforma providência em promessa de ganho financeiro."
+          },
+          {
+            "verse": 10,
+            "observation": "A criança cresce, é adotada e recebe o nome Moisés.",
+            "interpretation": "A explicação do nome guarda a memória da retirada das águas e distingue a origem hebreia da nova posição na corte.",
+            "limit": "A narrativa não determina uma etimologia única para o nome."
+          },
+          {
+            "verse": 11,
+            "observation": "Moisés adulto vê o sofrimento hebreu e um egípcio espancar um deles.",
+            "interpretation": "A identificação com seus irmãos aproxima o homem criado na corte das consequências concretas da escravidão.",
+            "limit": "Não estabelece que sua posição já fosse uma comissão divina."
+          },
+          {
+            "verse": 12,
+            "observation": "Moisés mata o agressor e esconde o corpo na areia.",
+            "interpretation": "A reação fatal resulta de uma iniciativa humana; o ocultamento marca a gravidade do acontecimento sem uma ordem divina registrada.",
+            "limit": "Não legitima homicídio, vingança ou ocultação de crime."
+          },
+          {
+            "verse": 13,
+            "observation": "No outro dia Moisés interpela o responsável por uma briga entre hebreus.",
+            "interpretation": "A fraternidade invocada por Moisés mostra que a violência também fere a própria comunidade oprimida.",
+            "limit": "Não pressupõe que o opressor e a vítima tenham culpa igual."
+          },
+          {
+            "verse": 14,
+            "observation": "O homem questiona a autoridade de Moisés, que teme a descoberta.",
+            "interpretation": "O passado violento compromete a intervenção e expõe que sua liderança não foi reconhecida naquele momento.",
+            "limit": "Não autoriza rejeitar toda mediação por erros passados."
+          },
+          {
+            "verse": 15,
+            "observation": "Moisés foge da sentença do faraó e chega a Midiã.",
+            "interpretation": "A fuga o retira do centro do poder egípcio e abre outro período de sua trajetória antes do chamado divino.",
+            "limit": "Não fixa a rota ou a identidade histórica do rei."
+          },
+          {
+            "verse": 16,
+            "observation": "Sete filhas do sacerdote de Midiã tiram água para os rebanhos.",
+            "interpretation": "O cotidiano de trabalho das mulheres prepara a próxima cena de injustiça e de encontro com o estrangeiro.",
+            "limit": "Não permite definir funções sociais de todas as mulheres."
+          },
+          {
+            "verse": 17,
+            "observation": "Pastores expulsam as moças e Moisés as defende, dando água aos animais.",
+            "interpretation": "A proteção se expressa agora também por serviço concreto, em contraste com o desfecho fatal da cena no Egito.",
+            "limit": "O texto não detalha o modo da defesa nem manda imitar confronto arriscado."
+          },
+          {
+            "verse": 18,
+            "observation": "Reuel pergunta por que suas filhas chegaram cedo.",
+            "interpretation": "A pergunta revela uma mudança na rotina delas e permite relatar o auxílio que receberam junto ao poço.",
+            "limit": "A nota ONBV registra que Reuel também é chamado Jetro."
+          },
+          {
+            "verse": 19,
+            "observation": "As mulheres descrevem Moisés como egípcio e relatam sua ajuda.",
+            "interpretation": "A percepção das mulheres distingue a maneira como ele era visto de sua origem hebreia e confirma o serviço prestado.",
+            "limit": "Não comprova que Moisés tenha abandonado sua identidade."
+          },
+          {
+            "verse": 20,
+            "observation": "O pai pergunta por Moisés e pede que o convidem para jantar.",
+            "interpretation": "Reuel responde ao benefício recebido com hospitalidade e oferece ao fugitivo um lugar de convivência.",
+            "limit": "Não torna hospitalidade obrigação sem cuidado com segurança."
+          },
+          {
+            "verse": 21,
+            "observation": "Moisés aceita morar com Reuel e se casa com Zípora.",
+            "interpretation": "A vida em Midiã assume caráter familiar, mostrando uma etapa da história anterior à missão de libertação.",
+            "limit": "O relato não estabelece norma sobre a escolha de cônjuge por terceiros."
+          },
+          {
+            "verse": 22,
+            "observation": "O filho recebe o nome Gérson, associado à condição de estrangeiro do pai.",
+            "interpretation": "Moisés não apaga sua experiência de deslocamento; o nome retém a memória de viver fora de sua terra.",
+            "limit": "Não afirma que toda migração seja permanente."
+          },
+          {
+            "verse": 23,
+            "observation": "Morre o rei do Egito e os israelitas gemem sob a escravidão.",
+            "interpretation": "A mudança de governante não encerra a opressão; a voz da comunidade volta ao centro do relato.",
+            "limit": "A oração não implica culpa de quem continua a sofrer."
+          },
+          {
+            "verse": 24,
+            "observation": "Deus ouve o gemido e atenta para a aliança patriarcal.",
+            "interpretation": "O clamor se insere na história do compromisso divino com Abraão, Isaque e Jacó, preparando a libertação.",
+            "limit": "Não significa que Deus tenha esquecido a promessa."
+          },
+          {
+            "verse": 25,
+            "observation": "Deus dá atenção ao sofrimento dos israelitas.",
+            "interpretation": "O fechamento do capítulo coloca a iniciativa seguinte sob o olhar misericordioso e fiel de Deus.",
+            "limit": "Não oferece prazo individual para a resolução de toda dor."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 28,
+    "study": {
+      "literary_context": {
+        "author": "O título não numerado atribui o salmo a Davi; o poema não identifica sua ocasião precisa.",
+        "audience": "O clamor de um adorador de Israel se amplia em intercessão coletiva pelo povo da aliança.",
+        "genre": "Salmo de súplica individual e gratidão comunitária.",
+        "setting": "O salmista volta-se ao Lugar Santíssimo, em contexto de culto israelita, diante da falsidade dos malfeitores. Não é possível fixar o episódio histórico apenas pelo poema."
+      },
+      "exegesis": {
+        "structure": "1–2: Clamor ao Senhor; 3–5: Pedido de justiça; 6–7: Gratidão pelo auxílio; 8–9: Intercessão pelo povo",
+        "terms": [
+          {
+            "term": "Rocha",
+            "explanation": "Metáfora da firmeza e segurança do Senhor diante da sensação de desamparo."
+          },
+          {
+            "term": "Retribuição",
+            "explanation": "Pedido de que o próprio Deus julgue atos injustos de maneira correspondente à responsabilidade dos agentes."
+          },
+          {
+            "term": "Escolhido",
+            "explanation": "A nota da ONBV oferece a alternativa ungido; a imagem remete à pessoa separada por Deus, provavelmente o rei no horizonte do poema."
+          },
+          {
+            "term": "Pastor",
+            "explanation": "Imagem do cuidado constante do Senhor, que protege e conduz seu povo."
+          }
+        ]
+      },
+      "theology": "O Senhor ouve o clamor e exerce justiça. Sua fidelidade fundamenta a súplica honesta, a alegria da gratidão e a intercessão. O discípulo de Cristo entrega a vingança a Deus e continua chamado à paz, à não retaliação e ao auxílio ao próximo; pode procurar proteção e justiça diante de violência real.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 34,
+          "start": 13,
+          "end": 19,
+          "explanation": "O salmo contrapõe falsidade e paz verdadeira, afirmando a atenção de Deus ao clamor e sua oposição ao mal."
+        },
+        {
+          "book_id": 19,
+          "chapter": 23,
+          "start": 1,
+          "end": 6,
+          "explanation": "A imagem pastoral descreve direção e presença divina inclusive na proximidade da morte."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "Paulo orienta a deixar a retribuição com Deus e responder ao mal mediante o bem."
+        },
+        {
+          "book_id": 60,
+          "chapter": 5,
+          "start": 6,
+          "end": 10,
+          "explanation": "Pedro une a entrega das ansiedades a Deus, a vigilância e a esperança em meio ao sofrimento."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para aprofundar o contexto do texto e suas imagens no ambiente bíblico."
+        }
+      ],
+      "reflection": "Deus recebe a oração em tempos de aparente silêncio. A gratidão não precisa apagar a memória do sofrimento nem o compromisso de ajudar outros.",
+      "tension": "O adorador que deseja não perecer junto aos perversos também pede julgamento dos atos deles; a oração passa do medo à confiança sem tornar o orante executor do juízo.",
+      "learning": "A fé pode nomear injustiças, clamar pela resposta divina e transformar o socorro recebido em intercessão por toda a comunidade.",
+      "applications": [
+        "Apresente ao Senhor a situação que parece sem resposta e procure auxílio seguro se estiver ameaçado.",
+        "Troque uma reação de vingança por um pedido de justiça acompanhado de uma ação honesta.",
+        "Agradeça pelo auxílio recebido e interceda concretamente por alguém vulnerável."
+      ],
+      "prayer": "Senhor, nossa Rocha, ouve nosso clamor. Guarda-nos da falsidade e da vingança, ensina-nos o caminho da justiça e do cuidado com os outros. Recebe nossa gratidão e pastoreia teu povo. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:28",
+        "edition": "ONBV",
+        "thesis": "Do clamor pelo socorro e pela justiça nasce uma confiança que se torna louvor e intercessão pelo povo.",
+        "summary": "O salmista chama ao Senhor, com temor de perecer se não obtiver resposta. Pede que os malfeitores não determinem seu destino, denuncia a paz fingida e entrega sua retribuição a Deus. A oração muda de tom quando reconhece a resposta divina. O adorador celebra a ajuda recebida e amplia sua súplica: o Senhor deve sustentar todo o povo como pastor.",
+        "reading_method": "Leia os versos 1–5 como súplica e os versos 6–7 como gratidão e 8–9 como ampliação comunitária e intercessão. Identifique a passagem do eu individual ao povo e quem recebe o pedido de julgamento.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 2,
+            "title": "Clamor ao Senhor",
+            "explanation": "A ameaça leva o adorador a pedir atenção e socorro voltando-se, em oração, ao santuário."
+          },
+          {
+            "start": 3,
+            "end": 5,
+            "title": "Pedido de justiça",
+            "explanation": "O salmista denuncia a duplicidade dos malfeitores e pede que o próprio Deus lhes retribua conforme os atos."
+          },
+          {
+            "start": 6,
+            "end": 7,
+            "title": "Gratidão pelo auxílio",
+            "explanation": "A confiança antes expressa na súplica dá lugar ao louvor pela ajuda que o adorador reconhece ter recebido."
+          },
+          {
+            "start": 8,
+            "end": 9,
+            "title": "Intercessão pelo povo",
+            "explanation": "A experiência individual se amplia para o escolhido e toda a comunidade, sob a imagem do pastoreio divino."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "O silêncio temido expressa a vulnerabilidade do orante, não sua descrença definitiva."
+          },
+          {
+            "verse": 3,
+            "insight": "A fala pacífica pode esconder ódio: a conduta precisa ser avaliada para além do discurso."
+          },
+          {
+            "verse": 7,
+            "insight": "A alegria e o cântico respondem ao amparo reconhecido, não são condições para merecer socorro."
+          },
+          {
+            "verse": 9,
+            "insight": "A última oração deixa de focalizar somente o indivíduo e pede salvação para o povo."
+          }
+        ],
+        "biblical_theology": "A justiça da aliança pertence ao Senhor. A esperança de seu cuidado pastoral percorre as Escrituras e encontra continuidade em Cristo, o Supremo Pastor. A resposta cristã ao mal não é negar a injustiça: é buscar o bem, proteger o vulnerável e confiar ao Juiz divino a retribuição última.",
+        "doctrines": [
+          {
+            "title": "Justiça divina",
+            "verse": 4,
+            "teaching": "O orante apela ao Senhor para que os atos sejam julgados de acordo com sua realidade moral.",
+            "limit": "Não atribui ao fiel a prerrogativa de executar vingança pessoal."
+          },
+          {
+            "title": "Oração e confiança",
+            "verse": 7,
+            "teaching": "O salmista recebe ajuda de Deus, cuja presença fundamenta a confiança e a expressão de gratidão.",
+            "limit": "Não garante ausência de perigo nem exige alegria artificial de quem sofre."
+          },
+          {
+            "title": "Cuidado comunitário",
+            "verse": 9,
+            "teaching": "O Deus que socorre o indivíduo é invocado como pastor de todo seu povo.",
+            "limit": "A imagem não autoriza líderes a reivindicarem domínio sobre o rebanho."
+          }
+        ],
+        "interpretive_care": "Não transforme a oração imprecatória em licença para atacar pessoas. Distinga o pedido de juízo do dever cristão de não retaliar. O salmista reconhece socorro, mas seu testemunho não é uma promessa individual de imunidade a toda tragédia.",
+        "questions": [
+          "De que maneira o clamor inicial revela confiança em meio ao temor?",
+          "Como pedir justiça sem entregar-se ao desejo de vingança?",
+          "Como o socorro recebido pode motivar cuidado concreto pela comunidade?"
+        ],
+        "exercise": "Escreva uma oração em três partes: um clamor, um agradecimento sincero e uma intercessão por quem enfrenta injustiça. Identifique um gesto de auxílio possível.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O orante chama o Senhor de Rocha e implora que não permaneça em silêncio.",
+            "interpretation": "O contraste entre a firmeza de Deus e o risco de perecer expõe uma dependência profunda: a oração não se envergonha da necessidade.",
+            "limit": "Não atribua desprezo de Deus a todo silêncio percebido."
+          },
+          {
+            "verse": 2,
+            "observation": "O salmista ergue as mãos em direção ao Lugar Santíssimo.",
+            "interpretation": "O gesto corporal e a direção cultual expressam esperança no Deus da aliança, a quem pede atenção.",
+            "limit": "Não torne a postura física requisito para receber resposta."
+          },
+          {
+            "verse": 3,
+            "observation": "O orante pede não compartilhar o destino dos malfeitores de palavras pacíficas e coração odioso.",
+            "interpretation": "A crítica reconhece que o mal pode ocultar-se sob relações aparentemente amigáveis e chama o leitor à sinceridade.",
+            "limit": "Não presume falsidade de toda palavra de paz."
+          },
+          {
+            "verse": 4,
+            "observation": "O salmista pede ao Senhor retribuição conforme as ações dos perversos.",
+            "interpretation": "O pedido entrega ao Juiz divino o desfecho moral da injustiça e reconhece a responsabilidade humana.",
+            "limit": "Não é autorização para executar represálias pessoais."
+          },
+          {
+            "verse": 5,
+            "observation": "Os perversos desprezam os feitos e a criação do Senhor e o poema anuncia seu juízo.",
+            "interpretation": "A despreocupação com a ação divina acompanha a maldade denunciada; o juízo afirma que Deus não é indiferente a ela.",
+            "limit": "Não identifique automaticamente uma calamidade como castigo divino."
+          },
+          {
+            "verse": 6,
+            "observation": "O salmista celebra o Senhor por ter ouvido seu pedido de ajuda.",
+            "interpretation": "A súplica se transforma em gratidão pelo socorro reconhecido, sem informar os mecanismos nem o momento preciso da resposta.",
+            "limit": "Não imponha ao sofredor um prazo para receber auxílio."
+          },
+          {
+            "verse": 7,
+            "observation": "O Senhor é força e escudo; a confiança e a ajuda dão lugar à alegria e ao cântico.",
+            "interpretation": "O louvor nasce da segurança encontrada em Deus, reconhecendo nele a fonte do amparo, não a autonomia do adorador.",
+            "limit": "A imagem do escudo não promete invulnerabilidade física."
+          },
+          {
+            "verse": 8,
+            "observation": "A proteção divina envolve o povo e seu escolhido; a nota admite ungido.",
+            "interpretation": "O poema amplia o horizonte da experiência pessoal para a segurança de Israel e daquele que Deus separou, possivelmente o rei.",
+            "limit": "Não identifique qualquer líder contemporâneo como ungido intocável."
+          },
+          {
+            "verse": 9,
+            "observation": "A súplica final pede salvação, bênção, pastoreio e exaltação do povo.",
+            "interpretation": "A oração agradecida se torna intercessão coletiva; a imagem do pastor evoca o cuidado duradouro do Deus a quem o povo pertence.",
+            "limit": "Não reduza a bênção a riqueza ou poder político."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 40,
+    "chapter_number": 7,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente associado a Mateus; o capítulo registra a conclusão do discurso de Jesus.",
+        "audience": "Os discípulos ouvem o ensino de Jesus, e a multidão aparece admirada ao final do discurso.",
+        "genre": "Discurso didático com máximas, advertências e parábola.",
+        "setting": "O terceiro capítulo do Sermão do Monte reúne orientações relacionais, oração e escolhas diante do Reino. O contexto imediato é Mateus 5–6, sobretudo a justiça do Reino e a oração ao Pai."
+      },
+      "exegesis": {
+        "structure": "1–5: Autocorreção antes da correção; 6–6: Discernimento prudente; 7–11: Confiança na bondade do Pai; 12–12: Amor em ação; 13–14: Dois caminhos; 15–20: Discernir pelos frutos; 21–23: Profissão e realidade; 24–27: Dois fundamentos; 28–29: Autoridade de Jesus",
+        "terms": [
+          {
+            "term": "Julgar",
+            "explanation": "A nota ONBV apresenta condenar como alternativa; a condenação hipócrita é confrontada, sem abolir o discernimento."
+          },
+          {
+            "term": "Porta estreita",
+            "explanation": "Imagem de escolhas e destinos contrastantes, convocando à resposta ao chamado do Reino."
+          },
+          {
+            "term": "Frutos",
+            "explanation": "Metáfora da conduta que torna perceptível a qualidade da vida e da mensagem."
+          },
+          {
+            "term": "Rocha",
+            "explanation": "Fundamento firme da pessoa que ouve e pratica as palavras de Jesus."
+          }
+        ]
+      },
+      "theology": "A graça de Deus não legitima a hipocrisia nem a negligência. Jesus revela a bondade do Pai, convida a pedir com confiança e chama a uma resposta concreta ao Reino. A fé salvadora não se reduz a palavras nem a poderes alegados; ela se manifesta na obediência, capacitada pela graça, sem transformar as obras em preço da salvação.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 19,
+          "start": 15,
+          "end": 18,
+          "explanation": "A Lei une julgamento justo, repreensão franca, renúncia à vingança e amor ao próximo."
+        },
+        {
+          "book_id": 20,
+          "chapter": 3,
+          "start": 5,
+          "end": 8,
+          "explanation": "Provérbios contrapõe confiança no Senhor e autossuficiência, incentivando a sabedoria humilde."
+        },
+        {
+          "book_id": 42,
+          "chapter": 6,
+          "start": 41,
+          "end": 45,
+          "explanation": "O discurso paralelo de Lucas reúne as imagens da viga e do fruto, ligando a correção à integridade do coração."
+        },
+        {
+          "book_id": 40,
+          "chapter": 6,
+          "start": 9,
+          "end": 13,
+          "explanation": "A oração ensinada por Jesus contextualiza os pedidos pela vontade do Pai, sustento, perdão e proteção."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada diretamente: comentário histórico-cultural IVP para aprofundar o contexto do texto e suas imagens no ambiente bíblico."
+        }
+      ],
+      "reflection": "A pergunta decisiva não é apenas quanto conhecemos da palavra de Jesus, mas que mudança ela produz em nossa maneira de tratar a Deus e ao próximo.",
+      "tension": "Jesus proíbe a condenação hipócrita e exige discernimento; convida à oração confiante e, ao mesmo tempo, adverte sobre o perigo de uma profissão religiosa sem obediência.",
+      "learning": "O discípulo aprende a examinar-se, pedir ao Pai, praticar o amor e construir decisões sobre a palavra de Jesus.",
+      "applications": [
+        "Antes de aconselhar alguém, examine se você precisa corrigir atitude semelhante em si e converse com respeito.",
+        "Ore por uma necessidade à luz da vontade do Pai, sem transformar o pedido em exigência de resultado.",
+        "Escolha uma orientação de Jesus neste capítulo e transforme-a em uma prática verificável nesta semana."
+      ],
+      "prayer": "Pai, dá-nos humildade para reconhecer nossas faltas, sabedoria para discernir o mal e confiança para pedir o que é bom. Ensina-nos a praticar a palavra de Jesus e a seguir seu caminho com amor e fidelidade. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "40:7",
+        "edition": "ONBV",
+        "thesis": "Jesus conclui o Sermão do Monte chamando a uma fé humilde, confiante no Pai e demonstrada na prática de sua palavra.",
+        "summary": "O discurso inicia com condenação hipócrita e autocorreção, sem dispensar discernimento prudente. Jesus encoraja a oração pela bondade do Pai e resume a responsabilidade moral no trato com o próximo. A conclusão contrapõe dois caminhos, adverte contra falsos profetas e declara insuficiente a profissão religiosa desacompanhada da vontade do Pai. A parábola das duas casas coloca a obediência como resposta decisiva ao ensino; a multidão reconhece sua autoridade.",
+        "reading_method": "Observe os contrastes: cisco e tábua, pão e pedra, caminhos, frutos e fundamentos. Leia a advertência final junto com o convite anterior à confiança no Pai, sem separar graça e resposta.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 5,
+            "title": "Autocorreção antes da correção",
+            "explanation": "A medida aplicada ao próximo e a imagem dos olhos denunciam a hipocrisia e preparam uma correção humilde."
+          },
+          {
+            "start": 6,
+            "end": 6,
+            "title": "Discernimento prudente",
+            "explanation": "As imagens de animais e objetos preciosos advertem contra a exposição imprudente do sagrado."
+          },
+          {
+            "start": 7,
+            "end": 11,
+            "title": "Confiança na bondade do Pai",
+            "explanation": "Pedir, procurar e bater expressam dependência, sustentada pela bondade do Pai maior que a humana."
+          },
+          {
+            "start": 12,
+            "end": 12,
+            "title": "Amor em ação",
+            "explanation": "A regra de reciprocidade ativa sintetiza a direção moral da Lei e dos Profetas no trato com o próximo."
+          },
+          {
+            "start": 13,
+            "end": 14,
+            "title": "Dois caminhos",
+            "explanation": "A escolha da porta e do caminho tem consequências decisivas e requer resposta pessoal à vida do Reino."
+          },
+          {
+            "start": 15,
+            "end": 20,
+            "title": "Discernir pelos frutos",
+            "explanation": "A aparência dos falsos profetas deve ser confrontada com os frutos efetivos de sua conduta."
+          },
+          {
+            "start": 21,
+            "end": 23,
+            "title": "Profissão e realidade",
+            "explanation": "Jesus anuncia o juízo e rejeita a religiosidade que alega feitos extraordinários mas vive em iniquidade."
+          },
+          {
+            "start": 24,
+            "end": 27,
+            "title": "Dois fundamentos",
+            "explanation": "As duas casas recebem a tempestade, mas a obediência às palavras de Jesus distingue a construção sábia da insensata."
+          },
+          {
+            "start": 28,
+            "end": 29,
+            "title": "Autoridade de Jesus",
+            "explanation": "A reação da multidão realça a singular autoridade de Jesus ao concluir o ensino."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 5,
+            "insight": "O objetivo da autocorreção é enxergar melhor para ajudar o irmão; não abandonar todo discernimento."
+          },
+          {
+            "verse": 11,
+            "insight": "A promessa de resposta está ligada ao caráter do Pai e às coisas boas, não ao poder do pedido."
+          },
+          {
+            "verse": 20,
+            "insight": "A avaliação pelos frutos confronta a aparência com a conduta observável."
+          },
+          {
+            "verse": 24,
+            "insight": "A casa firme representa quem escuta e pratica, não somente quem conhece as palavras."
+          }
+        ],
+        "biblical_theology": "O Reino anunciado por Jesus demanda uma justiça coerente com a vontade do Pai. A Lei e os Profetas apontam para o amor concreto, e Jesus ensina com autoridade singular. A resposta de fé à graça produz frutos de santificação e perseverança, enquanto o juízo pertence a Cristo. Carismas e obras extraordinárias não substituem comunhão com o Senhor.",
+        "doctrines": [
+          {
+            "title": "Oração filial",
+            "verse": 11,
+            "teaching": "A bondade do Pai é a razão da liberdade dos discípulos de se aproximarem e pedirem.",
+            "limit": "Não estabelece garantia de riqueza, cura imediata ou realização de todo desejo."
+          },
+          {
+            "title": "Discernimento e santificação",
+            "verse": 20,
+            "teaching": "O caráter e a prática tornam perceptíveis os frutos da vida, convidando a comunidade à avaliação responsável.",
+            "limit": "Não autoriza taxar pessoas de irrecuperáveis ou condenar por mera aparência."
+          },
+          {
+            "title": "Obediência e fé",
+            "verse": 24,
+            "teaching": "O discípulo prudente corresponde ao ensino do Senhor de modo efetivo, como fruto da fé que recebe sua graça.",
+            "limit": "A prática não compra salvação; o sofrimento não comprova falta de fé."
+          }
+        ],
+        "interpretive_care": "Leia o julgar dos versos 1–5 em conjunto com discernimento de falsos profetas nos versos 15–20. Não use o verso 6 para desprezar grupos humanos, nem os versos 7–11 como fórmula de prosperidade. A parábola não autoriza culpar vítimas de desastres.",
+        "questions": [
+          "Como a autocorreção modifica a maneira de ajudar o próximo?",
+          "De que forma a bondade do Pai orienta nossos pedidos?",
+          "Que fruto ou decisão concreta mostrará que ouvimos e praticamos Jesus?"
+        ],
+        "exercise": "Leia novamente os versos 12 e 24. Escolha uma relação ou decisão de sua rotina e escreva um gesto específico de amor obediente, com prazo e modo de avaliar sua execução.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus ordena não julgar e associa essa postura à resposta recebida.",
+            "interpretation": "A nota da ONBV permite compreender o verbo no sentido de condenar; o discípulo não assume o lugar de juiz moral soberano.",
+            "limit": "Não impede apuração justa ou proteção contra abusos."
+          },
+          {
+            "verse": 2,
+            "observation": "A medida com que alguém julga será aplicada a essa pessoa.",
+            "interpretation": "A advertência denuncia a incoerência de exigir do próximo aquilo que o próprio acusador não aceita para si.",
+            "limit": "Não é uma fórmula matemática de acontecimentos futuros."
+          },
+          {
+            "verse": 3,
+            "observation": "Jesus contrasta o cisco no irmão com a tábua no próprio olho.",
+            "interpretation": "A comparação desproporcional torna visível o defeito de uma consciência mais atenta à falha alheia que à própria.",
+            "limit": "Não afirma que toda queixa contra o próximo seja falsa."
+          },
+          {
+            "verse": 4,
+            "observation": "Quem pretende corrigir o irmão tenta retirar o cisco enquanto sua própria visão está obstruída.",
+            "interpretation": "A pretensão de ajudar é desmascarada quando o próprio reformador recusa a verdade sobre si.",
+            "limit": "Não exige perfeição absoluta para prestar ajuda."
+          },
+          {
+            "verse": 5,
+            "observation": "Jesus ordena retirar primeiro a tábua para enxergar e ajudar o irmão.",
+            "interpretation": "O arrependimento pessoal orienta a correção fraterna e abre espaço para uma postura mais lúcida e misericordiosa.",
+            "limit": "Não elimina a responsabilidade de corrigir o mal."
+          },
+          {
+            "verse": 6,
+            "observation": "As imagens de cães e porcos mostram perigo e desprezo pelo que é sagrado.",
+            "interpretation": "Jesus pede discernimento ao oferecer realidades preciosas em ambientes hostis, sem transformar sinceridade em imprudência.",
+            "limit": "Não identifica povos ou classes humanas com animais."
+          },
+          {
+            "verse": 7,
+            "observation": "Três imperativos convidam a pedir, buscar e bater.",
+            "interpretation": "O discípulo é chamado a uma relação ativa de dependência, não a confiar apenas em seus recursos ou méritos.",
+            "limit": "Não transforma oração em técnica de controle divino."
+          },
+          {
+            "verse": 8,
+            "observation": "As promessas retomam os três gestos de pedir, buscar e bater.",
+            "interpretation": "A repetição reforça o encorajamento a aproximar-se de Deus, cujo caráter esclarece a natureza do que se recebe.",
+            "limit": "Não garante todo desejo em sua forma e prazo."
+          },
+          {
+            "verse": 9,
+            "observation": "Jesus contrapõe o pão solicitado pelo filho à pedra.",
+            "interpretation": "Uma necessidade básica serve de analogia à disposição paterna de responder com algo benéfico, não cruel.",
+            "limit": "Não idealiza todos os pais terrenos."
+          },
+          {
+            "verse": 10,
+            "observation": "O peixe pedido contrasta com uma serpente perigosa.",
+            "interpretation": "A figura reforça que uma resposta verdadeiramente boa não se confunde com oferecer perigo a quem confia.",
+            "limit": "Não torna toda adversidade sinal de abandono divino."
+          },
+          {
+            "verse": 11,
+            "observation": "Jesus compara pais humanos pecadores ao Pai celestial que oferece coisas boas.",
+            "interpretation": "A argumentação do menor ao maior fundamenta a confiança na bondade divina, não na suposta capacidade moral de quem pede.",
+            "limit": "Não promete que a bondade se manifeste como riqueza."
+          },
+          {
+            "verse": 12,
+            "observation": "A ação desejada do outro torna-se critério para agir em seu favor.",
+            "interpretation": "O princípio é positivo: iniciativa de amor e consideração resume a orientação moral da Lei e dos Profetas.",
+            "limit": "Não reduz toda moral a preferências individuais."
+          },
+          {
+            "verse": 13,
+            "observation": "Jesus contrapõe a entrada estreita ao caminho amplo da perdição.",
+            "interpretation": "A imagem apresenta uma alternativa decisiva: a popularidade de um caminho não garante seu destino nem sua fidelidade.",
+            "limit": "Não autoriza calcular quantos serão salvos."
+          },
+          {
+            "verse": 14,
+            "observation": "O caminho que conduz à vida é apertado e poucos o encontram.",
+            "interpretation": "A dificuldade do caminho desautoriza uma concepção de discipulado que evita qualquer custo ou compromisso com Jesus.",
+            "limit": "Não transforma sofrimento voluntário em preço da salvação."
+          },
+          {
+            "verse": 15,
+            "observation": "Falsos profetas aparecem como ovelhas, mas são comparados a lobos devoradores.",
+            "interpretation": "O contraste entre aparência inofensiva e ação predatória exige atenção à conduta e ao efeito da liderança religiosa.",
+            "limit": "Não justifica suspeita indiscriminada de todo líder."
+          },
+          {
+            "verse": 16,
+            "observation": "Jesus usa frutos e plantas diferentes como sinais de identificação.",
+            "interpretation": "O comportamento permite verificar a coerência entre mensagem e vida, para além da imagem construída pelos falsos profetas.",
+            "limit": "Não basta um gesto isolado para julgar toda pessoa."
+          },
+          {
+            "verse": 17,
+            "observation": "A qualidade das árvores frutíferas é reconhecida pelo que produzem.",
+            "interpretation": "O fruto torna visível uma qualidade que a aparência externa, por si só, pode ocultar.",
+            "limit": "Não confunda fruto espiritual com êxito comercial."
+          },
+          {
+            "verse": 18,
+            "observation": "Árvore boa e árvore persistentemente ruim dão frutos de qualidades opostas.",
+            "interpretation": "A imagem ressalta a relação entre caráter e prática; persistir em maus frutos contradiz a profissão de bondade.",
+            "limit": "Não nega arrependimento ou transformação pela graça."
+          },
+          {
+            "verse": 19,
+            "observation": "As árvores de frutos impróprios são cortadas e lançadas ao fogo.",
+            "interpretation": "A advertência torna grave a responsabilidade do falso profeta, apontando ao juízo que põe fim ao mal.",
+            "limit": "Não autoriza violência contra pessoas."
+          },
+          {
+            "verse": 20,
+            "observation": "O ensinamento conclui que árvore ou pessoa se identifica pelos frutos.",
+            "interpretation": "A repetição fixa o critério de discernimento: a coerência do agir deve pesar mais que o discurso sedutor.",
+            "limit": "Não reivindique conhecer perfeitamente o coração alheio."
+          },
+          {
+            "verse": 21,
+            "observation": "Chamar Jesus de Senhor não basta; importa fazer a vontade do Pai.",
+            "interpretation": "A profissão verbal precisa corresponder à fé vivida; a obediência é resposta à graça e não simples retórica religiosa.",
+            "limit": "Não ensina a comprar salvação com obras."
+          },
+          {
+            "verse": 22,
+            "observation": "No juízo, muitos alegarão profecias, expulsões de demônios e milagres em seu nome.",
+            "interpretation": "As realizações alegadas não constituem garantia de comunhão com Cristo nem prova suficiente de autenticidade espiritual.",
+            "limit": "Não conclui que todo dom espiritual seja falso."
+          },
+          {
+            "verse": 23,
+            "observation": "Jesus rejeita os que reivindicam seus feitos mas praticam obras más.",
+            "interpretation": "A sentença revela a autoridade judicial de Cristo e a seriedade da ruptura entre confissão exterior e realidade moral.",
+            "limit": "Não autoriza declarar o destino eterno de indivíduos atuais."
+          },
+          {
+            "verse": 24,
+            "observation": "O ouvinte que pratica é comparado ao construtor sobre a rocha.",
+            "interpretation": "O fundamento firme está ligado à resposta concreta à palavra de Jesus; ouvir sem praticar não corresponde à sabedoria do Reino.",
+            "limit": "Não reduz a fé a uma lista externa de tarefas."
+          },
+          {
+            "verse": 25,
+            "observation": "Chuva, enchente e vento atingem a casa firme sem derrubá-la.",
+            "interpretation": "A tempestade vem também sobre a casa bem fundada; a imagem mostra firmeza em meio à prova.",
+            "limit": "Não promete imunidade contra perdas ou desastres."
+          },
+          {
+            "verse": 26,
+            "observation": "Quem ouve sem obedecer é comparado ao construtor sobre a areia.",
+            "interpretation": "A ausência de prática torna a escuta insuficiente: proximidade com o ensino não é o mesmo que entregar-se a ele.",
+            "limit": "Não confunda uma falha isolada com rejeição definitiva."
+          },
+          {
+            "verse": 27,
+            "observation": "As tempestades derrubam a casa sobre a areia com grande estrondo.",
+            "interpretation": "O desmoronamento dá peso ao contraste anterior e adverte sobre consequências de uma vida sem o fundamento das palavras de Jesus.",
+            "limit": "Não use tragédias materiais como prova automática de culpa."
+          },
+          {
+            "verse": 28,
+            "observation": "A multidão fica admirada com o ensino de Jesus.",
+            "interpretation": "A narrativa destaca o impacto público do sermão, mas a admiração ainda precisa corresponder à prática pedida no discurso.",
+            "limit": "Não pressupõe que todos os ouvintes tenham crido."
+          },
+          {
+            "verse": 29,
+            "observation": "A autoridade de Jesus distingue seu ensino do ensino dos mestres da lei.",
+            "interpretation": "Mateus encerra a unidade realçando a autoridade singular de Jesus, que convoca pessoalmente à obediência à sua palavra.",
+            "limit": "Não legitima desprezo aos judeus ou às suas tradições."
+          }
+        ]
+      }
+    }
+  }
+]

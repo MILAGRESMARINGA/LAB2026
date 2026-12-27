@@ -1,0 +1,1550 @@
+[
+  {
+    "book_id": 3,
+    "chapter_number": 15,
+    "study": {
+      "literary_context": {
+        "author": "Levítico integra o Pentateuco, tradicionalmente associado a Moisés. Neste capítulo a instrução é dirigida a Moisés e Arão.",
+        "audience": "Israel, comunidade da aliança reunida em torno do Tabernáculo, incluindo as famílias e os sacerdotes responsáveis pelo culto.",
+        "genre": "Legislação cultual em casos paralelos, com regras sobre fluxos corporais, objetos, contato, prazos e purificação.",
+        "setting": "Depois das normas relativas à pele, às roupas e às casas, o texto volta-se aos fluxos corporais e prepara a atenção à purificação do santuário em Levítico 16."
+      },
+      "exegesis": {
+        "structure": "1–15: corrimento masculino e purificação; 16–18: emissão seminal e relações sexuais; 19–24: menstruação; 25–30: hemorragia prolongada e purificação; 31–33: finalidade e recapitulação.",
+        "terms": [
+          {
+            "term": "Impureza ritual",
+            "explanation": "Condição temporária definida na aliança de Israel quanto ao culto e à presença do santuário; o próprio capítulo inclui situações corporais ordinárias, sem atribuir culpa moral a elas."
+          },
+          {
+            "term": "Fluxo",
+            "explanation": "A ONBV usa corrimento, menstruação e hemorragia, com notas nos versos 19 e 33; as categorias antigas não permitem identificar uma causa clínica específica."
+          },
+          {
+            "term": "Purificação",
+            "explanation": "Processo de retorno à condição cultual requerida, com prazos, lavagem e, em determinados casos, ofertas perante o Senhor."
+          },
+          {
+            "term": "Até a tarde",
+            "explanation": "Prazo que limita diversas condições decorrentes do contato ou das emissões, diferindo dos sete dias em outros casos."
+          }
+        ]
+      },
+      "theology": "A presença santa do Senhor no meio de Israel determina o propósito declarado no verso 31. As regras reconhecem a realidade corporal e delimitam condições cultuais temporárias de homens e mulheres. A existência de uma oferta pelo pecado nos casos de fluxo prolongado não autoriza atribuir pecado pessoal à condição física. Na leitura cristã, Jesus acolhe uma mulher com hemorragia prolongada em Marcos 5; Hebreus 10 relaciona o acesso a Deus à obra de Cristo e conclama à perseverança comunitária. Na perspectiva pentecostal arminiana, é a graça divina que antecede a resposta de fé, e o Espírito Santo santifica a conduta; a integridade sexual e o cuidado do próximo não se confundem com condenação de processos corporais naturais. A igreja não deve usar essas normas para impedir a participação de mulheres menstruadas ou pessoas doentes.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 12,
+          "start": 6,
+          "end": 8,
+          "explanation": "O término do período de purificação pós-parto também inclui ofertas na entrada do santuário, com provisão acessível quanto aos recursos."
+        },
+        {
+          "book_id": 3,
+          "chapter": 16,
+          "start": 15,
+          "end": 19,
+          "explanation": "O rito anual seguinte inclui purificação do santuário em relação às impurezas e transgressões de Israel, esclarecendo a preocupação cultual de 15:31."
+        },
+        {
+          "book_id": 41,
+          "chapter": 5,
+          "start": 25,
+          "end": 32,
+          "explanation": "Uma mulher com hemorragia prolongada busca Jesus; o relato enfatiza sua cura e a atenção de Jesus a quem nele toca, sem atribuição de culpa à doença."
+        },
+        {
+          "book_id": 58,
+          "chapter": 10,
+          "start": 19,
+          "end": 25,
+          "explanation": "O acesso dos crentes pelo sangue de Jesus fundamenta a aproximação confiante, a esperança e o cuidado mútuo em lugar de barreiras corporais."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural para situar práticas de pureza, utensílios, lavagem e o contexto do Tabernáculo na antiga comunidade israelita."
+        }
+      ],
+      "reflection": "Reconhecer a dignidade do corpo e a realidade de suas limitações não diminui a reverência ao Senhor. Em vez de constranger pessoas por sua saúde ou condições íntimas, a comunidade cristã pode acolhê-las com discrição, oração e cuidado concreto.",
+      "tension": "Como manter reverência à santidade divina sem confundir doença, menstruação ou emissão corporal com pecado? Como uma comunidade pode oferecer cuidado sem expor a intimidade de alguém?",
+      "learning": "Distinga estados cultuais temporários, processos de purificação e sua finalidade em Israel. Observe como a obra de Cristo fundamenta o acesso a Deus e inspira acolhimento responsável sem estigmatizar ninguém.",
+      "applications": [
+        "Leia o verso 31 e relacione o propósito das normas à presença do Tabernáculo.",
+        "Respeite privacidade e consentimento ao oferecer auxílio a alguém com problemas de saúde, sem exigir relatos íntimos.",
+        "Acolha pessoas enfermas e mulheres menstruadas na comunhão cristã; problemas de saúde merecem cuidado profissional, não diagnóstico moral."
+      ],
+      "prayer": "Senhor santo, obrigado pela graça que nos aproxima de ti por Jesus Cristo. Ensina-nos pelo Espírito a perseverar na santidade, respeitar a dignidade do próximo e acolher quem necessita de cuidado. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "3:15",
+        "edition": "ONBV",
+        "thesis": "Os fluxos corporais recebem disposições temporárias de pureza em Israel, porque o Senhor habita no meio de seu povo.",
+        "summary": "O capítulo começa com o corrimento masculino, especifica condições de contato e apresenta o rito após cessar o fluxo. Trata da emissão seminal, das relações sexuais, da menstruação e da hemorragia prolongada. Encerra esclarecendo a finalidade de preservar o Tabernáculo de contaminação cultual.",
+        "reading_method": "Compare os casos de corrimento e hemorragia prolongados, distinguindo-os de processos ordinários. Observe o prazo até a tarde, os sete dias e as ofertas no oitavo dia. Leia o verso 31 antes de aplicar o capítulo a outro contexto.",
+        "movements": [
+          {
+            "title": "Corrimento masculino",
+            "start": 1,
+            "end": 15,
+            "explanation": "As regras delimitam contatos e apresentam o processo posterior ao cessar do fluxo."
+          },
+          {
+            "title": "Emissões seminais",
+            "start": 16,
+            "end": 18,
+            "explanation": "O texto trata da emissão, das peças atingidas e da condição de ambos os envolvidos nas relações sexuais."
+          },
+          {
+            "title": "Menstruação",
+            "start": 19,
+            "end": 24,
+            "explanation": "São distinguidos os prazos da condição da mulher, do contato e da relação sexual."
+          },
+          {
+            "title": "Hemorragia prolongada",
+            "start": 25,
+            "end": 30,
+            "explanation": "A duração acompanha o fluxo e a purificação inclui ofertas depois que ele cessa."
+          },
+          {
+            "title": "Presença do Senhor",
+            "start": 31,
+            "end": 33,
+            "explanation": "A conclusão relaciona as categorias à proteção da santidade do Tabernáculo e recapitula os casos."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 13,
+            "insight": "A recuperação do fluxo precede o processo de purificação."
+          },
+          {
+            "verse": 18,
+            "insight": "Ambos os envolvidos na relação sexual entram na condição temporária descrita."
+          },
+          {
+            "verse": 28,
+            "insight": "A cessação da hemorragia é seguida de prazo determinado."
+          },
+          {
+            "verse": 31,
+            "insight": "O propósito declarado é preservar o Tabernáculo da contaminação cultual."
+          }
+        ],
+        "biblical_theology": "Levítico 12 e 15 mostram que estados corporais temporários são tratados em relação ao santuário de Israel. Levítico 16 inclui as impurezas na preocupação com a purificação do santuário. Marcos 5:25–32 descreve Jesus curando e acolhendo uma mulher que há anos sofria com hemorragia. Hebreus 10:19–25 fundamenta o acesso dos cristãos na obra de Jesus e convoca à perseverança e ao amor. A santificação pelo Espírito não é desprezo ao corpo; é resposta de fé à graça.",
+        "doctrines": [
+          {
+            "title": "Dignidade corporal",
+            "verse": 19,
+            "teaching": "A disposição sobre menstruação descreve uma condição cultual e seu prazo, sem declarar inferioridade da mulher.",
+            "limit": "Não restringir a participação religiosa moderna por menstruação."
+          },
+          {
+            "title": "Reintegração",
+            "verse": 28,
+            "teaching": "O capítulo prevê o término da condição de impureza quando cessa a hemorragia e passa o prazo.",
+            "limit": "Não transformar a duração antiga em prescrição médica ou garantia de recuperação."
+          },
+          {
+            "title": "Santidade divina",
+            "verse": 31,
+            "teaching": "A presença do Senhor no meio do povo fundamenta as instruções de pureza.",
+            "limit": "Não igualar a igreja a um Tabernáculo ameaçado por doenças corporais."
+          }
+        ],
+        "interpretive_care": "A legislação tem finalidade cultual declarada e não constitui manual médico. A condição ritual não equivale a pecado pessoal, doença contagiosa, possessão ou perda de dignidade. Não se deve impor separação aos menstruantes, às pessoas enfermas ou exigir exposição de dados íntimos. O rito levítico merece respeito em seu contexto; a leitura cristã não justifica desprezar as práticas judaicas. No verso 29, a redação da ONBV usa a conjunção “e”, enquanto o verso 30 descreve uma oferta com duas aves; não se resolve a tensão pela invenção de um rito adicional.",
+        "questions": [
+          "Quais diferenças aparecem entre o prazo até a tarde e o prazo de sete dias?",
+          "Como o verso 31 esclarece a finalidade cultual das regras?",
+          "Como a leitura de Marcos 5 e Hebreus 10 pode orientar acolhimento e respeito à intimidade dos outros?"
+        ],
+        "exercise": "Organize em colunas os casos de fluxo, os prazos e as ações prescritas. Depois formule uma aplicação cristã que promova santidade e cuidado, sem confundir as categorias cultuais antigas com culpa moral ou diagnóstico médico.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor fala a Moisés e Arão.",
+            "interpretation": "O tema integra a instrução da aliança e a responsabilidade sacerdotal.",
+            "limit": "Não equiparar normas eclesiásticas modernas à palavra revelada."
+          },
+          {
+            "verse": 2,
+            "observation": "O corrimento masculino recebe a classificação de impureza.",
+            "interpretation": "A legislação abrange condições dos homens, não apenas das mulheres.",
+            "limit": "Não deduzir a causa médica ou atribuir culpa ao homem."
+          },
+          {
+            "verse": 3,
+            "observation": "A redação ONBV descreve a condição quer haja corrimento, quer ele cesse.",
+            "interpretation": "O texto define a situação cultual para diferentes manifestações do corrimento; o verso 13 descreve separadamente a cessação que inicia o processo de purificação.",
+            "limit": "Não aplicar esses sinais como diagnóstico clínico."
+          },
+          {
+            "verse": 4,
+            "observation": "A cama e os assentos usados pelo homem ficam impuros.",
+            "interpretation": "A regulamentação alcança o contato com objetos cotidianos.",
+            "limit": "Não declarar pessoas moralmente contaminadas por proximidade."
+          },
+          {
+            "verse": 5,
+            "observation": "Quem toca a cama deve lavar as vestes, banhar-se e aguardar a tarde.",
+            "interpretation": "A impureza de contato tem tratamento e prazo delimitados.",
+            "limit": "Não impor ritos antigos aos cuidadores."
+          },
+          {
+            "verse": 6,
+            "observation": "Quem utiliza um assento antes ocupado pelo homem recebe a mesma disposição.",
+            "interpretation": "A norma descreve uma consequência cultual indireta por meio do objeto.",
+            "limit": "Não inferir um mecanismo moderno de transmissão de enfermidades."
+          },
+          {
+            "verse": 7,
+            "observation": "O contato corporal com o homem exige lavagem e espera.",
+            "interpretation": "O caso é distinto do uso dos objetos, embora a disposição seja semelhante.",
+            "limit": "Não negar apoio físico necessário a quem está doente."
+          },
+          {
+            "verse": 8,
+            "observation": "A saliva do homem quando cuspida em pessoa pura também suscita lavagem e espera.",
+            "interpretation": "A lei particulariza situações de contato com fluidos.",
+            "limit": "Não considerar a condição física evidência de pecado."
+          },
+          {
+            "verse": 9,
+            "observation": "A sela utilizada pelo homem fica impura.",
+            "interpretation": "As instruções se estendem à vida cotidiana fora da casa.",
+            "limit": "Não impor desinfecção ritual de meios de transporte atuais."
+          },
+          {
+            "verse": 10,
+            "observation": "O contato com objetos sob o homem e o ato de pegá-los recebem instruções específicas.",
+            "interpretation": "O versículo distingue tocar, carregar, lavar e esperar conforme os casos narrados.",
+            "limit": "Não criar proibições adicionais a partir dessas distinções."
+          },
+          {
+            "verse": 11,
+            "observation": "O toque do portador sem lavar previamente as mãos exige lavagem daquele que foi tocado.",
+            "interpretation": "A regra cultual considera ações anteriores ao contato.",
+            "limit": "Não confundir o texto com demonstração experimental de higiene moderna."
+          },
+          {
+            "verse": 12,
+            "observation": "Vasilhas de barro devem ser quebradas, enquanto as de madeira são lavadas.",
+            "interpretation": "O material do utensílio determina a ação prescrita naquele contexto.",
+            "limit": "Não inferir propriedades médicas universais ou mandar destruir bens de enfermos."
+          },
+          {
+            "verse": 13,
+            "observation": "Cessado o corrimento, seguem-se sete dias de purificação e lavagens.",
+            "interpretation": "A recuperação precede a reintegração ritual formal.",
+            "limit": "Não interpretar os sete dias como prazo de cura ou de não contágio."
+          },
+          {
+            "verse": 14,
+            "observation": "No oitavo dia, o homem leva duas rolinhas ou dois pombinhos ao sacerdote.",
+            "interpretation": "A oferta marca uma nova etapa, vinculada ao Tabernáculo.",
+            "limit": "Não tornar contribuições financeiras condição para comunhão cristã."
+          },
+          {
+            "verse": 15,
+            "observation": "As aves cumprem funções de oferta pelo pecado e de oferta queimada.",
+            "interpretation": "A finalidade expressa é purificação cultual por causa do corrimento.",
+            "limit": "Não atribuir transgressão pessoal ao portador por estar enfermo."
+          },
+          {
+            "verse": 16,
+            "observation": "A emissão seminal requer banho e espera até a tarde.",
+            "interpretation": "Uma função corporal comum pode gerar condição ritual temporária.",
+            "limit": "Não considerar emissão corporal, por si só, culpa ou problema espiritual."
+          },
+          {
+            "verse": 17,
+            "observation": "Roupas e peças de couro atingidas devem ser lavadas.",
+            "interpretation": "O tratamento dos objetos segue o prazo descrito no caso anterior.",
+            "limit": "Não impor protocolos religiosos modernos de lavagem."
+          },
+          {
+            "verse": 18,
+            "observation": "Após a relação sexual com emissão, ambos devem banhar-se e esperar.",
+            "interpretation": "A norma não atribui a condição a apenas um dos participantes.",
+            "limit": "Não interpretar intimidade conjugal consensual como pecado por causa deste estado cultual."
+          },
+          {
+            "verse": 19,
+            "observation": "A menstruação é relacionada a sete dias; tocar a mulher traz impureza até a tarde.",
+            "interpretation": "O prazo da mulher é distinguido daquele de quem a toca; a nota ONBV admite fluxo de sangue.",
+            "limit": "Não inferiorizar mulheres nem impedir seu acesso à comunhão cristã."
+          },
+          {
+            "verse": 20,
+            "observation": "Objetos e lugares em que ela se senta ou deita entram na condição descrita.",
+            "interpretation": "O caso tem paralelos com as normas sobre corrimento masculino.",
+            "limit": "Não identificar o corpo feminino com uma ameaça moral."
+          },
+          {
+            "verse": 21,
+            "observation": "Quem toca a cama recebe instrução de lavar as roupas, tomar banho e esperar.",
+            "interpretation": "O prazo é menor do que o estabelecido para a condição da mulher.",
+            "limit": "Não impedir pessoas de prestar assistência necessária."
+          },
+          {
+            "verse": 22,
+            "observation": "A disposição é estendida ao contato com aquilo sobre o qual ela esteve sentada.",
+            "interpretation": "O texto aplica o discernimento ritual aos assentos.",
+            "limit": "Não deduzir risco clínico a partir da classificação."
+          },
+          {
+            "verse": 23,
+            "observation": "O contato com objetos sobre a cama ou assento implica impureza até a tarde.",
+            "interpretation": "A legislação especifica a duração para essa modalidade de contato.",
+            "limit": "Não exigir procedimentos não mencionados."
+          },
+          {
+            "verse": 24,
+            "observation": "A relação sexual durante a menstruação traz ao homem impureza de sete dias e afeta sua cama.",
+            "interpretation": "O prazo difere da condição até a tarde descrita no verso 18.",
+            "limit": "Não reduzir toda a ética sexual a esta regra cultual nem usar o texto para coerção íntima."
+          },
+          {
+            "verse": 25,
+            "observation": "A menstruação além do prazo normal prolonga a condição durante o fluxo.",
+            "interpretation": "O capítulo distingue o ciclo ordinário de hemorragia prolongada.",
+            "limit": "Não atribuir sangramento incomum a pecado ou substituir avaliação médica."
+          },
+          {
+            "verse": 26,
+            "observation": "Cama e assentos usados durante a hemorragia recebem a regra do caso menstrual.",
+            "interpretation": "A legislação retoma critérios anteriores para uma situação de maior duração.",
+            "limit": "Não presumir doença contagiosa."
+          },
+          {
+            "verse": 27,
+            "observation": "O toque nesses objetos requer lavagem, banho e espera até a tarde.",
+            "interpretation": "Mesmo com fluxo prolongado, o prazo de contato permanece delimitado.",
+            "limit": "Não discriminar quem cuida de pessoas enfermas."
+          },
+          {
+            "verse": 28,
+            "observation": "Sete dias após a cessação da hemorragia, a mulher estará pura.",
+            "interpretation": "A provisão de retorno à condição cultual é parte constitutiva da norma.",
+            "limit": "Não interpretar a recuperação como garantia de saúde permanente."
+          },
+          {
+            "verse": 29,
+            "observation": "No oitavo dia a mulher leva aves ao sacerdote à entrada do Tabernáculo.",
+            "interpretation": "A redação da ONBV usa e entre as espécies, enquanto o verso seguinte descreve duas ofertas; há paralelo com o verso 14.",
+            "limit": "Não inventar um sacrifício adicional para resolver a redação."
+          },
+          {
+            "verse": 30,
+            "observation": "Uma ave é oferta pelo pecado e outra oferta queimada para a purificação.",
+            "interpretation": "O sacerdote ministra o rito previsto por causa daquela condição ritual.",
+            "limit": "Não imputar culpa moral por hemorragia ou vender perdão."
+          },
+          {
+            "verse": 31,
+            "observation": "A ordem menciona separação para evitar contaminação do Tabernáculo e advertência de morte.",
+            "interpretation": "O sentido declarado é a santidade da presença divina no santuário de Israel.",
+            "limit": "Não transferir a sanção nem o isolamento cultual para pessoas menstruadas ou doentes hoje."
+          },
+          {
+            "verse": 32,
+            "observation": "A recapitulação reúne corrimento masculino e perda seminal.",
+            "interpretation": "O encerramento recorda as diversas modalidades de impureza dos homens.",
+            "limit": "Não confundir funções corporais com transgressões éticas."
+          },
+          {
+            "verse": 33,
+            "observation": "A síntese inclui menstruação, fluxos de ambos os sexos e relações com mulher impura.",
+            "interpretation": "O capítulo inteiro considera homens e mulheres; a nota oferece vocabulário alternativo para os fluxos.",
+            "limit": "Não estigmatizar um sexo nem usar essas classificações para justificar violência ou humilhação."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 3,
+    "chapter_number": 16,
+    "study": {
+      "literary_context": {
+        "author": "Levítico integra o Pentateuco, tradicionalmente associado a Moisés; neste capítulo o Senhor fala a Moisés para transmitir instruções a Arão.",
+        "audience": "Israel, comunidade da aliança, com atribuições particulares ao sumo sacerdote e aos demais participantes do rito.",
+        "genre": "Instrução cultual com sequência prescrita de expiação, purificação, remoção de pecados e observância anual.",
+        "setting": "A morte de Nadabe e Abiú, narrada em Levítico 10, explica a advertência inicial; as normas de pureza dos capítulos 11–15 ajudam a entender a purificação do santuário no meio do povo."
+      },
+      "exegesis": {
+        "structure": "1–5: acesso e preparação; 6–10: ofertas e sorteio; 11–19: expiação sacerdotal e purificação do santuário e altar; 20–22: envio do bode vivo; 23–28: encerramento dos atos; 29–34: observância anual e sucessão.",
+        "terms": [
+          {
+            "term": "Propiciatório",
+            "explanation": "A tampa da arca situada atrás do véu, também chamada assento da misericórdia na nota da ONBV a 16:2. É o lugar indicado da manifestação do Senhor."
+          },
+          {
+            "term": "Expiação",
+            "explanation": "Na ONBV aparecem perdão, propiciação e purificação, com alternativas nas notas. O rito trata dos pecados da comunidade e da purificação dos espaços cultuais, não de mérito adquirido por dinheiro."
+          },
+          {
+            "term": "Azazel",
+            "explanation": "Nome ou termo hebraico de interpretação discutida, relacionado ao destino do segundo bode. A nota da ONBV entende-o como o bode emissário; a passagem não exige decidir entre todas as propostas sobre sua etimologia ou referente."
+          },
+          {
+            "term": "Humilhação",
+            "explanation": "Atitude prescrita ao povo no dia solene; o texto principal da ONBV fala de jejum e a nota a 16:29 oferece “se humilharão” como alternativa. A convocação inclui descanso, não uma competição de sofrimento."
+          }
+        ]
+      },
+      "theology": "A santidade do Senhor, a gravidade do pecado e a possibilidade de permanecer em aliança articulam todo o rito. O sacerdote necessita de expiação antes de servir ao povo; o santuário que está no meio de Israel é purificado, e o bode enviado representa a retirada das iniquidades confessadas. Na leitura cristã, Hebreus reconhece o significado dessa ordem cultual e interpreta a obra de Jesus como mediação superior e suficiente, por meio de seu próprio sangue, uma vez por todas. A eficácia de Cristo não se confunde com um rito de transferência para outros seres humanos. Em perspectiva pentecostal arminiana, a graça de Deus antecede a resposta de fé e arrependimento; a santificação pelo Espírito sustenta a perseverança, sem que jejum, oferta ou desempenho pastoral adquiram perdão. Esta leitura honra o testemunho histórico de Israel e não legitima desprezo a pessoas judias ou às suas observâncias.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 10,
+          "start": 1,
+          "end": 3,
+          "explanation": "O episódio dos filhos de Arão ilumina a advertência sobre o acesso ao santuário em 16:1–2."
+        },
+        {
+          "book_id": 2,
+          "chapter": 25,
+          "start": 17,
+          "end": 22,
+          "explanation": "As instruções sobre a tampa da arca e o lugar de encontro com Deus esclarecem o cenário cultual."
+        },
+        {
+          "book_id": 58,
+          "chapter": 9,
+          "start": 11,
+          "end": 14,
+          "explanation": "Hebreus interpreta a mediação de Cristo em contraste com as ofertas animais e aponta para a purificação da consciência."
+        },
+        {
+          "book_id": 58,
+          "chapter": 10,
+          "start": 19,
+          "end": 25,
+          "explanation": "A confiança para aproximar-se de Deus por Cristo conduz à perseverança, à comunhão e ao amor."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural sobre o Dia da Expiação, a função sacerdotal e o termo Azazel."
+        }
+      ],
+      "reflection": "O capítulo encoraja reconhecer honestamente o pecado, sem negá-lo nem atribuí-lo a um inocente. A graça oferece restauração; a fé cristã descansa na obra de Cristo e responde com arrependimento, reparação e amor.",
+      "tension": "Como levar a sério a santidade de Deus sem confundir temor reverente com medo de punições arbitrárias? Como confessar e reparar nossa culpa sem responsabilizar pessoas inocentes?",
+      "learning": "Distinga os atos de preparação, sacrifício, purificação e remoção, considerando sua unidade no Dia da Expiação. Leia Hebreus como interpretação cristã dessa ordem, não como licença para reproduzir os ritos nem depreciar Israel.",
+      "applications": [
+        "Reconheça diante de Deus uma atitude concreta que precisa de arrependimento e reparação, respeitando a segurança dos envolvidos.",
+        "Leia Hebreus 9:11–14 e identifique por que Cristo é apresentado como mediador suficiente.",
+        "Reserve um período de oração e exame de consciência sem exigir jejum de quem não pode praticá-lo; acolha as convicções judaicas com respeito."
+      ],
+      "prayer": "Senhor santo e misericordioso, obrigado pela graça que nos abre acesso a ti por Jesus Cristo. Dá-nos pelo Espírito um coração arrependido, disposto a reparar o mal e perseverar na fé. Livra-nos de orgulho, medo e acusação injusta. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "3:16",
+        "edition": "ONBV",
+        "thesis": "Deus provê uma expiação anual mediante atos cultuais que preservam a comunhão do Israel pecador com o Senhor santo.",
+        "summary": "O sumo sacerdote prepara-se, oferece por si e pelo povo, purifica o santuário e o altar e envia o bode vivo para longe. Seguem os procedimentos de encerramento e a convocação anual ao descanso e à humilhação de toda a comunidade.",
+        "reading_method": "Observe os diferentes destinatários da purificação, a ordem dos atos e o papel de cada bode. Leia as notas da ONBV sobre propiciação, Azazel e humilhação; compare com a leitura cristológica de Hebreus sem forçar equivalências em cada detalhe.",
+        "movements": [
+          {
+            "title": "Acesso e preparação",
+            "start": 1,
+            "end": 5,
+            "explanation": "O acesso ao Lugar Santíssimo é condicionado e exige preparação sacerdotal."
+          },
+          {
+            "title": "Ofertas e sorteio",
+            "start": 6,
+            "end": 10,
+            "explanation": "Dois bodes recebem destinos diferentes, unidos no rito em favor de Israel."
+          },
+          {
+            "title": "Purificação do santuário",
+            "start": 11,
+            "end": 19,
+            "explanation": "O sangue das ofertas acompanha a expiação pelo sacerdote e pelo povo e a purificação dos espaços cultuais."
+          },
+          {
+            "title": "Remoção das iniquidades",
+            "start": 20,
+            "end": 22,
+            "explanation": "A confissão sobre o bode vivo é seguida de seu envio ao deserto."
+          },
+          {
+            "title": "Encerramento",
+            "start": 23,
+            "end": 28,
+            "explanation": "Vestes, banhos, ofertas queimadas e retirada dos restos encerram os atos."
+          },
+          {
+            "title": "Memória anual",
+            "start": 29,
+            "end": 34,
+            "explanation": "O descanso e a humilhação do povo acompanham a cerimônia transmitida às gerações."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "O acesso ao lugar da presença de Deus não ocorre por iniciativa arbitrária."
+          },
+          {
+            "verse": 6,
+            "insight": "O sacerdote também necessita de expiação."
+          },
+          {
+            "verse": 16,
+            "insight": "A purificação envolve o santuário que habita entre os israelitas."
+          },
+          {
+            "verse": 21,
+            "insight": "A confissão da totalidade das iniquidades precede o envio do bode vivo."
+          },
+          {
+            "verse": 34,
+            "insight": "A periodicidade anual é parte expressa da instituição."
+          }
+        ],
+        "biblical_theology": "A arca e o propiciatório remetem à presença de Deus no meio da comunidade (Êxodo 25:17–22), cuja santidade requer acesso regulado. Levítico 16 associa expiação, remoção de pecados e purificação do santuário. Hebreus 9:11–14 apresenta Cristo entrando no santuário maior com seu próprio sangue; Hebreus 10:19–25 relaciona essa obra ao acesso confiante, à fidelidade e à comunhão. A perspectiva cristã afirma a suficiência de Cristo, respeitando a especificidade da instituição levítica e a dignidade de Israel.",
+        "doctrines": [
+          {
+            "title": "Santidade",
+            "verse": 2,
+            "teaching": "Deus determina o acesso à sua presença no contexto da aliança de Israel.",
+            "limit": "Não converter advertências cultuais em ameaças contra fiéis."
+          },
+          {
+            "title": "Expiação",
+            "verse": 16,
+            "teaching": "O rito trata dos pecados confessados da comunidade e da purificação de seu santuário.",
+            "limit": "Não atribuir poder mágico a sangue ou objetos contemporâneos."
+          },
+          {
+            "title": "Remoção de pecados",
+            "verse": 21,
+            "teaching": "A confissão e o envio representam a retirada dos pecados do povo.",
+            "limit": "Não escolher pessoas como bodes expiatórios."
+          },
+          {
+            "title": "Arrependimento",
+            "verse": 29,
+            "teaching": "A comunidade participa com descanso e humilhação diante do Senhor.",
+            "limit": "Não impor jejum nem usar práticas devocionais como pagamento por perdão."
+          }
+        ],
+        "interpretive_care": "Não conclua que Azazel identifica com certeza um ser espiritual, um lugar ou uma etimologia, nem que o rito seja um sacrifício a outra divindade: o bode vivo é apresentado ao Senhor. Não aplique a pena de morte ou os ritos animais à igreja. Não use o conceito de bode emissário para transferir culpa a inocentes; arrependimento não substitui reparação nem proteção das vítimas. Não caricature a observância judaica e não imponha jejum a pessoas para quem seja inseguro.",
+        "questions": [
+          "Por que Arão precisa oferecer primeiro por si mesmo e por sua família?",
+          "Como se relacionam a purificação do santuário e a remoção das iniquidades nos versos 16–22?",
+          "Como Hebreus 9:11–14 e 10:19–25 interpretam o acesso a Deus na fé cristã?"
+        ],
+        "exercise": "Desenhe a sequência do capítulo em seis movimentos, identificando os participantes, os espaços cultuais e o propósito de cada oferta. Em seguida compare os versos 29–34 com Hebreus 10:19–25 e registre uma resposta prática de fé.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A instrução sucede à morte dos dois filhos de Arão.",
+            "interpretation": "A narrativa anterior fornece o contexto para os limites do acesso sacerdotal.",
+            "limit": "Não deduzir que toda morte contemporânea seja punição divina."
+          },
+          {
+            "verse": 2,
+            "observation": "Arão é advertido a não entrar arbitrariamente atrás do véu, diante da tampa da arca.",
+            "interpretation": "A presença do Senhor não é objeto de controle humano; o acesso cultual tem condições precisas.",
+            "limit": "Não ameaçar fiéis com morte por desobedecer regras humanas."
+          },
+          {
+            "verse": 3,
+            "observation": "A entrada exige novilho para oferta pelo pecado e carneiro para oferta queimada.",
+            "interpretation": "A preparação distingue a expiação e a consagração cultual.",
+            "limit": "Não impor sacrifícios animais à igreja."
+          },
+          {
+            "verse": 4,
+            "observation": "Arão deve banhar-se e vestir as peças sagradas de linho.",
+            "interpretation": "O serviço é marcado por preparação corporal e vestes prescritas.",
+            "limit": "Não confundir roupa externa com dignidade espiritual."
+          },
+          {
+            "verse": 5,
+            "observation": "A comunidade fornece dois bodes e um carneiro.",
+            "interpretation": "O rito envolve o povo e destina ofertas ao serviço coletivo.",
+            "limit": "Não usar a provisão ritual para exigir pagamentos religiosos."
+          },
+          {
+            "verse": 6,
+            "observation": "O novilho é oferecido pelo pecado de Arão e de sua família.",
+            "interpretation": "A função sacerdotal não exclui a necessidade pessoal de expiação.",
+            "limit": "Não tratar liderança espiritual como licença para ocultar faltas."
+          },
+          {
+            "verse": 7,
+            "observation": "Os dois bodes são apresentados diante do Senhor na entrada do Tabernáculo.",
+            "interpretation": "Os dois destinos integram uma mesma cerimônia orientada ao Senhor.",
+            "limit": "Não interpretar os animais como objetos autônomos de poder."
+          },
+          {
+            "verse": 8,
+            "observation": "O sorteio distingue o bode para o Senhor e o designado para Azazel.",
+            "interpretation": "O texto descreve a designação; a nota ONBV associa Azazel ao bode emissário.",
+            "limit": "Não afirmar como certa uma identidade espiritual ou etimologia debatida."
+          },
+          {
+            "verse": 9,
+            "observation": "O bode destinado ao Senhor é sacrificado pelo pecado.",
+            "interpretation": "A oferta constitui um dos atos de expiação que a sequência especificará.",
+            "limit": "Não reproduzir o sacrifício na prática cristã."
+          },
+          {
+            "verse": 10,
+            "observation": "O bode emissário é apresentado vivo ao Senhor e depois enviado ao deserto.",
+            "interpretation": "O envio representa a remoção da culpa no conjunto ritual, sem afirmar sacrifício a outra divindade.",
+            "limit": "Não transferir culpa a uma pessoa inocente."
+          },
+          {
+            "verse": 11,
+            "observation": "Arão sacrifica o novilho pela expiação de si e da família.",
+            "interpretation": "A ordem prescrita reitera que ele não é exterior à condição do povo.",
+            "limit": "Não fazer de parentes culpados automáticos por falhas do líder."
+          },
+          {
+            "verse": 12,
+            "observation": "Brasas e incenso finamente moído são levados para trás do véu.",
+            "interpretation": "O acesso segue preparação específica e delimitada.",
+            "limit": "Não atribuir ao incenso efeito espiritual automático."
+          },
+          {
+            "verse": 13,
+            "observation": "A fumaça do incenso cobre a tampa da arca, conforme a ordem, para que Arão não morra.",
+            "interpretation": "O texto associa a nuvem de incenso à proteção no acesso ao espaço sagrado.",
+            "limit": "Não converter o procedimento em técnica de obter manifestações."
+          },
+          {
+            "verse": 14,
+            "observation": "O sangue do novilho é aspergido na porção dianteira superior da tampa e sete vezes diante dela.",
+            "interpretation": "A aspersão executa a instrução dada para o rito.",
+            "limit": "Não atribuir numerologia mágica ao número sete."
+          },
+          {
+            "verse": 15,
+            "observation": "O bode oferecido pelo povo é sacrificado e seu sangue levado atrás do véu.",
+            "interpretation": "O gesto anterior com o novilho é repetido agora em favor de Israel.",
+            "limit": "Não confundir este animal com o enviado vivo."
+          },
+          {
+            "verse": 16,
+            "observation": "O texto associa a expiação às impurezas e transgressões de Israel e à purificação do santuário.",
+            "interpretation": "O lugar santo está no meio da comunidade e sua purificação integra a restauração cultual.",
+            "limit": "Não equiparar todo estado de impureza física a culpa moral."
+          },
+          {
+            "verse": 17,
+            "observation": "A presença de outras pessoas no Tabernáculo é vedada durante essa cerimônia.",
+            "interpretation": "A delimitação destaca o encargo singular de Arão no rito pelo sacerdote, sua família e o povo.",
+            "limit": "Não usar a exclusividade histórica para impedir acesso de crentes a Deus."
+          },
+          {
+            "verse": 18,
+            "observation": "Arão utiliza sangue do novilho e do bode nas pontas do altar.",
+            "interpretation": "A purificação prossegue do interior do santuário até o altar.",
+            "limit": "Não atribuir eficácia ritual a mobiliário de igrejas."
+          },
+          {
+            "verse": 19,
+            "observation": "O altar recebe aspersão sete vezes e é purificado e santificado.",
+            "interpretation": "O texto diferencia a santificação cultual do objeto e a culpa das pessoas.",
+            "limit": "Não considerar objetos modernos contaminados por simples associações."
+          },
+          {
+            "verse": 20,
+            "observation": "Só depois da purificação dos espaços cultuais o bode vivo é trazido.",
+            "interpretation": "A ordem liga os dois procedimentos sem confundir suas funções.",
+            "limit": "Não separar o envio da cerimônia em que recebe significado."
+          },
+          {
+            "verse": 21,
+            "observation": "Arão impõe as duas mãos e confessa as maldades, rebeldias e pecados de Israel, enviando o bode com um encarregado.",
+            "interpretation": "A ação ritual representa a atribuição das iniquidades confessadas ao animal emissário.",
+            "limit": "Não promover confissão pública coercitiva nem culpar inocentes."
+          },
+          {
+            "verse": 22,
+            "observation": "O bode leva os pecados para uma terra solitária, onde é solto.",
+            "interpretation": "A distância expressa a retirada das iniquidades do povo.",
+            "limit": "Não usar afastamento de pessoas como mecanismo de perdão."
+          },
+          {
+            "verse": 23,
+            "observation": "Arão deixa no Tabernáculo as roupas de linho utilizadas no acesso ao Lugar Santíssimo.",
+            "interpretation": "O encerramento do ato interior inclui mudança das vestes próprias.",
+            "limit": "Não inventar significado oculto para cada tecido."
+          },
+          {
+            "verse": 24,
+            "observation": "Arão toma banho em lugar sagrado, troca de roupa e oferece holocaustos por si e pelo povo.",
+            "interpretation": "As ofertas queimadas concluem outra dimensão do rito após a expiação anterior.",
+            "limit": "Não exigir rituais de limpeza como condição de acesso cristão."
+          },
+          {
+            "verse": 25,
+            "observation": "A gordura da oferta pelo pecado é queimada no altar.",
+            "interpretation": "O destino dessa porção distingue-se da retirada dos restos dos animais.",
+            "limit": "Não converter a norma antiga em instrução religiosa atual."
+          },
+          {
+            "verse": 26,
+            "observation": "O encarregado do bode lava roupa e corpo antes de voltar ao acampamento.",
+            "interpretation": "A reintegração segue o procedimento previsto para quem participa do ato.",
+            "limit": "Não tratar o participante como moralmente inferior."
+          },
+          {
+            "verse": 27,
+            "observation": "O novilho e o bode sacrificados são retirados do acampamento e seus restos queimados.",
+            "interpretation": "O texto distingue o destino dos corpos das ofertas e o sangue levado ao santuário.",
+            "limit": "Não deduzir que seres humanos devam receber tratamento semelhante."
+          },
+          {
+            "verse": 28,
+            "observation": "O responsável pela queima também lava roupa e corpo antes de retornar.",
+            "interpretation": "Há uma condição específica de reintegração, assim como no verso 26.",
+            "limit": "Não impor isolamento religioso a pessoas doentes."
+          },
+          {
+            "verse": 29,
+            "observation": "O décimo dia do sétimo mês é marcado por jejum ou humilhação, com descanso de israelitas e estrangeiros residentes.",
+            "interpretation": "A cerimônia envolve a comunidade inteira, não apenas os sacerdotes.",
+            "limit": "Não universalizar a data como obrigação cristã nem prescrever jejuns inseguros."
+          },
+          {
+            "verse": 30,
+            "observation": "O propósito declarado é expiação e purificação dos pecados perante o Senhor.",
+            "interpretation": "O perdão é recebido no contexto da provisão divina, não de uma negociação privada.",
+            "limit": "Não vender perdão nem prometer impunidade."
+          },
+          {
+            "verse": 31,
+            "observation": "O dia é caracterizado como descanso solene e humilhação.",
+            "interpretation": "O caráter permanente da instrução fundamenta a observância de Israel.",
+            "limit": "Não desprezar a observância judaica nem impor a data à igreja."
+          },
+          {
+            "verse": 32,
+            "observation": "O sucessor ungido e consagrado assume o encargo e utiliza as vestes de linho.",
+            "interpretation": "A norma transmite às gerações a responsabilidade sumo sacerdotal específica.",
+            "limit": "Não presumir sucessão hereditária obrigatória de pastores cristãos."
+          },
+          {
+            "verse": 33,
+            "observation": "A expiação abrange os espaços sagrados, os sacerdotes e todo o povo.",
+            "interpretation": "A lista sintetiza o caráter comunitário do rito e a presença divina entre Israel.",
+            "limit": "Não confundir perdão divino com omissão de responsabilidades diante de vítimas."
+          },
+          {
+            "verse": 34,
+            "observation": "A cerimônia é anual; a narrativa encerra registrando obediência às instruções.",
+            "interpretation": "A repetição prescrita pertence à instituição levítica, que Hebreus relê em relação à obra suficiente de Cristo.",
+            "limit": "Não interpretar a periodicidade como fracasso moral de Israel nem instituir sacrifícios cristãos."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 55,
+    "study": {
+      "literary_context": {
+        "author": "O título atribui o poema a Davi; não identifica inequivocamente uma situação biográfica concreta.",
+        "audience": "A comunidade de Israel que canta a dor da traição e espera a justiça divina.",
+        "genre": "Lamento individual com descrição da opressão, súplicas de juízo e profissão de confiança.",
+        "setting": "O título indica acompanhamento de cordas. A cidade e o templo compõem o cenário poético, no qual a violência pública e a ruptura da amizade se entrelaçam."
+      },
+      "exegesis": {
+        "structure": "1–8: Pedido de escuta e abrigo; 9–15: Violência e traição; 16–19: Confiança em oração; 20–23: Palavras falsas e entrega.",
+        "terms": [
+          {
+            "term": "Lamento",
+            "explanation": "Oração que leva o medo, a dor e a perplexidade a Deus, sem esconder a realidade do sofrimento."
+          },
+          {
+            "term": "Compromissos",
+            "explanation": "Vínculos de confiança cuja violação pelo amigo manifesta a gravidade da traição."
+          },
+          {
+            "term": "Confiança",
+            "explanation": "Entrega das preocupações ao Senhor e esperança na sua justiça, sem negar os perigos presentes."
+          }
+        ]
+      },
+      "theology": "Na leitura cristã clássica, o lamento de Israel ensina a esperar a justiça divina, retomada por Paulo na proibição da vingança pessoal. A graça que antecede nossa resposta de fé, na perspectiva arminiana, sustenta a obediência e o Espírito Consolador fortalece o coração aflito, sem tornar a dor prova de incredulidade.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 34,
+          "start": 17,
+          "end": 19,
+          "explanation": "O Senhor ouve os justos aflitos e está perto dos quebrantados, sem negar que enfrentam muitos sofrimentos."
+        },
+        {
+          "book_id": 19,
+          "chapter": 41,
+          "start": 7,
+          "end": 9,
+          "explanation": "O lamento também apresenta o amigo íntimo como participante da hostilidade contra o justo."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "Paulo entrega a vingança a Deus e convoca a vencer o mal com o bem, quando possível viver em paz."
+        },
+        {
+          "book_id": 60,
+          "chapter": 5,
+          "start": 6,
+          "end": 10,
+          "explanation": "Pedro convida a entregar a ansiedade ao Senhor e permanecer firme na fé em meio ao sofrimento."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o ambiente narrativo e literário."
+        }
+      ],
+      "reflection": "Podemos falar honestamente com Deus sobre uma amizade ferida e procurar segurança, sem converter a dor em intenção de ferir.",
+      "tension": "As súplicas severas de juízo convivem com a esperança de paz. A Bíblia acolhe a dor e orienta o leitor a não tomar a vingança para si.",
+      "learning": "Fé em Deus não exige ocultar medo, manter contato inseguro ou abandonar a busca por justiça e proteção.",
+      "applications": [
+        "Ore nomeando a dor sem se censurar por senti-la.",
+        "Procure apoio de pessoas confiáveis e proteção se houver ameaça.",
+        "Entregue ao Senhor a tentação de retaliar; mantenha limites prudentes."
+      ],
+      "prayer": "Senhor, escuta-nos no medo e na tristeza. Dá-nos sabedoria para buscar segurança, coragem para a justiça e graça para não retribuir o mal. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:55",
+        "edition": "ONBV",
+        "thesis": "A traição e o temor podem ser apresentados ao Senhor, que sustenta o justo e a quem pertence o juízo.",
+        "summary": "O poeta enfrenta ameaças públicas e o rompimento de uma amizade ligada à vida de culto. Sua angústia inclui o desejo de fugir e palavras severas contra os violentos. A oração persistente e a entrega das preocupações ao Senhor dão forma à esperança, sem negar o sofrimento presente.",
+        "reading_method": "Observe a transição entre a súplica, o desejo de abrigo, a denúncia da traição e as declarações de confiança. Distinga o relato da experiência emocional dos mandamentos aplicáveis ao leitor.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 8,
+            "title": "Pedido de escuta e abrigo",
+            "explanation": "A oração verbaliza ameaça, medo e desejo de encontrar lugar protegido."
+          },
+          {
+            "start": 9,
+            "end": 15,
+            "title": "Violência e traição",
+            "explanation": "A injustiça da cidade se aproxima dolorosamente na figura de um amigo que rompeu a confiança."
+          },
+          {
+            "start": 16,
+            "end": 19,
+            "title": "Confiança em oração",
+            "explanation": "O orante contrapõe à opressão a certeza de que o Senhor escuta e julga."
+          },
+          {
+            "start": 20,
+            "end": 23,
+            "title": "Palavras falsas e entrega",
+            "explanation": "O retrato da amizade rompida conduz à entrega do próprio fardo e à confiança final em Deus."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "A linguagem corporal do medo permite que o sofrimento seja nomeado com honestidade."
+          },
+          {
+            "verse": 14,
+            "insight": "A companhia anterior no culto acentua a profundidade da ruptura de confiança."
+          },
+          {
+            "verse": 22,
+            "insight": "O chamado a entregar preocupações muda da primeira pessoa para uma orientação ao ouvinte."
+          }
+        ],
+        "biblical_theology": "Na leitura cristã clássica, o lamento de Israel ensina a esperar a justiça divina, retomada por Paulo na proibição da vingança pessoal. A graça que antecede nossa resposta de fé, na perspectiva arminiana, sustenta a obediência e o Espírito Consolador fortalece o coração aflito, sem tornar a dor prova de incredulidade.",
+        "doctrines": [
+          {
+            "title": "Oração",
+            "verse": 17,
+            "teaching": "A oração perseverante leva a aflição ao Deus que escuta, sem exigir uma postura emocional artificial.",
+            "limit": "Não impor horários fixos nem condenar quem não consegue orar longamente."
+          },
+          {
+            "title": "Justiça",
+            "verse": 23,
+            "teaching": "O salmista confia no juízo de Deus contra a violência e termina professando sua confiança.",
+            "limit": "Não ameaçar indivíduos com morte precoce nem praticar retaliação."
+          },
+          {
+            "title": "Cuidado",
+            "verse": 22,
+            "teaching": "Entregar o peso ao Senhor é reconhecer seu cuidado e depender dele em meio à adversidade.",
+            "limit": "Não prometer imunidade a sofrimentos ou proibir ajuda profissional."
+          }
+        ],
+        "interpretive_care": "O título não identifica o traidor. As imagens de morte registram o clamor de um aflito e não dão autorização de violência. Perdão não equivale a restauração imediata da confiança; reconciliação exige segurança e responsabilidade.",
+        "questions": [
+          "Como o salmo acolhe sentimentos difíceis na oração?",
+          "Por que uma traição de amigo agrava a dor narrada nos versos 12–14?",
+          "Como entregar a justiça a Deus sem renunciar à proteção?"
+        ],
+        "exercise": "Escreva uma breve oração inspirada nos versos 16–22, nomeando um fardo e um passo seguro para enfrentá-lo.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O poeta pede que Deus não se esconda de sua súplica.",
+            "interpretation": "A imagem da distância expressa a urgência de alguém que deseja experimentar a atenção divina.",
+            "limit": "Não confundir a sensação de ausência com abandono real."
+          },
+          {
+            "verse": 2,
+            "observation": "Ele pede uma resposta e confessa perplexidade e perturbação.",
+            "interpretation": "A oração acolhe a dificuldade de compreender a própria situação, em vez de exigir respostas prontas.",
+            "limit": "Não culpar o aflito por não entender seus problemas."
+          },
+          {
+            "verse": 3,
+            "observation": "Ameaças e hostilidade cercam aquele que ora.",
+            "interpretation": "O sofrimento descrito nasce de agressões externas concretas, não simplesmente de uma disposição interior.",
+            "limit": "Não reduzir toda ameaça a impressão subjetiva."
+          },
+          {
+            "verse": 4,
+            "observation": "O coração acelera diante do medo da morte.",
+            "interpretation": "A poesia apresenta a dimensão corporal da angústia e comunica o peso da ameaça percebida.",
+            "limit": "Não diagnosticar doenças a partir do poema."
+          },
+          {
+            "verse": 5,
+            "observation": "Temor e tremor dominam o salmista.",
+            "interpretation": "A fé do orante permanece compatível com uma reação intensa ao perigo.",
+            "limit": "Não equiparar pavor a falta de fé."
+          },
+          {
+            "verse": 6,
+            "observation": "A figura da pomba expressa desejo de fugir para a paz.",
+            "interpretation": "O salmista anseia por distância e proteção em vez de permanecer exposto à violência.",
+            "limit": "Não exigir permanência em ambiente inseguro."
+          },
+          {
+            "verse": 7,
+            "observation": "O deserto aparece como lugar distante de abrigo.",
+            "interpretation": "O contraste espacial manifesta a necessidade de repouso longe dos agentes da ameaça.",
+            "limit": "Não converter a metáfora em ordem de isolamento."
+          },
+          {
+            "verse": 8,
+            "observation": "A tempestade simboliza o perigo do qual quer escapar.",
+            "interpretation": "A imagem prolonga o pedido de refúgio de quem se sente cercado e vulnerável.",
+            "limit": "Não interpretar a figura como previsão climática."
+          },
+          {
+            "verse": 9,
+            "observation": "O poeta pede que a violência dos adversários se volte contra eles.",
+            "interpretation": "A súplica de juízo expressa desejo de interromper a injustiça e entrega a causa ao Senhor.",
+            "limit": "Não tomar a oração como licença de sabotagem."
+          },
+          {
+            "verse": 10,
+            "observation": "Os muros e a cidade são descritos sob contínua maldade.",
+            "interpretation": "A denúncia retrata a extensão social da opressão, que não se limita a conflito privado.",
+            "limit": "Não generalizar a culpa a todos os moradores."
+          },
+          {
+            "verse": 11,
+            "observation": "Opressão e exploração aparecem nas ruas da cidade.",
+            "interpretation": "A injustiça ocupa os espaços públicos e ameaça a convivência da comunidade.",
+            "limit": "Não reduzir a justiça a questões privadas."
+          },
+          {
+            "verse": 12,
+            "observation": "O ofensor não é um inimigo declarado.",
+            "interpretation": "A dor é intensificada precisamente porque a confiança anterior não havia preparado o poeta para essa agressão.",
+            "limit": "Não presumir obrigação de confiar novamente."
+          },
+          {
+            "verse": 13,
+            "observation": "O responsável pela traição é chamado de amigo e companheiro.",
+            "interpretation": "O vínculo íntimo rompido explica a gravidade da ofensa sem precisar identificar historicamente o traidor.",
+            "limit": "Não inventar o nome da pessoa."
+          },
+          {
+            "verse": 14,
+            "observation": "A amizade incluía conversas e idas ao templo.",
+            "interpretation": "A memória do culto compartilhado acentua a contradição entre a convivência religiosa e a traição.",
+            "limit": "Não considerar convivência religiosa prova de caráter."
+          },
+          {
+            "verse": 15,
+            "observation": "O salmista emprega palavras severas de juízo contra os perversos.",
+            "interpretation": "O clamor registra a indignação diante do pecado; a intervenção pedida é de Deus, não uma ordem ao leitor.",
+            "limit": "Não incentivar morte ou vingança pessoal."
+          },
+          {
+            "verse": 16,
+            "observation": "O poeta escolhe clamar ao Senhor pela salvação.",
+            "interpretation": "O contraste com a hostilidade redefine sua resposta a partir da confiança na intervenção divina.",
+            "limit": "Não estabelecer prazo para libertação."
+          },
+          {
+            "verse": 17,
+            "observation": "O orante manifesta angústia durante todo o dia.",
+            "interpretation": "A repetição dos momentos de oração apresenta um relacionamento contínuo com Deus em meio à dor.",
+            "limit": "Não transformar horários em obrigação rígida."
+          },
+          {
+            "verse": 18,
+            "observation": "Ele confia que Deus dá paz diante de muitos perseguidores.",
+            "interpretation": "A esperança não minimiza a ameaça, mas atribui ao Senhor a possibilidade de alívio e preservação.",
+            "limit": "Não garantir proteção física imediata em todos os casos."
+          },
+          {
+            "verse": 19,
+            "observation": "O Deus eterno é invocado como juiz dos impenitentes.",
+            "interpretation": "O reinado divino fundamenta a expectativa de justiça diante da persistência no mal.",
+            "limit": "Não declarar o destino eterno de pessoas específicas."
+          },
+          {
+            "verse": 20,
+            "observation": "O falso amigo rompe compromissos com quem vivia em paz.",
+            "interpretation": "A ruptura da palavra dada mostra que a traição envolve responsabilidade concreta perante o próximo.",
+            "limit": "Não exigir reconciliação sem mudança e segurança."
+          },
+          {
+            "verse": 21,
+            "observation": "O contraste entre suavidade da fala e violência do coração é destacado.",
+            "interpretation": "O poema denuncia a incongruência entre palavras agradáveis e intenções destrutivas.",
+            "limit": "Não presumir intenções ocultas sem evidência."
+          },
+          {
+            "verse": 22,
+            "observation": "O verso convida a entregar as preocupações ao Senhor.",
+            "interpretation": "A confiança na sustentação divina permite buscar ajuda e perseverar sem levar sozinho todo o peso.",
+            "limit": "Não usar o verso para negar tratamento ou proteção."
+          },
+          {
+            "verse": 23,
+            "observation": "O poema termina com juízo esperado e confiança declarada.",
+            "interpretation": "O poeta distingue o destino desejado para os violentos de sua própria escolha de depender de Deus.",
+            "limit": "Não aplicar a imagem da morte precoce como maldição."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 41,
+    "chapter_number": 6,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído a Marcos; a narrativa não nomeia diretamente seu autor.",
+        "audience": "Os leitores do Evangelho, chamados a reconhecer a identidade de Jesus e o custo do discipulado.",
+        "genre": "Narrativa evangélica que combina ensino, missão, conflito profético e sinais de autoridade.",
+        "setting": "Jesus ministra na Galileia em contexto judaico sob poder herodiano. O relato da morte de João é inserido entre a missão dos Doze e seu retorno."
+      },
+      "exegesis": {
+        "structure": "1–6: Rejeição na terra natal; 7–13: Missão dos Doze; 14–29: Herodes e João; 30–44: Descanso e alimento; 45–52: Jesus sobre as águas; 53–56: Curas em Genesaré.",
+        "terms": [
+          {
+            "term": "Incredulidade",
+            "explanation": "Resistência à identidade e à autoridade de Jesus evidenciada na própria terra; o texto não a equipara simplesmente à enfermidade."
+          },
+          {
+            "term": "Apóstolos",
+            "explanation": "Enviados de Jesus que exercem autoridade recebida e prestam contas da missão."
+          },
+          {
+            "term": "Compaixão",
+            "explanation": "Atitude de Jesus diante de uma multidão desorientada que se traduz em ensino e provisão."
+          },
+          {
+            "term": "Coração endurecido",
+            "explanation": "Dificuldade de compreender o significado dos sinais, atribuída também aos discípulos."
+          }
+        ]
+      },
+      "theology": "Jesus cumpre o testemunho bíblico do cuidado pastoral de Deus e manifesta autoridade que não se reduz ao poder político. Na teologia cristã clássica, a missão decorre da iniciativa de Cristo e a graça chama à resposta de fé, sem coerção. Na perspectiva pentecostal arminiana, o Espírito capacita para testemunho e serviço; oramos por curas e sinais segundo a soberania divina, sem atribuir a ausência de cura à culpa do enfermo.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 20,
+          "start": 21,
+          "end": 21,
+          "explanation": "A proibição de tomar a mulher do irmão fornece contexto à denúncia de João contra Herodes."
+        },
+        {
+          "book_id": 26,
+          "chapter": 34,
+          "start": 11,
+          "end": 16,
+          "explanation": "A promessa de Deus de buscar e cuidar das ovelhas oferece contexto à compaixão do verdadeiro pastor."
+        },
+        {
+          "book_id": 12,
+          "chapter": 4,
+          "start": 42,
+          "end": 44,
+          "explanation": "A multiplicação de alimento no ministério de Eliseu oferece um precedente narrativo de provisão divina."
+        },
+        {
+          "book_id": 44,
+          "chapter": 4,
+          "start": 29,
+          "end": 31,
+          "explanation": "A igreja ora por coragem no testemunho e recebe ousadia pelo Espírito diante de ameaças, sem eliminar perseguições."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o ambiente narrativo e literário."
+        }
+      ],
+      "reflection": "O discípulo aprende de Jesus a respeitar recusas, servir aos necessitados, cuidar do descanso e manter o testemunho quando a resposta humana é hostil.",
+      "tension": "A autoridade de Jesus é afirmada concretamente, mas João morre injustamente e os discípulos não compreendem imediatamente os sinais; fé não é promessa de imunidade ao sofrimento.",
+      "learning": "Os discípulos dependem da autoridade e compaixão de Cristo, não de prestígio, dinheiro ou domínio sobre as pessoas.",
+      "applications": [
+        "Sirva uma necessidade concreta sem procurar reconhecimento.",
+        "Respeite quem não deseja ouvir e rejeite abordagens coercitivas.",
+        "Reserve tempo de descanso e oração, inclusive em períodos de serviço intenso."
+      ],
+      "prayer": "Jesus, dá-nos um coração atento às pessoas, coragem para servir e humildade para reconhecer nossas limitações. Pelo teu Espírito fortalece nossa fé e compaixão. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "41:6",
+        "edition": "ONBV",
+        "thesis": "Jesus exerce autoridade sobre a enfermidade, a necessidade e o mar, mas a missão enfrenta rejeição e exige discernimento e fé.",
+        "summary": "O capítulo aproxima a rejeição de Jesus em sua própria terra, o envio dos Doze e o testemunho de João até a morte. Ao retorno dos discípulos, Jesus procura descanso, ensina a multidão e lhe dá alimento. Depois se aproxima dos discípulos sobre as águas em meio à dificuldade, cuja reação revela incompreensão. Em Genesaré, a população reconhece Jesus e lhe traz enfermos.",
+        "reading_method": "Observe a intercalação entre envio e retorno dos Doze. Compare o banquete de Herodes com a refeição oferecida por Jesus sem impor equivalência a cada detalhe. Leia a nota do denário em 6:37 e identifique como 6:52 relaciona os sinais.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 6,
+            "title": "Rejeição na terra natal",
+            "explanation": "A admiração dos ouvintes cede ao escândalo perante Jesus e à incredulidade."
+          },
+          {
+            "start": 7,
+            "end": 13,
+            "title": "Missão dos Doze",
+            "explanation": "Jesus envia os discípulos em pares e concede autoridade, pedindo simplicidade e respeito à resposta das comunidades."
+          },
+          {
+            "start": 14,
+            "end": 29,
+            "title": "Herodes e João",
+            "explanation": "As opiniões sobre Jesus introduzem retrospectivamente a prisão e morte do profeta, vítima da injustiça do governo."
+          },
+          {
+            "start": 30,
+            "end": 44,
+            "title": "Descanso e alimento",
+            "explanation": "O retorno dos apóstolos, a compaixão de Jesus e a refeição multitudinária revelam o cuidado do Mestre."
+          },
+          {
+            "start": 45,
+            "end": 52,
+            "title": "Jesus sobre as águas",
+            "explanation": "O perigo dos discípulos e a ação de Jesus revelam autoridade e expõem a compreensão ainda limitada dos seguidores."
+          },
+          {
+            "start": 53,
+            "end": 56,
+            "title": "Curas em Genesaré",
+            "explanation": "O reconhecimento de Jesus e a chegada dos enfermos encerram a seção com testemunho de seu poder compassivo."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 5,
+            "insight": "O próprio verso registra algumas curas mesmo diante da incredulidade local."
+          },
+          {
+            "verse": 31,
+            "insight": "Jesus reconhece necessidades de repouso e alimentação dos seus enviados."
+          },
+          {
+            "verse": 52,
+            "insight": "O narrador liga a incompreensão dos discípulos no barco ao sinal anterior dos pães."
+          }
+        ],
+        "biblical_theology": "Jesus cumpre o testemunho bíblico do cuidado pastoral de Deus e manifesta autoridade que não se reduz ao poder político. Na teologia cristã clássica, a missão decorre da iniciativa de Cristo e a graça chama à resposta de fé, sem coerção. Na perspectiva pentecostal arminiana, o Espírito capacita para testemunho e serviço; oramos por curas e sinais segundo a soberania divina, sem atribuir a ausência de cura à culpa do enfermo.",
+        "doctrines": [
+          {
+            "title": "Missão",
+            "verse": 7,
+            "teaching": "Os enviados recebem autoridade de Jesus e são chamados a servir em dependência dele, não de prestígio pessoal.",
+            "limit": "Não conferir poder ilimitado a líderes nem tratar instruções específicas como regras universais."
+          },
+          {
+            "title": "Reino",
+            "verse": 34,
+            "teaching": "A compaixão de Jesus revela o caráter pastoral do reino de Deus por ensino e serviço concretos.",
+            "limit": "Não reduzir a provisão a fórmula de enriquecimento ou usar a fome para pressionar adesão."
+          },
+          {
+            "title": "Fé e discernimento",
+            "verse": 52,
+            "teaching": "A dificuldade de compreender os sinais mostra a necessidade de discipulado contínuo e abertura à revelação de Cristo.",
+            "limit": "Não classificar medo, doença ou dúvidas involuntárias como ausência definitiva de fé."
+          }
+        ],
+        "interpretive_care": "Considere as circunstâncias específicas das instruções missionárias e dos sinais. O texto não legitima diagnósticos de possessão em enfermos, abandono de tratamento, manipulação religiosa ou promessa de prosperidade. A narrativa de João não explica todo sofrimento nem dá licença à violência. Não generalize a rejeição de alguns ouvintes ao povo judeu.",
+        "questions": [
+          "Como o envio dos Doze contrasta com a lógica de prestígio?",
+          "O que distingue o cuidado de Jesus do banquete de Herodes?",
+          "Por que a incompreensão dos discípulos pede crescimento em vez de triunfalismo?"
+        ],
+        "exercise": "Compare os versos 7–13, 30–34 e 45–52. Registre como dependência, repouso e discernimento se relacionam no serviço cristão.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus retorna à sua cidade acompanhado dos discípulos.",
+            "interpretation": "A passagem desloca a narrativa para um ambiente onde sua origem era conhecida e sua autoridade seria questionada.",
+            "limit": "Não determinar a cidade apenas por esta frase."
+          },
+          {
+            "verse": 2,
+            "observation": "O ensino na sinagoga suscita admiração e perguntas.",
+            "interpretation": "A sabedoria e os sinais despertam interesse, mas a reação narrada ainda não significa acolhimento da mensagem.",
+            "limit": "Não confundir curiosidade com fé."
+          },
+          {
+            "verse": 3,
+            "observation": "Os ouvintes evocam o ofício e a família de Jesus e se escandalizam.",
+            "interpretation": "A familiaridade com sua origem social torna-se obstáculo à recepção de sua autoridade.",
+            "limit": "Não resolver debates sobre parentesco só por este verso."
+          },
+          {
+            "verse": 4,
+            "observation": "Jesus fala da falta de honra do profeta na própria terra.",
+            "interpretation": "A observação reconhece a dor da rejeição entre pessoas próximas e situa Jesus na tradição profética.",
+            "limit": "Não presumir que toda crítica prove vocação divina."
+          },
+          {
+            "verse": 5,
+            "observation": "Há poucas curas diante da incredulidade da comunidade.",
+            "interpretation": "O contraste indica resistência local à missão, não ausência absoluta de sinais nem diagnóstico da fé de cada doente.",
+            "limit": "Não culpar pessoas cuja oração por cura não foi atendida."
+          },
+          {
+            "verse": 6,
+            "observation": "Jesus admira a incredulidade e ensina nas aldeias.",
+            "interpretation": "O ministério continua apesar da recusa anterior, preservando o foco no anúncio de sua mensagem.",
+            "limit": "Não converter rejeição em pretexto de hostilidade."
+          },
+          {
+            "verse": 7,
+            "observation": "Os Doze são enviados em pares com autoridade recebida.",
+            "interpretation": "A missão depende da delegação de Jesus e ocorre em cooperação, não como empreendimento autônomo.",
+            "limit": "Não atribuir autoridade irrestrita a discípulos."
+          },
+          {
+            "verse": 8,
+            "observation": "A instrução restringe as provisões e permite o bordão.",
+            "interpretation": "O envio específico enfatiza simplicidade e dependência da hospitalidade durante aquela missão.",
+            "limit": "Não impor privação imprudente em todas as viagens."
+          },
+          {
+            "verse": 9,
+            "observation": "Sandálias são permitidas, sem túnica sobressalente.",
+            "interpretation": "O detalhe completa o quadro de deslocamento missionário com equipamento limitado.",
+            "limit": "Não condenar planejamento e vestuário adequado hoje."
+          },
+          {
+            "verse": 10,
+            "observation": "Os enviados devem permanecer na mesma casa da vila.",
+            "interpretation": "A orientação favorece estabilidade e acolhimento, evitando a busca incessante por condições melhores.",
+            "limit": "Não exigir permanência em hospedagem insegura."
+          },
+          {
+            "verse": 11,
+            "observation": "A recusa da vila implica sair e fazer um sinal de advertência.",
+            "interpretation": "Os discípulos testemunham a seriedade da rejeição sem receber autorização para forçar a adesão.",
+            "limit": "Não perseguir ou humilhar quem discorda."
+          },
+          {
+            "verse": 12,
+            "observation": "Os discípulos anunciam a necessidade de arrependimento.",
+            "interpretation": "A proclamação convoca à mudança de direção e resposta à iniciativa de Deus, não à autopromoção.",
+            "limit": "Não usar culpa manipulativa para conquistar adeptos."
+          },
+          {
+            "verse": 13,
+            "observation": "O relato inclui libertações e curas com unção de óleo.",
+            "interpretation": "Os sinais acompanham a autoridade concedida por Jesus; a nota da edição esclarece o modo da unção.",
+            "limit": "Não converter óleo em objeto mágico ou substituir medicina."
+          },
+          {
+            "verse": 14,
+            "observation": "Herodes ouve notícias de Jesus e surge a hipótese de João ressuscitado.",
+            "interpretation": "O narrador situa as interpretações populares e políticas diante da identidade de Jesus.",
+            "limit": "Não ratificar a hipótese errada do governante."
+          },
+          {
+            "verse": 15,
+            "observation": "Circulam hipóteses sobre Elias e outros profetas.",
+            "interpretation": "As comparações revelam o horizonte profético das expectativas sem resolver a identidade do Cristo.",
+            "limit": "Não tomar opiniões narradas como ensino aprovado."
+          },
+          {
+            "verse": 16,
+            "observation": "Herodes insiste em sua interpretação sobre João.",
+            "interpretation": "A associação prepara o relato retrospectivo de uma morte que o próprio governante havia ordenado.",
+            "limit": "Não inferir seu estado psicológico além da narrativa."
+          },
+          {
+            "verse": 17,
+            "observation": "O relato recorda a prisão de João por causa de Herodias.",
+            "interpretation": "O conflito com a autoridade herodiana situa o testemunho moral em circunstâncias de risco concreto.",
+            "limit": "Não supor que toda perseguição tenha a mesma causa."
+          },
+          {
+            "verse": 18,
+            "observation": "João denuncia a união de Herodes com a mulher do irmão.",
+            "interpretation": "A confrontação profética remete à norma da aliança e expõe o poder político ao exame moral.",
+            "limit": "Não autorizar controle coercitivo da vida privada."
+          },
+          {
+            "verse": 19,
+            "observation": "Herodias deseja a morte de João, mas depende de Herodes.",
+            "interpretation": "O texto identifica a hostilidade e a estrutura de poder que condiciona sua execução.",
+            "limit": "Não estender a culpa às mulheres em geral."
+          },
+          {
+            "verse": 20,
+            "observation": "Herodes reconhece a justiça de João e gosta de ouvi-lo.",
+            "interpretation": "O comportamento contraditório distingue interesse pela palavra de uma resposta obediente a ela.",
+            "limit": "Não identificar simpatia religiosa com conversão."
+          },
+          {
+            "verse": 21,
+            "observation": "O banquete de aniversário reúne as elites da região.",
+            "interpretation": "O ambiente público de prestígio oferece ocasião para a violência que se seguirá.",
+            "limit": "Não declarar pecaminosa toda celebração de aniversário."
+          },
+          {
+            "verse": 22,
+            "observation": "A dança da filha de Herodias agrada aos convidados e ao rei.",
+            "interpretation": "A cena introduz a oferta imprudente feita pelo governante na presença de sua audiência.",
+            "limit": "Não inventar detalhes da apresentação ou da idade."
+          },
+          {
+            "verse": 23,
+            "observation": "Herodes promete até metade do reino.",
+            "interpretation": "A promessa enfática cria uma obrigação pública assumida sem discernimento quanto às consequências.",
+            "limit": "Não tratá-la como modelo de generosidade."
+          },
+          {
+            "verse": 24,
+            "observation": "A jovem consulta a mãe e recebe um pedido de morte.",
+            "interpretation": "A resposta transforma a ocasião festiva em oportunidade de agressão ao profeta.",
+            "limit": "Não atribuir culpa hereditária entre gerações."
+          },
+          {
+            "verse": 25,
+            "observation": "A jovem comunica rapidamente a exigência ao rei.",
+            "interpretation": "A urgência do pedido coloca o governante diante da escolha entre a justiça e a pressão pública.",
+            "limit": "Não reconstituir intenções que o relato não informa."
+          },
+          {
+            "verse": 26,
+            "observation": "Herodes se entristece, mas teme quebrar o juramento perante os presentes.",
+            "interpretation": "A preservação da reputação prevalece sobre a responsabilidade moral, apesar do reconhecimento do justo.",
+            "limit": "Não cumprir compromissos que exijam injustiça."
+          },
+          {
+            "verse": 27,
+            "observation": "A ordem injusta de Herodes leva à morte de João na prisão.",
+            "interpretation": "A narrativa evidencia que fidelidade profética não garante livramento temporal de toda violência.",
+            "limit": "Não romantizar martírio ou buscar perigo."
+          },
+          {
+            "verse": 28,
+            "observation": "A exigência violenta é cumprida e o resultado chega à mãe.",
+            "interpretation": "O desfecho mostra as consequências da cadeia de decisões injustas em torno do poder.",
+            "limit": "Não explorar detalhes violentos para entretenimento."
+          },
+          {
+            "verse": 29,
+            "observation": "Os discípulos de João sepultam seu corpo.",
+            "interpretation": "O ato reconhece a perda e conserva a dignidade do profeta mesmo após sua morte.",
+            "limit": "Não minimizar o luto dos que permanecem."
+          },
+          {
+            "verse": 30,
+            "observation": "Os apóstolos retornam e relatam suas ações e palavras.",
+            "interpretation": "A missão não termina em atos individuais, mas inclui retorno e diálogo com Jesus sobre o serviço.",
+            "limit": "Não confundir prestação de contas com vigilância abusiva."
+          },
+          {
+            "verse": 31,
+            "observation": "Jesus recomenda repouso diante do movimento intenso de pessoas.",
+            "interpretation": "O cuidado com seus enviados reconhece necessidades corporais legítimas mesmo em meio às demandas ministeriais.",
+            "limit": "Não medir espiritualidade por exaustão."
+          },
+          {
+            "verse": 32,
+            "observation": "Eles se deslocam de barco para um lugar mais tranquilo.",
+            "interpretation": "O movimento procura concretizar a proposta de descanso e distância momentânea da multidão.",
+            "limit": "Não tratar retiro como fuga desonrosa."
+          },
+          {
+            "verse": 33,
+            "observation": "A multidão reconhece a saída e chega primeiro.",
+            "interpretation": "A procura intensa por Jesus impede o repouso inicialmente planejado e prepara a resposta compassiva.",
+            "limit": "Não exigir disponibilidade ilimitada de líderes."
+          },
+          {
+            "verse": 34,
+            "observation": "Jesus tem compaixão da multidão como de ovelhas sem pastor.",
+            "interpretation": "O ensino responde à desorientação percebida e revela a disposição pastoral do Mestre diante do povo.",
+            "limit": "Não apropriar a metáfora para dominar pessoas."
+          },
+          {
+            "verse": 35,
+            "observation": "Os discípulos observam a hora avançada e o lugar deserto.",
+            "interpretation": "O relato apresenta necessidades concretas de logística e alimentação, não mera falta de fervor.",
+            "limit": "Não desprezar observações práticas."
+          },
+          {
+            "verse": 36,
+            "observation": "Eles sugerem que a multidão procure alimento nas localidades próximas.",
+            "interpretation": "A solução proposta considera os recursos habituais disponíveis fora daquele lugar.",
+            "limit": "Não caricaturar os discípulos como indiferentes."
+          },
+          {
+            "verse": 37,
+            "observation": "Jesus desafia os discípulos a oferecer alimento e eles mencionam alto custo.",
+            "interpretation": "A nota ONBV identifica duzentos denários, expressando a desproporção entre recursos imaginados e demanda.",
+            "limit": "Não transformar a ordem em cobrança de doações."
+          },
+          {
+            "verse": 38,
+            "observation": "Jesus pergunta pelos pães e manda verificar os recursos disponíveis.",
+            "interpretation": "A resposta concreta dos discípulos prepara o sinal sem fazer da disponibilidade um mérito que obrigue Deus.",
+            "limit": "Não prometer multiplicação financeira."
+          },
+          {
+            "verse": 39,
+            "observation": "A multidão recebe instrução para sentar-se na grama verde.",
+            "interpretation": "A organização serve ao acolhimento do povo e à distribuição que se seguirá.",
+            "limit": "Não atribuir sentido oculto obrigatório à grama."
+          },
+          {
+            "verse": 40,
+            "observation": "O povo se distribui em grupos de cinquenta e cem.",
+            "interpretation": "O arranjo narrado demonstra ordem prática para atender uma grande multidão.",
+            "limit": "Não impor tamanhos de grupos eclesiásticos."
+          },
+          {
+            "verse": 41,
+            "observation": "Jesus dá graças, entrega os pães aos discípulos e reparte os peixes entre todos.",
+            "interpretation": "A iniciativa do Mestre e a participação dos enviados expressam o cuidado divino com necessidades reais.",
+            "limit": "Não converter o gesto em fórmula de resultados."
+          },
+          {
+            "verse": 42,
+            "observation": "Todos comem até ficarem satisfeitos.",
+            "interpretation": "A narrativa afirma a suficiência concreta do alimento concedido naquela ocasião.",
+            "limit": "Não prometer abundância material universal."
+          },
+          {
+            "verse": 43,
+            "observation": "São recolhidos doze cestos de sobras da refeição.",
+            "interpretation": "O detalhe testemunha a amplitude do sinal e o recolhimento do alimento restante.",
+            "limit": "Não inventar simbolismo obrigatório para cada cesto."
+          },
+          {
+            "verse": 44,
+            "observation": "O narrador registra aproximadamente cinco mil homens na refeição.",
+            "interpretation": "A indicação acentua a escala do acontecimento sem fornecer contagem de todos os presentes.",
+            "limit": "Não acrescentar total demográfico não informado."
+          },
+          {
+            "verse": 45,
+            "observation": "Jesus envia os discípulos pelo mar em direção a Betsaida e despede a multidão.",
+            "interpretation": "O Mestre organiza a transição da refeição para outra etapa do ministério e assume a despedida do povo.",
+            "limit": "Não tomar embarque como ritual espiritual."
+          },
+          {
+            "verse": 46,
+            "observation": "Jesus sobe ao monte para orar após a despedida.",
+            "interpretation": "A oração aparece como dimensão da vida do próprio Mestre, não alternativa de prestígio público.",
+            "limit": "Não impor o monte como lugar obrigatório de oração."
+          },
+          {
+            "verse": 47,
+            "observation": "Os discípulos estão no lago e Jesus permanece sozinho em terra.",
+            "interpretation": "A separação espacial prepara a dificuldade enfrentada pelos enviados e o encontro que se seguirá.",
+            "limit": "Não supor abandono divino pela distância física."
+          },
+          {
+            "verse": 48,
+            "observation": "Jesus vê os discípulos em apuros e caminha em sua direção sobre a água.",
+            "interpretation": "O relato associa percepção da necessidade e autoridade extraordinária de Cristo sobre o ambiente natural.",
+            "limit": "Não reproduzir o sinal colocando-se em perigo."
+          },
+          {
+            "verse": 49,
+            "observation": "Os discípulos gritam de medo, imaginando ver um fantasma.",
+            "interpretation": "A reação indica que o fenômeno não é imediatamente reconhecido como presença de Jesus.",
+            "limit": "Não inferir doutrina sobre fantasmas da reação."
+          },
+          {
+            "verse": 50,
+            "observation": "Jesus responde prontamente identificando-se e encorajando os assustados.",
+            "interpretation": "A palavra do Mestre orienta a confiança para sua própria presença, em contraste com o terror dos discípulos.",
+            "limit": "Não condenar quem sente medo involuntariamente."
+          },
+          {
+            "verse": 51,
+            "observation": "Jesus entra no barco e o vento cessa.",
+            "interpretation": "O sinal manifesta sua autoridade e deixa os discípulos ainda incapazes de compreender plenamente o acontecimento.",
+            "limit": "Não garantir cessação imediata de toda adversidade."
+          },
+          {
+            "verse": 52,
+            "observation": "A incompreensão é ligada ao sinal dos pães e ao coração endurecido.",
+            "interpretation": "O comentário do narrador mostra que ter visto milagres não equivale a compreender a identidade de Jesus.",
+            "limit": "Não interpretar toda dúvida como rejeição definitiva."
+          },
+          {
+            "verse": 53,
+            "observation": "A travessia termina com o desembarque em Genesaré.",
+            "interpretation": "O detalhe geográfico indica nova etapa do ministério sem explicar todas as circunstâncias da rota.",
+            "limit": "Não reconstruir itinerário além do texto."
+          },
+          {
+            "verse": 54,
+            "observation": "As pessoas reconhecem Jesus assim que ele chega.",
+            "interpretation": "O reconhecimento contrasta com episódios anteriores de incompreensão e inicia nova procura pelo Mestre.",
+            "limit": "Não presumir fé salvadora automática em toda a população."
+          },
+          {
+            "verse": 55,
+            "observation": "A notícia se espalha e os enfermos são trazidos em esteiras.",
+            "interpretation": "A ação comunitária expressa expectativa de cura e mobilização em favor de pessoas necessitadas.",
+            "limit": "Não expor pacientes sem consentimento hoje."
+          },
+          {
+            "verse": 56,
+            "observation": "Os enfermos procuram tocar o manto de Jesus e recebem cura.",
+            "interpretation": "O relato atribui o resultado à presença e autoridade de Jesus, não à capacidade autônoma do tecido.",
+            "limit": "Não comercializar objetos ou prometer cura garantida."
+          }
+        ]
+      }
+    }
+  }
+]

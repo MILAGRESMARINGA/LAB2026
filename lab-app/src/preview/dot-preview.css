@@ -33,3 +33,12 @@ body{margin:0}*{box-sizing:border-box}button,input,select{font:inherit}button,a,
  .dot-app .dot-role-switch {max-width:100%;flex-wrap:wrap}
  .dot-app .dot-request>.dot-primary,.dot-app .dot-request>.dot-secondary {flex-basis:100%;width:100%}
 }
+
+/* The same read-only context component can be explored without a real account. */
+.dot-reader-cultural{border:1px solid var(--line);border-radius:10px;margin:0 0 22px;padding:12px 14px;font-size:15px;line-height:1.65;overflow-wrap:anywhere}
+.dot-reader-cultural summary{font-weight:600;color:var(--green);padding:9px 0;min-height:44px}
+.dot-reader-cultural details{border-top:1px solid var(--line);padding:8px 0;margin-top:8px}
+.dot-reader-cultural article{border-top:1px solid var(--line);padding:12px 0}
+.dot-reader-cultural article h4{margin:0 0 8px;font-size:16px}
+.dot-reader-cultural article p{margin:8px 0}
+.dot-reader-cultural small{display:block;color:var(--muted)}

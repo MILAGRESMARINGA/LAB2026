@@ -1,0 +1,1204 @@
+[
+  {
+    "book_id": 3,
+    "chapter_number": 3,
+    "study": {
+      "literary_context": {
+        "author": "Levítico integra o Pentateuco, tradicionalmente associado a Moisés, a quem as instruções cultuais são comunicadas desde o início do livro.",
+        "audience": "As famílias de Israel e os sacerdotes descendentes de Arão, chamados a organizar o culto segundo a aliança do Senhor; a igreja recebe esse testemunho em sua leitura canônica.",
+        "genre": "Instrução de culto e legislação sobre as ofertas de comunhão, com casos paralelos e disposição conclusiva.",
+        "setting": "O Tabernáculo construído em Êxodo é agora o lugar indicado para as ofertas. A oferta queimada integral e a de cereais precedem este capítulo; Levítico 7 completa as disposições sobre as ofertas de paz."
+      },
+      "exegesis": {
+        "structure": "1–5: oferta bovina; 6–11: oferta de cordeiro; 12–16: oferta de cabra; 17: disposição permanente relativa à gordura e ao sangue.",
+        "terms": [
+          {
+            "term": "Oferta de gratidão",
+            "explanation": "A nota da ONBV também admite oferta de comunhão, pacífica ou de paz. Designa uma classe de sacrifícios cuja regulamentação em Levítico 7 inclui refeições, gratidão, votos e ofertas voluntárias."
+          },
+          {
+            "term": "Sem defeito",
+            "explanation": "Condição cultual do animal oferecido, comum às duas primeiras modalidades explicitamente neste capítulo; não é um padrão de valor humano."
+          },
+          {
+            "term": "Gordura",
+            "explanation": "Porção reservada ao Senhor, cuja descrição se concentra em partes internas e, no caso do cordeiro, também na cauda."
+          },
+          {
+            "term": "Sangue",
+            "explanation": "Elemento destinado ao altar neste rito; Levítico 17:11 vincula o sangue à vida e à expiação, esclarecendo o contexto da restrição alimentar."
+          }
+        ]
+      },
+      "theology": "O Senhor da aliança institui meios de reconhecimento de sua presença e comunhão. O sacrifício de gratidão não se reduz a uma transação para obter riquezas nem é simplesmente equivalente ao holocausto integral; neste caso, porções específicas são destinadas ao altar, e as refeições são reguladas em Levítico 7. A vida, ligada ao sangue em Levítico 17, merece reverência no culto. Na leitura cristã, por meio de Jesus oferecem-se continuamente louvor e boas obras; a entrega de nossa vida é resposta às misericórdias de Deus, conforme Romanos 12. A perspectiva pentecostal arminiana reconhece a graça que antecede nossa resposta livre e perseverante, o Espírito que capacita o serviço, e o amor ao próximo como fruto da fé, não mérito para comprar perdão.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 7,
+          "start": 11,
+          "end": 18,
+          "explanation": "Expande a norma das ofertas de paz, distingue gratidão, voto e oferta voluntária e regula o consumo da carne."
+        },
+        {
+          "book_id": 3,
+          "chapter": 17,
+          "start": 10,
+          "end": 14,
+          "explanation": "Explica a ligação do sangue com a vida e seu uso cultual na expiação, justificando a restrição no contexto da aliança."
+        },
+        {
+          "book_id": 58,
+          "chapter": 13,
+          "start": 15,
+          "end": 16,
+          "explanation": "Por meio de Jesus, a comunidade oferece louvor, pratica o bem e reparte recursos; não é uma repetição do sacrifício levítico."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 1,
+          "end": 2,
+          "explanation": "A resposta cristã às misericórdias de Deus é uma existência oferecida em adoração, com renovação da conduta e do pensamento."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural para aprofundar as distinções entre ofertas de paz e outros ritos do antigo Israel."
+        }
+      ],
+      "reflection": "Gratidão não é controlar a resposta de Deus. A oferta de comunhão recordava que a vida se encontra diante do Senhor e que nem tudo pertence ao uso particular. A comunidade cristã pode expressar gratidão repartindo tempo, recursos e atenção sem transformar partilha em preço das bênçãos.",
+      "tension": "Como reconhecer os dons recebidos sem medir a fé de alguém pela quantidade do que oferece? Como respeitar as prescrições históricas de Israel distinguindo-as das práticas de culto cristãs?",
+      "learning": "Levítico 3 regulamenta a oferta de comunhão segundo diferentes animais, com repetição de atos comuns, destino da porção de gordura e uma regra conclusiva para as famílias de Israel. A leitura cristã valoriza a gratidão e a comunhão pela graça, sem reeditar os ritos.",
+      "applications": [
+        "Reserve um momento de oração para reconhecer bens recebidos que não são fruto apenas de seu esforço.",
+        "Planeje uma partilha concreta conforme seus recursos e em respeito à autonomia e dignidade de quem recebe.",
+        "Leia a regulamentação posterior de Levítico 7 e distinga o que a passagem afirma do simbolismo que você poderia imaginar."
+      ],
+      "prayer": "Senhor, agradecemos porque a vida e a graça vêm de ti. Pelo Espírito, concede-nos coração generoso e sincero, livre de barganhas e de imposições. Que nossa confiança repouse em Cristo e que nossas atitudes expressem o amor ao próximo. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "3:3",
+        "edition": "ONBV",
+        "thesis": "A oferta de comunhão tem modalidades distintas, mas conserva o sentido de dedicação ao Senhor por meio das prescrições cultuais e da reverência pela vida.",
+        "summary": "O capítulo dispõe sobre três modalidades de oferta de comunhão: bovino, cordeiro e cabra. Em cada modalidade encontram-se a apresentação do animal, a atuação sacerdotal com o sangue e a destinação de partes específicas ao altar. A conclusão reserva a gordura ao Senhor e proíbe o consumo de gordura e sangue nas famílias israelitas.",
+        "reading_method": "Compare as três descrições observando primeiro os elementos comuns e depois as particularidades. Leia Levítico 7 e 17 como complementos e diferencie as normas antigas das aplicações cristãs de gratidão e serviço.",
+        "movements": [
+          {
+            "title": "Oferta bovina",
+            "start": 1,
+            "end": 5,
+            "explanation": "A primeira modalidade estabelece o padrão dos atos de apresentação e das porções reservadas."
+          },
+          {
+            "title": "Oferta de cordeiro",
+            "start": 6,
+            "end": 11,
+            "explanation": "A segunda modalidade repete a estrutura principal, acrescentando a particularidade da gordura da cauda."
+          },
+          {
+            "title": "Oferta de cabra",
+            "start": 12,
+            "end": 16,
+            "explanation": "A terceira modalidade mantém a dedicação de partes ao Senhor e declara a pertença da gordura a ele."
+          },
+          {
+            "title": "Norma conclusiva",
+            "start": 17,
+            "end": 17,
+            "explanation": "A disposição final estende o ensino à vida das famílias da comunidade de Israel."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A nota da tradução amplia o sentido do nome da oferta para comunhão e paz."
+          },
+          {
+            "verse": 5,
+            "insight": "A fórmula de aroma agradável descreve a aceitação no contexto do culto prescrito."
+          },
+          {
+            "verse": 9,
+            "insight": "A gordura da cauda distingue a descrição do cordeiro, sem mudar a finalidade da oferta."
+          },
+          {
+            "verse": 17,
+            "insight": "O mandamento conclusivo menciona diretamente todas as famílias israelitas."
+          }
+        ],
+        "biblical_theology": "A comunhão com Deus e a reverência pela vida atravessam o ensino de Israel. O Novo Testamento não manda repetir essa cerimônia: Hebreus 13 relaciona o sacrifício de louvor à mediação de Jesus e à partilha com quem precisa. Romanos 12 situa a entrega humana depois das misericórdias divinas, portanto como resposta à graça e não como compra de sua aceitação.",
+        "doctrines": [
+          {
+            "title": "Gratidão",
+            "verse": 1,
+            "teaching": "O reconhecimento agradecido de Deus pertence à vida da comunidade e pode ser expresso por meios concretos.",
+            "limit": "Nenhuma contribuição compra aceitação, cura ou prosperidade."
+          },
+          {
+            "title": "Pertencimento ao Senhor",
+            "verse": 16,
+            "teaching": "A porção reservada ao Senhor distingue a finalidade cultual da oferta e orienta sua destinação.",
+            "limit": "Não sacralizar interesses financeiros de líderes contemporâneos."
+          },
+          {
+            "title": "Reverência pela vida",
+            "verse": 17,
+            "teaching": "A restrição do sangue se esclarece em Levítico 17 pela relação entre sangue, vida e altar no culto de Israel.",
+            "limit": "Não usar o rito para prescrever tratamentos, alimentação ou violência na atualidade."
+          }
+        ],
+        "interpretive_care": "A oferta de comunhão não deve ser confundida com todas as demais ofertas nem interpretada como uma antecipação mecânica de cada detalhe da obra de Jesus. Respeitar a vida religiosa de Israel e a historicidade de seus ritos evita o antissemitismo. As categorias de gordura e sangue pertencem ao texto antigo; não transformá-las em dieta terapêutica, obrigação ritual cristã, recurso de superstição ou julgamento da espiritualidade de judeus e cristãos.",
+        "questions": [
+          "O que se repete nas três modalidades de oferta e quais detalhes variam?",
+          "Como Levítico 7 e 17 esclarecem a comunhão e a relação entre sangue e vida?",
+          "Como praticar gratidão e partilha sem incorrer em barganha religiosa?"
+        ],
+        "exercise": "Faça duas colunas: elementos do culto descritos em Levítico 3 e respostas cristãs explicitadas em Hebreus 13:15–16. Depois escolha um ato de louvor ou partilha que possa realizar sem esperar recompensa.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A oferta de gratidão pode ser um bovino, macho ou fêmea, sem defeito.",
+            "interpretation": "A possibilidade de apresentar diferentes animais preserva a mesma finalidade de comunhão diante do Senhor.",
+            "limit": "O critério cultual não classifica a dignidade de pessoas conforme condições físicas."
+          },
+          {
+            "verse": 2,
+            "observation": "O ofertante põe a mão no animal e os sacerdotes apresentam o sangue no altar.",
+            "interpretation": "O gesto vincula a pessoa à oferta, enquanto a atuação sacerdotal situa o reconhecimento da vida na ordem da aliança.",
+            "limit": "Não é um procedimento cristão contemporâneo nem uma fórmula mágica de transferência."
+          },
+          {
+            "verse": 3,
+            "observation": "São destinadas ao fogo do altar as gorduras que envolvem as vísceras.",
+            "interpretation": "O sacrifício distingue a porção reservada ao Senhor daquilo que será destinado à refeição regulada posteriormente.",
+            "limit": "Não atribuir virtudes espirituais próprias a essas partes do animal."
+          },
+          {
+            "verse": 4,
+            "observation": "O relato especifica a gordura dos rins e o lóbulo do fígado.",
+            "interpretation": "A precisão dessas partes manifesta a organização concreta do culto antigo, no qual a oferta não dependia de invenções particulares.",
+            "limit": "Não converter o inventário em um manual religioso atual."
+          },
+          {
+            "verse": 5,
+            "observation": "Os descendentes de Arão queimam a porção sobre o altar, descrita como aroma agradável.",
+            "interpretation": "A linguagem de aceitação expressa o caráter relacional da oferta prescrita ao Senhor, não o domínio humano sobre Deus.",
+            "limit": "Não confundir aroma físico com aprovação divina automática."
+          },
+          {
+            "verse": 6,
+            "observation": "A oferta do rebanho de pequeno porte também pode ser macho ou fêmea, desde que sem defeito.",
+            "interpretation": "A mesma condição de integridade acompanha a mudança de espécie, exprimindo continuidade na dedicação cultual.",
+            "limit": "Não criar uma escala de valor espiritual baseada no custo."
+          },
+          {
+            "verse": 7,
+            "observation": "O cordeiro destinado à oferta é apresentado diante do Senhor.",
+            "interpretation": "O centro da ação não é o animal em si, mas a relação do israelita com Deus dentro da aliança.",
+            "limit": "Não generalizar que todo cordeiro mencionado seja uma profecia específica."
+          },
+          {
+            "verse": 8,
+            "observation": "A imposição da mão e a apresentação do sangue pelos sacerdotes se repetem na oferta do cordeiro.",
+            "interpretation": "A recorrência evidencia um padrão comum de responsabilidade do ofertante e de serviço sacerdotal, apesar das diferenças materiais.",
+            "limit": "Não reproduzir sacrifícios nem aplicar o rito a pessoas."
+          },
+          {
+            "verse": 9,
+            "observation": "Entre as porções do cordeiro está a gordura da cauda, além da gordura das vísceras.",
+            "interpretation": "A mudança de animal traz particularidades na descrição da porção reservada, sem alterar o sentido principal do culto.",
+            "limit": "Não interpretar o detalhe anatômico como código oculto."
+          },
+          {
+            "verse": 10,
+            "observation": "Os rins e a porção do fígado aparecem novamente na lista da oferta.",
+            "interpretation": "O paralelismo entre os casos revela regularidade na destinação das partes, em vez de liberdade para reinventar a cerimônia.",
+            "limit": "Não inferir que órgãos determinados exerçam poder religioso."
+          },
+          {
+            "verse": 11,
+            "observation": "O sacerdote queima no altar a porção de gratidão destinada a Deus.",
+            "interpretation": "A função sacerdotal concretiza a dedicação da oferta recebida no contexto histórico da aliança de Israel.",
+            "limit": "Serviço ministerial atual não se confunde com o trabalho levítico."
+          },
+          {
+            "verse": 12,
+            "observation": "A cabra é outra possibilidade de animal apresentado ao Senhor.",
+            "interpretation": "A introdução de uma terceira modalidade mostra variedade de provisão dentro das normas comuns de culto.",
+            "limit": "Não associar a espécie a um nível de aceitação superior ou inferior."
+          },
+          {
+            "verse": 13,
+            "observation": "Também na oferta da cabra há imposição da mão e apresentação sacerdotal do sangue.",
+            "interpretation": "O texto retoma os mesmos atos para integrar a nova modalidade à unidade do rito de comunhão.",
+            "limit": "Não tomar a descrição como ordem para reproduzir o abate hoje."
+          },
+          {
+            "verse": 14,
+            "observation": "A gordura das vísceras da cabra integra a porção destinada à oferta queimada.",
+            "interpretation": "A classificação cultual diferencia o que é destinado ao altar daquilo que pertence às demais disposições da oferta.",
+            "limit": "Não identificar gordura em geral com maldade moral."
+          },
+          {
+            "verse": 15,
+            "observation": "Os rins e o lóbulo do fígado são novamente mencionados entre as partes.",
+            "interpretation": "Essa terceira enumeração completa o paralelo com as porções do bovino e do cordeiro, dando consistência às prescrições.",
+            "limit": "Não buscar nessa repetição uma revelação numérica secreta."
+          },
+          {
+            "verse": 16,
+            "observation": "A oferta queimada é agradável e toda a gordura é declarada pertencente ao Senhor.",
+            "interpretation": "O texto explicita a pertença da porção cultual a Deus, indicando que ela não fica à disposição do ofertante.",
+            "limit": "Não deduzir que o ser humano possa comprar o favor divino."
+          },
+          {
+            "verse": 17,
+            "observation": "O mandamento permanente às famílias de Israel proíbe consumir gordura e sangue.",
+            "interpretation": "A orientação ultrapassa o episódio da apresentação no santuário e organiza a vida da comunidade da aliança; Levítico 17 relaciona sangue à vida.",
+            "limit": "Não prescrever dieta médica, desprezar judeus ou impor ritos alimentares sem considerar contexto canônico."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 3,
+    "chapter_number": 4,
+    "study": {
+      "literary_context": {
+        "author": "Levítico integra o Pentateuco, tradicionalmente relacionado a Moisés, mediador das instruções que o relato atribui ao Senhor.",
+        "audience": "Israel, comunidade da aliança organizada em torno do Tabernáculo, com sacerdotes, líderes e integrantes comuns. A leitura cristã respeita esse destinatário histórico.",
+        "genre": "Prescrições cultuais casuísticas para pecados inadvertidos e ofertas pelo pecado.",
+        "setting": "A sequência das ofertas em Levítico 1–3 é seguida pelas instruções que tratam da transgressão involuntária no culto e na comunidade. O santuário recém-instalado em Êxodo organiza o serviço de Israel."
+      },
+      "exegesis": {
+        "structure": "1–2: escopo da instrução; 3–12: sacerdote ungido; 13–21: comunidade; 22–26: líder; 27–35: integrante comum, com duas alternativas de oferta.",
+        "terms": [
+          {
+            "term": "Pecado inadvertido",
+            "explanation": "Transgressão cometida sem intenção ou sem conhecimento, conforme a nota ONBV de 4:2. A descoberta da falta exige tratamento, mas não equivale a rebeldia deliberada."
+          },
+          {
+            "term": "Oferta pelo pecado",
+            "explanation": "Sacrifício de purificação e expiação previsto para os casos descritos, com procedimentos distintos segundo a função do ofertante."
+          },
+          {
+            "term": "Expiação",
+            "explanation": "Ação ritual que trata a culpa na aliança mosaica, acompanhada da promessa de perdão. Não significa compra da graça ou poder independente dos elementos do rito."
+          },
+          {
+            "term": "Sacerdote ungido",
+            "explanation": "Responsável pelo serviço cultual cuja transgressão repercute sobre o povo na economia da aliança. O texto não confere impecabilidade ao representante."
+          }
+        ]
+      },
+      "theology": "Santidade e misericórdia aparecem juntas: Deus revela que o erro não deixa de importar por ser inadvertido e fornece um modo de tratar a culpa já conhecida. A distinção entre o sacerdote, a comunidade, o líder e o integrante comum corresponde ao serviço e à representação no culto antigo, não a diferenças de valor humano. Hebreus apresenta o sacrifício voluntário e suficiente de Cristo como fundamento do acesso e da purificação da consciência. Na perspectiva pentecostal arminiana, a iniciativa graciosa de Deus permite responder pela fé e pelo arrependimento, e o Espírito chama à santidade responsável; obras de reparação não compram o perdão. A relação cristológica não diminui a dignidade da tradição e do povo de Israel.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 5,
+          "start": 1,
+          "end": 6,
+          "explanation": "Levítico 5 descreve casos concretos de culpa percebida posteriormente e introduz a confissão, mostrando a relação entre reconhecimento e resposta à falta."
+        },
+        {
+          "book_id": 4,
+          "chapter": 15,
+          "start": 22,
+          "end": 29,
+          "explanation": "A instrução de Números também distingue faltas comunitárias inadvertidas e individuais e explicita a inclusão dos estrangeiros que vivem entre o povo, com seu próprio procedimento."
+        },
+        {
+          "book_id": 58,
+          "chapter": 9,
+          "start": 11,
+          "end": 14,
+          "explanation": "Hebreus distingue a oferta repetida do culto antigo da entrega voluntária de Cristo, suficiente e purificadora da consciência para o serviço de Deus."
+        },
+        {
+          "book_id": 62,
+          "chapter": 1,
+          "start": 5,
+          "end": 10,
+          "explanation": "João relaciona andar na luz, confessar o pecado e receber purificação pela obra de Jesus, sem negar a realidade da falha humana."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: o comentário pode ampliar a contextualização das ofertas e da purificação no antigo Oriente Próximo. A exposição baseia-se na ONBV e nas referências bíblicas verificadas."
+        }
+      ],
+      "reflection": "O capítulo não idealiza a comunidade da aliança como incapaz de errar. Até um sacerdote pode transgredir, e práticas coletivas podem precisar de revisão. A revelação do erro não é o fim da história: a mesma palavra que exige responsabilidade oferece um caminho de restauração. Na fé cristã, a confiança em Cristo permite confessar suas faltas sem procurar desculpas e sem entregar a consciência a quem pretenda controlar o perdão.",
+      "tension": "Como acolher a correção de uma falta que não percebíamos sem cair na autodefesa nem aceitar acusações injustas? Como a liderança assume a responsabilidade por suas decisões sem culpabilizar indiscriminadamente a comunidade?",
+      "learning": "A oferta pelo pecado trata as transgressões inadvertidas de pessoas e da comunidade na aliança israelita. O reconhecimento da falta convoca resposta responsável, e a promessa de perdão mostra a provisão graciosa de Deus.",
+      "applications": [
+        "Quando perceber um erro que causou prejuízo, escute os afetados, reconheça os fatos e busque uma reparação adequada sem justificar o dano pela falta de intenção.",
+        "Se exerce liderança, aceite prestação de contas e revise práticas coletivas que possam causar prejuízo, sem expor pessoas vulneráveis ou presumir culpa coletiva.",
+        "Ore e confesse suas falhas com confiança em Cristo; não aceite que a graça dependa de pagamento, sacrifício repetido ou submissão a um mediador humano."
+      ],
+      "prayer": "Senhor, dá-nos humildade para reconhecer faltas que não percebíamos, sabedoria para corrigir o que podemos e coragem para não esconder as responsabilidades. Obrigado pela obra suficiente de Cristo; que o Espírito nos conduza em verdade, amor e santidade. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "3:4",
+        "edition": "ONBV",
+        "thesis": "A santidade do Senhor revela a culpa inadvertida e oferece, na aliança de Israel, um caminho de restauração que inclui representantes e integrantes comuns.",
+        "summary": "A instrução começa delimitando os pecados cometidos sem intenção. O sacerdote ungido e a comunidade apresentam novilhos, cujo sangue é levado ao interior do Tabernáculo e cujos restos recebem tratamento fora do acampamento. Para um líder ou integrante comum, o rito se concentra no altar exterior, com ofertas distintas. A promessa de perdão acompanha os procedimentos comunitário e individuais.",
+        "reading_method": "Observe primeiro os destinatários e os procedimentos prescritos a cada um. Compare as repetições e diferenças do uso do sangue, do animal e da porção de gordura. Leia a promessa de perdão dentro da aliança de Israel antes de relacioná-la à obra de Cristo.",
+        "movements": [
+          {
+            "title": "Escopo da instrução",
+            "start": 1,
+            "end": 2,
+            "explanation": "A nova palavra do Senhor define as faltas cometidas sem intenção como objeto das prescrições."
+          },
+          {
+            "title": "Sacerdote ungido",
+            "start": 3,
+            "end": 12,
+            "explanation": "A falta do sacerdote repercute sobre o povo e envolve um procedimento que alcança o interior do santuário."
+          },
+          {
+            "title": "A comunidade",
+            "start": 13,
+            "end": 21,
+            "explanation": "A descoberta de uma transgressão comum convoca representantes e sacerdote ao rito coletivo com promessa de perdão."
+          },
+          {
+            "title": "Liderança responsável",
+            "start": 22,
+            "end": 26,
+            "explanation": "O líder que reconhece uma falta apresenta um bode em oferta pessoal, com aplicação do sangue no altar exterior."
+          },
+          {
+            "title": "Integrante comum",
+            "start": 27,
+            "end": 35,
+            "explanation": "A oferta individual pode ser de uma cabra ou ovelha, com procedimento semelhante e garantia de restauração."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 3,
+            "insight": "A culpa do representante sacerdotal não se restringe à sua esfera privada."
+          },
+          {
+            "verse": 13,
+            "insight": "A falta compartilhada pode permanecer inicialmente desconhecida de toda a comunidade."
+          },
+          {
+            "verse": 23,
+            "insight": "O reconhecimento pode ocorrer pela conscientização promovida por outra pessoa."
+          },
+          {
+            "verse": 35,
+            "insight": "O perdão é anunciado também no encerramento da alternativa da oferta individual."
+          }
+        ],
+        "biblical_theology": "A abordagem israelita da culpa inadvertida continua em Levítico 5 e Números 15. No Novo Testamento, Hebreus 9 destaca a singularidade da entrega de Cristo, enquanto 1 João 1 apresenta a confissão e a purificação como resposta a Deus. A fé que acolhe o perdão não se confunde com a tentativa de adquirir graça por méritos; ela produz reconhecimento e mudança. A santidade cristã é conscientização e resposta à graça, não reprodução integral dos ritos antigos.",
+        "doctrines": [
+          {
+            "title": "Responsabilidade",
+            "verse": 2,
+            "teaching": "A falta de intenção não torna um ato contrário ao mandamento moralmente irrelevante, embora a própria lei distinga modos de transgressão.",
+            "limit": "Não equiparar todo acidente, esquecimento ou ignorância a uma intenção de causar dano."
+          },
+          {
+            "title": "Representação e serviço",
+            "verse": 3,
+            "teaching": "A responsabilidade especial do sacerdote na aliança mostra a dimensão comunitária de seu serviço e de sua falha.",
+            "limit": "Não deduzir superioridade espiritual, inocência automática ou culpa coletiva dos membros."
+          },
+          {
+            "title": "Graça e restauração",
+            "verse": 20,
+            "teaching": "Deus mesmo provê em sua aliança tratamento para o pecado conhecido e promete restauração ao povo.",
+            "limit": "Não entender perdão como poder adquirido mediante ritual, dinheiro ou favores humanos."
+          },
+          {
+            "title": "Fé e confissão",
+            "verse": 35,
+            "teaching": "A oferta é seguida de uma promessa de perdão; a leitura cristã encontra em Cristo o fundamento suficiente para a confissão esperançosa.",
+            "limit": "Não usar o texto para reinstaurar sacrifícios ou negar o respeito devido ao povo judeu."
+          }
+        ],
+        "interpretive_care": "O rito de Israel pressupõe um santuário, sacerdotes e categorias próprias da aliança mosaica. Não use suas prescrições para promover crueldade, discriminação, confissão coerciva ou cobrança de ofertas. Distinga a responsabilidade comunitária por práticas compartilhadas da condenação indiscriminada de pessoas que não participaram delas. A leitura cristã de Hebreus não autoriza desprezo ao judaísmo. A fé e o arrependimento não substituem a apuração responsável e a reparação possível.",
+        "questions": [
+          "O que o capítulo revela sobre a responsabilidade de quem não percebeu que estava errado?",
+          "Por que o texto diferencia a oferta de representantes e a oferta individual, sem justificar privilégios?",
+          "Como Hebreus 9 e 1 João 1 nos ajudam a compreender o perdão e o reconhecimento da culpa hoje?"
+        ],
+        "exercise": "Compare em quatro colunas os destinatários, a oferta, o tratamento ritual e a declaração de perdão. Depois escreva uma resposta prática a uma falta inadvertida, distinguindo reconhecimento, responsabilização, reparação e confiança em Deus.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor transmite a Moisés instruções adicionais.",
+            "interpretation": "A lei procede da iniciativa divina e integra o ensino da aliança.",
+            "limit": "Não presumir que toda instrução privada atual tenha a mesma autoridade."
+          },
+          {
+            "verse": 2,
+            "observation": "O mandamento abrange desobediências cometidas sem intenção.",
+            "interpretation": "A falta inadvertida não deixa de exigir tratamento conforme a lei quando descoberta.",
+            "limit": "Não equiparar automaticamente descuido, acidente e rebeldia deliberada."
+          },
+          {
+            "verse": 3,
+            "observation": "O sacerdote ungido que peca traz culpa sobre o povo e deve apresentar um novilho sem defeito.",
+            "interpretation": "A responsabilidade cultual do representante afeta a comunidade que lhe foi confiada.",
+            "limit": "Não declarar culpados todos os membros de uma igreja por erro desconhecido de um líder."
+          },
+          {
+            "verse": 4,
+            "observation": "O sacerdote apresenta o animal à entrada da Tenda, com imposição de mão e sacrifício.",
+            "interpretation": "O gesto identifica a oferta com a situação daquele que precisa de expiação.",
+            "limit": "Não reproduzir sacrifícios animais como prática cristã."
+          },
+          {
+            "verse": 5,
+            "observation": "O sangue do novilho é levado para o interior do Tabernáculo.",
+            "interpretation": "A situação do sacerdote exige tratamento ritual em área mais interna do santuário.",
+            "limit": "Não atribuir ao sangue animal eficácia espiritual autônoma."
+          },
+          {
+            "verse": 6,
+            "observation": "O sangue é aspergido sete vezes diante do véu.",
+            "interpretation": "A ação repetida segue a determinação concreta do rito israelita.",
+            "limit": "Não fazer do número sete uma fórmula contemporânea de perdão."
+          },
+          {
+            "verse": 7,
+            "observation": "Parte do sangue é aplicada ao altar de incenso e o restante à base do altar externo.",
+            "interpretation": "O procedimento alcança os lugares ligados ao serviço daquele sacerdote, distinguindo os dois altares.",
+            "limit": "Não transformar objetos religiosos atuais em canais obrigatórios de expiação."
+          },
+          {
+            "verse": 8,
+            "observation": "A remoção da gordura inaugura o tratamento das partes prescritas do animal.",
+            "interpretation": "A oferta pelo pecado inclui porções reservadas ao altar, e não simplesmente o descarte integral do animal.",
+            "limit": "Não procurar significados ocultos para cada parte anatômica."
+          },
+          {
+            "verse": 9,
+            "observation": "Rins, gordura dos rins e próxima aos lombos e o lóbulo do fígado integram a porção definida.",
+            "interpretation": "A enumeração concreta delimita o que se reserva ao culto conforme as instruções.",
+            "limit": "Não converter anatomia ritual em alegoria espiritual normativa."
+          },
+          {
+            "verse": 10,
+            "observation": "A preparação da gordura segue o padrão da oferta de gratidão.",
+            "interpretation": "A oferta pelo pecado compartilha certos procedimentos com outro tipo de oferta, sem perder sua finalidade distinta.",
+            "limit": "Não confundir purificação com todas as formas de sacrifício."
+          },
+          {
+            "verse": 11,
+            "observation": "Couro, carne e outras partes compõem o restante do novilho.",
+            "interpretation": "O inventário distingue cuidadosamente a porção retirada do material que terá outro destino.",
+            "limit": "Não deduzir que as partes restantes representem indivíduos moralmente inferiores."
+          },
+          {
+            "verse": 12,
+            "observation": "O restante é queimado fora do acampamento em lugar cerimonialmente limpo.",
+            "interpretation": "A localização mostra que o tratamento ritual externo não equivale simplesmente a abandono em lugar impuro.",
+            "limit": "Não justificar expulsão social de pessoas mediante esta norma."
+          },
+          {
+            "verse": 13,
+            "observation": "Uma desobediência desconhecida pode envolver a comunidade inteira.",
+            "interpretation": "O texto reconhece que práticas compartilhadas podem estar erradas antes que o erro seja percebido.",
+            "limit": "Não atribuir culpa coletiva indiscriminada a etnias ou pessoas sem participação no fato."
+          },
+          {
+            "verse": 14,
+            "observation": "Quando a culpa coletiva é conhecida, o povo apresenta um novilho.",
+            "interpretation": "O reconhecimento transforma o problema oculto em responsabilidade pública a ser tratada.",
+            "limit": "Não impor exposição de dados privados como condição universal de reparação."
+          },
+          {
+            "verse": 15,
+            "observation": "Os líderes representam a comunidade mediante o rito prescrito.",
+            "interpretation": "A liderança assume função representativa em vez de transferir toda a tarefa a indivíduos isolados.",
+            "limit": "Não inferir que um líder controle a consciência ou o perdão dos demais."
+          },
+          {
+            "verse": 16,
+            "observation": "O sacerdote em exercício leva o sangue para o Tabernáculo.",
+            "interpretation": "O tratamento da transgressão coletiva aproxima-se ritualisticamente da oferta pelo sacerdote ungido.",
+            "limit": "Não identificar automaticamente funções pastorais com esse sacerdócio."
+          },
+          {
+            "verse": 17,
+            "observation": "O sangue é aspergido sete vezes diante do véu no santuário.",
+            "interpretation": "A repetição da norma anterior vincula o pecado comunitário à integridade do culto de Israel.",
+            "limit": "Não estabelecer rituais repetitivos como requisito de acesso a Cristo."
+          },
+          {
+            "verse": 18,
+            "observation": "O sangue é aplicado ao altar interior e derramado também na base do altar externo.",
+            "interpretation": "A sequência preserva a distinção dos lugares do rito coletivo, como no caso sacerdotal.",
+            "limit": "Não atribuir à arquitetura de igrejas a mesma condição cultual."
+          },
+          {
+            "verse": 19,
+            "observation": "A gordura do novilho é reservada e queimada sobre o altar.",
+            "interpretation": "A comunidade se submete ao modo de apresentação que a lei especifica para sua oferta.",
+            "limit": "Não justificar cobranças religiosas obrigatórias mediante a oferta antiga."
+          },
+          {
+            "verse": 20,
+            "observation": "O rito é apresentado em favor do povo, com promessa de perdão.",
+            "interpretation": "A declaração final atribui à provisão divina o tratamento da culpa que atingia a comunidade.",
+            "limit": "Não entender isso como mecanismo que dispense responsabilidade ou fé."
+          },
+          {
+            "verse": 21,
+            "observation": "O restante do novilho comunitário recebe tratamento fora do acampamento.",
+            "interpretation": "A igualdade do procedimento externo reforça o paralelo com a oferta anterior e distingue sua finalidade coletiva.",
+            "limit": "Não transportar a queima ritual para práticas de punição."
+          },
+          {
+            "verse": 22,
+            "observation": "O líder também pode incorrer em culpa ao desobedecer involuntariamente.",
+            "interpretation": "A posição de autoridade não o torna imune à avaliação pela lei do Senhor.",
+            "limit": "Não presumir erro de alguém apenas porque ocupa posição de liderança."
+          },
+          {
+            "verse": 23,
+            "observation": "Ao ser conscientizado, o líder apresenta um bode sem defeito.",
+            "interpretation": "Receber conhecimento do erro requer uma resposta, mesmo de quem exerce autoridade.",
+            "limit": "Não presumir culpa sem exame cuidadoso dos fatos."
+          },
+          {
+            "verse": 24,
+            "observation": "O gesto com o bode constitui a oferta pessoal do líder.",
+            "interpretation": "A liderança não permite dissolver a responsabilidade individual na identidade da comunidade.",
+            "limit": "Não transformar o gesto ritual em exigência de humilhação pública."
+          },
+          {
+            "verse": 25,
+            "observation": "O sacerdote aplica o sangue ao altar de ofertas queimadas e à sua base.",
+            "interpretation": "O procedimento do líder ocorre no altar externo, diferentemente dos casos sacerdotal e comunitário.",
+            "limit": "Não concluir que haja graus diferentes de dignidade humana diante de Deus."
+          },
+          {
+            "verse": 26,
+            "observation": "O sacerdote oferece a gordura e a passagem anuncia perdão ao líder.",
+            "interpretation": "A autoridade deve buscar a mesma restauração de que necessita qualquer transgressor.",
+            "limit": "Não tratar perdão como imunidade a consequências institucionais."
+          },
+          {
+            "verse": 27,
+            "observation": "A lei inclui qualquer pessoa da comunidade que peque sem intenção.",
+            "interpretation": "A atenção à transgressão inadvertida não fica restrita aos representantes públicos de Israel.",
+            "limit": "Não desconsiderar condições concretas ao avaliar responsabilidade."
+          },
+          {
+            "verse": 28,
+            "observation": "A pessoa oferece uma cabra sem defeito ao tomar conhecimento do pecado.",
+            "interpretation": "O texto distingue a oferta individual do novilho que representava a comunidade.",
+            "limit": "Não associar valor financeiro do animal ao valor de uma pessoa."
+          },
+          {
+            "verse": 29,
+            "observation": "O ofertante participa do gesto que identifica a oferta pessoal.",
+            "interpretation": "A participação do indivíduo impede que o reconhecimento de culpa se torne apenas questão administrativa.",
+            "limit": "Não praticar morte ritual de animais no culto cristão."
+          },
+          {
+            "verse": 30,
+            "observation": "O sacerdote aplica o sangue da cabra ao altar externo.",
+            "interpretation": "O ministério sacerdotal realiza o tratamento exigido para a transgressão individual.",
+            "limit": "Não deduzir que um ministro moderno controle sozinho o perdão divino."
+          },
+          {
+            "verse": 31,
+            "observation": "A gordura é queimada e o sacerdote oferece o sacrifício para obter perdão.",
+            "interpretation": "A mesma garantia de perdão é anunciada ao integrante comum, sem privilégio exclusivo da autoridade.",
+            "limit": "Não confundir restauração espiritual com simples supressão de toda consequência."
+          },
+          {
+            "verse": 32,
+            "observation": "Uma ovelha sem defeito também pode ser apresentada pelo indivíduo.",
+            "interpretation": "A alternativa oferece uma segunda forma prevista de tratar a transgressão individual.",
+            "limit": "Não tratar a escolha do animal como técnica de maior eficácia espiritual."
+          },
+          {
+            "verse": 33,
+            "observation": "O ofertante apresenta o animal no lugar de abate das ofertas queimadas.",
+            "interpretation": "A opção pela ovelha mantém a participação do ofertante e a finalidade pessoal do rito.",
+            "limit": "Não deduzir que o gesto ritual moderno seja necessário para salvação."
+          },
+          {
+            "verse": 34,
+            "observation": "O sacerdote recolhe o sangue e o aplica no altar externo.",
+            "interpretation": "A alternativa conserva o tratamento ritual essencial, em vez de inventar um procedimento distinto.",
+            "limit": "Não atribuir poder autônomo à matéria ritual."
+          },
+          {
+            "verse": 35,
+            "observation": "A gordura é queimada e a promessa de perdão volta a encerrar a oferta.",
+            "interpretation": "O capítulo termina com a possibilidade de restauração também para o integrante comum que reconhece seu pecado.",
+            "limit": "Não confundir a promessa da aliança com autorização para negligenciar reparações."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 49,
+    "study": {
+      "literary_context": {
+        "author": "O título atribui o salmo à tradição dos coraítas, sem identificar um autor individual.",
+        "audience": "O chamado dirige-se a todos os habitantes da terra, independentemente de sua posição social.",
+        "genre": "Poema sapiencial com instrução, provérbio e reflexão sobre a mortalidade.",
+        "setting": "A poesia reflete sobre riqueza, perseguição e permanência; não nomeia circunstância histórica específica."
+      },
+      "exegesis": {
+        "structure": "1–4: Convocação sapiencial; 5–13: Limites da riqueza; 14–15: Morte e esperança; 16–20: Sabedoria diante do prestígio.",
+        "terms": [
+          {
+            "term": "Resgate",
+            "explanation": "Imagem do preço exigido para libertação; no poema, a riqueza humana não basta para vencer a morte."
+          },
+          {
+            "term": "Sepultura",
+            "explanation": "Imagem do destino comum dos mortais, apresentada através da figura de rebanho."
+          },
+          {
+            "term": "Entendimento",
+            "explanation": "Sabedoria que reconhece a limitação do prestígio e a dependência de Deus."
+          }
+        ]
+      },
+      "theology": "A vida não pode ser garantida pela riqueza. A esperança do salmista nasce da confiança em Deus que pode livrá-lo do domínio da morte. À luz da ressurreição de Cristo, a fé cristã reconhece a graça recebida sem mérito econômico.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 73,
+          "start": 23,
+          "end": 26,
+          "explanation": "A presença e o acolhimento de Deus são esperança que supera o desgaste do corpo."
+        },
+        {
+          "book_id": 21,
+          "chapter": 5,
+          "start": 15,
+          "end": 17,
+          "explanation": "Eclesiastes examina a impossibilidade de levar os bens obtidos para além da morte."
+        },
+        {
+          "book_id": 41,
+          "chapter": 8,
+          "start": 34,
+          "end": 37,
+          "explanation": "Jesus questiona o proveito de ganhar o mundo em detrimento da própria vida."
+        },
+        {
+          "book_id": 54,
+          "chapter": 6,
+          "start": 17,
+          "end": 19,
+          "explanation": "A instrução aos ricos desloca a confiança dos bens para Deus e incentiva a generosidade."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundamento do cenário literário e histórico."
+        }
+      ],
+      "reflection": "A comparação social pode gerar ansiedade. O salmo convida a viver com gratidão, justiça e responsabilidade, sem reduzir o valor de uma pessoa ao patrimônio.",
+      "tension": "O poeta afirma a morte comum e, ao mesmo tempo, confia no livramento de Deus. Sua esperança não equivale à imunidade física nem ao desprezo da existência terrena.",
+      "learning": "Os recursos podem servir ao bem, mas não podem comprar a eternidade. A verdadeira segurança depende do Senhor.",
+      "applications": [
+        "Nomeie uma preocupação financeira e procure tomar uma medida responsável, sem transformar riqueza em medida de valor pessoal.",
+        "Pratique generosidade compatível com suas possibilidades.",
+        "Ore por pessoas em sofrimento e procure ajudá-las concretamente."
+      ],
+      "prayer": "Senhor, ensina-nos a administrar os dons com sabedoria e a confiar em tua graça acima de nossos bens. Sustenta-nos nas perdas e dá-nos esperança. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:49",
+        "edition": "ONBV",
+        "thesis": "A riqueza é limitada pela mortalidade; a esperança que atravessa essa condição repousa na ação de Deus.",
+        "summary": "O poeta convida todas as classes sociais a escutar uma reflexão sapiencial sobre a vida. Diante de inimigos confiantes em seus bens, denuncia a incapacidade humana de comprar o resgate da existência e compara o destino dos soberbos ao rebanho entregue à morte. No centro, a confiança pessoal no livramento divino oferece o fundamento para não invejar o sucesso transitório.",
+        "reading_method": "Leia as frases que atravessam os marcadores 5–6, 8–9 e 18–19 como unidades de sentido, e compare os refrães dos versículos 12 e 20.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 4,
+            "title": "Convocação sapiencial",
+            "explanation": "A convocação universal introduz um ensinamento acompanhado de música e reflexão cuidadosa."
+          },
+          {
+            "start": 5,
+            "end": 13,
+            "title": "Limites da riqueza",
+            "explanation": "A confiança do poeta contrasta com a segurança equivocada dos que imaginam adquirir permanência por meio dos bens."
+          },
+          {
+            "start": 14,
+            "end": 15,
+            "title": "Morte e esperança",
+            "explanation": "O destino figurado do rebanho contrasta com a esperança de ser acolhido pelo Senhor."
+          },
+          {
+            "start": 16,
+            "end": 20,
+            "title": "Sabedoria diante do prestígio",
+            "explanation": "O ensino volta ao leitor e denuncia o prestígio que permanece sem discernimento da finitude."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "O discurso é dirigido igualmente aos ricos e aos pobres."
+          },
+          {
+            "verse": 7,
+            "insight": "O resgate de outro ser humano da morte é apresentado como incapaz de ser comprado."
+          },
+          {
+            "verse": 15,
+            "insight": "A confiança no livramento divino contrasta com o domínio figurado da morte."
+          },
+          {
+            "verse": 20,
+            "insight": "O refrão final acrescenta a importância do entendimento diante da mortalidade."
+          }
+        ],
+        "biblical_theology": "A sabedoria de Israel desmascara a pretensão de segurança fundada em riqueza e aponta para Deus como esperança. O Novo Testamento desenvolve a vitória de Cristo sobre a morte e a responsabilidade cristã no uso dos recursos. A salvação é dom da graça, não recompensa por recursos acumulados.",
+        "doctrines": [
+          {
+            "title": "Finitude humana",
+            "verse": 10,
+            "teaching": "A mortalidade alcança sábios e insensatos, mostrando que inteligência e patrimônio não conferem domínio sobre a existência.",
+            "limit": "Não desvaloriza a educação, a medicina ou o esforço para preservar a vida."
+          },
+          {
+            "title": "Esperança no Senhor",
+            "verse": 15,
+            "teaching": "O poeta deposita sua esperança na ação de Deus para além daquilo que suas próprias forças podem alcançar.",
+            "limit": "Não exige extrair uma descrição completa do estado intermediário deste verso."
+          },
+          {
+            "title": "Administração responsável",
+            "verse": 16,
+            "teaching": "A confiança no Senhor liberta da inveja e favorece uma administração dos recursos voltada também ao próximo.",
+            "limit": "Não transforma pobreza ou riqueza em prova automática de condição espiritual."
+          }
+        ],
+        "interpretive_care": "O vocabulário poético não deve ser lido como autorização para negligenciar a saúde ou os deveres financeiros. As imagens de morte e escuridão não fornecem sozinhas todos os detalhes da escatologia. O versículo 15, com alternativas de tradução na ONBV, expressa esperança pessoal em Deus; a fé cristã a lê em continuidade com a ressurreição, sem atribuir ao salmista todos os desenvolvimentos posteriores.",
+        "questions": [
+          "Por que o poeta dirige seu conselho a todas as classes sociais?",
+          "O que muda quando a confiança passa dos bens ao Senhor?",
+          "Como a esperança diante da mortalidade afeta nossas escolhas hoje?"
+        ],
+        "exercise": "Compare os versículos 7–9 e 15. Anote o que o dinheiro não consegue fazer e o que o poeta espera de Deus, relacionando a conclusão a Mc 8:34–37.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O poeta convoca os habitantes de toda a terra.",
+            "interpretation": "A abertura universal apresenta um problema que transcende fronteiras e comunidades.",
+            "limit": "Não restringir a sabedoria ao próprio grupo."
+          },
+          {
+            "verse": 2,
+            "observation": "Ricos, pobres, importantes e humildes são chamados à escuta.",
+            "interpretation": "A mortalidade e o discernimento dizem respeito igualmente às diferentes posições sociais.",
+            "limit": "Não presumir que todos tenham oportunidades econômicas iguais."
+          },
+          {
+            "verse": 3,
+            "observation": "O cantor anuncia palavras de sabedoria e reflexão profunda.",
+            "interpretation": "A declaração exprime a intenção didática do poema, fundada em consideração cuidadosa da vida.",
+            "limit": "Não fazer da reflexão humana uma autoridade infalível."
+          },
+          {
+            "verse": 4,
+            "observation": "O salmista propõe refletir sobre um problema ao som da harpa.",
+            "interpretation": "A música serve à transmissão de uma questão sapiencial e não apenas à celebração.",
+            "limit": "Não exigir um estilo musical específico para ensinar."
+          },
+          {
+            "verse": 5,
+            "observation": "O cantor manifesta confiança diante de sofrimento e perseguição.",
+            "interpretation": "A disposição de não sucumbir ao medo introduz sua resposta à aparente vantagem dos inimigos.",
+            "limit": "Não condenar como falta de fé a experiência do medo."
+          },
+          {
+            "verse": 6,
+            "observation": "Os perseguidores confiam nos seus bens e exibem riqueza.",
+            "interpretation": "A riqueza aparece como objeto da confiança equivocada que o poeta examinará em seguida.",
+            "limit": "Não considerar todo possuidor de bens um perseguidor."
+          },
+          {
+            "verse": 7,
+            "observation": "Nenhum rico consegue resgatar o irmão da morte perante Deus.",
+            "interpretation": "O argumento distingue os recursos negociáveis da própria existência que escapa ao poder econômico.",
+            "limit": "Não desencorajar doações que protegem vidas concretas."
+          },
+          {
+            "verse": 8,
+            "observation": "O preço do resgate de uma vida ultrapassa o que pode ser pago.",
+            "interpretation": "A metáfora econômica revela que a vida não se torna propriedade de alguém por pagamento.",
+            "limit": "Não interpretar como tarifa religiosa ou comércio de salvação."
+          },
+          {
+            "verse": 9,
+            "observation": "A frase completa a impossibilidade de viver eternamente sem morrer por pagamento.",
+            "interpretation": "O poder de adquirir bens não se estende ao controle ilimitado da própria duração da vida.",
+            "limit": "Não negar esperança de ressurreição ou valor dos cuidados médicos."
+          },
+          {
+            "verse": 10,
+            "observation": "Sábios e insensatos morrem e deixam riquezas a outros.",
+            "interpretation": "A transferência dos bens desfaz a ilusão de que inteligência ou posses asseguram permanência pessoal.",
+            "limit": "Não desvalorizar a sabedoria nem o planejamento de herança."
+          },
+          {
+            "verse": 11,
+            "observation": "Os donos imaginam permanência e associam seus nomes às terras.",
+            "interpretation": "A nomeação das propriedades figura a tentativa de perpetuar prestígio para além da duração da vida.",
+            "limit": "Não condenar toda homenagem ou nome de propriedade."
+          },
+          {
+            "verse": 12,
+            "observation": "O prestígio não impede a morte comparada à dos animais.",
+            "interpretation": "A comparação ressalta a finitude corporal e desmascara a ostentação, não a dignidade humana.",
+            "limit": "Não desumanizar ricos ou negar o valor de qualquer pessoa."
+          },
+          {
+            "verse": 13,
+            "observation": "Os autoconfiantes e seus seguidores recebem a aprovação de outros.",
+            "interpretation": "A crítica inclui a cultura que aplaude a falsa segurança e reproduz seus valores.",
+            "limit": "Não declarar perdido todo admirador de alguém bem-sucedido."
+          },
+          {
+            "verse": 14,
+            "observation": "A morte é figurada como pastor que leva o rebanho à sepultura.",
+            "interpretation": "A metáfora inverte a aparência de domínio dos soberbos e expõe a perda da glória acumulada.",
+            "limit": "Não usar a imagem como descrição literal de todos os mortos."
+          },
+          {
+            "verse": 15,
+            "observation": "O poeta espera que Deus o livre do poder da morte e o acolha.",
+            "interpretation": "A conjunção de contraste desloca a esperança do resgate humano para a iniciativa divina.",
+            "limit": "Não ignorar as alternativas de tradução vida ou alma, morte ou sepultura."
+          },
+          {
+            "verse": 16,
+            "observation": "O leitor é aconselhado a não desanimar diante do enriquecimento alheio.",
+            "interpretation": "A certeza da limitação dos bens ajuda a resistir à inveja e à comparação destrutiva.",
+            "limit": "Não exigir indiferença perante desigualdade e injustiça."
+          },
+          {
+            "verse": 17,
+            "observation": "Os bens e a glória não acompanham quem morre.",
+            "interpretation": "O sucesso acumulado possui limites que se tornam especialmente evidentes na morte.",
+            "limit": "Não concluir que o legado de serviço ao próximo é inútil."
+          },
+          {
+            "verse": 18,
+            "observation": "A fama e o autoelogio podem acompanhar uma vida de conquistas.",
+            "interpretation": "A avaliação pública ou a aprovação de si mesmo não constituem a segurança que o poema procura.",
+            "limit": "Não condenar todo reconhecimento legítimo do trabalho."
+          },
+          {
+            "verse": 19,
+            "observation": "O destino dos antepassados contrasta com a glória da vida.",
+            "interpretation": "A imagem da escuridão destaca a incapacidade do prestígio de impedir o destino mortal.",
+            "limit": "Não delimitar o destino eterno de pessoas específicas."
+          },
+          {
+            "verse": 20,
+            "observation": "O refrão final relaciona fama, riqueza e falta de entendimento.",
+            "interpretation": "O discernimento é a resposta sapiencial à falsa segurança, em vez de mera acumulação econômica.",
+            "limit": "Não medir a dignidade humana por inteligência ou riqueza."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 40,
+    "chapter_number": 28,
+    "study": {
+      "literary_context": {
+        "author": "O evangelho é tradicionalmente atribuído a Mateus; este capítulo não identifica nominalmente seu autor.",
+        "audience": "A comunidade recebe o testemunho da ressurreição e a ordem de fazer discípulos entre todas as nações.",
+        "genre": "Narrativa da ressurreição e comissão final de Jesus aos discípulos.",
+        "setting": "O relato passa do túmulo junto a Jerusalém para o monte na Galileia, após a crucificação e o sábado."
+      },
+      "exegesis": {
+        "structure": "1–10: Túmulo e encontro; 11–15: Relato concorrente; 16–20: Comissão e presença.",
+        "terms": [
+          {
+            "term": "Ressurreição",
+            "explanation": "A declaração do anjo e o encontro corporal das mulheres apontam para Jesus vivo após a crucificação."
+          },
+          {
+            "term": "Adoração",
+            "explanation": "Resposta das mulheres e discípulos à presença do Ressuscitado."
+          },
+          {
+            "term": "Discípulo",
+            "explanation": "Pessoa chamada a aprender, seguir e obedecer aos ensinamentos de Jesus."
+          },
+          {
+            "term": "Batismo",
+            "explanation": "Ação da missão cristã explicitamente associada ao nome do Pai, do Filho e do Espírito Santo."
+          }
+        ]
+      },
+      "theology": "A ressurreição confirma a esperança anunciada por Jesus. O Ressuscitado possui autoridade universal e chama discípulos de todas as nações; a resposta inclui fé, batismo, aprendizado e obediência, sustentados por sua presença.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 16,
+          "start": 8,
+          "end": 11,
+          "explanation": "O salmo expressa esperança na fidelidade divina diante da sepultura; Atos 2 o relaciona à ressurreição do Messias."
+        },
+        {
+          "book_id": 27,
+          "chapter": 7,
+          "start": 13,
+          "end": 14,
+          "explanation": "O domínio universal dado à figura semelhante ao Filho do Homem ilumina a autoridade anunciada por Jesus."
+        },
+        {
+          "book_id": 46,
+          "chapter": 15,
+          "start": 3,
+          "end": 8,
+          "explanation": "Paulo transmite a proclamação da morte, sepultamento, ressurreição e aparições de Cristo."
+        },
+        {
+          "book_id": 44,
+          "chapter": 1,
+          "start": 6,
+          "end": 9,
+          "explanation": "O Ressuscitado chama os discípulos ao testemunho em toda a terra pelo poder do Espírito."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundamento do cenário literário e histórico."
+        }
+      ],
+      "reflection": "As mulheres chegam ao túmulo e se tornam mensageiras de esperança. A presença de dúvidas entre os discípulos recorda que Jesus chama pessoas reais a amadurecerem na fé.",
+      "tension": "A alegria da ressurreição convive com medo, dúvida e resistência. A autoridade do Cristo vivo fundamenta uma missão que anuncia, ensina e acolhe sem coerção.",
+      "learning": "Seguir Jesus envolve crer no Ressuscitado, aprender sua Palavra e transmitir a boa notícia com fidelidade e respeito.",
+      "applications": [
+        "Agradeça pela esperança da ressurreição e compartilhe uma palavra de encorajamento.",
+        "Escute com respeito as perguntas de alguém que deseja compreender a fé.",
+        "Participe da comunidade cristã e de seu aprendizado contínuo, respeitando a consciência do próximo."
+      ],
+      "prayer": "Jesus ressuscitado, fortalece a nossa esperança, ajuda-nos a aprender e viver tua Palavra e dá-nos amor para servir e testemunhar com humildade. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "40:28",
+        "edition": "ONBV",
+        "thesis": "O Crucificado ressuscitou e, com autoridade universal, envia seus discípulos a formar novas comunidades de aprendizado e obediência, sustentadas por sua presença.",
+        "summary": "O capítulo descreve a visita de duas mulheres ao túmulo, a mensagem do anjo e o encontro com Jesus ressuscitado. Em paralelo, alguns guardas comunicam o ocorrido e personagens ligados às lideranças tentam difundir uma explicação alternativa. Os onze encontram Jesus na Galileia, onde adoração e hesitação coexistem. A comissão final relaciona a autoridade do Senhor à missão, ao batismo, ao ensino e à sua presença contínua.",
+        "reading_method": "Observe o contraste entre as mensagens das mulheres e dos guardas, e relacione os imperativos da comissão final com a autoridade e promessa que os enquadram.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 10,
+            "title": "Túmulo e encontro",
+            "explanation": "O anúncio do anjo e o encontro com Jesus conduzem as mulheres da procura ao testemunho da ressurreição."
+          },
+          {
+            "start": 11,
+            "end": 15,
+            "title": "Relato concorrente",
+            "explanation": "Alguns guardas reportam o ocorrido e aceitam dinheiro para divulgar uma explicação contrária ao testemunho da ressurreição."
+          },
+          {
+            "start": 16,
+            "end": 20,
+            "title": "Comissão e presença",
+            "explanation": "O monte na Galileia reúne os discípulos, que recebem de Jesus a missão de ensinar e batizar todas as nações."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 6,
+            "insight": "O anúncio de ressurreição remete à palavra anteriormente dada por Jesus."
+          },
+          {
+            "verse": 9,
+            "insight": "As mulheres abraçam os pés de Jesus e o adoram, testemunhas do encontro."
+          },
+          {
+            "verse": 17,
+            "insight": "O relato registra adoração e hesitação entre os discípulos."
+          },
+          {
+            "verse": 19,
+            "insight": "A comissão abrange todas as nações e relaciona discipulado ao batismo."
+          },
+          {
+            "verse": 20,
+            "insight": "O evangelho termina com ensino e promessa de presença contínua."
+          }
+        ],
+        "biblical_theology": "A esperança de vitória sobre a morte e o governo universal de Deus encontram sua expressão cristológica no Ressuscitado. A missão responde à sua autoridade no poder do Espírito Santo, em continuidade com a promessa bíblica de bênção às nações. A graça precede e sustenta a resposta de fé, que se desenvolve no discipulado.",
+        "doctrines": [
+          {
+            "title": "Ressurreição de Cristo",
+            "verse": 6,
+            "teaching": "O anúncio e as aparições apresentam Jesus vivo após sua morte, fundamento da esperança cristã e do testemunho apostólico.",
+            "limit": "Não exige que toda experiência de fé reproduza os sinais daquele episódio."
+          },
+          {
+            "title": "Nome trinitário",
+            "verse": 19,
+            "teaching": "Pai, Filho e Espírito Santo aparecem juntos no nome invocado pelo batismo, em harmonia com a confissão cristã trinitária.",
+            "limit": "O texto não resolve isoladamente todas as divergências históricas de rito e idade do batismo."
+          },
+          {
+            "title": "Discipulado e graça",
+            "verse": 20,
+            "teaching": "O ensino obediente é resposta à autoridade e presença de Jesus, sem transformar o cumprimento de ordens em compra da salvação.",
+            "limit": "Não legitima submissão cega a líderes ou coerção religiosa."
+          }
+        ],
+        "interpretive_care": "O episódio pertence ao contexto judaico do próprio Jesus e suas primeiras testemunhas; a narrativa dos guardas não autoriza hostilidade contra judeus como povo. As mulheres ocupam lugar real no testemunho e não podem ser diminuídas. A adoração e a dúvida registradas no monte não devem ser usadas para rotular pessoas que perguntam. O batismo é parte da missão; tradições cristãs diferem sobre idade, modo e compreensão sacramental. A autoridade é de Jesus, não de instituições coercitivas.",
+        "questions": [
+          "Por que o encontro das mulheres com Jesus importa para o testemunho da ressurreição?",
+          "Como a autoridade de Jesus se relaciona à missão, ao batismo e ao ensino?",
+          "De que forma a promessa de presença sustenta discípulos que enfrentam dúvidas?"
+        ],
+        "exercise": "Leia Mt 28:18–20 e At 1:6–9. Escreva uma maneira concreta de testemunhar com respeito, ensinando com paciência e sem tentar controlar a resposta de ninguém.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Duas mulheres visitam o túmulo ao amanhecer após o sábado.",
+            "interpretation": "O relato começa com testemunhas identificadas que procuram Jesus no lugar de seu sepultamento.",
+            "limit": "Não diminuir o testemunho por se tratar de mulheres."
+          },
+          {
+            "verse": 2,
+            "observation": "Um terremoto acompanha a descida do anjo e a pedra é removida.",
+            "interpretation": "A ONBV atribui o terremoto à descida do anjo, que abre a entrada do túmulo; o sinal acompanha a descoberta, sem datar o momento da ressurreição.",
+            "limit": "Não presumir que o anjo tenha ressuscitado Jesus ao mover a pedra."
+          },
+          {
+            "verse": 3,
+            "observation": "O rosto e o vestuário do anjo são descritos como luminosos.",
+            "interpretation": "A descrição comunica o caráter extraordinário da manifestação celestial no relato.",
+            "limit": "Não impor roupa branca como sinal obrigatório de santidade."
+          },
+          {
+            "verse": 4,
+            "observation": "Os guardas tremem e ficam como mortos diante do anjo.",
+            "interpretation": "A reação dos guardas contrasta com a mensagem de encorajamento que será dirigida às mulheres.",
+            "limit": "Não exigir desmaios para validar uma experiência espiritual."
+          },
+          {
+            "verse": 5,
+            "observation": "O anjo encoraja as mulheres que procuram o Crucificado.",
+            "interpretation": "A mensagem reconhece sua procura e prepara a revelação de que a morte não encerrou sua história.",
+            "limit": "Não tratar a sensação de medo como falha moral."
+          },
+          {
+            "verse": 6,
+            "observation": "O anjo anuncia a ressurreição e convida a ver o lugar do corpo.",
+            "interpretation": "A declaração conecta a esperança presente à promessa anterior de Jesus e ao túmulo vazio.",
+            "limit": "Não confundir o anúncio com descrição do instante da ressurreição."
+          },
+          {
+            "verse": 7,
+            "observation": "As mulheres recebem a missão de anunciar aos discípulos o encontro na Galileia.",
+            "interpretation": "A primeira comissão do capítulo concede responsabilidade concreta às mulheres na transmissão da boa notícia.",
+            "limit": "Não reduzir a participação feminina à condição de espectadora."
+          },
+          {
+            "verse": 8,
+            "observation": "Temor e alegria coexistem na corrida das mulheres para dar o recado.",
+            "interpretation": "A reação mostra que uma esperança surpreendente pode ser recebida com emoções complexas.",
+            "limit": "Não exigir alegria sem temor em todo testemunho."
+          },
+          {
+            "verse": 9,
+            "observation": "Jesus encontra as mulheres, que abraçam seus pés e o adoram.",
+            "interpretation": "O encontro confirma que o anúncio não se limita à ausência do corpo, mas aponta ao próprio Jesus vivo.",
+            "limit": "Não impor a postura corporal como única forma de adoração."
+          },
+          {
+            "verse": 10,
+            "observation": "Jesus encoraja as mulheres e chama os discípulos de irmãos.",
+            "interpretation": "A palavra de Jesus reafirma a missão e revela continuidade do vínculo mesmo após a dispersão.",
+            "limit": "Não usar a palavra irmãos para excluir as mulheres do testemunho."
+          },
+          {
+            "verse": 11,
+            "observation": "Alguns guardas relatam o acontecido aos sacerdotes principais.",
+            "interpretation": "O relato paralelo mostra que a notícia circula também fora do círculo das testemunhas femininas.",
+            "limit": "Não generalizar as ações desses personagens a todos os guardas."
+          },
+          {
+            "verse": 12,
+            "observation": "Sacerdotes principais e líderes decidem pagar aos guardas.",
+            "interpretation": "O dinheiro é apresentado como instrumento para sustentar uma versão contrária ao anúncio das mulheres.",
+            "limit": "Não imputar o acordo a todo o povo judeu."
+          },
+          {
+            "verse": 13,
+            "observation": "Os guardas recebem instruções para alegar que o corpo foi roubado.",
+            "interpretation": "A versão proposta contrasta deliberadamente com o relato do túmulo e das aparições.",
+            "limit": "Não extrapolar a narrativa como condenação coletiva."
+          },
+          {
+            "verse": 14,
+            "observation": "Os líderes prometem defender os guardas perante o governador.",
+            "interpretation": "A promessa revela a tentativa de controlar consequências da versão divulgada às autoridades.",
+            "limit": "Não presumir que o governador participou desse acordo."
+          },
+          {
+            "verse": 15,
+            "observation": "Os guardas aceitam o dinheiro e a história continua circulando.",
+            "interpretation": "O narrador explica uma tradição concorrente conhecida em seu contexto de escrita.",
+            "limit": "Não transformar o conflito narrado em antissemitismo ou suspeita contra judeus atuais."
+          },
+          {
+            "verse": 16,
+            "observation": "Os onze vão ao monte da Galileia conforme a orientação recebida.",
+            "interpretation": "A reunião dos discípulos restantes prepara a comissão após a perda de Judas.",
+            "limit": "Não determinar a localização exata do monte sem evidência."
+          },
+          {
+            "verse": 17,
+            "observation": "Os discípulos adoram Jesus, embora alguns ainda vacilem.",
+            "interpretation": "A presença de hesitação no encontro impede idealizar os enviados como pessoas sem dúvidas.",
+            "limit": "Não usar dúvidas para humilhar ou excluir quem procura aprender."
+          },
+          {
+            "verse": 18,
+            "observation": "Jesus anuncia que recebeu toda autoridade no céu e na terra.",
+            "interpretation": "A comissão seguinte decorre do senhorio do Ressuscitado e não da capacidade autônoma dos discípulos.",
+            "limit": "Não transferir autoridade ilimitada a líderes humanos."
+          },
+          {
+            "verse": 19,
+            "observation": "A missão abrange todas as nações e inclui batizar no nome trinitário.",
+            "interpretation": "A amplitude do chamado rompe fronteiras e vincula o discipulado à confissão do Pai, Filho e Espírito.",
+            "limit": "Não converter batismo em imposição ou ignorar divergências legítimas entre tradições."
+          },
+          {
+            "verse": 20,
+            "observation": "Jesus ordena ensinar obediência e promete presença até o fim.",
+            "interpretation": "A comissão termina com formação contínua e a garantia pessoal que sustenta a missão dos enviados.",
+            "limit": "Não usar a promessa para garantir ausência de dificuldades ou controlar consciências."
+          }
+        ]
+      }
+    }
+  }
+]

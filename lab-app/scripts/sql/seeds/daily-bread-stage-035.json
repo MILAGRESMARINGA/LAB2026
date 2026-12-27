@@ -1,0 +1,1422 @@
+[
+  {
+    "book_id": 2,
+    "chapter_number": 15,
+    "study": {
+      "literary_context": {
+        "author": "Êxodo integra o Pentateuco tradicionalmente associado a Moisés; o narrador atribui os cânticos deste capítulo a Moisés, aos israelitas e a Miriã.",
+        "audience": "Israel guarda a memória da saída do Egito como fundamento de culto e pertencimento. Os cristãos recebem o testemunho sem retirar seu significado histórico para Israel.",
+        "genre": "Poesia de vitória e louvor, seguida de narrativa de peregrinação, provisão e aprendizado de obediência.",
+        "setting": "Depois da travessia do mar e da derrota das forças perseguidoras, o povo canta. A caminhada pelo deserto de Sur segue para Mara e Elim; a rota moderna não é identificável com segurança só a partir do capítulo."
+      },
+      "exegesis": {
+        "structure": "1–10: triunfo do Senhor; 11–18: santidade, condução e reinado; 19–21: recapitulação e refrão de Miriã; 22–27: sede, provisão de água e aprendizado de ouvir a Deus.",
+        "terms": [
+          {
+            "term": "Mão direita",
+            "explanation": "Imagem de poder e ação eficaz na poesia, não uma descrição física literal de Deus."
+          },
+          {
+            "term": "Povo comprado",
+            "explanation": "A nota ONBV de 15:16 apresenta também criado ou adquirido; o destaque é a identidade do povo que pertence ao Senhor libertador."
+          },
+          {
+            "term": "Mara",
+            "explanation": "Nome associado na nota ONBV ao amargor da água que Israel não podia beber."
+          },
+          {
+            "term": "O Senhor que cura",
+            "explanation": "Autorrevelação do Senhor em 15:26 no contexto de uma promessa específica de proteção e obediência dada a Israel após a libertação."
+          }
+        ]
+      },
+      "theology": "O hino responde à iniciativa salvadora do Senhor e aponta para o propósito da libertação: viver sob seu reinado e na sua presença. A justiça divina confronta um poder opressor, sem instituir estratégia humana de vingança. A travessia não torna Israel independente da graça: depois de cantar, o povo precisa de água. Na perspectiva pentecostal arminiana, a graça precede e capacita o exercício da fé e da obediência; o cuidado divino suscita louvor, oração e responsabilidade concreta. A igreja pode orar com esperança pelos enfermos enquanto respeita tratamentos e acompanha o sofrimento que permanece. Apocalipse 15 associa o cântico de Moisés ao do Cordeiro em uma cena de adoração que reúne justiça, santidade e esperança para as nações.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 14,
+          "start": 30,
+          "end": 31,
+          "explanation": "A salvação de Israel e a confiança do povo diante da ação de Deus fundamentam o cântico que inicia o capítulo."
+        },
+        {
+          "book_id": 19,
+          "chapter": 106,
+          "start": 7,
+          "end": 12,
+          "explanation": "O salmo retoma a rebeldia, a salvação misericordiosa, a derrota dos perseguidores e o louvor do povo, destacando a iniciativa do Senhor."
+        },
+        {
+          "book_id": 66,
+          "chapter": 15,
+          "start": 2,
+          "end": 4,
+          "explanation": "O cântico de Moisés e do Cordeiro reaparece em uma visão de louvor à santidade e aos justos feitos do Senhor, com horizonte de adoração das nações."
+        },
+        {
+          "book_id": 59,
+          "chapter": 5,
+          "start": 13,
+          "end": 16,
+          "explanation": "Tiago orienta a comunidade a orar no sofrimento, louvar na alegria e cuidar dos enfermos em oração, sem transformar sofrimento em culpa presumida."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentários de contexto do antigo Oriente Próximo ajudam a estudar poesia de vitória, geografia e práticas comunitárias sem impor uma rota ou mecanismo físico conjectural."
+        }
+      ],
+      "reflection": "A comunidade canta depois de ser salva e logo enfrenta sede. Não há incoerência em guardar gratidão e reconhecer necessidades reais. O salmo da libertação pode ser lembrado durante provações sem exigir uma emoção contínua de vitória. Celebrar o que Deus fez inclui mobilizar cuidado e não reproduzir a opressão que o texto denuncia.",
+      "tension": "Como confessar ao Senhor libertador e justo sem converter o relato de juízo em celebração indiscriminada da violência? Como manter a esperança de cura sem presumir que todo enfermo será imediatamente restaurado? O texto pede confiança e obediência, mas a situação histórica da promessa não pode ser generalizada como fórmula.",
+      "learning": "A iniciativa divina precede o louvor e a resposta de fé. A verdadeira liberdade conduz a uma vida de comunhão e aprendizado. No deserto a gratidão pode conviver com necessidade real; oração e cuidado permanecem necessários.",
+      "applications": [
+        "Recorde uma situação de cuidado divino e compartilhe sua gratidão com a comunidade, sem transformar a história de outra pessoa em teste de fé.",
+        "Escute uma necessidade material de alguém e procure ajudá-lo de modo concreto, inclusive buscando atendimento apropriado quando houver enfermidade.",
+        "Leia o cântico em voz alta e ore por justiça e libertação dos oprimidos, rejeitando o desejo de vingança."
+      ],
+      "prayer": "Senhor santo, agradecemos por tua graça libertadora. Ensina-nos a louvar sem esquecer os aflitos, a ouvir tua palavra no deserto e a cuidar com misericórdia dos enfermos. Dá-nos esperança, perseverança e humildade. Em nome de Jesus, amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:15",
+        "edition": "ONBV",
+        "thesis": "A salvação concedida pelo Senhor suscita louvor e conduz o povo libertado ao aprendizado contínuo da confiança e da obediência.",
+        "summary": "O capítulo abre com um canto em resposta à travessia, celebrando o poder, a santidade e o amor do Senhor. O poema antecipa a chegada do povo ao lugar de sua presença e termina proclamando seu reinado eterno. Miriã lidera as mulheres na celebração. A narrativa passa então à falta de água no deserto: em Mara a água amarga torna-se boa, o Senhor instrui o povo, e finalmente a comunidade acampa em Elim.",
+        "reading_method": "Leia primeiro o capítulo 14 e reconheça a diferença entre narrativa e poesia. Observe a mudança entre 21 e 22; compare a confiança do cântico com a necessidade de água e a instrução em Mara. Só depois leia as conexões canônicas.",
+        "movements": [
+          {
+            "title": "Resposta de louvor",
+            "start": 1,
+            "end": 10,
+            "explanation": "O canto lembra a intervenção que desfez o poder das forças que perseguiam Israel e glorifica o Senhor como libertador."
+          },
+          {
+            "title": "Soberania e destino",
+            "start": 11,
+            "end": 18,
+            "explanation": "A santidade, o amor e o reinado eterno do Senhor fundamentam a esperança de uma comunidade conduzida à sua presença."
+          },
+          {
+            "title": "Memória compartilhada",
+            "start": 19,
+            "end": 21,
+            "explanation": "O breve resumo da travessia acompanha a liderança musical de Miriã e o refrão comunitário da libertação."
+          },
+          {
+            "title": "Confiança na peregrinação",
+            "start": 22,
+            "end": 27,
+            "explanation": "A sede, a água amarga e a provisão de Mara e Elim introduzem o aprendizado cotidiano de obediência após a libertação."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "A confissão associa a experiência presente da salvação à memória do Deus dos pais."
+          },
+          {
+            "verse": 13,
+            "insight": "A condução motivada pelo amor aponta para uma presença santa, não apenas distância do opressor."
+          },
+          {
+            "verse": 20,
+            "insight": "Miriã é explicitamente chamada profetisa e participa da celebração com as mulheres."
+          },
+          {
+            "verse": 22,
+            "insight": "A mudança abrupta da celebração para a sede impede uma leitura triunfalista da caminhada."
+          },
+          {
+            "verse": 26,
+            "insight": "A promessa refere-se às doenças trazidas sobre os egípcios e dirige-se a Israel nesse contexto."
+          }
+        ],
+        "biblical_theology": "A libertação narrada em Êxodo 14 ganha voz litúrgica em Êxodo 15 e é lembrada no Salmo 106. Apocalipse 15 recebe esse legado na adoração do Cordeiro e do Deus justo que chama as nações à adoração. A comunidade aprende a depender do Senhor também na escassez; Tiago 5 convoca ao cuidado mútuo, à oração e ao louvor. Essas ressonâncias preservam a história de Israel e a esperança cristã sem converter o juízo histórico em autorização de violência ou a cura em controle humano.",
+        "doctrines": [
+          {
+            "title": "Graça e gratidão",
+            "verse": 2,
+            "teaching": "O louvor reconhece o Senhor como fonte da libertação antes de celebrar qualquer obra ou capacidade humana.",
+            "limit": "Não medir o favor de Deus pela intensidade da emoção religiosa."
+          },
+          {
+            "title": "Justiça divina",
+            "verse": 7,
+            "teaching": "O texto celebra a derrota de um poder opressor em uma intervenção histórica atribuída ao Senhor, não à iniciativa militar de Israel.",
+            "limit": "Não justificar vingança, guerra religiosa ou hostilidade étnica moderna."
+          },
+          {
+            "title": "Fidelidade na peregrinação",
+            "verse": 26,
+            "teaching": "O Deus que libertou Israel também o ensina a ouvir e obedecer. A lei segue o ato gracioso e a promessa é contextual.",
+            "limit": "Não transformar a promessa de proteção em fórmula de cura garantida."
+          }
+        ],
+        "interpretive_care": "Reconheça a retórica de poesia de vitória sem a utilizar para exaltar violência contemporânea. Não deduza a localização exata do mar ou causas químicas da água de Mara. A promessa de 15:26 pertence ao contexto histórico da aliança com Israel; não declare enfermos culpados por falta de fé, nem dispense tratamento médico. Distinga confiança de negligência e lamento de incredulidade deliberada.",
+        "questions": [
+          "Que diferenças o cântico mostra entre o poder do faraó e a ação libertadora do Senhor?",
+          "Como o contraste entre a música da vitória e a sede no deserto transforma nossa compreensão da caminhada de fé?",
+          "Como cultivar esperança na oração pelos enfermos sem julgar quem ainda sofre?"
+        ],
+        "exercise": "Faça uma lista de duas experiências de gratidão e de duas necessidades atuais. Ore sobre elas e escolha uma ação prática de cuidado que possa realizar nesta semana.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Moisés e os israelitas entoam um cântico ao Senhor após a travessia.",
+            "interpretation": "A primeira pessoa do canto dá voz a uma experiência compartilhada: o libertador não é o povo armado, mas o Senhor que desfez o poder perseguidor.",
+            "limit": "Não celebrar mortes contemporâneas como se fossem este ato de Deus."
+          },
+          {
+            "verse": 2,
+            "observation": "O cantor atribui sua força, canção e salvação ao Deus de seu pai.",
+            "interpretation": "A experiência presente confirma a continuidade da relação com o Deus dos antepassados: a libertação suscita louvor pessoal e comunitário.",
+            "limit": "Não confundir herança religiosa com fé recebida automaticamente."
+          },
+          {
+            "verse": 3,
+            "observation": "O Senhor é aclamado como guerreiro, e seu nome é proclamado.",
+            "interpretation": "O título descreve o Senhor em sua intervenção contra a força que escravizava Israel. Seu poder não se subordina à capacidade militar do povo.",
+            "limit": "Não tomar a imagem como licença para militarizar a igreja."
+          },
+          {
+            "verse": 4,
+            "observation": "O canto lembra a derrota dos carros de guerra e dos melhores oficiais do faraó.",
+            "interpretation": "O aparato de perseguição que parecia invencível no capítulo anterior é desfeito, mostrando a fragilidade do poder opressor diante do juízo divino.",
+            "limit": "Não inferir uma identificação arqueológica do exército pelo poema."
+          },
+          {
+            "verse": 5,
+            "observation": "As águas profundas cobrem os perseguidores, comparados a uma pedra que afunda.",
+            "interpretation": "A comparação poética realça o fim da perseguição; a força que ameaçava o povo tornou-se incapaz de sustentar a própria segurança.",
+            "limit": "A imagem não determina o mecanismo físico ou a profundidade do mar."
+          },
+          {
+            "verse": 6,
+            "observation": "A mão direita do Senhor recebe louvor por sua majestade e vitória.",
+            "interpretation": "A linguagem concreta representa a eficácia da intervenção divina, não uma descrição anatômica; o povo reconhece a superioridade do Senhor sobre a ameaça histórica.",
+            "limit": "Não aplicar o título de inimigo de Deus a quem discorda de nós."
+          },
+          {
+            "verse": 7,
+            "observation": "O poema compara o furor divino ao fogo que consome palha.",
+            "interpretation": "A justiça do Senhor é celebrada contra a resistência opressora, por uma imagem que contrasta a grandeza divina com pouca resistência da palha.",
+            "limit": "Não justificar ódio ou desejo pessoal de vingança."
+          },
+          {
+            "verse": 8,
+            "observation": "O sopro divino é descrito formando paredes de águas firmes.",
+            "interpretation": "O canto retoma a travessia em imagens de criação e domínio sobre as águas, atribuindo a possibilidade do caminho à ação do Senhor.",
+            "limit": "Não converter a poesia em um modelo hidrológico moderno."
+          },
+          {
+            "verse": 9,
+            "observation": "A voz dos perseguidores expõe seus planos de alcançar, saquear e destruir Israel.",
+            "interpretation": "A fala revela que o objetivo do inimigo não era proteger inocentes, mas restaurar seu poder mediante espoliação e violência. O poema contrasta essa pretensão com a derrota iminente.",
+            "limit": "Não supor motivações de cada egípcio individualmente."
+          },
+          {
+            "verse": 10,
+            "observation": "O sopro do Senhor desfaz a ameaça, e as tropas afundam como chumbo.",
+            "interpretation": "A brevidade da resposta divina no contraste com a longa pretensão humana sublinha o fracasso da segurança alicerçada na opressão.",
+            "limit": "Não exultar com o sofrimento de famílias modernas."
+          },
+          {
+            "verse": 11,
+            "observation": "Perguntas retóricas destacam a santidade e os feitos incomparáveis do Senhor.",
+            "interpretation": "O canto recusa comparar o Senhor às divindades cultuadas em outros povos, vinculando sua grandeza à santidade e aos atos de libertação.",
+            "limit": "Não usar a confissão para insultar pessoas de outras crenças."
+          },
+          {
+            "verse": 12,
+            "observation": "A extensão da mão direita é seguida pela imagem da terra engolindo os perseguidores.",
+            "interpretation": "A imagem de descida final reforça poeticamente o fim do poder inimigo, retomando a cena das águas narrada anteriormente.",
+            "limit": "Não extrair da figura uma geografia do submundo."
+          },
+          {
+            "verse": 13,
+            "observation": "O amor do Senhor guia o povo libertado em direção ao lugar santo.",
+            "interpretation": "A libertação não é mero escapar do Egito: o amor divino orienta a comunidade para uma vida de comunhão e pertença à presença do Senhor.",
+            "limit": "Não converter a promessa histórica em garantia de uma propriedade pessoal."
+          },
+          {
+            "verse": 14,
+            "observation": "A notícia dos feitos divinos produz temor e angústia na Filístia.",
+            "interpretation": "A perspectiva do poema amplia as consequências da travessia além do local do acontecimento, preparando o leitor para o caminho em direção à terra prometida.",
+            "limit": "Não generalizar a reação a populações contemporâneas."
+          },
+          {
+            "verse": 15,
+            "observation": "O cântico menciona a aflição de Edom, Moabe e Canaã.",
+            "interpretation": "A enumeração aproxima o leitor dos desafios que ainda existem no horizonte; a libertação inaugura a caminhada, não elimina todo conflito futuro.",
+            "limit": "Não identificar povos antigos com grupos modernos."
+          },
+          {
+            "verse": 16,
+            "observation": "O temor paralisa os povos até que passe a comunidade adquirida pelo Senhor.",
+            "interpretation": "O interesse do texto está na preservação do povo pertencente ao Senhor enquanto caminha. A nota ONBV oferece também as alternativas criou e adquiriu para a ação descrita.",
+            "limit": "Não deduzir dessa metáfora autorização para escravizar ou coagir."
+          },
+          {
+            "verse": 17,
+            "observation": "O poema antecipa o estabelecimento do povo no monte e no santuário do Senhor.",
+            "interpretation": "A figura de plantar expressa estabilidade e vida na presença de Deus; a vitória se orienta para uma comunidade estabelecida e entregue ao culto.",
+            "limit": "Não fixar toda a história do santuário a partir deste verso isolado."
+          },
+          {
+            "verse": 18,
+            "observation": "O canto conclui proclamando o reinado eterno do Senhor.",
+            "interpretation": "O centro da esperança não é a permanência de Moisés ou de qualquer autoridade política, mas o governo divino que transcende os poderes históricos.",
+            "limit": "Não confundir reinado divino com um governo humano específico."
+          },
+          {
+            "verse": 19,
+            "observation": "A narração retoma a derrota das tropas e a passagem segura de Israel.",
+            "interpretation": "A breve recapitulação liga a celebração poética ao acontecimento narrado, distinguindo a sorte do povo perseguido daquela das forças que o perseguiam.",
+            "limit": "Não pretender reconstituir a rota com base neste resumo."
+          },
+          {
+            "verse": 20,
+            "observation": "Miriã, identificada como profetisa e irmã de Arão, lidera as mulheres em dança e música.",
+            "interpretation": "O relato inclui participação feminina visível na memória pública da salvação, reconhecendo voz profética e liderança comunitária de Miriã.",
+            "limit": "Não derivar de um só verso todas as normas de culto e liderança."
+          },
+          {
+            "verse": 21,
+            "observation": "Miriã convoca o povo a cantar a vitória do Senhor.",
+            "interpretation": "Seu refrão retoma a abertura do cântico, convidando a comunidade a responder coletivamente com a mesma confissão de que Deus agiu.",
+            "limit": "Não tornar o recurso musical condição obrigatória da ação divina."
+          },
+          {
+            "verse": 22,
+            "observation": "Moisés conduz Israel ao deserto de Sur, onde faltou água por três dias.",
+            "interpretation": "A justaposição da música e da sede evidencia que a experiência de libertação não elimina a vulnerabilidade humana. O povo ainda precisa aprender a depender de Deus.",
+            "limit": "Não atribuir a necessidade material a falta de fé."
+          },
+          {
+            "verse": 23,
+            "observation": "A água encontrada em Mara é imprópria para beber por ser amarga.",
+            "interpretation": "A nota ONBV explica o nome como amargor. O contraste entre encontrar água e não poder utilizá-la intensifica a urgência e dá sentido à narrativa local.",
+            "limit": "Não indicar causas químicas sem evidências."
+          },
+          {
+            "verse": 24,
+            "observation": "O povo murmura contra Moisés e pergunta o que beberá.",
+            "interpretation": "A necessidade de água é real; o texto focaliza a reação contra o líder, contrastando-a com a confiança expressa no cântico e no capítulo anterior.",
+            "limit": "Não condenar pedidos de socorro ou queixas legítimas."
+          },
+          {
+            "verse": 25,
+            "observation": "Ao clamor de Moisés, o Senhor indica um arbusto, torna a água boa e estabelece instruções.",
+            "interpretation": "A provisão responde à aflição, e a prova conduz Israel ao aprendizado da obediência. A ação do Senhor, não uma fórmula botânica, sustenta o sentido narrativo.",
+            "limit": "Não recomendar plantas como tratamento ou método de tornar água potável."
+          },
+          {
+            "verse": 26,
+            "observation": "O Senhor chama Israel a ouvir e guardar seus mandamentos e promete proteção das doenças trazidas sobre os egípcios.",
+            "interpretation": "A declaração de que o Senhor cura integra uma promessa dirigida à comunidade nessa etapa da aliança. Obediência é resposta à graça que libertou, e não compra de cura.",
+            "limit": "Não culpar o enfermo, dispensar tratamento ou prometer cura automática."
+          },
+          {
+            "verse": 27,
+            "observation": "Israel chega a Elim, onde doze fontes e setenta palmeiras acolhem o acampamento.",
+            "interpretation": "A presença de água e sombra encerra a passagem de escassez para abundância localizada. O descanso recebido acompanha a caminhada, mas não a transforma em ausência permanente de provações.",
+            "limit": "Não atribuir aos números um simbolismo obrigatório não explicado."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 2,
+    "chapter_number": 16,
+    "study": {
+      "literary_context": {
+        "author": "Êxodo faz parte do Pentateuco, tradicionalmente associado a Moisés. O narrador não se identifica nominalmente neste capítulo.",
+        "audience": "A comunidade de Israel recebe a memória do deserto como testemunho do sustento de Deus e da formação de um povo obediente; a igreja lê esse testemunho à luz de Cristo.",
+        "genre": "Narrativa de provisão divina, acompanhada de instruções comunitárias, experiência de aprendizagem e estabelecimento de um memorial.",
+        "setting": "Após a passagem pelo mar e as estações de Mara e Elim (Êxodo 14–15), a comunidade chega ao deserto de Sim no segundo mês depois da saída do Egito. A escassez de alimentos suscita queixas. O texto antecede a chegada ao Sinai e já apresenta uma disciplina semanal de trabalho e repouso. Não localiza o acampamento com precisão cartográfica moderna."
+      },
+      "exegesis": {
+        "structure": "1–3: caminhada e queixas pela falta de alimento; 4–12: promessa, instrução e manifestação da glória; 13–21: codornizes e maná, recolhimento diário; 22–30: sexto dia de preparação e repouso no sétimo dia; 31–36: identificação, memorial e duração da provisão.",
+        "terms": [
+          {
+            "term": "Maná",
+            "explanation": "Nome dado pelo povo ao alimento descrito no capítulo. A sequência narrativa associa o encontro com o alimento à pergunta dos israelitas sobre o que viam. Moisés identifica a dádiva do Senhor. O texto não exige identificar biologicamente o alimento."
+          },
+          {
+            "term": "Ômer",
+            "explanation": "Medida de capacidade para produtos secos, uma décima parte do efa, explicitada no verso 36. A nota da ONBV no verso 16 oferece uma estimativa em litros, não uma conversão exata de massa."
+          },
+          {
+            "term": "Provação",
+            "explanation": "A provisão é acompanhada da instrução de recolher porções conforme a necessidade e respeitar o repouso. A resposta à palavra revela a disposição do povo; o teste não cancela a iniciativa graciosa de Deus."
+          },
+          {
+            "term": "Sábado",
+            "explanation": "Sétimo dia separado para descanso ao Senhor. Aqui o povo aprende a interromper o recolhimento do maná graças à porção antecipada do sexto dia. Êxodo 20 retoma o mandamento no contexto da aliança."
+          },
+          {
+            "term": "Memorial",
+            "explanation": "A porção guardada diante do Senhor comunica aos descendentes a memória do cuidado recebido no deserto. Não funciona como objeto de proteção autônoma."
+          }
+        ]
+      },
+      "theology": "O Senhor ouve uma comunidade recém-saída da escravidão e promete alimento antes de ela demonstrar fidelidade. A graça chega primeiro e convida à confiança obediente: recolher o suficiente, não acumular contra a instrução e descansar no tempo designado. Deuteronômio 8 explicita que o sustento ensina dependência da palavra divina; Paulo usa a igualdade de Êxodo 16:18 para orientar a partilha entre comunidades. Jesus, em João 6, corrige a atribuição do pão a Moisés e se apresenta como o pão da vida. A leitura pentecostal arminiana afirma que Deus toma a iniciativa de sustentar e salvar, enquanto o povo pode responder ou resistir à sua palavra. A providência não é contrato de abundância financeira nem garantia de ausência de fome. A igreja é chamada a socorrer concretamente quem necessita, sem culpabilizar os que sofrem.",
+      "connections": [
+        {
+          "book_id": 5,
+          "chapter": 8,
+          "start": 2,
+          "end": 5,
+          "explanation": "Moisés interpreta a travessia do deserto e o maná como experiência de dependência da palavra do Senhor e de formação do povo."
+        },
+        {
+          "book_id": 19,
+          "chapter": 78,
+          "start": 23,
+          "end": 29,
+          "explanation": "O salmo relembra as dádivas de pão e carne concedidas por Deus. A poesia celebra seu poder e cuidado em uma recapitulação que também enfrenta a resistência do povo."
+        },
+        {
+          "book_id": 43,
+          "chapter": 6,
+          "start": 30,
+          "end": 35,
+          "explanation": "A interlocução sobre o pão do céu remete à memória do maná; Jesus distingue o sinal recebido no deserto da vida que o Pai oferece por meio dele."
+        },
+        {
+          "book_id": 47,
+          "chapter": 8,
+          "start": 13,
+          "end": 15,
+          "explanation": "Paulo cita o resultado da distribuição do maná para encorajar auxílio recíproco e justiça na partilha entre comunidades cristãs."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: o comentário IVP pode aprofundar o contexto antigo de alimentação, medidas de capacidade e costumes semanais. Não atribuímos à obra uma identificação natural do maná ou localização do deserto de Sim."
+        }
+      ],
+      "reflection": "A liberdade recém-recebida não apaga o medo de faltar pão. Deus não despreza a necessidade do povo, mas o educa para uma forma nova de viver: o sustento de hoje abre espaço para confiar amanhã, e a provisão do sexto dia permite repousar. O texto convida a perguntar se nossa maneira de distribuir recursos protege o outro ou procura apenas segurança individual. É possível apresentar necessidades reais a Deus honestamente e agir em solidariedade sem presumir que fé seja medida pela renda ou pela ausência de dificuldades.",
+      "tension": "Como aprender confiança cotidiana em Deus sem desprezar a necessidade de planejamento responsável diante da escassez? A limitação do recolhimento pertence à ordem específica do deserto, enquanto o cuidado com os necessitados e o repouso confrontam nossa pressa e competição.",
+      "learning": "Deus provê antes de exigir mérito e ensina o povo a receber suas dádivas com gratidão, obediência e respeito pela necessidade comum. A memória do maná aponta, na leitura cristã, para a dependência da palavra de Deus e para Cristo como pão da vida.",
+      "applications": [
+        "Reserve um momento diário de oração e leitura para apresentar suas necessidades concretas ao Senhor; depois identifique uma atitude responsável que você pode tomar hoje.",
+        "Reveja o uso de seus recursos e compartilhe voluntariamente algo de que outra pessoa realmente necessita, sem constrangê-la ou esperar retorno financeiro.",
+        "Estabeleça um período viável de repouso e culto, respeitando também quem trabalha em serviços essenciais e tem jornadas diferentes."
+      ],
+      "prayer": "Senhor, que ouviste o teu povo no deserto, ensina-nos a confiar em ti em meio às incertezas. Dá-nos sabedoria para administrar o sustento, repartir com quem precisa e acolher o descanso. Que encontremos em Cristo a verdadeira vida e respondamos à tua graça com fé e obediência. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:16",
+        "edition": "ONBV",
+        "thesis": "A provisão diária do Senhor no deserto sustenta Israel, ensina a confiança obediente e organiza a vida comunitária em torno da necessidade suficiente, do repouso e da memória.",
+        "summary": "A escassez provoca reclamações da comunidade contra Moisés e Arão. O Senhor promete pão do céu e anuncia carne e pão como sinais de que ele é o Deus libertador. Ao entardecer chegam codornizes; de manhã o povo encontra alimento desconhecido, identificado por Moisés como dádiva divina. A recolha diária se ajusta às necessidades, mas o armazenamento contrário à ordem resulta em deterioração. A porção dobrada do sexto dia permite o repouso do sétimo. Alguns insistem em recolher no dia de descanso, sem encontrar nada, até que a comunidade aprende a repousar. Uma porção de maná é separada como memorial para as gerações, e a duração da provisão é registrada.",
+        "reading_method": "Acompanhe as mudanças de situação: deslocamento, queixas, promessa, cumprimento, instrução, resistência, aprendizagem e memorial. Compare as ordens dos versos 19 e 23 para distinguir a sobra indevida da preparação autorizada. Leia Deuteronômio 8, João 6 e 2 Coríntios 8 após compreender o contexto histórico de Israel.",
+        "movements": [
+          {
+            "title": "A fome e a queixa",
+            "start": 1,
+            "end": 3,
+            "explanation": "O povo recém-liberto enfrenta a insegurança alimentar e interpreta sua situação mediante uma lembrança seletiva do Egito."
+          },
+          {
+            "title": "A resposta de Deus",
+            "start": 4,
+            "end": 12,
+            "explanation": "O Senhor promete suprimento, orienta a recolha diária e manifesta sua glória em resposta à situação da comunidade."
+          },
+          {
+            "title": "A dádiva cotidiana",
+            "start": 13,
+            "end": 21,
+            "explanation": "A comida chega conforme anunciado; a medida suficiente e o limite de armazenamento exercitam a confiança na ordem divina."
+          },
+          {
+            "title": "O repouso ensinado",
+            "start": 22,
+            "end": 30,
+            "explanation": "A porção dobrada prepara o descanso santo, e a tentativa frustrada de trabalhar nesse dia revela a necessidade de aprendizagem."
+          },
+          {
+            "title": "Memória do sustento",
+            "start": 31,
+            "end": 36,
+            "explanation": "A descrição do maná, sua preservação como memorial e a duração da provisão ligam o deserto à história das gerações futuras."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "O pão é prometido antes da comprovação de obediência; o teste está associado ao modo de receber o dom."
+          },
+          {
+            "verse": 15,
+            "insight": "A perplexidade do povo é seguida pela identificação do alimento como dádiva divina por Moisés; a nota local sobre Mara não explica esta passagem."
+          },
+          {
+            "verse": 18,
+            "insight": "A narrativa não termina na quantidade inicialmente recolhida, mas no resultado suficiente para as necessidades."
+          },
+          {
+            "verse": 24,
+            "insight": "A conservação excepcional do sexto dia confirma que a instrução de não guardar sobras tem contexto específico, não uma proibição universal de reservas."
+          },
+          {
+            "verse": 32,
+            "insight": "A porção memorial torna a lembrança do sustento transmissível aos descendentes."
+          }
+        ],
+        "biblical_theology": "No deserto, o libertador do Egito continua presente como aquele que alimenta e educa o povo. Deuteronômio 8 retoma esse período para lembrar a necessidade de viver da palavra divina. O Salmo 78 celebra a dádiva em meio à memória da resistência de Israel. Em João 6, o pão do céu abre espaço para a afirmação de Jesus como aquele que dá vida ao mundo; a recepção cristológica não apaga a realidade material da provisão histórica. Paulo, em 2 Coríntios 8, aplica a suficiência de Êxodo 16 à generosidade entre igrejas. O descanso dedicado a Deus convida à confiança, mas não se torna mérito para a salvação.",
+        "doctrines": [
+          {
+            "title": "Providência e resposta humana",
+            "verse": 4,
+            "teaching": "O Senhor promete a provisão e põe diante de Israel sua palavra. A graça divina possibilita uma resposta livre de confiança e obediência, sem garantir que o povo sempre obedecerá.",
+            "limit": "Não medir a fé de alguém pela disponibilidade de alimento nem afirmar que a fome contemporânea seja consequência de uma recusa espiritual."
+          },
+          {
+            "title": "Justiça na partilha",
+            "verse": 18,
+            "teaching": "A suficiência para cada pessoa é destacada pela narrativa; Paulo retoma essa imagem para encorajar a generosidade recíproca e concreta entre comunidades.",
+            "limit": "Não extrair uma política econômica completa de uma distribuição extraordinária no deserto nem exigir doações coercivas."
+          },
+          {
+            "title": "Repouso e santidade",
+            "verse": 29,
+            "teaching": "Deus concede provisão para dois dias e separa um tempo de repouso ao povo, revelando que a existência não se esgota no trabalho pela sobrevivência.",
+            "limit": "Não transformar diferenças cristãs de calendário e práticas de repouso em critérios de salvação ou instrumentos de exclusão."
+          }
+        ],
+        "interpretive_care": "Não identificar o maná com fenômeno natural específico nem localizar o deserto por conjectura. A nota local em 16:15 remete a Mara e não explica o maná; não construir etimologia sobre ela. A ordem de não acumular é própria do recolhimento cotidiano nessa narrativa. A preparação autorizada do sexto dia impede usá-la como condenação universal da poupança. O texto não condena a busca de alimento nem afirma que quem enfrenta fome tenha pouca fé. A leitura cristã respeita o significado do sábado para Israel e reconhece a diversidade de convicções cristãs sobre sua observância.",
+        "questions": [
+          "Como a promessa de alimento antecede a resposta do povo, e o que essa ordem mostra sobre a graça?",
+          "Por que os versos 19 e 23 dão instruções diferentes para a conservação do alimento?",
+          "Como a leitura de 2 Coríntios 8 nos orienta a responder à falta de recursos de alguém sem culpabilizá-lo?"
+        ],
+        "exercise": "Leia Êxodo 16:18–30 e compare as duas situações de armazenamento. Registre uma necessidade pessoal e uma oportunidade concreta de ajudar alguém. Compartilhe o aprendizado com o grupo, respeitando a privacidade financeira de cada participante.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A comunidade parte de Elim, chega ao deserto de Sim no segundo mês e permanece em situação de peregrinação.",
+            "interpretation": "A indicação de tempo e lugar mantém a narrativa ligada à libertação anterior e mostra que a caminhada continuava depois da primeira provisão de água.",
+            "limit": "A referência não fornece coordenadas para determinar o sítio exato do acampamento."
+          },
+          {
+            "verse": 2,
+            "observation": "A comunidade inteira apresenta reclamações a Moisés e Arão no deserto.",
+            "interpretation": "O conflito emerge entre o povo e seus mediadores quando a necessidade cotidiana ameaça a confiança que acompanhou a saída.",
+            "limit": "Não desqualificar toda reclamação contra liderança como falta de fé."
+          },
+          {
+            "verse": 3,
+            "observation": "Os israelitas recordam as panelas e o pão do Egito e atribuem aos líderes a intenção de matá-los de fome.",
+            "interpretation": "O discurso contrasta a segurança alimentar lembrada com a insegurança presente, omitindo a opressão da qual tinham sido libertos. O medo pode reduzir o passado aos aspectos mais convenientes.",
+            "limit": "Não concluir que a escassez era imaginária nem forçar pessoas a permanecer em situações abusivas."
+          },
+          {
+            "verse": 4,
+            "observation": "O Senhor promete pão do céu para recolhimento diário e anuncia que provará a resposta do povo.",
+            "interpretation": "A dádiva precede o teste: o povo aprende confiança recebendo o sustento e obedecendo à palavra, não conquistando o direito de ser cuidado.",
+            "limit": "Não tratar toda privação atual como prova enviada diretamente por Deus."
+          },
+          {
+            "verse": 5,
+            "observation": "No sexto dia, a quantidade recolhida deve ser duplicada.",
+            "interpretation": "A exceção é anunciada antes da distribuição e prepara o ritmo semanal de repouso; a confiança inclui atender instruções de antecipação.",
+            "limit": "Não deduzir uma promessa universal de renda dobrada."
+          },
+          {
+            "verse": 6,
+            "observation": "Moisés e Arão convocam Israel e anunciam que ao entardecer o povo reconhecerá o Senhor como libertador.",
+            "interpretation": "O sustento que chega reconecta a crise presente à identidade do Deus que efetuou a saída, deslocando a atenção dos mediadores para ele.",
+            "limit": "Não pressupor que a provisão sempre se manifesta no horário desejado."
+          },
+          {
+            "verse": 7,
+            "observation": "Os líderes anunciam uma demonstração da glória divina pela manhã e afirmam que Deus ouviu a queixa.",
+            "interpretation": "A manifestação prometida responde à resistência do povo, e a pergunta sobre quem são os líderes aponta para a centralidade de Deus.",
+            "limit": "Não utilizar a fala para proteger autoridades atuais de prestação de contas."
+          },
+          {
+            "verse": 8,
+            "observation": "Moisés anuncia carne ao entardecer e pão pela manhã; identifica as queixas como dirigidas ao Senhor.",
+            "interpretation": "A narrativa interpreta a acusação específica contra os enviados como contestação do libertador, que ainda assim responde à necessidade.",
+            "limit": "Nem toda crítica a um ministro é uma crítica ao Senhor."
+          },
+          {
+            "verse": 9,
+            "observation": "Moisés manda Arão chamar a comunidade à presença do Senhor, que ouvira as queixas.",
+            "interpretation": "A convocação reúne o povo diante de quem pode efetivamente responder à crise, em vez de limitar a reação à disputa com intermediários.",
+            "limit": "Não confundir presença divina com um espaço físico exclusivo."
+          },
+          {
+            "verse": 10,
+            "observation": "O povo olha para o deserto e vê a glória do Senhor na coluna de nuvem.",
+            "interpretation": "O sinal visível confirma a continuidade da presença que acompanhava Israel e prepara a revelação verbal que explica o sustento.",
+            "limit": "Não exigir sinais visíveis como condição para reconhecer a ação de Deus hoje."
+          },
+          {
+            "verse": 11,
+            "observation": "A fala do Senhor retorna a Moisés após a manifestação da glória.",
+            "interpretation": "A narrativa associa a manifestação à palavra inteligível, que orienta o povo em vez de deixá-lo apenas diante de uma experiência extraordinária.",
+            "limit": "Não inventar uma descrição visual além da coluna de nuvem."
+          },
+          {
+            "verse": 12,
+            "observation": "Deus declara ter ouvido a comunidade e anuncia a refeição da tarde e da manhã para que o reconheçam.",
+            "interpretation": "A finalidade explícita da provisão é relacional: reconhecer o Senhor como seu Deus, e não meramente obter alimentos.",
+            "limit": "Não reduzir o conhecimento de Deus a resultados materiais."
+          },
+          {
+            "verse": 13,
+            "observation": "Muitas codornizes aparecem ao entardecer, e pela manhã o terreno ao redor está coberto de orvalho.",
+            "interpretation": "Os acontecimentos narrados correspondem à ordem temporal anunciada no verso 12; o leitor é conduzido da promessa ao seu cumprimento.",
+            "limit": "Não apresentar hipóteses sobre migração de aves como comprovação histórica."
+          },
+          {
+            "verse": 14,
+            "observation": "Quando o orvalho evapora, ficam flocos finos semelhantes a geada ou escamas.",
+            "interpretation": "A descrição torna perceptível o caráter incomum do alimento, preparando a pergunta do povo e a identificação feita por Moisés.",
+            "limit": "A semelhança visual não identifica a composição do alimento."
+          },
+          {
+            "verse": 15,
+            "observation": "O povo pergunta o que é o alimento, e Moisés o identifica como pão dado pelo Senhor.",
+            "interpretation": "O desconhecimento inicial cede lugar à interpretação orientada pela palavra divina; o episódio vincula a experiência concreta ao reconhecimento da dádiva.",
+            "limit": "Não usar a nota sobre Mara como explicação etimológica de maná."
+          },
+          {
+            "verse": 16,
+            "observation": "Moisés transmite a ordem de recolher a quantidade necessária à família, medida por pessoa.",
+            "interpretation": "O comando organiza a provisão segundo necessidades domésticas, de modo que a abundância de recolha não seja um objetivo independente.",
+            "limit": "A estimativa em litros não determina o peso exato do maná."
+          },
+          {
+            "verse": 17,
+            "observation": "Israel realiza o recolhimento, embora alguns colham mais e outros menos.",
+            "interpretation": "A diferença inicial de quantidades mostra que as condições de recolha não eram uniformes, enquanto o resultado será avaliado pela suficiência.",
+            "limit": "O texto não descreve o mecanismo detalhado de redistribuição."
+          },
+          {
+            "verse": 18,
+            "observation": "Ao medir, não resta excesso nem falta, e cada um recolhe quanto pode comer.",
+            "interpretation": "A igualdade de suficiência, mais que a uniformidade do esforço, é destacada. Paulo retomará essa imagem ao ensinar a partilha entre as igrejas.",
+            "limit": "Não usar o verso para sancionar um regime econômico específico."
+          },
+          {
+            "verse": 19,
+            "observation": "Moisés proíbe deixar sobras para o dia seguinte.",
+            "interpretation": "A orientação diária de guardar somente o necessário cria uma prática repetida de confiança no sustento prometido.",
+            "limit": "A norma localizada não proíbe planejamento financeiro prudente."
+          },
+          {
+            "verse": 20,
+            "observation": "Alguns guardam desobedientemente o alimento, que cria bichos e mau cheiro, provocando a ira de Moisés.",
+            "interpretation": "O resultado frustrado torna evidente o contraste entre a tentativa de reservar alimento contra a palavra e o modo ordenado de recebê-lo.",
+            "limit": "Não presumir que qualquer perda de recurso seja punição pela desobediência."
+          },
+          {
+            "verse": 21,
+            "observation": "O recolhimento passa a ser diário e precisa ocorrer cedo porque o sol derrete o maná.",
+            "interpretation": "O povo aprende uma rotina que combina o dom recebido e a ação necessária para recolhê-lo a tempo.",
+            "limit": "Não afirmar que esforço humano comprova merecimento espiritual."
+          },
+          {
+            "verse": 22,
+            "observation": "No sexto dia, o povo recolhe duas medidas por pessoa e os líderes comunicam o fato a Moisés.",
+            "interpretation": "A quantidade dobrada corresponde à exceção anteriormente anunciada, que começa a estruturar uma semana diferente da sobrevivência imediata.",
+            "limit": "Não inferir que os líderes agiram por oposição à ordem divina."
+          },
+          {
+            "verse": 23,
+            "observation": "Moisés explica o descanso santo do sábado e orienta preparar e guardar o que sobrar.",
+            "interpretation": "O repouso é sustentado pela provisão antecipada e pela preparação; a conservação agora é obediência, não resistência.",
+            "limit": "Não confundir repouso religioso com proibição universal de preparar alimentos."
+          },
+          {
+            "verse": 24,
+            "observation": "O alimento guardado de acordo com a ordem não cria bichos nem mau cheiro.",
+            "interpretation": "A conservação confirma a adaptação da provisão ao ritmo instituído, em contraste com a deterioração do verso 20.",
+            "limit": "Não recomendar conservação de alimentos sem critérios sanitários com base nessa exceção."
+          },
+          {
+            "verse": 25,
+            "observation": "No dia de sábado, Moisés manda comer a porção anterior e afirma que não haverá maná no campo.",
+            "interpretation": "A ausência de recolha não significa abandono divino, pois o alimento disponível foi fornecido na véspera para o dia consagrado.",
+            "limit": "Não prometer que toda interrupção de trabalho terá sustento material garantido."
+          },
+          {
+            "verse": 26,
+            "observation": "Moisés distingue seis dias de recolhimento do sétimo, destinado ao descanso.",
+            "interpretation": "O ritmo regular organiza a dependência cotidiana e impede que a procura de sustento ocupe todos os dias indistintamente.",
+            "limit": "Não transformar a prática semanal em condição de justificação perante Deus."
+          },
+          {
+            "verse": 27,
+            "observation": "Alguns saem para recolher no sétimo dia e nada encontram.",
+            "interpretation": "A resistência demonstra que o dom não pode ser obtido simplesmente repetindo a rotina quando o Senhor orientou o repouso.",
+            "limit": "Não atribuir toda dificuldade profissional a essa mesma resistência."
+          },
+          {
+            "verse": 28,
+            "observation": "O Senhor questiona até quando o povo se recusará a obedecer aos seus mandamentos.",
+            "interpretation": "A repreensão trata a desobediência como uma dificuldade persistente de aprendizagem e responsabiliza quem desconsidera a instrução recebida.",
+            "limit": "Não aplicar a censura indistintamente a pessoas com obrigações essenciais."
+          },
+          {
+            "verse": 29,
+            "observation": "O Senhor explica que separou o sétimo dia e, por isso, concede porção para dois dias no sexto.",
+            "interpretation": "A relação explícita entre antecipação e descanso mostra que Deus oferece ao povo condições para a prática que ordena.",
+            "limit": "Não interpretar o verso como fórmula de enriquecimento pelo repouso."
+          },
+          {
+            "verse": 30,
+            "observation": "O povo aprende a descansar no sétimo dia.",
+            "interpretation": "O desfecho da seção destaca uma transformação comunitária gradual: depois de tentativas frustradas, a prática de repouso se estabelece.",
+            "limit": "O capítulo não descreve perfeição definitiva de Israel na obediência."
+          },
+          {
+            "verse": 31,
+            "observation": "Israel nomeia o pão de maná, semelhante a semente de coentro, branco e com sabor de bolo de mel.",
+            "interpretation": "A descrição sensorial e a atribuição do nome ao povo preservam o caráter concreto e memorável da dádiva recebida no deserto.",
+            "limit": "Não deduzir receita nem identificação botânica moderna."
+          },
+          {
+            "verse": 32,
+            "observation": "Moisés anuncia a ordem de reservar uma medida de maná para que os descendentes vejam o alimento fornecido.",
+            "interpretation": "O memorial transforma uma experiência temporária em testemunho intergeracional do cuidado divino, não em reserva destinada ao consumo cotidiano.",
+            "limit": "Não tomar a preservação ritual como técnica para armazenar maná."
+          },
+          {
+            "verse": 33,
+            "observation": "Moisés ordena a Arão guardar uma medida num vaso diante do Senhor para as gerações futuras.",
+            "interpretation": "A instrução dá forma material à memória da provisão e liga o testemunho comunitário à presença divina.",
+            "limit": "Não atribuir ao vaso poder intrínseco de proteção."
+          },
+          {
+            "verse": 34,
+            "observation": "Arão coloca o vaso diante do Senhor, junto às tábuas da aliança, conforme a ordem.",
+            "interpretation": "A associação memorial com as tábuas conecta provisão e palavra no quadro retrospectivo da história do povo, que incluirá o Sinai.",
+            "limit": "Não forçar a existência das tábuas já no momento da chegada ao deserto de Sim."
+          },
+          {
+            "verse": 35,
+            "observation": "O relato registra que Israel comeu maná durante quarenta anos, até terras habitáveis e as fronteiras de Canaã.",
+            "interpretation": "A perspectiva ampla mostra a continuidade do cuidado divino ao longo da peregrinação, para além da crise imediata que abriu o capítulo.",
+            "limit": "Não extrair a data absoluta do êxodo apenas dessa duração."
+          },
+          {
+            "verse": 36,
+            "observation": "A medida do ômer é apresentada como uma décima parte do efa.",
+            "interpretation": "A informação final esclarece a unidade utilizada na distribuição, facilitando a compreensão posterior do memorial e da porção individual.",
+            "limit": "A relação de capacidade não é uma conversão fixa de volume em massa."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 35,
+    "study": {
+      "literary_context": {
+        "author": "O título atribui o poema a Davi; não identifica um acontecimento particular de sua vida.",
+        "audience": "A oração de um perseguido pode ser assumida pela comunidade de Israel em situações de acusação e injustiça.",
+        "genre": "Lamento individual com linguagem judicial e imprecatória.",
+        "setting": "O orante enfrenta ameaças, testemunhas falsas e ingratidão; o ambiente judicial e as metáforas de combate se entrelaçam."
+      },
+      "exegesis": {
+        "structure": "1–10: Socorro e esperança; 11–18: Ingratidão e lamento; 19–28: Julgamento justo e louvor.",
+        "terms": [
+          {
+            "term": "Defesa",
+            "explanation": "Pedido de que Deus intervenha como defensor contra os acusadores e agressores."
+          },
+          {
+            "term": "Imprecação",
+            "explanation": "Apelo ao juízo divino sobre a maldade, expresso poeticamente como reversão da ameaça."
+          },
+          {
+            "term": "Inocência",
+            "explanation": "Reivindicação de justiça quanto às acusações em questão, não afirmação de impecabilidade absoluta."
+          },
+          {
+            "term": "Louvor",
+            "explanation": "Resposta pública de gratidão pela justiça e pelo socorro de Deus."
+          }
+        ]
+      },
+      "theology": "Deus conhece o que a vítima sofre e seu juízo não se confunde com a retaliação humana. A fé permite voz ao lamento e sustenta a prática do bem. A ética cristã acolhe a busca responsável de justiça e renuncia à vingança pessoal.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 34,
+          "start": 17,
+          "end": 22,
+          "explanation": "O salmo anterior declara que o justo pode sofrer, mas encontra no Senhor um refúgio de esperança."
+        },
+        {
+          "book_id": 19,
+          "chapter": 109,
+          "start": 1,
+          "end": 5,
+          "explanation": "Outro lamento contrapõe a oração pelo adversário à hostilidade e à falsa acusação."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "Paulo orienta a entregar a retribuição ao Senhor e resistir ao mal mediante o bem."
+        },
+        {
+          "book_id": 42,
+          "chapter": 23,
+          "start": 34,
+          "end": 38,
+          "explanation": "A ONBV registra Jesus pedindo perdão enquanto sofre escárnio e injustiça, revelando o caminho da graça."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o ambiente social e literário da passagem."
+        }
+      ],
+      "reflection": "A oração não exige ocultar a dor: confiar ao Senhor a própria causa pode libertar o coração da necessidade de retaliar.",
+      "tension": "O salmista clama por reversão da violência; o discípulo de Cristo não pode transformar essa súplica em autorização para maltratar seu adversário.",
+      "learning": "Buscar proteção, verdade e reparação é compatível com perdoar e deixar o juízo definitivo nas mãos de Deus.",
+      "applications": [
+        "Registre em particular uma situação de injustiça e ore contra a prática do mal, sem planejar retaliação.",
+        "Se houver perigo, procure um lugar seguro e auxílio de pessoas e autoridades responsáveis.",
+        "Pratique um gesto de bondade possível sem abrir mão de limites protetivos."
+      ],
+      "prayer": "Senhor, conhece nossa dor e defende os vulneráveis. Ensina-nos a agir com verdade, procurar justiça de modo responsável e não devolver o mal recebido. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:35",
+        "edition": "ONBV",
+        "thesis": "A esperança do perseguido repousa no Deus que conhece a verdade e pode desfazer a injustiça, não na vingança pessoal.",
+        "summary": "O poema começa pedindo proteção contra pessoas que ameaçam a vida do orante. Ele recorda a ingratidão daqueles pelos quais havia jejuado e orado. Sua súplica passa do sofrimento particular à esperança de testemunho público. O movimento final pede justiça divina e a alegria dos que desejam seu bem, concluindo com louvor.",
+        "reading_method": "Observe como as imagens militares e judiciais dão voz à mesma súplica. Leia-as como linguagem da oração do perseguido, não como instruções de ataque.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 10,
+            "title": "Defesa e esperança",
+            "explanation": "O orante pede que Deus interrompa a agressão e espera celebrar seu socorro."
+          },
+          {
+            "start": 11,
+            "end": 18,
+            "title": "Ingratidão e lamento",
+            "explanation": "A dor é agravada pela falsa acusação e pela hostilidade de pessoas que receberam seu cuidado."
+          },
+          {
+            "start": 19,
+            "end": 28,
+            "title": "Justiça e louvor",
+            "explanation": "O poeta confia a Deus a defesa de sua causa e imagina a alegria da comunidade."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 7,
+            "insight": "A expressão de ausência de motivo fundamenta a denúncia da perseguição injusta."
+          },
+          {
+            "verse": 13,
+            "insight": "O cuidado oferecido aos adversários antes da hostilidade evidencia a gravidade da ingratidão."
+          },
+          {
+            "verse": 17,
+            "insight": "A pergunta pelo tempo do socorro revela que a fé não elimina o sofrimento da espera."
+          },
+          {
+            "verse": 24,
+            "insight": "A justiça do Senhor, e não a força do orante, fundamenta a reivindicação de inocência."
+          },
+          {
+            "verse": 27,
+            "insight": "O desejo de louvor é compartilhado por todos os que apoiam a causa justa."
+          }
+        ],
+        "biblical_theology": "A Escritura reconhece o grito dos injustiçados, e outros salmos unem a oração por socorro à constatação da dor. Cristo revela a graça no sofrimento e Paulo ensina a entregar a vingança a Deus. A esperança do juízo definitivo sustenta uma resposta que não reproduz a injustiça.",
+        "doctrines": [
+          {
+            "title": "Justiça divina",
+            "verse": 24,
+            "teaching": "O Senhor conhece as causas humanas e é o fundamento último da esperança de justiça.",
+            "limit": "A reivindicação de uma pessoa precisa ser examinada com verdade; não torna toda sua versão infalível."
+          },
+          {
+            "title": "Fé e lamento",
+            "verse": 17,
+            "teaching": "A confiança pode se manifestar como pergunta angustiada, mantendo a relação com Deus mesmo na espera.",
+            "limit": "Não obrigue uma pessoa ferida a fingir serenidade nem afirmar prazo para o livramento."
+          }
+        ],
+        "interpretive_care": "As imprecações pertencem a um lamento de alguém que sofre ameaça mortal. Não legitimam vingança, perseguição religiosa ou violência. Perdoar não significa permanecer em situação abusiva, abandonar limites ou impedir investigação. A justiça divina não pode ser apropriada como certeza de que toda derrota de um adversário seja castigo.",
+        "questions": [
+          "Como o poeta distingue a esperança de justiça da capacidade humana de se defender?",
+          "Por que o cuidado descrito nos versos 13–14 torna a hostilidade posterior mais dolorosa?",
+          "Como buscar reparação e proteção sem reproduzir o mal recebido?"
+        ],
+        "exercise": "Escreva uma oração honesta sobre uma injustiça; depois identifique uma medida concreta de proteção ou reparação que respeite a dignidade humana.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O orante pede defesa contra acusadores e agressores.",
+            "interpretation": "A poesia associa a disputa judicial ao perigo físico e transfere ao Senhor o pedido de socorro.",
+            "limit": "Não trata toda discordância como perseguição."
+          },
+          {
+            "verse": 2,
+            "observation": "O poeta imagina Deus equipado para seu socorro.",
+            "interpretation": "A imagem militar dramatiza a urgência da intervenção divina em favor da pessoa ameaçada.",
+            "limit": "Não descreve armamento literal de Deus."
+          },
+          {
+            "verse": 3,
+            "observation": "O orante pede proteção e uma palavra de salvação.",
+            "interpretation": "Mais que a contenção dos inimigos, o clamor busca segurança interior fundada na promessa do Senhor.",
+            "limit": "Não autoriza afirmar uma revelação particular."
+          },
+          {
+            "verse": 4,
+            "observation": "Pede-se derrota dos que planejam matar o orante.",
+            "interpretation": "A súplica deseja que a ameaça seja frustrada publicamente e termine a impunidade.",
+            "limit": "Não oferece autorização para humilhar pessoas."
+          },
+          {
+            "verse": 5,
+            "observation": "Os inimigos são comparados à palha que se dispersa.",
+            "interpretation": "A imagem expressa a fragilidade dos planos malignos diante do mensageiro do Senhor.",
+            "limit": "Não identifica pessoas atuais como inimigas de Deus."
+          },
+          {
+            "verse": 6,
+            "observation": "O poeta pede que o caminho dos perseguidores se torne perigoso.",
+            "interpretation": "A reversão poética dramatiza a interrupção de uma perseguição antes que alcance a vítima.",
+            "limit": "Não ensina preparar obstáculos contra o próximo."
+          },
+          {
+            "verse": 7,
+            "observation": "Planos e armadilhas foram preparados sem motivo justo.",
+            "interpretation": "A denúncia explicita que o sofrimento relatado não corresponde a uma infração do orante.",
+            "limit": "Não dispensa investigação das acusações."
+          },
+          {
+            "verse": 8,
+            "observation": "O orante pede que a armadilha recaia sobre seus autores.",
+            "interpretation": "A linguagem de reversão moral exprime a esperança de que o mal não alcance seu objetivo.",
+            "limit": "Não converte essa oração em estratégia de vingança."
+          },
+          {
+            "verse": 9,
+            "observation": "O poeta antecipa alegria no socorro do Senhor.",
+            "interpretation": "A satisfação esperada está na libertação da vítima, e não simplesmente na dor alheia.",
+            "limit": "Não exige alegria antes do fim da crise."
+          },
+          {
+            "verse": 10,
+            "observation": "O Senhor é celebrado como defensor de fracos e pobres.",
+            "interpretation": "A singularidade divina se manifesta no cuidado por quem não possui força suficiente para resistir à exploração.",
+            "limit": "Não reduz proteção a riqueza financeira."
+          },
+          {
+            "verse": 11,
+            "observation": "Testemunhas falsas atribuem ao orante atos que desconhece.",
+            "interpretation": "O mal alcança a esfera pública por meio da distorção da verdade, agravando a vulnerabilidade.",
+            "limit": "Não permite desprezar toda testemunha."
+          },
+          {
+            "verse": 12,
+            "observation": "O bem recebido foi respondido com mal, causando abatimento.",
+            "interpretation": "A ingratidão produz sofrimento profundo, que a oração pode expressar sem disfarçar sua gravidade.",
+            "limit": "A dor extrema merece apoio concreto e especializado."
+          },
+          {
+            "verse": 13,
+            "observation": "O orante jejuava e orava pelos adversários enfermos.",
+            "interpretation": "Seu cuidado contrasta com a violência posterior, mostrando que a bondade não depende de retribuição.",
+            "limit": "Não exige jejum de pessoas doentes."
+          },
+          {
+            "verse": 14,
+            "observation": "Ele lamentava como quem sofre por familiares e amigos.",
+            "interpretation": "A comparação ressalta a profundidade afetiva de um cuidado que não era meramente formal.",
+            "limit": "Não exige proximidade de quem oferece perigo."
+          },
+          {
+            "verse": 15,
+            "observation": "Os adversários celebraram sua crise e espalharam mentiras.",
+            "interpretation": "O isolamento é agravado quando a vulnerabilidade se torna oportunidade para agressões coletivas.",
+            "limit": "Não recomenda identificar todo estranho como hostil."
+          },
+          {
+            "verse": 16,
+            "observation": "Ameaças e zombarias serviram aos interesses dos inimigos.",
+            "interpretation": "A hostilidade verbal pode integrar uma rede de violência social e não deve ser banalizada.",
+            "limit": "Não equipara toda crítica a violência."
+          },
+          {
+            "verse": 17,
+            "observation": "O orante pergunta quanto tempo Deus permitirá o ataque.",
+            "interpretation": "A imagem dos leões torna sensível a urgência de uma vida em perigo; o lamento mantém aberta a relação com Deus.",
+            "limit": "Não fixa prazo de resposta divina."
+          },
+          {
+            "verse": 18,
+            "observation": "A gratidão será proclamada diante da comunidade reunida.",
+            "interpretation": "O socorro esperado ultrapassa a esfera íntima e se torna testemunho que encoraja outras pessoas.",
+            "limit": "Não obriga a exposição pública de trauma."
+          },
+          {
+            "verse": 19,
+            "observation": "O poeta pede que o ódio sem motivo não triunfe.",
+            "interpretation": "A injustiça é também a tentativa de transformar a derrota da vítima em motivo de divertimento.",
+            "limit": "Não exige aprovação pública de todos."
+          },
+          {
+            "verse": 20,
+            "observation": "Os perseguidores tramam contra pessoas que vivem em paz.",
+            "interpretation": "A traição denuncia a distância entre a convivência pacífica e os planos daqueles que a ameaçam.",
+            "limit": "Não justifica suspeita contra grupos inteiros."
+          },
+          {
+            "verse": 21,
+            "observation": "Os acusadores alegam conhecer os fatos por visão direta.",
+            "interpretation": "A afirmação de certeza não torna verdadeiro o testemunho; o salmo denuncia o abuso da credibilidade.",
+            "limit": "Não descarta provas legítimas por princípio."
+          },
+          {
+            "verse": 22,
+            "observation": "O Senhor viu a situação, e o orante suplica sua presença.",
+            "interpretation": "A esperança é que o conhecimento divino supere a versão manipulada dos acusadores e o silêncio temido.",
+            "limit": "Não dispensa buscar testemunhas e ajuda."
+          },
+          {
+            "verse": 23,
+            "observation": "O poeta pede que seu Deus desperte e julgue sua causa.",
+            "interpretation": "A linguagem antropomórfica expressa urgência diante da aparente demora, não desatenção essencial de Deus.",
+            "limit": "Não implica que Deus literalmente dorme."
+          },
+          {
+            "verse": 24,
+            "observation": "O orante solicita declaração de inocência conforme a justiça divina.",
+            "interpretation": "O critério apresentado para a decisão não é sua própria força, mas a retidão daquele que julga.",
+            "limit": "A inocência reivindicada se refere à causa."
+          },
+          {
+            "verse": 25,
+            "observation": "O pedido é que os agressores não consumem seu desejo.",
+            "interpretation": "A oração dá nome ao perigo e espera que a intenção destrutiva encontre um limite.",
+            "limit": "Não deseja fracasso indiscriminado de rivais."
+          },
+          {
+            "verse": 26,
+            "observation": "O poeta pede derrota dos que celebram sua fragilidade.",
+            "interpretation": "A vergonha pública desejada funciona como reversão da humilhação infligida injustamente ao perseguido.",
+            "limit": "Não autoriza agressões ou exposição vexatória."
+          },
+          {
+            "verse": 27,
+            "observation": "Os que desejam seu bem são convidados a celebrar.",
+            "interpretation": "A justiça esperada beneficia também a comunidade que se solidariza com o vulnerável, louvando o Senhor.",
+            "limit": "Não promete prosperidade a todo cristão."
+          },
+          {
+            "verse": 28,
+            "observation": "O poeta termina comprometendo-se a proclamar justiça e louvor.",
+            "interpretation": "O lamento converge para a esperança de adoração contínua, colocando Deus no centro da resolução.",
+            "limit": "Não exige cantar continuamente de modo literal."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 40,
+    "chapter_number": 14,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído a Mateus; o narrador não se identifica neste episódio.",
+        "audience": "O relato forma leitores do Evangelho na compreensão da identidade de Jesus e da resposta dos discípulos.",
+        "genre": "Narrativa evangélica com martírio profético, sinais de provisão, cura e revelação cristológica.",
+        "setting": "O Herodes que governa nesta narrativa é tradicionalmente identificado como Antipas, governante regional; o capítulo contrapõe sua corte à atuação de Jesus junto às multidões e discípulos."
+      },
+      "exegesis": {
+        "structure": "1–12: Morte de João; 13–21: Compaixão e alimento; 22–33: Jesus nas águas; 34–36: Curas em Genesaré.",
+        "terms": [
+          {
+            "term": "Compaixão",
+            "explanation": "O cuidado de Jesus responde à necessidade real dos enfermos e da multidão faminta."
+          },
+          {
+            "term": "Profeta",
+            "explanation": "João anuncia a exigência de retidão diante do poder e sofre por sua denúncia."
+          },
+          {
+            "term": "Pequena fé",
+            "explanation": "A expressão dirige-se a Pedro, cuja confiança vacila, mas que é socorrido pelo Senhor."
+          },
+          {
+            "term": "Filho de Deus",
+            "explanation": "Confissão dos discípulos diante da autoridade de Jesus, que os encontra nas águas e os preserva."
+          }
+        ]
+      },
+      "theology": "Jesus exerce sua autoridade em amor e serviço, ao contrário do governante preocupado com a própria honra. Sua compaixão é livre e graciosa; os discípulos são chamados a responder com fé e serviço. A morte do profeta mostra que fidelidade não garante imunidade contra o mal.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 16,
+          "start": 13,
+          "end": 18,
+          "explanation": "A provisão recebida no deserto sustenta Israel e oferece contexto bíblico para o alimento providenciado por Jesus."
+        },
+        {
+          "book_id": 12,
+          "chapter": 4,
+          "start": 42,
+          "end": 44,
+          "explanation": "Eliseu ordena a partilha em meio à insuficiência; a refeição se multiplica e ainda há sobra pela palavra do Senhor."
+        },
+        {
+          "book_id": 43,
+          "chapter": 6,
+          "start": 5,
+          "end": 12,
+          "explanation": "O relato de João também apresenta a insuficiência dos recursos e a ação de Jesus que alimenta a multidão."
+        },
+        {
+          "book_id": 19,
+          "chapter": 77,
+          "start": 16,
+          "end": 20,
+          "explanation": "O salmista recorda a autoridade divina sobre as águas e o caminho aberto para seu povo; a lembrança ilumina a confissão dos discípulos."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o ambiente social e literário da passagem."
+        }
+      ],
+      "reflection": "Jesus acolhe necessidades concretas e sustenta discípulos temerosos; a fé responde a seu cuidado, sem ceder à presunção.",
+      "tension": "A coragem de João não impediu seu martírio; os discípulos, mesmo obedecendo, enfrentaram ventos contrários. A compaixão divina não torna toda jornada fácil.",
+      "learning": "O poder do Filho de Deus se revela em cuidado, provisão e socorro, convidando-nos à confiança humilde e ao serviço responsável.",
+      "applications": [
+        "Identifique uma necessidade concreta de alguém próximo e ofereça auxílio compatível com seus recursos.",
+        "Reserve um período de oração a sós e apresente seus medos ao Senhor.",
+        "Se tiver enfermidade física ou ansiedade, busque apoio pastoral e assistência profissional, sem culpa por sentir medo."
+      ],
+      "prayer": "Jesus, Filho de Deus, dá-nos coragem para agir com justiça e misericórdia. Sustenta nossa confiança em meio ao medo e ensina-nos a servir com gratidão. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "40:14",
+        "edition": "ONBV",
+        "thesis": "O Filho de Deus manifesta autoridade compassiva em meio à injustiça, à escassez e à fragilidade de seus discípulos.",
+        "summary": "O relato começa com Herodes confundindo Jesus com João, cuja morte é narrada como consequência da corrupção da corte. Jesus se retira, mas acolhe a multidão que o procura, cura enfermos e provê alimento. Depois ele ora em solitude e encontra os discípulos em meio aos ventos contrários. Pedro experimenta o socorro imediato de Jesus, e o grupo confessa sua identidade. Em Genesaré, o cuidado de Jesus continua.",
+        "reading_method": "Compare a festa da corte com a refeição da multidão e observe as reações contrastantes ao poder. Acompanhe o desenvolvimento do medo à adoração sem transformar os sinais em promessas de imunidade.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 12,
+            "title": "O custo da verdade",
+            "explanation": "João sofre a violência de uma autoridade que prefere preservar sua reputação."
+          },
+          {
+            "start": 13,
+            "end": 21,
+            "title": "O pão oferecido",
+            "explanation": "Jesus responde com compaixão à multidão e envolve seus discípulos no serviço."
+          },
+          {
+            "start": 22,
+            "end": 33,
+            "title": "A presença nas águas",
+            "explanation": "O medo dos discípulos encontra a palavra e a mão de Jesus, culminando em adoração."
+          },
+          {
+            "start": 34,
+            "end": 36,
+            "title": "Cuidado em Genesaré",
+            "explanation": "A chegada de Jesus mobiliza a comunidade em favor dos doentes, que encontram cura."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 5,
+            "insight": "A reputação profética de João junto ao povo limita inicialmente a decisão de Herodes."
+          },
+          {
+            "verse": 14,
+            "insight": "A motivação explícita das curas é a compaixão de Jesus diante da multidão."
+          },
+          {
+            "verse": 19,
+            "insight": "Jesus agradece e entrega o alimento aos discípulos, envolvendo-os no serviço."
+          },
+          {
+            "verse": 31,
+            "insight": "O socorro de Pedro precede a pergunta de Jesus sobre sua dúvida."
+          },
+          {
+            "verse": 33,
+            "insight": "A confissão coletiva encerra o episódio das águas com reconhecimento da identidade do Filho."
+          }
+        ],
+        "biblical_theology": "Israel conheceu a provisão de Deus no deserto, e a história de Eliseu contempla alimento suficiente onde havia escassez. Jesus oferece alimento à multidão e demonstra autoridade sobre o mar, evocando a memória do Deus que conduz seu povo. A narrativa culmina na confissão de sua identidade, ao mesmo tempo que reconhece a fragilidade dos discípulos.",
+        "doctrines": [
+          {
+            "title": "Autoridade santa",
+            "verse": 4,
+            "teaching": "O testemunho profético confronta práticas injustas, mesmo quando o poder político ameaça o mensageiro.",
+            "limit": "A coragem não obriga a pessoa a permanecer em ambiente de risco sem buscar proteção."
+          },
+          {
+            "title": "Compaixão divina",
+            "verse": 14,
+            "teaching": "Jesus manifesta misericórdia na provisão e na cura em resposta às necessidades da multidão.",
+            "limit": "Os sinais não são uma garantia de cura imediata em qualquer circunstância."
+          },
+          {
+            "title": "Fé responsiva",
+            "verse": 31,
+            "teaching": "O Senhor socorre Pedro em sua fragilidade e o chama a crescer na confiança.",
+            "limit": "A narrativa não permite medir toda fé pela ausência de ansiedade ou sofrimento."
+          }
+        ],
+        "interpretive_care": "O contraste entre Herodes e Jesus não deve alimentar ódio contra descendentes ou povos. A morte de João impede a leitura triunfalista da fé. As curas e a provisão não justificam abandonar tratamento médico, exigir milagres ou atribuir doença à falta de fé. A caminhada nas águas é um sinal específico, não ordem para correr riscos físicos.",
+        "questions": [
+          "Como o relato contrapõe o uso do poder por Herodes e por Jesus?",
+          "O que o alimento distribuído pelos discípulos revela sobre a relação entre graça e serviço?",
+          "De que modo a mão estendida a Pedro esclarece a relação entre fragilidade e fé?"
+        ],
+        "exercise": "Escolha uma forma de servir a alguém com necessidade concreta. Depois, em oração, apresente um medo real e recorde que procurar ajuda também pode ser uma resposta responsável.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Herodes ouve notícias a respeito de Jesus.",
+            "interpretation": "A expansão da fama de Jesus alcança a autoridade política, introduzindo a reação do governante.",
+            "limit": "Não significa que Herodes o tenha ouvido pessoalmente."
+          },
+          {
+            "verse": 2,
+            "observation": "O governante identifica Jesus erroneamente com João ressuscitado.",
+            "interpretation": "A interpretação do governante revela conhecimento dos sinais, mas desconhecimento da identidade de Jesus.",
+            "limit": "Sua hipótese não é ensinamento do narrador."
+          },
+          {
+            "verse": 3,
+            "observation": "Herodes manda acorrentar João por causa de Herodias.",
+            "interpretation": "A referência ao casamento introduz o conflito entre a conduta da corte e a denúncia profética.",
+            "limit": "Não estabelece todos os detalhes genealógicos da casa de Herodes."
+          },
+          {
+            "verse": 4,
+            "observation": "João declara errado o casamento do governante.",
+            "interpretation": "O profeta aplica a exigência moral também ao poderoso, que não se encontra acima da justiça divina.",
+            "limit": "Não autoriza invasão indiscriminada da intimidade alheia."
+          },
+          {
+            "verse": 5,
+            "observation": "Herodes deseja matar João, mas teme a reação popular.",
+            "interpretation": "A popularidade do profeta restringe temporariamente a arbitrariedade da autoridade política.",
+            "limit": "Não garante segurança a mensageiros fiéis."
+          },
+          {
+            "verse": 6,
+            "observation": "Uma dança na festa agrada muito ao governante.",
+            "interpretation": "A narrativa situa a crise em uma celebração da corte, onde sua satisfação prepara uma promessa precipitada.",
+            "limit": "Não transforma toda dança em prática condenável."
+          },
+          {
+            "verse": 7,
+            "observation": "Herodes jura conceder à jovem qualquer pedido.",
+            "interpretation": "A promessa desmedida cria uma obrigação pública que o governante mais tarde considera incompatível com sua honra.",
+            "limit": "Não obriga cumprir promessas injustas."
+          },
+          {
+            "verse": 8,
+            "observation": "Instigada por sua mãe, a jovem solicita a morte de João.",
+            "interpretation": "O pedido converte a ocasião festiva em instrumento para consumar a hostilidade contra o profeta.",
+            "limit": "Não atribui culpa coletiva às mulheres."
+          },
+          {
+            "verse": 9,
+            "observation": "Herodes fica aflito, mas ordena o cumprimento do pedido.",
+            "interpretation": "Sua decisão evidencia a prioridade dada ao juramento e à reputação acima da preservação de uma vida.",
+            "limit": "Não torna juramento uma justificativa moral."
+          },
+          {
+            "verse": 10,
+            "observation": "João é executado enquanto permanece na prisão.",
+            "interpretation": "A morte do profeta revela que fidelidade à mensagem divina não equivale a proteção automática contra a injustiça.",
+            "limit": "Não recomenda sacrifício imprudente da própria segurança."
+          },
+          {
+            "verse": 11,
+            "observation": "O resultado da execução é entregue à jovem e à mãe.",
+            "interpretation": "O relato registra a consumação do pedido perverso e expõe a responsabilidade dos participantes.",
+            "limit": "Não oferece modelo de conduta para o leitor."
+          },
+          {
+            "verse": 12,
+            "observation": "Os discípulos de João sepultam o corpo e informam Jesus.",
+            "interpretation": "O cuidado com o falecido e a comunicação da perda preservam a dignidade do profeta em meio à tragédia.",
+            "limit": "Não descreve todo o processo de luto dos discípulos."
+          },
+          {
+            "verse": 13,
+            "observation": "Jesus se retira após receber notícia e a multidão o segue.",
+            "interpretation": "O texto relaciona temporalmente a notícia à retirada, mas mostra que a procura pelo Senhor continua.",
+            "limit": "Não define em detalhe os sentimentos interiores de Jesus."
+          },
+          {
+            "verse": 14,
+            "observation": "Jesus vê a multidão, compadece-se e cura enfermos.",
+            "interpretation": "O cuidado nasce da misericórdia do Senhor, que se volta à necessidade de pessoas concretas.",
+            "limit": "Não promete cura imediata para todos os enfermos atuais."
+          },
+          {
+            "verse": 15,
+            "observation": "Os discípulos alertam sobre a hora e a falta de comida.",
+            "interpretation": "A preocupação mostra que o povo enfrenta uma necessidade material que exige resposta responsável.",
+            "limit": "Não apresenta o planejamento como falta de fé."
+          },
+          {
+            "verse": 16,
+            "observation": "Jesus responsabiliza os discípulos pelo alimento da multidão.",
+            "interpretation": "A orientação os envolve no cuidado, deslocando a solução da simples dispersão para o serviço.",
+            "limit": "Não exige enfrentar toda carência sem auxílio."
+          },
+          {
+            "verse": 17,
+            "observation": "Os discípulos reconhecem possuir apenas cinco pães e dois peixes.",
+            "interpretation": "A insuficiência dos recursos manifesta a distância entre a necessidade coletiva e a capacidade encontrada naquele momento.",
+            "limit": "Não condena quem possui poucos recursos."
+          },
+          {
+            "verse": 18,
+            "observation": "Jesus pede que tragam o alimento disponível.",
+            "interpretation": "A resposta torna o pequeno recurso disponível para uma ação que depende da autoridade de Jesus.",
+            "limit": "Não apresenta uma fórmula para multiplicar patrimônio."
+          },
+          {
+            "verse": 19,
+            "observation": "Jesus agradece, parte o pão e o entrega aos discípulos.",
+            "interpretation": "A gratidão e a distribuição tornam os discípulos participantes do cuidado que procede do Senhor.",
+            "limit": "Não reduz o sinal à mera organização de uma refeição."
+          },
+          {
+            "verse": 20,
+            "observation": "Todos comem até se satisfazer e recolhem-se sobras.",
+            "interpretation": "A fartura da refeição confirma a suficiência do alimento providenciado por Jesus para aquela multidão.",
+            "limit": "Não promete fartura material permanente a todo fiel."
+          },
+          {
+            "verse": 21,
+            "observation": "O relato conta cerca de cinco mil homens, além das mulheres e crianças.",
+            "interpretation": "A menção explícita amplia a dimensão do cuidado e evidencia que a contagem masculina não esgota a multidão.",
+            "limit": "Não fornece total preciso de participantes."
+          },
+          {
+            "verse": 22,
+            "observation": "Jesus envia os discípulos adiante e despede a multidão.",
+            "interpretation": "A iniciativa de separar os caminhos conduz a próxima cena e demonstra sua direção sobre a jornada.",
+            "limit": "Não significa que os discípulos tenham desobedecido."
+          },
+          {
+            "verse": 23,
+            "observation": "Jesus permanece sozinho no monte, em oração.",
+            "interpretation": "A solitude após o cuidado público revela espaço para comunhão com o Pai em sua própria missão.",
+            "limit": "Não exige isolamento permanente de quem serve."
+          },
+          {
+            "verse": 24,
+            "observation": "Os discípulos enfrentam ondas e vento enquanto estão no barco.",
+            "interpretation": "A dificuldade surge apesar de terem seguido a orientação de Jesus, evidenciando que obediência e adversidade podem coexistir.",
+            "limit": "Não atribui tempestades atuais a culpa pessoal."
+          },
+          {
+            "verse": 25,
+            "observation": "Jesus se aproxima andando sobre as águas durante a madrugada.",
+            "interpretation": "O sinal manifesta autoridade extraordinária diante de uma situação que excede a capacidade dos discípulos.",
+            "limit": "Não convida a imitar fisicamente o sinal."
+          },
+          {
+            "verse": 26,
+            "observation": "Os discípulos gritam por medo, supondo ver um fantasma.",
+            "interpretation": "A reação evidencia que a presença salvadora ainda não é reconhecida no primeiro momento de espanto.",
+            "limit": "Não oferece uma doutrina sobre fantasmas."
+          },
+          {
+            "verse": 27,
+            "observation": "Jesus se identifica e encoraja os discípulos.",
+            "interpretation": "A palavra do Senhor oferece fundamento para a coragem antes de qualquer mudança descrita no mar.",
+            "limit": "Não exige eliminar toda sensação de medo instantaneamente."
+          },
+          {
+            "verse": 28,
+            "observation": "Pedro pede uma palavra que autorize ir até Jesus.",
+            "interpretation": "A solicitação vincula a iniciativa à confirmação da identidade e à palavra específica do Senhor.",
+            "limit": "Não legitima procurar sinais mediante riscos."
+          },
+          {
+            "verse": 29,
+            "observation": "Jesus convida Pedro, que sai do barco e caminha em sua direção.",
+            "interpretation": "O texto inclui a resposta concreta de Pedro ao convite, demonstrando confiança em meio a circunstâncias adversas.",
+            "limit": "Não generaliza o convite específico a todo leitor."
+          },
+          {
+            "verse": 30,
+            "observation": "Pedro percebe o vento, teme, afunda e clama por socorro.",
+            "interpretation": "A fragilidade da confiança não impede que recorra ao único que reconhece como capaz de resgatá-lo.",
+            "limit": "Não transforma medo ou ansiedade em culpa moral automática."
+          },
+          {
+            "verse": 31,
+            "observation": "Jesus segura Pedro e pergunta por sua dúvida.",
+            "interpretation": "A mão estendida precede a repreensão, evidenciando auxílio gracioso e chamado ao amadurecimento da fé.",
+            "limit": "Não justifica culpabilizar pessoas em sofrimento."
+          },
+          {
+            "verse": 32,
+            "observation": "Quando ambos entram no barco, o vento cessa.",
+            "interpretation": "O encerramento da crise confirma a intervenção do Senhor e conduz os discípulos ao reconhecimento de sua autoridade.",
+            "limit": "Não garante solução imediata de toda crise."
+          },
+          {
+            "verse": 33,
+            "observation": "Os presentes adoram Jesus e o confessam como Filho de Deus.",
+            "interpretation": "A experiência ultrapassa o alívio físico e se torna ocasião de uma confissão centrada na identidade de Jesus.",
+            "limit": "Não exige um milagre prévio para adorar."
+          },
+          {
+            "verse": 34,
+            "observation": "A travessia termina com a chegada a Genesaré.",
+            "interpretation": "O marcador geográfico prepara uma nova cena de encontro com pessoas que buscam a ajuda de Jesus.",
+            "limit": "Não especifica o trajeto exato da embarcação."
+          },
+          {
+            "verse": 35,
+            "observation": "A população espalha a notícia e traz pessoas enfermas.",
+            "interpretation": "O relato evidencia solidariedade comunitária: aqueles que reconhecem a oportunidade de cuidado levam outros até Jesus.",
+            "limit": "Não dispensa meios de tratamento conhecidos."
+          },
+          {
+            "verse": 36,
+            "observation": "Os doentes pedem para tocar o manto e encontram cura.",
+            "interpretation": "O gesto de aproximação expressa confiança no cuidado de Jesus, cuja autoridade não depende de técnica humana.",
+            "limit": "Não atribui poder mágico a tecidos ou objetos."
+          }
+        ]
+      }
+    }
+  }
+]

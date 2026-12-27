@@ -1,0 +1,1498 @@
+[
+  {
+    "book_id": 2,
+    "chapter_number": 29,
+    "study": {
+      "literary_context": {
+        "author": "Êxodo integra o Pentateuco, tradicionalmente associado a Moisés. O capítulo apresenta como palavra do Senhor transmitida a Moisés a ordenação do sacerdócio de Arão.",
+        "audience": "Israel, libertado do Egito e integrado à aliança do Sinai; a comunidade precisa compreender a função e os limites do sacerdócio.",
+        "genre": "Instruções cultuais de consagração, sacrifício e manutenção do culto, concluídas com promessa divina.",
+        "setting": "Depois da descrição das roupas sacerdotais em Êxodo 28, o Senhor determina a consagração dos sacerdotes e do altar e o serviço diário. O capítulo culmina no propósito da libertação: Deus habitar entre os israelitas."
+      },
+      "exegesis": {
+        "structure": "1–9: preparação e investidura; 10–18: ofertas iniciais; 19–28: oferta de ordenação e porções; 29–37: continuidade, refeição e consagração; 38–46: ofertas regulares e promessa da presença.",
+        "terms": [
+          {
+            "term": "Consagração",
+            "explanation": "Separação de pessoas, vestes e espaços para o serviço que Deus determina; inclui atos específicos da antiga aliança, não uma superioridade pessoal dos sacerdotes."
+          },
+          {
+            "term": "Oferta pelo pecado",
+            "explanation": "O novilho é sacrificado em contexto de expiação e purificação do altar; o próprio sacerdote necessita de preparação para servir."
+          },
+          {
+            "term": "Oferta de ordenação",
+            "explanation": "O segundo carneiro integra o rito de consagração de Arão e seus filhos, inclusive as porções apresentadas e a refeição reservada."
+          },
+          {
+            "term": "Habitação divina",
+            "explanation": "A finalidade explicitada em 45–46 é relacional: o Deus libertador mora entre seu povo. Seu agir santificador é destacado em 43–44."
+          }
+        ]
+      },
+      "theology": "A consagração sacerdotal é resposta à iniciativa de Deus, que resgatou Israel e escolheu morar entre os israelitas. A exigência de preparação e expiação delimita a autoridade sacerdotal: os mediadores também necessitam do serviço ordenado por Deus. Na leitura cristã, Hebreus distingue a repetição dos antigos sacrifícios da oferta única de Cristo, fundamento suficiente da aproximação de Deus. A perspectiva pentecostal arminiana enfatiza que a graça antecede e capacita a resposta de fé e santidade; o Espírito produz serviço responsável, não imunidade à correção nem poder espiritual adquirido por objetos. O culto e o sustento do ministério devem respeitar a dignidade de todos e jamais reproduzir coerção, violência ou privilégio hereditário.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 25,
+          "start": 1,
+          "end": 8,
+          "explanation": "A oferta comunitária e o santuário de Êxodo 25 terminam com o propósito de Deus habitar entre Israel, retomado no fecho de Êxodo 29."
+        },
+        {
+          "book_id": 3,
+          "chapter": 8,
+          "start": 30,
+          "end": 36,
+          "explanation": "Levítico narra a execução da consagração, incluindo a santificação das vestes, a refeição e os sete dias de permanência prescritos."
+        },
+        {
+          "book_id": 58,
+          "chapter": 7,
+          "start": 23,
+          "end": 28,
+          "explanation": "Hebreus contrapõe a sucessão de sacerdotes e suas limitações ao sacerdócio permanente de Cristo, cuja oferta não precisa ser repetida."
+        },
+        {
+          "book_id": 58,
+          "chapter": 10,
+          "start": 11,
+          "end": 18,
+          "explanation": "O contraste entre os sacrifícios reiterados e a oferta única de Jesus sustenta a confiança cristã na expiação consumada."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: o comentário de contexto histórico pode auxiliar na distinção das ofertas, do vestuário e dos ritos de investidura de sacerdotes no ambiente antigo."
+        }
+      ],
+      "reflection": "Arão recebe uma função, não uma garantia de que esteja acima de outras pessoas. Os ritos lembram que o ministro precisa da santificação que Deus provê. A repetição diária das ofertas aponta para a constância do culto de Israel; em Cristo podemos servir com gratidão pela sua oferta suficiente, sem procurar comprar perdão por desempenho religioso.",
+      "tension": "Como honrar responsabilidades ministeriais sem converter liderança em privilégio intocável? Como reconhecer a importância histórica da consagração de Israel sem tratar os sacrifícios como exigência para a comunidade cristã?",
+      "learning": "O Senhor estabelece a organização do sacerdócio e torna santo o lugar de encontro; o serviço responde à sua iniciativa. O acesso cristão depende da obra de Cristo e a consagração cotidiana é resposta de fé, não mecanismo de controle da presença divina.",
+      "applications": [
+        "Revise sua maneira de servir: identifique uma responsabilidade que possa exercer com humildade e prestação de contas.",
+        "Compare Hebreus 7:23–28 com a necessidade de sucessão sacerdotal no capítulo; agradeça pela mediação suficiente de Jesus.",
+        "Pratique oração e leitura regularmente, mas não use frequência, símbolos, ofertas ou posições para julgar o valor de pessoas diante de Deus."
+      ],
+      "prayer": "Senhor, obrigado pela tua iniciativa de nos alcançar. Ensina-nos a servir com reverência, humildade e responsabilidade, confiando em Jesus e dependendo do Espírito Santo. Que nenhum título substitua a fé, a obediência ou o amor ao próximo. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:29",
+        "edition": "ONBV",
+        "thesis": "Deus ordena a consagração dos sacerdotes e do altar e estabelece o culto diário para habitar entre Israel, o povo que libertou.",
+        "summary": "O Senhor orienta Moisés sobre a lavagem, vestimenta e unção dos sacerdotes. Os sacrifícios e a refeição ritual compõem a ordenação, cujo período envolve sete dias e a purificação do altar. Em seguida são prescritas as ofertas diárias, culminando na promessa divina de encontrar, santificar e habitar entre os israelitas.",
+        "reading_method": "Leia o capítulo observando a finalidade de cada conjunto de instruções. Compare a ordenação com Levítico 8 e a interpretação cristã do sacerdócio em Hebreus 7 e 10, sem converter cada elemento ritual em alegoria ou mandamento atual.",
+        "movements": [
+          {
+            "title": "Preparação e investidura",
+            "start": 1,
+            "end": 9,
+            "explanation": "Arão e os filhos são apresentados, lavados e vestidos; Arão recebe unção."
+          },
+          {
+            "title": "Ofertas iniciais",
+            "start": 10,
+            "end": 18,
+            "explanation": "A oferta pelo pecado e a oferta queimada são distinguidas."
+          },
+          {
+            "title": "Ordenação e porções",
+            "start": 19,
+            "end": 28,
+            "explanation": "O segundo carneiro pertence ao rito de consagração, com partes destinadas ao altar e ao sustento sacerdotal."
+          },
+          {
+            "title": "Continuidade e consagração",
+            "start": 29,
+            "end": 37,
+            "explanation": "Vestes, refeição e sete dias de serviço distinguem a investidura e a purificação do altar."
+          },
+          {
+            "title": "Culto diário e presença",
+            "start": 38,
+            "end": 46,
+            "explanation": "O serviço regular culmina na promessa de Deus de falar, santificar e habitar entre seu povo."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A finalidade da consagração é o serviço sacerdotal ao Senhor."
+          },
+          {
+            "verse": 21,
+            "insight": "O rito envolve pessoas e roupas, distinguindo a função a que são destinadas."
+          },
+          {
+            "verse": 35,
+            "insight": "A consagração tem duração prescrita de sete dias."
+          },
+          {
+            "verse": 46,
+            "insight": "A libertação do Egito é explicitamente relacionada à habitação divina."
+          }
+        ],
+        "biblical_theology": "A presença prometida não é prêmio conquistado pela prática ritual, pois a libertação antecede a ordenação e o próprio Senhor santifica seu povo. O culto de Israel se organiza em torno dessa presença e requer mediadores consagrados. O Novo Testamento reconhece a especificidade dessa história e anuncia, em Hebreus, a mediação permanente de Cristo. A vida cristã responde à graça pela fé e pela santificação operada pelo Espírito, sem repetir a expiação nem apropriar-se do sacerdócio levítico como título de domínio.",
+        "doctrines": [
+          {
+            "title": "Serviço",
+            "verse": 1,
+            "teaching": "O sacerdócio é uma responsabilidade recebida para servir ao Senhor, não um direito adquirido por mérito pessoal.",
+            "limit": "Não imuniza ministros contra fiscalização e prestação de contas."
+          },
+          {
+            "title": "Expiação",
+            "verse": 14,
+            "teaching": "O serviço sacerdotal pressupõe a necessidade de oferta pelo pecado, conforme o rito dessa aliança.",
+            "limit": "Não reproduzir hoje procedimentos sacrificiais."
+          },
+          {
+            "title": "Santificação",
+            "verse": 44,
+            "teaching": "Deus é apresentado como sujeito da consagração do santuário, do altar e dos sacerdotes.",
+            "limit": "Não reduzir a santidade a uma técnica ritual de controle."
+          },
+          {
+            "title": "Presença",
+            "verse": 46,
+            "teaching": "O Deus que libertou Israel do Egito deseja habitar entre seu povo e ser reconhecido como Senhor.",
+            "limit": "Não atribuir a objetos poder de controlar Deus."
+          }
+        ],
+        "interpretive_care": "O capítulo descreve instituições específicas da aliança com Israel. A ONBV alterna carneiro e cordeiro na descrição de animais; o desenvolvimento do rito distingue o novilho, o primeiro e o segundo carneiro. O sentido cultual de sangue, gestos e partes alimentares deve ser respeitado, sem atribuir simbolismo obrigatório a cada detalhe. A leitura cristã de Hebreus não desqualifica o povo judeu, nem permite repetição de sacrifícios, abuso de autoridade ou cobrança de ofertas sob ameaça.",
+        "questions": [
+          "Que relação os versos 45–46 estabelecem entre libertação e culto?",
+          "Por que a necessidade de consagração dos sacerdotes importa para a compreensão de sua autoridade?",
+          "Como Hebreus diferencia o sacerdócio de Cristo da sucessão e dos sacrifícios de Israel?"
+        ],
+        "exercise": "Liste as cinco partes do capítulo e descreva a finalidade explícita de cada uma. Compare 45–46 com Êxodo 25:8 e Hebreus 7:23–28; escreva o que pertence à antiga aliança e qual resposta cristã a graça suscita.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor determina a consagração de Arão e seus filhos e os animais exigidos.",
+            "interpretation": "A função sacerdotal tem origem no chamado para servir, não em iniciativa de poder pessoal.",
+            "limit": "Não converter esse rito em condição para ministério cristão."
+          },
+          {
+            "verse": 2,
+            "observation": "A preparação inclui pães e bolos sem fermento, farinha e azeite.",
+            "interpretation": "Os alimentos visam a apresentação cultual prevista no rito.",
+            "limit": "Não impor hoje essas receitas como meios de santificação."
+          },
+          {
+            "verse": 3,
+            "observation": "Os produtos e animais são levados para o rito.",
+            "interpretation": "A reunião das provisões vincula preparação concreta e serviço.",
+            "limit": "Não atribuir significado secreto às cestas."
+          },
+          {
+            "verse": 4,
+            "observation": "A lavagem ocorre diante da entrada do santuário.",
+            "interpretation": "A preparação corporal precede a investidura segundo a palavra do Senhor.",
+            "limit": "Não equiparar essa lavagem automaticamente ao batismo."
+          },
+          {
+            "verse": 5,
+            "observation": "Arão recebe as vestes especiais anteriormente descritas.",
+            "interpretation": "O vestuário manifesta a função cultual específica a que é destinado.",
+            "limit": "Não medir santidade pessoal pela roupa."
+          },
+          {
+            "verse": 6,
+            "observation": "O turbante recebe a lâmina de ouro.",
+            "interpretation": "A investidura retoma os elementos do vestuário sacerdotal de Êxodo 28.",
+            "limit": "Não transferir a lâmina a insígnias obrigatórias de líderes atuais."
+          },
+          {
+            "verse": 7,
+            "observation": "Arão recebe azeite da unção na cabeça.",
+            "interpretation": "A unção integra sua consagração, por ordem divina.",
+            "limit": "O azeite não possui poder autônomo."
+          },
+          {
+            "verse": 8,
+            "observation": "Os filhos de Arão recebem suas túnicas.",
+            "interpretation": "A preparação de outros sacerdotes é distinguida da investidura de Arão.",
+            "limit": "Não deduzir hierarquia universal de vestes."
+          },
+          {
+            "verse": 9,
+            "observation": "Cinturões e turbantes completam a investidura, descrita como sacerdócio permanente.",
+            "interpretation": "A ordenação se insere na continuidade sacerdotal de Israel.",
+            "limit": "Não presumir direito hereditário a funções na igreja."
+          },
+          {
+            "verse": 10,
+            "observation": "Arão e os filhos colocam as mãos sobre o novilho.",
+            "interpretation": "Os sacerdotes participam do rito que antecede a oferta pelo pecado.",
+            "limit": "Não definir toda imposição de mãos pela função desse gesto."
+          },
+          {
+            "verse": 11,
+            "observation": "O novilho é oferecido diante do Senhor à entrada da tenda.",
+            "interpretation": "O lugar da oferta delimita o serviço cultual da antiga aliança.",
+            "limit": "Não reproduzir sacrifícios animais."
+          },
+          {
+            "verse": 12,
+            "observation": "O sangue é aplicado ao altar.",
+            "interpretation": "A ação pertence ao rito de expiação e preparação do altar.",
+            "limit": "Não atribuir efeito mágico ao sangue."
+          },
+          {
+            "verse": 13,
+            "observation": "Partes específicas da oferta são queimadas no altar.",
+            "interpretation": "A destinação das partes distingue procedimentos sacrificiais.",
+            "limit": "Não transformar órgãos em símbolos doutrinários."
+          },
+          {
+            "verse": 14,
+            "observation": "O restante do novilho é queimado fora do acampamento, como oferta pelo pecado.",
+            "interpretation": "Sua destinação é explicitamente vinculada à função expiatória.",
+            "limit": "Não associar pessoas marginalizadas à impureza do resíduo."
+          },
+          {
+            "verse": 15,
+            "observation": "Arão e os filhos põem as mãos sobre o primeiro carneiro.",
+            "interpretation": "O novo gesto inicia outra oferta, distinta do novilho.",
+            "limit": "Não presumir que todo sacrifício tenha função idêntica."
+          },
+          {
+            "verse": 16,
+            "observation": "O primeiro carneiro é sacrificado e o sangue é aplicado ao altar.",
+            "interpretation": "A repetição do gesto integra a sequência prescrita para a ordenação.",
+            "limit": "Não ler como autorização contemporânea para rituais de sangue."
+          },
+          {
+            "verse": 17,
+            "observation": "As partes do animal são preparadas e lavadas.",
+            "interpretation": "O procedimento prepara a oferta integral que o versículo seguinte descreve.",
+            "limit": "Não conferir eficácia moral à lavagem de partes."
+          },
+          {
+            "verse": 18,
+            "observation": "A oferta inteira é queimada e descrita como agradável ao Senhor.",
+            "interpretation": "A linguagem cultual indica aceitação da oferta prescrita.",
+            "limit": "Não entender a divindade como dependente de alimento."
+          },
+          {
+            "verse": 19,
+            "observation": "O segundo carneiro recebe a imposição das mãos.",
+            "interpretation": "O terceiro animal inicia a oferta especificamente ligada à ordenação.",
+            "limit": "Não confundi-lo com o primeiro carneiro."
+          },
+          {
+            "verse": 20,
+            "observation": "O sangue do segundo carneiro é aplicado à orelha, mão e pé direitos e ao altar.",
+            "interpretation": "O rito envolve o corpo do sacerdote e o espaço de serviço.",
+            "limit": "Não impor sentido alegórico obrigatório a cada membro nem reproduzir o ato."
+          },
+          {
+            "verse": 21,
+            "observation": "Sangue e óleo são associados à consagração dos sacerdotes e de suas roupas.",
+            "interpretation": "O propósito declarado é sua separação para o serviço do Senhor.",
+            "limit": "Não atribuir poder a misturas materiais."
+          },
+          {
+            "verse": 22,
+            "observation": "Partes do segundo carneiro são destinadas à oferta de ordenação.",
+            "interpretation": "A identificação qualitativa da oferta diferencia sua finalidade das duas anteriores.",
+            "limit": "Não extrair uma doutrina para cada parte anatômica."
+          },
+          {
+            "verse": 23,
+            "observation": "Pães específicos da cesta acompanham essa oferta.",
+            "interpretation": "A provisão alimentar inicial entra agora na apresentação cultual.",
+            "limit": "Não afirmar que o pão tenha aqui o mesmo sentido da Ceia."
+          },
+          {
+            "verse": 24,
+            "observation": "Os sacerdotes recebem nas mãos as porções e as apresentam ritualmente.",
+            "interpretation": "A investidura inclui sua participação na apresentação diante do Senhor.",
+            "limit": "Não fazer da forma do movimento um requisito litúrgico atual."
+          },
+          {
+            "verse": 25,
+            "observation": "Moisés recebe as porções de volta para a oferta queimada.",
+            "interpretation": "A apresentação pelos sacerdotes é seguida da destinação prescrita ao altar.",
+            "limit": "Não interpretar tais gestos como técnica para obter prosperidade."
+          },
+          {
+            "verse": 26,
+            "observation": "O peito é apresentado e destinado a Moisés.",
+            "interpretation": "O texto distingue uma porção particular no momento da ordenação.",
+            "limit": "Não presumir que o ministro possa apropriar-se livremente de recursos."
+          },
+          {
+            "verse": 27,
+            "observation": "Peito e coxa são separados como porções relacionadas às ofertas sacerdotais.",
+            "interpretation": "A distinção de partes prepara a regra continuada de sustento.",
+            "limit": "Não usar a separação ritual para justificar privilégios irrestritos."
+          },
+          {
+            "verse": 28,
+            "observation": "Israel deve entregar porções das ofertas de paz aos sacerdotes.",
+            "interpretation": "O culto da aliança prevê sustento material ordenado para o serviço.",
+            "limit": "Não usar a regra para coagir contribuições modernas."
+          },
+          {
+            "verse": 29,
+            "observation": "As roupas de Arão passam aos descendentes no contexto da investidura.",
+            "interpretation": "A continuidade das vestes corresponde à sucessão do sacerdócio histórico.",
+            "limit": "Não atribuir transmissão automática de graça à roupa."
+          },
+          {
+            "verse": 30,
+            "observation": "O sucessor de Arão veste as roupas durante sete dias.",
+            "interpretation": "A duração prescrita da investidura reforça a continuidade do ofício.",
+            "limit": "Não impor sucessão familiar a comunidades cristãs."
+          },
+          {
+            "verse": 31,
+            "observation": "A carne da oferta de ordenação é preparada no Lugar Santo, conforme a formulação da ONBV.",
+            "interpretation": "A refeição tem lugar regulado e integra a cerimônia.",
+            "limit": "Não deduzir uma regra alimentar geral para cristãos."
+          },
+          {
+            "verse": 32,
+            "observation": "Arão e os filhos comem a carne e o pão junto à entrada.",
+            "interpretation": "A refeição ritual envolve os participantes consagrados.",
+            "limit": "Não identificar esse rito automaticamente com a comunhão cristã."
+          },
+          {
+            "verse": 33,
+            "observation": "Os sacerdotes comem alimentos associados à expiação e consagração.",
+            "interpretation": "A restrição protege a função particular da refeição.",
+            "limit": "Não usar a separação ritual para excluir pessoas da graça de Cristo."
+          },
+          {
+            "verse": 34,
+            "observation": "Sobras da refeição recebem destinação prescrita e não são comidas.",
+            "interpretation": "A santidade cultual determina limites temporais ao uso dos alimentos.",
+            "limit": "Não justificar desperdício alimentar habitual."
+          },
+          {
+            "verse": 35,
+            "observation": "A consagração dura sete dias conforme o mandamento.",
+            "interpretation": "O período definido mostra que a investidura envolve uma série organizada de atos.",
+            "limit": "Não transformar o número em fórmula para receber poder."
+          },
+          {
+            "verse": 36,
+            "observation": "A oferta diária ligada ao perdão dos pecados acompanha a purificação e unção do altar.",
+            "interpretation": "Até a estrutura de serviço necessita consagração no sistema ritual de Israel.",
+            "limit": "Não confundir a purificação do altar com alcance automático de perdão pessoal."
+          },
+          {
+            "verse": 37,
+            "observation": "O altar é consagrado durante sete dias e descrito como santíssimo.",
+            "interpretation": "A linguagem destaca a separação cultual do espaço e o efeito de contato descrito.",
+            "limit": "Não atribuir a objetos atuais poder de santificação automática."
+          },
+          {
+            "verse": 38,
+            "observation": "Dois cordeiros de um ano são destinados às ofertas diárias.",
+            "interpretation": "O texto passa da consagração inicial à rotina do culto.",
+            "limit": "Não reproduzir hoje o sacrifício."
+          },
+          {
+            "verse": 39,
+            "observation": "Uma oferta ocorre pela manhã e outra ao entardecer.",
+            "interpretation": "A distribuição marca a constância do serviço cultual.",
+            "limit": "Não medir fé ou aceitação divina pelo horário de oração."
+          },
+          {
+            "verse": 40,
+            "observation": "Farinha, azeite e vinho acompanham a oferta matinal.",
+            "interpretation": "O culto reúne provisões agrícolas especificadas, além do animal.",
+            "limit": "As medidas traduzidas são aproximadas; não as tornar receita espiritual."
+          },
+          {
+            "verse": 41,
+            "observation": "A oferta vespertina repete cereais e bebida junto ao cordeiro.",
+            "interpretation": "A simetria descreve a continuidade do serviço perante Deus.",
+            "limit": "Não estabelecer correspondência obrigatória com práticas cristãs atuais."
+          },
+          {
+            "verse": 42,
+            "observation": "A oferta regular é apresentada à entrada da tenda, lugar de encontro e palavra divina.",
+            "interpretation": "O propósito do serviço transcende a execução material: encontro e comunicação do Senhor.",
+            "limit": "Não prometer manifestação divina por desempenho ritual."
+          },
+          {
+            "verse": 43,
+            "observation": "O Senhor promete encontrar Israel e consagrar o lugar pela sua glória.",
+            "interpretation": "A santidade do santuário depende fundamentalmente da presença divina.",
+            "limit": "Não confundir intensidade sensorial com garantia de glória."
+          },
+          {
+            "verse": 44,
+            "observation": "O Senhor declara que consagrará tenda, altar e sacerdotes.",
+            "interpretation": "A responsabilidade ritual humana aparece junto à iniciativa santificadora do Senhor.",
+            "limit": "Não tratar a consagração como mérito autossuficiente."
+          },
+          {
+            "verse": 45,
+            "observation": "Deus promete morar entre os israelitas e ser seu Deus.",
+            "interpretation": "O centro da aliança é a comunhão que o Senhor oferece ao povo.",
+            "limit": "Não reduzir essa promessa a sucesso material."
+          },
+          {
+            "verse": 46,
+            "observation": "O Senhor vincula a saída do Egito à sua habitação entre Israel.",
+            "interpretation": "A libertação é orientada à comunhão e ao reconhecimento de quem Deus é.",
+            "limit": "Não apagar a história de Israel nem converter libertação em garantia de ausência de sofrimento."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 2,
+    "chapter_number": 30,
+    "study": {
+      "literary_context": {
+        "author": "Êxodo integra o Pentateuco tradicionalmente associado a Moisés. Nesta unidade, as instruções são apresentadas como palavras do Senhor transmitidas ao mediador.",
+        "audience": "Israel, povo libertado da escravidão e chamado à aliança no Sinai, recebe orientações para o culto. A igreja lê esse testemunho respeitando seu destinatário original.",
+        "genre": "Instruções cultuais sobre objetos, ofertas, purificação e substâncias consagradas.",
+        "setting": "Após as orientações sobre consagração e serviço dos sacerdotes em Êxodo 29, o texto apresenta meios de manter a ordem e a santidade do santuário. Êxodo 31 prosseguirá com a vocação dos artesãos e o sábado."
+      },
+      "exegesis": {
+        "structure": "1–10: altar de incenso; 11–16: oferta do recenseamento; 17–21: lavatório sacerdotal; 22–33: óleo de unção; 34–38: incenso reservado ao Senhor.",
+        "terms": [
+          {
+            "term": "Propiciação",
+            "explanation": "Cerimônia anual associada ao tratamento do pecado e à santidade do altar, mediante sangue sacrificial. A disposição pertence à aliança com Israel e antecipa, na leitura cristã, o cumprimento definitivo em Cristo."
+          },
+          {
+            "term": "Resgate",
+            "explanation": "Oferta por pessoa contada no recenseamento, de valor igual para rico e pobre. O dinheiro serve ao Tabernáculo e não constitui meio universal de comprar o perdão."
+          },
+          {
+            "term": "Unção",
+            "explanation": "Aplicação ritual do óleo preparado e reservado segundo a orientação divina, para distinguir os objetos e sacerdotes destinados ao culto."
+          },
+          {
+            "term": "Incenso",
+            "explanation": "Mistura aromática dedicada ao Senhor, que devia ser apresentada regularmente no altar apropriado e não reproduzida para uso privado."
+          }
+        ]
+      },
+      "theology": "O encontro com Deus é iniciativa da graça: o Senhor determina o lugar e os meios de aproximação em Israel. A contribuição comum sublinha a igualdade dos recenseados e a lavagem realça a solenidade do serviço. A separação das substâncias consagradas impede que o culto seja apropriado como produto privado. Em leitura pentecostal arminiana, a santidade envolve a resposta da fé à graça e a dependência do Espírito Santo; não se reduz a fórmulas materiais. A igreja se aproxima do Pai por Cristo, cujo sacrifício suficiente não precisa ser complementado por pagamento ou manipulação ritual.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 38,
+          "start": 25,
+          "end": 28,
+          "explanation": "A prestação de contas descreve a prata recebida dos recenseados e sua utilização em componentes do santuário."
+        },
+        {
+          "book_id": 3,
+          "chapter": 16,
+          "start": 16,
+          "end": 19,
+          "explanation": "O ritual anual trata da impureza e dos pecados de Israel, incluindo a purificação do altar."
+        },
+        {
+          "book_id": 58,
+          "chapter": 10,
+          "start": 19,
+          "end": 22,
+          "explanation": "O acesso confiante ao santuário é anunciado por meio de Jesus, com linguagem de coração purificado e corpo lavado."
+        },
+        {
+          "book_id": 66,
+          "chapter": 8,
+          "start": 3,
+          "end": 5,
+          "explanation": "A visão associa incenso e orações dos santos diante de Deus; é linguagem apocalíptica, não autorização para reconstruir a fórmula de Êxodo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: o comentário de contexto histórico pode auxiliar a investigar os pesos, os materiais aromáticos e as práticas cultuais no mundo antigo, sem fixar a identificação incerta de substâncias."
+        }
+      ],
+      "reflection": "O altar, a bacia e a oferta pelo recenseamento lembram que o serviço não se confunde com a posse do santuário nem com posição social. A oração é encontro com Deus, não técnica de controle. Quem serve hoje pode cultivar a constância, a integridade e o cuidado com os recursos comunitários, confiando no acesso aberto por Jesus.",
+      "tension": "Como cuidar da reverência no culto sem atribuir poder mágico a objetos? Como sustentar o serviço comunitário de maneira íntegra, sem criar a impressão de que Deus concede perdão, proteção ou atenção mediante pagamento?",
+      "learning": "A santidade do culto de Israel diz respeito à presença do Senhor, à ordem de aproximação e à separação responsável de recursos e substâncias. A fé cristã reconhece em Cristo o acesso decisivo a Deus, e responde com oração, integridade e generosidade livre.",
+      "applications": [
+        "Reserve um momento regular de oração, sem transformar frequência ou método em condição para ser aceito por Deus.",
+        "Ao oferecer recursos à comunidade, procure transparência quanto à finalidade e à prestação de contas, respeitando a liberdade de contribuir.",
+        "Examine suas motivações de serviço e procure ajuda confiável quando perceber que símbolos religiosos estão sendo utilizados para pressionar ou explorar pessoas."
+      ],
+      "prayer": "Senhor, obrigado pela graça que nos convida à tua presença por Jesus. Ensina-nos a orar com sinceridade, servir com mãos limpas e partilhar com liberdade. Que teu Espírito nos conduza em santidade, sem medo supersticioso nem desejo de controlar outros. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "2:30",
+        "edition": "ONBV",
+        "thesis": "O Senhor estabelece a ordem e os limites dos meios cultuais de aproximação, consagração e serviço na aliança com Israel.",
+        "summary": "O altar de ouro recebe incenso regular e propiciação anual. A oferta dos recenseados sustenta o Tabernáculo com valor igual por pessoa. Os sacerdotes lavam mãos e pés antes do serviço. Óleo e incenso possuem preparação e finalidade delimitadas, reservadas ao culto do Senhor.",
+        "reading_method": "Leia as cinco unidades e identifique quem recebe as instruções, qual objeto ou oferta é tratado e qual finalidade o texto explicita. Compare o acesso a Deus em Hebreus 10 e a oração em Apocalipse 8, sem transferir automaticamente o rito antigo à igreja.",
+        "movements": [
+          {
+            "title": "Altar e presença",
+            "start": 1,
+            "end": 10,
+            "explanation": "O altar recebe incenso diário e propiciação anual, junto ao lugar do encontro."
+          },
+          {
+            "title": "Resgate no recenseamento",
+            "start": 11,
+            "end": 16,
+            "explanation": "Os israelitas contados contribuem igualmente para o serviço do Tabernáculo."
+          },
+          {
+            "title": "Lavagem sacerdotal",
+            "start": 17,
+            "end": 21,
+            "explanation": "A bacia de bronze serve à purificação de mãos e pés antes do serviço."
+          },
+          {
+            "title": "Óleo reservado",
+            "start": 22,
+            "end": 33,
+            "explanation": "A mistura aromática consagra objetos e sacerdotes, com restrições ao uso privado."
+          },
+          {
+            "title": "Incenso reservado",
+            "start": 34,
+            "end": 38,
+            "explanation": "A preparação cuidadosa e o uso exclusivo do incenso distinguem o que é dedicado ao Senhor."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 6,
+            "insight": "O altar é posicionado em relação ao véu e à arca; o Senhor promete encontrar-se com Moisés."
+          },
+          {
+            "verse": 15,
+            "insight": "A oferta determinada não muda segundo a condição econômica da pessoa contada."
+          },
+          {
+            "verse": 21,
+            "insight": "A lavagem é prescrita especificamente aos sacerdotes e seus descendentes."
+          },
+          {
+            "verse": 32,
+            "insight": "O óleo consagrado não pode ser reproduzido para uso alternativo."
+          }
+        ],
+        "biblical_theology": "O serviço do santuário é ordenado por Deus, e Êxodo 38 confirma o destino comunitário da prata. Levítico 16 situa a purificação do altar no contexto da expiação anual. Hebreus 10 aponta para o acesso aberto pelo sangue de Jesus e a resposta de fé sincera; Apocalipse 8 associa o incenso às orações em uma visão. A igreja não necessita reconstruir a receita do incenso nem substituir a mediação de Cristo. O Espírito capacita o serviço santo e perseverante de pessoas que respondem livremente à graça.",
+        "doctrines": [
+          {
+            "title": "Mediação e santidade",
+            "verse": 10,
+            "teaching": "A cerimônia anual reconhece que o pecado não pode ser banalizado na aproximação ao Deus santo.",
+            "limit": "Não atribuir eficácia expiatória a ritos modernos independentes de Cristo."
+          },
+          {
+            "title": "Igualdade e responsabilidade",
+            "verse": 15,
+            "teaching": "O resgate do recenseamento tinha valor igual, sem distinção entre rico e pobre.",
+            "limit": "Não converter uma oferta específica da antiga aliança em tarifa para obter salvação."
+          },
+          {
+            "title": "Consagração",
+            "verse": 30,
+            "teaching": "A unção separa os sacerdotes para servirem ao Senhor segundo as condições da aliança.",
+            "limit": "Não usar óleo, cargo ou título como garantia de autoridade ilimitada."
+          }
+        ],
+        "interpretive_care": "Os pesos métricos e alguns nomes botânicos são aproximados na ONBV; não faça da passagem um receituário contemporâneo. O incenso e o óleo não funcionam como amuletos. As restrições e sanções são dirigidas à comunidade cultual de Israel, não justificam exclusão arbitrária, ameaça divina em campanhas financeiras ou violência religiosa. As práticas cristãs de unção e incenso variam; o texto não resolve sozinho essas diferenças. A lavagem sacerdotal não equivale diretamente ao batismo cristão nem permite atribuir doença ou morte à falta de ritos atuais.",
+        "questions": [
+          "Como a posição do altar e os horários do incenso ajudam a reconhecer o sentido do serviço regular diante de Deus?",
+          "O que distingue a contribuição do recenseamento de uma tentativa de comprar perdão ou proteção?",
+          "Por que o óleo e o incenso são separados do uso privado, e como respeitar essa distinção hoje?"
+        ],
+        "exercise": "Leia Êxodo 30:12–16 e 31–38 e Hebreus 10:19–22. Diferencie finalidade da oferta, finalidade cultual das substâncias e acesso a Deus por Cristo. Escreva uma prática de oração e outra de transparência comunitária.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O Senhor manda construir um altar de acácia destinado ao incenso.",
+            "interpretation": "A finalidade distingue este altar daquele das ofertas queimadas.",
+            "limit": "Não confundir as funções dos dois altares."
+          },
+          {
+            "verse": 2,
+            "observation": "A base é quadrada, a altura é prescrita e os chifres integram a peça.",
+            "interpretation": "A unidade da construção corresponde à instrução dada para aquele mobiliário.",
+            "limit": "Não atribuir numerologia espiritual às medidas."
+          },
+          {
+            "verse": 3,
+            "observation": "A superfície, as laterais e os chifres recebem ouro; há também moldura.",
+            "interpretation": "O acabamento distingue a peça reservada ao culto.",
+            "limit": "O ouro não é garantia de presença divina."
+          },
+          {
+            "verse": 4,
+            "observation": "As argolas de ouro abaixo da moldura sustentam as varas de transporte.",
+            "interpretation": "O projeto contempla o deslocamento do santuário.",
+            "limit": "Não transformar as argolas em símbolo obrigatório para igrejas."
+          },
+          {
+            "verse": 5,
+            "observation": "As varas são de acácia revestida de ouro.",
+            "interpretation": "O meio de transporte recebe a mesma atenção material do altar.",
+            "limit": "O texto não dá significado secreto à combinação de materiais."
+          },
+          {
+            "verse": 6,
+            "observation": "O altar fica diante do véu, em relação à arca e à sua tampa; Deus promete encontrar-se com Moisés.",
+            "interpretation": "A presença é fruto da iniciativa divina, e a localização ordena a aproximação cultual.",
+            "limit": "Não identificar o altar com a arca nem prometer encontro pela reprodução do objeto."
+          },
+          {
+            "verse": 7,
+            "observation": "Arão queima incenso pela manhã quando prepara as lâmpadas.",
+            "interpretation": "As tarefas sacerdotais se articulam na ordem cotidiana.",
+            "limit": "Não impor esse horário como condição de oração eficaz."
+          },
+          {
+            "verse": 8,
+            "observation": "À tarde há nova queima em ligação com o acendimento das lâmpadas.",
+            "interpretation": "A repetição mantém o serviço de geração em geração.",
+            "limit": "A constância não significa automatismo espiritual."
+          },
+          {
+            "verse": 9,
+            "observation": "O altar não recebe aquilo que não pertence ao Senhor nem ofertas queimadas, de cereais ou bebida.",
+            "interpretation": "O culto delimita os usos adequados de cada altar.",
+            "limit": "Não deduzir que outras ofertas fossem proibidas em todo o santuário."
+          },
+          {
+            "verse": 10,
+            "observation": "Arão realiza propiciação anual com sangue nos chifres do altar.",
+            "interpretation": "A santidade do altar exige tratamento do pecado segundo a aliança.",
+            "limit": "Não exigir sacrifícios de animais como meio atual de perdão."
+          },
+          {
+            "verse": 11,
+            "observation": "A narrativa introduz nova instrução do Senhor a Moisés.",
+            "interpretation": "O recenseamento e sua oferta constituem uma unidade própria.",
+            "limit": "Não confundi-la com os atos do altar de incenso."
+          },
+          {
+            "verse": 12,
+            "observation": "Ao recensear Israel, cada contado apresenta resgate ao Senhor para que não sobrevenha praga.",
+            "interpretation": "A contagem da comunidade deve reconhecer sua dependência de Deus.",
+            "limit": "Não usar a ameaça de praga para exigir contribuições de cristãos."
+          },
+          {
+            "verse": 13,
+            "observation": "A contribuição é meia unidade do peso padrão do santuário, estimada na ONBV em seis gramas de prata.",
+            "interpretation": "O padrão comum permite tratar a oferta de maneira mensurável e uniforme.",
+            "limit": "Não converter o valor antigo em cobrança contemporânea obrigatória."
+          },
+          {
+            "verse": 14,
+            "observation": "A oferta é requerida dos recenseados acima de vinte anos, conforme a formulação da ONBV.",
+            "interpretation": "A exigência é delimitada pelo grupo sujeito à contagem.",
+            "limit": "Não aplicá-la a todo indivíduo em qualquer idade."
+          },
+          {
+            "verse": 15,
+            "observation": "Rico e pobre dão a mesma quantidade pelo resgate, ligado ao perdão dos pecados.",
+            "interpretation": "A posição econômica não altera o valor prescrito para cada contado.",
+            "limit": "Não inferir que a generosidade cristã deva ignorar condições econômicas."
+          },
+          {
+            "verse": 16,
+            "observation": "O dinheiro é destinado ao serviço do Tabernáculo e serve como memorial diante do Senhor pelo perdão dos pecados.",
+            "interpretation": "A contribuição tem uma finalidade comunitária explícita diante de Deus.",
+            "limit": "Não tratar o pagamento como compra do perdão definitivo."
+          },
+          {
+            "verse": 17,
+            "observation": "Nova fala do Senhor introduz as regras do lavatório.",
+            "interpretation": "A purificação recebe sua própria instrução, distinta da contribuição.",
+            "limit": "Não fundir o dinheiro do resgate com a lavagem."
+          },
+          {
+            "verse": 18,
+            "observation": "Uma bacia de bronze com base fica entre o santuário e o altar, cheia de água.",
+            "interpretation": "Sua disposição facilita a lavagem antes de determinados atos cultuais.",
+            "limit": "Não atribuir poder medicinal ou mágico ao metal."
+          },
+          {
+            "verse": 19,
+            "observation": "Arão e seus filhos lavam mãos e pés na bacia.",
+            "interpretation": "O cuidado corporal tem finalidade de preparação sacerdotal.",
+            "limit": "Não converter essas ações em medida da pureza moral de outras pessoas."
+          },
+          {
+            "verse": 20,
+            "observation": "A lavagem antecede a entrada no santuário e a aproximação para o serviço no altar, sob advertência de morte.",
+            "interpretation": "A advertência expressa a gravidade da aproximação ao sagrado em Israel.",
+            "limit": "Não relacionar mortes atuais à omissão dessa lavagem."
+          },
+          {
+            "verse": 21,
+            "observation": "A lavagem de mãos e pés é prescrita permanentemente à família sacerdotal.",
+            "interpretation": "O estatuto vincula as gerações do sacerdócio aarônico.",
+            "limit": "Não impor a norma à igreja por simples analogia."
+          },
+          {
+            "verse": 22,
+            "observation": "O Senhor introduz as orientações para o óleo.",
+            "interpretation": "A narrativa distingue a consagração das normas de lavagem.",
+            "limit": "Não identificar a água da bacia com o óleo consagrado."
+          },
+          {
+            "verse": 23,
+            "observation": "A lista começa com especiarias aromáticas de proporções indicadas.",
+            "interpretation": "A composição não é entregue à improvisação de quem a prepara.",
+            "limit": "As equivalências de peso e alguns nomes são estimativos."
+          },
+          {
+            "verse": 24,
+            "observation": "Outras substâncias e azeite completam a composição, com padrão de peso e volume.",
+            "interpretation": "O texto relaciona a mistura aromática a medidas prescritas.",
+            "limit": "Não afirmar identificação botânica e volume modernos exatos."
+          },
+          {
+            "verse": 25,
+            "observation": "Perfumistas especializados preparam a mistura destinada à unção.",
+            "interpretation": "A habilidade artesanal participa da organização do serviço santo.",
+            "limit": "O ofício do perfumista não confere poder espiritual autônomo."
+          },
+          {
+            "verse": 26,
+            "observation": "O Tabernáculo e a arca são ungidos com o óleo.",
+            "interpretation": "A unção separa para o Senhor componentes centrais do santuário.",
+            "limit": "Não equiparar automaticamente um prédio religioso à arca."
+          },
+          {
+            "verse": 27,
+            "observation": "Mesa, utensílios, candelabro e altar de incenso também recebem unção.",
+            "interpretation": "A consagração abrange os instrumentos do serviço diário.",
+            "limit": "Não pressupor que materiais ungidos sejam talismãs."
+          },
+          {
+            "verse": 28,
+            "observation": "A unção inclui o altar das ofertas, sua aparelhagem e a bacia.",
+            "interpretation": "Também são separados os objetos do serviço realizado fora da tenda.",
+            "limit": "A diversidade de objetos não elimina a distinção de suas funções."
+          },
+          {
+            "verse": 29,
+            "observation": "O texto descreve os objetos como santíssimos e o efeito do contato com eles em termos de santidade.",
+            "interpretation": "A consagração define a relação de objetos e pessoas com a esfera cultual.",
+            "limit": "Não explicar o contato como transferência mecânica de graça salvadora."
+          },
+          {
+            "verse": 30,
+            "observation": "O óleo é aplicado a Arão e seus filhos, consagrados para o sacerdócio.",
+            "interpretation": "A finalidade da unção é separar a família sacerdotal para o serviço ao Senhor.",
+            "limit": "Não transformar unção em autorização para domínio de consciências."
+          },
+          {
+            "verse": 31,
+            "observation": "A instrução deve ser comunicada a Israel como determinação permanente sobre o óleo.",
+            "interpretation": "A comunidade deve respeitar seu caráter reservado.",
+            "limit": "Não apresentar a fórmula como ordenança universal cristã."
+          },
+          {
+            "verse": 32,
+            "observation": "O óleo não deve ser usado no corpo alheio ao rito nem reproduzido com a mesma fórmula.",
+            "interpretation": "A restrição distingue o uso consagrado do uso comum.",
+            "limit": "Não confundir toda unção com a mistura específica do santuário."
+          },
+          {
+            "verse": 33,
+            "observation": "Reproduzir a fórmula ou aplicá-la a pessoa estranha ao uso prescrito implica exclusão do povo.",
+            "interpretation": "A sanção salienta a seriedade da consagração na aliança.",
+            "limit": "Não usá-la para excluir arbitrariamente ou ameaçar pessoas hoje."
+          },
+          {
+            "verse": 34,
+            "observation": "A ordem relativa ao incenso enumera essências em proporções iguais.",
+            "interpretation": "O incenso consagrado tem composição definida, distinta do óleo.",
+            "limit": "Não fixar sem evidência a identidade botânica de cada termo antigo."
+          },
+          {
+            "verse": 35,
+            "observation": "O perfumista prepara mistura aromática com sal, pura e santa.",
+            "interpretation": "O preparo cuidadoso corresponde à finalidade cultual.",
+            "limit": "O sal não deve ser tratado como substância mágica."
+          },
+          {
+            "verse": 36,
+            "observation": "Parte da mistura é reduzida a pó e posta diante da arca no lugar do encontro.",
+            "interpretation": "O incenso é destinado ao serviço perante o Senhor, que promete encontrar-se com Moisés.",
+            "limit": "A matéria aromática não produz a presença de Deus."
+          },
+          {
+            "verse": 37,
+            "observation": "A fórmula não deve ser usada para fabricar incenso particular.",
+            "interpretation": "A reserva impede apropriação privada do que foi dedicado ao Senhor.",
+            "limit": "A restrição não proíbe genericamente todo aroma doméstico."
+          },
+          {
+            "verse": 38,
+            "observation": "A reprodução para desfrute do cheiro implica exclusão do povo.",
+            "interpretation": "O capítulo conclui distinguindo o sagrado do consumo privado.",
+            "limit": "A sanção antiga não legitima perseguição ou coerção religiosa atual."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 42,
+    "study": {
+      "literary_context": {
+        "author": "O título atribui o poema aos coraítas e o destina ao mestre de música; a voz individual não recebe nome próprio.",
+        "audience": "Israel compartilha no culto a experiência de alguém afastado das celebrações, que sente saudade de Deus e da comunidade.",
+        "genre": "Lamento individual com imagens de água, memória e refrão de esperança.",
+        "setting": "Início do segundo conjunto do Saltério. Os lugares mencionados sugerem distância do centro de culto, mas a causa e a data da separação não são especificadas."
+      },
+      "exegesis": {
+        "structure": "1–4: Sede e saudade; 5–8: Esperança em águas profundas; 9–11: Perguntas e esperança.",
+        "terms": [
+          {
+            "term": "Coraítas",
+            "explanation": "Grupo associado ao serviço musical de Israel, identificado no título, que preserva a voz do lamento."
+          },
+          {
+            "term": "Alma",
+            "explanation": "Designa a própria pessoa em sua sede, tristeza e esperança, não uma dimensão isolada da vida corporal."
+          },
+          {
+            "term": "Rocha",
+            "explanation": "Metáfora de estabilidade e refúgio que permanece mesmo quando o orante se sente esquecido."
+          }
+        ]
+      },
+      "theology": "A fé bíblica não exclui a tristeza. O refrão dirige a esperança para Deus sem negar o sofrimento. A graça do Senhor convida à confiança continuada e capacita a resposta humana, não pela repressão das emoções, mas pela liberdade de dirigir-lhe o lamento. A comunidade chamada pelo Espírito deve ouvir e acolher quem sofre.",
+      "connections": [
+        {
+          "book_id": 19,
+          "chapter": 43,
+          "start": 1,
+          "end": 5,
+          "explanation": "O salmo seguinte retoma o desejo de comunhão, explicita a ida ao altar e repete o mesmo refrão, sugerindo continuidade literária."
+        },
+        {
+          "book_id": 19,
+          "chapter": 63,
+          "start": 1,
+          "end": 5,
+          "explanation": "A sede por Deus no deserto reaparece como desejo de comunhão e gratidão."
+        },
+        {
+          "book_id": 40,
+          "chapter": 26,
+          "start": 36,
+          "end": 39,
+          "explanation": "Jesus expressa tristeza profunda e ora ao Pai no Getsêmani, unindo confiança e sofrimento."
+        },
+        {
+          "book_id": 45,
+          "chapter": 8,
+          "start": 26,
+          "end": 28,
+          "explanation": "Paulo descreve a ajuda do Espírito na fraqueza e sua intercessão quando faltam palavras."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o contexto literário e social da passagem."
+        }
+      ],
+      "reflection": "Deus não exige que escondamos a tristeza para nos aproximar dele. A oração pode incluir lágrimas, silêncio e esperança.",
+      "tension": "A rocha em quem confia parece ausente ao poeta. Essa tensão é parte da oração, não um diagnóstico nem evidência de rejeição divina.",
+      "learning": "Aprender a lamentar significa dirigir a dor ao Senhor e buscar cuidado seguro, sem exigir de si ou dos outros alegria imediata.",
+      "applications": [
+        "Reserve um momento para nomear com sinceridade uma saudade ou perda diante de Deus.",
+        "Ofereça escuta sem julgamento a alguém que sofre, respeitando seu ritmo.",
+        "Procure companhia de confiança e, quando necessário, cuidado profissional para atravessar a tristeza."
+      ],
+      "prayer": "Deus vivo, recebe nossas perguntas e lágrimas. Sustenta nossa esperança e ensina-nos a acolher uns aos outros com amor constante. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:42",
+        "edition": "ONBV",
+        "thesis": "A sede por Deus atravessa a tristeza e encontra expressão em uma esperança que não cancela o lamento.",
+        "summary": "O poeta compara seu desejo de Deus à sede de um animal, sente falta do culto e recebe zombaria. Em meio a imagens de águas profundas, recorda o Senhor e pede seu amor. A oração termina repetindo a esperança de louvar novamente, sem informar se as circunstâncias mudaram.",
+        "reading_method": "Observe as metáforas de água, o contraste entre memória e presente, e a repetição do refrão nos versículos 5 e 11. Leia em continuidade com o Salmo 43.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 4,
+            "title": "Sede e saudade",
+            "explanation": "Imagens de sede e lágrimas expressam o desejo de comunhão em meio à ausência das celebrações."
+          },
+          {
+            "start": 5,
+            "end": 8,
+            "title": "Esperança em águas profundas",
+            "explanation": "O refrão de confiança não elimina o abatimento; a memória do Senhor e a oração sustentam o poeta."
+          },
+          {
+            "start": 9,
+            "end": 11,
+            "title": "Perguntas e esperança",
+            "explanation": "O orante dirige suas queixas à Rocha e repete a esperança de voltar a louvar."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "A sede abre o poema como imagem do desejo de Deus."
+          },
+          {
+            "verse": 8,
+            "insight": "Dia e noite estruturam a súplica pelo amor e o propósito de orar."
+          },
+          {
+            "verse": 11,
+            "insight": "O refrão encerra a oração sem narrar uma solução imediata."
+          }
+        ],
+        "biblical_theology": "A oração de Israel dá linguagem ao sofrimento humano diante do Deus vivo. Os Evangelhos mostram Jesus em angústia e oração; Romanos apresenta a ajuda do Espírito na fraqueza. A esperança cristã, portanto, não demanda invulnerabilidade emocional.",
+        "doctrines": [
+          {
+            "title": "Oração de lamento",
+            "verse": 9,
+            "teaching": "A fidelidade de Deus permite apresentar perguntas difíceis sem romper a confiança.",
+            "limit": "Não presume que toda tristeza seja resultado de pecado."
+          },
+          {
+            "title": "Esperança perseverante",
+            "verse": 11,
+            "teaching": "O fiel pode continuar a esperar em Deus mesmo antes de perceber mudança.",
+            "limit": "Não transforma o refrão em técnica de cura emocional."
+          }
+        ],
+        "interpretive_care": "Não diagnostique depressão ou falta de fé pelo salmo. O sofrimento aqui é pessoal e contextual; a oração não substitui cuidado profissional. A linguagem de águas não deve ser tomada como mapa exato de acontecimentos.",
+        "questions": [
+          "Que diferença há entre esconder a dor e apresentá-la a Deus?",
+          "Como a saudade da comunidade ajuda a compreender o poeta?",
+          "Como apoiar alguém que precisa de esperança sem cobrar alegria?"
+        ],
+        "exercise": "Marque sede, lágrimas, correntes e cachoeiras; relacione cada imagem ao estado do poeta. Escreva uma oração que combine uma queixa sincera e um motivo de confiança.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O poeta compara a busca por Deus à corça que procura água.",
+            "interpretation": "A figura expressa necessidade vital e profunda de comunhão, não simples preferência religiosa.",
+            "limit": "Não mede a espiritualidade pela intensidade das emoções."
+          },
+          {
+            "verse": 2,
+            "observation": "A sede é dirigida ao Deus vivo e acompanhada de pergunta sobre voltar à sua presença.",
+            "interpretation": "A vida de oração é pessoal e envolve desejo de reencontro com a comunhão do culto.",
+            "limit": "Não restringe a presença divina ao edifício religioso."
+          },
+          {
+            "verse": 3,
+            "observation": "Lágrimas ocupam o lugar do alimento e os inimigos questionam onde está Deus.",
+            "interpretation": "A zombaria aprofunda a dor do orante ao tentar desqualificar sua esperança.",
+            "limit": "Não recomenda jejum como tratamento para tristeza."
+          },
+          {
+            "verse": 4,
+            "observation": "A memória da festa combina louvor comunitário passado e choro presente.",
+            "interpretation": "A saudade revela o valor da participação comunitária e a realidade da perda.",
+            "limit": "Não identifica a razão do afastamento sem evidência textual."
+          },
+          {
+            "verse": 5,
+            "observation": "O poeta pergunta à própria alma sobre o desânimo e a chama à confiança.",
+            "interpretation": "A esperança é reafirmada em diálogo interior, mesmo sem mudança imediata de circunstâncias; a frase prossegue no versículo 6.",
+            "limit": "Não exige que a pessoa controle voluntariamente toda emoção."
+          },
+          {
+            "verse": 6,
+            "observation": "O orante completa a confissão de fé, relata abatimento e recorda Deus desde Jordão, Hermom e Mizar.",
+            "interpretation": "A distância e a tristeza não tornam impossível lembrar a fidelidade do Senhor; os lugares dão concretude à oração.",
+            "limit": "Não permite localizar Mizar com certeza nem reconstruir a viagem."
+          },
+          {
+            "verse": 7,
+            "observation": "A imagem de abismos, correntes e cachoeiras comunica o peso da tristeza que o envolve.",
+            "interpretation": "As águas antes desejadas aparecem agora como metáfora de sofrimento avassalador.",
+            "limit": "Não atribui cada crise emocional a punição divina."
+          },
+          {
+            "verse": 8,
+            "observation": "O orante pede amor constante de dia e deseja cantar e orar à noite.",
+            "interpretation": "Sua esperança se ancora na fidelidade do Deus que dá vida, atravessando toda a jornada diária.",
+            "limit": "Não exige oração incessante sem descanso."
+          },
+          {
+            "verse": 9,
+            "observation": "Deus é chamado Rocha enquanto o poeta pergunta por que se sente esquecido e sofre ataques.",
+            "interpretation": "A queixa é dirigida ao próprio Deus em quem o poeta confia; a experiência de abandono não esgota a verdade sobre ele.",
+            "limit": "Não promete explicação rápida para todo sofrimento."
+          },
+          {
+            "verse": 10,
+            "observation": "A zombaria repetida é comparada a uma dor que atinge os ossos.",
+            "interpretation": "A humilhação tem efeitos profundos sobre a pessoa e deve ser levada a sério.",
+            "limit": "Não permite concluir doença física específica pela metáfora."
+          },
+          {
+            "verse": 11,
+            "observation": "O refrão volta a nomear a tristeza e esperar no Deus Salvador.",
+            "interpretation": "A oração termina com esperança renovada, não com prova de que a dor acabou; a fé pode coexistir com a espera.",
+            "limit": "Não culpabiliza quem continua sofrendo depois de orar."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 40,
+    "chapter_number": 21,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído a Mateus, discípulo de Jesus.",
+        "audience": "A comunidade cristã aprende a reconhecer o Messias humilde e a responder com arrependimento e frutos.",
+        "genre": "Narrativa de entrada messiânica, atos proféticos, controvérsias e parábolas.",
+        "setting": "Jesus chega a Jerusalém após anunciar a paixão. O templo é centro da vida religiosa de Israel e cenário de crescente oposição de lideranças específicas."
+      },
+      "exegesis": {
+        "structure": "1–11: Entrada do Rei humilde; 12–17: O templo; 18–22: Figueira, fé e oração; 23–27: Autoridade e João; 28–32: Os dois filhos; 33–46: Lavradores e pedra rejeitada.",
+        "terms": [
+          {
+            "term": "Hosana",
+            "explanation": "Clamor de salvação que também funciona como expressão de louvor na entrada messiânica."
+          },
+          {
+            "term": "Filho de Davi",
+            "explanation": "Título messiânico ligado à esperança do rei prometido, aqui associado à humildade de Jesus."
+          },
+          {
+            "term": "Arrependimento",
+            "explanation": "Mudança real de direção diante de Deus, ilustrada pelo filho que reconsidera a recusa."
+          },
+          {
+            "term": "Pedra angular",
+            "explanation": "Imagem do elemento decisivo da construção, aplicada ao rejeitado que recebe lugar central pela ação divina."
+          }
+        ]
+      },
+      "theology": "O Reino é recebido pela fé que responde à graça em arrependimento e produz frutos. Jesus manifesta sua autoridade como Rei humilde, Filho enviado e pedra rejeitada. A oração expressa confiança no poder de Deus, não poder autônomo sobre resultados. A responsabilidade pelas respostas ao Filho recai sobre os interlocutores e alcança todo leitor; não autoriza hostilidade étnica ou religiosa.",
+      "connections": [
+        {
+          "book_id": 38,
+          "chapter": 9,
+          "start": 9,
+          "end": 10,
+          "explanation": "Zacarias anuncia o rei humilde montado num jumento e apresenta seu reino de paz."
+        },
+        {
+          "book_id": 23,
+          "chapter": 56,
+          "start": 6,
+          "end": 8,
+          "explanation": "Isaías descreve o acolhimento dos estrangeiros e a casa de oração, contexto da denúncia no templo."
+        },
+        {
+          "book_id": 23,
+          "chapter": 5,
+          "start": 1,
+          "end": 7,
+          "explanation": "A vinha cuidadosamente preparada e a expectativa frustrada de fruto formam o pano de fundo da parábola."
+        },
+        {
+          "book_id": 40,
+          "chapter": 23,
+          "start": 37,
+          "end": 39,
+          "explanation": "Jesus lamenta a rejeição dos profetas em Jerusalém e retoma o louvor daquele que vem em nome do Senhor."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundar o contexto literário e social da passagem."
+        }
+      ],
+      "reflection": "Reconhecer a autoridade de Jesus envolve mais que louvor público: exige honestidade, arrependimento e um culto que acolha pessoas.",
+      "tension": "O Rei humilde confronta injustiça e formalismo com autoridade; sua ação profética e o juízo anunciado não delegam violência privada aos seguidores.",
+      "learning": "A graça torna possível mudar de direção; o fruto da fé é resposta concreta, não aquisição de mérito diante de Deus.",
+      "applications": [
+        "Examine uma promessa espiritual que precisa transformar-se em atitude concreta.",
+        "Verifique se o uso de recursos comunitários é transparente e favorece quem precisa de acolhimento.",
+        "Ore com confiança e entregue o resultado a Deus, oferecendo ajuda sem culpar quem sofre."
+      ],
+      "prayer": "Jesus, Rei humilde, recebe nosso louvor e transforma nossa conduta. Ensina-nos a cuidar dos vulneráveis, arrepender-nos e produzir frutos de justiça. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "40:21",
+        "edition": "ONBV",
+        "thesis": "O Messias humilde reivindica autoridade e chama à fé perseverante, ao arrependimento e aos frutos do Reino.",
+        "summary": "Jesus entra em Jerusalém montado conforme a profecia, recebe louvor e purifica o templo. Cura pessoas e acolhe crianças. A figueira seca acompanha o ensino sobre a fé. No templo, os líderes perguntam pela autoridade de Jesus e não respondem sobre João. As parábolas dos dois filhos e dos lavradores denunciam a recusa do arrependimento e do Filho, que é apresentado como a pedra rejeitada e exaltada.",
+        "reading_method": "Compare o louvor da multidão com a recusa das lideranças e observe como a imagem de fruto une a figueira, os filhos e a vinha. Leia as alusões proféticas em seu contexto original.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 11,
+            "title": "Entrada do Rei humilde",
+            "explanation": "A entrada em Jerusalém cumpre a expectativa profética e suscita louvor e perguntas."
+          },
+          {
+            "start": 12,
+            "end": 17,
+            "title": "O templo",
+            "explanation": "Jesus denuncia a corrupção do culto, acolhe pessoas enfermas e defende o louvor infantil."
+          },
+          {
+            "start": 18,
+            "end": 22,
+            "title": "Figueira, fé e oração",
+            "explanation": "A ausência de fruto torna-se sinal marcante e acompanha o ensino sobre confiança em oração."
+          },
+          {
+            "start": 23,
+            "end": 27,
+            "title": "Autoridade e João",
+            "explanation": "A pergunta sobre a autorização de Jesus recebe uma contrapergunta que expõe a recusa dos líderes."
+          },
+          {
+            "start": 28,
+            "end": 32,
+            "title": "Os dois filhos",
+            "explanation": "A obediência efetiva distingue arrependimento verdadeiro de promessa vazia."
+          },
+          {
+            "start": 33,
+            "end": 46,
+            "title": "Lavradores e pedra rejeitada",
+            "explanation": "A parábola denuncia a infidelidade dos responsáveis e anuncia consequências para a rejeição do Filho."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 5,
+            "insight": "A narrativa interpreta a montaria como cumprimento da profecia do rei humilde."
+          },
+          {
+            "verse": 14,
+            "insight": "Depois da denúncia no templo, pessoas com deficiência encontram acolhimento e cura."
+          },
+          {
+            "verse": 43,
+            "insight": "O fruto é o critério explícito na advertência sobre o Reino."
+          }
+        ],
+        "biblical_theology": "O Evangelho relê as promessas de Israel em torno de Jesus. A vinha de Isaías, a pedra do Saltério e o Rei de Zacarias iluminam seu chamado ao arrependimento. O Filho será rejeitado, mas Deus lhe concede o lugar central. O pacto bíblico não autoriza desprezo pela identidade judaica.",
+        "doctrines": [
+          {
+            "title": "Cristologia",
+            "verse": 5,
+            "teaching": "O Rei prometido chega humildemente e cumpre o propósito salvador de Deus.",
+            "limit": "Não reduz a realeza de Cristo a domínio político violento."
+          },
+          {
+            "title": "Fé e oração",
+            "verse": 22,
+            "teaching": "A oração confia na capacidade e bondade de Deus, dependendo da vontade divina.",
+            "limit": "Não promete riqueza ou cura por palavras corretas."
+          },
+          {
+            "title": "Arrependimento e fruto",
+            "verse": 32,
+            "teaching": "A graça convoca todos a uma resposta real de fé, manifesta em obediência.",
+            "limit": "Não transforma obras em preço da entrada no Reino."
+          }
+        ],
+        "interpretive_care": "Leia a controvérsia como confronto com lideranças específicas no próprio mundo judaico de Jesus. Não generalize acusações ao povo judeu, nem converta a purificação do templo ou o juízo das parábolas em justificativa para violência. A fé não equivale a manipular Deus, e deficiência não é sinal de incredulidade.",
+        "questions": [
+          "Que aspectos da entrada de Jesus desafiam nossa ideia de poder?",
+          "Como distinguir arrependimento real de promessas religiosas sem fruto?",
+          "Que cuidados impedem usar as parábolas para justificar hostilidade contra outras pessoas?"
+        ],
+        "exercise": "Compare os dois filhos e os lavradores, distinguindo a responsabilidade de cada personagem e as consequências de sua resposta. Identifique uma atitude concreta de obediência que não dependa de reconhecimento público.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "Jesus envia dois discípulos quando se aproxima de Jerusalém, perto de Betfagé e do monte das Oliveiras.",
+            "interpretation": "A chegada é preparada deliberadamente e introduz o confronto messiânico na cidade.",
+            "limit": "Não fornece um roteiro geográfico detalhado de toda a viagem."
+          },
+          {
+            "verse": 2,
+            "observation": "Os discípulos recebem instrução para buscar a jumenta e o jumentinho.",
+            "interpretation": "A montaria prepara a ação profética que será interpretada nos versículos seguintes.",
+            "limit": "Não concede autorização geral para apropriar-se de bens de terceiros."
+          },
+          {
+            "verse": 3,
+            "observation": "A resposta prevista menciona a necessidade do Mestre.",
+            "interpretation": "A autoridade de Jesus orienta os discípulos, e o relato antecipa que a solicitação será atendida.",
+            "limit": "Não permite usar a religião para constranger proprietários."
+          },
+          {
+            "verse": 4,
+            "observation": "Mateus anuncia o cumprimento de uma profecia.",
+            "interpretation": "O narrador liga a entrada de Jesus à esperança de Israel e esclarece o significado do gesto.",
+            "limit": "Não reduz a profecia à simples previsão de um detalhe isolado."
+          },
+          {
+            "verse": 5,
+            "observation": "A cidade de Sião recebe o anúncio de seu Rei humilde, montado num jumento.",
+            "interpretation": "O título real e a humildade pertencem juntos à identificação messiânica de Jesus, segundo Zacarias.",
+            "limit": "Não apresenta a entrada como conquista militar."
+          },
+          {
+            "verse": 6,
+            "observation": "Os dois discípulos obedecem à orientação recebida.",
+            "interpretation": "Sua participação consiste em preparar o gesto que pertence à missão de Jesus.",
+            "limit": "Não transforma obediência a Cristo em submissão irrestrita a líderes humanos."
+          },
+          {
+            "verse": 7,
+            "observation": "Os animais chegam e recebem roupas para a montaria.",
+            "interpretation": "Mateus preserva os dois animais na cena, em consonância com a formulação da profecia citada.",
+            "limit": "Não obriga imaginar Jesus cavalgando os dois simultaneamente."
+          },
+          {
+            "verse": 8,
+            "observation": "A multidão estende mantos e ramos sobre a estrada.",
+            "interpretation": "Os gestos de acolhimento público expressam honra ao que chega como Rei.",
+            "limit": "Não torna a celebração pública prova suficiente de fé perseverante."
+          },
+          {
+            "verse": 9,
+            "observation": "O povo aclama o Filho de Davi com Hosana e louvor em nome do Senhor.",
+            "interpretation": "As palavras unem esperança messiânica e clamor por salvação, retomando a tradição do Saltério.",
+            "limit": "Não identifica todos os presentes como discípulos comprometidos."
+          },
+          {
+            "verse": 10,
+            "observation": "A cidade fica agitada e pergunta quem entrou.",
+            "interpretation": "A pergunta abre a questão da identidade de Jesus além do entusiasmo da chegada.",
+            "limit": "Não presume que toda Jerusalém tenha reagido da mesma maneira."
+          },
+          {
+            "verse": 11,
+            "observation": "A resposta da multidão reconhece Jesus como profeta vindo de Nazaré.",
+            "interpretation": "Há reconhecimento de sua procedência e missão profética, mas o Evangelho apresenta identidade messiânica ainda mais ampla.",
+            "limit": "Não desvaloriza a função profética nem trata a resposta como confissão completa de todos."
+          },
+          {
+            "verse": 12,
+            "observation": "Jesus expulsa comerciantes e derruba as estruturas do comércio no templo.",
+            "interpretation": "A ação profética confronta o uso indevido do espaço de culto sob sua autoridade singular.",
+            "limit": "Não autoriza agressões, depredação ou vigilância religiosa privada."
+          },
+          {
+            "verse": 13,
+            "observation": "Jesus contrapõe casa de oração e covil de ladrões por meio das Escrituras.",
+            "interpretation": "Isaías 56:7 e Jeremias 7:11 iluminam a denúncia do culto que perde seu propósito e encobre injustiça; a nota ONBV indica Is 56:9, mas a frase está em 56:7.",
+            "limit": "Não estabelece proibição geral de toda atividade econômica ligada à comunidade."
+          },
+          {
+            "verse": 14,
+            "observation": "Pessoas cegas e com deficiência locomotora procuram Jesus e recebem cura no templo.",
+            "interpretation": "A misericórdia do Rei acompanha sua denúncia e restaura pessoas que buscam ajuda.",
+            "limit": "Não exige cura para reconhecer dignidade nem promete resultados imediatos."
+          },
+          {
+            "verse": 15,
+            "observation": "Sacerdotes principais e mestres veem os milagres e ouvem crianças aclamando Jesus, mas se revoltam.",
+            "interpretation": "A oposição nasce diante de sinais de misericórdia e louvor messiânico, revelando o contraste de respostas.",
+            "limit": "Não estende a acusação a todos os sacerdotes ou judeus."
+          },
+          {
+            "verse": 16,
+            "observation": "Jesus responde à objeção citando o louvor vindo das crianças e bebês.",
+            "interpretation": "A alusão ao Salmo 8 legitima o louvor desprezado e revela a importância de quem tem pouca posição social.",
+            "limit": "Não usa crianças como instrumento de pressão religiosa."
+          },
+          {
+            "verse": 17,
+            "observation": "Jesus deixa a cidade e passa a noite em Betânia.",
+            "interpretation": "O movimento narrativo alterna o espaço da controvérsia e o lugar de repouso.",
+            "limit": "Não permite identificar a casa ou o anfitrião com certeza."
+          },
+          {
+            "verse": 18,
+            "observation": "Jesus volta de manhã e sente fome.",
+            "interpretation": "A necessidade corporal mostra sua humanidade real no decorrer de sua missão.",
+            "limit": "Não contradiz sua identidade messiânica nem despreza necessidades físicas."
+          },
+          {
+            "verse": 19,
+            "observation": "A figueira tem folhas, mas nenhum fruto; seca após a palavra de Jesus.",
+            "interpretation": "No contexto das controvérsias, o sinal sugere a gravidade de uma aparência de vitalidade sem os frutos esperados.",
+            "limit": "Não licencia destruição de bens ou formula diagnóstico moral sobre toda árvore infrutífera."
+          },
+          {
+            "verse": 20,
+            "observation": "Os discípulos se surpreendem com a rapidez do acontecimento.",
+            "interpretation": "A reação abre espaço para o ensino sobre a fé, deslocando a atenção do fenômeno para a confiança em Deus.",
+            "limit": "Não transforma o espanto em exigência de sinais para crer."
+          },
+          {
+            "verse": 21,
+            "observation": "Jesus fala de fé e usa a imagem de um monte lançando-se ao mar.",
+            "interpretation": "A imagem apresenta obstáculos humanamente impossíveis diante do poder divino e convida à confiança perseverante.",
+            "limit": "Não autoriza testar Deus ou prometer controle sobrenatural autônomo."
+          },
+          {
+            "verse": 22,
+            "observation": "Jesus liga o pedido em oração à fé.",
+            "interpretation": "A confiança deve ser lida em conjunto com a oração do próprio Jesus, submetida à vontade do Pai, não como fórmula de satisfação de desejos.",
+            "limit": "Não culpa quem ora e permanece enfermo ou sofre perdas."
+          },
+          {
+            "verse": 23,
+            "observation": "Lideranças questionam a autorização de Jesus enquanto ele ensina no templo.",
+            "interpretation": "A pergunta toca sua legitimidade para agir e ensinar, no contexto da oposição à sua missão.",
+            "limit": "Não torna todo questionamento de autoridade ilegítimo."
+          },
+          {
+            "verse": 24,
+            "observation": "Jesus condiciona sua resposta à resposta de uma pergunta anterior.",
+            "interpretation": "O mestre convida os interlocutores a examinar a coerência de seus próprios critérios de autoridade.",
+            "limit": "Não recomenda evasão de perguntas legítimas em relações de liderança."
+          },
+          {
+            "verse": 25,
+            "observation": "Jesus pergunta pela origem da autoridade do batismo de João e os líderes calculam as consequências de reconhecer Deus como fonte.",
+            "interpretation": "A questão testa a disposição dos interlocutores para receber a missão de João e arrepender-se.",
+            "limit": "Não reduz o batismo a uma disputa de poder institucional."
+          },
+          {
+            "verse": 26,
+            "observation": "Os líderes consideram negar a origem divina, mas temem a multidão que reconhece João como profeta.",
+            "interpretation": "O cálculo da reação pública torna visível a tensão entre convicção e conveniência.",
+            "limit": "Não permite julgar a sinceridade de toda pessoa que teme violência."
+          },
+          {
+            "verse": 27,
+            "observation": "Eles declaram não saber; Jesus recusa responder nos termos exigidos.",
+            "interpretation": "A recusa evidencia que o diálogo não pode avançar sem uma resposta honesta à questão do precursor.",
+            "limit": "Não torna a ignorância sincera uma falta moral."
+          },
+          {
+            "verse": 28,
+            "observation": "Jesus introduz um pai que pede ao primeiro filho trabalho na plantação.",
+            "interpretation": "A história estabelece uma solicitação concreta para examinar a diferença entre palavra e ação.",
+            "limit": "Não converte a parábola em regra de trabalho doméstico coercitivo."
+          },
+          {
+            "verse": 29,
+            "observation": "O filho recusa inicialmente, mas muda de ideia e vai.",
+            "interpretation": "Sua mudança ilustra a possibilidade de responder depois de uma recusa; a graça chama ao arrependimento.",
+            "limit": "Não equipara toda reconsideração humana automaticamente à conversão."
+          },
+          {
+            "verse": 30,
+            "observation": "O segundo filho promete ir, mas não cumpre.",
+            "interpretation": "A resposta verbal respeitosa perde sua força quando não corresponde à conduta.",
+            "limit": "Não despreza promessas sinceras ou dificuldades reais para cumpri-las."
+          },
+          {
+            "verse": 31,
+            "observation": "Os ouvintes reconhecem a obediência do primeiro, e Jesus aplica a história a pessoas arrependidas desprezadas socialmente.",
+            "interpretation": "A entrada no Reino não depende de prestígio moral anterior, mas de acolher o chamado de Deus.",
+            "limit": "Não reduz pessoas à profissão ou condição social nem faz da obediência mérito salvador."
+          },
+          {
+            "verse": 32,
+            "observation": "Jesus recorda a pregação de João e a recusa persistente dos interlocutores mesmo diante da resposta de outros.",
+            "interpretation": "A fé arrependida pode acolher a mensagem que a autoconfiança religiosa rejeita; a advertência chama cada leitor à revisão.",
+            "limit": "Não considera determinada categoria social incapaz de arrependimento."
+          },
+          {
+            "verse": 33,
+            "observation": "O proprietário prepara cuidadosamente a vinha e a arrenda antes de viajar.",
+            "interpretation": "O cenário recorda Isaías 5 e estabelece investimento, confiança e responsabilidade dos lavradores.",
+            "limit": "Não define modelo econômico universal nem nega raízes judaicas ao Reino."
+          },
+          {
+            "verse": 34,
+            "observation": "Na colheita o proprietário envia servos para receber sua parte.",
+            "interpretation": "A expectativa de fruto mostra que a responsabilidade confiada tem consequências concretas.",
+            "limit": "Não justifica cobrança religiosa abusiva."
+          },
+          {
+            "verse": 35,
+            "observation": "Os lavradores agridem e matam os servos.",
+            "interpretation": "A escalada de hostilidade retrata a rejeição dos mensageiros do proprietário, evocando a oposição aos enviados de Deus.",
+            "limit": "Não autoriza imitar a violência narrada."
+          },
+          {
+            "verse": 36,
+            "observation": "Mais servos são enviados e sofrem tratamento semelhante.",
+            "interpretation": "A repetição acentua a persistência da iniciativa do proprietário e da recusa dos arrendatários.",
+            "limit": "Não impõe a vítimas de violência que se exponham repetidamente ao agressor."
+          },
+          {
+            "verse": 37,
+            "observation": "O dono decide enviar o próprio filho esperando que seja respeitado.",
+            "interpretation": "Na progressão da parábola, o Filho ocupa posição singular em relação aos mensageiros anteriores.",
+            "limit": "Não sugere ingenuidade ou falta de conhecimento em Deus a partir da expectativa do personagem."
+          },
+          {
+            "verse": 38,
+            "observation": "Os lavradores reconhecem o herdeiro e planejam tomar a herança.",
+            "interpretation": "A recusa da autoridade transforma-se em tentativa de apropriar-se do que lhes foi confiado.",
+            "limit": "Não generaliza essa motivação a qualquer opositor de Jesus."
+          },
+          {
+            "verse": 39,
+            "observation": "Os lavradores arrastam o filho para fora e o matam.",
+            "interpretation": "O desfecho antecipa literariamente a própria rejeição e morte de Jesus, distinguindo o Filho dos demais servos.",
+            "limit": "Não atribui culpa coletiva hereditária a um povo."
+          },
+          {
+            "verse": 40,
+            "observation": "Jesus pede que os ouvintes avaliem a reação do dono ao voltar.",
+            "interpretation": "A pergunta faz com que os interlocutores avaliem as consequências da infidelidade retratada.",
+            "limit": "Não transfere aos ouvintes a execução de juízo divino."
+          },
+          {
+            "verse": 41,
+            "observation": "Os ouvintes respondem que o dono punirá os malfeitores e confiará a vinha a outros fiéis.",
+            "interpretation": "A resposta deles revela a responsabilidade dos arrendatários e a gravidade da recusa dos frutos.",
+            "limit": "Não é mandamento para executar punição violenta contra pessoas."
+          },
+          {
+            "verse": 42,
+            "observation": "Jesus cita a pedra rejeitada que se torna central pela ação do Senhor.",
+            "interpretation": "A Escritura interpreta a rejeição do Filho à luz da reversão realizada por Deus, que lhe concede lugar decisivo.",
+            "limit": "Não fundamenta poder institucional absoluto de líderes."
+          },
+          {
+            "verse": 43,
+            "observation": "Jesus anuncia que o Reino será retirado de seus interlocutores e dado a um povo que produza fruto.",
+            "interpretation": "A advertência dirige-se aos responsáveis que rejeitam o Filho e chama a comunidade do Reino à fidelidade.",
+            "limit": "Não declara rejeição étnica coletiva dos judeus nem garante privilégio cristão sem fruto."
+          },
+          {
+            "verse": 44,
+            "observation": "A pedra é também imagem de consequências graves para quem tropeça nela.",
+            "interpretation": "A metáfora ressalta a seriedade de rejeitar o Filho que Deus tornou central.",
+            "limit": "Não autoriza ameaçar, perseguir ou punir fisicamente quem discorda da fé."
+          },
+          {
+            "verse": 45,
+            "observation": "Os principais sacerdotes e outros líderes entendem que a parábola se refere a eles.",
+            "interpretation": "O narrador delimita os interlocutores responsáveis na controvérsia, mostrando o caráter direto da advertência.",
+            "limit": "Não estende essa identificação a toda a população judaica."
+          },
+          {
+            "verse": 46,
+            "observation": "Eles desejam livrar-se de Jesus, mas temem a multidão que o reconhece como profeta.",
+            "interpretation": "A oposição continua e prepara a paixão, enquanto a reação pública revela respostas diversas dentro de Israel.",
+            "limit": "Não permite atribuir culpabilidade ao povo inteiro."
+          }
+        ]
+      }
+    }
+  }
+]
