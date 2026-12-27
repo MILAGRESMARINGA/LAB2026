@@ -95,6 +95,7 @@ Encontros completos incluídos nesta versão da biblioteca:
 - [x] Dia 54: Levítico 13–14, Salmo 54 e Marcos 5 publicados; 166 comentários conferidos na ONBV. Total: 54 dias, 212 capítulos e 6.104 comentários.
 - [x] Dia 55: Levítico 15–16, Salmo 55 e Marcos 6 publicados; 146 comentários conferidos na ONBV. Total: 55 dias, 216 capítulos e 6.250 comentários.
 - [ ] Dia 56: Levítico 17–18, Salmo 56 e Marcos 7 — lote editorial completo (96 comentários); inserido e conferido no Supabase de homologação em 26/12. Publicação no banco oficial ainda pendente.
+- [ ] Dia 57: Levítico 19–20, Salmo 57 e Marcos 8 — lote editorial completo (113 comentários, 16 referências cruzadas verificadas); inserido e conferido no Supabase de homologação em 26/12. Publicação no banco oficial ainda pendente.
 - [ ] Etapas seguintes: avançar pela ordem da Jornada Histórica, mantendo as ferramentas por versículo separadas dos encontros de formação.
 - [ ] Avaliar busca assistida apenas com conteúdo próprio ou material com direitos confirmados; revisão editorial continua obrigatória.
 

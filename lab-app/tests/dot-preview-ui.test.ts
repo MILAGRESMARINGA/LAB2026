@@ -45,3 +45,13 @@ it('oculta criação de turma para participante e muda de tema',async()=>{
  await act(async()=>{select.value='reader';select.dispatchEvent(new Event('change',{bubbles:true}))});
  await click('Grupos');expect(host.textContent).not.toContain('Criar turma de leitura');
 });
+
+it('mostra zero ativos e distingue encerramento de eliminação na turma arquivada',async()=>{
+ await act(async()=>root.render(createElement(DotPreview)));
+ await click('Grupos');
+ await act(async()=>host.querySelector<HTMLButtonElement>('.dot-cohort-card')!.click());
+ await click('Encerrar esta turma');await click('Confirmar encerramento');
+ expect(host.querySelector('.dot-summary-grid')?.textContent).toContain('Leitores ativos0');
+ expect(host.querySelector('.dot-person-row')?.textContent).toContain('Encerrada pela liderança');
+ expect(host.textContent).not.toContain('Simular conclusão do Dia');
+});

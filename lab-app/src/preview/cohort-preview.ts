@@ -68,6 +68,13 @@ function closeFinishedCompetition(cohort:Cohort){
  }
 }
 export const mayContinuePreviewReading=(cohort:Cohort,member:Enrollment)=>member.status==='active'&&(cohort.status!=='ended'||(cohort.closedBecause==='originals_finished'&&member.late));
+// Closing a cycle is not a voluntary withdrawal or an elimination. Preserve the
+// enrollment's last recorded status/XP while deriving its current display state.
+export function previewEnrollmentState(cohort:Cohort,member:Enrollment):Enrollment['status']|'closed'|'scheduled'{
+ if(member.status!=='active')return member.status;
+ if(!mayContinuePreviewReading(cohort,member))return 'closed';
+ return cohort.status==='scheduled'?'scheduled':'active';
+}
 export function confirmPreviewDay(state:PreviewState,id:string,personId:string){
  const next=clone(state),cohort=cohortById(next,id),member=cohort.members.find(m=>m.personId===personId),person=next.people.find(p=>p.id===personId);
  if(!member||!person||!mayContinuePreviewReading(cohort,member))throw Error('Esta inscrição não permite confirmar leitura.');
@@ -110,7 +117,7 @@ export function advancePreviewClock(state:PreviewState,date:string){
 }
 export function previewCohortTotals(cohort:Cohort){
  const eligible=cohort.members.filter(m=>!m.late);
- const active=cohort.members.filter(m=>m.status==='active');
+ const active=cohort.members.filter(m=>mayContinuePreviewReading(cohort,m));
  return {people:cohort.members.length,active:active.length,late:cohort.members.filter(m=>m.late).length,
   xp:eligible.filter(m=>m.status==='active'||m.status==='completed').reduce((sum,m)=>sum+m.xp,0),
   progress:eligible.length?eligible.reduce((sum,m)=>sum+m.completedDays,0)/eligible.length/365*100:0,

@@ -1,0 +1,49 @@
+{
+  "source_ref": "origin/feat/saidas-jornada-turmas-homologacao",
+  "source_commit": "f27c824a93e8e8e20576021be0b2a0581d2c52f2",
+  "deployment": "staging_only_manual_review_no_auto_apply",
+  "files": [
+    {
+      "filename": "20261221130301_historical_reading_cohort_registry.sql",
+      "version": "20261221130301",
+      "sha256": "3b7c46ac78bf4fba22538bc1aea8a3abbea814d4aa39b01ea3d1ab88cf495d30",
+      "observed_staging_journal_version_2026_12_26": "20261222001925"
+    },
+    {
+      "filename": "20261221130537_historical_reading_cohort_reader.sql",
+      "version": "20261221130537",
+      "sha256": "b97101d8e9b11710234159ea35318490cf64ce51ac11833951df9f10b207d783",
+      "observed_staging_journal_version_2026_12_26": "20261222001933"
+    },
+    {
+      "filename": "20261221193422_historical_reader_study_release.sql",
+      "version": "20261221193422",
+      "sha256": "d0e79dd89b68c9b18a45979a15fb1cc4cc52cd142875dcb30de788c87c663ed5",
+      "observed_staging_journal_version_2026_12_26": "20261222001941"
+    },
+    {
+      "filename": "20261222144000_historical_cohort_pilot_limits.sql",
+      "version": "20261222144000",
+      "sha256": "e3f3c9e5b409a258fcf0bdd7551b209a041f4ee0b61a57f2458da7502e31bd08",
+      "observed_staging_journal_version_2026_12_26": "20261222144118"
+    },
+    {
+      "filename": "20261222150100_historical_cohort_no_participant_cap.sql",
+      "version": "20261222150100",
+      "sha256": "4bb9501628b62edfc888fd8cf56709a3eaad1d5f7aab0be63e9f0ece5332a5fa",
+      "observed_staging_journal_version_2026_12_26": "20261222145245"
+    },
+    {
+      "filename": "20261222154500_historical_cohort_terminal_exit.sql",
+      "version": "20261222154500",
+      "sha256": "add4eb6e221b144eb24daa512ca4552d648ba59bea34f0e6478b15309f293fdd",
+      "observed_staging_journal_version_2026_12_26": null
+    },
+    {
+      "filename": "20261222172000_historical_cohort_pilot_family_groups.sql",
+      "version": "20261222172000",
+      "sha256": "f01d5cbdb85b079f28023c3b3018b7290267f98aec34234bdb7c8f76840cbb3c",
+      "observed_staging_journal_version_2026_12_26": null
+    }
+  ]
+}

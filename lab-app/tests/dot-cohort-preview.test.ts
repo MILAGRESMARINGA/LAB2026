@@ -1,5 +1,5 @@
 import {describe,it,expect} from 'vitest';
-import {createPreviewState,createPreviewCohort,requestPreviewEntry,reviewPreviewEntry,confirmPreviewDay,recordPreviewIncident,leavePreviewCohort,endPreviewCohort,advancePreviewClock,previewCohortTotals,lifeBalance,shiftDate,validCivilDate,demoReaderId,demoLeaderId} from '../src/preview/cohort-preview';
+import {createPreviewState,createPreviewCohort,requestPreviewEntry,reviewPreviewEntry,confirmPreviewDay,recordPreviewIncident,leavePreviewCohort,endPreviewCohort,advancePreviewClock,previewCohortTotals,previewEnrollmentState,lifeBalance,shiftDate,validCivilDate,demoReaderId,demoLeaderId} from '../src/preview/cohort-preview';
 const group='demo-2027';
 function enrolled(){let state=createPreviewState();state=requestPreviewEntry(state,group,demoReaderId);return reviewPreviewEntry(state,'leader',group,demoReaderId,true)}
 describe('Prévia isolada das turmas',()=>{
@@ -129,4 +129,16 @@ it('impede duas inscrições simultâneas mesmo após fechamento competitivo par
  expect(()=>reviewPreviewEntry(state,'leader',newId,demoReaderId,true)).toThrow('já tem uma turma');
  const left=leavePreviewCohort(state,group,demoReaderId);
  expect(reviewPreviewEntry(left,'leader',newId,demoReaderId,true).cohorts[0].members[0]).toMatchObject({personId:demoReaderId,status:'active',completedDays:0,xp:0});
+});
+
+it('encerramento manual não deixa leitores ativos fictícios nem apaga o resultado histórico',()=>{
+ const state=enrolled(),before=previewCohortTotals(state.cohorts[0]),ended=endPreviewCohort(state,'leader',group);
+ expect(previewCohortTotals(ended.cohorts[0])).toMatchObject({people:before.people,active:0,xp:before.xp,progress:before.progress,completed:before.completed});
+ expect(ended.cohorts[0].members.every(m=>previewEnrollmentState(ended.cohorts[0],m)==='closed')).toBe(true);
+ expect(ended.people).toEqual(state.people);
+ expect(()=>confirmPreviewDay(ended,group,demoReaderId)).toThrow('não permite');
+ const created=createPreviewCohort(ended,'leader','Novo ciclo',ended.date);
+ const nextId=created.cohorts[0].id;
+ const requested=requestPreviewEntry(created,nextId,demoReaderId);
+ expect(reviewPreviewEntry(requested,'leader',nextId,demoReaderId,true).cohorts[0].members[0]).toMatchObject({status:'active',xp:0,completedDays:0});
 });
