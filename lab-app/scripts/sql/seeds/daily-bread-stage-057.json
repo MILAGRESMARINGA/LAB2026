@@ -1,0 +1,1338 @@
+[
+  {
+    "book_id": 3,
+    "chapter_number": 19,
+    "study": {
+      "literary_context": {
+        "author": "Levítico integra o Pentateuco, tradicionalmente associado a Moisés; a fala do Senhor é dirigida por meio dele à comunidade de Israel.",
+        "audience": "Toda a comunidade de Israel, povo da aliança constituído após a saída do Egito.",
+        "genre": "Instruções cultuais, sociais e econômicas intercaladas, com fórmulas de identificação divina.",
+        "setting": "Após as normas cultuais e familiares dos capítulos anteriores, as instruções deslocam a atenção para a vida comum, incluindo a futura habitação na terra e a própria memória do êxodo."
+      },
+      "exegesis": {
+        "structure": "1–8: santidade e culto; 9–18: justiça, relações e amor; 19–25: limites específicos e ofertas; 26–31: fidelidade religiosa; 32–37: honra, acolhimento e honestidade.",
+        "terms": [
+          {
+            "term": "Santo",
+            "explanation": "A condição do Senhor fundamenta a vocação de Israel a uma vida distinta, incluindo o culto e a justiça cotidiana."
+          },
+          {
+            "term": "Próximo",
+            "explanation": "O outro membro da comunidade a quem se deve justiça, correção franca e amor, em oposição ao ódio e à vingança."
+          },
+          {
+            "term": "Estrangeiro",
+            "explanation": "O residente de outra origem é protegido pela legislação e incluído no dever de amar, à luz da experiência israelita no Egito."
+          },
+          {
+            "term": "Oferta pela culpa",
+            "explanation": "Modalidade sacrificial prevista no caso de 19:20–22; a narrativa jurídica não legitima escravidão ou exploração sexual."
+          }
+        ]
+      },
+      "theology": "A santidade de Deus não se limita ao santuário: ela fundamenta honestidade, amparo aos vulneráveis, proteção do trabalhador, justiça sem favorecimento e amor ao próximo e ao estrangeiro. As normas cultuais e jurídicas pertencem à aliança de Israel; Jesus retoma o amor ao próximo em Mateus 22 e Pedro reafirma o chamado à santidade em 1 Pedro 1. Na perspectiva cristã clássica pentecostal arminiana, Deus toma a iniciativa pela graça; o Espírito Santo capacita a resposta livre, perseverante e concreta de fé e amor. Não compramos a salvação pela obediência nem podemos usar a lei antiga para justificar violência, escravidão, coerção ou desprezo ao judaísmo.",
+      "connections": [
+        {
+          "book_id": 2,
+          "chapter": 20,
+          "start": 7,
+          "end": 12,
+          "explanation": "O respeito ao nome divino, ao sábado e aos pais encontra paralelo no Decálogo."
+        },
+        {
+          "book_id": 5,
+          "chapter": 24,
+          "start": 17,
+          "end": 22,
+          "explanation": "A memória da escravidão fundamenta a justiça para com pessoas vulneráveis e a partilha na colheita."
+        },
+        {
+          "book_id": 40,
+          "chapter": 22,
+          "start": 34,
+          "end": 40,
+          "explanation": "Jesus reúne o amor a Deus e o amor ao próximo como fundamentos da Lei e dos Profetas."
+        },
+        {
+          "book_id": 60,
+          "chapter": 1,
+          "start": 13,
+          "end": 16,
+          "explanation": "Pedro retoma a vocação à santidade no contexto da esperança dos que confiam em Cristo."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: contexto histórico-cultural das normas de cultivo, proteção social e culto em Israel."
+        }
+      ],
+      "reflection": "Santidade inclui a maneira como tratamos o próximo quando ninguém observa, nossa honestidade econômica e a atenção dada a quem sofre injustiça. O Espírito nos convida a honrar a dignidade alheia com práticas de amor.",
+      "tension": "Como discernir a diferença entre as instituições específicas de Israel e a ética de amor e justiça retomada no Novo Testamento? Como agir sem legalismo ou indiferença?",
+      "learning": "Identifique as fórmulas de identidade divina e relacione as normas cultuais às relações sociais; compare a retomada neotestamentária sem confundir alianças.",
+      "applications": [
+        "Examine um compromisso cotidiano, como o pagamento devido a um trabalhador ou a precisão nas transações, e corrija uma injustiça concreta.",
+        "Reserve tempo ou recursos para acolher alguém em necessidade sem discriminação ou exigência de contrapartida.",
+        "Evite retaliações e calúnias; quando possível e seguro, dialogue com franqueza e procure apoio diante de abuso."
+      ],
+      "prayer": "Deus santo, ensina-nos a amar sem hipocrisia. Pelo teu Espírito, fortalece nossa fé para cultivar honestidade, misericórdia e justiça em nossas relações, na esperança de Jesus Cristo. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "3:19",
+        "edition": "ONBV",
+        "thesis": "A santidade do Senhor fundamenta a vida inteira da comunidade da aliança, do culto à justiça e ao amor.",
+        "summary": "O Senhor chama todo Israel à santidade. As prescrições sobre culto e família são acompanhadas por normas de colheita, trabalho, justiça, proteção de vulneráveis e rejeição de vingança. Outras disposições tratam de práticas agrícolas, culto, sexualidade, fidelidade religiosa, honra aos idosos e cuidado com residentes estrangeiros, culminando na exigência de honestidade nas medidas.",
+        "reading_method": "Observe a repetição do nome do Senhor e as mudanças de assunto. Identifique normas particulares da antiga aliança e princípios retomados pelo Novo Testamento, sem apagar o contexto de Israel.",
+        "movements": [
+          {
+            "title": "Santidade e culto",
+            "start": 1,
+            "end": 8,
+            "explanation": "O chamado dirigido a todos fundamenta a honra aos pais, a observância do sábado e o culto regulado."
+          },
+          {
+            "title": "Justiça e amor",
+            "start": 9,
+            "end": 18,
+            "explanation": "A colheita, o trabalho, a justiça e as relações interpessoais são regulados pela responsabilidade diante do Senhor."
+          },
+          {
+            "title": "Disposições particulares",
+            "start": 19,
+            "end": 25,
+            "explanation": "Distinções rituais, a situação jurídica de uma escrava e a dedicação de frutos pertencem à ordem da aliança."
+          },
+          {
+            "title": "Fidelidade religiosa",
+            "start": 26,
+            "end": 31,
+            "explanation": "Culto, corpo, relações familiares e rejeição de práticas divinatórias expressam a identidade religiosa de Israel."
+          },
+          {
+            "title": "Honra e retidão",
+            "start": 32,
+            "end": 37,
+            "explanation": "Honra aos idosos, amor aos estrangeiros e honestidade no comércio são vinculados à identidade do Deus libertador."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "O caráter do Senhor é a razão da convocação de toda a comunidade."
+          },
+          {
+            "verse": 10,
+            "insight": "A colheita deve reservar recursos para o necessitado e o estrangeiro."
+          },
+          {
+            "verse": 18,
+            "insight": "O amor ao próximo contrasta com o rancor e a vingança."
+          },
+          {
+            "verse": 34,
+            "insight": "Israel deve lembrar a própria experiência de estrangeiro."
+          },
+          {
+            "verse": 36,
+            "insight": "A honestidade das medidas é ligada à libertação do Egito."
+          }
+        ],
+        "biblical_theology": "Êxodo 20:7–12 oferece paralelos para reverência, descanso e honra familiar. Deuteronômio 24:17–22 conecta a justiça social à memória do Egito. Jesus retoma o amor a Deus e ao próximo em Mateus 22:34–40; 1 Pedro 1:13–16 liga a santidade da vida à esperança cristã. A graça de Deus conduz a uma resposta ética pelo Espírito, sem abolir a história e a dignidade de Israel.",
+        "doctrines": [
+          {
+            "title": "Santidade",
+            "verse": 2,
+            "teaching": "O caráter de Deus fundamenta o chamado de seu povo à fidelidade e à justiça.",
+            "limit": "Não reduzir santidade a aparência, regras culturais ou distinção social."
+          },
+          {
+            "title": "Amor",
+            "verse": 18,
+            "teaching": "O amor ao próximo exclui vingança e rancor e orienta a convivência em justiça.",
+            "limit": "Não exigir reconciliação insegura ou ocultação de abuso."
+          },
+          {
+            "title": "Acolhimento",
+            "verse": 34,
+            "teaching": "A experiência de Israel no Egito sustenta o dever de amar o estrangeiro em sua comunidade.",
+            "limit": "Não desumanizar estrangeiros nem transformar ajuda em instrumento de coerção."
+          },
+          {
+            "title": "Retidão",
+            "verse": 36,
+            "teaching": "A fidelidade ao Senhor, libertador de Israel, inclui honestidade nas transações econômicas.",
+            "limit": "Não usar religião como pretexto para obter vantagem comercial."
+          }
+        ],
+        "interpretive_care": "As normas específicas de Israel não autorizam reproduzir sanções civis, estruturas escravistas ou punições religiosas. Os versos 20–22 descrevem um caso numa sociedade com escravidão e não estabelecem liberdade de consentimento nem autorizam atribuir culpa a uma vítima. Não associe deficiência, aparência, origem ou sofrimento à inferioridade espiritual. Respeite o contexto judaico e não force uma única aplicação dos costumes sem examinar o Novo Testamento.",
+        "questions": [
+          "De que maneira a justiça cotidiana manifesta a santidade em Levítico 19?",
+          "Qual é a relação entre a memória do Egito e a proteção ao estrangeiro?",
+          "Como aplicar o amor ao próximo sem ignorar segurança e justiça diante de uma ofensa?"
+        ],
+        "exercise": "Faça duas colunas com as prescrições específicas de Israel e os princípios de justiça e amor retomados no Novo Testamento. Escolha uma atitude prática que exprima fidelidade a Deus e respeito ao próximo.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A instrução é introduzida como palavra divina a Moisés.",
+            "interpretation": "A autoridade do ensinamento decorre do Senhor, não de uma iniciativa pessoal do mediador.",
+            "limit": "Não atribuir autoridade divina automática a líderes atuais."
+          },
+          {
+            "verse": 2,
+            "observation": "O chamado à santidade é dirigido à comunidade inteira.",
+            "interpretation": "O caráter santo de Deus constitui a base da conduta coletiva e individual de Israel.",
+            "limit": "Não confundir santidade com superioridade humana."
+          },
+          {
+            "verse": 3,
+            "observation": "Honra aos pais e observância dos sábados aparecem juntas.",
+            "interpretation": "As relações familiares e o tempo separado para Deus integram a fidelidade à aliança.",
+            "limit": "Não impor submissão a abuso familiar."
+          },
+          {
+            "verse": 4,
+            "observation": "A passagem proíbe voltar-se a ídolos e fabricar divindades metálicas.",
+            "interpretation": "A exclusividade do Senhor orienta o culto e a confiança do povo.",
+            "limit": "Não usar a norma para agredir pessoas de outras religiões."
+          },
+          {
+            "verse": 5,
+            "observation": "A oferta de gratidão deve seguir a ordem estabelecida.",
+            "interpretation": "O culto é uma resposta a Deus, realizada conforme suas instruções à comunidade.",
+            "limit": "Não vender aceitação divina mediante ofertas."
+          },
+          {
+            "verse": 6,
+            "observation": "O consumo da carne da oferta tem um prazo definido.",
+            "interpretation": "A determinação diferencia o alimento associado ao rito de suas sobras descartadas.",
+            "limit": "Não transformar regra ritual em protocolo médico."
+          },
+          {
+            "verse": 7,
+            "observation": "Comer a oferta no terceiro dia invalida sua aceitação.",
+            "interpretation": "O limite temporal tem significado dentro da prescrição cultual de Israel.",
+            "limit": "Não comparar alimentos vencidos a culpa espiritual."
+          },
+          {
+            "verse": 8,
+            "observation": "A transgressão da regra sacrificial recebe sanção comunitária.",
+            "interpretation": "O texto relaciona a profanação do que é santo a consequências na aliança.",
+            "limit": "Não reproduzir essa sanção nas igrejas."
+          },
+          {
+            "verse": 9,
+            "observation": "A colheita deixa partes do campo e espigas caídas.",
+            "interpretation": "A propriedade agrícola não é concebida como licença para ignorar as necessidades do outro.",
+            "limit": "Não reduzir solidariedade a gestos simbólicos."
+          },
+          {
+            "verse": 10,
+            "observation": "A vinha também reserva frutos ao pobre e ao estrangeiro.",
+            "interpretation": "A mesma responsabilidade social alcança diferentes formas de produção e inclui quem vem de fora.",
+            "limit": "Não exigir conversão para prestar auxílio."
+          },
+          {
+            "verse": 11,
+            "observation": "Furto, mentira e engano são proibidos de forma direta.",
+            "interpretation": "A confiança nas relações sociais depende da honestidade que a aliança exige.",
+            "limit": "Não aplicar suspeita coletiva a um grupo."
+          },
+          {
+            "verse": 12,
+            "observation": "O juramento falso profana o nome do Senhor.",
+            "interpretation": "A linguagem religiosa não deve ser usada para dar aparência de verdade à desonestidade.",
+            "limit": "Não manipular pela invocação de Deus."
+          },
+          {
+            "verse": 13,
+            "observation": "É proibido explorar o próximo e atrasar o salário diário.",
+            "interpretation": "O texto reconhece que a remuneração pontual é questão de justiça para o trabalhador.",
+            "limit": "Não justificar retenção indevida de pagamentos."
+          },
+          {
+            "verse": 14,
+            "observation": "A norma protege o surdo e o cego de agressões.",
+            "interpretation": "O temor do Senhor orienta o comportamento mesmo quando a vítima não pode identificar o agressor.",
+            "limit": "Não associar deficiência à falta de virtude."
+          },
+          {
+            "verse": 15,
+            "observation": "O julgamento deve evitar favorecimento por pobreza ou poder.",
+            "interpretation": "A imparcialidade não depende da posição econômica de quem está diante do juiz.",
+            "limit": "Não confundir proteção social com parcialidade judicial."
+          },
+          {
+            "verse": 16,
+            "observation": "Falar mal dos outros e fazer acusações falsas são proibidos.",
+            "interpretation": "As palavras podem causar dano e por isso a justiça inclui responsabilidade na comunicação.",
+            "limit": "Não silenciar denúncias verdadeiras de abuso."
+          },
+          {
+            "verse": 17,
+            "observation": "O texto contrapõe ódio interior e repreensão franca.",
+            "interpretation": "A correção tem lugar no convívio quando procura integridade, em vez de cultivar hostilidade secreta.",
+            "limit": "Não exigir confronto direto em situação insegura."
+          },
+          {
+            "verse": 18,
+            "observation": "O amor ao próximo substitui vingança e rancor.",
+            "interpretation": "A convivência fiel rejeita retaliação pessoal e orienta o agir para o bem alheio.",
+            "limit": "Não confundir perdão com impunidade."
+          },
+          {
+            "verse": 19,
+            "observation": "A passagem prescreve distinções na criação, no plantio e no vestuário.",
+            "interpretation": "São limites particulares da organização da vida de Israel, sem explicação completa de seus motivos no verso.",
+            "limit": "Não inferir inferioridade moral de tecidos ou pessoas."
+          },
+          {
+            "verse": 20,
+            "observation": "O caso envolve uma escrava comprometida que não foi libertada; o texto prevê castigo, mas não morte, em razão da falta de liberdade.",
+            "interpretation": "A disposição diferencia a sanção pela situação jurídica da mulher numa sociedade escravista antiga, sem esclarecer seu consentimento.",
+            "limit": "Não legitimar escravidão nem imputar culpa à vítima."
+          },
+          {
+            "verse": 21,
+            "observation": "O homem deve apresentar uma oferta pela culpa.",
+            "interpretation": "A prescrição atribui ao homem responsabilidade cultual específica diante do Senhor pelo pecado narrado.",
+            "limit": "Não tratar oferta como pagamento que apaga abuso."
+          },
+          {
+            "verse": 22,
+            "observation": "O sacerdote ministra a oferta pela culpa do homem.",
+            "interpretation": "O perdão é descrito dentro da provisão sacrificial da aliança e não elimina a necessidade de justiça.",
+            "limit": "Não substituir reparação por rito religioso."
+          },
+          {
+            "verse": 23,
+            "observation": "O fruto dos primeiros três anos é reservado do consumo.",
+            "interpretation": "A chegada à terra é acompanhada de restrições sobre o uso da produção frutífera.",
+            "limit": "Não transformar o prazo em ciência agrícola universal."
+          },
+          {
+            "verse": 24,
+            "observation": "A produção do quarto ano é dedicada ao Senhor.",
+            "interpretation": "A norma vincula os frutos da terra ao reconhecimento religioso de sua origem.",
+            "limit": "Não impor percentual financeiro com base no rito."
+          },
+          {
+            "verse": 25,
+            "observation": "No quinto ano é autorizado o consumo e prometido aumento da produção.",
+            "interpretation": "A promessa integra a disposição sobre o cultivo na Terra Prometida e a fidelidade de Israel.",
+            "limit": "Não prometer enriquecimento por obediência."
+          },
+          {
+            "verse": 26,
+            "observation": "O consumo com sangue e as práticas divinatórias são proibidos.",
+            "interpretation": "O verso reúne limites alimentares e religiosos estabelecidos na aliança, sem explicar aqui todos os motivos.",
+            "limit": "Não usar o verso contra tratamento médico."
+          },
+          {
+            "verse": 27,
+            "observation": "Há restrições à forma de cortar cabelos e barba.",
+            "interpretation": "O preceito é parte da identidade da comunidade israelita e não fornece isoladamente a motivação histórica de cada detalhe.",
+            "limit": "Não julgar valor humano por penteados."
+          },
+          {
+            "verse": 28,
+            "observation": "Cortes ligados aos mortos e marcas corporais são proibidos.",
+            "interpretation": "O contexto inclui práticas corporais associadas ao luto e aos limites prescritos por Deus a Israel.",
+            "limit": "Não pressupor a origem de toda marca contemporânea."
+          },
+          {
+            "verse": 29,
+            "observation": "O destinatário não deve entregar sua filha à prostituição.",
+            "interpretation": "A proibição denuncia a exploração da filha e vincula tal prática ao dano moral da comunidade.",
+            "limit": "Não culpabilizar pessoas exploradas sexualmente."
+          },
+          {
+            "verse": 30,
+            "observation": "Sábados e reverência ao Tabernáculo são reafirmados.",
+            "interpretation": "O descanso instituído e o lugar de culto recordam a relação particular de Israel com o Senhor.",
+            "limit": "Não desprezar convicções judaicas sobre o sábado."
+          },
+          {
+            "verse": 31,
+            "observation": "Buscar consultores dos mortos e do futuro é proibido.",
+            "interpretation": "Israel é chamado a não orientar sua confiança religiosa por práticas divinatórias.",
+            "limit": "Não hostilizar nem coagir pessoas de outras convicções."
+          },
+          {
+            "verse": 32,
+            "observation": "A presença dos idosos deve receber honra.",
+            "interpretation": "O temor de Deus se exprime também no respeito e na atenção às pessoas mais velhas.",
+            "limit": "Não atribuir infalibilidade a toda autoridade idosa."
+          },
+          {
+            "verse": 33,
+            "observation": "O residente estrangeiro não deve ser explorado.",
+            "interpretation": "O pertencimento nacional não é fundamento para permitir opressão contra quem vive na terra.",
+            "limit": "Não justificar xenofobia."
+          },
+          {
+            "verse": 34,
+            "observation": "O estrangeiro deve ser amado como o próprio israelita.",
+            "interpretation": "A memória da experiência no Egito sustenta um dever de solidariedade com quem chega de outra terra.",
+            "limit": "Não condicionar acolhimento à religião do beneficiado."
+          },
+          {
+            "verse": 35,
+            "observation": "A desonestidade nas medidas do comércio é proibida.",
+            "interpretation": "A justiça cotidiana alcança a quantificação de mercadorias, não somente os julgamentos formais.",
+            "limit": "Não usar religião para esconder fraudes."
+          },
+          {
+            "verse": 36,
+            "observation": "Pesos e medidas exatos são vinculados ao Deus libertador.",
+            "interpretation": "A honestidade nas trocas responde à identidade daquele que retirou Israel do Egito.",
+            "limit": "Não confundir integridade com fórmula de lucro."
+          },
+          {
+            "verse": 37,
+            "observation": "A passagem termina convocando Israel à prática de suas leis.",
+            "interpretation": "A conclusão une as diversas prescrições numa resposta de fidelidade à identidade do Senhor.",
+            "limit": "Não aplicar todas as sanções antigas à igreja."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 3,
+    "chapter_number": 20,
+    "study": {
+      "literary_context": {
+        "author": "Levítico integra o Pentateuco, tradicionalmente associado a Moisés; o capítulo se apresenta como instrução do Senhor comunicada a Moisés.",
+        "audience": "Israel em aliança com Deus, incluindo os estrangeiros residentes nas situações expressamente indicadas.",
+        "genre": "Legislação da aliança, com prescrições cultuais, éticas e sanções comunitárias, intercaladas com apelos à santidade.",
+        "setting": "As proibições do capítulo 18 e os mandamentos do capítulo 19 antecedem esta unidade, que vincula fidelidade, vida comunitária e permanência na terra prometida."
+      },
+      "exegesis": {
+        "structure": "1–6: culto a Moloque e consultas proibidas; 7–8: consagração; 9–21: sanções ligadas à família e à sexualidade; 22–26: terra e identidade santa; 27: sanção contra necromantes e feiticeiros.",
+        "terms": [
+          {
+            "term": "Moloque",
+            "explanation": "Nome associado no texto à entrega de filhos, com a alternativa sacrificar ou entregar nas notas ONBV; o capítulo não descreve todo o culto."
+          },
+          {
+            "term": "Santificação",
+            "explanation": "O Senhor declara que santifica Israel, enquanto chama o povo à obediência ativa. A identidade recebida exige uma resposta responsável."
+          },
+          {
+            "term": "Eliminação",
+            "explanation": "Expressão de sanção na ordem comunitária antiga. Não se deve uniformizar seu mecanismo em todos os versos sem examinar cada caso."
+          },
+          {
+            "term": "Separação",
+            "explanation": "A identidade do povo dedicado ao Senhor inclui distinções cultuais e éticas, não licença para desprezar outros povos."
+          }
+        ]
+      },
+      "theology": "O Senhor chama Israel à fidelidade exclusiva e responsabiliza a comunidade por práticas que transgridem a aliança. A legislação reúne proibições e sanções próprias da constituição antiga de Israel, não um código penal entregue à igreja. A ética cristã reconhece a santidade e a seriedade do mal, mas interpreta esse testemunho à luz de Jesus, que ensina amor ao próximo e recusa a vingança pessoal. Em perspectiva pentecostal arminiana, a graça preveniente e a obra santificadora do Espírito capacitam a resposta livre de fé, arrependimento e perseverança. Não se pode confundir fidelidade doutrinária com coerção, estigmatização de pessoas, violência ou tentativa de controlar sua consciência. Proteger vítimas e responsabilizar autores de danos por meios legítimos é compatível com misericórdia e justiça. O capítulo não fornece diagnósticos sobre identidades, orientações, doenças ou infertilidade; tampouco permite deduzir a culpa de alguém de uma condição corporal ou de um sofrimento.",
+      "connections": [
+        {
+          "book_id": 3,
+          "chapter": 18,
+          "start": 21,
+          "end": 25,
+          "explanation": "Relaciona as proibições anteriores à terra e à santidade na aliança."
+        },
+        {
+          "book_id": 5,
+          "chapter": 25,
+          "start": 5,
+          "end": 10,
+          "explanation": "A norma específica do levirato esclarece a exceção mencionada na nota da ONBV de Levítico 20:21."
+        },
+        {
+          "book_id": 40,
+          "chapter": 5,
+          "start": 43,
+          "end": 48,
+          "explanation": "Jesus ensina amar inimigos e orar por perseguidores, impedindo a transformação da fidelidade em hostilidade."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "Paulo rejeita a vingança pessoal e chama os cristãos a vencer o mal com o bem."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural sobre as leis de santidade e a organização comunitária israelita."
+        }
+      ],
+      "reflection": "A santidade bíblica não autoriza a violência em nome de Deus. Examine a própria fidelidade e busque proteger o próximo, especialmente crianças e vítimas de abuso, com responsabilidade e amor.",
+      "tension": "Como reconhecer a gravidade do pecado e as sanções antigas sem reproduzir a sua aplicação penal? Como manter convicções religiosas sem violentar a dignidade ou a liberdade do próximo?",
+      "learning": "Identifique as diferentes sanções e seus destinatários no texto, distinguindo a responsabilidade humana do juízo divino. Compare a identidade santa de Israel com a ética cristã do amor e da não vingança.",
+      "applications": [
+        "Reflita sobre a fidelidade a Deus e reconheça uma área concreta da sua própria vida que necessita de correção.",
+        "Não silencie diante de abuso ou exploração; busque proteção e canais legítimos de ajuda, sem praticar justiça pelas próprias mãos.",
+        "Ao participar de debates éticos, preserve a dignidade de todas as pessoas e rejeite humilhação, coação ou ameaça."
+      ],
+      "prayer": "Senhor santo, dá-nos discernimento para compreender a tua Palavra. Pelo Espírito, conduz-nos à fidelidade, ao arrependimento e ao amor. Livra-nos de violência, perseguição e indiferença diante do sofrimento. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "3:20",
+        "edition": "ONBV",
+        "thesis": "Israel é chamado à santidade diante do Senhor, em uma ordem de aliança que articula culto, responsabilidade comunitária e permanência na terra.",
+        "summary": "O Senhor proíbe a entrega de filhos a Moloque e a busca de necromantes e adivinhos. A convocação à santidade introduz normas sobre relações familiares e sexuais. O capítulo termina com o vínculo entre obediência, terra, distinções alimentares e dedicação exclusiva ao Senhor.",
+        "reading_method": "Diferencie mandamento, motivação, destinatário e sanção em cada verso. Leia as notas da ONBV, reconheça a ordem histórica israelita e considere as diferenças entre legislação antiga e ética da igreja, evitando equivalências automáticas.",
+        "movements": [
+          {
+            "title": "Fidelidade exclusiva",
+            "start": 1,
+            "end": 6,
+            "explanation": "A comunidade deve rejeitar o culto a Moloque e práticas de consulta proibidas."
+          },
+          {
+            "title": "Consagração e obediência",
+            "start": 7,
+            "end": 8,
+            "explanation": "O Deus que santifica Israel convoca seu povo a uma vida de obediência."
+          },
+          {
+            "title": "Responsabilidade nas relações",
+            "start": 9,
+            "end": 21,
+            "explanation": "A legislação estabelece limites relativos às relações familiares e sexuais, com sanções variadas."
+          },
+          {
+            "title": "Terra e distinção",
+            "start": 22,
+            "end": 26,
+            "explanation": "A fidelidade à aliança é relacionada à terra recebida e à identidade do povo."
+          },
+          {
+            "title": "Disposição final",
+            "start": 27,
+            "end": 27,
+            "explanation": "A última norma retoma o tema das práticas de consulta espiritual proibidas."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 4,
+            "insight": "O texto responsabiliza os líderes quando deliberadamente deixam de agir diante da entrega de filhos."
+          },
+          {
+            "verse": 8,
+            "insight": "A obediência humana está relacionada à iniciativa divina de santificar o povo."
+          },
+          {
+            "verse": 21,
+            "insight": "A nota da ONBV aponta a exceção relativa ao levirato."
+          },
+          {
+            "verse": 26,
+            "insight": "A separação de Israel tem como finalidade pertencer ao Senhor."
+          }
+        ],
+        "biblical_theology": "Levítico 18–20 reúne preceitos de santidade com a legislação e as promessas dadas a Israel. A igreja não recebe a jurisdição penal da antiga comunidade; em Mateus 5:43–48, Jesus exige o amor inclusive aos inimigos, e Romanos 12:17–21 rejeita a vingança pessoal. A atuação santificadora do Espírito orienta a resposta do crente à graça, em fidelidade e amor, preservando a justiça e a proteção do próximo.",
+        "doctrines": [
+          {
+            "title": "Santidade",
+            "verse": 8,
+            "teaching": "A iniciativa do Senhor de santificar seu povo fundamenta o chamado à obediência e à consagração.",
+            "limit": "Não confundir santidade com superioridade humana ou posse da consciência alheia."
+          },
+          {
+            "title": "Responsabilidade",
+            "verse": 4,
+            "teaching": "A omissão deliberada diante da entrega de filhos a Moloque é também objeto de advertência divina.",
+            "limit": "Não usar a denúncia para autorizar punição extrajudicial ou acusação sem evidências."
+          },
+          {
+            "title": "Identidade da aliança",
+            "verse": 26,
+            "teaching": "A separação do povo de Israel expressa sua pertença ao Senhor e deve ser compreendida no contexto da aliança.",
+            "limit": "Não desprezar outros povos, pessoas ou suas identidades."
+          }
+        ],
+        "interpretive_care": "Não legitime pena de morte, punição privada, perseguição ou constrangimento religioso com base nas sanções antigas. O texto trata atos específicos e não autoriza estigmatizar identidades, pessoas LGBT, vítimas de violência sexual ou de abuso familiar, mulheres menstruadas ou pessoas sem filhos. Não deduza culpa de sofrimento, aparência, orientação ou infertilidade. A proteção de crianças e vítimas deve respeitar seus direitos e recorrer a meios legais. Não equipare categorias cultuais antigas a diagnósticos modernos nem use a linguagem do capítulo para hostilizar religiões ou povos.",
+        "questions": [
+          "Como os versos 7–8 relacionam a iniciativa divina à resposta do povo?",
+          "Que diferenças você observa entre as sanções do capítulo e a orientação cristã de Romanos 12:17–21?",
+          "Como os versos 22–26 vinculam a terra recebida à fidelidade do povo?"
+        ],
+        "exercise": "Organize os versículos em culto, relações familiares, responsabilidade comunitária e identidade de Israel. Depois compare Romanos 12:17–21 e registre como sua resposta pessoal pode unir convicção, amor e proteção do próximo sem coerção.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A instrução é introduzida como palavra do Senhor a Moisés.",
+            "interpretation": "A fórmula situa as normas na revelação e no encargo mediador de Moisés.",
+            "limit": "Não atribuir automaticamente autoridade divina às regras criadas por líderes atuais."
+          },
+          {
+            "verse": 2,
+            "observation": "A mesma proibição da entrega de filhos a Moloque alcança israelitas e estrangeiros residentes, com sanção de morte.",
+            "interpretation": "O texto requer que a comunidade da aliança responda a uma prática que envolve crianças; a nota admite entregar como alternativa a sacrificar.",
+            "limit": "Não executar a pena nem inventar detalhes do rito; proteger crianças por meios legítimos."
+          },
+          {
+            "verse": 3,
+            "observation": "O Senhor anuncia que se voltará contra o transgressor, associando seu ato à profanação do Tabernáculo e do nome divino.",
+            "interpretation": "A dimensão cultual não isenta a responsabilidade do agente quanto ao dano envolvido.",
+            "limit": "Não afirmar que toda tragédia familiar resulte de profanação religiosa."
+          },
+          {
+            "verse": 4,
+            "observation": "A omissão dos líderes é expressamente considerada quando decidem não agir diante da entrega de filhos.",
+            "interpretation": "O texto afirma responsabilidade comunitária, não apenas individual.",
+            "limit": "Não confundir proteção com vigilantismo, punição sumária ou acusações sem apuração."
+          },
+          {
+            "verse": 5,
+            "observation": "O Senhor anuncia oposição ao transgressor, à família e eliminação de quem abandona o Senhor seguindo Moloque.",
+            "interpretation": "A advertência se estende ao ambiente familiar e aos que aderem ao culto proibido; não especifica toda dinâmica de responsabilidade.",
+            "limit": "Não atribuir culpa automática a parentes, dependentes ou crianças."
+          },
+          {
+            "verse": 6,
+            "observation": "O Senhor reprova a consulta a necromantes e adivinhos e anuncia eliminação.",
+            "interpretation": "A aliança exige que Israel não busque orientação religiosa por meios proibidos; as notas identificam alternativas de tradução.",
+            "limit": "Não usar essa norma para perseguir pessoas ou confundir sofrimento psíquico com prática espiritual."
+          },
+          {
+            "verse": 7,
+            "observation": "Israel é convocado a consagrar a vida porque o Senhor é seu Deus.",
+            "interpretation": "A santidade não é autonomia humana, mas resposta à relação estabelecida por Deus.",
+            "limit": "Não converter consagração em controle de terceiros."
+          },
+          {
+            "verse": 8,
+            "observation": "A obediência prática é vinculada à declaração de que o Senhor santifica Israel.",
+            "interpretation": "A ação divina fundamenta uma resposta humana efetiva, sem tornar a obediência compra de merecimento.",
+            "limit": "Não apresentar salvação como prêmio por desempenho religioso."
+          },
+          {
+            "verse": 9,
+            "observation": "O texto prescreve morte para quem amaldiçoar pai ou mãe.",
+            "interpretation": "A ordem antiga atribui gravidade à desonra familiar, com uma sanção própria de sua legislação.",
+            "limit": "Não impor submissão a abuso familiar nem aplicar a pena na igreja."
+          },
+          {
+            "verse": 10,
+            "observation": "O adultério com a mulher do próximo recebe sanção para ambos os envolvidos.",
+            "interpretation": "A norma trata a violação do vínculo conjugal como transgressão grave na comunidade.",
+            "limit": "Não legitimar violência contra cônjuges nem responsabilizar vítimas de coerção."
+          },
+          {
+            "verse": 11,
+            "observation": "Relações com a mulher do pai são descritas como desonra ao pai, com pena de morte para ambos.",
+            "interpretation": "A legislação delimita relações dentro da família segundo sua ordem de aliança.",
+            "limit": "Não transferir culpa a quem sofreu coerção ou abuso."
+          },
+          {
+            "verse": 12,
+            "observation": "Relações sexuais com a nora são condenadas com sanção de morte.",
+            "interpretation": "O preceito estabelece limite nas relações entre gerações e parentesco por afinidade.",
+            "limit": "Não deduzir consentimento de situações de abuso nem reproduzir a punição."
+          },
+          {
+            "verse": 13,
+            "observation": "O verso condena um ato sexual específico entre homens e prescreve sanção capital em Israel.",
+            "interpretation": "É uma disposição sobre prática no código antigo; não apresenta categorias modernas de orientação ou identidade.",
+            "limit": "Não equiparar identidade a ato, nem legitimar violência, discriminação ou coerção contra pessoas LGBT."
+          },
+          {
+            "verse": 14,
+            "observation": "A relação de um homem com uma mulher e a mãe dela é condenada, com sanção de morte por queima.",
+            "interpretation": "A norma se insere nas disposições relativas aos limites de parentesco e à ordem comunitária.",
+            "limit": "Não aplicar a pena, atribuir culpa a vítimas ou usar o verso para ameaçar pessoas."
+          },
+          {
+            "verse": 15,
+            "observation": "A relação sexual de homem com animal é proibida, com morte prescrita para ambos.",
+            "interpretation": "O texto trata uma conduta humana específica no código israelita.",
+            "limit": "Não equiparar essa disposição a identidades humanas ou executar sanções."
+          },
+          {
+            "verse": 16,
+            "observation": "O caso correspondente envolvendo mulher e animal recebe a mesma sanção.",
+            "interpretation": "A legislação inclui expressamente o caso feminino e atribui responsabilidade à pessoa descrita.",
+            "limit": "Não legitimar violência contra pessoas ou animais."
+          },
+          {
+            "verse": 17,
+            "observation": "A relação entre irmãos, inclusive meios-irmãos, é proibida e vinculada à eliminação diante do povo.",
+            "interpretation": "A desonra e a responsabilidade são tratadas no contexto dos limites familiares da aliança.",
+            "limit": "Não culpar vítimas de incesto ou submeter casos de abuso a julgamento informal."
+          },
+          {
+            "verse": 18,
+            "observation": "A relação durante o período menstrual é associada à quebra das leis de pureza e à expulsão.",
+            "interpretation": "A condição corporal é tratada na legislação cultual específica de Israel.",
+            "limit": "Não estigmatizar menstruação, mulheres ou seus corpos."
+          },
+          {
+            "verse": 19,
+            "observation": "As relações com tias maternas ou paternas são proibidas e vinculadas a castigo.",
+            "interpretation": "O parentesco próximo é elemento expresso da disposição; a nota ONBV registra alternativa para a tia.",
+            "limit": "Não inventar modalidade de castigo nem impor controle familiar abusivo."
+          },
+          {
+            "verse": 20,
+            "observation": "A relação com a mulher do tio é descrita como desonra, com consequência formulada como morrer sem filhos.",
+            "interpretation": "A consequência pertence à formulação deste caso na legislação antiga.",
+            "limit": "Não deduzir que pessoas sem filhos cometeram pecado."
+          },
+          {
+            "verse": 21,
+            "observation": "A disposição sobre a mulher do irmão associa a transgressão à ausência de filhos; a nota registra exceção.",
+            "interpretation": "Deuteronômio 25:5 prevê a situação particular de um irmão falecido sem descendência.",
+            "limit": "Não tratar infertilidade ou ausência de filhos como prova de transgressão."
+          },
+          {
+            "verse": 22,
+            "observation": "Israel é advertido a obedecer para que a terra não o expulse.",
+            "interpretation": "A imagem da terra que vomita liga a permanência à fidelidade da aliança.",
+            "limit": "Não converter desastres ou perdas territoriais atuais em diagnóstico certo de castigo."
+          },
+          {
+            "verse": 23,
+            "observation": "A proibição de seguir costumes dos povos expulsos é vinculada à ira divina contra tais costumes.",
+            "interpretation": "A passagem apresenta a motivação da distinção em termos de práticas, não de inferioridade étnica.",
+            "limit": "Não generalizar a condenação a etnias, nacionalidades ou religiões contemporâneas."
+          },
+          {
+            "verse": 24,
+            "observation": "O Senhor reafirma a promessa da terra fértil e a separação de Israel dentre outros povos.",
+            "interpretation": "A terra é apresentada como herança concedida por Deus e integrada à identidade da aliança.",
+            "limit": "Não converter essa promessa histórica em autorização de apropriação territorial atual."
+          },
+          {
+            "verse": 25,
+            "observation": "O povo deve distinguir animais próprios para alimento dos declarados impuros.",
+            "interpretation": "As distinções alimentares são parte da ordem cultual israelita, conforme as normas anteriores.",
+            "limit": "Não impor essas categorias como diagnóstico médico ou depreciar observâncias judaicas."
+          },
+          {
+            "verse": 26,
+            "observation": "A convocação final à santidade é fundamentada na santidade do Senhor e no pertencimento a ele.",
+            "interpretation": "A separação serve à dedicação exclusiva a Deus, e não à afirmação de valor humano superior.",
+            "limit": "Não excluir ou hostilizar pessoas em nome de pureza espiritual."
+          },
+          {
+            "verse": 27,
+            "observation": "A disposição final prescreve morte a necromantes e feiticeiros entre o povo.",
+            "interpretation": "O verso retoma a rejeição de práticas de consulta espiritual e explicita sanção antiga distinta do verso 6.",
+            "limit": "Não executar a pena, perseguir pessoas nem aplicar esse rótulo a quem sofre ou pensa diferente."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 19,
+    "chapter_number": 57,
+    "study": {
+      "literary_context": {
+        "author": "O título associa o poema a Davi, quando fugia de Saul para uma caverna.",
+        "audience": "Israel em sua vida de oração e canto, especialmente os que buscam refúgio em Deus.",
+        "genre": "Lamento individual com confiança, ação de graças e refrão de louvor.",
+        "setting": "O título indica uma melodia e uma situação de perseguição; não determina qual caverna ou todos os detalhes históricos."
+      },
+      "exegesis": {
+        "structure": "1–4: Abrigo na adversidade; 5–6: Glória e justiça; 7–11: Coração confiante.",
+        "terms": [
+          {
+            "term": "Asas",
+            "explanation": "Metáfora de abrigo e cuidado divino, que exprime confiança durante o perigo."
+          },
+          {
+            "term": "Altíssimo",
+            "explanation": "Título que apresenta Deus acima dos adversários e capaz de cumprir seus propósitos."
+          },
+          {
+            "term": "Fidelidade",
+            "explanation": "Constância de Deus no amor, fundamento do louvor além das circunstâncias."
+          }
+        ]
+      },
+      "theology": "A misericórdia divina fundamenta a esperança de Israel, e a fé cristã reconhece em Cristo o acolhimento gracioso de Deus. Na perspectiva arminiana, a graça precede e possibilita a resposta perseverante de confiança; o Espírito fortalece o aflito na oração. A justiça pertence ao Senhor, não à vingança privada; o louvor convive com a dor e o pedido de proteção.",
+      "connections": [
+        {
+          "book_id": 9,
+          "chapter": 24,
+          "start": 1,
+          "end": 7,
+          "explanation": "Davi se encontra numa caverna em meio à perseguição e se recusa a matar Saul; fornece contexto possível, sem identificar a ocasião com certeza."
+        },
+        {
+          "book_id": 19,
+          "chapter": 36,
+          "start": 5,
+          "end": 9,
+          "explanation": "O amor e a fidelidade de Deus são celebrados com a imagem do abrigo sob as asas."
+        },
+        {
+          "book_id": 45,
+          "chapter": 12,
+          "start": 17,
+          "end": 21,
+          "explanation": "O ensino apostólico reserva a vingança a Deus e convoca o cristão a responder ao mal com o bem."
+        },
+        {
+          "book_id": 58,
+          "chapter": 13,
+          "start": 15,
+          "end": 16,
+          "explanation": "O louvor conduz também à prática do bem e à partilha, como expressão de fé."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-at",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundamento do contexto literário e histórico."
+        }
+      ],
+      "reflection": "O perigo não precisa ser negado para que a oração termine em louvor; há espaço para buscar segurança e pedir auxílio.",
+      "tension": "O salmista celebra a queda dos inimigos sem receber uma ordem para retaliar. O leitor pode desejar justiça sem alimentar vingança.",
+      "learning": "Refúgio, gratidão e esperança na fidelidade divina são compatíveis com medidas responsáveis de proteção.",
+      "applications": [
+        "Nomeie a ameaça em oração e procure um caminho seguro.",
+        "Cultive gratidão sem negar a dor de quem sofre.",
+        "Entregue ao Senhor o desejo de retaliar e busque justiça por meios legítimos."
+      ],
+      "prayer": "Deus Altíssimo, acolhe nossa aflição, sustenta nossa esperança e ensina-nos a praticar o bem, dando glória ao teu nome. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "19:57",
+        "edition": "ONBV",
+        "thesis": "A fidelidade do Altíssimo sustenta a oração em meio ao perigo e conduz ao louvor de alcance universal.",
+        "summary": "O título situa Davi em fuga de Saul. O poeta busca misericórdia sob as asas do Senhor, descreve inimigos ferozes e suplica pela glória divina. A armadilha se volta contra seus autores; o coração do salmista encontra confiança e passa a celebrar o amor fiel de Deus perante as nações, retomando a súplica do refrão.",
+        "reading_method": "Observe a alternância entre súplica e confiança, o refrão nos versos 5 e 11 e a passagem do perigo ao louvor. Distinga imagens poéticas de promessas universais.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 4,
+            "title": "Abrigo na adversidade",
+            "explanation": "A oração apresenta a misericórdia divina como esperança diante de perseguidores descritos por imagens ferozes."
+          },
+          {
+            "start": 5,
+            "end": 6,
+            "title": "Glória e justiça",
+            "explanation": "O refrão exalta a glória divina e o quadro da armadilha revertida apresenta a derrota do mal."
+          },
+          {
+            "start": 7,
+            "end": 11,
+            "title": "Coração confiante",
+            "explanation": "A tranquilidade confessada conduz ao despertar para o canto e ao louvor entre as nações."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 1,
+            "insight": "O pedido repetido de misericórdia abre o poema sem esconder o perigo."
+          },
+          {
+            "verse": 5,
+            "insight": "O refrão eleva o horizonte da experiência particular à glória divina sobre toda a terra."
+          },
+          {
+            "verse": 9,
+            "insight": "O louvor ultrapassa o ambiente privado da caverna e se dirige às nações."
+          }
+        ],
+        "biblical_theology": "A misericórdia divina fundamenta a esperança de Israel, e a fé cristã reconhece em Cristo o acolhimento gracioso de Deus. Na perspectiva arminiana, a graça precede e possibilita a resposta perseverante de confiança; o Espírito fortalece o aflito na oração. A justiça pertence ao Senhor, não à vingança privada; o louvor convive com a dor e o pedido de proteção.",
+        "doctrines": [
+          {
+            "title": "Misericórdia",
+            "verse": 1,
+            "teaching": "A oração recorre ao amor livre de Deus em vez de apresentar mérito pessoal como fundamento do socorro.",
+            "limit": "Não exigir fé perfeita nem prometer proteção física imediata."
+          },
+          {
+            "title": "Justiça",
+            "verse": 6,
+            "teaching": "A reversão da armadilha expressa a confiança do poeta na derrota da violência.",
+            "limit": "Não transformar a queda narrada em autorização para retaliar."
+          },
+          {
+            "title": "Louvor",
+            "verse": 10,
+            "teaching": "A constância do amor divino fundamenta a gratidão do salmista para além do livramento particular.",
+            "limit": "Não impor uma alegria artificial a quem está sofrendo."
+          }
+        ],
+        "interpretive_care": "A imagem de abrigo não prescreve permanecer em situação violenta; as metáforas de inimigos e armadilhas não permitem identificar pessoas como agentes espirituais do mal nem ameaçá-las. A ocasião precisa do poema permanece aberta.",
+        "questions": [
+          "Como a figura das asas ajuda a compreender a oração do verso 1?",
+          "O que o refrão dos versos 5 e 11 acrescenta ao clamor do salmista?",
+          "Como entregar a justiça a Deus sem renunciar à proteção?"
+        ],
+        "exercise": "Escreva uma oração com um pedido de proteção, um passo seguro diante da dificuldade e um motivo de gratidão.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "O poeta pede misericórdia repetidamente e compara seu refúgio a asas protetoras.",
+            "interpretation": "O abrigo figurado expressa dependência de Deus durante uma ameaça que o orante não nega.",
+            "limit": "Não prometer que todo perigo passará imediatamente."
+          },
+          {
+            "verse": 2,
+            "observation": "O salmista pede ajuda ao Deus Altíssimo.",
+            "interpretation": "Ele espera que a iniciativa divina realize os propósitos de Deus em sua história.",
+            "limit": "Não confundir propósito divino com desejo pessoal."
+          },
+          {
+            "verse": 3,
+            "observation": "A ajuda esperada vem do céu e nasce do amor fiel do Senhor.",
+            "interpretation": "O socorro e a vergonha dos inimigos são apresentados como ação de Deus, não como conquista pessoal.",
+            "limit": "Não usar a oração para humilhar adversários."
+          },
+          {
+            "verse": 4,
+            "observation": "Leões e armas representam a ferocidade dos perseguidores.",
+            "interpretation": "A poesia reúne ameaça física e agressão verbal para comunicar a intensidade do perigo.",
+            "limit": "Não converter metáforas em diagnóstico espiritual."
+          },
+          {
+            "verse": 5,
+            "observation": "O poeta deseja que a glória divina alcance céus e terra.",
+            "interpretation": "O refrão amplia a súplica individual ao reconhecimento da grandeza universal do Senhor.",
+            "limit": "Não reduzir a glória divina ao sucesso pessoal."
+          },
+          {
+            "verse": 6,
+            "observation": "Os que prepararam uma armadilha caem nela, após o abatimento do poeta.",
+            "interpretation": "A reversão figura a derrota da violência e reconhece que a ameaça havia causado sofrimento real.",
+            "limit": "Não incentivar a preparação de armadilhas."
+          },
+          {
+            "verse": 7,
+            "observation": "O coração passa a confessar tranquilidade e confiança.",
+            "interpretation": "A disposição para cantar nasce da dependência do Senhor, sem apagar a angústia anterior.",
+            "limit": "Não impor tranquilidade instantânea ao aflito."
+          },
+          {
+            "verse": 8,
+            "observation": "O salmista convoca a alma e os instrumentos a despertar.",
+            "interpretation": "A linguagem personificada expressa prontidão para louvar e celebrar a fidelidade divina.",
+            "limit": "Não transformar a hora da oração em obrigação."
+          },
+          {
+            "verse": 9,
+            "observation": "O poeta anuncia louvor audível entre as nações.",
+            "interpretation": "O testemunho da bondade divina deixa o âmbito privado e alcança outros povos.",
+            "limit": "Não impor a fé por pressão pública."
+          },
+          {
+            "verse": 10,
+            "observation": "O amor e a fidelidade são comparados à imensidão dos céus.",
+            "interpretation": "As imagens de altura comunicam a grandeza dos atributos divinos que sustentam a confiança.",
+            "limit": "Não interpretar a imagem como medida física."
+          },
+          {
+            "verse": 11,
+            "observation": "O refrão volta a pedir a manifestação da glória divina.",
+            "interpretation": "A conclusão retoma o horizonte universal que unifica o clamor e o canto de gratidão.",
+            "limit": "Não confundir glória com visibilidade do orante."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "book_id": 41,
+    "chapter_number": 8,
+    "study": {
+      "literary_context": {
+        "author": "O Evangelho é tradicionalmente atribuído a Marcos; o texto não nomeia o autor.",
+        "audience": "Leitores chamados a reconhecer a identidade de Jesus e a responder ao seu chamado.",
+        "genre": "Narrativa evangélica de sinais, diálogos, confissão e instrução de discipulado.",
+        "setting": "A narrativa passa pela região de Dalmanuta, Betsaida e as vilas de Cesareia de Filipe, culminando no anúncio do sofrimento de Jesus."
+      },
+      "exegesis": {
+        "structure": "1–10: Compaixão e provisão; 11–21: Sinais e discernimento; 22–26: Cura em Betsaida; 27–33: Confissão e sofrimento; 34–38: Chamado ao discipulado.",
+        "terms": [
+          {
+            "term": "Compaixão",
+            "explanation": "Cuidado de Jesus pela multidão que se concretiza na atenção à fome e à fraqueza."
+          },
+          {
+            "term": "Fermento",
+            "explanation": "Imagem de influência perigosa, associada no relato aos fariseus e a Herodes, distinta de pão literal."
+          },
+          {
+            "term": "Cristo",
+            "explanation": "Conforme a nota ONBV, Messias ou Ungido; a confissão de Pedro precisa ser compreendida à luz do sofrimento e da ressurreição."
+          },
+          {
+            "term": "Cruz",
+            "explanation": "Imagem do custo de seguir Jesus, que chama à entrega voluntária e não legitima abuso imposto por terceiros."
+          }
+        ]
+      },
+      "theology": "A provisão de Jesus manifesta compaixão, e a confissão messiânica é esclarecida pelo anúncio de sua morte e ressurreição. Na fé cristã clássica, a salvação é graça de Deus em Cristo, não prosperidade ou prestígio terreno. Na perspectiva pentecostal arminiana, o Espírito capacita a resposta livre, perseverante e obediente à graça, sem tornar milagres instrumentos de controle nem sofrimento mérito salvífico.",
+      "connections": [
+        {
+          "book_id": 12,
+          "chapter": 4,
+          "start": 42,
+          "end": 44,
+          "explanation": "A provisão de alimento no ministério de Eliseu oferece precedente para a multiplicação narrada em Marcos."
+        },
+        {
+          "book_id": 26,
+          "chapter": 12,
+          "start": 1,
+          "end": 2,
+          "explanation": "A imagem de olhos que não veem e ouvidos que não ouvem denuncia resistência à mensagem divina."
+        },
+        {
+          "book_id": 23,
+          "chapter": 53,
+          "start": 4,
+          "end": 8,
+          "explanation": "O sofrimento do Servo oferece contexto canônico para a missão messiânica, sem identificar cada detalhe como correspondência direta."
+        },
+        {
+          "book_id": 46,
+          "chapter": 1,
+          "start": 18,
+          "end": 25,
+          "explanation": "Paulo apresenta a cruz de Cristo em contraste com expectativas humanas de poder e sabedoria."
+        }
+      ],
+      "historical_sources": [
+        {
+          "source_id": "ivp-nt",
+          "insight": "Leitura indicada, não consultada nesta redação: comentário histórico-cultural IVP para aprofundamento do contexto literário e histórico."
+        }
+      ],
+      "reflection": "Reconhecer Jesus envolve atenção às necessidades alheias, disposição de aprender e fidelidade ao Evangelho acima da vantagem pessoal.",
+      "tension": "Os discípulos testemunham sinais e ainda não entendem plenamente; Pedro confessa o Cristo e resiste ao anúncio da cruz. O seguimento exige aprendizado, não pretensão de infalibilidade.",
+      "learning": "Jesus não se reduz a um provedor de benefícios: sua identidade messiânica esclarece-se no caminho da cruz e da ressurreição.",
+      "applications": [
+        "Reconheça uma necessidade concreta que você pode ajudar a suprir.",
+        "Examine se interesses próprios obscurecem o significado do Evangelho.",
+        "Peça discernimento, mantendo limites seguros diante de qualquer abuso."
+      ],
+      "prayer": "Jesus, abre nossos olhos para reconhecer quem és, dá-nos pelo Espírito coragem para seguir-te e compaixão para servir sem buscar vantagens. Amém.",
+      "exposition": {
+        "version": "chapter-guide-1.1.0",
+        "chapter_id": "41:8",
+        "edition": "ONBV",
+        "thesis": "A compaixão e a autoridade de Jesus conduzem à confissão do Messias cuja missão passa pela cruz e ressurreição.",
+        "summary": "Jesus alimenta uma multidão e recusa o sinal exigido por interlocutores. Os discípulos confundem a advertência sobre o fermento com sua falta de pão. Após a cura gradual de um homem cego, Pedro confessa Jesus como Cristo, mas rejeita sua explicação sobre o sofrimento necessário. O Mestre convoca discípulos e multidão a segui-lo com fidelidade.",
+        "reading_method": "Observe o contraste entre ver sinais e compreender Jesus. Separe a cura física da metáfora de discernimento e leia a confissão de Pedro em conjunto com o anúncio da cruz.",
+        "movements": [
+          {
+            "start": 1,
+            "end": 10,
+            "title": "Compaixão e provisão",
+            "explanation": "Jesus identifica a fome da multidão e envolve os discípulos na distribuição do alimento."
+          },
+          {
+            "start": 11,
+            "end": 21,
+            "title": "Sinais e discernimento",
+            "explanation": "A exigência de sinal e a confusão sobre o fermento revelam limites de compreensão em interlocutores e discípulos."
+          },
+          {
+            "start": 22,
+            "end": 26,
+            "title": "Cura em Betsaida",
+            "explanation": "O relato descreve a restauração da visão em etapas, sem propor um método de cura obrigatório."
+          },
+          {
+            "start": 27,
+            "end": 33,
+            "title": "Confissão e sofrimento",
+            "explanation": "Pedro identifica Jesus como Cristo, mas é corrigido diante do ensino explícito sobre sua morte e ressurreição."
+          },
+          {
+            "start": 34,
+            "end": 38,
+            "title": "Chamado ao discipulado",
+            "explanation": "Jesus convoca seus ouvintes à fidelidade voluntária que não se mede pela conquista de riquezas ou prestígio."
+          }
+        ],
+        "observations": [
+          {
+            "verse": 2,
+            "insight": "A preocupação de Jesus antecede a pergunta dos discípulos sobre recursos."
+          },
+          {
+            "verse": 18,
+            "insight": "O vocabulário de perceber e lembrar prepara o contraste com a cura seguinte."
+          },
+          {
+            "verse": 29,
+            "insight": "A pergunta dirigida aos discípulos conduz à confissão explícita de Pedro."
+          },
+          {
+            "verse": 31,
+            "insight": "A primeira explicação direta do sofrimento e ressurreição esclarece a identidade confessada."
+          }
+        ],
+        "biblical_theology": "A provisão de Jesus manifesta compaixão, e a confissão messiânica é esclarecida pelo anúncio de sua morte e ressurreição. Na fé cristã clássica, a salvação é graça de Deus em Cristo, não prosperidade ou prestígio terreno. Na perspectiva pentecostal arminiana, o Espírito capacita a resposta livre, perseverante e obediente à graça, sem tornar milagres instrumentos de controle nem sofrimento mérito salvífico.",
+        "doctrines": [
+          {
+            "title": "Compaixão",
+            "verse": 2,
+            "teaching": "A atenção de Jesus à fome da multidão mostra que o seu cuidado alcança necessidades concretas da vida.",
+            "limit": "Não transformar a provisão em promessa de riqueza ou fórmula de milagre."
+          },
+          {
+            "title": "Cristologia",
+            "verse": 31,
+            "teaching": "A identidade messiânica confessada por Pedro recebe seu esclarecimento no anúncio da morte e ressurreição de Jesus.",
+            "limit": "Não separar Cristo crucificado do anúncio de sua vitória sobre a morte."
+          },
+          {
+            "title": "Discipulado",
+            "verse": 34,
+            "teaching": "A resposta à graça inclui renúncia voluntária aos interesses que competem com a fidelidade a Cristo.",
+            "limit": "Não exigir que alguém permaneça em abuso ou aceite coerção como cruz."
+          }
+        ],
+        "interpretive_care": "O texto não associa a cegueira à culpa espiritual e não prescreve a reprodução do procedimento físico. A referência aos fariseus é situada historicamente e não condena todos os judeus. A cruz assumida por fidelidade a Jesus não justifica violência, coerção religiosa nem abandono da própria segurança.",
+        "questions": [
+          "Como a multiplicação de pães ajuda a entender a advertência sobre o fermento?",
+          "Por que a confissão de Pedro não encerra o processo de compreensão?",
+          "Como distinguir renúncia voluntária por Cristo de abuso imposto por outras pessoas?"
+        ],
+        "exercise": "Compare os versos 29 e 31–38 e registre uma decisão concreta de fidelidade que respeite sua segurança e a dignidade de outras pessoas.",
+        "comments": [
+          {
+            "verse": 1,
+            "observation": "A multidão se reúne novamente e fica sem comida.",
+            "interpretation": "A necessidade material constitui um problema concreto que Jesus não reduz à questão espiritual.",
+            "limit": "Não descrever toda reunião como garantia de provisão."
+          },
+          {
+            "verse": 2,
+            "observation": "Jesus manifesta compaixão após três dias de permanência das pessoas.",
+            "interpretation": "O cuidado do Mestre reconhece a condição da multidão antes de propor uma resposta.",
+            "limit": "Não exigir longos jejuns de participantes."
+          },
+          {
+            "verse": 3,
+            "observation": "Ele considera a possibilidade de fraqueza no caminho de casa.",
+            "interpretation": "O relato valoriza a segurança das pessoas e presta atenção às distâncias que percorrerão.",
+            "limit": "Não desconsiderar riscos físicos por motivação religiosa."
+          },
+          {
+            "verse": 4,
+            "observation": "Os discípulos perguntam onde encontrar alimento suficiente no deserto.",
+            "interpretation": "A pergunta evidencia a escassez percebida de recursos e sua dificuldade de imaginar uma solução.",
+            "limit": "Não condenar o planejamento realista."
+          },
+          {
+            "verse": 5,
+            "observation": "Jesus pergunta sobre os pães disponíveis e recebe a resposta de sete.",
+            "interpretation": "O Mestre inicia sua ação a partir dos recursos presentes sem impor uma oferta financeira.",
+            "limit": "Não atribuir poder mágico à quantidade."
+          },
+          {
+            "verse": 6,
+            "observation": "Jesus agradece, parte os pães e os entrega aos discípulos.",
+            "interpretation": "A iniciativa de Jesus envolve seus seguidores no serviço concreto à comunidade reunida.",
+            "limit": "Não converter o gesto em fórmula de multiplicação."
+          },
+          {
+            "verse": 7,
+            "observation": "Alguns peixes também recebem ação de graças e são distribuídos.",
+            "interpretation": "A provisão abrange os alimentos disponíveis e destaca a participação ordenada dos discípulos.",
+            "limit": "Não prometer multiplicação de qualquer recurso."
+          },
+          {
+            "verse": 8,
+            "observation": "A multidão come até a saciedade e sobram sete cestos.",
+            "interpretation": "A abundância narrada revela que a necessidade foi atendida naquele episódio da missão de Jesus.",
+            "limit": "Não generalizar o resultado para toda adversidade."
+          },
+          {
+            "verse": 9,
+            "observation": "O relato registra cerca de quatro mil homens e a despedida.",
+            "interpretation": "A referência numérica caracteriza este episódio de provisão e conclui a reunião.",
+            "limit": "Não inventar o total de mulheres e crianças."
+          },
+          {
+            "verse": 10,
+            "observation": "Jesus embarca com os discípulos rumo à região de Dalmanuta.",
+            "interpretation": "A mudança de lugar encerra a provisão e prepara o conflito narrado em seguida.",
+            "limit": "Não afirmar uma localização arqueológica definitiva."
+          },
+          {
+            "verse": 11,
+            "observation": "Fariseus chegam para interrogar Jesus e pedir um sinal celestial.",
+            "interpretation": "A exigência de comprovação contrasta com a provisão já narrada ao leitor do Evangelho.",
+            "limit": "Não generalizar a atitude a todos os judeus."
+          },
+          {
+            "verse": 12,
+            "observation": "Jesus suspira e recusa o sinal exigido naquela ocasião.",
+            "interpretation": "A resposta mostra que sua autoridade não se submete às condições impostas pelos interlocutores.",
+            "limit": "Não concluir que toda pergunta sincera seja incredulidade."
+          },
+          {
+            "verse": 13,
+            "observation": "Jesus deixa os interlocutores e atravessa o lago.",
+            "interpretation": "A retirada encerra a disputa sem que o sinal pedido seja concedido.",
+            "limit": "Não usar o episódio para justificar desprezo por alguém."
+          },
+          {
+            "verse": 14,
+            "observation": "Os discípulos partiram com apenas um pão no barco.",
+            "interpretation": "A falta de alimento torna-se o ponto de partida do equívoco interpretativo seguinte.",
+            "limit": "Não elogiar a falta de planejamento."
+          },
+          {
+            "verse": 15,
+            "observation": "Jesus adverte sobre o fermento dos fariseus e de Herodes.",
+            "interpretation": "A imagem sugere uma influência capaz de afetar a compreensão e a conduta dos discípulos.",
+            "limit": "Não atribuir ao grupo inteiro uma essência maligna."
+          },
+          {
+            "verse": 16,
+            "observation": "Os discípulos relacionam a advertência ao esquecimento dos pães.",
+            "interpretation": "Eles tomam a figura pelo problema material imediato e deixam de perceber seu sentido.",
+            "limit": "Não ridicularizar o processo de aprendizagem."
+          },
+          {
+            "verse": 17,
+            "observation": "Jesus questiona a discussão e o endurecimento do coração.",
+            "interpretation": "A repreensão convida seus seguidores a reconsiderar os sinais que já testemunharam.",
+            "limit": "Não usar a pergunta para humilhar aprendizes."
+          },
+          {
+            "verse": 18,
+            "observation": "Jesus menciona olhos, ouvidos e a ausência de recordação.",
+            "interpretation": "A linguagem figurada identifica a dificuldade de discernir, e não uma deficiência física.",
+            "limit": "Não equiparar deficiência sensorial a culpa."
+          },
+          {
+            "verse": 19,
+            "observation": "O Mestre recorda os cinco pães e os doze cestos.",
+            "interpretation": "A lembrança da primeira multiplicação oferece base concreta para corrigir a leitura dos discípulos.",
+            "limit": "Não extrair códigos secretos dos números."
+          },
+          {
+            "verse": 20,
+            "observation": "Jesus recorda a segunda multiplicação e os sete cestos.",
+            "interpretation": "A comparação dos episódios mostra que a preocupação com o pão não explica a advertência.",
+            "limit": "Não impor um simbolismo que o texto não fornece."
+          },
+          {
+            "verse": 21,
+            "observation": "Jesus encerra com a pergunta sobre a falta de entendimento.",
+            "interpretation": "A questão permanece aberta e antecipa a necessidade de aprofundar a percepção de sua identidade.",
+            "limit": "Não exigir compreensão instantânea de toda doutrina."
+          },
+          {
+            "verse": 22,
+            "observation": "Pessoas levam um homem cego até Jesus e pedem sua cura.",
+            "interpretation": "O gesto revela atenção à necessidade de alguém que é trazido à presença do Mestre.",
+            "limit": "Não presumir consentimento em intervenções modernas."
+          },
+          {
+            "verse": 23,
+            "observation": "Jesus leva o homem pela mão para fora da aldeia, aplica saliva aos olhos, põe as mãos sobre ele e pergunta se vê algo.",
+            "interpretation": "O relato descreve um cuidado individual e um procedimento específico nesta narrativa de cura.",
+            "limit": "Não reproduzir o procedimento nem dispensar atendimento médico."
+          },
+          {
+            "verse": 24,
+            "observation": "O homem relata visão parcial, comparando pessoas a árvores em movimento.",
+            "interpretation": "A descrição registra uma percepção ainda imprecisa antes da restauração completa da sua visão.",
+            "limit": "Não atribuir a visão parcial à falta de fé."
+          },
+          {
+            "verse": 25,
+            "observation": "Jesus toca novamente seus olhos e a visão se recupera plenamente.",
+            "interpretation": "A restauração em etapas manifesta sua autoridade sem estabelecer uma técnica universal de cura.",
+            "limit": "Não garantir cura imediata ou gradual a todos."
+          },
+          {
+            "verse": 26,
+            "observation": "Jesus manda o homem para casa sem passar pela aldeia.",
+            "interpretation": "A instrução limita sua circulação naquele momento, sem fornecer todos os motivos da ordem.",
+            "limit": "Não impor isolamento a pessoas curadas."
+          },
+          {
+            "verse": 27,
+            "observation": "A caminho das vilas de Cesareia de Filipe, Jesus pergunta o que dizem dele.",
+            "interpretation": "A questão prepara o contraste entre opiniões populares e o reconhecimento pessoal dos discípulos.",
+            "limit": "Não criar uma hierarquia de valor entre povos."
+          },
+          {
+            "verse": 28,
+            "observation": "Os discípulos relatam opiniões que associam Jesus a João, Elias ou profetas antigos.",
+            "interpretation": "As respostas mostram reconhecimento de uma atuação profética, mas ainda não identificam plenamente o Cristo.",
+            "limit": "Não atribuir essas opiniões a todos os ouvintes."
+          },
+          {
+            "verse": 29,
+            "observation": "À pergunta direta, Pedro responde confessando Jesus como Cristo.",
+            "interpretation": "O título messiânico identifica Jesus como o Ungido, cujo caminho será explicado nos versos seguintes.",
+            "limit": "Não reduzir a confissão a prestígio político."
+          },
+          {
+            "verse": 30,
+            "observation": "Jesus ordena aos discípulos que não divulguem essa confissão.",
+            "interpretation": "A ordem pertence à etapa narrativa que antecede o ensino sobre o sofrimento do Messias.",
+            "limit": "Não converter a ordem em proibição geral de testemunho."
+          },
+          {
+            "verse": 31,
+            "observation": "Jesus anuncia sofrimento, rejeição, morte e ressurreição após três dias.",
+            "interpretation": "A missão do Filho do Homem é esclarecida em termos que contrariam expectativas de vitória sem sofrimento.",
+            "limit": "Não responsabilizar todo um povo pela morte de Jesus."
+          },
+          {
+            "verse": 32,
+            "observation": "Pedro ouve o ensino aberto e chama Jesus à parte para repreendê-lo.",
+            "interpretation": "A reação evidencia a tensão entre sua confissão anterior e a resistência ao caminho da cruz.",
+            "limit": "Não presumir motivos além do que o relato apresenta."
+          },
+          {
+            "verse": 33,
+            "observation": "Jesus repreende Pedro diante dos discípulos e contrasta perspectivas humanas e divinas.",
+            "interpretation": "A severidade da resposta destaca que impedir a missão anunciada se opõe ao propósito de Deus.",
+            "limit": "Não usar a expressão para diagnosticar pessoas como possessas."
+          },
+          {
+            "verse": 34,
+            "observation": "Jesus chama povo e discípulos a renunciar interesses e tomar a cruz para segui-lo.",
+            "interpretation": "A convocação apresenta o seguimento como escolha voluntária de fidelidade acima dos interesses rivais.",
+            "limit": "Não justificar abuso, violência ou submissão coercitiva."
+          },
+          {
+            "verse": 35,
+            "observation": "Ele contrasta preservar a vida a qualquer custo com entregá-la por sua causa e pelo Evangelho.",
+            "interpretation": "O paradoxo aponta para a prioridade da fidelidade a Cristo sobre a autopreservação como valor absoluto.",
+            "limit": "Não incentivar autolesão ou a exposição deliberada a perigo."
+          },
+          {
+            "verse": 36,
+            "observation": "Jesus pergunta pelo proveito de ganhar o mundo e perder a alma.",
+            "interpretation": "A pergunta contrapõe a vantagem terrena à perda decisiva que torna o ganho insuficiente.",
+            "limit": "Não condenar trabalho ou recursos legítimos."
+          },
+          {
+            "verse": 37,
+            "observation": "Outra pergunta trata do que poderia ser dado em troca da alma.",
+            "interpretation": "A imagem destaca o valor da vida diante de Deus, que não pode ser compensada por bens acumulados.",
+            "limit": "Não sugerir que perdão ou salvação sejam compráveis."
+          },
+          {
+            "verse": 38,
+            "observation": "Jesus liga a vergonha da sua mensagem ao retorno do Filho do Homem em glória.",
+            "interpretation": "A perspectiva escatológica confere seriedade à resposta de cada ouvinte diante do Senhor.",
+            "limit": "Não usar o juízo para ameaçar ou manipular pessoas."
+          }
+        ]
+      }
+    }
+  }
+]
