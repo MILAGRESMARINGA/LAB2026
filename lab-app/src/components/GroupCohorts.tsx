@@ -1,8 +1,7 @@
 import {useId,useRef,useState} from "react";
-import {BookOpen,ClipboardList} from "lucide-react";
+import {ClipboardList} from "lucide-react";
 import {cohortParticipationLabel,listCohortRecords,type CohortListResult,type CohortRecord} from "../features/cohort-list";
 import type {WorkspaceGroup} from "../features/reading-community";
-import {percentage,type GroupDashboard} from "../features/group-dashboard";
 import {ManagedCohorts} from "./ManagedCohorts";
 
 const format=(value:number)=>value.toLocaleString("pt-BR");
@@ -72,28 +71,18 @@ function ContextualGuide({leader}:{leader:boolean}){
  </details>;
 }
 
-export function GroupCohorts({group,report}:{group:WorkspaceGroup;report?:GroupDashboard}){
+export function GroupCohorts({group}:{group:WorkspaceGroup}){
  const heading=useId();
  if(!group.is_member)return null;
  const leader=group.role==="Líder"||group.role==="Colíder";
- const week=report?.week??group.week;
  return <div className="group-cohorts">
   <section className="leader-section" aria-labelledby={heading}>
    <h2 id={heading}><ClipboardList size={20} aria-hidden="true"/> Turmas de leitura</h2>
-   <p>{leader?"Organize ciclos de leitura sem alterar o vínculo com o grupo nem a jornada pessoal.":"Solicite sua inscrição e acompanhe suas turmas sem alterar sua jornada pessoal."}</p>
-   <ManagedCohorts key={`manage-${group.id}`} groupId={group.id} leader={leader}/>
+   <p>{leader?"Crie um ciclo de leitura para este grupo.":"Veja seus ciclos e peça entrada em uma turma."}</p>
+   <ManagedCohorts key={`manage-${group.id}`} groupId={group.id} groupName={group.name} leader={leader}/>
    <details><summary>Registros de turmas anteriores</summary>
     <RecordedCohorts key={`records-${group.id}`} groupId={group.id}/>
    </details>
-  </section>
-  <section className="leader-section">
-   <h2><BookOpen size={20} aria-hidden="true"/> Acompanhamento do grupo</h2>
-   <dl className="leader-metrics group-cohort-metrics">
-    <div><dt>Pessoas no grupo</dt><dd>{format(report?.member_count??group.member_count)}</dd></div>
-    {week!==null&&<div><dt>Leitura em 7 dias</dt><dd>{percentage(week)}</dd></div>}
-    {report&&<><div><dt>Leitores ativos</dt><dd>{format(report.active)}</dd></div><div><dt>Inativos</dt><dd>{format(report.inactive)}</dd></div></>}
-   </dl>
-   <p className="group-cohort-caption">Indicadores do grupo, não das inscrições em turma.</p>
   </section>
   <ContextualGuide leader={leader}/>
  </div>;

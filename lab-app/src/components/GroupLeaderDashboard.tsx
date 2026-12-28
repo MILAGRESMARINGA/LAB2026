@@ -1,6 +1,6 @@
 import {DiscoverySettings,PeopleSearch} from "./GroupDiscovery";
 import {useEffect,useRef,useState,type FormEvent} from "react";
-import {BadgeCheck,BarChart3,ChevronLeft,ClipboardList,Download,Settings,Share2,TrendingUp,Users} from "lucide-react";
+import {BadgeCheck,BarChart3,ChevronLeft,ClipboardList,Download,Settings,Share2,TrendingUp,Trophy,Users} from "lucide-react";
 import {readingCommunity,type GroupRosterPerson,type WorkspaceGroup} from "../features/reading-community";
 import {
  filledGroupHierarchy,groupDate,groupHierarchyFields,groupStatus,groupTrend,percentage,renderGroupShareCard,
@@ -117,8 +117,8 @@ function ShareGroupCard({report,period}:{report:GroupDashboard;period:GroupTrend
 
 type Area="dashboard"|"participants"|"settings"|"cohorts";
 
-export function GroupLeaderDashboard({group,revision,onBack,onChanged,initialArea}:{
- group:WorkspaceGroup;revision:number;onBack:()=>void;onChanged:()=>void;initialArea?:Area;
+export function GroupLeaderDashboard({group,revision,onBack,onChanged,onOpenRanking,initialArea}:{
+ group:WorkspaceGroup;revision:number;onBack:()=>void;onChanged:()=>void;onOpenRanking?:()=>void;initialArea?:Area;
 }){
  const [area,setArea]=useState<Area>(initialArea??"participants");
  const [report,setReport]=useState<GroupDashboard>();
@@ -200,6 +200,7 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged,initialAre
    <h1 ref={heading} tabIndex={-1}>{report?.name??group.name}</h1>
    <GroupStatus official={report?.official??Boolean(group.official)} formed={(report?.member_count??group.member_count)>=3}/>
   </header>
+  {onOpenRanking&&<button type="button" className="community-back group-open-ranking" onClick={onOpenRanking}><Trophy size={18} aria-hidden="true"/>Ver classificação deste grupo</button>}
   {area!=="cohorts"&&<a className="community-back" href="/guia-do-lider" target="_blank" rel="noopener noreferrer">Guia da liderança</a>}
   <div className="group-area-nav" role="group" aria-label="Áreas do grupo">
    <button type="button" aria-pressed={area==="participants"} onClick={()=>select("participants")}><Users aria-hidden="true"/>Participantes</button>
@@ -207,7 +208,7 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged,initialAre
    {group.is_member&&<button type="button" aria-pressed={area==="cohorts"} onClick={()=>select("cohorts")}><ClipboardList aria-hidden="true"/>Turmas</button>}
   </div>
   {error&&<p role="alert">{error}</p>}{notice&&<p role="status">{notice}</p>}
-  {area==="cohorts"?<GroupCohorts key={group.id} group={group} report={report}/>:!report?error?<button type="button" onClick={()=>{setError("");reload(n=>n+1)}}>Tentar novamente</button>:<p role="status">Carregando grupo…</p>:<>
+  {area==="cohorts"?<GroupCohorts key={group.id} group={group}/>:!report?error?<button type="button" onClick={()=>{setError("");reload(n=>n+1)}}>Tentar novamente</button>:<p role="status">Carregando grupo…</p>:<>
    {area==="dashboard"&&<>
     <section className="leader-section">
      <h2>Leitura do grupo</h2>

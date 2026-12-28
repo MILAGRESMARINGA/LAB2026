@@ -1,6 +1,7 @@
 import {useCallback,useEffect,useId,useRef,useState,type FormEvent} from "react";
 import {CalendarDays,Check,Plus,RefreshCw,Users} from "lucide-react";
 import {closeManagedCohort,createManagedCohort,decideManagedCohort,listManagedCohorts,managementStatusLabels,requestManagedCohort,type ManagedCohort,type ManagementList} from "../features/cohort-management";
+import {GroupInviteActions} from "./GroupInviteActions";
 
 const formatDate=(day:string)=>day.split("-").reverse().join("/");
 const format=(n:number)=>n.toLocaleString("pt-BR");
@@ -11,7 +12,7 @@ function today(){
  return ["year","month","day"].map(k=>parts.find(p=>p.type===k)?.value??"").join("-");
 }
 
-export function ManagedCohorts({groupId,leader}:{groupId:string;leader:boolean}){
+export function ManagedCohorts({groupId,groupName,leader}:{groupId:string;groupName:string;leader:boolean}){
  const [result,setResult]=useState<ManagementList>();
  const [loading,setLoading]=useState(true),[busy,setBusy]=useState(false);
  const [creating,setCreating]=useState(false),[title,setTitle]=useState(""),[starts,setStarts]=useState("");
@@ -60,18 +61,23 @@ export function ManagedCohorts({groupId,leader}:{groupId:string;leader:boolean})
   return <article key={c.id} className="group-cohort-record managed-cohort-card" aria-label={c.title}>
    <button type="button" className="managed-cohort-open" aria-expanded={active?.id===c.id} onClick={()=>{setSelected(active?.id===c.id?null:c.id);setClosing(null)}}>
     <span><strong>{c.title}</strong><small>{statusLabels[c.status]} · Início {formatDate(c.starts_on)}</small></span>
-    <span><Users size={17} aria-hidden="true"/> {format(c.totals.approved)} <span className="managed-cohort-count-label">inscritos</span></span>
+    <span><Users size={17} aria-hidden="true"/> {format(c.totals.approved)} <span className="managed-cohort-count-label">{c.totals.approved===1?"inscrito":"inscritos"}</span></span>
    </button>
    {active?.id===c.id&&<>
     <dl className="leader-metrics group-cohort-metrics">
      <div><dt>Inscritos</dt><dd>{format(c.totals.approved)}</dd></div>
      <div><dt>Aguardando aprovação</dt><dd>{format(c.totals.pending)}</dd></div>
     </dl>
-    {c.mine?<p><strong>Sua inscrição:</strong> {managementStatusLabels[c.mine.status]}</p>:c.status!=="closed"&&
+    {c.mine?<p className="managed-cohort-own-status"><strong>Você:</strong> {managementStatusLabels[c.mine.status]}</p>:c.status!=="closed"&&
      <button type="button" className="cup-primary" disabled={!ready||busy} onClick={()=>void perform(async()=>{
       const request=await requestManagedCohort(c.id);
       return managementStatusLabels[request.status]+".";
      })}>Solicitar inscrição na turma</button>}
+    {leader&&c.status!=="closed"&&<div className="managed-cohort-invite">
+     <strong>Convidar participantes</strong>
+     <p>O link abre o convite para o grupo. Depois da aprovação no grupo, a pessoa poderá pedir entrada nesta turma.</p>
+     <GroupInviteActions group={groupId} name={groupName} context={c.title}/>
+    </div>}
     {leader&&c.requests&&<section aria-label="Pedidos de inscrição">
      <h3>Participantes da turma</h3>
      {c.requests.length===0?<p>Nenhum pedido recebido ainda.</p>:<ul className="managed-cohort-roster">
@@ -99,7 +105,7 @@ export function ManagedCohorts({groupId,leader}:{groupId:string;leader:boolean})
   {creating&&leader&&<form className="managed-cohort-form" onSubmit={create}>
    <label htmlFor={titleId}>Nome da turma</label><input id={titleId} value={title} onChange={e=>setTitle(e.target.value)} required minLength={2} maxLength={100} disabled={busy}/>
    <label htmlFor={dateId}><CalendarDays size={16} aria-hidden="true"/> Data de início</label><input id={dateId} type="date" value={starts} onChange={e=>setStarts(e.target.value)} min={today()} required disabled={busy}/>
-   <p>A turma é registrada no grupo. Os participantes pedem inscrição e a liderança aprova; o motor competitivo não é ativado por esta ação.</p>
+   <p>Você será inscrito automaticamente como líder. As demais pessoas entram por convite e aguardam aprovação da liderança.</p>
    <div className="community-actions"><button type="submit" className="cup-primary" disabled={!ready||busy||title.trim().length<2||!starts}>Criar turma</button><button type="button" disabled={busy} onClick={()=>{setCreating(false);setError("")}}>Cancelar</button></div>
   </form>}
   {notice&&<p role="status" className="community-success">{notice}</p>}

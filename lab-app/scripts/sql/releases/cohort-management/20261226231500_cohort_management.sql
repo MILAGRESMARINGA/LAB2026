@@ -223,6 +223,7 @@ returns jsonb language plpgsql security definer set search_path='' as $fn$
 declare
  normalized text:=btrim(coalesce(p_title,''));
  item lab_cup.reading_cohorts%rowtype;
+ moment timestamptz;
 begin
  perform lab_cup.cohort_management_require(p_gc_id,true);
  if char_length(normalized) not between 2 and 100 or normalized~'[[:cntrl:]]' or
@@ -238,6 +239,11 @@ begin
   if item.title<>normalized or item.starts_on<>p_starts_on then
    raise exception using errcode='22023',message='Esta ação já foi registrada com outros dados.';
   end if;
+  moment:=clock_timestamp();
+  insert into lab_cup.reading_cohort_admissions(cohort_id,reader_id,status,requested_at,status_at,decided_at,decided_by)
+   values(item.id,auth.uid(),'approved',moment,moment,moment,auth.uid())
+   on conflict(cohort_id,reader_id) do update set status='approved',status_at=greatest(statement_timestamp(),lab_cup.reading_cohort_admissions.status_at),
+    decided_at=greatest(statement_timestamp(),lab_cup.reading_cohort_admissions.status_at),decided_by=auth.uid();
   return lab_cup.cohort_management_record(item.id,auth.uid());
  end if;
  if p_starts_on<(statement_timestamp() at time zone 'America/Sao_Paulo')::date then
@@ -246,6 +252,9 @@ begin
  insert into lab_cup.reading_cohorts(gc_id,title,created_by,management_mode,starts_on,management_request_id)
  values(p_gc_id,normalized,auth.uid(),'administrative',p_starts_on,p_request_id)
  returning * into item;
+ moment:=clock_timestamp();
+ insert into lab_cup.reading_cohort_admissions(cohort_id,reader_id,status,requested_at,status_at,decided_at,decided_by)
+  values(item.id,auth.uid(),'approved',moment,moment,moment,auth.uid());
  return lab_cup.cohort_management_record(item.id,auth.uid());
 end;
 $fn$;

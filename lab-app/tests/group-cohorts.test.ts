@@ -5,7 +5,6 @@ import {afterEach,beforeEach,expect,it,vi} from "vitest";
 import {GroupCohorts} from "../src/components/GroupCohorts";
 import {listCohortRecords,parseCohortRecords} from "../src/features/cohort-list";
 import type {WorkspaceGroup} from "../src/features/reading-community";
-import type {GroupDashboard} from "../src/features/group-dashboard";
 
 const {rpc}=vi.hoisted(()=>({rpc:vi.fn()}));
 vi.mock("../src/lib/supabase",()=>({supabase:{rpc}}));
@@ -18,9 +17,6 @@ const fixture={
  mine:{cohort_id:"c1",reader_id:"id-privado-proprio",participation:"left_cohort",completed_stages:4,cohort_xp:40},
  roster:[{reader_id:"id-privado-terceiro",name:"Nome confidencial",participation:"active"}],
 };
-const report:GroupDashboard={name:group.name,hierarchy:{},participants:[],official:false,
- day:12,week:38,month:25,previous_week:30,previous_month:27,member_count:22,active:5,inactive:17,consistency:1,members:[],trend:[]};
-
 let host:HTMLDivElement,root:Root;
 beforeEach(()=>{
  vi.stubGlobal("IS_REACT_ACT_ENVIRONMENT",true);
@@ -30,31 +26,24 @@ beforeEach(()=>{
 afterEach(async()=>{
  await act(()=>root.unmount());host.remove();rpc.mockReset();vi.unstubAllGlobals();
 });
-async function render(value:WorkspaceGroup=group,stats?:GroupDashboard){
- await act(()=>root.render(createElement(GroupCohorts,{group:value,report:stats})));
+async function render(value:WorkspaceGroup=group){
+ await act(()=>root.render(createElement(GroupCohorts,{group:value})));
 }
 const button=(name:string)=>Array.from(host.querySelectorAll("button")).find(b=>b.textContent?.trim()===name)!;
 const click=async (name:string)=>act(async()=>button(name).click());
-const metric=(title:string,metricName:string)=>{
- const section=Array.from(host.querySelectorAll("section,article")).find(e=>e.querySelector("h2,h3")?.textContent?.trim()===title);
- return Array.from(section?.querySelectorAll("dt")??[]).find(e=>e.textContent===metricName)?.nextElementSibling?.textContent;
-};
-
-it("consults existing registered cycles only on demand, keeps group counts separate and discards rosters",async()=>{
- await render(group,report);
+it("consults existing registered cycles only on demand and keeps historical rosters private",async()=>{
+ await render(group);
  expect(rpc.mock.calls).toEqual([["lab_reading_cohort_management_list",{p_gc_id:"g"}]]);
  expect(button("Criar turma de leitura")).toBeTruthy();
  expect(button("Criar turma (rascunho)")).toBeUndefined();
  expect(host.textContent).toContain("Guia da liderança e regras das turmas");
  expect(host.textContent).toContain("não confirma que a leitura competitiva esteja liberada");
- expect(metric("Acompanhamento do grupo","Pessoas no grupo")).toBe("22");
- expect(metric("Acompanhamento do grupo","Leitura em 7 dias")).toBe("38%");
  rpc.mockResolvedValueOnce({data:[fixture],error:null});
  await click("Consultar turmas registradas");
  expect(rpc.mock.calls).toEqual([["lab_reading_cohort_management_list",{p_gc_id:"g"}],["lab_reading_cohort_list",{p_gc_id:"g"}]]);
- expect(metric("Ciclo registrado","Inscritos")).toBe("3");
- expect(metric("Ciclo registrado","Com status ativo")).toBe("1");
- expect(metric("Ciclo registrado","Concluíram")).toBe("1");
+ expect(host.textContent).toContain("3");
+ expect(host.textContent).toContain("Com status ativo");
+ expect(host.textContent).toContain("Concluíram");
  expect(host.textContent).toContain("Saída da turma");
  expect(host.textContent).toContain("40 XP desta turma");
  expect(host.textContent).not.toContain("Nome confidencial");

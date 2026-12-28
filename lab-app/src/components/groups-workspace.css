@@ -134,8 +134,7 @@
  .game-app .group-cohorts h2 {font-size:1.2rem}
 }
 
-/* Management actions remain in the existing group screen. */
-.groups-workspace .group-cohort-shortcut {display:flex;width:100%;justify-content:space-between;align-items:center;min-height:44px;padding:8px 12px;margin-block:3px;color:var(--accent);font-weight:750}
+/* Keep the cohort screen focused; each cycle opens only when selected. */
 .managed-cohorts,.managed-cohort-form,.managed-cohort-roster {display:grid;gap:10px;min-width:0}
 .managed-cohort-form {padding:12px;border:1px solid var(--edge);border-radius:12px}
 .managed-cohort-form label {display:flex;align-items:center;gap:6px;font-weight:650}
@@ -148,4 +147,11 @@
 .managed-cohort-roster {margin:0;padding:0;list-style:none}
 .managed-cohort-roster li {padding:10px;border:1px solid var(--edge);border-radius:12px;min-width:0;overflow-wrap:anywhere}
 .managed-cohort-confirm {padding:12px;border-radius:12px;border:1px solid var(--edge);background:var(--surface)}
+.managed-cohort-own-status {padding:10px 12px;border-radius:12px;background:var(--surface);margin:0}
+.managed-cohort-invite {display:grid;gap:6px;padding:12px;border:1px solid var(--edge);border-radius:12px;background:var(--surface)}
+.managed-cohort-invite p {margin:0;color:var(--subtle);font-size:.88rem;line-height:1.45}
+.managed-cohort-invite .group-invite-actions {display:grid;gap:8px}
+.managed-cohort-card>section {display:grid;gap:8px}
+.groups-workspace .group-open-ranking {display:inline-flex;align-items:center;gap:8px;margin-block:8px;color:var(--accent);font-weight:750}
+.groups-workspace .group-reader-detail>summary {font-weight:700;padding:12px}
 @media(max-width:370px){.managed-cohort-count-label{display:none}}

@@ -21,7 +21,7 @@ beforeEach(()=>{
 });
 afterEach(async()=>{await act(()=>root.unmount());host.remove();rpc.mockReset();vi.unstubAllGlobals()});
 const answer=(data:unknown)=>({data,error:null});
-async function render(leader:boolean){await act(async()=>root.render(createElement(ManagedCohorts,{groupId:"gc",leader})))}
+async function render(leader:boolean){await act(async()=>root.render(createElement(ManagedCohorts,{groupId:"gc",groupName:"Grupo de teste",leader})))}
 const button=(name:string)=>[...host.querySelectorAll("button")].find(b=>b.textContent?.trim()===name)!;
 async function click(name:string){const b=button(name);expect(b,name).toBeTruthy();await act(async()=>b.click())}
 async function value(input:HTMLInputElement,text:string){
