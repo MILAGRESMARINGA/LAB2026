@@ -126,7 +126,7 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged,initialAre
  const [name,setName]=useState(group.name);
  const [hierarchy,setHierarchy]=useState<GroupHierarchy>({});
  const [recipient,setRecipient]=useState("");
- const [coleader,setColeaderChoice]=useState("");
+ const [coleaders,setColeaders]=useState<string[]>([]);
  const [busy,setBusy]=useState(false);
  const [notice,setNotice]=useState("");
  const [error,setError]=useState("");
@@ -147,7 +147,7 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged,initialAre
   setArea(next);setNotice("");setError("");
   if(next==="settings"){
    setName(report?.name??group.name);setHierarchy(report?.hierarchy??{});setRecipient("");
-   setColeaderChoice(report?.members.find(reader=>reader.role==="Colíder")?.id??"");
+   setColeaders(report?.members.filter(reader=>reader.role==="Colíder").map(reader=>reader.id)??[]);
   }
  }
 
@@ -268,11 +268,12 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged,initialAre
     </details>
     {leader&&<>
      <details><summary>Co-liderança</summary>
-      <label>Colíder <select value={coleader} onChange={e=>setColeaderChoice(e.target.value)}>
-       <option value="">Sem colíder</option>
-       {report.members.filter(reader=>reader.role!=="Líder").map(reader=><option key={reader.id} value={reader.id}>{reader.name}</option>)}
-      </select></label>
-      <button type="button" disabled={busy} onClick={()=>void update("set_group_coleader",{reader:coleader||null},"Co-liderança atualizada.")}>Salvar colíder</button>
+      <p>O criador do grupo continua como líder. Marque quantas pessoas deste grupo poderão atuar como colíderes.</p>
+      {report.members.filter(reader=>reader.role!=="Líder").length?report.members.filter(reader=>reader.role!=="Líder").map(reader=><label key={reader.id}>
+       <input type="checkbox" checked={coleaders.includes(reader.id)} disabled={busy} onChange={event=>setColeaders(current=>
+        event.target.checked?[...new Set([...current,reader.id])]:current.filter(id=>id!==reader.id))}/>{" "}{reader.name}
+      </label>):<p>Convide pessoas para o grupo antes de definir colíderes.</p>}
+      <button type="button" disabled={busy} onClick={()=>void update("set_group_coleaders",{readers:coleaders},"Co-liderança atualizada.")}>Salvar colíderes</button>
      </details>
      <details><summary>Transferir liderança</summary>
       <label>Novo líder <select value={recipient} onChange={e=>setRecipient(e.target.value)}>
