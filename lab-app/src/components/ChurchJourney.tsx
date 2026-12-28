@@ -7,8 +7,9 @@ import "./access-page.css";
 
 type ChurchHit={id:string;name:string;city:string;state?:string;neighborhood?:string};
 type RegistryPlace={city:string;state?:string};
-type RegistryChurch=RegistryPlace&{trade:string;legal:string};
+type RegistryChurch=RegistryPlace&{trade:string;legal:string;cep:string;street:string;number:string;district:string};
 type RegistryLink={church:string};
+type RegistryDetails=RegistryChurch&{cnpj:string;cep:string;street:string;number:string;district:string};
 const clean=(value:string)=>value.trim().replace(/\s+/g," ");
 const keyOf=(value:string)=>clean(value).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function matchingCity(hits:ChurchHit[],city:string,state?:string){
@@ -35,6 +36,7 @@ export function ChurchJourney({onClose,onChanged,onSkip=onClose,onSupport,initia
  const [name,setName]=useState(""),[city,setCity]=useState("");
  const [cnpj,setCnpj]=useState(""),[cep,setCep]=useState("");
  const [registryReady,setRegistryReady]=useState(false);
+ const [registryDetails,setRegistryDetails]=useState<RegistryDetails>();
  const [advanced,setAdvanced]=useState(false);
  const [results,setResults]=useState<ChurchHit[]>();
  const [selected,select]=useState<ChurchHit>();
@@ -49,7 +51,7 @@ export function ChurchJourney({onClose,onChanged,onSkip=onClose,onSupport,initia
   try{await job()}catch(e){setError(message(e))}
   finally{inflight.current=false;setBusy(false)}
  }
- function clearResults(){setResults(undefined);select(undefined);setError("")}
+ function clearResults(){setResults(undefined);select(undefined);setRegistryReady(false);setRegistryDetails(undefined);setError("")}
  async function find(churchName:string,churchCity:string,state?:string){
   setResults(undefined);select(undefined);
   const hits=await cup<ChurchHit[]>("church_find",{name:directoryTerm(churchName,churchCity)});
@@ -90,7 +92,7 @@ export function ChurchJourney({onClose,onChanged,onSkip=onClose,onSupport,initia
      <button type="submit" className="access-primary" disabled={busy||!searchReady}>{busy?"Consultando…":"Buscar igreja"}</button>
     </form>
     {results&&<div className="access-form" aria-label="Resultado da busca de igrejas">
-     {!results.length?<><p role="status">Não encontramos sua igreja no LABGAME. Não foi criado nenhum cadastro.</p>
+     {!results.length?<><p role="status">{registryDetails?"Encontramos os dados deste CNPJ, mas a igreja ainda não está cadastrada no LABGAME. Confira os dados abaixo para continuar.":"Não encontramos sua igreja no LABGAME. Não foi criado nenhum cadastro."}</p>
       {onSupport&&<button type="button" className="access-secondary" onClick={onSupport}>Falar com o suporte</button>}</>:
       results.map(hit=><article key={hit.id}><button type="button" className="access-secondary" onClick={()=>{select(hit);setError("")}}>
        <strong>{hit.name}</strong><br/>{location(hit)}</button></article>)}
@@ -103,12 +105,13 @@ export function ChurchJourney({onClose,onChanged,onSkip=onClose,onSupport,initia
       <p>Consulte o CNPJ para conferir os dados oficiais. Depois, você pode cadastrar e vincular a igreja ao seu perfil. O CEP apenas preenche a cidade.</p>
       <div className="access-fields">
        <label className="access-field">CNPJ<input value={cnpj} disabled={busy} autoCapitalize="characters" maxLength={18}
-        onChange={e=>{setCnpj(e.target.value.toUpperCase().replace(/[^A-Z0-9]/g,"").slice(0,14));setRegistryReady(false)}}/></label>
+        onChange={e=>{setCnpj(e.target.value.toUpperCase().replace(/[^A-Z0-9]/g,"").slice(0,14));setRegistryReady(false);setRegistryDetails(undefined)}}/></label>
        <button type="button" className="access-secondary" disabled={busy||cnpj.length!==14} onClick={()=>void run(async()=>{
         const match=await lookup<RegistryChurch>("cnpj",cnpj);
-        setRegistryReady(true);
         const fullName=clean(match.trade||match.legal||""),locality=clean(match.city||"");
         if(fullName.length<2||locality.length<2)throw Error("O CNPJ não retornou nome e cidade para a busca.");
+        setRegistryDetails({...match,cnpj,cep:clean(match.cep||""),street:clean(match.street||""),number:clean(match.number||""),district:clean(match.district||"")});
+        setRegistryReady(true);
         setName(fullName);setCity(locality);await find(fullName,locality,match.state);
         const legal=clean(match.legal||"");
         if(legal.length>=2&&keyOf(legal)!==keyOf(fullName)){
@@ -117,7 +120,8 @@ export function ChurchJourney({onClose,onChanged,onSkip=onClose,onSupport,initia
          const found=matchingCity(alt,locality,match.state);
          setResults(current=>Array.from(new Map([...(current??[]),...found].map(hit=>[hit.id,hit])).values()));
         }
-       })}>Consultar CNPJ</button>
+       })}>Buscar igreja pelo CNPJ</button>
+       {registryDetails&&<p role="status"><strong>{registryDetails.trade||registryDetails.legal}</strong><br/>{registryDetails.legal}{registryDetails.district?` · ${registryDetails.district}`:""}<br/>{registryDetails.city} · {registryDetails.state}{registryDetails.cep?` · CEP ${registryDetails.cep}`:""}{registryDetails.street?` · ${registryDetails.street}${registryDetails.number?`, ${registryDetails.number}`:""}`:""}</p>}
        {registryReady&&cnpj.length===14&&<button type="button" className="access-primary" disabled={busy} onClick={()=>void run(async()=>{
         const result=await readingCommunity<RegistryLink>("registry_link",{key:cnpj});
         setLinkedChurch(result.church||name);onChanged();
