@@ -101,11 +101,7 @@ it("mostra cada grupo uma vez e libera convites, pedidos e configurações só d
  });
  await act(async()=>root.render(createElement(ReadingGroups,workspaceProps)));
  expect(element.querySelectorAll('ul[aria-label="Meus grupos"]>li')).toHaveLength(2);
- expect(element.querySelectorAll(".group-cohort-shortcut")).toHaveLength(2);
- await act(async()=>element.querySelector<HTMLButtonElement>(".group-cohort-shortcut")?.click());
- expect(element.querySelector('button[aria-pressed="true"]')?.textContent).toBe("Turmas");
- await click("Voltar aos grupos");
- expect(element.textContent).not.toContain("Convidar");
+ expect(element.querySelectorAll(".group-cohort-shortcut")).toHaveLength(0);
  await act(async()=>element.querySelector<HTMLButtonElement>('button[aria-label="GC um"]')?.click());
  expect(rpc).toHaveBeenCalledWith("group_report",{group:"lead"});
  await click("Participantes");
@@ -171,11 +167,14 @@ it("mostra leitura, pontuação e saída discreta para participante, sem gestão
  const reader={id:"member",name:"Família",kind:"family",role:"Participante",can_invite:false,
   is_member:true,member_count:3,formed:true,week:null};
  rpc.mockImplementation(async action=>action==="discover_inbox"?[]:action==="group_roster"?
-  [{id:"reader",name:"Lia Costa",role:"Participante",read_today:true,days:3,mine:true,lives:2,xp:120}]:
+  [{id:"reader",name:"Lia Costa",role:"Participante",read_today:true,days:3,mine:true,lives:2,xp:120}]:action==="performance_group_board"?
+  {name:"Família",total:0,entries:[]}:
   {church:null,groups:[reader]});
  await act(async()=>root.render(createElement(ReadingGroups,workspaceProps)));
  expect(element.textContent).not.toContain("120 XP");
  await act(async()=>element.querySelector<HTMLButtonElement>('button[aria-label="Família"]')?.click());
+ expect(element.textContent).toContain("Ainda não há leitores classificados neste grupo.");
+ await act(async()=>element.querySelector<HTMLDetailsElement>(".group-reader-detail")!.open=true);
  expect(element.textContent).toContain("Lia Costa");
  expect(element.textContent).toContain("120 XP · 2 vidas");
  expect(element.textContent).toContain("Leu hoje");
