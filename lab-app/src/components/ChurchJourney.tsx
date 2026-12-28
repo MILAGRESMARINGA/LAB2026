@@ -1,12 +1,14 @@
 import {useRef,useState} from "react";
 import {supabase} from "../lib/supabase";
 import {cup} from "../features/cup";
+import {readingCommunity} from "../features/reading-community";
 import {message} from "./GroupDiscovery";
 import "./access-page.css";
 
 type ChurchHit={id:string;name:string;city:string;state?:string;neighborhood?:string};
 type RegistryPlace={city:string;state?:string};
 type RegistryChurch=RegistryPlace&{trade:string;legal:string};
+type RegistryLink={church:string};
 const clean=(value:string)=>value.trim().replace(/\s+/g," ");
 const keyOf=(value:string)=>clean(value).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function matchingCity(hits:ChurchHit[],city:string,state?:string){
@@ -32,10 +34,12 @@ export function ChurchJourney({onClose,onChanged,onSkip=onClose,onSupport,initia
 }){
  const [name,setName]=useState(""),[city,setCity]=useState("");
  const [cnpj,setCnpj]=useState(""),[cep,setCep]=useState("");
+ const [registryReady,setRegistryReady]=useState(false);
  const [advanced,setAdvanced]=useState(false);
  const [results,setResults]=useState<ChurchHit[]>();
  const [selected,select]=useState<ChurchHit>();
  const [pending,setPending]=useState<ChurchHit>();
+ const [linkedChurch,setLinkedChurch]=useState("");
  const [label,setLabel]=useState(initialName);
  const [busy,setBusy]=useState(false),[error,setError]=useState("");
  const inflight=useRef(false);
@@ -58,11 +62,15 @@ export function ChurchJourney({onClose,onChanged,onSkip=onClose,onSupport,initia
   <header className="access-top"><button type="button" className="access-back" aria-label="Voltar" disabled={busy}
    onClick={selected&&!pending?()=>{select(undefined);setError("")}:onClose}>←</button><span className="access-wordmark">Minha igreja</span></header>
   <div className="access-content group-create-content">
-   <h1 id="church-discovery-title">{pending?"Pedido enviado":selected?"Confirmar pedido":"Encontre sua igreja"}</h1>
-   {pending?<div className="access-form">
+   <h1 id="church-discovery-title">{linkedChurch?"Igreja vinculada":pending?"Pedido enviado":selected?"Confirmar pedido":"Encontre sua igreja"}</h1>
+   {linkedChurch?<div className="access-form">
+    <p role="status"><strong>{linkedChurch}</strong> foi cadastrada e vinculada ao seu perfil. Agora você pode criar ou entrar em um grupo dessa igreja.</p>
+    <button type="button" className="access-primary" onClick={onSkip}>Continuar</button>
+   </div>:null}
+   {!linkedChurch&&pending?<div className="access-form">
     <p role="status">Seu pedido para {pending.name} está aguardando aprovação da liderança. Você já pode continuar sua leitura.</p>
     <button type="button" className="access-primary" onClick={onSkip}>Continuar lendo</button>
-   </div>:selected?<form className="access-form" onSubmit={e=>{
+   </div>:!linkedChurch&&selected?<form className="access-form" onSubmit={e=>{
     e.preventDefault();if(!validLabel)return;
     void run(async()=>{await cup("church_request",{target:selected.id,label:clean(label)});setPending(selected);onChanged()});
    }}>
@@ -72,7 +80,7 @@ export function ChurchJourney({onClose,onChanged,onSkip=onClose,onSupport,initia
      onChange={e=>setLabel(e.target.value)}/></label>
     <button type="submit" className="access-primary" disabled={busy||!validLabel}>{busy?"Enviando…":"Solicitar vínculo"}</button>
     <button type="button" className="access-secondary" disabled={busy} onClick={()=>{select(undefined);setError("")}}>Escolher outra igreja</button>
-   </form>:<>
+   </form>:!linkedChurch?<>
     <p>Busque pelo nome e pela cidade. Vincular uma igreja é opcional.</p>
     <form className="access-form" onSubmit={e=>{e.preventDefault();if(searchReady)void run(()=>find(name,city))}}>
      <label className="access-field">Nome da igreja<input value={name} disabled={busy} maxLength={100} required
@@ -92,12 +100,13 @@ export function ChurchJourney({onClose,onChanged,onSkip=onClose,onSupport,initia
       {advanced?"Ocultar busca por código":"Tenho o CNPJ ou CEP (opcional)"}
      </button>
      <div id="church-alternate-lookups" hidden={!advanced}>
-      <p>O CNPJ ajuda a identificar o nome cadastrado. O CEP preenche a cidade, sem registrar ou vincular uma igreja.</p>
+      <p>Consulte o CNPJ para conferir os dados oficiais. Depois, você pode cadastrar e vincular a igreja ao seu perfil. O CEP apenas preenche a cidade.</p>
       <div className="access-fields">
        <label className="access-field">CNPJ<input value={cnpj} disabled={busy} autoCapitalize="characters" maxLength={18}
-        onChange={e=>setCnpj(e.target.value.toUpperCase().replace(/[^A-Z0-9]/g,"").slice(0,14))}/></label>
+        onChange={e=>{setCnpj(e.target.value.toUpperCase().replace(/[^A-Z0-9]/g,"").slice(0,14));setRegistryReady(false)}}/></label>
        <button type="button" className="access-secondary" disabled={busy||cnpj.length!==14} onClick={()=>void run(async()=>{
         const match=await lookup<RegistryChurch>("cnpj",cnpj);
+        setRegistryReady(true);
         const fullName=clean(match.trade||match.legal||""),locality=clean(match.city||"");
         if(fullName.length<2||locality.length<2)throw Error("O CNPJ não retornou nome e cidade para a busca.");
         setName(fullName);setCity(locality);await find(fullName,locality,match.state);
@@ -109,6 +118,10 @@ export function ChurchJourney({onClose,onChanged,onSkip=onClose,onSupport,initia
          setResults(current=>Array.from(new Map([...(current??[]),...found].map(hit=>[hit.id,hit])).values()));
         }
        })}>Consultar CNPJ</button>
+       {registryReady&&cnpj.length===14&&<button type="button" className="access-primary" disabled={busy} onClick={()=>void run(async()=>{
+        const result=await readingCommunity<RegistryLink>("registry_link",{key:cnpj});
+        setLinkedChurch(result.church||name);onChanged();
+       })}>{busy?"Cadastrando…":"Cadastrar e vincular igreja"}</button>}
        <label className="access-field">CEP<input value={cep} disabled={busy} inputMode="numeric"
         onChange={e=>setCep(e.target.value.replace(/\D/g,"").slice(0,8))}/></label>
        <button type="button" className="access-secondary" disabled={busy||cep.length!==8} onClick={()=>void run(async()=>{
@@ -120,9 +133,9 @@ export function ChurchJourney({onClose,onChanged,onSkip=onClose,onSupport,initia
       </div>
      </div>
     </div>
-   </>}
+   </>:null}
    {error&&<p role="alert">{error}</p>}
-   {!pending&&<button type="button" className="access-secondary" disabled={busy} onClick={onSkip}>Continuar sem vincular igreja</button>}
+   {!pending&&!linkedChurch&&<button type="button" className="access-secondary" disabled={busy} onClick={onSkip}>Continuar sem vincular igreja</button>}
   </div>
  </section>;
 }
