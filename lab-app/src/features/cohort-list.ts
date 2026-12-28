@@ -31,6 +31,8 @@ export function parseCohortRecords(value:unknown,groupId:string):CohortRecord[]|
  const records:CohortRecord[]=[];
  const seen=new Set<string>();
  for(const row of value){
+  // New administrative cycles are displayed by the management endpoint.
+  if(object(row)&&row.management_mode==="administrative"){if(row.gc_id!==groupId)return null;continue}
   if(!object(row)||row.gc_id!==groupId||row.plan_id!=="historica-2027-v1"||typeof row.id!=="string"||!row.id||seen.has(row.id)||
    typeof row.title!=="string"||!row.title.trim()||!timestamp(row.opened_at)||
    !(row.closed_at===null||timestamp(row.closed_at))||

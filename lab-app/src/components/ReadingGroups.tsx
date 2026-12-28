@@ -252,10 +252,11 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingG
  const [search,showSearch]=useState(false);
  const [creating,showCreation]=useState(false);
  const [selected,setSelected]=useState<string>();
- useEffect(()=>{if(openingGroup){setSelected(openingGroup);onOpened?.()}},[openingGroup,onOpened]);
+ const [cohortOpen,setCohortOpen]=useState(false);
+ useEffect(()=>{if(openingGroup){setCohortOpen(false);setSelected(openingGroup);onOpened?.()}},[openingGroup,onOpened]);
  const group=home?.groups.find(item=>item.id===selected);
- const back=()=>{setSelected(undefined);setError("");window.scrollTo(0,0)};
- const openGroup=(id:string)=>{showCreation(false);setSelected(id);window.scrollTo(0,0)};
+ const back=()=>{setSelected(undefined);setCohortOpen(false);setError("");window.scrollTo(0,0)};
+ const openGroup=(id:string,cohorts=false)=>{showCreation(false);setCohortOpen(cohorts);setSelected(id);window.scrollTo(0,0)};
 
  useEffect(()=>{
   let live=true;
@@ -275,7 +276,7 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingG
  if(churchFlow)return <ChurchJourney onChanged={onChanged} onClose={()=>{setChurchFlow(false);showCreation(false)}} onSkip={()=>{setChurchFlow(false);showCreation(false);onRead()}}/>;
  if(creating&&home)return <CreateReadingGroup onLink={()=>setChurchFlow(true)} church={home.church} onCreated={onChanged} onOpen={openGroup} onBack={()=>showCreation(false)}/>;
  if(selected&&!group&&!error)return <p className="groups-workspace" role="status">Abrindo grupo…</p>;
- if(group?.can_invite)return <GroupLeaderDashboard key={group.id} group={group} revision={revision} onBack={back} onChanged={onChanged}/>;
+ if(group?.can_invite)return <GroupLeaderDashboard key={group.id} group={group} revision={revision} initialArea={cohortOpen?"cohorts":"participants"} onBack={back} onChanged={onChanged}/>;
  if(group)return <section className="cup reading-community groups-workspace">
   <button type="button" className="community-back" onClick={back}><ChevronLeft aria-hidden="true"/>Voltar aos grupos</button>
   <header className="group-detail-header">
@@ -284,7 +285,7 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingG
    <GroupStatus official={Boolean(group.official)} formed={group.formed}/>
   </header>
   <button type="button" className="cup-primary" onClick={onRead}><BookOpen aria-hidden="true"/>Ir para a leitura</button>
-  {group.is_member&&<details className="group-cohort-participant">
+  {group.is_member&&<details className="group-cohort-participant" open={cohortOpen} onToggle={e=>setCohortOpen(e.currentTarget.open)}>
    <summary>Turmas e acompanhamento do grupo</summary>
    <GroupCohorts key={group.id} group={group}/>
   </details>}
@@ -321,6 +322,7 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingG
      </span>
      <ChevronRight size={18} aria-hidden="true"/>
     </button>
+    {item.is_member&&<button type="button" className="community-back group-cohort-shortcut" onClick={()=>openGroup(item.id,true)}>Turmas de leitura<span className="sr-only"> · {item.name}</span><ChevronRight size={17} aria-hidden="true"/></button>}
    </li>)}
   </ul>}
  </section>;

@@ -117,10 +117,10 @@ function ShareGroupCard({report,period}:{report:GroupDashboard;period:GroupTrend
 
 type Area="dashboard"|"participants"|"settings"|"cohorts";
 
-export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
- group:WorkspaceGroup;revision:number;onBack:()=>void;onChanged:()=>void;
+export function GroupLeaderDashboard({group,revision,onBack,onChanged,initialArea}:{
+ group:WorkspaceGroup;revision:number;onBack:()=>void;onChanged:()=>void;initialArea?:Area;
 }){
- const [area,setArea]=useState<Area>("participants");
+ const [area,setArea]=useState<Area>(initialArea??"participants");
  const [report,setReport]=useState<GroupDashboard>();
  const [period,setPeriod]=useState<GroupTrendPeriod>("week");
  const [name,setName]=useState(group.name);
@@ -193,97 +193,5 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
  return <section className="cup reading-community leader-dashboard groups-workspace" aria-label="Painel do L√≠der">
   <div className="group-detail-top">
    <button type="button" className="community-back" onClick={onBack}><ChevronLeft aria-hidden="true"/>Voltar aos grupos</button>
-   <button type="button" className="group-icon-button" aria-pressed={area==="settings"} aria-label="Configura√ß√µes" title="Configura√ß√µes"
-    onClick={()=>select("settings")}><Settings aria-hidden="true"/></button>
-  </div>
-  <header className="group-detail-header">
-   <h1 ref={heading} tabIndex={-1}>{report?.name??group.name}</h1>
-   <GroupStatus official={report?.official??Boolean(group.official)} formed={(report?.member_count??group.member_count)>=3}/>
-  </header>
-  {area!=="cohorts"&&<a className="community-back" href="/guia-do-lider" target="_blank" rel="noopener noreferrer">Guia da lideran√ßa</a>}
-  <div className="group-area-nav" role="group" aria-label="√Åreas do grupo">
-   <button type="button" aria-pressed={area==="participants"} onClick={()=>select("participants")}><Users aria-hidden="true"/>Participantes</button>
-   <button type="button" aria-pressed={area==="dashboard"} onClick={()=>select("dashboard")}><BarChart3 aria-hidden="true"/>Dashboard</button>
-   {group.is_member&&<button type="button" aria-pressed={area==="cohorts"} onClick={()=>select("cohorts")}><ClipboardList aria-hidden="true"/>Turmas</button>}
-  </div>
-  {error&&<p role="alert">{error}</p>}{notice&&<p role="status">{notice}</p>}
-  {area==="cohorts"?<GroupCohorts key={group.id} group={group} report={report}/>:!report?error?<button type="button" onClick={()=>{setError("");reload(n=>n+1)}}>Tentar novamente</button>:<p role="status">Carregando grupo‚Ä¶</p>:<>
-   {area==="dashboard"&&<>
-    <section className="leader-section">
-     <h2>Leitura do grupo</h2>
-     <dl className="leader-metrics">
-      {([["Hoje",percentage(report.day)],["7 dias",percentage(report.week)],["30 dias",percentage(report.month)],
-        ["Leitores ativos",report.active],["Inativos",report.inactive],["Const√¢ncia m√©dia",`${report.consistency.toLocaleString("pt-BR")} / 7 dias`]] as const).map(([label,value])=>
-       <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
-     </dl>
-    </section>
-    <GroupTrend report={report} period={period} onChange={setPeriod}/>
-    {report.achievements&&<section className="leader-section">
-     <h2>Conquistas dos integrantes</h2>
-     <dl className="leader-metrics">
-      {([["Medalhas",report.achievements.medals],["Galard√£o",report.achievements.galardoes],
-        ["Talentos",report.achievements.talents],["XP",report.achievements.xp]] as const).map(([label,value])=>
-       <div key={label}><dt>{label}</dt><dd>{value.toLocaleString("pt-BR")}</dd></div>)}
-     </dl>
-    </section>}
-    <ShareGroupCard key={period} report={report} period={period}/>
-    {!!filledGroupHierarchy(report.hierarchy).length&&<details className="leader-section">
-     <summary>Hierarquia do grupo</summary><GroupIdentity group={report}/>
-    </details>}
-   </>}
-   {area==="participants"&&<>
-    <section className="leader-section">
-     <GroupInviteActions group={group.id} name={report.name} primaryOnly/>
-     <PeopleSearch group={group.id}/>
-     <GroupRequests group={group.id} onChange={onChanged}/>
-    </section>
-    <GroupReaders group={group.id} revision={revision} actions={reader=>{
-     const mayManage=reader.role!=="L√≠der"&&(leader||reader.role==="Participante");
-     if(reader.mine||(!mayManage&&reader.read_today))return null;
-     return <details>
-      <summary className="group-reader-actions" aria-label={`A√ß√µes de ${reader.name}`}>A√ß√µes</summary>
-      <div className="community-actions">
-       {!reader.read_today&&<ReaderReminder group={group.id} reader={reader}/>}
-       {mayManage&&<button type="button" disabled={busy} onClick={()=>remove(reader)}>Remover do grupo</button>}
-      </div>
-     </details>;
-    }}/>
-    <GroupPushControl/>
-   </>}
-   {area==="settings"&&<section className="leader-section">
-    <h2>Configura√ß√µes</h2>
-    <DiscoverySettings group={group.id} church={group.kind==="church"}/>
-    <form onSubmit={rename}>
-     <label>Nome do grupo <input value={name} required minLength={2} maxLength={100} onChange={e=>setName(e.target.value)}/></label>
-     <button type="submit" disabled={busy||name.trim().length<2||name.trim()===report.name}>Salvar nome</button>
-    </form>
-    <details><summary>Hierarquia opcional</summary>
-     <form onSubmit={saveHierarchy}>
-      <GroupHierarchyFields value={hierarchy} onChange={setHierarchy}/>
-      <button type="submit" disabled={busy}>Salvar hierarquia</button>
-     </form>
-    </details>
-    <details><summary>Links de convite</summary>
-     <GroupInviteActions group={group.id} name={report.name} manage/>
-    </details>
-    {leader&&<>
-     <details><summary>Co-lideran√ßa</summary>
-      <label>Col√≠der <select value={coleader} onChange={e=>setColeaderChoice(e.target.value)}>
-       <option value="">Sem col√≠der</option>
-       {report.members.filter(reader=>reader.role!=="L√≠der").map(reader=><option key={reader.id} value={reader.id}>{reader.name}</option>)}
-      </select></label>
-      <button type="button" disabled={busy} onClick={()=>void update("set_group_coleader",{reader:coleader||null},"Co-lideran√ßa atualizada.")}>Salvar col√≠der</button>
-     </details>
-     <details><summary>Transferir lideran√ßa</summary>
-      <label>Novo l√≠der <select value={recipient} onChange={e=>setRecipient(e.target.value)}>
-       <option value="">Selecione um participante</option>
-       {report.members.filter(reader=>reader.role!=="L√≠der").map(reader=><option key={reader.id} value={reader.id}>{reader.name}</option>)}
-      </select></label>
-      <button type="button" disabled={busy||!recipient} onClick={transfer}>Confirmar transfer√™ncia</button>
-     </details>
-     <button type="button" className="group-danger" disabled={busy} onClick={deleteGroup}>Excluir grupo</button>
-    </>}
-   </section>}
-  </>}
- </section>;
-}
+   <button type="button" className="group-icon-button" aria-pressed={area==="settings"} aria-label="Configura√ß√µes"#nuÓ⁄$z{-ÆÈ‹j◊ùô•πïê§ÌÕï—9Ω—•çî†àà§ÌÕï—……Ω»†àà§ÌÕï—Mï±ïç—ïê°π’±∞§ÌÕï—…ïÖ—•πú°ôÖ±Õî§Ì…ï≈’ïÕ—QΩ≠ï∏πç’……ïπ–ıπ’±∞Ï(ÄÅŸΩ•êÅ…ïô…ïÕ††§Ì…ï—’…∏†§Ù˘ÌÕï≈’ïπçîπç’……ïπ–¨≠ÙÏ(ÅÙ±m…ïô…ïÕ°t§Ï(ÅÖÕÂπåÅô’πç—•Ω∏Å¡ï…ôΩ…¥°Öç—•Ω∏Ë†§Ù˘A…Ωµ•ÕîÒÕ—…•πú¯•Ï(ÄÅ•ò°¡ïπë•πúπç’……ïπ—ÒÒ±ΩÖë•πú•…ï—’…∏Ï(ÄÅ¡ïπë•πúπç’……ïπ–ı—…’îÌÕï—	’Õ‰°—…’î§ÌÕï—……Ω»†àà§ÌÕï—9Ω—•çî†àà§Ï(ÄÅ—…ÂÏ(ÄÄÅÕï—9Ω—•çî°Ö›Ö•–ÅÖç—•Ω∏†§§ÌÖ›Ö•–Å…ïô…ïÕ††§Ï(ÄÅıçÖ—ç†°î•Ï(ÄÄÅÕï—……Ω»°ôÖ•±’…î°î§§ÌÖ›Ö•–Å…ïô…ïÕ††§Ï(ÄÅıô•πÖ±±ÂÌ¡ïπë•πúπç’……ïπ–ıôÖ±ÕîÌÕï—	’Õ‰°ôÖ±Õî•Ù(ÅÙ(Åô’πç—•Ω∏Åç…ïÖ—î°îÈΩ…µŸïπ–Ò!Q51Ω…µ±ïµïπ–¯•Ï(ÄÅîπ¡…ïŸïπ—ïôÖ’±–†§Ï(ÄÅçΩπÕ–Åç±ïÖ∏ı—•—±îπ—…•¥†§Ï(ÄÅ•ò†Ö±ïÖëï…ÒÒç±ïÖ∏π±ïπù—†…ÒÒç±ïÖ∏π±ïπù—†¯ƒ¿¡ÒÖÕ—Ö…—ÕÒÒâ’Õ‰•…ï—’…∏Ï(ÄÅçΩπÕ–ÅÕ•ùπÖ—’…îı)M=8πÕ—…•πù•ô‰°mç±ïÖ∏±Õ—Ö…—Õt§Ï(ÄÅ•ò†Ö…ï≈’ïÕ—QΩ≠ï∏πç’……ïπ—ÒÒ…ï≈’ïÕ—QΩ≠ï∏πç’……ïπ–πÕ•ùπÖ—’…îÑÙıÕ•ùπÖ—’…î•…ï≈’ïÕ—QΩ≠ï∏πç’……ïπ–ıÌÕ•ùπÖ—’…î±•êÈç…Â¡—ºπ…ÖπëΩµUU%†•ÙÏ(ÄÅçΩπÕ–Å—Ω≠ï∏ı…ï≈’ïÕ—QΩ≠ï∏πç’……ïπ–π•êÏ(ÄÅŸΩ•êÅ¡ï…ôΩ…¥°ÖÕÂπå†§Ù˘Ï(ÄÄÅçΩπÕ–Åç…ïÖ—ïêıÖ›Ö•–Åç…ïÖ—ï5ÖπÖùïëΩ°Ω…–°ù…Ω’¡%ê±ç±ïÖ∏±Õ—Ö…—Ã±—Ω≠ï∏§Ï(ÄÄÅÕï—Mï±ïç—ïê°ç…ïÖ—ïêπ•ê§ÌÕï—…ïÖ—•πú°ôÖ±Õî§ÌÕï—Q•—±î†àà§ÌÕï—M—Ö…—Ã†àà§Ì…ï≈’ïÕ—QΩ≠ï∏πç’……ïπ–ıπ’±∞Ï(ÄÄÅ…ï—’…∏ÄâQ’…µÑÅç…•ÖëÑÅîÅ…ïù•Õ—…ÖëÑ∏àÏ(ÄÅÙ§Ï(ÅÙ(ÅçΩπÕ–ÅçΩ°Ω…—Ãı…ïÕ’±–¸π≠•πêÙÙÙâÖŸÖ•±Öâ±îà˝…ïÕ’±–πçΩ°Ω…—ÃÈmtÏ(ÅçΩπÕ–Å…ïÖë‰ı…ïÕ’±–¸π≠•πêÙÙÙâÖŸÖ•±Öâ±îàòòÖ±ΩÖë•πúÏ(ÅçΩπÕ–ÅÖç—•ŸîıçΩ°Ω…—Ãπô•πê°åÙ˘åπ•êÙÙıÕï±ïç—ïê§Ï(Åô’πç—•Ω∏ÅçÖ…ê°åÈ5ÖπÖùïëΩ°Ω…–•Ï(ÄÅ…ï—’…∏ÄÒÖ…—•ç±îÅ≠ï‰ıÌåπ•ëÙÅç±ÖÕÕ9ÖµîÙâù…Ω’¿µçΩ°Ω…–µ…ïçΩ…êÅµÖπÖùïêµçΩ°Ω…–µçÖ…êàÅÖ…•Ñµ±Öâï∞ıÌåπ—•—±ïÙ¯(ÄÄÄÒâ’——Ω∏Å—Â¡îÙââ’——Ω∏àÅç±ÖÕÕ9ÖµîÙâµÖπÖùïêµçΩ°Ω…–µΩ¡ï∏àÅÖ…•Ñµï·¡ÖπëïêıÌÖç—•Ÿî¸π•êÙÙıåπ•ëÙÅΩπ±•ç¨ıÏ†§Ù˘ÌÕï—Mï±ïç—ïê°Öç—•Ÿî¸π•êÙÙıåπ•ê˝π’±∞Èåπ•ê§ÌÕï—±ΩÕ•πú°π’±∞•ıÙ¯(ÄÄÄÄÒÕ¡Ö∏¯ÒÕ—…Ωπú˘Ìåπ—•—±ïÙΩÕ—…Ωπú¯ÒÕµÖ±∞˘ÌÕ—Ö—’Õ1Öâï±ÕmåπÕ—Ö—’ÕuÙÉ
+‹Å%ªµç•ºÅÌôΩ…µÖ—Ö—î°åπÕ—Ö…—Õ}Ω∏•ÙΩÕµÖ±∞¯ΩÕ¡Ö∏¯(ÄÄÄÄÒÕ¡Ö∏¯ÒUÕï…ÃÅÕ•ÈîıÏƒ›ÙÅÖ…•Ñµ°•ëëï∏Ùâ—…’îàº¯ÅÌôΩ…µÖ–°åπ—Ω—Ö±ÃπÖ¡¡…ΩŸïê•ÙÄÒÕ¡Ö∏Åç±ÖÕÕ9ÖµîÙâµÖπÖùïêµçΩ°Ω…–µçΩ’π–µ±Öâï∞à˘•πÕç…•—ΩÃΩÕ¡Ö∏¯ΩÕ¡Ö∏¯(ÄÄÄΩâ’——Ω∏¯(ÄÄÅÌÖç—•Ÿî¸π•êÙÙıåπ•êòò¯(ÄÄÄÄÒë∞Åç±ÖÕÕ9ÖµîÙâ±ïÖëï»µµï—…•çÃÅù…Ω’¿µçΩ°Ω…–µµï—…•çÃà¯(ÄÄÄÄÄÒë•ÿ¯Òë–˘%πÕç…•—ΩÃΩë–¯Òëê˘ÌôΩ…µÖ–°åπ—Ω—Ö±ÃπÖ¡¡…ΩŸïê•ÙΩëê¯Ωë•ÿ¯(ÄÄÄÄÄÒë•ÿ¯Òë–˘ù’Ö…ëÖπëºÅÖ¡…ΩŸáüçºΩë–¯Òëê˘ÌôΩ…µÖ–°åπ—Ω—Ö±Ãπ¡ïπë•πú•ÙΩëê¯Ωë•ÿ¯(ÄÄÄÄΩë∞¯(ÄÄÄÅÌåπµ•πî¸Ò¿¯ÒÕ—…Ωπú˘M’ÑÅ•πÕç…ßüçºËΩÕ—…Ωπú¯ÅÌµÖπÖùïµïπ—M—Ö—’Õ1Öâï±Õmåπµ•πîπÕ—Ö—’ÕuÙΩ¿¯ÈåπÕ—Ö—’ÃÑÙÙâç±ΩÕïêàòò(ÄÄÄÄÄÒâ’——Ω∏Å—Â¡îÙââ’——Ω∏àÅç±ÖÕÕ9ÖµîÙâç’¿µ¡…•µÖ…‰àÅë•ÕÖâ±ïêıÏÖ…ïÖëÂÒÒâ’ÕÂÙÅΩπ±•ç¨ıÏ†§Ù˘ŸΩ•êÅ¡ï…ôΩ…¥°ÖÕÂπå†§Ù˘Ï(ÄÄÄÄÄÅçΩπÕ–Å…ï≈’ïÕ–ıÖ›Ö•–Å…ï≈’ïÕ—5ÖπÖùïëΩ°Ω…–°åπ•ê§Ï(ÄÄÄÄÄÅ…ï—’…∏ÅµÖπÖùïµïπ—M—Ö—’Õ1Öâï±Õm…ï≈’ïÕ–πÕ—Ö—’Õt¨à∏àÏ(ÄÄÄÄÅÙ•Ù˘MΩ±•ç•—Ö»Å•πÕç…ßüçºÅπÑÅ—’…µÑΩâ’——Ω∏˘Ù(ÄÄÄÅÌ±ïÖëï»òôåπ…ï≈’ïÕ—ÃòòÒÕïç—•Ω∏ÅÖ…•Ñµ±Öâï∞ÙâAïë•ëΩÃÅëîÅ•πÕç…ßüçºà¯(ÄÄÄÄÄÒ†Ã˘AÖ…—•ç•¡Öπ—ïÃÅëÑÅ—’…µÑΩ†Ã¯(ÄÄÄÄÅÌåπ…ï≈’ïÕ—Ãπ±ïπù—†ÙÙÙ¿¸Ò¿˘9ïπ°’¥Å¡ïë•ëºÅ…ïçïâ•ëºÅÖ•πëÑ∏Ω¿¯ËÒ’∞Åç±ÖÕÕ9ÖµîÙâµÖπÖùïêµçΩ°Ω…–µ…ΩÕ—ï»à¯(ÄÄÄÄÄÅÌåπ…ï≈’ïÕ—ÃπµÖ¿°»Ù¯Ò±§Å≠ï‰ıÌ»π…ïÖëï…}•ëÙ¯ÒÕ—…Ωπú˘Ì»ππÖµïÙΩÕ—…Ωπú¯ÒÕµÖ±∞˘ÌµÖπÖùïµïπ—M—Ö—’Õ1Öâï±Õm»πÕ—Ö—’ÕuÙΩÕµÖ±∞¯(ÄÄÄÄÄÄÅÌ»πÕ—Ö—’ÃÙÙÙâ¡ïπë•πúàòôåπÕ—Ö—’ÃÑÙÙâç±ΩÕïêàòòÒë•ÿÅç±ÖÕÕ9ÖµîÙâçΩµµ’π•—‰µÖç—•ΩπÃà¯(ÄÄÄÄÄÄÄÄÒâ’——Ω∏Å—Â¡îÙââ’——Ω∏àÅë•ÕÖâ±ïêıÏÖ…ïÖëÂÒÒâ’ÕÂÙÅΩπ±•ç¨ıÏ†§Ù˘ŸΩ•êÅ¡ï…ôΩ…¥°ÖÕÂπå†§Ù˘ÌÖ›Ö•–Åëïç•ëï5ÖπÖùïëΩ°Ω…–°åπ•ê±»π…ïÖëï…}•ê±—…’î§Ì…ï—’…∏Äâ%πÕç…ßüçºÅÖ¡…ΩŸÖëÑ∏âÙ•Ù¯Ò°ïç¨ÅÕ•ÈîıÏƒŸÙÅÖ…•Ñµ°•ëëï∏Ùâ—…’îàº¯Å¡…ΩŸÖ»Ωâ’——Ω∏¯(ÄÄÄÄÄÄÄÄÒâ’——Ω∏Å—Â¡îÙââ’——Ω∏àÅë•ÕÖâ±ïêıÏÖ…ïÖëÂÒÒâ’ÕÂÙÅΩπ±•ç¨ıÏ†§Ù˘ŸΩ•êÅ¡ï…ôΩ…¥°ÖÕÂπå†§Ù˘ÌÖ›Ö•–Åëïç•ëï5ÖπÖùïëΩ°Ω…–°åπ•ê±»π…ïÖëï…}•ê±ôÖ±Õî§Ì…ï—’…∏ÄâAïë•ëºÅ…ïç’ÕÖëº∏âÙ•Ù˘Iïç’ÕÖ»Ωâ’——Ω∏¯(ÄÄÄÄÄÄÄΩë•ÿ˘Ù(ÄÄÄÄÄÄΩ±§¯•Ù(ÄÄÄÄÄΩ’∞˘Ù(ÄÄÄÄΩÕïç—•Ω∏˘Ù(ÄÄÄÅÌåπÕ—Ö—’ÃÙÙÙâç±ΩÕïêàòôåπç±ΩÕïë}Ö–òòÒ¿˘πçï……ÖëÑÅï¥ÅÌπï‹ÅÖ—î°åπç±ΩÕïë}Ö–§π—Ω1ΩçÖ±ïÖ—ïM—…•πú†â¡–µ	Hà±Ì—•µïiΩπîËâµï…•çÑΩMÖΩ}AÖ’±ºâÙ•Ù∏Ω¿˘Ù(ÄÄÄÅÌ±ïÖëï»òôåπÕ—Ö—’ÃÑÙÙâç±ΩÕïêàòò°ç±ΩÕ•πúÙÙıåπ•ê¸Òë•ÿÅç±ÖÕÕ9ÖµîÙâµÖπÖùïêµçΩ°Ω…–µçΩπô•…¥à¯(ÄÄÄÄÄÒ¿˘πçï……Ö»Å•µ¡ïëîÅπΩŸΩÃÅ¡ïë•ëΩÃÅîÅëïç•œ’ïÃ∏Å<Åù…’¡º∞ÅÖÃÅ•πÕç…ßü’ïÃÅ…ïù•Õ—…ÖëÖÃÅîÅºÅa@Å¡ïÕÕΩÖ∞Å¡ï…µÖπïçï¥Å¡…ïÕï…ŸÖëΩÃ∏Ω¿¯(ÄÄÄÄÄÒë•ÿÅç±ÖÕÕ9ÖµîÙâçΩµµ’π•—‰µÖç—•ΩπÃà¯(ÄÄÄÄÄÄÒâ’——Ω∏Å—Â¡îÙââ’——Ω∏àÅë•ÕÖâ±ïêıÏÖ…ïÖëÂÒÒâ’ÕÂÙÅΩπ±•ç¨ıÏ†§Ù˘ŸΩ•êÅ¡ï…ôΩ…¥°ÖÕÂπå†§Ù˘ÌÖ›Ö•–Åç±ΩÕï5ÖπÖùïëΩ°Ω…–°åπ•ê±ù…Ω’¡%ê§ÌÕï—±ΩÕ•πú°π’±∞§Ì…ï—’…∏ÄâQ’…µÑÅïπçï……ÖëÑ∏âÙ•Ù˘Ωπô•…µÖ»Åïπçï……Öµïπ—ºΩâ’——Ω∏¯(ÄÄÄÄÄÄÒâ’——Ω∏Å—Â¡îÙââ’——Ω∏àÅë•ÕÖâ±ïêıÌâ’ÕÂÙÅΩπ±•ç¨ıÏ†§Ù˘Õï—±ΩÕ•πú°π’±∞•Ù˘Öπçï±Ö»Ωâ’——Ω∏¯(ÄÄÄÄÄΩë•ÿ¯(ÄÄÄÄΩë•ÿ¯ËÒâ’——Ω∏Å—Â¡îÙââ’——Ω∏àÅë•ÕÖâ±ïêıÏÖ…ïÖëÂÒÒâ’ÕÂÙÅç±ÖÕÕ9ÖµîÙâçΩµµ’π•—‰µâÖç¨àÅΩπ±•ç¨ıÏ†§Ù˘Õï—±ΩÕ•πú°åπ•ê•Ù˘πçï……Ö»Å—’…µÑΩâ’——Ω∏¯•Ù(ÄÄÄº˘Ù(ÄÄΩÖ…—•ç±î¯Ï(ÅÙ(Å…ï—’…∏ÄÒë•ÿÅç±ÖÕÕ9ÖµîÙâµÖπÖùïêµçΩ°Ω…—Ãà¯(ÄÅÌ…ïÕ’±–¸π≠•πêÙÙÙâÖŸÖ•±Öâ±îàòô±ïÖëï»òòÖç…ïÖ—•πúòòÒâ’——Ω∏Å—Â¡îÙââ’——Ω∏àÅç±ÖÕÕ9ÖµîÙâç’¿µ¡…•µÖ…‰ÅµÖπÖùïêµçΩ°Ω…–µç…ïÖ—îàÅë•ÕÖâ±ïêıÌâ’ÕÂÒÒ±ΩÖë•πùÙÅΩπ±•ç¨ıÏ†§Ù˘ÌÕï—…ïÖ—•πú°—…’î§ÌÕï—9Ω—•çî†àà§ÌÕï—……Ω»†àà•ıÙ¯ÒA±’ÃÅÕ•ÈîıÏƒÂÙÅÖ…•Ñµ°•ëëï∏Ùâ—…’îàº¯Å…•Ö»Å—’…µÑÅëîÅ±ï•—’…ÑΩâ’——Ω∏˘Ù(ÄÅÌç…ïÖ—•πúòô±ïÖëï»òòÒôΩ…¥Åç±ÖÕÕ9ÖµîÙâµÖπÖùïêµçΩ°Ω…–µôΩ…¥àÅΩπM’âµ•–ıÌç…ïÖ—ïÙ¯(ÄÄÄÒ±Öâï∞Å°—µ±Ω»ıÌ—•—±ï%ëÙ˘9ΩµîÅëÑÅ—’…µÑΩ±Öâï∞¯Ò•π¡’–Å•êıÌ—•—±ï%ëÙÅŸÖ±’îıÌ—•—±ïÙÅΩπ°ÖπùîıÌîÙ˘Õï—Q•—±î°îπ—Ö…ùï–πŸÖ±’î•ÙÅ…ï≈’•…ïêÅµ•π1ïπù—†ıÏ…ÙÅµÖ·1ïπù—†ıÏƒ¿¡ÙÅë•ÕÖâ±ïêıÌâ’ÕÂÙº¯(ÄÄÄÒ±Öâï∞Å°—µ±Ω»ıÌëÖ—ï%ëÙ¯ÒÖ±ïπëÖ…ÖÂÃÅÕ•ÈîıÏƒŸÙÅÖ…•Ñµ°•ëëï∏Ùâ—…’îàº¯ÅÖ—ÑÅëîÅ•ªµç•ºΩ±Öâï∞¯Ò•π¡’–Å•êıÌëÖ—ï%ëÙÅ—Â¡îÙâëÖ—îàÅŸÖ±’îıÌÕ—Ö…—ÕÙÅΩπ°ÖπùîıÌîÙ˘Õï—M—Ö…—Ã°îπ—Ö…ùï–πŸÖ±’î•ÙÅµ•∏ıÌ—ΩëÖ‰†•ÙÅ…ï≈’•…ïêÅë•ÕÖâ±ïêıÌâ’ÕÂÙº¯(ÄÄÄÒ¿˘Å—’…µÑÉ§Å…ïù•Õ—…ÖëÑÅπºÅù…’¡º∏Å=ÃÅ¡Ö…—•ç•¡Öπ—ïÃÅ¡ïëï¥Å•πÕç…ßüçºÅîÅÑÅ±•ëï…ÖªùÑÅÖ¡…ΩŸÑÏÅºÅµΩ—Ω»ÅçΩµ¡ï—•—•ŸºÅªçºÉ§ÅÖ—•ŸÖëºÅ¡Ω»ÅïÕ—ÑÅáüçº∏Ω¿¯(ÄÄÄÒë•ÿÅç±ÖÕÕ9ÖµîÙâçΩµµ’π•—‰µÖç—•ΩπÃà¯Òâ’——Ω∏Å—Â¡îÙâÕ’âµ•–àÅç±ÖÕÕ9ÖµîÙâç’¿µ¡…•µÖ…‰àÅë•ÕÖâ±ïêıÏÖ…ïÖëÂÒÒâ’ÕÂÒÒ—•—±îπ—…•¥†§π±ïπù—†…ÒÖÕ—Ö…—ÕÙ˘…•Ö»Å—’…µÑΩâ’——Ω∏¯Òâ’——Ω∏Å—Â¡îÙââ’——Ω∏àÅë•ÕÖâ±ïêıÌâ’ÕÂÙÅΩπ±•ç¨ıÏ†§Ù˘ÌÕï—…ïÖ—•πú°ôÖ±Õî§ÌÕï—……Ω»†àà•ıÙ˘Öπçï±Ö»Ωâ’——Ω∏¯Ωë•ÿ¯(ÄÄΩôΩ…¥˘Ù(ÄÅÌπΩ—•çîòòÒ¿Å…Ω±îÙâÕ—Ö—’ÃàÅç±ÖÕÕ9ÖµîÙâçΩµµ’π•—‰µÕ’ççïÕÃà˘ÌπΩ—•çïÙΩ¿˘Ù(ÄÅÌï……Ω»òòÒ¿Å…Ω±îÙâÖ±ï…–à˘Ìï……Ω…ÙΩ¿˘Ù(ÄÅÌ±ΩÖë•πúòòÒ¿Å…Ω±îÙâÕ—Ö—’Ãà˘Ö……ïùÖπëºÅ—’…µÖœäòΩ¿˘Ù(ÄÅÏÖ±ΩÖë•πúòô…ïÕ’±–¸π≠•πêÙÙÙâ’πÖŸÖ•±Öâ±îàòòÒ¿Å…Ω±îÙâÕ—Ö—’Ãà˘ÅùïÕ”çºÅïôï—•ŸÑÅëîÅ—’…µÖÃÅÖ•πëÑÅªçºÅïÕ”ÑÅ•πÕ—Ö±ÖëÑÅπïÕ—îÅÖµâ•ïπ—î∏Å9ïπ°’µÑÅ—’…µÑÅôΩ§Åç…•ÖëÑ∏Ω¿˘Ù(ÄÅÏÖ±ΩÖë•πúòô…ïÕ’±–¸π≠•πêÙÙÙâôΩ…â•ëëï∏àòòÒ¿Å…Ω±îÙâÖ±ï…–à˘YΩè®ÅªçºÅ—ï¥ÅÖçïÕÕºÉÅÃÅ—’…µÖÃÅëïÕ—îÅù…’¡º∏Ω¿˘Ù(ÄÅÏÖ±ΩÖë•πúòô…ïÕ’±–¸π≠•πêÙÙÙâï……Ω»àòòÒ¿Å…Ω±îÙâÖ±ï…–à˘;çºÅôΩ§Å¡ΩÕœµŸï∞ÅçΩπÕ’±—Ö»ÅÖÃÅ—’…µÖÃ∏Ω¿˘Ù(ÄÅÏÖ±ΩÖë•πúòô…ïÕ’±–¸π≠•πêÙÙÙâÖŸÖ•±Öâ±îàòôçΩ°Ω…—Ãπ±ïπù—†ÙÙÙ¿òòÒ¿˘9ïπ°’µÑÅ—’…µÑÅ…ïù•Õ—…ÖëÑÅπïÕ—îÅù…’¡º∏Ω¿˘Ù(ÄÅÌçΩ°Ω…—Ãπ±ïπù—†¯¿òòÒë•ÿÅç±ÖÕÕ9ÖµîÙâù…Ω’¿µçΩ°Ω…–µ…ïçΩ…ëÃà˘ÌçΩ°Ω…—ÃπµÖ¿°çÖ…ê•ÙΩë•ÿ˘Ù(ÄÄÒâ’——Ω∏Å—Â¡îÙââ’——Ω∏àÅç±ÖÕÕ9ÖµîÙâçΩµµ’π•—‰µâÖç¨ÅµÖπÖùïêµçΩ°Ω…–µ…ïô…ïÕ†àÅë•ÕÖâ±ïêıÌ±ΩÖë•πùÒÒâ’ÕÂÙÅΩπ±•ç¨ıÏ†§Ù˘ÌÕï—……Ω»†àà§ÌŸΩ•êÅ…ïô…ïÕ††•ıÙ¯ÒIïô…ïÕ°‹ÅÕ•ÈîıÏƒŸÙÅÖ…•Ñµ°•ëëï∏Ùâ—…’îàº¯Å—’Ö±•ÈÖ»Å—’…µÖÃΩâ’——Ω∏¯(ÄΩë•ÿ¯Ï)Ù(

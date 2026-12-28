@@ -3,7 +3,7 @@ import {BookOpen,ClipboardList} from "lucide-react";
 import {cohortParticipationLabel,listCohortRecords,type CohortListResult,type CohortRecord} from "../features/cohort-list";
 import type {WorkspaceGroup} from "../features/reading-community";
 import {percentage,type GroupDashboard} from "../features/group-dashboard";
-import {CohortDraftButton} from "./CohortDraftButton";
+import {ManagedCohorts} from "./ManagedCohorts";
 
 const format=(value:number)=>value.toLocaleString("pt-BR");
 const date=(value:string)=>new Intl.DateTimeFormat("pt-BR",{dateStyle:"short",timeZone:"America/Sao_Paulo"}).format(new Date(value));
@@ -61,13 +61,13 @@ function ContextualGuide({leader}:{leader:boolean}){
     <li>Em Dashboard, acompanhe a leitura mantendo o acolhimento e a jornada pessoal de cada leitor.</li>
    </ol>
   </>}
-  <h3>Regras previstas para turmas efetivas</h3>
+  <h3>Regras da competição (em homologação)</h3>
   <ul>
    <li>Inscrições com consentimento, inclusive entrada tardia no Dia 1, sem apagar XP pessoal.</li>
    <li>Três vidas por mês sem acúmulo; a quarta falta encerra a inscrição, preservando conta, grupo e histórico.</li>
    <li>Saída definitiva daquele ciclo. O último leitor elegível pode concluir, mantendo o resultado da turma.</li>
   </ul>
-  <p className="group-cohort-caption">Essas regras orientam a implementação; o ciclo competitivo completo ainda depende de validação e liberação no servidor.</p>
+  <p className="group-cohort-caption">O cadastro, pedido e decisão são administrativos. A contagem de XP, vidas e o ciclo competitivo ainda dependem de validação e liberação no servidor.</p>
   <a className="community-back" href="/guia-do-lider" target="_blank" rel="noopener noreferrer">Abrir guia completo da liderança</a>
  </details>;
 }
@@ -80,9 +80,11 @@ export function GroupCohorts({group,report}:{group:WorkspaceGroup;report?:GroupD
  return <div className="group-cohorts">
   <section className="leader-section" aria-labelledby={heading}>
    <h2 id={heading}><ClipboardList size={20} aria-hidden="true"/> Turmas de leitura</h2>
-   <p>{leader?"Organize ciclos de leitura sem alterar o vínculo com o grupo nem a jornada pessoal.":"Acompanhe os ciclos registrados sem alterar sua jornada pessoal."}</p>
-   {leader&&<CohortDraftButton key={`draft-${group.id}`} group={group}/>}
-   <RecordedCohorts key={`records-${group.id}`} groupId={group.id}/>
+   <p>{leader?"Organize ciclos de leitura sem alterar o vínculo com o grupo nem a jornada pessoal.":"Solicite sua inscrição e acompanhe suas turmas sem alterar sua jornada pessoal."}</p>
+   <ManagedCohorts key={`manage-${group.id}`} groupId={group.id} leader={leader}/>
+   <details><summary>Registros de turmas anteriores</summary>
+    <RecordedCohorts key={`records-${group.id}`} groupId={group.id}/>
+   </details>
   </section>
   <section className="leader-section">
    <h2><BookOpen size={20} aria-hidden="true"/> Acompanhamento do grupo</h2>

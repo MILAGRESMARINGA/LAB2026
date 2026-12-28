@@ -7,6 +7,7 @@ import {readingCommunity} from "../src/features/reading-community";
 import {ChurchRanking,ReadingGroups,ReadingInvite,ReadingRankings} from "../src/components/ReadingGroups";
 
 vi.mock("../src/features/reading-community",()=>({readingCommunity:vi.fn()}));
+vi.mock("../src/features/cohort-management",async(importOriginal)=>({...await importOriginal<typeof import("../src/features/cohort-management")>(),listManagedCohorts:vi.fn(async()=>({kind:"available",cohorts:[]}))}));
 const rpc=vi.mocked(readingCommunity);
 const workspaceProps={revision:0,joined:false,onChanged:vi.fn(),onRead:vi.fn(),onLeave:async()=>{}};
 const token="1678b876-4b08-49d0-9490-48a125bcf472";
@@ -100,6 +101,10 @@ it("mostra cada grupo uma vez e libera convites, pedidos e configurações só d
  });
  await act(async()=>root.render(createElement(ReadingGroups,workspaceProps)));
  expect(element.querySelectorAll('ul[aria-label="Meus grupos"]>li')).toHaveLength(2);
+ expect(element.querySelectorAll(".group-cohort-shortcut")).toHaveLength(2);
+ await act(async()=>element.querySelector<HTMLButtonElement>(".group-cohort-shortcut")?.click());
+ expect(element.querySelector('button[aria-pressed="true"]')?.textContent).toBe("Turmas");
+ await click("Voltar aos grupos");
  expect(element.textContent).not.toContain("Convidar");
  await act(async()=>element.querySelector<HTMLButtonElement>('button[aria-label="GC um"]')?.click());
  expect(rpc).toHaveBeenCalledWith("group_report",{group:"lead"});
@@ -108,7 +113,8 @@ it("mostra cada grupo uma vez e libera convites, pedidos e configurações só d
  expect(element.textContent).toContain("Pedidos pendentes");
  await click("Turmas");
  expect(element.querySelector('button[aria-pressed="true"]')?.textContent).toBe("Turmas");
- expect(element.textContent).toContain("Criar turma (rascunho)");
+ expect(element.textContent).toContain("Criar turma de leitura");
+ expect(element.textContent).not.toContain("Criar turma (rascunho)");
  expect(element.textContent).toContain("Acompanhamento do grupo");
  expect(element.textContent).toContain("Guia da liderança e regras das turmas");
  expect(element.textContent).not.toContain("Convidar pelo WhatsApp");
@@ -182,6 +188,7 @@ it("mostra leitura, pontuação e saída discreta para participante, sem gestão
  await act(()=>{cohorts!.open=true});
  expect(cohorts?.textContent).toContain("Consultar turmas registradas");
  expect(cohorts?.textContent).not.toContain("Criar turma (rascunho)");
+ expect(cohorts?.textContent).not.toContain("Criar turma de leitura");
  await click("Ir para a leitura");
  expect(workspaceProps.onRead).toHaveBeenCalledOnce();
 });

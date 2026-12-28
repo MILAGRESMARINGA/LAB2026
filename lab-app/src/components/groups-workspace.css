@@ -133,3 +133,19 @@
  .group-area-nav:has(>button:nth-child(3)) button:nth-child(3) {grid-column:1/-1}
  .game-app .group-cohorts h2 {font-size:1.2rem}
 }
+
+/* Management actions remain in the existing group screen. */
+.groups-workspace .group-cohort-shortcut {display:flex;width:100%;justify-content:space-between;align-items:center;min-height:44px;padding:8px 12px;margin-block:3px;color:var(--accent);font-weight:750}
+.managed-cohorts,.managed-cohort-form,.managed-cohort-roster {display:grid;gap:10px;min-width:0}
+.managed-cohort-form {padding:12px;border:1px solid var(--edge);border-radius:12px}
+.managed-cohort-form label {display:flex;align-items:center;gap:6px;font-weight:650}
+.managed-cohort-form input {width:100%;min-height:44px}
+.groups-workspace .managed-cohort-create {width:100%}
+.groups-workspace .managed-cohort-open {display:flex;align-items:center;justify-content:space-between;text-align:left;gap:8px;width:100%;min-height:64px;padding:12px;border:1px solid var(--edge);border-radius:12px;color:var(--ink);background:var(--surface)}
+.managed-cohort-open span:first-child {display:grid;gap:4px;min-width:0;overflow-wrap:anywhere}
+.managed-cohort-open > span:last-child {display:flex;align-items:center;gap:4px;white-space:nowrap;color:var(--accent);font-weight:750;font-size:.82rem}
+.managed-cohort-open small,.managed-cohort-roster small {display:block;color:var(--subtle);font-size:.83rem}
+.managed-cohort-roster {margin:0;padding:0;list-style:none}
+.managed-cohort-roster li {padding:10px;border:1px solid var(--edge);border-radius:12px;min-width:0;overflow-wrap:anywhere}
+.managed-cohort-confirm {padding:12px;border-radius:12px;border:1px solid var(--edge);background:var(--surface)}
+@media(max-width:370px){.managed-cohort-count-label{display:none}}
