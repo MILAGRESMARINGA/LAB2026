@@ -111,7 +111,7 @@ it("mostra cada grupo uma vez e libera convites, pedidos e configurações só d
  expect(element.querySelector('button[aria-pressed="true"]')?.textContent).toBe("Turmas");
  expect(element.textContent).toContain("Criar turma de leitura");
  expect(element.textContent).not.toContain("Criar turma (rascunho)");
- expect(element.textContent).toContain("Acompanhamento do grupo");
+ expect(element.textContent).not.toContain("Acompanhamento do grupo");
  expect(element.textContent).toContain("Guia da liderança e regras das turmas");
  expect(element.textContent).not.toContain("Convidar pelo WhatsApp");
  await click("Participantes");
@@ -173,7 +173,7 @@ it("mostra leitura, pontuação e saída discreta para participante, sem gestão
  await act(async()=>root.render(createElement(ReadingGroups,workspaceProps)));
  expect(element.textContent).not.toContain("120 XP");
  await act(async()=>element.querySelector<HTMLButtonElement>('button[aria-label="Família"]')?.click());
- expect(element.textContent).toContain("Ainda não há leitores classificados neste grupo.");
+ expect(element.textContent).toContain("Nenhum integrante neste grupo.");
  await act(async()=>element.querySelector<HTMLDetailsElement>(".group-reader-detail")!.open=true);
  expect(element.textContent).toContain("Lia Costa");
  expect(element.textContent).toContain("120 XP · 2 vidas");
