@@ -224,7 +224,7 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged,onOpenRank
      <h2>Conquistas dos integrantes</h2>
      <dl className="leader-metrics" data-columns="four">
       {([["Medalhas",report.achievements.medals],["Galardão",report.achievements.galardoes],
-        ["Talentos",report.achievements.talents],["XP dos integrantes",report.achievements.xp]] as const).map(([label,value])=>
+        ["Talentos",report.achievements.talents],["XP das contas dos integrantes",report.achievements.xp]] as const).map(([label,value])=>
        <div key={label}><dt>{label}</dt><dd>{value.toLocaleString("pt-BR")}</dd></div>)}
      </dl>
     </section>}

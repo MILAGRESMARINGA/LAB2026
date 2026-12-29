@@ -59,7 +59,7 @@ type AppContentProps={
  setPasswordRecoveryMode:(active:boolean)=>void;
 };
 export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,themeControl,passwordRecoveryMode,setPasswordRecoveryMode}:AppContentProps){
- const [historicalAccountXP,setHistoricalAccountXP]=useState<number>();
+ const [accountXP,setAccountXP]=useState<{userId:string;value:number}>();
  const [variantDecision,setVariantDecision]=useState<{userId:string;mode:"v1"|"v2"}|null>(null);
  const journeyVariant: "loading"|"v1"|"v2" = !v2FeatureEnabled?"v1":user&&variantDecision?.userId===user.id?variantDecision.mode:"loading";
  const v2Enabled=v2FeatureEnabled&&journeyVariant==="v2";
@@ -151,15 +151,30 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
   deadlineAt:v2Enabled?v2Game?.normal_deadline_at:game?.day_ends_at
  });
  const runXP=v2Enabled?(v2Game?.run_xp??0):(scorecard?.total_xp??game?.total_xp??0);
- const totalXP=historicalAccountXP??runXP;
+ const totalXP=!simulation&&accountXP?.userId===user.id?accountXP.value:runXP;
  useEffect(()=>{
-  if(!historicalSoloEnabled||!supabase||simulation||passwordRecoveryMode)return;
-  let live=true;
-  void Promise.resolve(supabase.rpc("lab_my_journey_xp")).then(({data,error})=>{
-   if(live&&!error&&Number.isSafeInteger(data?.total_xp)&&data.total_xp>=0)setHistoricalAccountXP(data.total_xp);
-  }).catch(()=>{});
-  return()=>{live=false};
- },[user.id,runXP,tab,simulation,passwordRecoveryMode]);
+  if(!supabase||simulation||passwordRecoveryMode)return;
+  const client=supabase;
+  let live=true,request=0;
+  const refresh=async()=>{
+   const ticket=++request;
+   try{
+    let result=await client.rpc("lab_my_account_xp");
+    // Older deployments do not expose the canonical endpoint yet. Do not
+    // mask authorization or network failures with a different calculation.
+    if(result.error&&["PGRST202","42883"].includes(result.error.code)){
+     result=await client.rpc("lab_my_journey_xp");
+    }
+    const value=result.data?.total_xp;
+    if(live&&ticket===request&&!result.error&&Number.isSafeInteger(value)&&value>=0){
+     setAccountXP({userId:user.id,value});
+    }
+   }catch{/* Keep the last valid balance during transient network failures. */}
+  };
+  void refresh();
+  window.addEventListener("focus",refresh);
+  return()=>{live=false;window.removeEventListener("focus",refresh)};
+ },[user.id,runXP,tab,simulation,passwordRecoveryMode,scorecard,v2Game]);
  const bestDays=v2Enabled?(v2Game?.best_completed_stages??0):(game?.best_days??0);
  const talentMilestones=earnedTalentMilestones(bestDays);
  const rankLevel=bestDays>=365?"Guardião da Palavra":bestDays>=100?"Peregrino":bestDays>=30?"Constante":bestDays>=7?"Semeador":"Iniciante";

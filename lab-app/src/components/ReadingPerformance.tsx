@@ -56,7 +56,7 @@ export function ReaderPerformancePanel({reader,group,initialPeriod="month",onBac
    <Metrics rows={[["Estudos concluídos",data.studies],["Vídeos concluídos",data.videos],["Duelos concluídos",data.duels],["Vitórias",data.wins],["Derrotas",data.losses]]}/>
    <h2>{data.mine?"Minha trajetória":"Trajetória de leitura"}</h2>
    <p className="competition-subtitle">Dados da Jornada pessoal, separados da pontuação do ranking.</p>
-   <Metrics rows={[["Nível",individualMilestone(data.xp)?.metal??"Iniciante"],["XP da Jornada",data.xp],
+   <Metrics rows={[["Nível",individualMilestone(data.xp)?.metal??"Iniciante"],["XP da conta",data.xp],
     ["Maior sequência",number(data.best)+" dias"],["Vidas neste mês",data.lives===null?"—":number(data.lives)+" / 3"],
     ["Bíblias completas",data.bibles],["Galardões",data.galardoes],["Talentos",earnedTalentMilestones(data.best)]]}/>
    {data.lives===null&&<p className="competition-subtitle">— Vidas não informadas para esta Jornada.</p>}
