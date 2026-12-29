@@ -1,3 +1,4 @@
+import {rememberInviteTarget,forgetInviteTarget} from "./cohort-invite-target";
 import {supabase} from "../lib/supabase";
 
 export async function cup<T>(action:string,data:Record<string,unknown>={}):Promise<T>{
@@ -35,8 +36,10 @@ export function currentCupInvite():string|null{
 
 export function captureCupInvite(){
  if(typeof window==="undefined")return;
- const token=new URLSearchParams(window.location.hash.slice(1)).get("convite");
+ const params=new URLSearchParams(window.location.hash.slice(1));
+ const token=params.get("convite");
  if(!isInvite(token))return;
+ rememberInviteTarget(token,params);
  try{
   sessionStorage.setItem(inviteKey,token);
   localStorage.setItem(savedKey,JSON.stringify([...savedInvites().filter(value=>value!==token),token].slice(-20)));
@@ -48,6 +51,7 @@ export function captureCupInvite(){
 }
 
 export function finishCupInvite(token:string){
+ forgetInviteTarget(token);
  try{
   if(sessionStorage.getItem(inviteKey)===token)sessionStorage.removeItem(inviteKey);
  }catch{/* Storage can be unavailable in private mode. */}

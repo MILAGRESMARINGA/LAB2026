@@ -25,13 +25,18 @@ export function GroupReaders({group,revision,actions}:{
   <h2>Participantes{people?` (${people.length})`:""}</h2>
   {error?<p role="alert">{error} <button type="button" onClick={()=>reload(n=>n+1)}>Tentar novamente</button></p>:
    !people?<p role="status">Carregando participantes…</p>:<>
+   <p className="competition-subtitle">XP da conta é o saldo pessoal acumulado. Pontos do ranking e XP coletivo da turma são separados.</p>
    <ul className="leader-roster">
     {people.slice(safePage*pageSize,(safePage+1)*pageSize).map(reader=><li key={reader.id}>
      <div className="group-reader-line">
       <strong>{reader.name}</strong>
       <small className="group-reader-status" data-read={reader.read_today}>{reader.read_today?"Leu hoje":"Ainda não leu"}</small>
      </div>
-     <small>{reader.xp.toLocaleString("pt-BR")} XP · {reader.lives} {reader.lives===1?"vida":"vidas"}{reader.mine?" · Você":""}</small>
+     <dl className="group-reader-stats">
+      <div><dt>XP da conta</dt><dd>{reader.xp.toLocaleString("pt-BR")} XP</dd></div>
+      <div><dt>Vidas do mês</dt><dd>{reader.lives} / 3</dd></div>
+     </dl>
+     <small>{reader.role}{reader.mine?" · Você":""}</small>
      {actions?.(reader)}
     </li>)}
    </ul>

@@ -31,7 +31,7 @@ it("mostra a posição pessoal fora do Top 100 e limita a lista a dez páginas",
   const next=()=>host.querySelector<HTMLButtonElement>("nav button:last-child")!;
   for(let page=1;page<10;page++)await act(async()=>next().click());
   expect(next().disabled).toBe(true);
-  expect(host.querySelector("ol li:last-child")?.textContent).toContain("Leitor 100");
-  expect(host.querySelectorAll("ol li")).toHaveLength(10);
+  expect(host.querySelector("table tbody tr:last-child")?.textContent).toContain("Leitor 100");
+  expect(host.querySelectorAll("table tbody tr")).toHaveLength(10);
  }finally{await act(async()=>root.unmount())}
 });

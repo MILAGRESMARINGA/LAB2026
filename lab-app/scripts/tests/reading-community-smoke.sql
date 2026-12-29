@@ -43,7 +43,18 @@ begin
   raise exception 'Prévia deveria mostrar o grupo e aguardar confirmação';
  end if;
  perform public.lab_reading_community('accept',jsonb_build_object('token',invite));
- perform public.lab_reading_community('accept',jsonb_build_object('token',invite));
+ answer:=public.lab_reading_community('accept',jsonb_build_object('token',invite));
+ if answer->>'request_state' is distinct from 'pending'
+ or exists(select 1 from public.reading_group_members where group_id=g1 and user_id=reader)
+ or (select count(*) from lab_cup.reading_group_requests where group_id=g1 and user_id=reader and state='pending')<>1 then
+  raise exception 'O link deve gerar apenas um pedido e aguardar aprovação';
+ end if;
+ perform set_config('request.jwt.claim.sub',coleader::text,true);
+ perform public.lab_reading_community('review',jsonb_build_object('group',g1,'reader',reader,'approve',true));
+ if not exists(select 1 from public.reading_group_members where group_id=g1 and user_id=reader) then
+  raise exception 'Colíder não aprovou a entrada por link';
+ end if;
+ perform set_config('request.jwt.claim.sub',reader::text,true);
  begin
   perform public.lab_reading_community('accept',jsonb_build_object('token',second_invite));
   raise exception 'Leitor entrou em dois grupos de igreja';

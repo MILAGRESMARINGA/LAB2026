@@ -107,3 +107,59 @@
 .group-reading-notice svg {flex:none}
 .group-reading-notice p {margin:4px 0}
 .group-reading-notice button {min-height:44px}
+
+/* Cohorts reuse the group's original cards, actions and theme. */
+.group-area-nav:has(>button:nth-child(3)) {grid-template-columns:repeat(3,minmax(0,1fr))}
+.groups-workspace .group-area-nav:has(>button:nth-child(3)) button[aria-pressed=true] {background:var(--action);color:var(--action-ink)}
+.group-cohorts h2 svg {flex:none}
+.group-cohorts,.group-cohort-records,.group-cohort-record {display:grid;gap:12px;min-width:0}
+.group-cohort-record {padding-top:12px;border-top:1px solid var(--edge)}
+.group-cohort-record h3,.group-cohort-guide h3 {margin:0;font-size:1rem}
+.group-cohort-caption {font-size:.875rem;color:var(--subtle)}
+.groups-workspace .group-cohort-metrics {grid-template-columns:repeat(2,minmax(0,1fr))}
+.group-cohort-metrics>div:only-child {grid-column:1/-1}
+.group-cohort-guide ul,.group-cohort-guide ol {padding-inline-start:20px;margin:0;line-height:1.5}
+.group-cohort-guide li+li {margin-top:5px}
+.group-cohort-participant>summary,.group-cohort-guide>summary {font-weight:700}
+.group-cohort-participant>summary {padding:10px 12px}
+.group-cohort-participant[open]>.group-cohorts {margin-block-start:12px}
+@media(max-width:460px){
+ .group-area-nav:has(>button:nth-child(3)) button svg {display:none}
+ .groups-workspace .group-area-nav:has(>button:nth-child(3)) button {padding-inline:4px}
+}
+
+@media(max-width:380px){
+ .group-area-nav:has(>button:nth-child(3)) {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .group-area-nav:has(>button:nth-child(3)) button:nth-child(3) {grid-column:1/-1}
+ .game-app .group-cohorts h2 {font-size:1.2rem}
+}
+
+/* Keep the cohort screen focused; each cycle opens only when selected. */
+.managed-cohorts,.managed-cohort-form,.managed-cohort-roster {display:grid;gap:10px;min-width:0}
+.managed-cohort-form {padding:12px;border:1px solid var(--edge);border-radius:12px}
+.managed-cohort-form label {display:flex;align-items:center;gap:6px;font-weight:650}
+.managed-cohort-form input {width:100%;min-height:44px}
+.groups-workspace .managed-cohort-create {width:100%}
+.groups-workspace .managed-cohort-open {display:flex;align-items:center;justify-content:space-between;text-align:left;gap:8px;width:100%;min-height:64px;padding:12px;border:1px solid var(--edge);border-radius:12px;color:var(--ink);background:var(--surface)}
+.managed-cohort-open span:first-child {display:grid;gap:4px;min-width:0;overflow-wrap:anywhere}
+.managed-cohort-open > span:last-child {display:flex;align-items:center;gap:4px;white-space:nowrap;color:var(--accent);font-weight:750;font-size:.82rem}
+.managed-cohort-open small,.managed-cohort-roster small {display:block;color:var(--subtle);font-size:.83rem}
+.managed-cohort-roster {margin:0;padding:0;list-style:none}
+.managed-cohort-roster li {padding:10px;border:1px solid var(--edge);border-radius:12px;min-width:0;overflow-wrap:anywhere}
+.managed-cohort-confirm {padding:12px;border-radius:12px;border:1px solid var(--edge);background:var(--surface)}
+.managed-cohort-own-status {padding:10px 12px;border-radius:12px;background:var(--surface);margin:0}
+.managed-cohort-invite {display:grid;gap:6px;padding:12px;border:1px solid var(--edge);border-radius:12px;background:var(--surface)}
+.managed-cohort-invite p {margin:0;color:var(--subtle);font-size:.88rem;line-height:1.45}
+.managed-cohort-invite .group-invite-actions {display:grid;gap:8px}
+.managed-cohort-card>section {display:grid;gap:8px}
+.groups-workspace .group-open-ranking {display:inline-flex;align-items:center;gap:8px;margin-block:8px;color:var(--accent);font-weight:750}
+.groups-workspace .group-reader-detail>summary {font-weight:700;padding:12px}
+@media(max-width:370px){.managed-cohort-count-label{display:none}}
+
+.managed-cohort-reader{display:grid;gap:12px;border-top:1px solid var(--line,#52656d);padding-top:16px;margin-top:12px;min-width:0}
+.managed-cohort-reader-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.managed-cohort-reader-heading h3{margin:0}
+.managed-cohort-reader progress{width:100%;height:10px;accent-color:#bce76b}
+.managed-cohort-reader .leader-metrics dd{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.managed-cohort-reader .leader-metrics dt{display:flex;align-items:center;gap:5px}
+.managed-cohort-reader>.cup-primary{width:100%}

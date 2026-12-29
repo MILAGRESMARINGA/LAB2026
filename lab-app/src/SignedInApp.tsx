@@ -27,6 +27,7 @@ import {BibleReader} from "./components/BibleReader";
 import {BibleLibrary} from "./components/BibleLibrary";
 import {ReaderPerformancePanel} from "./components/ReadingPerformance";
 import {GroupReadingAlerts} from "./components/GroupReaders";
+import {savedCohortTarget,saveCohortTarget,type CohortTarget} from "./features/cohort-invite-target";
 import {ReadingRankings,ReadingGroups,ReadingInvite} from "./components/ReadingGroups";
 import {InstallApp,NetworkStatus} from "./components/InstallApp";
 import {BibleProjectPlayer} from "./components/BibleProjectPlayer";
@@ -59,7 +60,7 @@ type AppContentProps={
  setPasswordRecoveryMode:(active:boolean)=>void;
 };
 export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,themeControl,passwordRecoveryMode,setPasswordRecoveryMode}:AppContentProps){
- const [historicalAccountXP,setHistoricalAccountXP]=useState<number>();
+ const [accountXP,setAccountXP]=useState<{userId:string;value:number}>();
  const [variantDecision,setVariantDecision]=useState<{userId:string;mode:"v1"|"v2"}|null>(null);
  const journeyVariant: "loading"|"v1"|"v2" = !v2FeatureEnabled?"v1":user&&variantDecision?.userId===user.id?variantDecision.mode:"loading";
  const v2Enabled=v2FeatureEnabled&&journeyVariant==="v2";
@@ -151,15 +152,31 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
   deadlineAt:v2Enabled?v2Game?.normal_deadline_at:game?.day_ends_at
  });
  const runXP=v2Enabled?(v2Game?.run_xp??0):(scorecard?.total_xp??game?.total_xp??0);
- const totalXP=historicalAccountXP??runXP;
+ const totalXP=!simulation&&accountXP?.userId===user.id?accountXP.value:runXP;
  useEffect(()=>{
-  if(!historicalSoloEnabled||!supabase||simulation||passwordRecoveryMode)return;
-  let live=true;
-  void Promise.resolve(supabase.rpc("lab_my_journey_xp")).then(({data,error})=>{
-   if(live&&!error&&Number.isSafeInteger(data?.total_xp)&&data.total_xp>=0)setHistoricalAccountXP(data.total_xp);
-  }).catch(()=>{});
-  return()=>{live=false};
- },[user.id,runXP,tab,simulation,passwordRecoveryMode]);
+  if(!supabase||simulation||passwordRecoveryMode)return;
+  const client=supabase;
+  let live=true,request=0;
+  const refresh=async()=>{
+   const ticket=++request;
+   try{
+    let result=await client.rpc("lab_my_account_xp");
+    // Older deployments do not expose the canonical endpoint yet. Do not
+    // mask authorization or network failures with a different calculation.
+    if(result.error&&["PGRST202","42883"].includes(result.error.code)){
+     result=await client.rpc("lab_my_journey_xp");
+    }
+    const value=result.data?.total_xp;
+    if(live&&ticket===request&&!result.error&&Number.isSafeInteger(value)&&value>=0){
+     setAccountXP({userId:user.id,value});
+    }
+   }catch{/* Keep the last valid balance during transient network failures. */}
+  };
+  void refresh();
+  window.addEventListener("focus",refresh);
+  window.addEventListener("labgame:account-xp-changed",refresh);
+  return()=>{live=false;window.removeEventListener("focus",refresh);window.removeEventListener("labgame:account-xp-changed",refresh)};
+ },[user.id,runXP,tab,simulation,passwordRecoveryMode,scorecard,v2Game]);
  const bestDays=v2Enabled?(v2Game?.best_completed_stages??0):(game?.best_days??0);
  const talentMilestones=earnedTalentMilestones(bestDays);
  const rankLevel=bestDays>=365?"Guardião da Palavra":bestDays>=100?"Peregrino":bestDays>=30?"Constante":bestDays>=7?"Semeador":"Iniciante";
@@ -202,6 +219,10 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
  const openDailyStudy=(day:number)=>{goTab("studies");setStudyDay(day)};
 
  const [openingGroup,setOpeningGroup]=useState<string>();
+ const [cohortTargetState,setCohortTarget]=useState(()=>({userId:user.id,target:savedCohortTarget(user.id)}));
+ const cohortTarget=cohortTargetState.userId===user.id?cohortTargetState.target:undefined;
+ useEffect(()=>{setCohortTarget({userId:user.id,target:savedCohortTarget(user.id)})},[user.id]);
+ const changeCohortTarget=(target?:CohortTarget)=>{saveCohortTarget(user.id,target);setCohortTarget({userId:user.id,target})};
  const [intro,setIntro]=useState<"ask"|"church">();
  const finishChurchIntro=(next:Tab)=>{
   setIntro(undefined);goTab(next);
@@ -246,7 +267,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
   <PanoramaScope.Provider value={user&&videoScope?{userId:user.id,runId:videoRunId??null,completed:videoCredit.scope===videoScope?videoCredit.key:""}:null}>
   <main className="game-content">
    {user&&<GroupReadingAlerts userId={user.id} onRead={()=>goTab("journey")}/>}
-   <ReadingInvite onJoin={()=>{setJoinedGroup(true);refreshCommunity(n=>n+1);goTab("groups")}}/>
+   <ReadingInvite key={user.id} onTarget={target=>{changeCohortTarget(target);goTab("groups")}} onJoin={()=>{setJoinedGroup(true);refreshCommunity(n=>n+1);goTab("groups")}}/>
    {tab==="today"&&user&&game&&lessonOpen?<section className="lesson-screen game-panel"><div className="lesson-head"><button type="button" className="lesson-back" aria-label="Sair da leitura" onClick={()=>{setLessonOpen(false);setLastConfirmed(null);setTab("journey")}}><ArrowLeft size={23}/></button><div className="lesson-screen-progress"><div style={{width:String(stageProgress)+"%"}}/></div></div>{lastConfirmed?<div className="lesson-feedback"><div className="victory-icon"><CheckCircle2 size={47}/></div><span className="eyebrow">LEITURA REGISTRADA</span><h1>Excelente!</h1><p>Você confirmou {lastConfirmed.book} {lastConfirmed.chapter} e recebeu <strong>+10 XP</strong>.</p>{game?.finished&&scorecard?.cycle_awards?.filter(award=>award.run_id===game.run_id).map(award=><div className="lab-cycle-victory" role="status" key={award.run_id}><Crown size={30}/><div><strong>Coroa {award.cycle_number} conquistada!</strong><p>Bíblia completa · bônus confirmado de +{award.bonus_xp.toLocaleString("pt-BR")} XP</p></div></div>)}{bookJustFinished&&<div className="finished-book-panel"><h2>Livro concluído!</h2><p>Quer conhecer o panorama completo de {lastConfirmed.book}? Este recurso é opcional e não altera seu XP.</p><div className="finished-book-links">{getBibleProjectVideos(lastConfirmed.book).map(resource=><button type="button" key={resource.url} onClick={()=>openVideo(resource,lastConfirmed.book)}><Video size={17}/><span>{resource.title}</span><Video size={14}/></button>)}</div></div>}{game.completed_days>=stage.day&&<button type="button" className="secondary-cta" onClick={()=>openDailyStudy(stage.day)}>Pão Diário · Dia {stage.day}</button>}<button type="button" className="primary-cta" onClick={()=>{setLastConfirmed(null);if(!nextChapter){setLessonOpen(false);setTab("journey")}}}>{nextChapter?"PRÓXIMO CAPÍTULO":"CONCLUIR ETAPA"} <ArrowRight size={18}/></button></div>:nextChapter?<div className="lesson-reading"><BibleReader journeyMode key={nextChapter.id} chapterId={nextChapter.id} onVideo={openVideo} onOpen={beginGameChapter} onConfirm={()=>void confirm()} busy={busy}/></div>:<div className="lesson-feedback"><Trophy size={50}/><h1>Dia conquistado!</h1><p>Seu próximo desafio será liberado amanhã.</p><button className="primary-cta" onClick={()=>{setLessonOpen(false);setTab("journey")}}>VOLTAR À JORNADA</button></div>}{message&&<p role="status" className="feedback-message">{message}</p>}</section>:(tab==="journey"||tab==="today")&&<div className="today-layout">
     {journeyVariant==="loading"?<section className="game-panel"><p role="status" className="muted">Verificando a versão da sua Jornada...</p></section>:v2Enabled?<JourneyV2Panel onStudyUnlocked={openDailyStudy} key={user.id+"-"+v2Epoch} userId={user.id} onVideo={openVideo} onState={handleV2State}/>:game?<ChallengeJourney onStageBoundary={refreshGame} onStudyUnlocked={openDailyStudy} onVideo={openVideo} plan={plan} game={game} totalXP={totalXP} onUpgrade={v2FeatureEnabled?()=>setVariantDecision({userId:user.id,mode:"v2"}):undefined} onStart={()=>{setLastConfirmed(null);setTab("today");setLessonOpen(true)}} onRestart={()=>void restartChallenge()} onExploreBible={()=>goTab("bible")}/>:<section className="game-panel"><p className="muted" role="status">{loading?"Carregando seu desafio...":message||"Aguardando a sincronização da leitura."}</p></section>}{message&&game&&<p role="status" className="feedback-message">{message}</p>}
    </div>}
@@ -276,7 +297,7 @@ export default function SignedInApp({tab,simulation,setTab,user,setUser,theme,th
     {simulation?<PublicRanking/>:<ReadingRankings key={communityRevision} onGroups={()=>goTab("groups")}/>}
    </section>}
    {tab==="groups"&&<section className="group-tab-content">
-    <ReadingGroups openingGroup={openingGroup} onOpened={()=>setOpeningGroup(undefined)} revision={communityRevision} joined={joinedGroup} onChanged={()=>refreshCommunity(n=>n+1)}
+    <ReadingGroups cohortTarget={cohortTarget} onTargetHandled={()=>changeCohortTarget()} openingGroup={openingGroup} onOpened={()=>setOpeningGroup(undefined)} revision={communityRevision} joined={joinedGroup} onChanged={()=>refreshCommunity(n=>n+1)}
      onRead={()=>goTab("journey")} onLeave={leaveGroup}/>
    </section>}
    {tab==="profile"&&showPerformance&&<section className="game-panel"><ReaderPerformancePanel onBack={()=>setShowPerformance(false)}/></section>}

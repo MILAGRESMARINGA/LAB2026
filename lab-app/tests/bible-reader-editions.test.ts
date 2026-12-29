@@ -90,3 +90,25 @@ it("opens contextual verse tools, preserves the study text, and reviews a select
  expect(host.querySelector("dialog")?.getAttribute("aria-label")).toBe("Gênesis 1:2");
  expect(host.querySelector("dialog")?.textContent).toContain("terra ainda vazia");
 });
+
+it('moves one context panel before Bible text, navigates released references, and focuses the current verse without triggering progress',async()=>{
+ const reference=vi.fn(),begin=vi.fn(),confirm=vi.fn();
+ mock.read.mockResolvedValue({...chapter('Rute começa na colheita','8:1'),book_name:'Rute',verses:[{number:22,text:'Rute chega a Belém.'}]});
+ await act(async()=>{root.render(React.createElement(BibleReader,{chapterId:'8:1',libraryActions:React.createElement('button',null,'Salvar'),referenceScope:new Set(['8:1','8:2']),onReferenceChapter:reference,onOpen:begin,onConfirm:confirm}));await new Promise(resolve=>setTimeout(resolve,0))});
+ const panel=host.querySelector<HTMLDetailsElement>('.biblical-context-panel--compact')!,text=host.querySelector('.bible-verse-scroll')!;
+ expect(host.querySelectorAll('.biblical-context-panel')).toHaveLength(1);
+ expect(panel.compareDocumentPosition(text)&Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+ const related=panel.querySelector('[aria-label="Contexto cultural deste capítulo"]')!;
+ const self=related.querySelector<HTMLButtonElement>('[aria-label="Ler Rt 1.22"]')!;
+ panel.open=true;await act(async()=>self.click());
+ expect(panel.open).toBe(false);
+ expect(document.activeElement).toBe(text.querySelector('[data-verse-number="22"]'));
+ expect(begin).toHaveBeenCalledTimes(1);expect(confirm).not.toHaveBeenCalled();expect(reference).not.toHaveBeenCalled();
+ panel.open=true;
+ await act(async()=>related.querySelector<HTMLButtonElement>('[aria-label="Ler Rt 2.23"]')!.click());
+ expect(reference).toHaveBeenCalledWith('8:2',23);expect(begin).toHaveBeenCalledTimes(1);expect(confirm).not.toHaveBeenCalled();
+ await act(async()=>{root.render(React.createElement(BibleReader,{chapterId:'8:1',journeyMode:true,referenceScope:new Set(['8:1','8:2']),onReferenceChapter:reference}));await new Promise(resolve=>setTimeout(resolve,0))});
+ expect(host.querySelector('.biblical-context-panel--compact')).toBeNull();
+ expect(host.querySelector('dialog .biblical-context-panel')).not.toBeNull();
+ expect(host.querySelector('.biblical-reference-button')).toBeNull();
+});

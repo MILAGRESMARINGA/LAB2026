@@ -49,10 +49,11 @@ function ReleasedLibrary({chapters,onVideo}:{chapters:Chapter[];onVideo:Props["o
  const [results,setResults]=useState<BibleSearchHit[]|null>(null);
  const [searching,setSearching]=useState(false);
  const [verse,setVerse]=useState<number|null>(null);
+ const [referenceFocus,setReferenceFocus]=useState(false);
  const scope=useMemo(()=>new Set(chapters.map(chapter=>chapter.id)),[chapters]);
  const index=Math.max(0,chapters.findIndex(chapter=>chapter.id===selected));
  const current=chapters[index];
- const books=Array.from(new Set(chapters.map(chapter=>chapter.book)));
+ const books=(testament:Chapter["testament"])=>Array.from(new Set(chapters.filter(chapter=>chapter.testament===testament).map(chapter=>chapter.book)));
  const bookChapters=chapters.filter(chapter=>chapter.book===current.book);
  const panorama=getBibleProjectVideoForChapter(current.book,current.chapter);
  const isFavorite=favorites.includes(current.id);
@@ -61,9 +62,9 @@ function ReleasedLibrary({chapters,onVideo}:{chapters:Chapter[];onVideo:Props["o
   void listBibleFavorites().then(data=>{if(active)setFavorites(data)}).catch(()=>{});
   return()=>{active=false};
  },[]);
- function open(id:string,highlight:number|null=null){
+ function open(id:string,highlight:number|null=null,fromReference=false){
   if(!scope.has(id))return;
-  window.scrollTo(0,0);setSearchOpen(false);setSelected(id);setVerse(highlight);setMessage("");
+  window.scrollTo(0,0);setSearchOpen(false);setSelected(id);setVerse(highlight);setReferenceFocus(fromReference);setMessage("");
  }
  async function search(){
   setSearching(true);setResults(null);
@@ -84,7 +85,10 @@ function ReleasedLibrary({chapters,onVideo}:{chapters:Chapter[];onVideo:Props["o
   <div className="bible-selector">
     <select aria-label="Livro" id="bible-book-select" value={current.book} onChange={event=>{
      const first=chapters.find(chapter=>chapter.book===event.target.value);if(first)open(first.id);
-    }}>{books.map(book=><option key={book}>{book}</option>)}</select>
+    }}>{([['AT','Antigo Testamento'],['NT','Novo Testamento']] as const).map(([testament,label])=>{
+     const available=books(testament);
+     return available.length>0&&<optgroup key={testament} label={label}>{available.map(book=><option key={book}>{book}</option>)}</optgroup>;
+    })}</select>
     <select aria-label="Capítulo" id="bible-chapter-select" value={current.id} onChange={event=>open(event.target.value)}>
      {bookChapters.map(chapter=><option key={chapter.id} value={chapter.id}>{chapter.chapter}</option>)}
     </select>
@@ -105,7 +109,7 @@ function ReleasedLibrary({chapters,onVideo}:{chapters:Chapter[];onVideo:Props["o
     </button>)}
    </div>}
   </form>}
-  <div className="bible-library-reader"><BibleReader key={current.id} chapterId={current.id} highlightVerse={verse} libraryActions={<>
+  <div className="bible-library-reader"><BibleReader key={current.id} chapterId={current.id} highlightVerse={verse} referenceScope={scope} focusReference={referenceFocus} onReferenceChapter={(id,highlight)=>open(id,highlight,true)} libraryActions={<>
    <button type="button" className="bible-save-button bible-save-action" aria-label={isFavorite?"Remover capítulo salvo":"Salvar capítulo"} disabled={busy} onClick={()=>void toggleFavorite()} aria-pressed={isFavorite}>
     <Bookmark size={19}/>{isFavorite?"Salvo":"Salvar"}
    </button>

@@ -2,7 +2,7 @@ import {readFileSync} from 'node:fs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 const migration=readFileSync(new URL('../../supabase/migrations/20261222190000_reading_cohort_private_draft.sql',import.meta.url),'utf8');
-const pglite=process.env.LAB_COHORT_PGLITE_MODULE;
+const pglite=process.env.LAB_COHORT_PGLITE_MODULE||'@electric-sql/pglite';
 test('draft migration touches only draft storage and RPCs',()=>{
  assert.doesNotMatch(migration,/reading_cohort_enrollments|reading_cohort_reader_release|reading_cohort_(join|sync|reader_state)|cohort_xp/);
 });

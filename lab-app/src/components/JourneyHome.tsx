@@ -1,9 +1,9 @@
 import {useEffect,useRef,useState} from "react";
 import type {ComponentProps,ReactNode} from "react";
-import {BookOpen,Footprints,Gift,Map as MapIcon,Settings2,Volume2,Square} from "lucide-react";
+import {BookOpen,Footprints,Gift,Map as MapIcon,Settings2,Volume2,Square,RotateCcw} from "lucide-react";
 import {BiblicalWorldMap} from "./BiblicalWorldMap";
 import {JourneyChests} from "./JourneyChests";
-import {VerticalTrail} from "./VerticalTrail";
+import {VerticalTrail,type JourneyTerminalAction} from "./VerticalTrail";
 import {JourneyRereading} from "./JourneyRereading";
 import {JourneyTimer,type JourneyTiming} from "./JourneyTimer";
 import type {GameDay} from "../domain/game-plan";
@@ -19,10 +19,10 @@ function preference():Mode{
 }
 type Props=Omit<ComponentProps<typeof BiblicalWorldMap>,"onReread">&{
  plan:ReadonlyArray<GameDay>;stage:number;readingAvailable:boolean;
- contextAction?:ReactNode;onRead:()=>void;onStudyUnlocked?:(day:number)=>void;preview?:boolean;timedRules?:boolean;timing?:JourneyTiming|null
+ confirmedChapterIds?:readonly string[];terminalAction?:JourneyTerminalAction;contextAction?:ReactNode;onRead:()=>void;onStudyUnlocked?:(day:number)=>void;preview?:boolean;timedRules?:boolean;timing?:JourneyTiming|null
 };
 
-export function JourneyHome({preview,timedRules,timing,onStudyUnlocked,contextAction,...props}:Props){
+export function JourneyHome({preview,timedRules,timing,onStudyUnlocked,contextAction,confirmedChapterIds,terminalAction,...props}:Props){
  const [mode,setMode]=useState<Mode>(preference);
  const [atlas,setAtlas]=useState(false);
  const [showChests,setShowChests]=useState(false);
@@ -91,9 +91,9 @@ export function JourneyHome({preview,timedRules,timing,onStudyUnlocked,contextAc
    </button>}
    <button type="button" aria-haspopup="dialog" onClick={()=>{setError("");setOptions(true)}}><Settings2/>Opções</button>
   </div>
-  {atlas?<>{contextAction&&<div className="home-map-context">{contextAction}</div>}{timing&&<JourneyTimer timing={timing}/>}<BiblicalWorldMap {...props} onReread={openRereading}/></>:<VerticalTrail key={stage} plan={plan} stage={stage}
+  {atlas?<>{contextAction&&<div className="home-map-context">{contextAction}</div>}{timing&&<JourneyTimer timing={timing}/>}{terminalAction&&<div className="home-map-terminal"><p>{completedMessage} {terminalAction.detail}</p><button className="primary-cta" type="button" disabled={terminalAction.disabled} onClick={terminalAction.onClick}><RotateCcw size={18}/>{terminalAction.label}</button></div>}<BiblicalWorldMap {...props} onReread={openRereading}/></>:<VerticalTrail key={stage} plan={plan} stage={stage}
     completedStages={completedStages} readingAvailable={ready} completedMessage={completedMessage}
-    onRead={()=>{if(ready)onRead()}} onReread={openRereading} simple={mode==="simple"} preview={preview} timedRules={timedRules} timing={timing} contextAction={contextAction} readLabel={props.readLabel}/>}
+    onRead={()=>{if(ready)onRead()}} onReread={openRereading} simple={mode==="simple"} preview={preview} timedRules={timedRules} timing={timing} contextAction={contextAction} readLabel={props.readLabel} confirmedChapterIds={confirmedChapterIds} terminalAction={terminalAction}/>}
   {previous&&<JourneyRereading key={previous.day} day={previous.day} chapters={previous.chapters} onClose={()=>setRereadDay(null)}/>}
   {showChests&&<JourneyChests days={plan} completedStages={completedStages} onVideo={onVideo} onClose={()=>setShowChests(false)}/>}
   {options&&<dialog ref={settings} aria-label="Opções da jornada" className="journey-options" onCancel={()=>{stopVoice();setOptions(false)}}>

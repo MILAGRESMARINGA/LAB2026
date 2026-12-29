@@ -83,11 +83,12 @@ describe("entrada voluntária na igreja pela tela real do LABGAME",()=>{
   expect(input("Cidade").value).toBe("Maringá");
   expect(cup).not.toHaveBeenCalled();
   await change("CNPJ","00.000.000/0000-01");
-  await click("Consultar CNPJ");
+  await click("Buscar igreja pelo CNPJ");
   expect(invoke.mock.calls.map(([func,args])=>[func,args.body])).toEqual([
    ["church-registry",{kind:"cep",key:"00000001"}],["church-registry",{kind:"cnpj",key:"00000000000001"}],
   ]);
   expect(cup.mock.calls.map(([action])=>action)).toEqual(["church_find","church_find"]);
+  expect(host.textContent).toContain("Associação Modelo");
   expect(host.querySelectorAll("article")).toHaveLength(1);
   expect(host.textContent).not.toContain("Nova Maringá");
  });

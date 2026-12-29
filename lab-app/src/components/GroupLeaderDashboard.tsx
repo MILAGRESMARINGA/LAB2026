@@ -1,6 +1,6 @@
 import {DiscoverySettings,PeopleSearch} from "./GroupDiscovery";
 import {useEffect,useRef,useState,type FormEvent} from "react";
-import {BadgeCheck,BarChart3,ChevronLeft,Download,Settings,Share2,TrendingUp,Users} from "lucide-react";
+import {BadgeCheck,BarChart3,ChevronLeft,ClipboardList,Download,Settings,Share2,TrendingUp,Trophy,Users} from "lucide-react";
 import {readingCommunity,type GroupRosterPerson,type WorkspaceGroup} from "../features/reading-community";
 import {
  filledGroupHierarchy,groupDate,groupHierarchyFields,groupStatus,groupTrend,percentage,renderGroupShareCard,
@@ -9,7 +9,7 @@ import {
 import {GroupPushControl,GroupReaders,ReaderReminder} from "./GroupReaders";
 import {GroupRequests} from "./GroupRequests";
 import {GroupInviteActions} from "./GroupInviteActions";
-import {CohortDraftButton} from "./CohortDraftButton";
+import {GroupCohorts} from "./GroupCohorts";
 import "./group-leader-dashboard.css";
 
 const describe=(error:unknown)=>error instanceof Error?error.message:"Tente novamente.";
@@ -54,7 +54,7 @@ function GroupTrend({report,period,onChange}:{report:GroupDashboard;period:Group
    <button type="button" aria-pressed={period==="month"} onClick={()=>onChange("month")}>30 dias</button>
   </div>
   <p><strong>{percentage(value)}</strong> nos últimos {days} dias · <strong>{percentage(previous)}</strong> nos {days} anteriores.</p>
-  <p>{delta>0?"+":""}{delta.toLocaleString("pt-BR",{maximumFractionDigits:1})} {Math.abs(delta)===1?"ponto percentual":"pontos percentuais"}</p>
+  <p className="competition-subtitle">{delta>0?"Aumento de ":delta<0?"Queda de ":"Sem alteração: "}{Math.abs(delta).toLocaleString("pt-BR",{maximumFractionDigits:1})} {Math.abs(delta)===1?"ponto percentual":"pontos percentuais"} em relação ao período anterior.</p>
   <figure className="leader-chart">
    <ol aria-label={`Percentual de leitura por dia nos últimos ${days} dias`}>
     {trend.map(point=><li key={point.date} aria-label={`${groupDate(point.date)} · ${percentage(point.percent)}`}
@@ -115,18 +115,18 @@ function ShareGroupCard({report,period}:{report:GroupDashboard;period:GroupTrend
  </section>;
 }
 
-type Area="dashboard"|"participants"|"settings";
+type Area="dashboard"|"participants"|"settings"|"cohorts";
 
-export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
- group:WorkspaceGroup;revision:number;onBack:()=>void;onChanged:()=>void;
+export function GroupLeaderDashboard({group,revision,onBack,onChanged,onOpenRanking,initialArea,initialCohort}:{
+ group:WorkspaceGroup;revision:number;onBack:()=>void;onChanged:()=>void;onOpenRanking?:()=>void;initialArea?:Area;initialCohort?:string;
 }){
- const [area,setArea]=useState<Area>("participants");
+ const [area,setArea]=useState<Area>(initialArea??"participants");
  const [report,setReport]=useState<GroupDashboard>();
  const [period,setPeriod]=useState<GroupTrendPeriod>("week");
  const [name,setName]=useState(group.name);
  const [hierarchy,setHierarchy]=useState<GroupHierarchy>({});
  const [recipient,setRecipient]=useState("");
- const [coleader,setColeaderChoice]=useState("");
+ const [coleaders,setColeaders]=useState<string[]>([]);
  const [busy,setBusy]=useState(false);
  const [notice,setNotice]=useState("");
  const [error,setError]=useState("");
@@ -147,7 +147,7 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
   setArea(next);setNotice("");setError("");
   if(next==="settings"){
    setName(report?.name??group.name);setHierarchy(report?.hierarchy??{});setRecipient("");
-   setColeaderChoice(report?.members.find(reader=>reader.role==="Colíder")?.id??"");
+   setColeaders(report?.members.filter(reader=>reader.role==="Colíder").map(reader=>reader.id)??[]);
   }
  }
 
@@ -200,28 +200,31 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
    <h1 ref={heading} tabIndex={-1}>{report?.name??group.name}</h1>
    <GroupStatus official={report?.official??Boolean(group.official)} formed={(report?.member_count??group.member_count)>=3}/>
   </header>
-  <CohortDraftButton key={group.id} group={group}/>
+  {onOpenRanking&&<button type="button" className="community-back group-open-ranking" onClick={onOpenRanking}><Trophy size={18} aria-hidden="true"/>Ver classificação deste grupo</button>}
+  {area!=="cohorts"&&<a className="community-back" href="/guia-do-lider" target="_blank" rel="noopener noreferrer">Guia da liderança</a>}
   <div className="group-area-nav" role="group" aria-label="Áreas do grupo">
    <button type="button" aria-pressed={area==="participants"} onClick={()=>select("participants")}><Users aria-hidden="true"/>Participantes</button>
    <button type="button" aria-pressed={area==="dashboard"} onClick={()=>select("dashboard")}><BarChart3 aria-hidden="true"/>Dashboard</button>
+   {group.is_member&&<button type="button" aria-pressed={area==="cohorts"} onClick={()=>select("cohorts")}><ClipboardList aria-hidden="true"/>Turmas</button>}
   </div>
   {error&&<p role="alert">{error}</p>}{notice&&<p role="status">{notice}</p>}
-  {!report?error?<button type="button" onClick={()=>{setError("");reload(n=>n+1)}}>Tentar novamente</button>:<p role="status">Carregando grupo…</p>:<>
+  {area==="cohorts"?<GroupCohorts key={group.id} group={group} initialCohort={initialCohort}/>:!report?error?<button type="button" onClick={()=>{setError("");reload(n=>n+1)}}>Tentar novamente</button>:<p role="status">Carregando grupo…</p>:<>
    {area==="dashboard"&&<>
     <section className="leader-section">
      <h2>Leitura do grupo</h2>
+     <p className="competition-subtitle">Acompanhamento de leitura, não pontos do ranking.</p>
      <dl className="leader-metrics">
-      {([["Hoje",percentage(report.day)],["7 dias",percentage(report.week)],["30 dias",percentage(report.month)],
-        ["Leitores ativos",report.active],["Inativos",report.inactive],["Constância média",`${report.consistency.toLocaleString("pt-BR")} / 7 dias`]] as const).map(([label,value])=>
+      {([["Leitura hoje",percentage(report.day)],["Últimos 7 dias",percentage(report.week)],["Últimos 30 dias",percentage(report.month)],
+        ["Leitores ativos",report.active],["Inativos",report.inactive],["Dias lidos em média",`${report.consistency.toLocaleString("pt-BR")} / 7 dias`]] as const).map(([label,value])=>
        <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
      </dl>
     </section>
     <GroupTrend report={report} period={period} onChange={setPeriod}/>
     {report.achievements&&<section className="leader-section">
      <h2>Conquistas dos integrantes</h2>
-     <dl className="leader-metrics">
+     <dl className="leader-metrics" data-columns="four">
       {([["Medalhas",report.achievements.medals],["Galardão",report.achievements.galardoes],
-        ["Talentos",report.achievements.talents],["XP",report.achievements.xp]] as const).map(([label,value])=>
+        ["Talentos",report.achievements.talents],["XP das contas dos integrantes",report.achievements.xp]] as const).map(([label,value])=>
        <div key={label}><dt>{label}</dt><dd>{value.toLocaleString("pt-BR")}</dd></div>)}
      </dl>
     </section>}
@@ -267,11 +270,12 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged}:{
     </details>
     {leader&&<>
      <details><summary>Co-liderança</summary>
-      <label>Colíder <select value={coleader} onChange={e=>setColeaderChoice(e.target.value)}>
-       <option value="">Sem colíder</option>
-       {report.members.filter(reader=>reader.role!=="Líder").map(reader=><option key={reader.id} value={reader.id}>{reader.name}</option>)}
-      </select></label>
-      <button type="button" disabled={busy} onClick={()=>void update("set_group_coleader",{reader:coleader||null},"Co-liderança atualizada.")}>Salvar colíder</button>
+      <p>O criador do grupo continua como líder. Marque quantas pessoas deste grupo poderão atuar como colíderes.</p>
+      {report.members.filter(reader=>reader.role!=="Líder").length?report.members.filter(reader=>reader.role!=="Líder").map(reader=><label key={reader.id}>
+       <input type="checkbox" checked={coleaders.includes(reader.id)} disabled={busy} onChange={event=>setColeaders(current=>
+        event.target.checked?[...new Set([...current,reader.id])]:current.filter(id=>id!==reader.id))}/>{" "}{reader.name}
+      </label>):<p>Convide pessoas para o grupo antes de definir colíderes.</p>}
+      <button type="button" disabled={busy} onClick={()=>void update("set_group_coleaders",{readers:coleaders},"Co-liderança atualizada.")}>Salvar colíderes</button>
      </details>
      <details><summary>Transferir liderança</summary>
       <label>Novo líder <select value={recipient} onChange={e=>setRecipient(e.target.value)}>

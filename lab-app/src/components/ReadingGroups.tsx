@@ -4,14 +4,18 @@ import {ChurchJourney} from "./ChurchJourney";
 import {PersonalInvites} from "./GroupDiscovery";
 import {useEffect,useRef,useState} from "react";
 import {BookOpen,Church,ChevronLeft,ChevronRight,LogOut,Mail,Plus,Search,Trophy,Users} from "lucide-react";
+import {inviteTarget,type CohortTarget} from "../features/cohort-invite-target";
 import {currentCupInvite,finishCupInvite} from "../features/cup";
 import {readingCommunity,type ChurchStandings,type CommunityGroup,type GroupsHome,type GroupResult,type GroupStandings,type PendingGroupInvite,type WorkspaceGroup} from "../features/reading-community";
 import {ReaderPerformancePanel} from "./ReadingPerformance";
 import {GroupLeaderDashboard,GroupStatus} from "./GroupLeaderDashboard";
+import {GroupCohorts} from "./GroupCohorts";
 import {GroupPushControl,GroupReaders} from "./GroupReaders";
 import {percentage} from "../features/group-dashboard";
 import {CreateReadingGroup,groupKindLabel} from "./CreateReadingGroup";
 import {RankingPosition} from "./RankingPosition";
+import {CompetitionTable,CompetitionRules} from "./CompetitionTable";
+import "./competition-workspace.css";
 import "./cup.css";
 import "./reading-community.css";
 import "./groups-workspace.css";
@@ -20,7 +24,7 @@ const describe=(error:unknown)=>error instanceof Error?error.message:"Tente nova
 const format=(n:number)=>n.toLocaleString("pt-BR");
 const pageSize=12;
 
-export function ReadingInvite({onJoin}:{onJoin:()=>void}){
+export function ReadingInvite({onJoin,onTarget}:{onJoin:()=>void;onTarget?:(target:CohortTarget)=>void}){
  const [token,setToken]=useState(currentCupInvite);
  const [invite,setInvite]=useState<PendingGroupInvite>();
  const [inviteNotice,setInviteNotice]=useState("");
@@ -37,6 +41,8 @@ export function ReadingInvite({onJoin}:{onJoin:()=>void}){
    if(data.request_state==="pending")setInviteNotice("Pedido enviado. Aguarde a aprovação da liderança.");
    if(data.request_state==="declined")setInviteNotice("A liderança não aprovou este pedido de entrada.");
    if(data.joined||data.dismissed||data.request_state){
+    const target=inviteTarget(token);
+    if(target&&(data.joined||data.request_state==="pending"))onTarget?.(target);
     finishCupInvite(token);
     const next=currentCupInvite();
     setToken(next===token?null:next);
@@ -52,6 +58,8 @@ export function ReadingInvite({onJoin}:{onJoin:()=>void}){
   setBusy(true);setError("");
   try{
    const response=await readingCommunity<PendingGroupInvite>(action,{token});
+   const target=inviteTarget(token);
+   if(target&&action==="request_shared_invite"&&(response.joined||response.request_state==="pending"))onTarget?.(target);
    finishCupInvite(token);
    const next=currentCupInvite();
    setInvite(undefined);
@@ -95,7 +103,7 @@ function RankingPages({page,total,onChange}:{page:number;total:number;onChange:(
  </nav>;
 }
 
-function PrivateGroupRanking({group,initialPeriod,onBack}:{group:GroupSelection;initialPeriod:RankingPeriod;onBack:()=>void}){
+function PrivateGroupRanking({group,initialPeriod,onBack}:{group:GroupSelection;initialPeriod:RankingPeriod;onBack?:()=>void}){
  const [period,setPeriod]=useState(initialPeriod);
  const [page,setPage]=useState(0);
  const [revision,reload]=useState(0);
@@ -119,32 +127,34 @@ function PrivateGroupRanking({group,initialPeriod,onBack}:{group:GroupSelection;
   catch(e){setError(describe(e))}finally{setBusy(false)}
  }
  if(selected)return <ReaderPerformancePanel group={group.id} reader={selected} initialPeriod={period} onBack={()=>setSelected(undefined)}/>;
- return <div className="cup reading-community">
-  <button type="button" className="community-back" onClick={onBack}><ChevronLeft aria-hidden="true"/>Voltar</button>
+ return <div className="cup reading-community competition-workspace">
+  {onBack&&<button type="button" className="community-back" onClick={onBack}><ChevronLeft aria-hidden="true"/>Voltar</button>}
   <h1 ref={heading} tabIndex={-1}><Trophy aria-hidden="true"/>{board?.name??group.name}</h1>
-  <p>Lista de integrantes. Toque em um nome para ver o desempenho compartilhado com o grupo.</p>
+  <p className="competition-subtitle">Ranking de leitura do grupo · toque no nome para ver o desempenho.</p>
   <PeriodButtons value={period} onChange={next=>{setPeriod(next);setPage(0)}}/>
   {error&&<p role="alert">{error}</p>}
   {!board?error?<button type="button" onClick={()=>reload(n=>n+1)}>Tentar de novo</button>:<p role="status">Carregando integrantes…</p>:<>
-   {board.can_hide&&<label className="cup-check">
-    <input type="checkbox" checked={board.hidden} disabled={busy} onChange={e=>void toggleScore(e.target.checked)}/>
-    Ocultar meus pontos do placar deste grupo
-   </label>}
-   {board.can_hide&&board.hidden&&<p>Você continua na lista como liderança. Seus pontos ficam no seu painel pessoal.</p>}
+   {board.entries.find(row=>row.mine)&&(()=>{
+    const mine=board.entries.find(row=>row.mine)!;
+    return <RankingPosition label="Sua posição neste período" place={mine.place} name={mine.name}
+     score={mine.points===null?undefined:format(mine.points)+" pontos"} empty="Sem classificação"/>;
+   })()}
+   {board.entries.some(row=>row.mine&&row.points===null)&&<p className="competition-notice">
+    {board.hidden?"Seus pontos estão ocultos neste grupo.":"Para aparecer na classificação, autorize o ranking privado em Perfil → Identidade no GC e salve."} Você pode consultar seu próprio desempenho pelo nome.
+   </p>}
    {board.total===0?<p>Nenhum integrante neste grupo.</p>:<>
-    <ol className="community-standing" aria-label="Classificação dos integrantes">
-     {board.entries.map((row,index)=>{
-      const text=<strong>{row.name}<small>{row.mine?"Você · ":""}{row.days===null?(row.leader?"Liderança":"Integrante"):
-       `${format(row.days)} ${row.days===1?"dia lido":"dias lidos"}`}</small></strong>;
-      return <li key={row.reader??index} value={row.place??undefined} data-mine={row.mine} data-openable={Boolean(row.can_view&&row.reader)}>
-       {row.place!==null?<span aria-label={row.place+"º lugar"}>{row.place}º</span>:<span aria-hidden="true">·</span>}
-       {row.can_view&&row.reader?<button type="button" onClick={()=>setSelected(row.reader)} aria-label={`Ver desempenho de ${row.name}`}>{text}</button>:text}
-       {row.points!==null&&<b>{format(row.points)} <small>pontos</small></b>}
-      </li>;
-     })}
-    </ol>
+    <CompetitionTable label="Classificação dos integrantes" daysLabel="Dias lidos" rows={board.entries.map((row,index)=>({
+     key:row.reader??index,place:row.place,name:row.name,mine:row.mine,points:row.points,days:row.days,
+     note:[row.mine?"Você":null,row.leader?"Liderança":null,row.points===null?"Fora do placar":null].filter(Boolean).join(" · "),
+     onOpen:row.can_view&&row.reader?()=>setSelected(row.reader):undefined,
+    }))}/>
     <RankingPages page={page} total={board.total} onChange={setPage}/>
    </>}
+   <CompetitionRules><p>O placar individual só exibe quem autorizou compartilhar o desempenho. Um traço indica informação não exibida, não zero.</p></CompetitionRules>
+   {board.can_hide&&<details className="competition-rules"><summary>Privacidade da liderança</summary>
+    <label className="cup-check"><input type="checkbox" checked={board.hidden} disabled={busy} onChange={e=>void toggleScore(e.target.checked)}/>Ocultar meus pontos do placar deste grupo</label>
+    <p>Ao ocultar, seus pontos não entram na soma do grupo. Seu histórico pessoal permanece.</p>
+   </details>}
   </>}
  </div>;
 }
@@ -179,21 +189,14 @@ export function ChurchRanking({onGroups}:{onGroups:()=>void}){
    {board.mine&&<RankingPosition label="Seu grupo" place={board.mine.place} name={board.mine.name} score={format(board.mine.points)+" pontos"}/>}
    {board.my_group_id&&!board.entries.some(row=>row.mine)&&<button type="button" onClick={openMyGroup}>Ver classificação do meu grupo</button>}
    {board.total===0?<p>Sua igreja ainda não tem grupos de leitura.</p>:<>
-    <ol className="community-standing" aria-label="Classificação dos grupos">
-     {board.entries.map((row,index)=>{
-      const opens=Boolean(row.mine&&board.my_group_id);
-      return <li key={index} value={row.place} data-mine={row.mine} data-openable={opens}>
-       <span aria-label={row.place+"º lugar"}>{row.place}º</span>
-       {opens?<button type="button" onClick={openMyGroup} aria-label={row.name+" · Ver classificação do grupo"}>
-        <strong>{row.name}<small>Ver classificação do grupo</small></strong>
-       </button>:<strong>{row.name}{row.mine&&<small>Seu grupo</small>}</strong>}
-       <b>{format(row.points)} <small>pontos</small></b>
-      </li>;
-     })}
-    </ol>
+    <CompetitionTable label="Classificação dos grupos" entity="Grupo" daysLabel="Dias lidos" rows={board.entries.map((row,index)=>({
+     key:index,place:row.place,name:row.name,points:row.points,days:row.days,mine:row.mine,
+     note:row.mine&&board.my_group_id?"Ver classificação do grupo":row.mine?"Seu grupo":undefined,
+     onOpen:row.mine&&board.my_group_id?openMyGroup:undefined,openLabel:row.name+" · Ver classificação do grupo",
+    }))}/>
     <RankingPages page={page} total={board.total} onChange={setPage}/>
    </>}
-   <details><summary>Como o grupo ganha pontos?</summary><p>Conclua a leitura da Jornada. Cada dia de leitura vale 100 pontos, mais 20 dentro do prazo. Seus pontos da Jornada no período valem uma vez em cada grupo de que você participa.</p></details>
+   <CompetitionRules><p>A igreja classifica seus grupos pela soma dos pontos de leitura dos integrantes elegíveis. Os dias lidos são somados entre integrantes; não representam dias de calendário. O total pode incluir leitores que não autorizaram aparecer no placar privado.</p></CompetitionRules>
   </>}
  </div>;
 }
@@ -218,8 +221,8 @@ export function ReadingRankings({onGroups}:{onGroups:()=>void}){
  const {groups,error,reload}=useCommunityGroups(0);
  if(selected)return <PrivateGroupRanking group={selected} initialPeriod="month" onBack={()=>setSelected(undefined)}/>;
  const memberships=groups?.filter(group=>group.is_member);
- return <div className="cup reading-community rankings-mobile">
-  {view!=="church"&&<h1><Trophy aria-hidden="true"/> Ranking</h1>}
+ return <div className="cup reading-community rankings-mobile competition-workspace">
+  <h1><Trophy aria-hidden="true"/> Ranking</h1>
   <div className="community-actions ranking-sections" role="group" aria-label="Placar que você quer ver">
    <button type="button" aria-pressed={view==="groups"} onClick={()=>setView("groups")}>Meus grupos</button>
    <button type="button" aria-pressed={view==="church"} onClick={()=>setView("church")}>Minha igreja</button>
@@ -240,8 +243,9 @@ export function ReadingRankings({onGroups}:{onGroups:()=>void}){
  </div>;
 }
 
-export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingGroup,onOpened}:{
- openingGroup?:string;onOpened?:()=>void;revision:number;joined:boolean;onChanged:()=>void;onRead:()=>void;onLeave:(id:string)=>Promise<void>;
+export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingGroup,onOpened,cohortTarget,onTargetHandled,
+}:{
+ openingGroup?:string;onOpened?:()=>void;cohortTarget?:CohortTarget;onTargetHandled?:()=>void;revision:number;joined:boolean;onChanged:()=>void;onRead:()=>void;onLeave:(id:string)=>Promise<void>;
 }){
  const [home,setHome]=useState<GroupsHome>();
  const [error,setError]=useState("");
@@ -251,10 +255,17 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingG
  const [search,showSearch]=useState(false);
  const [creating,showCreation]=useState(false);
  const [selected,setSelected]=useState<string>();
- useEffect(()=>{if(openingGroup){setSelected(openingGroup);onOpened?.()}},[openingGroup,onOpened]);
+ const [groupRanking,setGroupRanking]=useState(false);
+ const [cohortOpen,setCohortOpen]=useState(false);
+ const [targetCohort,setTargetCohort]=useState<string>();
+ useEffect(()=>{
+  if(!cohortTarget||!home?.groups.some(g=>g.id===cohortTarget.groupId&&g.is_member))return;
+  setSelected(cohortTarget.groupId);setTargetCohort(cohortTarget.cohortId);setCohortOpen(true);setGroupRanking(false);showCreation(false);setChurchFlow(false);onTargetHandled?.();
+ },[cohortTarget,home,onTargetHandled]);
+ useEffect(()=>{if(openingGroup){setTargetCohort(undefined);setCohortOpen(false);setSelected(openingGroup);onOpened?.()}},[openingGroup,onOpened]);
  const group=home?.groups.find(item=>item.id===selected);
- const back=()=>{setSelected(undefined);setError("");window.scrollTo(0,0)};
- const openGroup=(id:string)=>{showCreation(false);setSelected(id);window.scrollTo(0,0)};
+ const back=()=>{setTargetCohort(undefined);setSelected(undefined);setGroupRanking(false);setCohortOpen(false);setError("");window.scrollTo(0,0)};
+ const openGroup=(id:string,cohorts=false)=>{setTargetCohort(undefined);showCreation(false);setGroupRanking(false);setCohortOpen(cohorts);setSelected(id);window.scrollTo(0,0)};
 
  useEffect(()=>{
   let live=true;
@@ -274,7 +285,8 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingG
  if(churchFlow)return <ChurchJourney onChanged={onChanged} onClose={()=>{setChurchFlow(false);showCreation(false)}} onSkip={()=>{setChurchFlow(false);showCreation(false);onRead()}}/>;
  if(creating&&home)return <CreateReadingGroup onLink={()=>setChurchFlow(true)} church={home.church} onCreated={onChanged} onOpen={openGroup} onBack={()=>showCreation(false)}/>;
  if(selected&&!group&&!error)return <p className="groups-workspace" role="status">Abrindo grupo…</p>;
- if(group?.can_invite)return <GroupLeaderDashboard key={group.id} group={group} revision={revision} onBack={back} onChanged={onChanged}/>;
+ if(group?.can_invite&&groupRanking)return <PrivateGroupRanking key={`rank-${group.id}`} group={{id:group.id,name:group.name}} initialPeriod="week" onBack={()=>setGroupRanking(false)}/>;
+ if(group?.can_invite)return <GroupLeaderDashboard key={group.id+":"+(targetCohort??"")} group={group} revision={revision} initialCohort={targetCohort} initialArea={cohortOpen?"cohorts":"participants"} onBack={back} onChanged={onChanged} onOpenRanking={()=>setGroupRanking(true)}/>;
  if(group)return <section className="cup reading-community groups-workspace">
   <button type="button" className="community-back" onClick={back}><ChevronLeft aria-hidden="true"/>Voltar aos grupos</button>
   <header className="group-detail-header">
@@ -283,7 +295,14 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingG
    <GroupStatus official={Boolean(group.official)} formed={group.formed}/>
   </header>
   <button type="button" className="cup-primary" onClick={onRead}><BookOpen aria-hidden="true"/>Ir para a leitura</button>
-  <GroupReaders key={group.id} group={group.id} revision={revision}/>
+  <PrivateGroupRanking group={{id:group.id,name:group.name}} initialPeriod="week"/>
+  {group.is_member&&<details className="group-cohort-participant" open={cohortOpen} onToggle={e=>setCohortOpen(e.currentTarget.open)}>
+   <summary>Turmas e acompanhamento do grupo</summary>
+   <GroupCohorts key={group.id} group={group} initialCohort={targetCohort}/>
+  </details>}
+  <details className="group-reader-detail"><summary>Lista completa de participantes</summary>
+   <GroupReaders key={group.id} group={group.id} revision={revision}/>
+  </details>
   <GroupPushControl/>
   {error&&<p role="alert">{error}</p>}
   {group.role!=="Líder"&&<button type="button" className="community-back group-leave" disabled={busy} onClick={()=>void leave()}>
@@ -296,10 +315,11 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingG
    <button type="button" className="cup-primary" onClick={()=>showCreation(true)} disabled={!home}><Plus aria-hidden="true"/>Criar grupo</button>
   </header>
   {joined&&<p className="community-success" role="status">Você entrou no grupo!</p>}
-  <button type="button" className="community-back" aria-expanded={search} onClick={()=>showSearch(show=>!show)}>
+  <div className="group-list-tools"><button type="button" className="community-back" aria-expanded={search} onClick={()=>showSearch(show=>!show)}>
    <Search size={18} aria-hidden="true"/>Encontrar grupo
   </button>
-  <button className="community-back" onClick={()=>setChurchFlow(true)}><Church size={18}/>Igreja ou congregação</button>
+  <button className="community-back" onClick={()=>setChurchFlow(true)}><Church size={18}/>Igreja ou congregação</button></div>
+  {cohortTarget&&<section className="community-card"><p role="status">Convite para turma recebido. A turma será aberta quando você tiver acesso ao grupo.</p><div className="community-actions"><button type="button" onClick={()=>reload(n=>n+1)}>Verificar acesso</button><button type="button" onClick={onTargetHandled}>Dispensar</button></div></section>}
   <PersonalInvites onChanged={onChanged}/>
   {search&&<FindGroup key={revision}/>}
   {error&&<p role="alert">{error} <button type="button" onClick={()=>{setError("");reload(n=>n+1)}}>Tentar novamente</button></p>}

@@ -67,7 +67,7 @@ export function ProfilePage({displayName,email,level,activeDays,bestDays,totalXP
     <dl className="profile-metrics">
      <div><dt><Flame size={16} aria-hidden="true"/> Constância</dt><dd>{activeDays.toLocaleString("pt-BR")}</dd></div>
      <div><dt><Trophy size={16} aria-hidden="true"/> Recorde</dt><dd>{bestDays.toLocaleString("pt-BR")}</dd></div>
-     <div><dt><Award size={16} aria-hidden="true"/> XP total</dt><dd>{totalXP.toLocaleString("pt-BR")}</dd></div>
+     <div><dt><Award size={16} aria-hidden="true"/> XP da conta</dt><dd>{totalXP.toLocaleString("pt-BR")}</dd></div>
     </dl>
     <button className="profile-performance" type="button" onClick={onPerformance}>Meu desempenho<ArrowRight size={18} aria-hidden="true"/></button>
    </section>

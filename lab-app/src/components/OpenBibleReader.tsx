@@ -41,6 +41,19 @@ export function OpenBibleAbout() {
    <h1>Sobre o LABGAME</h1>
    <p>O LABGAME é um projeto de leitura bíblica gratuito, sem fins lucrativos.</p>
    <p>O leitor apresenta a Biblica® Open Nova Bíblia Viva 2007, distribuída sob a licença CC BY-SA 4.0.</p>
+   <section className="api-reading-credits" aria-labelledby="credits-title">
+    <h2 id="credits-title">Créditos, fontes e atribuições</h2>
+    <h3>Texto bíblico</h3>
+    <p>ONBV: o aviso integral de atribuição e o link da licença estão ao final desta página. A King James Version é a referência secundária em inglês; sua disponibilidade depende da edição e do ambiente.</p>
+    <h3>Léxico e idiomas originais</h3>
+    <p>Dados lexicais e vinculação de versículos: <a href="https://www.stepbible.org/">STEP Bible</a>, Tyndale House, Cambridge. <a href="https://github.com/STEPBible/STEPBible-Data">Fonte e histórico dos dados</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    <p>O LABGAME normaliza números Strong, alinha coordenadas à referência KJV e prepara glosas em português para revisão. O alinhamento não é uma tradução palavra por palavra. A cobertura e o nível de revisão variam; esta atribuição não confirma a publicação integral nem endosso da STEPBible.</p>
+    <h3>Panoramas em vídeo</h3>
+    <p>Os vídeos são de autoria do <a href="https://bibleproject.com/pt-br/">BibleProject</a>. O LABGAME indica ou integra os recursos externos; o crédito não transfere a titularidade ao aplicativo. O vídeo é um complemento opcional à leitura.</p>
+    <h3>Estudos, mapas e contexto</h3>
+    <p>Os comentários e materiais pedagógicos autorais do LABGAME distinguem referência bíblica, interpretação e aplicação. As indicações bibliográficas são identificadas como sugestões de leitura quando não houve consulta efetiva à obra. Mapas e datas de identificação discutida devem ser apresentados como hipóteses, não como certezas.</p>
+    <p>Para comunicar um erro de atribuição ou pedir informações sobre uma fonte, escreva para <a href="mailto:suporte@institutoavivamento.com.br">suporte@institutoavivamento.com.br</a>.</p>
+   </section>
   </article>
  </ReadingPage>;
 }

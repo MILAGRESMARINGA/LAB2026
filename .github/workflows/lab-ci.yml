@@ -293,6 +293,7 @@ jobs:
           node scripts/tests/bible-mobile.mjs
           node scripts/tests/studies-mobile.mjs
           node scripts/tests/rankings-mobile.mjs
+          node scripts/tests/dot-preview-browser.mjs
           LAB_GROUP_SCREENSHOTS_DIR=/tmp/labgame-ux node scripts/tests/local-group-dashboard-browser.mjs
       - name: Preserve UX screenshots from fake accounts
         if: always()
