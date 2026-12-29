@@ -117,3 +117,11 @@ it("rejects malformed shape and scope, strips nonmember roster",async()=>{
  rpc.mockResolvedValue(answer([base,base]));
  expect(await listManagedCohorts("gc",true)).toEqual({kind:"error"});
 });
+
+it("accepts automatic terminal outcomes without making the old roster disappear",()=>{
+ for(const reason of ["completed","no_active_readers"]){
+  const record=parseManagedCohort({...base,status:"closed",closed_at:now,close_reason:reason},"gc",true);
+  expect(record?.close_reason).toBe(reason);
+ }
+ expect(parseManagedCohort({...base,status:"open",close_reason:"completed"},"gc",true)).toBeNull();
+});

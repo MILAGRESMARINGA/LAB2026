@@ -5,7 +5,7 @@ export type CohortRequest={status:CohortRequestStatus;requested_at:string;decide
 export type CohortRosterRequest=CohortRequest&{reader_id:string;name:string};
 export type ManagedCohort={
  id:string;gc_id:string;title:string;starts_on:string;created_at:string;closed_at:string|null;
- status:"scheduled"|"open"|"closed";close_reason:"leader"|"group_archived"|null;mine:CohortRequest|null;
+ status:"scheduled"|"open"|"closed";close_reason:"leader"|"group_archived"|"completed"|"no_active_readers"|null;mine:CohortRequest|null;
  totals:Record<CohortRequestStatus,number>;requests:CohortRosterRequest[]|null;
 };
 export type ManagementList={kind:"available";cohorts:ManagedCohort[]}|{kind:"unavailable"|"forbidden"|"error"};
@@ -34,7 +34,7 @@ export function parseManagedCohort(value:unknown,groupId:string,leader:boolean):
   typeof value.title!=="string"||!value.title.trim()||!validDay(value.starts_on)||!iso(value.created_at)||
   !["scheduled","open","closed"].includes(String(value.status))||
   !(value.closed_at===null||iso(value.closed_at))||(value.status==="closed")!==(value.closed_at!==null)||
-  ![null,"leader","group_archived"].includes(value.close_reason as string|null)||(value.status==="closed")!==(value.close_reason!==null)||
+  ![null,"leader","group_archived","completed","no_active_readers"].includes(value.close_reason as string|null)||(value.status==="closed")!==(value.close_reason!==null)||
   !record(value.totals))return null;
  const totals={} as ManagedCohort["totals"];
  for(const key of statuses){

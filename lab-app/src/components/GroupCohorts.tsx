@@ -71,7 +71,7 @@ function ContextualGuide({leader}:{leader:boolean}){
  </details>;
 }
 
-export function GroupCohorts({group}:{group:WorkspaceGroup}){
+export function GroupCohorts({group,initialCohort}:{group:WorkspaceGroup;initialCohort?:string}){
  const heading=useId();
  if(!group.is_member)return null;
  const leader=group.role==="Líder"||group.role==="Colíder";
@@ -79,8 +79,8 @@ export function GroupCohorts({group}:{group:WorkspaceGroup}){
   <section className="leader-section" aria-labelledby={heading}>
    <h2 id={heading}><ClipboardList size={20} aria-hidden="true"/> Turmas de leitura</h2>
    <p>{leader?"Crie turmas e acompanhe as inscrições deste grupo.":"Veja suas turmas e inscrições disponíveis."}</p>
-   <p className="competition-notice">Inscrições disponíveis. O ranking por turma e a contagem competitiva de XP e vidas ainda estão em homologação.</p>
-   <ManagedCohorts key={`manage-${group.id}`} groupId={group.id} groupName={group.name} leader={leader}/>
+   <p className="competition-notice">Inscrições disponíveis. A leitura competitiva depende da liberação no servidor; o ranking por turma ainda está em homologação.</p>
+   <ManagedCohorts key={`manage-${group.id}`} groupId={group.id} groupName={group.name} leader={leader} initialCohort={initialCohort}/>
    <details><summary>Registros de turmas anteriores</summary>
     <RecordedCohorts key={`records-${group.id}`} groupId={group.id}/>
    </details>

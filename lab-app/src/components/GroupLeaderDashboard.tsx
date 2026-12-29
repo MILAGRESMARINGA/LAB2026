@@ -117,8 +117,8 @@ function ShareGroupCard({report,period}:{report:GroupDashboard;period:GroupTrend
 
 type Area="dashboard"|"participants"|"settings"|"cohorts";
 
-export function GroupLeaderDashboard({group,revision,onBack,onChanged,onOpenRanking,initialArea}:{
- group:WorkspaceGroup;revision:number;onBack:()=>void;onChanged:()=>void;onOpenRanking?:()=>void;initialArea?:Area;
+export function GroupLeaderDashboard({group,revision,onBack,onChanged,onOpenRanking,initialArea,initialCohort}:{
+ group:WorkspaceGroup;revision:number;onBack:()=>void;onChanged:()=>void;onOpenRanking?:()=>void;initialArea?:Area;initialCohort?:string;
 }){
  const [area,setArea]=useState<Area>(initialArea??"participants");
  const [report,setReport]=useState<GroupDashboard>();
@@ -208,7 +208,7 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged,onOpenRank
    {group.is_member&&<button type="button" aria-pressed={area==="cohorts"} onClick={()=>select("cohorts")}><ClipboardList aria-hidden="true"/>Turmas</button>}
   </div>
   {error&&<p role="alert">{error}</p>}{notice&&<p role="status">{notice}</p>}
-  {area==="cohorts"?<GroupCohorts key={group.id} group={group}/>:!report?error?<button type="button" onClick={()=>{setError("");reload(n=>n+1)}}>Tentar novamente</button>:<p role="status">Carregando grupo…</p>:<>
+  {area==="cohorts"?<GroupCohorts key={group.id} group={group} initialCohort={initialCohort}/>:!report?error?<button type="button" onClick={()=>{setError("");reload(n=>n+1)}}>Tentar novamente</button>:<p role="status">Carregando grupo…</p>:<>
    {area==="dashboard"&&<>
     <section className="leader-section">
      <h2>Leitura do grupo</h2>

@@ -3,7 +3,7 @@ import {useRef,useState} from "react";
 import {readingCommunity} from "../features/reading-community";
 import {readingGroupInviteLinks} from "../features/reading-group-invite";
 
-export function GroupInviteActions({group,name,manage=false,primaryOnly=false,context}:{group:string;name:string;manage?:boolean;primaryOnly?:boolean;context?:string}){
+export function GroupInviteActions({group,name,manage=false,primaryOnly=false,context,cohortId}:{group:string;name:string;manage?:boolean;primaryOnly?:boolean;context?:string;cohortId?:string}){
  const [busy,setBusy]=useState(false);
  const [feedback,setFeedback]=useState<{text:string;error?:boolean}>();
  const [fallback,setFallback]=useState<string>();
@@ -21,7 +21,7 @@ export function GroupInviteActions({group,name,manage=false,primaryOnly=false,co
     return;
    }
    const invite=await readingCommunity<{token:string;expires:string}>("group_share_link",{group});
-   const links=readingGroupInviteLinks(window.location.origin,invite.token,name,context);
+   const links=readingGroupInviteLinks(window.location.origin,invite.token,name,context,cohortId?{groupId:group,cohortId}:undefined);
    if(action==="share"){window.location.assign(links.whatsapp);return}
    try{
     await navigator.clipboard.writeText(links.url);

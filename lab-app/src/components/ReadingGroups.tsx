@@ -4,6 +4,7 @@ import {ChurchJourney} from "./ChurchJourney";
 import {PersonalInvites} from "./GroupDiscovery";
 import {useEffect,useRef,useState} from "react";
 import {BookOpen,Church,ChevronLeft,ChevronRight,LogOut,Mail,Plus,Search,Trophy,Users} from "lucide-react";
+import {inviteTarget,type CohortTarget} from "../features/cohort-invite-target";
 import {currentCupInvite,finishCupInvite} from "../features/cup";
 import {readingCommunity,type ChurchStandings,type CommunityGroup,type GroupsHome,type GroupResult,type GroupStandings,type PendingGroupInvite,type WorkspaceGroup} from "../features/reading-community";
 import {ReaderPerformancePanel} from "./ReadingPerformance";
@@ -23,7 +24,7 @@ const describe=(error:unknown)=>error instanceof Error?error.message:"Tente nova
 const format=(n:number)=>n.toLocaleString("pt-BR");
 const pageSize=12;
 
-export function ReadingInvite({onJoin}:{onJoin:()=>void}){
+export function ReadingInvite({onJoin,onTarget}:{onJoin:()=>void;onTarget?:(target:CohortTarget)=>void}){
  const [token,setToken]=useState(currentCupInvite);
  const [invite,setInvite]=useState<PendingGroupInvite>();
  const [inviteNotice,setInviteNotice]=useState("");
@@ -40,6 +41,8 @@ export function ReadingInvite({onJoin}:{onJoin:()=>void}){
    if(data.request_state==="pending")setInviteNotice("Pedido enviado. Aguarde a aprovação da liderança.");
    if(data.request_state==="declined")setInviteNotice("A liderança não aprovou este pedido de entrada.");
    if(data.joined||data.dismissed||data.request_state){
+    const target=inviteTarget(token);
+    if(target&&(data.joined||data.request_state==="pending"))onTarget?.(target);
     finishCupInvite(token);
     const next=currentCupInvite();
     setToken(next===token?null:next);
@@ -55,6 +58,8 @@ export function ReadingInvite({onJoin}:{onJoin:()=>void}){
   setBusy(true);setError("");
   try{
    const response=await readingCommunity<PendingGroupInvite>(action,{token});
+   const target=inviteTarget(token);
+   if(target&&action==="request_shared_invite"&&(response.joined||response.request_state==="pending"))onTarget?.(target);
    finishCupInvite(token);
    const next=currentCupInvite();
    setInvite(undefined);
@@ -238,8 +243,9 @@ export function ReadingRankings({onGroups}:{onGroups:()=>void}){
  </div>;
 }
 
-export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingGroup,onOpened}:{
- openingGroup?:string;onOpened?:()=>void;revision:number;joined:boolean;onChanged:()=>void;onRead:()=>void;onLeave:(id:string)=>Promise<void>;
+export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingGroup,onOpened,cohortTarget,onTargetHandled,
+}:{
+ openingGroup?:string;onOpened?:()=>void;cohortTarget?:CohortTarget;onTargetHandled?:()=>void;revision:number;joined:boolean;onChanged:()=>void;onRead:()=>void;onLeave:(id:string)=>Promise<void>;
 }){
  const [home,setHome]=useState<GroupsHome>();
  const [error,setError]=useState("");
@@ -251,10 +257,15 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingG
  const [selected,setSelected]=useState<string>();
  const [groupRanking,setGroupRanking]=useState(false);
  const [cohortOpen,setCohortOpen]=useState(false);
- useEffect(()=>{if(openingGroup){setCohortOpen(false);setSelected(openingGroup);onOpened?.()}},[openingGroup,onOpened]);
+ const [targetCohort,setTargetCohort]=useState<string>();
+ useEffect(()=>{
+  if(!cohortTarget||!home?.groups.some(g=>g.id===cohortTarget.groupId&&g.is_member))return;
+  setSelected(cohortTarget.groupId);setTargetCohort(cohortTarget.cohortId);setCohortOpen(true);setGroupRanking(false);showCreation(false);setChurchFlow(false);onTargetHandled?.();
+ },[cohortTarget,home,onTargetHandled]);
+ useEffect(()=>{if(openingGroup){setTargetCohort(undefined);setCohortOpen(false);setSelected(openingGroup);onOpened?.()}},[openingGroup,onOpened]);
  const group=home?.groups.find(item=>item.id===selected);
- const back=()=>{setSelected(undefined);setGroupRanking(false);setCohortOpen(false);setError("");window.scrollTo(0,0)};
- const openGroup=(id:string,cohorts=false)=>{showCreation(false);setGroupRanking(false);setCohortOpen(cohorts);setSelected(id);window.scrollTo(0,0)};
+ const back=()=>{setTargetCohort(undefined);setSelected(undefined);setGroupRanking(false);setCohortOpen(false);setError("");window.scrollTo(0,0)};
+ const openGroup=(id:string,cohorts=false)=>{setTargetCohort(undefined);showCreation(false);setGroupRanking(false);setCohortOpen(cohorts);setSelected(id);window.scrollTo(0,0)};
 
  useEffect(()=>{
   let live=true;
@@ -275,7 +286,7 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingG
  if(creating&&home)return <CreateReadingGroup onLink={()=>setChurchFlow(true)} church={home.church} onCreated={onChanged} onOpen={openGroup} onBack={()=>showCreation(false)}/>;
  if(selected&&!group&&!error)return <p className="groups-workspace" role="status">Abrindo grupo…</p>;
  if(group?.can_invite&&groupRanking)return <PrivateGroupRanking key={`rank-${group.id}`} group={{id:group.id,name:group.name}} initialPeriod="week" onBack={()=>setGroupRanking(false)}/>;
- if(group?.can_invite)return <GroupLeaderDashboard key={group.id} group={group} revision={revision} initialArea={cohortOpen?"cohorts":"participants"} onBack={back} onChanged={onChanged} onOpenRanking={()=>setGroupRanking(true)}/>;
+ if(group?.can_invite)return <GroupLeaderDashboard key={group.id+":"+(targetCohort??"")} group={group} revision={revision} initialCohort={targetCohort} initialArea={cohortOpen?"cohorts":"participants"} onBack={back} onChanged={onChanged} onOpenRanking={()=>setGroupRanking(true)}/>;
  if(group)return <section className="cup reading-community groups-workspace">
   <button type="button" className="community-back" onClick={back}><ChevronLeft aria-hidden="true"/>Voltar aos grupos</button>
   <header className="group-detail-header">
@@ -287,7 +298,7 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingG
   <PrivateGroupRanking group={{id:group.id,name:group.name}} initialPeriod="week"/>
   {group.is_member&&<details className="group-cohort-participant" open={cohortOpen} onToggle={e=>setCohortOpen(e.currentTarget.open)}>
    <summary>Turmas e acompanhamento do grupo</summary>
-   <GroupCohorts key={group.id} group={group}/>
+   <GroupCohorts key={group.id} group={group} initialCohort={targetCohort}/>
   </details>}
   <details className="group-reader-detail"><summary>Lista completa de participantes</summary>
    <GroupReaders key={group.id} group={group.id} revision={revision}/>
@@ -308,6 +319,7 @@ export function ReadingGroups({revision,joined,onChanged,onRead,onLeave,openingG
    <Search size={18} aria-hidden="true"/>Encontrar grupo
   </button>
   <button className="community-back" onClick={()=>setChurchFlow(true)}><Church size={18}/>Igreja ou congregação</button></div>
+  {cohortTarget&&<section className="community-card"><p role="status">Convite para turma recebido. A turma será aberta quando você tiver acesso ao grupo.</p><div className="community-actions"><button type="button" onClick={()=>reload(n=>n+1)}>Verificar acesso</button><button type="button" onClick={onTargetHandled}>Dispensar</button></div></section>}
   <PersonalInvites onChanged={onChanged}/>
   {search&&<FindGroup key={revision}/>}
   {error&&<p role="alert">{error} <button type="button" onClick={()=>{setError("");reload(n=>n+1)}}>Tentar novamente</button></p>}

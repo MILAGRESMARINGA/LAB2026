@@ -22,7 +22,7 @@ const totals=c=>Object.fromEntries(["pending","approved","declined","left_gc","c
 function response(c,actor){
  const request=c.requests.get(actors[actor].id);
  const mine=request?{status:request.status,requested_at:request.requested_at,decided_at:request.decided_at}:null;
- return {id:c.id,gc_id:c.gc_id,title:c.title,starts_on:c.starts_on,created_at:c.created_at,closed_at:c.closed_at,status:c.status,mine,totals:totals(c),
+ return {id:c.id,gc_id:c.gc_id,title:c.title,starts_on:c.starts_on,created_at:c.created_at,closed_at:c.closed_at,status:c.status,close_reason:c.status==="closed"?"leader":null,mine,totals:totals(c),
   // Deliberately over-return a synthetic confidential roster to a participant.
   // The frontend must discard it, while the leader receives the legitimate requests.
   requests:actor==="leader"?[...c.requests.values()]:[{reader_id:"private-id",name:"Nome confidencial administrativo",status:"pending",requested_at:now,decided_at:null}]};
@@ -67,7 +67,7 @@ async function newActor(actor){
     const existing=createTokens.get(body.p_request_id);
     if(existing){assert.equal(existing.starts_on,body.p_starts_on);return route.fulfill({json:response(existing,actor)})}
     if(createFault){createFault=false;return err(route,500,"XX000")}
-    const c={id:"managed-cycle-1",gc_id:groupId,title:body.p_title,starts_on:body.p_starts_on,created_at:now,closed_at:null,status:"scheduled",requests:new Map()};
+    const c={id:"managed-cycle-1",gc_id:groupId,title:body.p_title,starts_on:body.p_starts_on,created_at:now,closed_at:null,status:"scheduled",requests:new Map([[actors.leader.id,{reader_id:actors.leader.id,name:actors.leader.name,status:"approved",requested_at:now,decided_at:now}]])};
     assert.equal(records.size,0,"Retry must never register a duplicate cohort");records.set(c.id,c);createTokens.set(body.p_request_id,c);
     return route.fulfill({json:response(c,actor)});
    }
@@ -87,6 +87,9 @@ async function newActor(actor){
    if(rpc===closeRpc){
     assert.equal(actor,"leader");const c=onlyCohort(body);assert.notEqual(c.status,"closed");c.status="closed";c.closed_at=later;
     return route.fulfill({json:response(c,actor)});
+   }
+   if(rpc==="lab_reading_cohort_reader_state"){
+    const c=onlyCohort(body);assert.equal(c.requests.get(actors[actor].id)?.status,"approved");return route.fulfill({json:{code:"reader_disabled"}});
    }
    if(rpc==="lab_reading_cohort_list"){
     groupData(body);return route.fulfill({json:[history]});
@@ -172,7 +175,7 @@ try{
  assert.equal(records.size,0);assert.equal(await leader.getByLabel("Nome da turma").inputValue(),title);assert.equal(await starts.inputValue(),startsOn);
  await exact(leader,"Criar turma").click();await waitText(leader,"Turma criada e registrada.");await card(leader).waitFor();
  assert.equal(countRpc(createRpc),2);const creates=calls.filter(c=>c.rpc===createRpc);assert.equal(creates[0].body.p_request_id,creates[1].body.p_request_id);
- assert.equal(creates[1].body.p_starts_on,startsOn);assert.equal(records.size,1);assert.equal([...records.values()][0].requests.size,0,"Create does not auto-enroll the leader");
+ assert.equal(creates[1].body.p_starts_on,startsOn);assert.equal(records.size,1);assert.equal([...records.values()][0].requests.size,1,"Creator is enrolled automatically");
  assert.match(await card(leader).innerText(),new RegExp(startsOn.split("-").reverse().join("/")));assert.equal(await cardButton(leader).getAttribute("aria-expanded"),"true");
  await openShortcut(participant,"participant");await openShortcut(declined,"declined");
  for(const page of [participant,declined]){
@@ -181,11 +184,11 @@ try{
  }
  await exact(participant,"Solicitar inscrição na turma").click();await waitText(participant,"Você não tem autorização para esta ação.");
  await participant.waitForFunction(()=>!document.querySelector(".managed-cohort-refresh")?.disabled);
- assert.equal([...records.values()][0].requests.size,0);
+ assert.equal([...records.values()][0].requests.size,1);
  await exact(participant,"Solicitar inscrição na turma").click();await waitText(participant,"Aguardando aprovação.");
  await exact(declined,"Solicitar inscrição na turma").click();await waitText(declined,"Aguardando aprovação.");
  for(const page of [participant,declined]){assert.equal(await exact(page,"Solicitar inscrição na turma").count(),0);assert.equal(await exact(page,"Aprovar").count(),0);assert.equal(await exact(page,"Recusar").count(),0)}
- assert.equal([...records.values()][0].requests.size,2);await refresh(leader);
+ assert.equal([...records.values()][0].requests.size,3);await refresh(leader);
  const items=leader.locator(".managed-cohort-roster li");await items.filter({hasText:actors.participant.name}).waitFor();await items.filter({hasText:actors.declined.name}).waitFor();
  assert.equal(await exact(leader,"Aprovar").count(),2);assert.equal(await exact(leader,"Recusar").count(),2);
  // Exercise old records only on explicit request; no competitor engine APIs.
@@ -198,22 +201,27 @@ try{
  await items.filter({hasText:actors.participant.name}).getByRole("button",{name:"Aprovar",exact:true}).click();await waitText(leader,"Inscrição aprovada.");
  await items.filter({hasText:actors.declined.name}).getByRole("button",{name:"Recusar",exact:true}).click();await waitText(leader,"Pedido recusado.");
  await refresh(participant);await refresh(declined);
- assert.match(await card(participant).innerText(),/Sua inscrição: Inscrição aprovada/);assert.match(await card(declined).innerText(),/Sua inscrição: Pedido recusado/);
- assert.deepEqual(totals([...records.values()][0]),{pending:0,approved:1,declined:1,left_gc:0,cancelled:0});
+ assert.match(await card(participant).innerText(),/Você: Inscrição aprovada/);assert.match(await card(declined).innerText(),/Você: Pedido recusado/);
+ assert.deepEqual(totals([...records.values()][0]),{pending:0,approved:2,declined:1,left_gc:0,cancelled:0});
+ assert.equal(countRpc("lab_reading_cohort_reader_state"),0);
+ await exact(participant,"Acessar leitura da turma").click();
+ await waitText(participant,"A leitura competitiva ainda não foi liberada neste ambiente.");
+ assert.equal(await exact(participant,"Começar no Dia 1").count(),0);
+ await checkLayouts(participant,"reader");
  await exact(leader,"Encerrar turma").click();await exact(leader,"Confirmar encerramento").waitFor();
  await leader.locator(".managed-cohort-confirm").getByRole("button",{name:"Cancelar",exact:true}).click();assert.equal(countRpc(closeRpc),0);
  await exact(leader,"Encerrar turma").click();await exact(leader,"Confirmar encerramento").click();await waitText(leader,"Turma encerrada.");
  await leader.waitForFunction(()=>!document.querySelector(".managed-cohort-refresh")?.disabled);assert.match(await card(leader).innerText(),/Encerrada/);
  for(const page of [participant,declined]){await refresh(page);assert.match(await card(page).innerText(),/Encerrada/);assert.equal(await exact(page,"Solicitar inscrição na turma").count(),0)}
  assert.equal(await exact(leader,"Encerrar turma").count(),0);assert.equal(await exact(leader,"Aprovar").count(),0);assert.equal(await exact(leader,"Recusar").count(),0);
- assert.deepEqual(totals([...records.values()][0]),{pending:0,approved:1,declined:1,left_gc:0,cancelled:0},"Closing preserves decisions");
+ assert.deepEqual(totals([...records.values()][0]),{pending:0,approved:2,declined:1,left_gc:0,cancelled:0},"Closing preserves decisions");
  await exact(leader,"Participantes").click();await waitText(leader,"Convidar pelo WhatsApp");
  await exact(leader,"Voltar aos grupos").click();await exact(leader,groupTitle).waitFor();
  for(const page of [leader,participant,declined])assert.match(await page.locator(".xp-counter").innerText(),/273 XP/);
  assert.deepEqual(violations,[]);assert.deepEqual(pageErrors,[]);
  assert.equal(countRpc(createRpc),2);assert.equal(countRpc(requestRpc),3);assert.equal(countRpc(decideRpc),2);assert.equal(countRpc(closeRpc),1);assert.equal(countRpc("lab_reading_cohort_list"),1);
- assert.ok(calls.every(c=>["lab_reading_community","lab_reading_cohort_list",listRpc,createRpc,requestRpc,decideRpc,closeRpc].includes(c.rpc)));
- console.log("PASS management: shortcut, unavailable/forbidden/error/malformed, create retry, two participant requests, approve/decline, close confirmation, historical read and 20 layout cases. In-memory RPC fixture only; no draft, progression or external request.");
+ assert.ok(calls.every(c=>["lab_reading_community","lab_reading_cohort_list","lab_reading_cohort_reader_state",listRpc,createRpc,requestRpc,decideRpc,closeRpc].includes(c.rpc)));
+ console.log("PASS management: shortcut, unavailable/forbidden/error/malformed, create retry, two participant requests, approve/decline, close confirmation, historical read and 30 layout cases. In-memory RPC fixture only; no draft, unauthorized progression or external request.");
 }catch(error){
  console.error("Fixture failures",JSON.stringify({violations,pageErrors,calls:calls.slice(-12),records:[...records.values()].map(c=>({id:c.id,status:c.status,totals:totals(c)}))}));
  for(const [i,page] of browser.contexts().flatMap(context=>context.pages()).entries()){

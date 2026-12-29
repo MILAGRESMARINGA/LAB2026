@@ -1,6 +1,7 @@
 import {useCallback,useEffect,useId,useRef,useState,type FormEvent} from "react";
 import {CalendarDays,Check,Plus,RefreshCw,Users} from "lucide-react";
 import {closeManagedCohort,createManagedCohort,decideManagedCohort,listManagedCohorts,managementStatusLabels,requestManagedCohort,type ManagedCohort,type ManagementList} from "../features/cohort-management";
+import {ManagedCohortReader} from "./ManagedCohortReader";
 import {GroupInviteActions} from "./GroupInviteActions";
 
 const formatDate=(day:string)=>day.split("-").reverse().join("/");
@@ -12,7 +13,7 @@ function today(){
  return ["year","month","day"].map(k=>parts.find(p=>p.type===k)?.value??"").join("-");
 }
 
-export function ManagedCohorts({groupId,groupName,leader}:{groupId:string;groupName:string;leader:boolean}){
+export function ManagedCohorts({groupId,groupName,leader,initialCohort}:{groupId:string;groupName:string;leader:boolean;initialCohort?:string}){
  const [result,setResult]=useState<ManagementList>();
  const [loading,setLoading]=useState(true),[busy,setBusy]=useState(false);
  const [creating,setCreating]=useState(false),[title,setTitle]=useState(""),[starts,setStarts]=useState("");
@@ -29,9 +30,9 @@ export function ManagedCohorts({groupId,groupName,leader}:{groupId:string;groupN
   setResult(next);setLoading(false);
  },[groupId,leader]);
  useEffect(()=>{
-  setResult(undefined);setNotice("");setError("");setSelected(null);setCreating(false);requestToken.current=null;
+  setResult(undefined);setNotice("");setError("");setSelected(initialCohort??null);setCreating(false);requestToken.current=null;
   void refresh();return()=>{sequence.current++};
- },[refresh]);
+ },[refresh,initialCohort]);
  async function perform(action:()=>Promise<string>){
   if(pending.current||loading)return;
   pending.current=true;setBusy(true);setError("");setNotice("");
@@ -73,10 +74,11 @@ export function ManagedCohorts({groupId,groupName,leader}:{groupId:string;groupN
       const request=await requestManagedCohort(c.id);
       return managementStatusLabels[request.status]+".";
      })}>Solicitar inscrição na turma</button>}
+    {c.mine?.status==="approved"&&c.status!=="closed"&&<ManagedCohortReader key={c.id} cohortId={c.id} startsOn={c.starts_on}/>}
     {leader&&c.status!=="closed"&&<div className="managed-cohort-invite">
      <strong>Convidar participantes</strong>
-     <p>O link abre o convite para o grupo. Depois da aprovação no grupo, a pessoa poderá pedir entrada nesta turma.</p>
-     <GroupInviteActions group={groupId} name={groupName} context={c.title}/>
+     <p>O link aponta para esta turma. Quem ainda não pertence ao grupo precisa da aprovação da liderança antes de solicitar inscrição.</p>
+     <GroupInviteActions group={groupId} name={groupName} context={c.title} cohortId={c.id}/>
     </div>}
     {leader&&c.requests&&<section aria-label="Pedidos de inscrição">
      <h3>Participantes da turma</h3>
@@ -115,6 +117,7 @@ export function ManagedCohorts({groupId,groupName,leader}:{groupId:string;groupN
   {!loading&&result?.kind==="forbidden"&&<p role="alert">Você não tem acesso às turmas deste grupo.</p>}
   {!loading&&result?.kind==="error"&&<p role="alert">Não foi possível consultar as turmas.</p>}
   {!loading&&result?.kind==="available"&&cohorts.length===0&&<p>Nenhuma turma registrada neste grupo.</p>}
+  {ready&&initialCohort&&!cohorts.some(c=>c.id===initialCohort)&&<p role="status">A turma do convite não está disponível neste grupo.</p>}
   {cohorts.length>0&&<div className="group-cohort-records">
    {cohorts.some(c=>c.status!=="closed"&&c.mine?.status==="approved")&&<>
     <h3>Minhas turmas</h3>{cohorts.filter(c=>c.status!=="closed"&&c.mine?.status==="approved").map(card)}
