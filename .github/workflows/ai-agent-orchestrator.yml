@@ -12,13 +12,21 @@ on:
         description: "Trusted LAB Agent issue created by the voice intake"
         required: false
         type: string
+      provider:
+        description: "Select OpenAI or explicitly confirmed Gemini Free pilot"
+        required: false
+        type: choice
+        default: openai
+        options:
+          - openai
+          - gemini
       approved_spend_usd:
         description: "President-approved USD task cap, at most 0.25; reserves up to 3 model responses"
         required: true
         default: "0"
         type: string
       approved_spend_brl:
-        description: "President-approved maximum model spend for this run; 0 disables inference"
+        description: "President-approved BRL budget; zero disables OpenAI and is required for Gemini Free pilot"
         required: true
         default: "0"
         type: string
@@ -53,7 +61,10 @@ jobs:
       - name: Generate bounded patch artifact
         id: generate
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_API_KEY: ${{ inputs.provider != 'gemini' && secrets.OPENAI_API_KEY || '' }}
+          GEMINI_API_KEY: ${{ inputs.provider == 'gemini' && secrets.GEMINI_API_KEY || '' }}
+          LAB_LLM_PROVIDER: ${{ inputs.provider || 'openai' }}
+          LAB_GEMINI_FREE_ONLY_CONFIRMED: ${{ vars.LAB_GEMINI_FREE_ONLY_CONFIRMED }}
           GITHUB_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           GITHUB_REF: ${{ github.ref }}
