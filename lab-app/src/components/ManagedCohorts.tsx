@@ -60,7 +60,7 @@ export function ManagedCohorts({groupId,groupName,leader}:{groupId:string;groupN
  function card(c:ManagedCohort){
   return <article key={c.id} className="group-cohort-record managed-cohort-card" aria-label={c.title}>
    <button type="button" className="managed-cohort-open" aria-expanded={active?.id===c.id} onClick={()=>{setSelected(active?.id===c.id?null:c.id);setClosing(null)}}>
-    <span><strong>{c.title}</strong><small>{statusLabels[c.status]} · Início {formatDate(c.starts_on)}</small></span>
+    <span><strong>{c.title}</strong><small>{statusLabels[c.status]} · Início {formatDate(c.starts_on)}</small><small className="cohort-membership" data-approved={c.mine?.status==="approved"}>{c.mine?.status==="approved"?"Você está inscrito":c.mine?managementStatusLabels[c.mine.status]:"Você não está inscrito"}</small></span>
     <span><Users size={17} aria-hidden="true"/> {format(c.totals.approved)} <span className="managed-cohort-count-label">{c.totals.approved===1?"inscrito":"inscritos"}</span></span>
    </button>
    {active?.id===c.id&&<>
@@ -115,7 +115,15 @@ export function ManagedCohorts({groupId,groupName,leader}:{groupId:string;groupN
   {!loading&&result?.kind==="forbidden"&&<p role="alert">Você não tem acesso às turmas deste grupo.</p>}
   {!loading&&result?.kind==="error"&&<p role="alert">Não foi possível consultar as turmas.</p>}
   {!loading&&result?.kind==="available"&&cohorts.length===0&&<p>Nenhuma turma registrada neste grupo.</p>}
-  {cohorts.length>0&&<div className="group-cohort-records">{cohorts.map(card)}</div>}
+  {cohorts.length>0&&<div className="group-cohort-records">
+   {cohorts.some(c=>c.status!=="closed"&&c.mine?.status==="approved")&&<>
+    <h3>Minhas turmas</h3>{cohorts.filter(c=>c.status!=="closed"&&c.mine?.status==="approved").map(card)}
+   </>}
+   {cohorts.some(c=>c.status!=="closed"&&c.mine?.status!=="approved")&&<>
+    <h3>Outras turmas deste grupo</h3>{cohorts.filter(c=>c.status!=="closed"&&c.mine?.status!=="approved").map(card)}
+   </>}
+   {cohorts.some(c=>c.status==="closed")&&<><h3>Turmas encerradas</h3>{cohorts.filter(c=>c.status==="closed").map(card)}</>}
+  </div>}
   <button type="button" className="community-back managed-cohort-refresh" disabled={loading||busy} onClick={()=>{setError("");void refresh()}}><RefreshCw size={16} aria-hidden="true"/> Atualizar turmas</button>
  </div>;
 }

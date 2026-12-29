@@ -54,7 +54,7 @@ function GroupTrend({report,period,onChange}:{report:GroupDashboard;period:Group
    <button type="button" aria-pressed={period==="month"} onClick={()=>onChange("month")}>30 dias</button>
   </div>
   <p><strong>{percentage(value)}</strong> nos últimos {days} dias · <strong>{percentage(previous)}</strong> nos {days} anteriores.</p>
-  <p>{delta>0?"+":""}{delta.toLocaleString("pt-BR",{maximumFractionDigits:1})} {Math.abs(delta)===1?"ponto percentual":"pontos percentuais"}</p>
+  <p className="competition-subtitle">{delta>0?"Aumento de ":delta<0?"Queda de ":"Sem alteração: "}{Math.abs(delta).toLocaleString("pt-BR",{maximumFractionDigits:1})} {Math.abs(delta)===1?"ponto percentual":"pontos percentuais"} em relação ao período anterior.</p>
   <figure className="leader-chart">
    <ol aria-label={`Percentual de leitura por dia nos últimos ${days} dias`}>
     {trend.map(point=><li key={point.date} aria-label={`${groupDate(point.date)} · ${percentage(point.percent)}`}
@@ -212,18 +212,19 @@ export function GroupLeaderDashboard({group,revision,onBack,onChanged,onOpenRank
    {area==="dashboard"&&<>
     <section className="leader-section">
      <h2>Leitura do grupo</h2>
+     <p className="competition-subtitle">Acompanhamento de leitura, não pontos do ranking.</p>
      <dl className="leader-metrics">
-      {([["Hoje",percentage(report.day)],["7 dias",percentage(report.week)],["30 dias",percentage(report.month)],
-        ["Leitores ativos",report.active],["Inativos",report.inactive],["Constância média",`${report.consistency.toLocaleString("pt-BR")} / 7 dias`]] as const).map(([label,value])=>
+      {([["Leitura hoje",percentage(report.day)],["Últimos 7 dias",percentage(report.week)],["Últimos 30 dias",percentage(report.month)],
+        ["Leitores ativos",report.active],["Inativos",report.inactive],["Dias lidos em média",`${report.consistency.toLocaleString("pt-BR")} / 7 dias`]] as const).map(([label,value])=>
        <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
      </dl>
     </section>
     <GroupTrend report={report} period={period} onChange={setPeriod}/>
     {report.achievements&&<section className="leader-section">
      <h2>Conquistas dos integrantes</h2>
-     <dl className="leader-metrics">
+     <dl className="leader-metrics" data-columns="four">
       {([["Medalhas",report.achievements.medals],["Galardão",report.achievements.galardoes],
-        ["Talentos",report.achievements.talents],["XP",report.achievements.xp]] as const).map(([label,value])=>
+        ["Talentos",report.achievements.talents],["XP dos integrantes",report.achievements.xp]] as const).map(([label,value])=>
        <div key={label}><dt>{label}</dt><dd>{value.toLocaleString("pt-BR")}</dd></div>)}
      </dl>
     </section>}

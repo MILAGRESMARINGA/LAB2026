@@ -3,6 +3,7 @@ import {cup} from "../features/cup";
 import {RANKING_PAGE_SIZE,rankingPages} from "../domain/ranking-window";
 import {Enrollment,Period,type Region} from "./CompetitionControls";
 import {RankingPosition} from "./RankingPosition";
+import {CompetitionTable,CompetitionRules} from "./CompetitionTable";
 
 type Standing={name:string;place:number;score:number;mine:boolean};
 type Board={entries:Standing[];page:number;total:number;mine:{name:string;place:number;score:number;page:number}|null};
@@ -44,11 +45,7 @@ export function GlobalRanking(){
      {data?.me?"Minha inscrição":"Participar do ranking global"}</button>
     {board.total===0?<p>Ainda não há leitores inscritos neste período.</p>:<>
      <h3>Top 100</h3>
-     <ol className="community-standing" aria-label="Leitores do ranking global">
-      {board.entries.map(row=><li key={row.name} value={row.place} data-mine={row.mine}>
-       <span>{row.place}º</span><strong>{row.name}{row.mine&&<small>Você</small>}</strong><b>{points(row.score)}</b>
-      </li>)}
-     </ol>
+     <CompetitionTable label="Leitores do ranking global" rows={board.entries.map((row,index)=>({key:index,place:row.place,name:row.name,points:row.score,mine:row.mine,note:row.mine?"Você":undefined}))}/>
      {pages>1&&<nav className="community-actions" aria-label="Páginas do ranking global">
       <button disabled={board.page===0} onClick={()=>setPage(board.page-1)}>Anterior</button>
       <span>{board.page+1} de {pages}</span>
@@ -56,5 +53,6 @@ export function GlobalRanking(){
      </nav>}
     </>}
    </>}
+  <CompetitionRules global/>
  </section>;
 }

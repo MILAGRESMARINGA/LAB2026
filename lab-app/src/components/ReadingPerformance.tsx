@@ -1,5 +1,6 @@
 import {useEffect,useRef,useState} from "react";
-import {ChevronLeft,ChevronRight,ShieldCheck,Trophy} from "lucide-react";
+import {ChevronLeft,ShieldCheck,Trophy} from "lucide-react";
+import {CompetitionRules} from "./CompetitionTable";
 import {earnedTalentMilestones} from "../domain/journey-rewards";
 import {individualMilestone} from "../domain/progression-v3";
 import {readingCommunity,type LeadershipOverview,type PerformancePeriod,type ReaderPerformance} from "../features/reading-community";
@@ -39,20 +40,26 @@ export function ReaderPerformancePanel({reader,group,initialPeriod="month",onBac
    .then(value=>{if(live)setData(value)}).catch(e=>{if(live)setError(message(e))});
   return()=>{live=false};
  },[group,reader,period,retry]);
- return <section className="cup reading-community" aria-label="Desempenho individual">
+ return <section className="cup reading-community competition-workspace reader-competition" aria-label="Desempenho individual">
   <button type="button" className="community-back" onClick={onBack}><ChevronLeft aria-hidden="true"/>Voltar</button>
   <h1 tabIndex={-1} ref={heading}><Trophy aria-hidden="true"/>{data?.name??"Desempenho individual"}</h1>
   {data?.group&&<p>{data.group} · Desempenho individual</p>}
   <PerformancePeriods value={period} onChange={setPeriod} history/>
   {error?<><p role="alert">{error}</p><button type="button" onClick={()=>reload(n=>n+1)}>Tentar de novo</button></>
   :!data?<p role="status">Carregando desempenho…</p>:<>
-   <h2>Neste período</h2>
-   <Metrics rows={[["Pontos da Jornada",data.score],["Dias lidos",data.days],["Estudos concluídos",data.studies],
-    ["Vídeos concluídos",data.videos],["Duelos concluídos",data.duels],["Vitórias",data.wins],["Derrotas",data.losses]]}/>
+   <section className="competition-highlight" aria-label="Pontuação no período">
+    <div><span>Pontos de leitura</span><strong>{number(data.score)}</strong><small>na classificação da Jornada</small></div>
+    <div><span>Dias lidos</span><strong>{number(data.days)}</strong><small>no período selecionado</small></div>
+   </section>
+   <CompetitionRules/>
+   <h2>Estudo e duelos no período</h2>
+   <Metrics rows={[["Estudos concluídos",data.studies],["Vídeos concluídos",data.videos],["Duelos concluídos",data.duels],["Vitórias",data.wins],["Derrotas",data.losses]]}/>
    <h2>{data.mine?"Minha trajetória":"Trajetória de leitura"}</h2>
-   <Metrics rows={[["Nível",individualMilestone(data.xp)?.metal??"Iniciante"],["XP",data.xp],
-    ["Maior sequência",number(data.best)+" dias"],["Vidas disponíveis neste mês",data.lives??"Indisponível"],
+   <p className="competition-subtitle">Dados da Jornada pessoal, separados da pontuação do ranking.</p>
+   <Metrics rows={[["Nível",individualMilestone(data.xp)?.metal??"Iniciante"],["XP da Jornada",data.xp],
+    ["Maior sequência",number(data.best)+" dias"],["Vidas neste mês",data.lives===null?"—":number(data.lives)+" / 3"],
     ["Bíblias completas",data.bibles],["Galardões",data.galardoes],["Talentos",earnedTalentMilestones(data.best)]]}/>
+   {data.lives===null&&<p className="competition-subtitle">— Vidas não informadas para esta Jornada.</p>}
    {data.legacy_awards_missing&&<p>As leituras completas antigas estão no histórico. O total de galardões considera os prêmios registrados.</p>}
    <h2>Conquistas do período</h2>
    {data.awards.length?<><ul className="performance-awards">{data.awards.map((award,index)=><li key={index}>{award}</li>)}</ul>

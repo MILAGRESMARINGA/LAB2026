@@ -34,7 +34,7 @@ function RecordedCohorts({groupId}:{groupId:string}){
   finally{pending.current=false;setBusy(false)}
  }
  return <>
-  <p>Consulte os ciclos registrados no servidor. Esta consulta não ativa a competição, não inscreve leitores e não confirma que a leitura competitiva esteja liberada.</p>
+  <p>Histórico de ciclos já registrados. Esta consulta não confirma que a leitura competitiva esteja liberada.</p>
   <div className="community-actions">
    <button type="button" disabled={busy} onClick={()=>void load()}>{busy?"Consultando…":result?"Atualizar registros":"Consultar turmas registradas"}</button>
   </div>
@@ -78,7 +78,8 @@ export function GroupCohorts({group}:{group:WorkspaceGroup}){
  return <div className="group-cohorts">
   <section className="leader-section" aria-labelledby={heading}>
    <h2 id={heading}><ClipboardList size={20} aria-hidden="true"/> Turmas de leitura</h2>
-   <p>{leader?"Crie um ciclo de leitura para este grupo.":"Veja seus ciclos e peça entrada em uma turma."}</p>
+   <p>{leader?"Crie turmas e acompanhe as inscrições deste grupo.":"Veja suas turmas e inscrições disponíveis."}</p>
+   <p className="competition-notice">Inscrições disponíveis. O ranking por turma e a contagem competitiva de XP e vidas ainda estão em homologação.</p>
    <ManagedCohorts key={`manage-${group.id}`} groupId={group.id} groupName={group.name} leader={leader}/>
    <details><summary>Registros de turmas anteriores</summary>
     <RecordedCohorts key={`records-${group.id}`} groupId={group.id}/>

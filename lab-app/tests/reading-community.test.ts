@@ -176,7 +176,8 @@ it("mostra leitura, pontuação e saída discreta para participante, sem gestão
  expect(element.textContent).toContain("Nenhum integrante neste grupo.");
  await act(async()=>element.querySelector<HTMLDetailsElement>(".group-reader-detail")!.open=true);
  expect(element.textContent).toContain("Lia Costa");
- expect(element.textContent).toContain("120 XP · 2 vidas");
+ expect(element.textContent).toContain("120 XP");
+ expect(element.textContent).toContain("Vidas do mês2 / 3");
  expect(element.textContent).toContain("Leu hoje");
  expect(element.textContent).toContain("Sair do grupo");
  expect(element.textContent).not.toContain("Configurações");
